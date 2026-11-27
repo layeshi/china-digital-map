@@ -623,6 +623,8 @@ map.addEventListener('lostpointercapture',event => release(event,false));
 map.addEventListener('pointerleave',clearHover);
 canvas.addEventListener('keydown',event => {
   if (event.key!=='Enter' || layer!=='hex') return;
+  event.preventDefault();
+  if (event.repeat) return;
   const target=worldAt(view.width/2,view.height/2);
   const cell=hexAt(target.x,target.y);
   if (cell) openHex(cell);
