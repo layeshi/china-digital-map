@@ -624,3 +624,8 @@ dialog::backdrop{background:#070f10bb}
 .energy-search button{margin-bottom:9px}
 .atlas-topic-panel a{color:#c7db9f}
 #industry-city-content,#energy-detail-content{padding-top:10px}
+
+.side-tabs:has(#knowledge-tab:not([hidden])){gap:5px;padding-inline:8px}
+.side-tabs:has(#knowledge-tab:not([hidden])) button:not(.icon-button){padding-inline:3px;font-size:12px;white-space:nowrap}
+.side-tabs:has(#knowledge-tab:not([hidden])) button:not(.icon-button) svg{display:none}
+#knowledge-detail-content{padding-top:10px}

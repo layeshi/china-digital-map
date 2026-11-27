@@ -2,6 +2,8 @@
 
 const indicatorGroups = {
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
+  science:{name:'高校科研',icon:'book',colors:['#3b4658','#4d5d78','#657ca0','#889cc0','#b8c0e0']},
+  culture:{name:'公共文化',icon:'building',colors:['#55404f','#78566a','#9a7083','#bf9099','#dec0ae']},
   energy: {name:'省级电力与可再生能源',icon:'map',colors:['#374c49','#57675c','#78846a','#b0aa75','#e0cd83']},
   impact: {name:'省级自然灾害影响',icon:'map',colors:['#4d4e44','#6d6049','#917750','#bd8b5d','#ecad77']},
   education: {name:'教育',icon:'book',colors:['#403e55','#585478','#746791','#9f85a3','#d0b5cc']},
@@ -43,6 +45,7 @@ const energyRows = [
 },breaks]);
 const indicatorRows = [
   ...energyRows,
+  ...knowledgeIndicatorRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
   ['population2022','population','年末常住人口','人',{province:'2022 年末 · 部分省份',city:'2022 年末 · 部分地市',county:'2022 年末 · 部分区县'},{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]}],
@@ -101,6 +104,7 @@ function indicatorBreaks(spec,level) {
 function indicatorValue(value,spec,short = false) {
   if (value == null) return '暂无数据';
   if (spec.property === 'pop' && value >= 10000) return `${countFormat.format(value/10000)} 万人`;
+  if (short && spec.unit==='千元' && value>=100000) return `${countFormat.format(value/100000)} 亿元`;
   if (spec.property === 'gdp' && short && value >= 10000) return `${countFormat.format(value/10000)} 万亿元`;
   return `${(short ? countFormat : detailFormat).format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
 }
