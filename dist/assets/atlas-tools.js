@@ -196,7 +196,9 @@ function sharedViewURL() {
     if (airRouteState.scope==='rail-freight') {
       if (airRouteState.railRegion) state.set('railFreightRegion',airRouteState.railRegion);
       if (airRouteState.railDirection==='in') state.set('railFreightDirection','in');
+      if (airRouteState.railYear!==2024) state.set('railFreightYear',airRouteState.railYear);
     }
+    if (airRouteDataset()?.periods&&airRouteState.ferryPeriod!==airRouteDataset().defaultPeriod) state.set('ferryPeriod',airRouteState.ferryPeriod);
   }
   if (layer==='railLink') {
     if (rail.focus!=null) state.set('railCity',rail.focus);
@@ -322,13 +324,15 @@ function restoreSharedView() {
   if (Object.hasOwn(cropMeasures,measure)) cropView.measure=measure;
   if (sharedLayer==='airRoutes') {
     const id=state.get('airRoute'), metric=state.get('airMetric'), scope=state.get('airScope'), year=Number(state.get('airYear'));
-    airRouteState.focus=/^(?:[A-Z]{3}-[A-Z]{3}|\d{6}-\d{6})$/.test(id??'')?id:null;
-    airRouteState.metric=airRouteColumns.includes(metric)?metric:'passengers';
+    airRouteState.focus=/^(?:[A-Z]{3}-[A-Z]{3}|\d{6}-\d{6}|[a-z]+(?:-[a-z]+)?)$/.test(id??'')?id:null;
+    airRouteState.metric=/^[a-zA-Z]{1,40}$/.test(metric??'')?metric:'passengers';
     airRouteState.scope=Object.hasOwn(airRouteScopes,scope)?scope:'songshan';
     airRouteState.year=Number.isInteger(year)&&year>=2021&&year<=2025?year:2025;
     const railRegion=state.get('railFreightRegion');
     airRouteState.railRegion=/^\d{6}$/.test(railRegion??'')?railRegion:null;
     airRouteState.railDirection=state.get('railFreightDirection')==='in'?'in':'out';
+    airRouteState.railYear=Number(state.get('railFreightYear')??2024);
+    airRouteState.ferryPeriod=state.get('ferryPeriod');
   }
   rail.focus=sharedLayer==='railLink'?state.get('railCity'):null;
   rail.direction=state.get('railDir')==='in'?'in':'out';

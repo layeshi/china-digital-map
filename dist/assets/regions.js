@@ -251,8 +251,9 @@ function renderThemePicker() {
   const railTheme=`<section class="theme-group" style="--theme-color:#d5b97f"><h3>${icon('map')}交通网络</h3>
     <div><button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button>
     ${Object.entries(transportTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}
-    <button type="button" data-theme="airRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope!=='rail-freight'}"><strong>航空航段实绩</strong><small>松山历年 · 两岸机场对</small></button>
-    <button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>铁路货物流向</strong><small>2024 年 · 31 省区市</small></button></div></section>`;
+    <button type="button" data-theme="airRoutes" aria-pressed="${layer==='airRoutes'&&['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)}"><strong>航空航段实绩</strong><small>松山历年 · 两岸机场对</small></button>
+    <button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>铁路货物流向</strong><small>国家铁路 · 31 省区市</small></button>
+    <button type="button" data-theme="ferryRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope.startsWith('ferry')}"><strong>小三通客运</strong><small>四条航线与两航区</small></button></div></section>`;
   const resourceTheme=`<section class="theme-group" style="--theme-color:#e4b276"><h3>${icon('mountain')}资源与农业</h3>
     <div><button type="button" data-theme="crop" aria-pressed="${layer==='hex'&&hexView.metric==='crop'}"><strong>作物格网</strong><small>2020 年模型估计</small></button>
     <button type="button" data-theme="mining" aria-pressed="${layer==='mining'}"><strong>矿业用地</strong><small>2019 年影像标绘</small></button></div></section>`;
@@ -362,8 +363,9 @@ function bindRegionFeatures() {
     if (!button) return;
     byId('theme-picker').close();
     if (button.dataset.theme==='railLink') withinRailLayer();
-    else if (button.dataset.theme==='airRoutes') withinAirRoutes(airRouteState.scope==='rail-freight'?'songshan':airRouteState.scope);
+    else if (button.dataset.theme==='airRoutes') withinAirRoutes(['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)?airRouteState.scope:'songshan');
     else if (button.dataset.theme==='railFreightRoutes') withinAirRoutes('rail-freight');
+    else if (button.dataset.theme==='ferryRoutes') withinAirRoutes('ferry');
     else if (button.dataset.theme==='crop') withinCropMap();
     else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
     else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);

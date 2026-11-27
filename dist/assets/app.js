@@ -471,11 +471,16 @@ function updateLegend() {
   if (layer==='cityIndustry') items=cityIndustryLegend();
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
+  const ferryLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.periods);
   if (layer==='airRoutes' && airRouteMetric()) {
     description=airRoutePeriodLabel()+' · 线宽表示'+airRouteMetric().name;
     if (airRouteDataset().matrix) {
       byId('map-kicker').textContent='铁路货物流向';
       items=[['#8cd7e1','铁路货物流向'],['#f1d694','选定省级地区']];
+    } else if (ferryLegend) {
+      byId('map-kicker').textContent='小三通客运';
+      if (airRoutePeriod().fixedWidth) description=airRoutePeriodLabel()+' · 航线连线示意';
+      items=[['#8cd7e1','客运航线'],['#f1d694','大陆端客运码头']];
     }
   }
   const hexStatus=layer==='hex'?hexLegendStatus():null;
@@ -498,7 +503,8 @@ function updateLegend() {
     ${legendBand!==null&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
     <div class="swatches">${items.map(([color,label],i) => spec ?
       `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bar:${counts[i]*100/maximum}%;--swatch:${color}"></b></button>` :
-      `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>`;
+      `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>
+    ${ferryLegend?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">码头坐标 © OpenStreetMap 贡献者</a>':''}`;
 }
 function setLayer(next) {
   if (layer!==next) legendBand = null;
@@ -687,7 +693,7 @@ function updateHover(point) {
   const air=hitAirRoute(point);
   if (air) {
     clearHover();
-    drawMapTip(airRouteName(air)+' · '+airRouteStandardValue(air[airRouteState.metric]),point);
+    drawMapTip(airRouteName(air)+' · '+airRouteValue(air),point);
     return;
   }
   const screen = worldAt(point.x,point.y);
@@ -972,7 +978,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=15');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=16');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

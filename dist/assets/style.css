@@ -94,6 +94,7 @@ kbd{border:1px solid #657166;border-radius:4px;padding:1px 5px;color:#c6caaf;fon
 .map-bottom{position:absolute;z-index:4;left:24px;bottom:21px;max-width:calc(100% - 44px);display:grid;gap:11px;pointer-events:none}
 .map-legend{display:flex;flex-direction:column;gap:6px;color:#e1e3cf;font-size:12px}
 .map-legend strong{color:#d0d6bc;font-size:12px;font-weight:600}
+.map-source-credit{color:#dedac4;pointer-events:auto;align-self:flex-start}
 .swatches{display:flex;gap:10px;flex-wrap:wrap}
 .swatch{display:inline-flex;gap:5px;align-items:center;white-space:nowrap;color:#d3d8c7}
 .swatch i{width:10px;height:10px;background:var(--swatch);border:1px solid #e7edd14f;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
