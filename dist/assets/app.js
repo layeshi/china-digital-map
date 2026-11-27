@@ -32,6 +32,7 @@ let lakes;
 let selected;
 let hovered;
 let layer = 'terrain';
+let legendBand = null;
 let panelMode = 'details';
 let citiesOn = true;
 let pendingFrame = 0;
@@ -62,10 +63,14 @@ function setup(data, image, adminData) {
   selected = {type:'city',index:0};
   initializeRegions(adminData);
   bindRegionFeatures();
+  bindExplorer();
+  bindAtlasTools();
+  bindCivil();
   setLayer('terrain');
   renderPanel();
   resize();
   drawSouth();
+  restoreSharedView();
   new ResizeObserver(resize).observe(map);
   new ResizeObserver(queueDraw).observe(byId('minimap'));
   mobile.addEventListener('change', () => { closeSheet(); queueDraw(); });
@@ -192,7 +197,9 @@ function draw() {
   context.stroke(majorRivers);
   context.restore();
 
+  drawCivilLines();
   renderRegionBoundaries();
+  drawExplorerOnMap();
   context.strokeStyle = geography.parent ? '#aab48d77' : layer === 'waters' ? '#c0ccae' : '#d6c798b8';
   context.lineWidth = (geography.parent ? .8 : 1.24)/scale;
   context.stroke(countryPath);
@@ -218,6 +225,7 @@ function draw() {
   context.restore();
   context.setTransform(ratio,0,0,ratio,0,0);
   drawCaptions();
+  drawCivilPoints();
   context.setTransform(1,0,0,1,0,0);
   drawCityMarkers();
   drawMini();
@@ -388,19 +396,27 @@ function updateLegend() {
   let items = basic?.items;
   let title = basic?.title;
   let description = basic?.legend;
+  const counts = [];
   if (spec) {
     const breaks = indicatorBreaks(spec,geography.level);
     const fmt = value => indicatorValue(value,spec,true);
     const captions = ['＜'+fmt(breaks[0]),...breaks.slice(1).map((end,i) => fmt(breaks[i])+'–'+fmt(end)),'≥'+fmt(breaks.at(-1))];
     items = indicatorGroups[spec.group].colors.map((color,i) => [color,captions[i]]).concat([['#626b65','暂无数据']]);
+    counts.push(...items.map(()=>0));
+    for (const region of geography.visible) counts[indicatorBin(region,spec)]++;
     title = spec.name;
     description = `${levelLabels[geography.level]} · ${indicatorYear(spec,geography.level)}`;
   }
+  const maximum=Math.max(1,...counts);
   byId('map-kicker').textContent = title;
-  byId('legend').innerHTML = `<strong>${description}</strong><div class="swatches">${items.map(([color,label]) =>
-    `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>`;
+  byId('legend').innerHTML = `<div class="legend-title"><strong>${description}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
+    ${legendBand!==null&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
+    <div class="swatches">${items.map(([color,label],i) => spec ?
+      `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bar:${counts[i]*100/maximum}%;--swatch:${color}"></b></button>` :
+      `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>`;
 }
 function setLayer(next) {
+  if (layer!==next) legendBand = null;
   layer = next;
   if (indicatorSpecs[next]) {
     geography.rankingLayer = next;
@@ -419,6 +435,12 @@ function closeSheet() {
 }
 function showPanel(mode,open = true) {
   panelMode = mode;
+  sidebar.classList.toggle('explorer-open',mode==='explorer');
+  sidebar.closest('.workspace').classList.toggle('exploring',mode==='explorer');
+  if (mode!=='explorer') {
+    explorer.plot?.observer.disconnect();
+    explorer.hover = null;
+  }
   document.querySelectorAll('[data-panel]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.panel === mode)));
   renderPanel();
@@ -426,6 +448,7 @@ function showPanel(mode,open = true) {
     sidebar.classList.add('is-open');
     document.body.classList.add('sheet-open');
   }
+  queueDraw();
 }
 function select(type,index) {
   if (!atlas) return;
@@ -442,6 +465,7 @@ function renderPanel() {
   if (!atlas) return;
   panelBody.scrollTop = 0;
   if (panelMode === 'ranking') renderRanking();
+  else if (explorerActive()) renderExplorer();
   else renderRegionProfile();
 }
 
@@ -492,6 +516,7 @@ function chooseSearch(index) {
 const tooltip = byId('map-tip');
 function clearHover() {
   if (hovered) { hovered = null; queueDraw(); }
+  if (explorerActive()) setExplorerHover(null);
   tooltip.hidden = true;
 }
 function pointFor(event) {
@@ -503,12 +528,14 @@ function targetIsControl(event) {
 }
 function updateHover(point) {
   const screen = worldAt(point.x,point.y);
-  const province = findRegion(screen.x,screen.y);
-  if (!province) { clearHover(); return; }
+  const object = hitCivil(point);
+  const province = object ? null : findRegion(screen.x,screen.y);
+  if (!province && !object) { clearHover(); return; }
   if (province !== hovered) { hovered = province; queueDraw(); }
+  if (explorerActive()) setExplorerHover(province?.id??null);
   const spec = indicatorSpecs[layer];
-  const more = spec ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
-  tooltip.textContent = province.name + more;
+  const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
+  tooltip.textContent = object ? civilTip(object) : province.name+more;
   tooltip.hidden = false;
   tooltip.style.left = `${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
   tooltip.style.top = `${Math.min(view.height-30,point.y+15)}px`;
@@ -568,8 +595,11 @@ function release(event,click) {
   if (click && contacts.size === 1 && !gesture.moved) {
     const point = pointFor(event);
     const target = worldAt(point.x,point.y);
-    const region = findRegion(target.x,target.y);
-    if (region) selectRegion(region.id);
+    const object = hitCivil(point);
+    const region = object ? null : findRegion(target.x,target.y);
+    if (object) openCivilObject(object);
+    else if (region && explorerActive() && (!mobile.matches || sidebar.classList.contains('is-open'))) chooseExplorerRegion(region.id);
+    else if (region) selectRegion(region.id);
   }
   contacts.delete(event.pointerId);
   resetGesture(true);
@@ -621,7 +651,7 @@ results.addEventListener('click',event => {
 document.addEventListener('focusin',event => { if (!event.target.closest('.search')) closeResults(); });
 document.addEventListener('pointerdown',event => { if (!event.target.closest('.search')) closeResults(); });
 document.addEventListener('keydown',event => {
-  if (!atlas || event.altKey || event.ctrlKey || event.metaKey || byId('about').open || byId('theme-picker').open || event.target === search || event.target instanceof HTMLSelectElement) return;
+  if (!atlas || event.altKey || event.ctrlKey || event.metaKey || document.querySelector('dialog[open]') || event.target.closest('input, select, textarea')) return;
   if (event.key === '/') { event.preventDefault(); search.focus(); }
   if (event.key === '+' || event.key === '=') { event.preventDefault(); zoom(1.35); }
   if (event.key === '-') { event.preventDefault(); zoom(1/1.35); }

@@ -7,6 +7,7 @@ const geography = {
 const rankPageSize = 20;
 
 function initializeRegions(data) {
+  Object.assign(atlasSources,data.economySources);
   geography.all = data.regions;
   geography.byId = new Map(data.regions.map(region => [String(region.id),region]));
   geography.byLevel = new Map(Object.keys(levelLabels).map(level => [level, data.regions.filter(region => region.level === level)]));
@@ -19,8 +20,9 @@ function initializeRegions(data) {
   for (const city of atlas.cities) {
     const province = geography.byId.get(String(city.region));
     const branch = geography.children.get(city.region) ?? [];
-    const name = city.name + '市';
-    const corresponding = branch.find(region => region.name === name || region.name === city.name);
+    const names = new Set([city.name,...['市','县','区'].map(suffix=>city.name+suffix)]);
+    const corresponding = branch.find(region=>names.has(region.name))
+      ?? geography.byLevel.get('county').find(region=>names.has(region.name) && namedAncestors(region)[0]===province);
     geography.cityMarkers.set(city.name,corresponding ?? province);
   }
   byId('region-overview').title = `${data.counts.province} 个省级地区、${data.counts.city} 个地市、${data.counts.county} 个区县及同级区域`;
@@ -66,7 +68,7 @@ function refreshActiveRegions() {
   trail.innerHTML = parent ? `<button type="button" data-scope-home>全国</button>
     ${[...namedAncestors(parent),parent].map(item => `<span aria-hidden="true">›</span><button type="button" data-scope-id="${item.id}"${item===parent?' aria-current="location"':''}>${item.short}</button>`).join('')}` : '';
   updateLegend();
-  if (panelMode === 'ranking') renderPanel();
+  if (panelMode === 'ranking' || explorerActive()) renderPanel();
   clearHover();
   queueDraw();
 }
@@ -126,13 +128,17 @@ function regionHint(region) {
   const parent = getRegion(region.parent);
   return parent ? `${parent.name} · ${levelLabels[region.level]}` : levelLabels[region.level];
 }
-function regionColor(region,spec) {
+function indicatorBin(region,spec) {
   const value = region.metrics[spec.property];
-  if (value == null) return '#626b65';
+  if (value == null) return 5;
   const breaks = indicatorBreaks(spec,geography.level);
   const index = breaks.findIndex(limit => value < limit);
+  return index === -1 ? breaks.length : index;
+}
+function regionColor(region,spec) {
+  const index = indicatorBin(region,spec);
   const colors = indicatorGroups[spec.group].colors;
-  return colors[index === -1 ? colors.length-1 : index];
+  return colors[index] ?? '#626b65';
 }
 function intersectsView(region, viewport) {
   const [l,t,r,b] = region.bounds;
@@ -159,8 +165,14 @@ function renderAreaLayer() {
   if (meta) {
     context.globalAlpha = geography.level === 'province' ? .87 : .9;
     for (const region of current) {
-      context.fillStyle = regionColor(region,meta);
+      const inBand = legendBand===null || indicatorBin(region,meta)===legendBand;
+      context.fillStyle = inBand ? regionColor(region,meta) : '#273330';
       context.fill(getRegionPath(region),'evenodd');
+      if (legendBand!==null && inBand) {
+        context.lineWidth=1.12/scale;
+        context.strokeStyle='#ecd898b0';
+        context.stroke(getRegionPath(region));
+      }
     }
     context.globalAlpha = 1;
   }
@@ -258,7 +270,8 @@ function highlightMetric(meta,region) {
   const group = indicatorGroups[meta.group];
   const value = region.metrics[meta.property];
   return `<div class="metric"><span class="metric-name">${icon(group.icon)}${meta.name}</span>
-    <strong>${indicatorValue(value,meta,true)}</strong><small>${year}</small></div>`;
+    <strong>${indicatorValue(value,meta,true)}</strong><small>${year}</small>
+    <button type="button" class="metric-source-link" data-metric-source="${meta.property==='pop'?'population':meta.property==='gdp'?'economy':meta.property}" data-metric-level="${region.level}" data-metric-region="${region.id}">口径</button></div>`;
 }
 function renderRegionProfile() {
   const marker = selected.type === 'city' ? atlas.cities[selected.index] : null;

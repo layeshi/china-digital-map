@@ -1,0 +1,283 @@
+'use strict';
+
+const atlasSources = {
+  census:{name:'《中国人口普查分县资料—2020》电子数据',url:'https://github.com/leiii/census/tree/main/data/census',owner:'董磊等整理，原始数据为第七次全国人口普查'},
+  provincialPopulation:{name:'第七次全国人口普查公报（第三号）',url:'https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html',owner:'国家统计局'},
+  provincialGDP:{name:'《中国统计年鉴 2025》表 3-9',url:'https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg',owner:'国家统计局'},
+  cityEconomy:{name:'《中国城市统计年鉴 2023》整理表',url:'https://github.com/Cause-114/CityEdu-Eco/blob/main/data/DATA_NOTES.md',owner:'原始年鉴由国家统计局编制；城市公开整理表'},
+  beijingGDP:{name:'北京城六区生产总值',url:'https://www.beijing.gov.cn/fuwu/lqfw/gggs/202309/P020230908532430154505.pdf',owner:'北京市人民政府网站'},
+  shenzhenGDP:{name:'深圳市 2022 年统计公报表 1',url:'https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_10577661.html',owner:'深圳市统计局、国家统计局深圳调查队'},
+  chongqingGDP:{name:'《重庆统计年鉴 2023》表 20.2',url:'https://tjj.cq.gov.cn/cslm/tjsjzl/202409/P020240913359957568424.pdf',owner:'重庆市统计局'},
+  beds:{name:'县域社会经济数据',url:'https://doi.org/10.6084/m9.figshare.21541719.v1',owner:'陈雅涵整理，CC BY 4.0'},
+  elevation:{name:'地形瓦片公开数据',url:'https://registry.opendata.aws/terrain-tiles/',owner:'Mapzen'},
+  land:{name:'卫星土地覆盖分类',url:'https://cds.climate.copernicus.eu/datasets/satellite-land-cover',owner:'哥白尼气候变化服务'},
+  boundaries:{name:'DataV.GeoAtlas 地理小工具',url:'https://datav.aliyun.com/portal/school/atlas/area_selector',owner:'阿里云'},
+  taiwanBoundaries:{name:'台澎县市边界资料',url:'https://github.com/ronnywang/twgeojson',owner:'原始边界由台湾地区测绘部门发布'}
+};
+
+const indicatorNotes = {
+  population:'常住人口为 2020 年 11 月 1 日零时普查数；区划代码和名称与现有地图能匹配时才展示。',
+  density:'2020 年常住人口除以地图中该区划的近似面积，单位为人/平方公里。',
+  urban:'城镇人口除以常住人口，采用普查的城乡分类口径。',
+  child:'0–14 岁人口占总人口的比重，按普查年龄组汇总。',
+  senior:'65 岁及以上人口占总人口的比重，按普查年龄组汇总。',
+  gender:'每 100 位女性对应的男性人数。',
+  household:'家庭户人口的平均每户人数，采用普查的家庭户口径。',
+  schooling:'普查分县资料所列的平均受教育年限，使用两性合计值。',
+  higher:'大专及以上人口数除以常住人口，统计范围包含大学专科、本科及以上。',
+  economy:'按现价计。省级采用初步核算数，地市采用全市或全地区口径，区县取已核对的地方公开表。比较时请查看层级及年份。',
+  gdpPerCapita:'地方统计年鉴公布的 2022 年人均地区生产总值，采用年鉴原值。',
+  industry:'第二产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
+  services:'第三产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
+  retail:'地方统计年鉴报告的社会消费品零售总额，统一换算为亿元。',
+  budgetRevenue:'地方统计年鉴报告的一般公共预算收入，统一换算为亿元。',
+  incomeAll:'统计年鉴报告的全体居民人均可支配收入，采用当年名义值。',
+  incomeUrban:'统计年鉴报告的城镇居民人均可支配收入，采用当年名义值。',
+  incomeRural:'统计年鉴报告的农村居民人均可支配收入，采用当年名义值。',
+  manufacturing:'制造业就业人数占普查长表中有行业记录的就业人数的比重。',
+  information:'信息传输、软件和信息技术服务业就业人数占普查长表中有行业记录的就业人数的比重。',
+  healthcare:'卫生和社会工作就业人数占普查长表中有行业记录的就业人数的比重。',
+  housing:'采用人口普查分县资料报告的人均住房建筑面积，以普查长表所列口径为准。',
+  tapwater:'住房内有管道自来水的家庭户数占普查长表家庭户数的比重。',
+  cars:'拥有家用汽车的家庭户数占普查长表家庭户数的比重。',
+  beds:'采用县域统计资料中卫生机构床位的绝对数量，仅展示有匹配记录的区县。',
+  area:'按地图边界进行等面积投影后计算多边形面积。结果会受边界和水域画法影响。',
+  elevation:'按区划内高程格网做面积加权；区划没有落入格网样本时以代表点高程估算。',
+  forest:'林地为选定的 CCI 树木覆盖、混合树木覆盖及部分淹水森林分类。按区划内有效分类像元的面积加权。',
+  cropland:'选定的雨养、灌溉及耕地占优势的混合分类。按区划内有效分类像元的面积加权。',
+  built:'选取 CCI 城市用地分类（190）。按区划内有效分类像元的面积加权。',
+  watercover:'选取 CCI 水体分类（210）。按区划内有效分类像元的面积加权，海岸地区会受到区划水域范围影响。'
+};
+
+function sourcesForIndicator(indicator,level,rows) {
+  const prop=indicatorSpecs[indicator].property;
+  const matched=rows.filter(row=>Number.isFinite(row.metrics[prop]));
+  const local=matched.filter(row=>row.localSources?.[prop]);
+  const references=new Set(local.map(row=>row.localSources[prop]));
+  if (indicator==='economy' && level==='province') return ['provincialGDP'];
+  if (['economy','industry','services'].includes(indicator)) {
+    if (level==='city' && (matched.length!==local.length || !matched.length)) references.add('cityEconomy');
+    if (level==='county' && indicator==='economy') {
+      for (const row of matched.filter(item=>!local.includes(item))) {
+        const source={1101:'beijingGDP',4403:'shenzhenGDP',5001:'chongqingGDP',5002:'chongqingGDP'}[Math.floor(Number(row.id)/100)];
+        if (source) references.add(source);
+      }
+    }
+    return [...references];
+  }
+  if (['gdpPerCapita','retail','budgetRevenue','incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
+  if (indicator==='population' && level==='province') return ['provincialPopulation'];
+  if (indicator==='density') return [level==='province'?'provincialPopulation':'census','boundaries','taiwanBoundaries'];
+  if (indicator==='area') return ['boundaries','taiwanBoundaries'];
+  if (indicator==='elevation') return ['elevation'];
+  if (['forest','cropland','built','watercover'].includes(indicator)) return ['land'];
+  if (indicator==='beds') return ['beds'];
+  return ['census'];
+}
+
+function sourceMarkup(source) {
+  return `<li><a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.name}</a><small>${source.owner}</small></li>`;
+}
+
+function openIndicatorSource(key,level = geography.level,id = null) {
+  const meta=indicatorSpecs[key];
+  if (!meta) return;
+  const visible=level===geography.level?geography.visible:geography.byLevel.get(level);
+  const nationwide=geography.byLevel.get(level);
+  const region=id==null?null:getRegion(id);
+  const sourceRows=region?[region]:visible;
+  const count=rows=>rows.filter(row=>Number.isFinite(row.metrics[meta.property])).length;
+  const title=visible===nationwide?'全国':geographyName();
+  byId('indicator-source-title').textContent=meta.name;
+  byId('indicator-source-content').innerHTML=`<dl class="detail-lines">
+    <div><dt>时间或口径</dt><dd>${indicatorYear(meta,level)}</dd></div><div><dt>数据单位</dt><dd>${meta.unit||'比值'}</dd></div>
+    <div><dt>${title} · ${levelLabels[level]}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
+    ${visible!==nationwide?`<div><dt>全国 · ${levelLabels[level]}覆盖</dt><dd>${count(nationwide)} / ${nationwide.length} 有数据</dd></div>`:''}</dl>
+    <h3>计算口径</h3><p>${indicatorNotes[key]}</p>
+    <h3>来源</h3>${sourceRows.some(row=>Number.isFinite(row.metrics[meta.property]))?
+      `<ul class="metric-sources">${sourcesForIndicator(key,level,sourceRows).filter(source=>atlasSources[source]).map(source=>sourceMarkup(atlasSources[source])).join('')}</ul>`:
+      '<p>选定范围内暂无匹配记录。</p>'}`;
+  byId('indicator-source').showModal();
+}
+
+function downloadFile(blob,name) {
+  const url=URL.createObjectURL(blob);
+  const anchor=document.createElement('a');
+  anchor.href=url;
+  anchor.download=name;
+  document.body.append(anchor);
+  anchor.click();
+  anchor.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+
+function sharedViewURL() {
+  const url=new URL(location.href);
+  const state=new URLSearchParams();
+  const center=worldAt(view.width/2,view.height/2);
+  state.set('map','1');
+  state.set('level',geography.level);
+  if (geography.parent) state.set('scope',geography.parent.id);
+  if (layer!=='terrain') state.set('layer',layer);
+  if (legendBand!==null) state.set('band',legendBand);
+  if (selected?.type==='region') state.set('region',selected.index);
+  if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
+  if (!citiesOn) state.set('cities','0');
+  if (civil.active.size) state.set('objects',[...civil.active].join(','));
+  state.set('at',[center.x.toFixed(3),center.y.toFixed(3),(view.scale/view.min).toFixed(4)].join(','));
+  if (panelMode!=='details') state.set('panel',panelMode);
+  if (explorerActive()) {
+    state.set('x',explorer.x);
+    state.set('y',explorer.y);
+    if (explorer.query) state.set('q',explorer.query);
+    if (explorer.box) state.set('range',explorer.box.join(','));
+    if (explorer.focus!=null) state.set('focus',explorer.focus);
+  }
+  url.hash=state.toString();
+  return url.href;
+}
+
+function restoreSharedView() {
+  const state=new URLSearchParams(location.hash.slice(1));
+  if (state.get('map')!=='1') return;
+  const sharedLevel=state.get('level');
+  if (Object.hasOwn(levelLabels,sharedLevel)) geography.level=sharedLevel;
+  const parent=getRegion(state.get('scope'));
+  const order=Object.keys(levelLabels);
+  geography.parent=parent && order.indexOf(parent.level)<order.indexOf(geography.level) ? parent : null;
+  const region=getRegion(state.get('region'));
+  const city=atlas.cities.findIndex(item=>item.name===state.get('city'));
+  selected=region?{type:'region',index:region.id}:{type:'city',index:city<0?0:city};
+  citiesOn=state.get('cities')!=='0';
+  civil.active = new Set((state.get('objects')??'').split(',').filter(key=>Object.hasOwn(civilLayers,key)));
+  updateObjectButton();
+  byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
+  const sharedLayer=state.get('layer');
+  refreshActiveRegions();
+  setLayer(Object.hasOwn(indicatorSpecs,sharedLayer) || Object.hasOwn(layers,sharedLayer)?sharedLayer:'terrain');
+  const band=state.get('band');
+  legendBand=Object.hasOwn(indicatorSpecs,layer) && /^[0-5]$/.test(band??'')?Number(band):null;
+  updateLegend();
+  if (state.get('panel')==='explorer') {
+    for (const axis of ['x','y']) {
+      const value=state.get(axis);
+      if (Object.hasOwn(indicatorSpecs,value)) explorer[axis]=value;
+    }
+    const range=(state.get('range')??'').split(',').map(v=>v===''?null:Number(v));
+    explorer.box=range.length===4 && range.some(v=>v!=null) && range.every(v=>v===null||Number.isFinite(v)) ? range:null;
+    explorer.query=(state.get('q')??'').slice(0,36);
+    explorer.focus=getRegion(state.get('focus'))?.id??null;
+    showPanel('explorer',true);
+  } else {
+    showPanel(state.get('panel')==='ranking'?'ranking':'details',Boolean(region || city>=0));
+  }
+  const at=(state.get('at')??'').split(',').map(Number);
+  if (at.length===3 && at.every(Number.isFinite) && at[2]>0) {
+    resize();
+    view.scale=Math.min(view.max,Math.max(view.min,view.min*at[2]));
+    view.x=view.width/2-at[0]*view.scale;
+    view.y=view.height/2-at[1]*view.scale;
+    constrain();
+    centerOnResize=true;
+  }
+  queueDraw();
+}
+
+function exportAtlasPNG() {
+  if (!atlas || !view.width) return;
+  const ratio=Math.min(3,Math.max(1,1600/view.width));
+  const out=document.createElement('canvas');
+  const header=61, footer=view.width<620?98:74;
+  out.width=Math.round(view.width*ratio);
+  out.height=Math.round((view.height+header+footer)*ratio);
+  const ctx=out.getContext('2d');
+  ctx.scale(ratio,ratio);
+  ctx.fillStyle='#152521';
+  ctx.fillRect(0,0,view.width,view.height+header+footer);
+  ctx.drawImage(canvas,0,header,view.width,view.height);
+
+  const south=byId('south');
+  const width=view.width<600?80:135;
+  const height=width*214/288;
+  const right=view.width-width-10;
+  const top=header+view.height-height-25;
+  ctx.drawImage(south,right,top,width,height);
+  ctx.strokeStyle='#acb393';
+  ctx.strokeRect(right,top,width,height);
+  ctx.font='11px "PingFang SC",sans-serif';
+  ctx.fillStyle='#d4daca';
+  ctx.fillText('南海诸岛',right+8,top+height+13);
+
+  ctx.textAlign='center';
+  ctx.font='600 12px "PingFang SC","Microsoft YaHei",sans-serif';
+  for (const city of atlas.cities) {
+    if (city.button.hidden) continue;
+    const x=view.x+city.x*view.scale;
+    const y=header+view.y+city.y*view.scale;
+    ctx.fillStyle='#ead7a6';
+    ctx.beginPath();ctx.arc(x,y,3,0,2*Math.PI);ctx.fill();
+    if (city.button.classList.contains('dot-only')) continue;
+    const label=city.name==='北京'?'★ 北京':city.name;
+    const text=ctx.measureText(label).width;
+    ctx.fillStyle='#243228';ctx.fillRect(x-text/2-5,y-24,text+10,17);
+    ctx.strokeStyle='#b3a776';ctx.strokeRect(x-text/2-5,y-24,text+10,17);
+    ctx.fillStyle='#f4ebcf';ctx.fillText(label,x,y-11);
+  }
+  ctx.textAlign='left';
+  ctx.font='700 20px "Songti SC","SimSun",serif';
+  ctx.fillStyle='#efe4c2';
+  ctx.fillText(`华夏图志 · ${byId('map-title').textContent}`,14,25,view.width-28);
+  ctx.font='12px "PingFang SC",sans-serif';
+  ctx.fillStyle='#b9c7b5';
+  ctx.fillText(`${byId('map-kicker').textContent} · ${levelLabels[geography.level]}`,14,46,view.width-28);
+  const bottom=header+view.height;
+  const legend=byId('legend');
+  ctx.fillText(legend.querySelector('strong').textContent,14,bottom+18,view.width-28);
+  let dx=14,dy=bottom+37;
+  for (const swatch of legend.querySelectorAll('.swatch')) {
+    const value=swatch.textContent.trim();
+    const text=ctx.measureText(value).width;
+    if (dx+text+25>view.width) { dx=14;dy+=17; }
+    ctx.fillStyle=swatch.querySelector('i').style.getPropertyValue('--swatch');
+    ctx.fillRect(dx,dy-9,8,8);
+    ctx.fillStyle='#d4daca';
+    ctx.fillText(value,dx+12,dy,view.width-28);
+    dx+=text+25;
+  }
+  if (dy<=bottom+54) ctx.fillText(`近似比例尺 ${byId('scale-text').textContent}`,14,bottom+65);
+  out.toBlob(blob=>{ if (blob) downloadFile(blob,`华夏图志-${geographyName()}-${byId('map-kicker').textContent}.png`); },'image/png');
+}
+
+function bindAtlasTools() {
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('[data-metric-source]');
+    if (button) openIndicatorSource(button.dataset.metricSource,button.dataset.metricLevel||geography.level,button.dataset.metricRegion);
+  });
+  byId('legend').addEventListener('click',event=>{
+    const button=event.target.closest('[data-band], [data-band-reset]');
+    if (!button) return;
+    const band=button.dataset.band==null?null:Number(button.dataset.band);
+    legendBand=band===legendBand?null:band;
+    updateLegend();
+    if (band!==null) byId('legend').querySelector(`[data-band="${band}"]`).focus({preventScroll:true});
+    queueDraw();
+  });
+  byId('share-view').addEventListener('click',()=>{
+    byId('share-url').value=sharedViewURL();
+    byId('share-status').textContent=location.protocol==='file:'?'离线页面链接仅在能访问同一文件的设备上打开。':'链接包含地图位置、区划层级和专题。';
+    byId('share-dialog').showModal();
+  });
+  byId('copy-view').addEventListener('click',async()=>{
+    const field=byId('share-url');
+    const status=byId('share-status');
+    try {
+      await navigator.clipboard.writeText(field.value);
+      status.textContent='已复制视角链接。';
+    } catch {
+      field.select();
+      status.textContent='已选中链接，可手动复制。';
+    }
+  });
+  byId('export-map').addEventListener('click',exportAtlasPNG);
+  window.addEventListener('hashchange',restoreSharedView);
+}
