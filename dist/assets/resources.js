@@ -28,7 +28,7 @@ function indexCropLevels(levels) {
 function activateCrops() {
   if (cropView.loading) return;
   cropView.error=false;
-  cropView.loading=loadGzipData('offline-crops','assets/hex-crops.bin?v=8').then(data=>{
+  cropView.loading=loadGzipData('offline-crops','assets/hex-crops.bin?v=9').then(data=>{
     if (data.version!==1 || data.year!==2020 || !data.crops.length) throw new Error('作物数据格式无法识别');
     cropView.data=data;
     if (!data.crops.some(crop=>crop.code===cropView.active)) cropView.active=data.crops[0].code;
@@ -141,7 +141,7 @@ function withinCropMap() {
 function activateMining() {
   if (mining.loading) return;
   mining.error=false;
-  mining.loading=loadGzipData('offline-mining','assets/mining-footprints.bin?v=8').then(data=>{
+  mining.loading=loadGzipData('offline-mining','assets/mining-footprints.bin?v=9').then(data=>{
     if (data.version!==1 || !Array.isArray(data.features)) throw new Error('矿业用地数据格式无法识别');
     mining.data=data;
     mining.data.features.sort((a,b)=>b.area-a.area);
@@ -229,7 +229,7 @@ function openMining(feature) {
 function activateCropAdmin() {
   if (cropView.adminLoading) return;
   cropView.adminError=false;
-  cropView.adminLoading=loadGzipData('offline-crop-admin','assets/crop-admin.bin?v=8').then(data=>{
+  cropView.adminLoading=loadGzipData('offline-crop-admin','assets/crop-admin.bin?v=9').then(data=>{
     if (data.version!==1 || data.year!==2020) throw new Error('行政区作物数据格式无法识别');
     cropView.admin=new Map(data.levels.flatMap(level=>level.regions.map(row=>[String(row[0]),row])));
     if (dashboardActive() && dashboard.topic==='resources') renderDashboard();

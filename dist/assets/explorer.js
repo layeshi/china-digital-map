@@ -1,38 +1,71 @@
 'use strict';
 
 const explorer = {
-  mode:'compare', x:'schooling', y:'manufacturing', query:'', box:null, page:0, sort:'y', direction:-1,
+  mode:'compare', x:'schooling', y:'manufacturing', size:null, color:null, columns:null,
+  query:'', box:null, filters:[], page:0, sort:null, direction:-1,
   focus:null, hover:null, pairs:[], shown:[], matching:null, plot:null, drag:null
 };
 const explorerPageSize = 24;
+const explorerColors = ['#94c4ef','#89c9c4','#bed394','#e1be7c','#ed9d80'];
 const explorerActive = () => panelMode === 'explorer';
 const comparingActive = () => explorerActive() && explorer.mode==='compare';
-const explorerMetric = axis => indicatorSpecs[explorer[axis]];
+const explorerMetric = channel => indicatorSpecs[explorer[channel]];
+const explorerFields = () => explorer.columns ?? [...new Set([explorer.x,explorer.y])];
+const explorerSortField = () => explorer.sort ?? (explorerFields().includes(explorer.y) ? explorer.y : 'name');
+const explorerDatum = (region,key) => region.metrics[indicatorSpecs[key].property];
 const geographyName = () => geography.parent?.name ?? '全国';
-const belongsTo = (region,query) => [region.name, region.id, ...namedAncestors(region).map(item=>item.name)]
+const belongsTo = (region,query) => [region.name,region.short,region.id,...namedAncestors(region).map(item=>item.name)]
   .some(value=>String(value).toLowerCase().includes(query));
 
-function renderExplorer() {
-  const options = axis => Object.entries(indicatorGroups).map(([group,meta]) =>
+function explorerOptions(active,empty,showUnits=false) {
+  return (empty?`<option value="">${empty}</option>`:'')+Object.entries(indicatorGroups).map(([group,meta]) =>
     `<optgroup label="${meta.name}">${Object.entries(indicatorSpecs).filter(([,spec])=>spec.group===group)
-      .map(([key,spec])=>`<option value="${key}"${key===explorer[axis]?' selected':''}>${spec.name}</option>`).join('')}</optgroup>`).join('');
+      .map(([key,spec])=>`<option value="${key}"${key===active?' selected':''}>${spec.name}${showUnits && spec.unit?'（'+spec.unit+'）':''}</option>`).join('')}</optgroup>`).join('');
+}
+
+function explorerColumnsMarkup() {
+  const selected=explorerFields();
+  return `<details class="explorer-range explorer-column-picker"><summary>选择表格列 <span id="explorer-column-count">${selected.length}</span></summary>
+    <div class="explorer-column-controls"><button type="button" class="utility-button" id="explorer-reset-columns">恢复横纵轴列</button>
+      <div id="explorer-column-list" class="explorer-column-list">${Object.entries(indicatorGroups).map(([group,meta])=>
+        `<fieldset><legend>${meta.name}</legend>${Object.entries(indicatorSpecs).filter(([,spec])=>spec.group===group)
+          .map(([key,spec])=>`<label><input type="checkbox" data-explorer-column="${key}" ${selected.includes(key)?'checked':''}>${spec.name}</label>`).join('')}</fieldset>`).join('')}</div>
+    </div></details>`;
+}
+
+function explorerFilterMarkup({metric,min,max},index) {
+  return `<div class="metric-filter-row" data-explorer-filter>
+    <label class="metric-filter-key"><span>指标</span><select aria-label="条件 ${index+1} 指标" data-filter-metric>${explorerOptions(metric,null,true)}</select></label>
+    <label><span>下限</span><input type="number" step="any" data-filter-min aria-label="条件 ${index+1} 下限" value="${min??''}"></label>
+    <label><span>上限</span><input type="number" step="any" data-filter-max aria-label="条件 ${index+1} 上限" value="${max??''}"></label>
+    <button type="button" class="utility-button" data-explorer-remove-filter="${index}" aria-label="删除条件 ${index+1}">删除</button>
+    </div>`;
+}
+
+function renderExplorer() {
   panelBody.innerHTML = `<section class="explorer-panel" aria-label="数据探索器">
     <div class="explorer-heading"><div><h2>数据探索器</h2><p id="explorer-scope"></p></div>
       <button type="button" id="explorer-export" class="utility-button">下载 CSV</button></div>
     ${explorerModeNav()}
     <div class="explorer-axes">
-      ${['x','y'].map(axis=>`<label><span>${axis==='x'?'横轴':'纵轴'}</span><select id="explorer-${axis}">${options(axis)}</select></label>`).join('')}
+      ${['x','y'].map(axis=>`<label><span>${axis==='x'?'横轴':'纵轴'}</span>
+        <select id="explorer-${axis}" data-plot-channel="${axis}">${explorerOptions(explorer[axis])}</select></label>`).join('')}
     </div>
     <div class="explorer-sources">${['x','y'].map(axis=>`<button type="button" data-metric-source="${explorer[axis]}">${axis==='x'?'横轴':'纵轴'} · ${indicatorYear(explorerMetric(axis),geography.level)}</button>`).join('')}</div>
+    <details class="explorer-range explorer-encoding" ${explorer.size || explorer.color?'open':''}><summary>散点大小与颜色</summary>
+      <div class="explorer-axes">${[['size','点大小'],['color','点颜色']].map(([channel,label])=>`
+        <label><span>${label}</span><select id="explorer-${channel}" data-plot-channel="${channel}">${explorerOptions(explorer[channel],'统一'+label.slice(1))}</select></label>`).join('')}</div>
+      </details>
+    <div id="explorer-encoding-key" class="explorer-encoding-key" hidden></div>
     <div class="scatter-wrap">
       <canvas id="scatter" role="img" aria-label="地区指标散点图。拖动框选。可用下方数值区间筛选。"></canvas>
       <p id="scatter-tip" class="scatter-tip" hidden></p>
     </div>
-    <p class="explorer-hint">拖动框选并在地图高亮。点击散点或表行可定位。</p>
+    <p class="explorer-hint">拖动框选可在地图高亮，点击散点或表行可定位。</p>
     <div class="explorer-filters">
       <label class="explorer-search"><span>筛选地区</span><input id="explorer-query" placeholder="名称或代码" maxlength="36"></label>
       <details class="explorer-range" ${explorer.box?'open':''}>
-        <summary>数值区间</summary>
+        <summary>散点区间</summary>
         <form id="explorer-range-form">
           ${['x','y'].map(axis=>`<fieldset><legend>${explorerMetric(axis).name}${explorerMetric(axis).unit?'（'+explorerMetric(axis).unit+'）':''}</legend>
             <input type="number" id="explorer-${axis}-min" step="any" aria-label="${axis==='x'?'横轴':'纵轴'}下限">
@@ -41,11 +74,19 @@ function renderExplorer() {
         </form>
       </details>
       <button id="explorer-clear" type="button" class="utility-button">清除筛选</button>
+      <details class="explorer-range explorer-metric-filters" ${explorer.filters.length?'open':''}><summary>多指标筛选 <span id="explorer-filter-count"></span></summary>
+        <form id="explorer-filter-form">
+          <div id="explorer-filter-list"></div>
+          <div class="metric-filter-actions"><button type="button" class="utility-button" id="explorer-add-filter">添加条件</button>
+            <button type="submit" class="utility-button" id="explorer-apply-filter">应用条件</button></div>
+        </form></details>
     </div>
     <div id="explorer-summary" class="explorer-summary" role="status"></div>
+    ${explorerColumnsMarkup()}
     <div class="explorer-table" id="explorer-table"></div>
   </section>`;
   byId('explorer-query').value = explorer.query;
+  updateExplorerFilterList();
   const plotCanvas = byId('scatter');
   explorer.plot?.observer.disconnect();
   const observer = new ResizeObserver(drawScatter);
@@ -67,72 +108,131 @@ function renderExplorer() {
   });
   byId('explorer-range-form').addEventListener('submit',event=>{
     event.preventDefault();
-    const bounds = ['x','y'].flatMap(axis=>['min','max'].map(side=>{
-      const field = byId(`explorer-${axis}-${side}`);
-      return field.value === '' ? null : field.valueAsNumber;
-    }));
-    if (bounds.some(value=>value!==null && !Number.isFinite(value))) return;
-    for (const i of [0,2]) {
-      if (bounds[i]!==null && bounds[i+1]!==null && bounds[i]>bounds[i+1]) {
-        [bounds[i],bounds[i+1]] = [bounds[i+1],bounds[i]];
-      }
-    }
-    explorer.box = bounds.some(v=>v!==null) ? bounds : null;
-    explorer.page = 0;
+    const bounds=['x','y'].flatMap(axis=>normalizedExplorerBounds(...['min','max'].map(side=>byId(`explorer-${axis}-${side}`).valueAsNumber)));
+    explorer.box=bounds.some(value=>value!==null)?bounds:null;
+    explorer.page=0;
     refreshExplorer();
+  });
+  byId('explorer-filter-form').addEventListener('submit',event=>{
+    event.preventDefault();
+    readExplorerFilterList();
+    updateExplorerFilterList();
+    explorer.page=0;
+    refreshExplorer();
+    byId('explorer-apply-filter').focus({preventScroll:true});
   });
   refreshExplorer();
 }
 
-function refreshExplorer() {
-  const xField = explorerMetric('x').property;
-  const yField = explorerMetric('y').property;
-  const pool = geography.visible;
-  const query = explorer.query.toLowerCase();
-  explorer.pairs = pool.flatMap(region => {
-    const x = region.metrics[xField];
-    const y = region.metrics[yField];
-    return Number.isFinite(x) && Number.isFinite(y) ? [{region,x,y}] : [];
+function normalizedExplorerBounds(min,max) {
+  if (!Number.isFinite(min)) min=null;
+  if (!Number.isFinite(max)) max=null;
+  return min!==null && max!==null && min>max?[max,min]:[min,max];
+}
+
+function filterHasBounds({min,max}) {
+  return min!==null || max!==null;
+}
+
+function updateExplorerFilterList() {
+  byId('explorer-filter-list').innerHTML=explorer.filters.map(explorerFilterMarkup).join('');
+  byId('explorer-apply-filter').disabled=!explorer.filters.length;
+  byId('explorer-add-filter').disabled=explorer.filters.length>=Object.keys(indicatorSpecs).length;
+}
+
+function readExplorerFilterList() {
+  explorer.filters=[...byId('explorer-filter-list').querySelectorAll('[data-explorer-filter]')].map(row=>{
+    const metric=row.querySelector('[data-filter-metric]').value;
+    const [min,max]=normalizedExplorerBounds(row.querySelector('[data-filter-min]').valueAsNumber,
+      row.querySelector('[data-filter-max]').valueAsNumber);
+    return {metric,min,max};
   });
-  const [xmin,xmax,ymin,ymax] = explorer.box ?? [];
-  const within = ({x,y}) => (xmin==null || x>=xmin) && (xmax==null || x<=xmax)
-    && (ymin==null || y>=ymin) && (ymax==null || y<=ymax);
-  explorer.shown = explorer.pairs.filter(item => (!query || belongsTo(item.region,query)) && within(item));
-  explorer.matching = explorer.box || query ? new Set(explorer.shown.map(row=>row.region.id)) : null;
-  if (!explorer.pairs.some(item=>item.region.id===explorer.focus)) explorer.focus = null;
-  explorer.shown.sort((a,b)=>{
-    const diff = explorer.sort==='name' ? a.region.name.localeCompare(b.region.name,'zh-CN') : a[explorer.sort]-b[explorer.sort];
-    return explorer.direction*diff;
+}
+
+function explorerWithin(value,min,max) {
+  return (min===null && max===null) || (Number.isFinite(value) && (min===null || value>=min) && (max===null || value<=max));
+}
+
+function explorerDomain(key) {
+  if (!key) return null;
+  const values=explorer.pairs.map(({region})=>explorerDatum(region,key)).filter(Number.isFinite);
+  return values.length?{min:Math.min(...values),max:Math.max(...values)}:null;
+}
+
+function updateExplorerEncoding() {
+  const key=byId('explorer-encoding-key');
+  key.hidden=!explorer.size && !explorer.color;
+  explorer.plot.encodings={size:explorerDomain(explorer.size),color:explorerDomain(explorer.color)};
+  key.innerHTML=[['size','大小'],['color','颜色']].flatMap(([channel,label])=>{
+    const field=explorer[channel];
+    if (!field) return [];
+    const spec=indicatorSpecs[field], domain=explorer.plot.encodings[channel];
+    const value=number=>indicatorValue(number,spec,true);
+    return `<div><button type="button" data-metric-source="${field}">${label} · ${spec.name}</button>
+      ${domain?`<span>${value(domain.min)}${channel==='color'?'<i class="explorer-color-ramp" aria-hidden="true"></i>':' – '}${value(domain.max)}${channel==='color'?'<i class="explorer-color-missing" aria-hidden="true"></i>缺值':''}</span>`:'<span>暂无可编码数据</span>'}</div>`;
+  }).join('');
+}
+
+function refreshExplorer() {
+  const pool=geography.visible;
+  const query=explorer.query.toLowerCase();
+  const filters=explorer.filters.filter(filterHasBounds);
+  const [xmin,xmax,ymin,ymax]=explorer.box??[null,null,null,null];
+  const rows=pool.map(region=>({region,x:explorerDatum(region,explorer.x),y:explorerDatum(region,explorer.y)}));
+  const canPlot=({x,y})=>Number.isFinite(x) && Number.isFinite(y);
+  explorer.pairs=rows.filter(canPlot);
+  explorer.shown=rows.filter(({region,x,y})=>(!query || belongsTo(region,query))
+    && explorerWithin(x,xmin,xmax) && explorerWithin(y,ymin,ymax)
+    && filters.every(({metric,min,max})=>explorerWithin(explorerDatum(region,metric),min,max)));
+  explorer.matching=explorer.box || query || filters.length?new Set(explorer.shown.map(row=>row.region.id)):null;
+  if (!explorer.shown.some(item=>item.region.id===explorer.focus)) explorer.focus=null;
+  const sort=explorerSortField();
+  explorer.shown.sort(({region:a},{region:b})=>{
+    const byName=a.name.localeCompare(b.name,'zh-CN');
+    if (sort==='name') return explorer.direction*byName;
+    const x=explorerDatum(a,sort), y=explorerDatum(b,sort);
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return Number(Number.isFinite(y))-Number(Number.isFinite(x)) || byName;
+    return explorer.direction*(x-y) || byName;
   });
   ['x','y'].forEach((axis,j)=>['min','max'].forEach((side,i)=>{
-    const value = explorer.box?.[j*2+i];
-    byId(`explorer-${axis}-${side}`).value = value ?? '';
+    byId(`explorer-${axis}-${side}`).value=explorer.box?.[j*2+i]??'';
   }));
-  byId('explorer-scope').textContent = `${geographyName()} · ${levelLabels[geography.level]}`;
-  const sameYear = indicatorYear(explorerMetric('x'),geography.level) === indicatorYear(explorerMetric('y'),geography.level);
-  byId('explorer-summary').textContent = `符合筛选 ${explorer.shown.length} 个 · 两项均有数据 ${explorer.pairs.length} / ${pool.length} 个${sameYear?'':' · 两轴口径或年份不同'}`;
-  byId('explorer-clear').disabled = !explorer.matching;
-  byId('explorer-export').disabled = !explorer.shown.length;
+  byId('explorer-scope').textContent=`${geographyName()} · ${levelLabels[geography.level]}`;
+  const sameYear=indicatorYear(explorerMetric('x'),geography.level)===indicatorYear(explorerMetric('y'),geography.level);
+  byId('explorer-summary').textContent=`表格 ${explorer.shown.length} / ${pool.length} 个地区 · 可绘图 ${explorer.shown.filter(canPlot).length} 个${sameYear?'':' · 两轴口径或年份不同'}`;
+  byId('explorer-filter-count').textContent=filters.length?String(filters.length):'';
+  byId('explorer-clear').disabled=!explorer.matching && !explorer.filters.length;
+  byId('explorer-export').disabled=!explorer.shown.length;
+  updateExplorerEncoding();
   drawScatter();
   renderExplorerTable();
   queueDraw();
 }
 
 function renderExplorerTable() {
-  const pages = Math.max(1,Math.ceil(explorer.shown.length/explorerPageSize));
-  explorer.page = Math.max(0,Math.min(pages-1,explorer.page));
-  const rows = explorer.shown.slice(explorer.page*explorerPageSize,(explorer.page+1)*explorerPageSize);
-  const table = byId('explorer-table');
-  const headers = [['name','地区'],['x',explorerMetric('x').name],['y',explorerMetric('y').name]];
-  table.innerHTML = `<table><thead><tr>${headers.map(([key,name])=>`<th scope="col"${explorer.sort===key?` aria-sort="${explorer.direction===1?'ascending':'descending'}"`:''}><button type="button" data-sort-axis="${key}">${name}</button></th>`).join('')}</tr></thead>
-    <tbody>${rows.map(({region,x,y})=>`<tr data-explorer-id="${region.id}"${region.id===explorer.focus?' class="active"':''}>
+  const pages=Math.max(1,Math.ceil(explorer.shown.length/explorerPageSize));
+  explorer.page=Math.max(0,Math.min(pages-1,explorer.page));
+  const rows=explorer.shown.slice(explorer.page*explorerPageSize,(explorer.page+1)*explorerPageSize);
+  const table=byId('explorer-table');
+  const fields=explorerFields();
+  const headers=[['name','地区'],...fields.map(key=>[key,indicatorSpecs[key].name])];
+  const sort=explorerSortField();
+  const scrollLeft=table.querySelector('.explorer-table-scroll')?.scrollLeft??0;
+  table.innerHTML = `<div class="explorer-table-scroll"${fields.length>2?' tabindex="0" aria-label="横向滚动查看全部表格列"':''}>
+    <table${fields.length>2?` class="wide-explorer-table" style="--field-count:${fields.length}"`:''}><thead><tr>
+    ${headers.map(([key,name])=>`<th scope="col"${sort===key?` aria-sort="${explorer.direction===1?'ascending':'descending'}"`:''}>
+      <button type="button" data-sort-axis="${key}">${name}</button>
+      ${key==='name'?'':`<button type="button" class="explorer-col-source" data-metric-source="${key}" aria-label="${name}的口径与来源" title="${indicatorYear(indicatorSpecs[key],geography.level)}">口径</button>`}
+      </th>`).join('')}</tr></thead>
+    <tbody>${rows.map(({region})=>`<tr data-explorer-id="${region.id}"${region.id===explorer.focus?' class="active"':''}>
       <th scope="row"><button type="button" data-explorer-region="${region.id}">${region.name}</button></th>
-      <td>${indicatorValue(x,explorerMetric('x'),true)}</td><td>${indicatorValue(y,explorerMetric('y'),true)}</td>
-    </tr>`).join('')}</tbody></table>
+      ${fields.map(key=>`<td>${indicatorValue(explorerDatum(region,key),indicatorSpecs[key],true)}</td>`).join('')}
+    </tr>`).join('')}</tbody></table></div>
     ${!rows.length?'<p class="no-stat">当前范围内没有符合条件的地区。</p>':''}
     <div class="rank-pages"><button type="button" data-explorer-page="-1"${explorer.page===0?' disabled':''}>上一页</button>
       <span>${explorer.page+1} / ${pages}</span><button type="button" data-explorer-page="1"${explorer.page===pages-1?' disabled':''}>下一页</button>
       <button type="button" id="explorer-details"${explorer.focus==null?' disabled':''}>查看档案</button></div>`;
+  table.querySelector('.explorer-table-scroll').scrollLeft=scrollLeft;
 }
 
 function drawScatter() {
@@ -179,14 +279,33 @@ function drawScatter() {
     ctx.textAlign = 'right';
     ctx.fillText(tick.format(yv),bounds.x0-5,y);
   }
-  plot.points = explorer.pairs.map(item=>({item,x:mapX(item.x),y:mapY(item.y)}));
-  for (const point of plot.points) {
-    const id = point.item.region.id;
-    const raised = explorer.focus===id || explorer.hover===id;
-    ctx.fillStyle = raised ? '#ffe39b' : !explorer.matching || explorer.matching.has(id) ? '#a6cab5be' : '#71837f45';
+  const scaled=(region,channel)=>{
+    const key=explorer[channel], domain=plot.encodings[channel];
+    if (!domain) return null;
+    const value=explorerDatum(region,key);
+    if (!Number.isFinite(value)) return null;
+    return domain.min===domain.max ? .5 : (value-domain.min)/(domain.max-domain.min);
+  };
+  const baseRadius=explorer.pairs.length>1200?2.05:3;
+  plot.points=explorer.pairs.map(item=>{
+    const size=scaled(item.region,'size'), color=scaled(item.region,'color');
+    return {item,x:mapX(item.x),y:mapY(item.y),radius:size===null?baseRadius:Math.sqrt(baseRadius**2+size*53),
+      fill:color===null?(explorer.color?'#a4aaa5be':'#a6cab5be'):explorerColors[Math.min(4,Math.floor(color*5))]};
+  }).sort((a,b)=>b.radius-a.radius);
+  const paint=(point,raised)=>{
+    const id=point.item.region.id;
+    const matched=!explorer.matching || explorer.matching.has(id);
+    ctx.fillStyle=raised?'#ffe39b':matched?point.fill:'#71837f45';
     ctx.beginPath();
-    ctx.arc(point.x,point.y,raised?5:explorer.pairs.length>1200?2.05:3,0,Math.PI*2);
+    ctx.arc(point.x,point.y,raised?Math.max(5,point.radius):point.radius,0,Math.PI*2);
     ctx.fill();
+    if (raised) { ctx.strokeStyle='#442e19';ctx.stroke(); }
+  };
+  for (const point of plot.points) paint(point,false);
+  for (const id of new Set([explorer.focus,explorer.hover])) {
+    if (id==null) continue;
+    const point=plot.points.find(point=>point.item.region.id===id);
+    if (point) paint(point,true);
   }
   const rect = explorer.drag ?
     [explorer.drag.start,explorer.drag.end] :
@@ -217,7 +336,7 @@ function nearbyScatter(point) {
   let chosen=null, score=64;
   for (const candidate of explorer.plot.points) {
     const diff=(candidate.x-point[0])**2+(candidate.y-point[1])**2;
-    if (diff<=score) { chosen=candidate; score=diff; }
+    if (diff<=Math.max(64,candidate.radius**2) && (!chosen || diff<=score)) { chosen=candidate; score=diff; }
   }
   return chosen;
 }
@@ -237,7 +356,14 @@ function scatterMove(event) {
   setExplorerHover(point?.item.region.id ?? null);
   const tip = byId('scatter-tip');
   tip.hidden = !point;
-  if (point) tip.textContent = `${point.item.region.name} · ${indicatorValue(point.item.x,explorerMetric('x'),true)} / ${indicatorValue(point.item.y,explorerMetric('y'),true)}`;
+  if (point) {
+    const {region}=point.item;
+    const fields=[...new Set([explorer.x,explorer.y,explorer.size,explorer.color].filter(Boolean))];
+    tip.textContent=[region.name,...fields.map(key=>{
+      const spec=indicatorSpecs[key];
+      return `${spec.name} ${indicatorValue(explorerDatum(region,key),spec,true)}`;
+    })].join(' · ');
+  }
 }
 function scatterUp(event) {
   if (!explorer.drag || explorer.drag.pointer!==event.pointerId) return;
@@ -267,7 +393,7 @@ function setExplorerHover(id) {
 }
 function chooseExplorerRegion(id,locate = false) {
   const region=getRegion(id);
-  if (!region || !explorer.pairs.some(item=>item.region.id===region.id)) return;
+  if (!region || !explorer.shown.some(item=>item.region.id===region.id)) return;
   explorer.focus=region.id;
   const i=explorer.shown.findIndex(item=>item.region.id===region.id);
   if (i>=0) explorer.page=Math.floor(i/explorerPageSize);
@@ -305,11 +431,15 @@ function drawExplorerOnMap() {
 
 function exportExplorer() {
   const csvCell = value => `"${String(value??'').replaceAll('"','""')}"`;
-  const spec = axis => explorerMetric(axis);
-  const axisLabel = axis => `${spec(axis).name}${spec(axis).unit?'（'+spec(axis).unit+'）':''}`;
-  const rows = [['区划代码','地区','上级区划','层级',axisLabel('x'),'横轴年份或口径',axisLabel('y'),'纵轴年份或口径'],
-    ...explorer.shown.map(({region,x,y})=>[region.id,region.name,namedAncestors(region).map(p=>p.name).join(' / '),
-      levelLabels[region.level],x,indicatorYear(spec('x'),region.level),y,indicatorYear(spec('y'),region.level)])];
+  const fields=explorerFields();
+  const headers=fields.flatMap(key=>{
+    const spec=indicatorSpecs[key];
+    const yearLabel=key===explorer.x?'横轴':key===explorer.y?'纵轴':spec.name+' · ';
+    return [spec.name+(spec.unit?'（'+spec.unit+'）':''),yearLabel+'年份或口径'];
+  });
+  const rows=[['区划代码','地区','上级区划','层级',...headers],
+    ...explorer.shown.map(({region})=>[region.id,region.name,namedAncestors(region).map(p=>p.name).join(' / '),levelLabels[region.level],
+      ...fields.flatMap(key=>[explorerDatum(region,key),indicatorYear(indicatorSpecs[key],region.level)])])];
   const csv = '\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
   downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏图志-${geographyName()}-${levelLabels[geography.level]}-探索.csv`);
 }
@@ -317,21 +447,43 @@ function exportExplorer() {
 function bindExplorer() {
   byId('open-explorer').addEventListener('click',()=>{ if (atlas) showPanel('explorer'); });
   panelBody.addEventListener('change',event=>{
-    const axis = {'explorer-x':'x','explorer-y':'y'}[event.target.id];
-    if (!axis || !indicatorSpecs[event.target.value]) return;
-    explorer[axis] = event.target.value;
-    explorer.box=null;
-    explorer.page=0;
-    renderExplorer();
-    byId(`explorer-${axis}`).focus({preventScroll:true});
+    if (!comparingActive()) return;
+    const {plotChannel:channel,explorerColumn:column}=event.target.dataset;
+    if (channel) {
+      explorer[channel]=event.target.value||null;
+      if (channel==='x' || channel==='y') {
+        explorer.box=null;
+        explorer.page=0;
+        renderExplorer();
+        byId(`explorer-${channel}`).focus({preventScroll:true});
+      } else {
+        updateExplorerEncoding();
+        drawScatter();
+      }
+    }
+    if (column) {
+      const fields=new Set(explorerFields());
+      if (event.target.checked) fields.add(column);
+      else fields.delete(column);
+      explorer.columns=[...fields];
+      if (explorer.sort===column && !fields.has(column)) explorer.sort=null;
+      byId('explorer-column-count').textContent=fields.size;
+      refreshExplorer();
+    }
+    if (event.target.hasAttribute('data-filter-metric')) {
+      const row=event.target.closest('[data-explorer-filter]');
+      row.querySelector('[data-filter-min]').value='';
+      row.querySelector('[data-filter-max]').value='';
+    }
   });
   panelBody.addEventListener('click',event=>{
     if (!comparingActive()) return;
     const button=event.target.closest('button');
     if (!button) return;
-    const {sortAxis,explorerPage,explorerRegion}=button.dataset;
+    const {sortAxis,explorerPage,explorerRegion,explorerRemoveFilter}=button.dataset;
     if (sortAxis) {
-      explorer.direction=explorer.sort===sortAxis?-explorer.direction:sortAxis==='name'?1:-1;
+      const current=explorerSortField();
+      explorer.direction=current===sortAxis?-explorer.direction:sortAxis==='name'?1:-1;
       explorer.sort=sortAxis;
       explorer.page=0;
       refreshExplorer();
@@ -339,12 +491,40 @@ function bindExplorer() {
     }
     if (explorerPage) { explorer.page += Number(explorerPage); renderExplorerTable(); }
     if (explorerRegion) chooseExplorerRegion(explorerRegion,true);
+    if (explorerRemoveFilter!==undefined) {
+      readExplorerFilterList();
+      explorer.filters.splice(Number(explorerRemoveFilter),1);
+      updateExplorerFilterList();
+      refreshExplorer();
+      byId('explorer-add-filter').focus({preventScroll:true});
+    }
+    if (button.id==='explorer-add-filter') {
+      readExplorerFilterList();
+      const used=new Set(explorer.filters.map(row=>row.metric));
+      const metric=Object.keys(indicatorSpecs).find(key=>!used.has(key) && ![explorer.x,explorer.y].includes(key))??explorer.x;
+      explorer.filters.push({metric,min:null,max:null});
+      updateExplorerFilterList();
+      refreshExplorer();
+      byId('explorer-filter-list').lastElementChild.querySelector('select').focus({preventScroll:true});
+    }
+    if (button.id==='explorer-reset-columns') {
+      explorer.columns=null;
+      explorer.sort=null;
+      explorer.direction=-1;
+      byId('explorer-column-count').textContent=explorerFields().length;
+      for (const input of byId('explorer-column-list').querySelectorAll('[data-explorer-column]')) {
+        input.checked=explorerFields().includes(input.dataset.explorerColumn);
+      }
+      refreshExplorer();
+    }
     if (button.id==='explorer-export') exportExplorer();
     if (button.id==='explorer-clear') {
       explorer.box=null;
+      explorer.filters=[];
       explorer.query='';
       explorer.page=0;
       byId('explorer-query').value='';
+      updateExplorerFilterList();
       refreshExplorer();
     }
     if (button.id==='explorer-details' && explorer.focus!=null) selectRegion(explorer.focus,true);
@@ -357,4 +537,36 @@ function bindExplorer() {
     const row=event.target.closest('[data-explorer-id]');
     if (row && !row.contains(event.relatedTarget)) setExplorerHover(null);
   });
+}
+
+function shareExplorerSettings(state) {
+  for (const channel of ['size','color']) {
+    if (explorer[channel]) state.set(channel,explorer[channel]);
+  }
+  if (explorer.columns) state.set('cols',explorer.columns.join(','));
+  for (const {metric,min,max} of explorer.filters.filter(filterHasBounds)) state.append('f',[metric,min,max].join(','));
+  if (explorer.sort) state.set('sort',explorer.sort);
+  if (explorer.direction===1) state.set('asc','1');
+  if (explorer.page) state.set('page',explorer.page);
+}
+
+function restoreExplorerSettings(state) {
+  const valid=key=>Object.hasOwn(indicatorSpecs,key);
+  for (const channel of ['size','color']) {
+    const key=state.get(channel);
+    explorer[channel]=valid(key)?key:null;
+  }
+  explorer.columns=state.has('cols')?[...new Set(state.get('cols').split(',').filter(valid))]:null;
+  explorer.filters=state.getAll('f').slice(0,Object.keys(indicatorSpecs).length).flatMap(raw=>{
+    const values=raw.split(',');
+    const [metric,lo,hi]=values;
+    if (values.length!==3 || !valid(metric)) return [];
+    const [min,max]=normalizedExplorerBounds(lo.trim()?Number(lo):null,hi.trim()?Number(hi):null);
+    return filterHasBounds({min,max})?[{metric,min,max}]:[];
+  });
+  const sort=state.get('sort');
+  explorer.sort=sort==='name' || explorerFields().includes(sort)?sort:null;
+  explorer.direction=state.get('asc')==='1'?1:-1;
+  const page=Number(state.get('page'));
+  explorer.page=Number.isSafeInteger(page) && page>0?page:0;
 }

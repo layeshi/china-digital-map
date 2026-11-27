@@ -1,9 +1,9 @@
 'use strict';
 
 const dashboardTopics = {
-  people:{name:'人口与教育',icon:'users',metrics:['population','population2022','density','urban','urbanization2022','child','senior','schooling','higher','universities']},
+  people:{name:'人口与教育',icon:'users',metrics:['population','population2022','density','urban','urbanization2022','child','senior','outOfProvinceHukouPct','schooling','higher','universities']},
   economy:{name:'区域经济',icon:'coins',metrics:['economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure','manufacturing']},
-  living:{name:'生活与公共服务',icon:'building',metrics:['incomeAll','incomeUrban','incomeRural','housing','tapwater','cars','beds']},
+  living:{name:'生活与公共服务',icon:'building',metrics:['incomeAll','incomeUrban','incomeRural','housing','rentalHousingPct','ownerSourceHousingPct','tapwater','cars','beds']},
   land:{name:'地形与土地覆盖',icon:'mountain',metrics:['area','elevation','forest','cropland','built','watercover']},
   facilities:{name:'交通与设施',icon:'map',metrics:[]},
   resources:{name:'资源与农业',icon:'mountain',metrics:[]}

@@ -1,6 +1,8 @@
 'use strict';
 
 const atlasSources = {
+  censusNotes:{name:'《中国人口普查年鉴—2020》编辑说明',url:'https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/note.htm',owner:'国家统计局'},
+  censusMobility:{name:'第七次全国人口普查人口城乡及流动情况公报',url:'https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/fu03g.pdf',owner:'国家统计局'},
   census:{name:'《中国人口普查分县资料—2020》电子数据',url:'https://github.com/leiii/census/tree/main/data/census',owner:'董磊等整理，原始数据为第七次全国人口普查'},
   provincialPopulation:{name:'第七次全国人口普查公报（第三号）',url:'https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html',owner:'国家统计局'},
   provincialGDP:{name:'《中国统计年鉴 2025》表 3-9',url:'https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg',owner:'国家统计局'},
@@ -22,6 +24,9 @@ const atlasSources = {
 const indicatorNotes = {
   population:'常住人口为 2020 年 11 月 1 日零时普查数；区划代码和名称与现有地图能匹配时才展示。',
   population2022:'采用地方统计年鉴或公报发布的 2022 年末常住人口。以万人公布的数值换算为人，原表精度维持。',
+  outOfProvinceHukouPct:'七普常住人口中，户口登记地在本省以外的人数占比。分子按原表户籍登记地分类，分母为本地全部常住人口。表示普查时点的人口构成。',
+  rentalHousingPct:'住房来源为租赁的家庭户占七普长表家庭户的比重。长表抽取约 10% 住户，分母采用原表家庭户数。',
+  ownerSourceHousingPct:'住房来源登记为自建、购买、继承或赠予的家庭户合计，占七普长表家庭户数的比重。仅在五类住房来源分项完整且与家庭户数核对一致时计算。指标描述住房来源。',
   density:'2020 年常住人口除以地图中该区划的近似面积，单位为人/平方公里。',
   urban:'城镇人口除以常住人口，采用普查的城乡分类口径。',
   urbanization2022:'采用地方公布的 2022 年城镇化率。同一地方年鉴同时给出年末城镇和全部常住人口时，可据这两项计算。',
@@ -78,6 +83,8 @@ function sourcesForIndicator(indicator,level,rows) {
   if (['gdpPerCapita','gdpGrowth','retail','budgetRevenue','budgetExpenditure','population2022','urbanization2022',
     'incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
   if (indicator==='population' && level==='province') return ['provincialPopulation'];
+  if (indicator==='outOfProvinceHukouPct') return ['census','censusMobility'];
+  if (['rentalHousingPct','ownerSourceHousingPct'].includes(indicator)) return ['census','censusNotes'];
   if (indicator==='density') return [level==='province'?'provincialPopulation':'census','boundaries','taiwanBoundaries'];
   if (indicator==='area') return ['boundaries','taiwanBoundaries'];
   if (indicator==='elevation') return ['elevation'];
@@ -180,6 +187,7 @@ function sharedViewURL() {
     if (explorer.query) state.set('q',explorer.query);
     if (explorer.box) state.set('range',explorer.box.join(','));
     if (explorer.focus!=null) state.set('focus',explorer.focus);
+    shareExplorerSettings(state);
   }
   url.hash=state.toString();
   return url.href;
@@ -264,6 +272,7 @@ function restoreSharedView() {
     explorer.box=range.length===4 && range.some(v=>v!=null) && range.every(v=>v===null||Number.isFinite(v)) ? range:null;
     explorer.query=(state.get('q')??'').slice(0,36);
     explorer.focus=getRegion(state.get('focus'))?.id??null;
+    restoreExplorerSettings(state);
     showPanel('explorer',true);
   } else if (sharedLayer==='climate' && state.get('panel')==='climate') {
     showPanel('climate',true);
