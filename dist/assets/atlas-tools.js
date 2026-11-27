@@ -11,6 +11,7 @@ const atlasSources = {
   beds:{name:'县域社会经济数据',url:'https://doi.org/10.6084/m9.figshare.21541719.v1',owner:'陈雅涵整理，CC BY 4.0'},
   elevation:{name:'地形瓦片公开数据',url:'https://registry.opendata.aws/terrain-tiles/',owner:'Mapzen'},
   land:{name:'卫星土地覆盖分类',url:'https://cds.climate.copernicus.eu/datasets/satellite-land-cover',owner:'哥白尼气候变化服务'},
+  worldpop:{name:'WorldPop 2020 · 联合国人口总量校准系列',url:'https://doi.org/10.5258/SOTON/WP00671',owner:'WorldPop / University of Southampton · CC BY 4.0'},
   universities:{name:'全国高等学校名单',url:'https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html',owner:'教育部，2026 年 6 月 17 日'},
   boundaries:{name:'DataV.GeoAtlas 地理小工具',url:'https://datav.aliyun.com/portal/school/atlas/area_selector',owner:'阿里云'},
   taiwanBoundaries:{name:'台澎县市边界资料',url:'https://github.com/ronnywang/twgeojson',owner:'原始边界由台湾地区测绘部门发布'}
@@ -123,14 +124,23 @@ function sharedViewURL() {
   state.set('level',geography.level);
   if (geography.parent) state.set('scope',geography.parent.id);
   if (layer!=='terrain') state.set('layer',layer);
+  if (layer==='hex' && hexView.metric==='population') state.set('hexMetric','population');
   if (legendBand!==null) state.set('band',legendBand);
   if (selected?.type==='region') state.set('region',selected.index);
   if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
   if (!citiesOn) state.set('cities','0');
   if (civil.active.size) state.set('objects',[...civil.active].join(','));
+  if (layer==='railLink') {
+    if (rail.focus!=null) state.set('railCity',rail.focus);
+    if (rail.direction==='in') state.set('railDir','in');
+  }
   state.set('at',[center.x.toFixed(3),center.y.toFixed(3),(view.scale/view.min).toFixed(4)].join(','));
   if (panelMode!=='details') state.set('panel',panelMode);
   if (explorerActive()) {
+    if (dashboardActive()) {
+      state.set('analysis','dashboard');
+      state.set('topic',dashboard.topic);
+    }
     state.set('x',explorer.x);
     state.set('y',explorer.y);
     if (explorer.query) state.set('q',explorer.query);
@@ -157,12 +167,22 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  hexView.metric=state.get('hexMetric')==='population'?'population':'elevation';
+  rail.focus=sharedLayer==='railLink'?state.get('railCity'):null;
+  rail.direction=state.get('railDir')==='in'?'in':'out';
   refreshActiveRegions();
   setLayer(Object.hasOwn(indicatorSpecs,sharedLayer) || Object.hasOwn(layers,sharedLayer)?sharedLayer:'terrain');
+  if (sharedLayer==='railLink' && rail.data) {
+    if (!rail.byId.has(String(rail.focus))) rail.focus=null;
+    rebuildRailEdges();
+  }
   const band=state.get('band');
   legendBand=Object.hasOwn(indicatorSpecs,layer) && /^[0-5]$/.test(band??'')?Number(band):null;
   updateLegend();
   if (state.get('panel')==='explorer') {
+    explorer.mode=state.get('analysis')==='dashboard'?'dashboard':'compare';
+    const sharedTopic=state.get('topic');
+    if (Object.hasOwn(dashboardTopics,sharedTopic)) dashboard.topic=sharedTopic;
     for (const axis of ['x','y']) {
       const value=state.get(axis);
       if (Object.hasOwn(indicatorSpecs,value)) explorer[axis]=value;
@@ -172,6 +192,8 @@ function restoreSharedView() {
     explorer.query=(state.get('q')??'').slice(0,36);
     explorer.focus=getRegion(state.get('focus'))?.id??null;
     showPanel('explorer',true);
+  } else if (sharedLayer==='railLink' && state.get('panel')==='rail') {
+    showPanel('rail',true);
   } else {
     showPanel(state.get('panel')==='ranking'?'ranking':'details',Boolean(region || city>=0));
   }

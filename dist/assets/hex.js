@@ -1,10 +1,52 @@
 'use strict';
 
-const hexView={data:null,levels:[],level:null,hover:null,selected:null,load:null};
+const hexView={data:null,levels:[],level:null,hover:null,selected:null,load:null,
+  metric:'elevation',population:null,populationRows:new Map(),populationLoading:null,populationError:false};
 const hexPalette=[
   ['#8cb19d','低于 100 米'],['#849867','100–500 米'],['#a7a16d','500–1,500 米'],
   ['#b49674','1,500–3,000 米'],['#bcb3a0','3,000 米及以上'],['#535e60','无高程样本']
 ];
+const hexPopulationPalette=[
+  ['#345155','低于 10 人/平方公里'],['#4b7065','10–50'],['#718f62','50–200'],
+  ['#abb06d','200–1,000'],['#e0cd8b','1,000 及以上'],['#535e60','无人口样本']
+];
+
+function activateHexPopulation() {
+  if (hexView.populationLoading) return;
+  hexView.populationError=false;
+  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=5').then(data=>{
+    if (data.version!==1 || data.year!==2020) throw new Error('未知人口格网格式');
+    hexView.population=data;
+    for (const level of data.levels) {
+      const rows=new Map();
+      for (const entry of level.cells) {
+        if (!rows.has(entry[1])) rows.set(entry[1],new Map());
+        rows.get(entry[1]).set(entry[0],entry);
+      }
+      hexView.populationRows.set(level.spacingKm,rows);
+    }
+    if (layer==='hex') updateLegend();
+    queueDraw();
+  }).catch(error=>{
+    hexView.populationError=true;
+    hexView.populationLoading=null;
+    if (layer==='hex') updateLegend();
+    console.error(error);
+  });
+}
+
+function hexLegendStatus() {
+  if (!hexView.data) return '正在载入六角格';
+  if (hexView.metric==='population' && !hexView.population) {
+    return hexView.populationError?'人口格网载入失败 · 可切换后重试':'正在载入人口格网';
+  }
+  const name=hexView.metric==='population'?'2020 年估算人口密度':'平均海拔';
+  return `${name} · 约 ${hexResolution().spacingKm} 公里格点间距`;
+}
+
+function populationDensity(entry) {
+  return entry?.[4]>0 ? entry[2]/entry[4] : null;
+}
 
 function activateHex() {
   if (hexView.load) return;
@@ -53,14 +95,18 @@ function drawHexTerrain() {
   if (hexView.level!==level) {
     hexView.level=level;
     hexView.hover=null;
-    byId('hex-spacing').textContent=`平均海拔 · 约 ${level.spacingKm} 公里格点间距`;
+    byId('hex-spacing').textContent=hexLegendStatus();
   }
   const [ox,oy]=hexView.data.origin;
   const {x,y,scale,width,height}=view;
   const stride=level.spacing*Math.sqrt(3)/2;
   const firstR=Math.floor((-y/scale-oy)/stride)-1;
   const lastR=Math.ceil(((height-y)/scale-oy)/stride)+1;
-  const bins=hexPalette.map(()=>new Path2D());
+  const isPopulation=hexView.metric==='population';
+  const palette=isPopulation?hexPopulationPalette:hexPalette;
+  const limits=isPopulation?[10,50,200,1000]:[100,500,1500,3000];
+  const population=hexView.populationRows.get(level.spacingKm);
+  const bins=palette.map(()=>new Path2D());
   for (let r=firstR;r<=lastR;r++) {
     const row=level.rows.get(r);
     if (!row) continue;
@@ -69,8 +115,9 @@ function drawHexTerrain() {
     for (let q=firstQ;q<=lastQ;q++) {
       const entry=row.get(q);
       if (!entry) continue;
-      const elevation=entry[2];
-      const bin=elevation==null?5:elevation<100?0:elevation<500?1:elevation<1500?2:elevation<3000?3:4;
+      const value=isPopulation?populationDensity(population?.get(r)?.get(q)):entry[2];
+      const threshold=value==null?-1:limits.findIndex(limit=>value<limit);
+      const bin=value==null?5:threshold===-1?4:threshold;
       hexCorners(bins[bin],level,q,r);
     }
   }
@@ -80,7 +127,7 @@ function drawHexTerrain() {
   context.strokeStyle='#27392bb0';
   bins.forEach((path,index)=>{
     context.globalAlpha=.74;
-    context.fillStyle=hexPalette[index][0];
+    context.fillStyle=palette[index][0];
     context.fill(path);
     context.globalAlpha=1;
     context.stroke(path);
@@ -122,6 +169,11 @@ function hoverHex(cell) {
 }
 function hexTooltip(cell) {
   const {entry,level}=cell;
+  if (hexView.metric==='population') {
+    const population=hexView.populationRows.get(level.spacingKm)?.get(entry[1])?.get(entry[0]);
+    const density=populationDensity(population);
+    return `${level.spacingKm} 公里格点 · ${density==null?'暂无人口样本':`估算密度 ${detailFormat.format(density)} 人/平方公里`}`;
+  }
   return `${level.spacingKm} 公里格点 · ${entry[2]==null?'暂无高程样本':`平均海拔 ${detailFormat.format(entry[2])} 米`}`;
 }
 function openHex(cell) {
@@ -130,9 +182,19 @@ function openHex(cell) {
   hexView.selected=cell;
   const fraction=value=>value==null?'暂无样本':value+'%';
   const rest=cover?100-forest-crops-built-water:null;
+  const population=hexView.populationRows.get(level.spacingKm)?.get(r)?.get(q);
+  const estimated=hexView.metric==='population'?`<h3>2020 年栅格估计</h3>
+    ${population?`<dl class="detail-lines">
+      <div><dt>估算人口</dt><dd>约 ${profilePopulation.format(population[2])} 人</dd></div>
+      <div><dt>样本面积人口密度</dt><dd>${detailFormat.format(populationDensity(population))} 人/平方公里</dd></div>
+      <div><dt>有效像元</dt><dd>${profilePopulation.format(population[3])} 个</dd></div>
+      <div><dt>有效像元面积</dt><dd>${detailFormat.format(population[4])} 平方公里</dd></div></dl>`
+      :'<p>此格暂无已匹配的人口样本。</p>'}
+    <p>采用 WorldPop 约 1 公里 2020 年人口估计，按有效像元中心归入格点。人口密度按所纳入的有效像元面积计算，区划普查指标在“人口”图层查看。</p>
+    <ul class="metric-sources">${sourceMarkup(atlasSources.worldpop)}</ul>`:'';
   byId('hex-details-title').textContent=`约 ${level.spacingKm} 公里六角格`;
   const ratios=[['林地',forest],['耕地',crops],['城市用地',built],['水面',water],['其他地表',rest]];
-  byId('hex-details-content').innerHTML=`<dl class="detail-lines">
+  byId('hex-details-content').innerHTML=`${estimated}<dl class="detail-lines">
     <div><dt>格点编号</dt><dd>${q}，${r}</dd></div>
     <div><dt>平均海拔</dt><dd>${elevation==null?'暂无样本':detailFormat.format(elevation)+' 米'}</dd></div>
     <div><dt>高程栅格样本</dt><dd>${dem} 个</dd></div>
@@ -143,4 +205,13 @@ function openHex(cell) {
     <ul class="metric-sources">${sourceMarkup(atlasSources.elevation)}${sourceMarkup(atlasSources.land)}</ul>`;
   if (!byId('hex-details').open) byId('hex-details').showModal();
   queueDraw();
+}
+
+function setHexMetric(metric) {
+  hexView.metric=metric;
+  if (metric==='population') activateHexPopulation();
+  if (layer==='hex') {
+    updateLegend();
+    queueDraw();
+  }
 }

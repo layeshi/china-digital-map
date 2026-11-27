@@ -1,11 +1,12 @@
 'use strict';
 
 const explorer = {
-  x:'schooling', y:'manufacturing', query:'', box:null, page:0, sort:'y', direction:-1,
+  mode:'compare', x:'schooling', y:'manufacturing', query:'', box:null, page:0, sort:'y', direction:-1,
   focus:null, hover:null, pairs:[], shown:[], matching:null, plot:null, drag:null
 };
 const explorerPageSize = 24;
 const explorerActive = () => panelMode === 'explorer';
+const comparingActive = () => explorerActive() && explorer.mode==='compare';
 const explorerMetric = axis => indicatorSpecs[explorer[axis]];
 const geographyName = () => geography.parent?.name ?? '全国';
 const belongsTo = (region,query) => [region.name, region.id, ...namedAncestors(region).map(item=>item.name)]
@@ -18,6 +19,7 @@ function renderExplorer() {
   panelBody.innerHTML = `<section class="explorer-panel" aria-label="数据探索器">
     <div class="explorer-heading"><div><h2>数据探索器</h2><p id="explorer-scope"></p></div>
       <button type="button" id="explorer-export" class="utility-button">下载 CSV</button></div>
+    ${explorerModeNav()}
     <div class="explorer-axes">
       ${['x','y'].map(axis=>`<label><span>${axis==='x'?'横轴':'纵轴'}</span><select id="explorer-${axis}">${options(axis)}</select></label>`).join('')}
     </div>
@@ -135,7 +137,7 @@ function renderExplorerTable() {
 
 function drawScatter() {
   const plot = explorer.plot;
-  if (!explorerActive() || !plot?.canvas.isConnected) return;
+  if (!comparingActive() || !plot?.canvas.isConnected) return;
   const cv = plot.canvas;
   const w = cv.clientWidth, h = cv.clientHeight;
   if (!w || !h) return;
@@ -255,7 +257,7 @@ function scatterUp(event) {
 }
 function cancelScatter() { explorer.drag=null;drawScatter(); }
 function setExplorerHover(id) {
-  if (!explorerActive() || explorer.hover===id) return;
+  if (!comparingActive() || explorer.hover===id) return;
   explorer.hover=id;
   const table=byId('explorer-table');
   table.querySelector('tr.hot')?.classList.remove('hot');
@@ -276,7 +278,7 @@ function chooseExplorerRegion(id,locate = false) {
 }
 
 function drawExplorerOnMap() {
-  if (!explorerActive()) return;
+  if (!comparingActive()) return;
   const {scale,width,height}=view;
   const a=worldAt(0,0),b=worldAt(width,height);
   const box=[a.x,a.y,b.x,b.y];
@@ -324,7 +326,7 @@ function bindExplorer() {
     byId(`explorer-${axis}`).focus({preventScroll:true});
   });
   panelBody.addEventListener('click',event=>{
-    if (!explorerActive()) return;
+    if (!comparingActive()) return;
     const button=event.target.closest('button');
     if (!button) return;
     const {sortAxis,explorerPage,explorerRegion}=button.dataset;

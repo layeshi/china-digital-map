@@ -242,7 +242,9 @@ function findRegion(x,y) {
 }
 
 function renderThemePicker() {
-  byId('theme-options').innerHTML = Object.entries(indicatorGroups).map(([key,group]) => {
+  const railTheme=`<section class="theme-group" style="--theme-color:#d5b97f"><h3>${icon('map')}交通网络</h3>
+    <div><button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button></div></section>`;
+  byId('theme-options').innerHTML = railTheme + Object.entries(indicatorGroups).map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([,spec]) => spec.group===key);
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
@@ -326,7 +328,10 @@ function bindRegionFeatures() {
   byId('themes').addEventListener('click',() => { if (atlas) { renderThemePicker(); byId('theme-picker').showModal(); } });
   byId('theme-options').addEventListener('click',event => {
     const button = event.target.closest('[data-theme]');
-    if (button) { setLayer(button.dataset.theme); byId('theme-picker').close(); }
+    if (!button) return;
+    byId('theme-picker').close();
+    if (button.dataset.theme==='railLink') withinRailLayer();
+    else setLayer(button.dataset.theme);
   });
   document.querySelectorAll('[data-level]').forEach(button =>
     button.addEventListener('click',() => { if (atlas) changeLevel(button.dataset.level); }));
