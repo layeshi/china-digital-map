@@ -20,7 +20,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=37`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=38`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -390,6 +390,9 @@ function openPublicServiceRegion(region,locate=false) {
   const sample=topic.allLevels?airQualityCoverage(data,region.id,column.year):null;
   const previous=data.priorValues?.[region.id];
   const earlier=selectedColumns.filter(column=>previous?.[column.key]);
+  const priorBoundary=data.priorBoundaryRows?.[region.id];
+  const priorColumns=selectedColumns.filter(entry=>Object.hasOwn(priorBoundary??{},entry.key));
+  const flags=data.cellFlags?.[region.id];
   const childLevels=geography.children.get(region.id)?.map(child=>child.level)??[];
   const canDrill=topic.allLevels&&childLevels.some(level=>!topic.levels||topic.levels.includes(level));
   const related=Object.entries(localServiceTopics).filter(([key,item])=>key!==publicServiceMode()&&
@@ -404,7 +407,11 @@ function openPublicServiceRegion(region,locate=false) {
     ${related.map(([,item])=>`<button type="button" class="utility-button" data-linked-local-service="${textHTML(item.defaultKey)}">
       查看${textHTML(item.heading)}</button>`).join('')}
     ${[...sections].map(([name,columns])=>`<section class="service-details-section"><h3>${textHTML(name)}</h3>
-    <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],serviceColumnAtLevel(data,column,region.level))}</dd></div>`).join('')}</dl></section>`).join('')}
+    <dl class="detail-lines">${columns.map(column=>{
+      const flag=flags?.[column.key], note=data.flagNotes?.[flag];
+      return `<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],serviceColumnAtLevel(data,column,region.level))}
+        ${note?`<small title="${textHTML(note)}">${textHTML(flag)}</small>`:''}</dd></div>`;
+    }).join('')}</dl></section>`).join('')}
     ${series.length?renderAnnualSeries(column.name,series,column.year):''}
     ${partners?.length?`<section class="service-details-section"><h3>2023 年结对社会组织</h3>
       <dl class="detail-lines">${partners.map(org=>`<div><dt>${textHTML(org.name)}</dt>
@@ -415,6 +422,10 @@ function openPublicServiceRegion(region,locate=false) {
         return `<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(value,column)}
           <a class="topic-summary-source" href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">${source.reportYear} 版原表</a></dd></div>`;
       }).join('')}</dl></details>`:''}
+    ${priorColumns.length?`<details class="service-turnover"><summary>历史区界明细</summary>
+      <p class="profile-caption">${column.year} 年 · 采用当时公布的区界。</p>
+      <dl class="detail-lines">${priorColumns.map(entry=>`<div><dt>${textHTML(entry.name)}</dt>
+        <dd>${publicServiceValue(priorBoundary[entry.key],entry)}</dd></div>`).join('')}</dl></details>`:''}
      ${rowNotes.map(line=>`<p class="profile-caption">${textHTML(line)}</p>`).join('')}
     <ul>${(data.notes??[]).map(line=>`<li>${textHTML(line)}</li>`).join('')}</ul>${statisticDatasetCredit(data)}<ul>
       ${sources.map(source=>sourceMarkup({name:textHTML(source.title),owner:textHTML(source.publisher??data.source.publisher),url:textHTML(source.url)})).join('')}</ul>`;
