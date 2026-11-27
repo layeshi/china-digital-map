@@ -460,12 +460,18 @@ function updateLegend() {
   const counts = [];
   if (spec) {
     const breaks = indicatorBreaks(spec,geography.level);
-    const fmt = value => indicatorValue(value,spec,true);
-    const captions = ['＜'+fmt(breaks[0]),...breaks.slice(1).map((end,i) => fmt(breaks[i])+'–'+fmt(end)),'≥'+fmt(breaks.at(-1))];
-    items = indicatorGroups[spec.group].colors.map((color,i) => [color,captions[i]]).concat([['#626b65','暂无数据']]);
-    counts.push(...items.map(()=>0));
     const points=isTransportPointLayer();
-    for (const region of points?transportPointRegions():geography.visible) counts[indicatorBin(region,spec)]++;
+    const visibleRegions=points?transportPointRegions():geography.visible;
+    if (breaks.length) {
+      const fmt = value => indicatorValue(value,spec,true);
+      const captions = ['＜'+fmt(breaks[0]),...breaks.slice(1).map((end,i) => fmt(breaks[i])+'–'+fmt(end)),'≥'+fmt(breaks.at(-1))];
+      items = indicatorGroups[spec.group].colors.map((color,i) => [color,captions[i]]).concat([['#626b65','暂无数据']]);
+      counts.push(...items.map(()=>0));
+      for (const region of visibleRegions) counts[indicatorBin(region,spec)]++;
+    } else {
+      items = [['#626b65','暂无数据']];
+      counts.push(visibleRegions.length);
+    }
     if (points) {
       const topic=statisticTopic();
       const period=['commuting','freight-city'].includes(topic.family)?indicatorYear(spec,geography.level):topic.period;
@@ -1071,7 +1077,7 @@ async function loadGzipData(templateId,url,signal) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=33');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=34');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

@@ -79,7 +79,7 @@ function activateUrbanCenters(retry=false) {
   state.error=false;
   const year=state.year;
   const leaf=urbanPeriod()?.asset.replace(/\.bin$/,'')??'urban-centres';
-  const request=loadGzipData('offline-'+leaf,`assets/${leaf}.bin?v=33`);
+  const request=loadGzipData('offline-'+leaf,`assets/${leaf}.bin?v=34`);
   state.loading=request;
   request.then(data=>{
     if (state.loading!==request) return;
@@ -216,7 +216,7 @@ function renderUrbanBackcast() {
     host.innerHTML=urbanBackcast.error?'<p>回推人口资料暂不可用。</p><button class="utility-button" id="urban-backcast-retry" type="button">重试</button>':
       '<p role="status">正在载入回推人口。</p>';
     if (urbanBackcast.loading||urbanBackcast.error) return;
-    urbanBackcast.loading=loadGzipData('offline-urban-wup-backcast','assets/urban-wup-backcast.bin?v=33').then(data=>{
+    urbanBackcast.loading=loadGzipData('offline-urban-wup-backcast','assets/urban-wup-backcast.bin?v=34').then(data=>{
       if (!Array.isArray(data.years)||!data.rows) throw new Error('回推人口数据格式无法识别');
       urbanBackcast.data=data;
     }).catch(()=>{urbanBackcast.error=true;}).finally(()=>{

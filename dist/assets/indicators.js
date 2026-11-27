@@ -118,7 +118,7 @@ function indicatorYear(spec,level) {
   return typeof spec.year === 'string' ? spec.year : spec.year[level];
 }
 function indicatorBreaks(spec,level) {
-  return Array.isArray(spec.breaks) ? spec.breaks : spec.breaks[level];
+  return Array.isArray(spec.breaks) ? spec.breaks : spec.breaks[level]??[];
 }
 function indicatorValue(value,spec,short = false) {
   if (value == null) return '暂无数据';

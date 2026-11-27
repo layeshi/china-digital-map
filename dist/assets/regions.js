@@ -147,8 +147,8 @@ function regionHint(region) {
 }
 function indicatorBin(region,spec) {
   const value = region.metrics[spec.property];
-  if (value == null) return 5;
   const breaks = indicatorBreaks(spec,geography.level);
+  if (value == null||!breaks.length) return 5;
   const index = breaks.findIndex(limit => value < limit);
   return index === -1 ? breaks.length : index;
 }

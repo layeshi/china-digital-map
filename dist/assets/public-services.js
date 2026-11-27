@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=33`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=34`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -56,6 +56,7 @@ function withinPublicServiceLayer(next) {
     if (current.scope&&publicServiceMode()!==publicServiceMode(next)&&
         (!parentWithinStatisticScope(current.scope)||(current.levels&&!current.levels.includes(geography.level)))) {
       drillRegion(getRegion(current.scope));
+      if (current.levels&&!current.levels.includes(geography.level)) changeLevel(current.levels[0]);
     }
     setLayer(next);
     showPanel('publicServices');
@@ -474,6 +475,7 @@ function bindPublicServices() {
     }
     if (button.id==='local-service-home'&&topic?.family==='local-services') {
       drillRegion(getRegion(topic.scope));
+      if (topic.levels&&!topic.levels.includes(geography.level)) changeLevel(topic.levels[0]);
       showPanel('publicServices');
       return;
     }
