@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#131b1b">
-<meta name="description" content="用六角格探索中国地形、城市、人口与经济的交互图册。">
+<meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>华夏图志 · 中国六角地图</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a4b787'/%3E%3Cpath d='M5 23l7-12 4 6 5-9 6 15z' fill='none' stroke='%231e2a20' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/indicators.js"></script>
+<script defer src="assets/regions.js"></script>
 <script defer src="assets/app.js"></script>
 </head>
 <body>
@@ -43,7 +45,7 @@
   <div class="header-actions">
     <div class="search">
       <svg aria-hidden="true"><use href="#i-search"/></svg>
-      <input id="search" autocomplete="off" placeholder="搜索城市或省区" aria-label="搜索城市或省区" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results">
+      <input id="search" autocomplete="off" placeholder="搜索省、市、区县" aria-label="搜索省、市、区县" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results">
       <kbd>/</kbd>
       <div id="results" class="results" role="listbox" aria-label="搜索结果" hidden></div>
     </div>
@@ -56,7 +58,15 @@
     <canvas id="terrain" role="img" aria-label="六角地形底图"></canvas>
     <div id="map-labels" class="map-labels"></div>
     <div class="map-shading" aria-hidden="true"></div>
-    <div class="map-heading"><span id="map-kicker">六角地形图</span><h1>中国全境</h1><p>拖动探索 <i></i> 滚动缩放</p></div>
+    <div class="map-heading"><span id="map-kicker">六角地形图</span><h1 id="map-title">中国全境</h1><p>拖动探索 <i></i> 滚动缩放</p></div>
+    <div class="region-toolbar">
+      <nav class="level-bar" aria-label="区划层级">
+        <button type="button" data-level="province" aria-pressed="true">省级</button>
+        <button type="button" data-level="city" aria-pressed="false">地市</button>
+        <button type="button" data-level="county" aria-pressed="false">区县</button>
+      </nav>
+      <nav id="scope-trail" class="scope-trail" aria-label="当前地图范围" hidden></nav>
+    </div>
     <div class="compass" aria-hidden="true"><span>北</span><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="M26 2v7m0 34v7M2 26h7m34 0h7"/><path d="m26 9-8 25 8-5 8 5z" class="needle"/><path d="M26 9v20l8 5z" class="needle-shade"/></svg></div>
     <div id="map-tip" class="map-tip" aria-hidden="true" hidden></div>
     <div id="load-status" class="load-status" role="status">正在绘制地图</div>
@@ -76,6 +86,7 @@
       <button class="layer" type="button" data-layer="economy" aria-pressed="false"><svg><use href="#i-coins"/></svg>经济</button>
       <button class="layer" type="button" data-layer="waters" aria-pressed="false"><svg><use href="#i-water"/></svg>水系</button>
       <span class="tool-divider"></span>
+      <button class="layer theme-button" type="button" id="themes" aria-haspopup="dialog" aria-label="全部专题图层"><svg><use href="#i-chart"/></svg><span>专题</span></button>
       <button class="layer layer-toggle" type="button" id="toggle-cities" aria-pressed="true" aria-label="显示城市" title="显示或隐藏城市"><svg><use href="#i-pins"/></svg><span>城市</span></button>
     </nav>
   </section>
@@ -96,21 +107,28 @@
 </main>
 
 <button class="mobile-ranking" id="mobile-ranking" type="button" aria-label="查看地区排行"><svg><use href="#i-chart"/></svg></button>
+<dialog id="theme-picker" class="theme-picker" aria-labelledby="theme-title">
+  <div class="dialog-head"><h2 id="theme-title">专题图层</h2><form method="dialog"><button class="icon-button" aria-label="关闭专题图层"><svg><use href="#i-close"/></svg></button></form></div>
+  <div id="theme-options" class="theme-options"></div>
+</dialog>
 <dialog id="about" aria-labelledby="about-title">
   <div class="dialog-head"><h2 id="about-title">使用说明与数据来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></form></div>
   <div class="dialog-content">
-    <h3>地图操作</h3><p>拖动平移，滚轮或双指缩放。点击城市或省区查看档案，切换地形、人口、经济和水系图层。键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国视图。</p>
+    <h3>地图操作</h3><p>拖动平移，滚轮或双指缩放。用左侧层级按钮切换省、地市、区县，或点击行政区后选择“查看下级区划”。搜索支持行政区名称和代码。键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国省级视图。</p>
     <h3>来源与口径</h3>
     <ul>
-      <li><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">阿里云 DataV.GeoAtlas</a> 提供中国省级轮廓，用于游戏风格的地理示意。</li>
-      <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">地形瓦片公开数据</a> 提供高程。地形着色经过艺术化处理，城市高程是中心点附近的格网估计。</li>
+      <li><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">阿里云 DataV.GeoAtlas</a> 提供省、市、区县轮廓。台湾县市轮廓来自<a href="https://github.com/ronnywang/twgeojson" target="_blank" rel="noopener">台澎县市边界资料</a>，用于地图示意。行政区面积由所用边界估算。</li>
+      <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">地形瓦片公开数据</a> 提供格网高程。地形着色经过艺术化处理。</li>
       <li><a href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/" target="_blank" rel="noopener">Natural Earth</a> 提供主要河流、湖泊和周边陆地轮廓。水系图仅显示该数据集收录的代表性水体。</li>
-      <li><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html" target="_blank" rel="noopener">第七次全国人口普查公报</a> 提供大陆 31 个省级地区 2020 年常住人口。</li>
-      <li><a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg" target="_blank" rel="noopener">《中国统计年鉴 2025》表 3-9</a> 提供 2024 年地区生产总值初步核算值。顶部全国值取<a href="https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html" target="_blank" rel="noopener">国家统计局最终核实公告</a>。港澳台未纳入这两组省级统计。</li>
+      <li><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html" target="_blank" rel="noopener">第七次全国人口普查公报</a>提供省级人口。其余普查指标取自董磊等整理的<a href="https://github.com/leiii/census/tree/main/data/census" target="_blank" rel="noopener">《中国人口普查分县资料—2020》电子数据</a>。就业占比按长表有行业记录的就业人员计算，住房设施及汽车指标按长表家庭户计算。</li>
+      <li>省级生产总值取<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg" target="_blank" rel="noopener">《中国统计年鉴 2025》表 3-9</a>，顶部全国值取<a href="https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html" target="_blank" rel="noopener">国家统计局最终核实公告</a>。市级生产总值及产业比重取《中国城市统计年鉴 2023》的<a href="https://github.com/Cause-114/CityEdu-Eco/blob/main/data/DATA_NOTES.md" target="_blank" rel="noopener">公开整理表</a>，采用全市或全地区口径。2022 年区县生产总值收录<a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202309/P020230908532430154505.pdf" target="_blank" rel="noopener">北京城六区</a>、<a href="https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_10577661.html" target="_blank" rel="noopener">深圳 9 个区</a>和<a href="https://tjj.cq.gov.cn/cslm/tjsjzl/202409/P020240913359957568424.pdf" target="_blank" rel="noopener">重庆 38 个区县</a>。</li>
+      <li>部分区县卫生机构床位取陈雅涵整理的<a href="https://doi.org/10.6084/m9.figshare.21541719.v1" target="_blank" rel="noopener">县域社会经济数据</a>（CC BY 4.0）。2020 年土地覆盖由<a href="https://cds.climate.copernicus.eu/datasets/satellite-land-cover" target="_blank" rel="noopener">哥白尼气候变化服务土地覆盖数据</a>按区划聚合，按格网面积加权估算。</li>
     </ul>
+    <p>不同图层与区划层级的数据年份、覆盖范围各异。图中灰色表示该指标暂无匹配数据。人口密度按普查人口与地图区划的近似面积计算。</p>
     <p>交互创意参考 <a href="https://karpathy.ai/usaciv/" target="_blank" rel="noopener">Karpathy 的美国六角地图</a>。</p>
   </div>
 </dialog>
 <template id="offline-data"></template>
+<template id="offline-regions"></template>
 </body>
 </html>

@@ -1,0 +1,59 @@
+'use strict';
+
+const indicatorGroups = {
+  population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
+  education: {name:'教育',icon:'book',colors:['#403e55','#585478','#746791','#9f85a3','#d0b5cc']},
+  economy: {name:'经济与就业',icon:'coins',colors:['#514641','#786048','#9c754d','#c3935d','#ebba76']},
+  living: {name:'住房与公共服务',icon:'building',colors:['#30464c','#3b6068','#517f84','#79aca8','#a9d1bd']},
+  land: {name:'地形与土地覆盖',icon:'mountain',colors:['#343e39','#4e5b43','#718050','#a3995e','#d6c18a']}
+};
+
+const censusYear = '2020 年七普';
+const coverageYear = '2020 年遥感估算';
+const indicatorRows = [
+  ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
+  ['density','population','人口密度','人/平方公里',censusYear,[50,150,400,1000]],
+  ['urban','population','城镇人口比重','%',censusYear,[35,50,65,80]],
+  ['child','population','0–14 岁人口比重','%',censusYear,[12,16,20,24]],
+  ['senior','population','65 岁及以上人口比重','%',censusYear,[8,12,16,20]],
+  ['gender','population','人口性别比（女=100）','',censusYear,[95,100,105,115]],
+  ['household','population','平均家庭户规模','人/户',censusYear,[2.25,2.55,2.85,3.15]],
+  ['schooling','education','平均受教育年限','年',censusYear,[8,9,10,11]],
+  ['higher','education','大专及以上人口比重','%',censusYear,[6,10,16,24]],
+  ['economy','economy','地区生产总值','亿元',{province:'2024 年 · 初步核算',city:'2022 年',county:'2022 年 · 部分区县'},{province:[15000,30000,50000,85000],city:[500,1500,3500,10000],county:[100,300,800,2000]},'gdp'],
+  ['industry','economy','第二产业增加值比重','%', '2022 年 · 市级',[25,35,45,55]],
+  ['services','economy','第三产业增加值比重','%', '2022 年 · 市级',[40,50,60,70]],
+  ['manufacturing','economy','制造业就业占比','%',censusYear+'长表',[5,12,20,30]],
+  ['information','economy','信息技术行业就业占比','%',censusYear+'长表',[.5,1,2,4]],
+  ['healthcare','living','卫生和社会工作就业占比','%',censusYear+'长表',[1,2,3,5]],
+  ['housing','living','人均住房建筑面积','平方米',censusYear+'长表',[30,35,40,50]],
+  ['tapwater','living','住房有管道自来水家庭占比','%',censusYear+'长表',[60,75,90,97]],
+  ['cars','living','拥有家用汽车家庭占比','%',censusYear+'长表',[20,30,40,55]],
+  ['beds','living','卫生机构床位','张','2019 年 · 部分区县',[300,800,1500,3500]],
+  ['area','land','行政区面积','平方公里','按图上边界估算',{province:[50000,130000,220000,500000],city:[1500,5000,10000,25000],county:[100,500,1300,3000]}],
+  ['elevation','land','平均海拔','米','格网高程估算',[200,600,1500,3500]],
+  ['forest','land','林地覆盖比重','%',coverageYear,[5,20,40,65]],
+  ['cropland','land','耕地覆盖比重','%',coverageYear,[5,20,40,65]],
+  ['built','land','城市用地覆盖比重','%',coverageYear,[1,3,10,25]],
+  ['watercover','land','水面覆盖比重','%',coverageYear,[.5,2,5,15]]
+];
+
+const indicatorSpecs = Object.fromEntries(indicatorRows.map(([key,group,name,unit,year,breaks,property]) => [key,{
+  group,name,unit,year,breaks,property:property ?? key
+}]));
+const levelLabels = {province:'省级',city:'地市',county:'区县'};
+const countFormat = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:1});
+const detailFormat = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:2});
+
+function indicatorYear(spec,level) {
+  return typeof spec.year === 'string' ? spec.year : spec.year[level];
+}
+function indicatorBreaks(spec,level) {
+  return Array.isArray(spec.breaks) ? spec.breaks : spec.breaks[level];
+}
+function indicatorValue(value,spec,short = false) {
+  if (value == null) return '暂无数据';
+  if (spec.property === 'pop' && value >= 10000) return `${countFormat.format(value/10000)} 万人`;
+  if (spec.property === 'gdp' && short && value >= 10000) return `${countFormat.format(value/10000)} 万亿元`;
+  return `${(short ? countFormat : detailFormat).format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
+}

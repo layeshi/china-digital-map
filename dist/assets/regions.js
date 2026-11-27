@@ -1,0 +1,328 @@
+'use strict';
+
+const geography = {
+  level:'province', parent:null, all:[], byId:new Map(), byLevel:new Map(), children:new Map(),
+  cityMarkers:new Map(), visible:[], rankingLayer:'population', page:0
+};
+const rankPageSize = 20;
+
+function initializeRegions(data) {
+  geography.all = data.regions;
+  geography.byId = new Map(data.regions.map(region => [String(region.id),region]));
+  geography.byLevel = new Map(Object.keys(levelLabels).map(level => [level, data.regions.filter(region => region.level === level)]));
+  for (const region of data.regions) {
+    if (region.parent == null) continue;
+    const siblings = geography.children.get(region.parent) ?? [];
+    siblings.push(region);
+    geography.children.set(region.parent,siblings);
+  }
+  for (const city of atlas.cities) {
+    const province = geography.byId.get(String(city.region));
+    const branch = geography.children.get(city.region) ?? [];
+    const name = city.name + '市';
+    const corresponding = branch.find(region => region.name === name || region.name === city.name);
+    geography.cityMarkers.set(city.name,corresponding ?? province);
+  }
+  byId('region-overview').title = `${data.counts.province} 个省级地区、${data.counts.city} 个地市、${data.counts.county} 个区县及同级区域`;
+  refreshActiveRegions();
+}
+
+function getRegion(id) {
+  return geography.byId.get(String(id));
+}
+function getRegionPath(region) {
+  if (!region.shape) {
+    const source = region.level === 'province' ? atlas.provinces.find(p => p.id === region.id).path : region.path;
+    region.shape = new Path2D(source);
+  }
+  return region.shape;
+}
+function selectedRegion() {
+  if (!selected) return null;
+  return selected.type === 'city' ? geography.cityMarkers.get(atlas.cities[selected.index].name) : getRegion(selected.index);
+}
+function namedAncestors(region) {
+  const path = [];
+  let parent = getRegion(region.parent);
+  while (parent) {
+    path.unshift(parent);
+    parent = getRegion(parent.parent);
+  }
+  return path;
+}
+function refreshActiveRegions() {
+  const parent = geography.parent;
+  const pool = geography.byLevel.get(geography.level);
+  geography.visible = parent ? pool.filter(region => region.parent === parent.id
+    || getRegion(region.parent)?.parent === parent.id) : pool;
+  geography.page = 0;
+  document.querySelectorAll('[data-level]').forEach(button =>
+    button.setAttribute('aria-pressed',String(button.dataset.level === geography.level)));
+  const title = byId('map-title');
+  title.textContent = parent?.short ?? '中国全境';
+  title.classList.toggle('small-title',title.textContent.length>5);
+  const trail = byId('scope-trail');
+  trail.hidden = !parent;
+  trail.innerHTML = parent ? `<button type="button" data-scope-home>全国</button>
+    ${[...namedAncestors(parent),parent].map(item => `<span aria-hidden="true">›</span><button type="button" data-scope-id="${item.id}"${item===parent?' aria-current="location"':''}>${item.short}</button>`).join('')}` : '';
+  updateLegend();
+  if (panelMode === 'ranking') renderPanel();
+  clearHover();
+  queueDraw();
+}
+
+function changeLevel(next) {
+  geography.level = next;
+  const rank = Object.keys(levelLabels);
+  while (geography.parent && rank.indexOf(geography.parent.level)>=rank.indexOf(next)) {
+    geography.parent = getRegion(geography.parent.parent);
+  }
+  refreshActiveRegions();
+  if (!geography.parent) fit();
+  else fitRegion(geography.parent,.8,false);
+}
+function resetNational() {
+  if (!atlas) return;
+  geography.level = 'province';
+  geography.parent = null;
+  refreshActiveRegions();
+  closeSheet();
+  fit();
+}
+function fitRegion(region,fill = .76,withDetails = true) {
+  const [left,top,right,bottom] = region.bounds;
+  const usableHeight = view.height*(mobile.matches && withDetails ? .29 : fill);
+  const zoom = Math.min(view.max,view.width*fill/Math.max(2,right-left),usableHeight/Math.max(2,bottom-top));
+  centerAt((left+right)/2,(top+bottom)/2,zoom,withDetails);
+}
+function drillRegion(region) {
+  const children = geography.children.get(region.id);
+  if (!children?.length) return;
+  geography.level = children.some(child => child.level === 'city') ? 'city' : 'county';
+  geography.parent = region;
+  selected = {type:'region',index:region.id};
+  closeSheet();
+  refreshActiveRegions();
+  showPanel('details',false);
+  fitRegion(region,.76,false);
+}
+function selectRegion(id,locate = false) {
+  const region = getRegion(id);
+  if (!region) return;
+  if (locate) {
+    geography.level = region.level;
+    geography.parent = getRegion(region.parent);
+    refreshActiveRegions();
+  }
+  selected = {type:'region',index:region.id};
+  clearHover();
+  showPanel('details');
+  if (locate) fitRegion(region);
+  else if (mobile.matches) centerAt(region.x,region.y,view.scale);
+  queueDraw();
+}
+
+function regionHint(region) {
+  const parent = getRegion(region.parent);
+  return parent ? `${parent.name} · ${levelLabels[region.level]}` : levelLabels[region.level];
+}
+function regionColor(region,spec) {
+  const value = region.metrics[spec.property];
+  if (value == null) return '#626b65';
+  const breaks = indicatorBreaks(spec,geography.level);
+  const index = breaks.findIndex(limit => value < limit);
+  const colors = indicatorGroups[spec.group].colors;
+  return colors[index === -1 ? colors.length-1 : index];
+}
+function intersectsView(region, viewport) {
+  const [l,t,r,b] = region.bounds;
+  const [x0,y0,x1,y1] = viewport;
+  return r>=x0 && b>=y0 && l<=x1 && t<=y1;
+}
+function renderAreaLayer() {
+  const {width,height,scale} = view;
+  const start = worldAt(0,0);
+  const end = worldAt(width,height);
+  const viewport = [start.x,start.y,end.x,end.y];
+  const meta = indicatorSpecs[layer];
+  const current = geography.visible.filter(region => intersectsView(region,viewport));
+
+  if (geography.parent) {
+    if (meta) {
+      context.fillStyle = '#212d2b84';
+      context.fill(countryPath,'evenodd');
+    }
+    context.strokeStyle = '#e2cc9eaf';
+    context.lineWidth = 1.4/scale;
+    context.stroke(getRegionPath(geography.parent));
+  }
+  if (meta) {
+    context.globalAlpha = geography.level === 'province' ? .87 : .9;
+    for (const region of current) {
+      context.fillStyle = regionColor(region,meta);
+      context.fill(getRegionPath(region),'evenodd');
+    }
+    context.globalAlpha = 1;
+  }
+}
+function renderRegionBoundaries() {
+  const {width,height,scale} = view;
+  const start = worldAt(0,0);
+  const end = worldAt(width,height);
+  const viewport = [start.x,start.y,end.x,end.y];
+  const thematic = Boolean(indicatorSpecs[layer]);
+  if (geography.level !== 'province') {
+    context.strokeStyle = thematic ? '#171d1c91' : '#e4d6b06b';
+    context.lineWidth = (geography.parent ? 1 : .6)/scale;
+    for (const region of geography.visible) {
+      if (intersectsView(region,viewport)) context.stroke(getRegionPath(region));
+    }
+  }
+  context.strokeStyle = thematic || geography.level!=='province' ? '#292e28a6' : '#2639269c';
+  context.lineWidth = (geography.level==='province' ? .95 : 1.25)/scale;
+  for (const province of geography.byLevel.get('province')) {
+    if (intersectsView(province,viewport)) context.stroke(getRegionPath(province));
+  }
+}
+function renderRegionCaptions() {
+  const {scale,x,y,width,height} = view;
+  if (!indicatorSpecs[layer] && !geography.parent && geography.level==='province') return false;
+  const font = width<600 ? 10 : 12;
+  context.textAlign = 'center';
+  context.textBaseline = 'middle';
+  context.font = `600 ${font}px "PingFang SC","Microsoft YaHei",sans-serif`;
+  const occupied = [];
+  for (const item of geography.visible) {
+    const [l,t,r,b] = item.bounds;
+    const px = item.x*scale+x;
+    const py = item.y*scale+y;
+    if (px<-20 || px>width+20 || py<0 || py>height || (r-l)*scale<25 || (b-t)*scale<13) continue;
+    const words = geography.level==='province' ? item.short : item.name;
+    const textWidth = context.measureText(words).width;
+    if ((r-l)*scale<textWidth*.68) continue;
+    const box = {l:px-textWidth/2-4,r:px+textWidth/2+4,t:py-7,b:py+7};
+    if (occupied.some(a => box.l<a.r && box.r>a.l && box.t<a.b && box.b>a.t)) continue;
+    occupied.push(box);
+    context.strokeStyle = '#202824d9';
+    context.fillStyle = '#f4ebceec';
+    context.lineWidth = 2.4;
+    context.strokeText(words,px,py);
+    context.fillText(words,px,py);
+  }
+  return true;
+}
+function findRegion(x,y) {
+  if (!geography.parent && (x<0 || y<0 || x>atlas.width || y>atlas.height)) return null;
+  const inside = item => {
+    const [l,t,r,b] = item.bounds;
+    return x>=l && x<=r && y>=t && y<=b && context.isPointInPath(getRegionPath(item),x,y,'evenodd');
+  };
+  return geography.visible.find(inside) ?? (geography.level==='city'? geography.byLevel.get('province').find(inside) : null);
+}
+
+function renderThemePicker() {
+  byId('theme-options').innerHTML = Object.entries(indicatorGroups).map(([key,group]) => {
+    const items = Object.entries(indicatorSpecs).filter(([,spec]) => spec.group===key);
+    return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
+      <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
+  }).join('');
+}
+function renderRanking() {
+  const key = geography.rankingLayer;
+  const meta = indicatorSpecs[key];
+  const candidates = geography.visible;
+  const list = candidates.filter(region => region.metrics[meta.property]!=null)
+    .sort((a,b) => b.metrics[meta.property]-a.metrics[meta.property]);
+  const last = Math.max(0,Math.ceil(list.length/rankPageSize)-1);
+  geography.page = Math.min(geography.page,last);
+  const offset = geography.page*rankPageSize;
+  const page = list.slice(offset,offset+rankPageSize);
+  const max = list[0]?.metrics[meta.property] || 1;
+  panelBody.innerHTML = `<label class="ranking-control"><span>排行指标</span><select id="rank-metric">
+    ${Object.entries(indicatorGroups).map(([group,groupData]) => `<optgroup label="${groupData.name}">${Object.entries(indicatorSpecs)
+      .filter(([,s]) => s.group===group).map(([id,s]) => `<option value="${id}"${id===key?' selected':''}>${s.name}</option>`).join('')}</optgroup>`).join('')}
+    </select></label>
+    <p class="ranking-note">${geography.parent?.name || '全国'} · ${levelLabels[geography.level]} · ${indicatorYear(meta,geography.level)}<br>有数据 ${list.length} / ${candidates.length} 个</p>
+    ${page.length ? `<ol class="rank-list" start="${offset+1}">${page.map((entry,i) => {
+      const value = entry.metrics[meta.property];
+      return `<li><button type="button" data-region="${entry.id}"><span class="rank-index">${offset+i+1}</span><span>${entry.short}</span>
+        <span class="rank-value">${indicatorValue(value,meta,true)}</span>
+        <span class="rank-bar" style="--value:${Math.max(0,value/max*78)}%"></span></button></li>`;
+    }).join('')}</ol>` : '<p class="no-stat">当前范围没有这一指标的数据，可切换图层继续探索。</p>'}
+    ${last ? `<div class="rank-pages"><button type="button" data-page="-1"${geography.page===0?' disabled':''}>上一页</button>
+      <span>${geography.page+1} / ${last+1}</span><button type="button" data-page="1"${geography.page===last?' disabled':''}>下一页</button></div>` : ''}`;
+}
+
+function highlightMetric(meta,region) {
+  const year = indicatorYear(meta,region.level);
+  const group = indicatorGroups[meta.group];
+  const value = region.metrics[meta.property];
+  return `<div class="metric"><span class="metric-name">${icon(group.icon)}${meta.name}</span>
+    <strong>${indicatorValue(value,meta,true)}</strong><small>${year}</small></div>`;
+}
+function renderRegionProfile() {
+  const marker = selected.type === 'city' ? atlas.cities[selected.index] : null;
+  const region = selectedRegion();
+  const title = marker?.name ?? region.name;
+  const location = namedAncestors(region);
+  const children = geography.children.get(region.id) ?? [];
+  const level = marker ? marker.kind : levelLabels[region.level];
+  const lineItems = [
+    ...location.length ? [['所属地区',location.map(item => item.name).join(' · ')]] : [],
+    ...marker ? [['城市坐标',`北纬 ${marker.lat.toFixed(2)}°，东经 ${marker.lon.toFixed(2)}°`]] : [],
+    ...typeof region.id === 'number' ? [['区划代码',region.id]] : []
+  ];
+  const preferred = region.metrics.gdp==null && region.level==='county' ? 'density' : 'economy';
+  const featured = layer in indicatorSpecs && layer !== 'population' ? layer : preferred;
+  const excluded = new Set(['population',featured]);
+  const childLinks = region === geography.parent && children.length ?
+    `<details class="child-regions"><summary>下级区划（${children.length}）</summary><div class="places-list">${children.map(child =>
+      `<button type="button" data-region="${child.id}">${child.name}</button>`).join('')}</div></details>` : '';
+  panelBody.innerHTML = `${location.length ? `<nav class="place-trail" aria-label="上级区划">${location.map(p => `<button type="button" data-region="${p.id}">${p.short}</button>`).join('<span aria-hidden="true">›</span>')}</nav>` : ''}
+    <div class="place-hero"><span class="kind">${level}</span><h2 class="${title.length>5?'long-name':''}">${title}</h2>
+     <svg class="hero-icon" aria-hidden="true"><use href="#i-${title==='北京'?'building':'map'}"/></svg></div>
+    ${marker ? `<p class="place-intro">${marker.note}</p>` : ''}
+    ${children.length && region!==geography.parent ? `<button type="button" class="drill-button" data-drill="${region.id}">${icon('map')}查看下级区划<span>${children.length} 个</span></button>` : childLinks}
+    <h3 class="details-title stats-title">${marker && marker.name+'市'!==region.name ? region.name+' · ' : ''}${levelLabels[region.level]}数据</h3>
+    <div class="metrics">${highlightMetric(indicatorSpecs.population,region)}${highlightMetric(indicatorSpecs[featured],region)}</div>
+    ${lineItems.length ? `<dl class="detail-lines">${lineItems.map(([name,value]) => `<div><dt>${name}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
+    ${marker ? `<div class="places-list">${marker.tags.map(tag => `<span>${tag}</span>`).join('')}</div>` : ''}
+    <div class="profile-groups">${Object.entries(indicatorGroups).map(([group,g]) => {
+      const groupItems = Object.entries(indicatorSpecs).filter(([key,s]) => s.group===group && !excluded.has(key)
+        && (region.metrics[s.property]!=null || key==='economy' || layer===key));
+      if (!groupItems.length) return '';
+      return `<details${group==='population'?' open':''}><summary>${g.name}</summary><dl class="detail-lines">${groupItems.map(([key,meta]) =>
+        `<div><dt><button type="button" data-show-metric="${key}">${meta.name}</button><small>${indicatorYear(meta,region.level)}</small></dt>
+          <dd>${indicatorValue(region.metrics[meta.property],meta)}</dd></div>`).join('')}</dl></details>`;
+    }).join('')}</div>`;
+}
+
+function bindRegionFeatures() {
+  byId('themes').addEventListener('click',() => { if (atlas) { renderThemePicker(); byId('theme-picker').showModal(); } });
+  byId('theme-options').addEventListener('click',event => {
+    const button = event.target.closest('[data-theme]');
+    if (button) { setLayer(button.dataset.theme); byId('theme-picker').close(); }
+  });
+  document.querySelectorAll('[data-level]').forEach(button =>
+    button.addEventListener('click',() => { if (atlas) changeLevel(button.dataset.level); }));
+  byId('scope-trail').addEventListener('click',event => {
+    if (event.target.closest('[data-scope-home]')) resetNational();
+    const button = event.target.closest('[data-scope-id]');
+    if (button) drillRegion(getRegion(button.dataset.scopeId));
+  });
+  panelBody.addEventListener('change',event => {
+    if (event.target.id === 'rank-metric') {
+      setLayer(event.target.value);
+      byId('rank-metric')?.focus({preventScroll:true});
+    }
+  });
+  panelBody.addEventListener('click',event => {
+    const button = event.target.closest('button');
+    if (!button || !atlas) return;
+    const {region,drill,page,showMetric} = button.dataset;
+    if (region) selectRegion(region,true);
+    if (drill) drillRegion(getRegion(drill));
+    if (page) { geography.page += Number(page); renderPanel(); }
+    if (showMetric) setLayer(showMetric);
+  });
+}
