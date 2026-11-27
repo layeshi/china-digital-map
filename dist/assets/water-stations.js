@@ -7,7 +7,7 @@ const waterStationPageSize=22;
 function activateWaterStations(retry=false) {
   if (retry) waterStations.error=false;
   if (waterStations.data||waterStations.loading||waterStations.error) return;
-  waterStations.loading=loadGzipData('offline-water-stations','assets/water-stations.bin?v=35').then(data=>{
+  waterStations.loading=loadGzipData('offline-water-stations','assets/water-stations.bin?v=36').then(data=>{
     if (!data.stations?.length||!data.variables?.length) throw new Error('water station data');
     waterStations.data=data;
     if (!data.years.includes(waterStations.year)) waterStations.year=data.year;

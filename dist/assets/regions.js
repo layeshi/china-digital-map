@@ -285,7 +285,7 @@ function renderThemePicker() {
     ${Object.entries(countyEconomyTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const knowledgeThemes=`<section class="theme-group" style="--theme-color:#bec9dd"><h3>${icon('book')}科教与文化</h3>
     <div><button type="button" data-theme="knowledgeSites" aria-pressed="${layer==='knowledgeSites'}"><strong>地标名录</strong><small>高校、世界遗产与国家公园</small></button>
-    <button type="button" data-theme="parkPlanning" aria-pressed="${layer==='knowledgeSites'&&knowledge.group==='park'}"><strong>国家公园规划</strong><small>首批五园的规划面积和分区</small></button>
+    <button type="button" data-theme="parkPlanning" aria-pressed="${layer==='knowledgeSites'&&knowledge.group==='park'}"><strong>国家公园</strong><small>规划面积、分区与已公布客流</small></button>
     <button type="button" data-theme="universityResearch" aria-pressed="${layer==='universityResearch'}"><strong>高校科技支出决算</strong><small>2024—2025 年 · 逐校公开决算</small></button>
     <button type="button" data-theme="rdSpending" aria-pressed="${knowledgeMode()==='science'}"><strong>高校科研</strong><small>2023 年教育部统计</small></button>
     <button type="button" data-theme="libraryCount" aria-pressed="${knowledgeMode()==='culture'}"><strong>公共文化</strong><small>2024 年图书馆与国有博物馆</small></button></div></section>`;

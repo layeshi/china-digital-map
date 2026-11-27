@@ -23,7 +23,7 @@ async function initializeCivil() {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
     else {
-      const response=await fetch('assets/civil.json?v=35');
+      const response=await fetch('assets/civil.json?v=36');
       if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
       civil.data=await response.json();
     }
@@ -151,6 +151,33 @@ function objectSources(item) {
   if (item.kind==='station') return [['GeoNames 记录（CC BY 4.0）',`https://www.geonames.org/${encodeURIComponent(item.code)}/`]];
   return [['世界遗产名录',`https://whc.unesco.org/en/list/${encodeURIComponent(item.code)}/`]];
 }
+function parkVisitorDetails(item) {
+  const records=item.visitors??[];
+  const plan=item.visitorPlan;
+  if (!records.length&&!plan) return '';
+  return `${records.length?`<section class="service-details-section">
+    <h3>已公布客流</h3>
+    ${records.map(record=>{
+      const value=record.value.toLocaleString('zh-CN',{
+        minimumFractionDigits:record.precision,maximumFractionDigits:record.precision
+      });
+      return `<div class="service-details-section">
+        <p>${textHTML(record.period)} · ${textHTML(record.scope)}</p>
+        <dl class="detail-lines"><div><dt>${textHTML(record.metric)}</dt>
+        <dd>${record.relation==='over'?'超过 ':''}${value} ${textHTML(record.unit)}</dd></div></dl>
+        <p class="profile-caption"><a href="${textHTML(record.source.url)}" target="_blank" rel="noopener noreferrer">${textHTML(record.source.title)}</a></p>
+      </div>`;
+    }).join('')}
+  </section>`:''}${plan?`<details class="service-turnover"><summary>规划客流预测与容量</summary>
+    <div class="crop-table-wrap"><table class="water-table"><caption>${textHTML(plan.scope)} · ${textHTML(plan.unit)}</caption>
+      <thead><tr><th scope="col">年度</th><th scope="col">线路</th><th scope="col">预计访客</th><th scope="col">规划容量</th></tr></thead>
+      <tbody>${plan.rows.map(row=>`<tr><th scope="row">${row.year}</th><td>${textHTML(row.route)}</td>
+        <td>${textHTML(row.expected)}</td><td>${textHTML(row.capacity)}</td></tr>`).join('')}</tbody>
+    </table></div>
+    <p class="profile-caption"><a href="${textHTML(plan.source.url)}" target="_blank" rel="noopener noreferrer">${textHTML(plan.source.title)}</a></p>
+  </details>`:''}`;
+}
+
 function openCivilObject(item) {
   const details=[];
   const extra={coal:'煤',gas:'天然气',hydro:'水电',solar:'太阳能',wind:'风电',oil:'石油',
@@ -185,6 +212,7 @@ function openCivilObject(item) {
           `<div><dt>${textHTML(row.name)}</dt><dd>${squareKm(row.areaKm2)}</dd></div>`).join('')}</dl>`:''}
         <p class="profile-caption">${textHTML(plan.areaNote??'面积与占比保留总体规划原表精度。')}</p>`;
     }
+    parkDetails+=parkVisitorDetails(item);
   }
   if (item.kind==='university') details.push(['名录所在地',item.province+item.city.replace(item.province,'')],
     ['建设学科',item.disciplines],['点位口径','该校在公开地图上的代表点']);

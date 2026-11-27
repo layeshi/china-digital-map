@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=35`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=36`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -117,6 +117,10 @@ function publicServiceRows(data,topic) {
   const rows=topic.allLevels||topic.scope?
     geography.visible.map(region=>[String(region.id),data.rows[String(region.id)]]).filter(([,record])=>record):
     Object.entries(data.rows).filter(([id])=>statisticRegionIsVisible(getRegion(id),topic));
+  if (topic.sourceOrder) {
+    const current=new Map(rows);
+    return data.sourceOrder.filter(id=>current.has(id)).map(id=>[id,current.get(id)]);
+  }
   return rows.sort((a,b)=>(b[1][layer]??-Infinity)-(a[1][layer]??-Infinity)||a[0].localeCompare(b[0]));
 }
 
@@ -152,7 +156,7 @@ function renderPublicServiceStats(data,topic) {
   const isLocal=topic.family==='local-services';
   const isCounty=topic.family==='county-economy';
   const supplemental=data.supplementalRows?.[column.year];
-  const regionLevel=topic.points?'城市':levelLabels[topic.allLevels?level:topic.level]??'省级';
+  const regionLevel=topic.points?'城市':topic.levelLabels?.[level]??levelLabels[topic.allLevels?level:topic.level]??'省级';
   const summaryCoverage=topic.allLevels?airQualityCoverage(data,summaryId,column.year):null;
   const paginate=topic.allLevels||topic.recordSources||topic.paged;
   const pageCount=paginate?Math.max(1,Math.ceil(rows.length/rankPageSize)):1;
@@ -301,11 +305,12 @@ function statisticDatasetCredit(data) {
 function exportStatisticTable(data,topic) {
   const year=data.columns.find(column=>column.key===layer).year;
   const columns=data.columns.filter(column=>column.year===year);
-  const headers=['行政区划代码','行政单元',...(topic.allLevels?['层级']:[]),...(year?['观测年份']:[]),
+  const headers=[data.sourceRegionCodes?'图资源代码':'行政区划代码','行政单元',...(topic.allLevels?['层级']:[]),...(year?['观测年份']:[]),
     ...columns.map(column=>column.name+'（'+column.unit+'）')];
   const rows=publicServiceRows(data,topic).map(([id,record])=>{
     const region=getRegion(id);
-    return [id,region.name,...(topic.allLevels?[levelLabels[region.level]]:[]),...(year?[year]:[]),
+    return [data.sourceRegionCodes?.[id]??id,region.name,
+      ...(topic.allLevels?[topic.levelLabels?.[region.level]??levelLabels[region.level]]:[]),...(year?[year]:[]),
       ...columns.map(column=>record[column.key])];
   });
   const suffix=topic.allLevels?'-'+levelLabels[geography.level]:'';
