@@ -12,6 +12,8 @@ const atlasSources = {
   elevation:{name:'地形瓦片公开数据',url:'https://registry.opendata.aws/terrain-tiles/',owner:'Mapzen'},
   land:{name:'卫星土地覆盖分类',url:'https://cds.climate.copernicus.eu/datasets/satellite-land-cover',owner:'哥白尼气候变化服务'},
   worldpop:{name:'WorldPop 2020 · 联合国人口总量校准系列',url:'https://doi.org/10.5258/SOTON/WP00671',owner:'WorldPop / University of Southampton · CC BY 4.0'},
+  mapspam:{name:'MapSPAM 2020 v2.0 Release 2',url:'https://doi.org/10.7910/DVN/SWPENT',owner:'国际食物政策研究所 IFPRI · 派生数据 CC BY-SA 4.0'},
+  mining:{name:'Global-scale mining polygons (Version 2)',url:'https://doi.pangaea.de/10.1594/PANGAEA.942325',owner:'Maus 等 · 派生数据 CC BY-SA 4.0'},
   universities:{name:'全国高等学校名单',url:'https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html',owner:'教育部，2026 年 6 月 17 日'},
   boundaries:{name:'DataV.GeoAtlas 地理小工具',url:'https://datav.aliyun.com/portal/school/atlas/area_selector',owner:'阿里云'},
   taiwanBoundaries:{name:'台澎县市边界资料',url:'https://github.com/ronnywang/twgeojson',owner:'原始边界由台湾地区测绘部门发布'}
@@ -125,6 +127,11 @@ function sharedViewURL() {
   if (geography.parent) state.set('scope',geography.parent.id);
   if (layer!=='terrain') state.set('layer',layer);
   if (layer==='hex' && hexView.metric==='population') state.set('hexMetric','population');
+  if (layer==='hex' && hexView.metric==='crop') {
+    state.set('hexMetric','crop');
+    state.set('crop',cropView.active);
+    state.set('cropMeasure',cropView.measure);
+  }
   if (legendBand!==null) state.set('band',legendBand);
   if (selected?.type==='region') state.set('region',selected.index);
   if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
@@ -167,7 +174,12 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
-  hexView.metric=state.get('hexMetric')==='population'?'population':'elevation';
+  const mode=state.get('hexMetric');
+  hexView.metric=mode==='population'||mode==='crop'?mode:'elevation';
+  const crop=state.get('crop');
+  if (mode==='crop' && /^[a-z]{4}$/.test(crop??'') && (!cropView.data || cropView.data.crops.some(item=>item.code===crop))) cropView.active=crop;
+  const measure=state.get('cropMeasure');
+  if (Object.hasOwn(cropMeasures,measure)) cropView.measure=measure;
   rail.focus=sharedLayer==='railLink'?state.get('railCity'):null;
   rail.direction=state.get('railDir')==='in'?'in':'out';
   refreshActiveRegions();

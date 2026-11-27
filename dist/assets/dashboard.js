@@ -5,7 +5,8 @@ const dashboardTopics = {
   economy:{name:'区域经济',icon:'coins',metrics:['economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','manufacturing']},
   living:{name:'生活与公共服务',icon:'building',metrics:['incomeAll','incomeUrban','incomeRural','housing','tapwater','cars','beds']},
   land:{name:'地形与土地覆盖',icon:'mountain',metrics:['area','elevation','forest','cropland','built','watercover']},
-  facilities:{name:'交通与设施',icon:'map',metrics:[]}
+  facilities:{name:'交通与设施',icon:'map',metrics:[]},
+  resources:{name:'资源与农业',icon:'mountain',metrics:[]}
 };
 const dashboard = {topic:'people'};
 const dashboardActive = () => explorerActive() && explorer.mode==='dashboard';
@@ -87,6 +88,11 @@ function dashboardFacilityCards() {
 function renderDashboard() {
   explorer.plot?.observer.disconnect();
   const topic=dashboardTopics[dashboard.topic];
+  if (dashboard.topic==='resources') {
+    if (!cropView.error) activateCrops();
+    if (!cropView.adminError) activateCropAdmin();
+    if (!mining.error) activateMining();
+  }
   const label=dashboard.topic==='facilities'?geographyName():`${geographyName()} · ${levelLabels[geography.level]}`;
   panelBody.innerHTML=`<section class="explorer-panel dashboard-panel" aria-label="专题顾问">
     <div class="explorer-heading"><div><h2>专题顾问</h2><p>${label}</p></div></div>
@@ -94,7 +100,7 @@ function renderDashboard() {
     <nav class="dashboard-topics" aria-label="专题">
       ${Object.entries(dashboardTopics).map(([id,meta])=>`<button type="button" data-dashboard-topic="${id}" aria-pressed="${id===dashboard.topic}">${icon(meta.icon)}${meta.name}</button>`).join('')}
     </nav>
-    ${dashboard.topic==='facilities'?dashboardFacilityCards():`
+    ${dashboard.topic==='facilities'?dashboardFacilityCards():dashboard.topic==='resources'?resourceAdvisorMarkup():`
     <p class="dash-note">按当前层级统计已有数据的地区。中位数和四分位数把每个地区等权计入。</p>
     <div class="dashboard-cards">${topic.metrics.map(dashboardMetricCard).join('')}</div>`}
   </section>`;
@@ -106,6 +112,8 @@ function bindDashboard() {
     const button=event.target.closest('button');
     if (!button) return;
     const {analysisMode,dashboardTopic,dashboardMetric,dashboardRegion,dashboardObject}=button.dataset;
+    if (button.dataset.resourceAction==='crop') withinCropMap();
+    if (button.dataset.resourceAction==='mining') setLayer('mining');
     if (analysisMode && ['compare','dashboard'].includes(analysisMode)) {
       explorer.mode=analysisMode;
       explorer.hover=null;

@@ -512,3 +512,18 @@ dialog::backdrop{background:#070f10bb}
   .map.dense-legend .map-tools{bottom:261px}
   .map.dense-legend .legend-title{flex-wrap:wrap}
 }
+#crop-options-content,#mining-details-content,#catalog-content{padding-top:10px}
+#crop-options-content form{margin-block:10px}
+.catalog-grid{display:grid;gap:7px}
+.catalog-item{border:1px solid #62735b;border-radius:5px;padding:7px;background:#223229}
+.catalog-item summary{cursor:pointer;color:#f0e4be;font-size:14px}
+.catalog-item summary small{display:inline-block;margin-left:8px;color:#c3d2b2;font-size:11px;white-space:nowrap}
+.catalog-item p{font-size:12px;margin:5px 0;color:#c1cfb2}
+.catalog-item .catalog-scope{color:#e2e6cd}
+.catalog-item a{color:#efcf96}
+.catalog-hash{overflow-wrap:anywhere;white-space:normal;max-width:72%}
+.catalog-download{margin-top:8px}
+@media(max-width:600px){
+  .map.crop-legend .south-inset{bottom:210px}
+  .map.crop-legend .map-tools{bottom:303px}
+}

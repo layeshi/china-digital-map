@@ -14,7 +14,7 @@ const hexPopulationPalette=[
 function activateHexPopulation() {
   if (hexView.populationLoading) return;
   hexView.populationError=false;
-  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=5').then(data=>{
+  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=6').then(data=>{
     if (data.version!==1 || data.year!==2020) throw new Error('未知人口格网格式');
     hexView.population=data;
     for (const level of data.levels) {
@@ -40,7 +40,9 @@ function hexLegendStatus() {
   if (hexView.metric==='population' && !hexView.population) {
     return hexView.populationError?'人口格网载入失败 · 可切换后重试':'正在载入人口格网';
   }
-  const name=hexView.metric==='population'?'2020 年估算人口密度':'平均海拔';
+  if (hexView.metric==='crop' && !cropView.data) return cropView.error?'作物格网载入失败':'正在载入作物格网';
+  const name=hexView.metric==='crop'?`2020 年 ${cropName()}${cropMeasures[cropView.measure].name}估计`
+    :hexView.metric==='population'?'2020 年估算人口密度':'平均海拔';
   return `${name} · 约 ${hexResolution().spacingKm} 公里格点间距`;
 }
 
@@ -95,7 +97,8 @@ function drawHexTerrain() {
   if (hexView.level!==level) {
     hexView.level=level;
     hexView.hover=null;
-    byId('hex-spacing').textContent=hexLegendStatus();
+    if (hexView.metric==='crop') updateLegend();
+    else byId('hex-spacing').textContent=hexLegendStatus();
   }
   const [ox,oy]=hexView.data.origin;
   const {x,y,scale,width,height}=view;
@@ -103,9 +106,12 @@ function drawHexTerrain() {
   const firstR=Math.floor((-y/scale-oy)/stride)-1;
   const lastR=Math.ceil(((height-y)/scale-oy)/stride)+1;
   const isPopulation=hexView.metric==='population';
-  const palette=isPopulation?hexPopulationPalette:hexPalette;
+  const isCrop=hexView.metric==='crop';
+  const crop=isCrop?cropDistribution(level):null;
+  const palette=crop?.items ?? (isPopulation?hexPopulationPalette:hexPalette);
   const limits=isPopulation?[10,50,200,1000]:[100,500,1500,3000];
   const population=hexView.populationRows.get(level.spacingKm);
+  const cropRows=isCrop?cropView.levels.get(level.spacingKm)?.rows:null;
   const bins=palette.map(()=>new Path2D());
   for (let r=firstR;r<=lastR;r++) {
     const row=level.rows.get(r);
@@ -115,6 +121,11 @@ function drawHexTerrain() {
     for (let q=firstQ;q<=lastQ;q++) {
       const entry=row.get(q);
       if (!entry) continue;
+      if (crop) {
+        const value=cropValue(cropRows?.get(r)?.get(q)?.[3],crop.index);
+        hexCorners(bins[cropBin(value,crop)],level,q,r);
+        continue;
+      }
       const value=isPopulation?populationDensity(population?.get(r)?.get(q)):entry[2];
       const threshold=value==null?-1:limits.findIndex(limit=>value<limit);
       const bin=value==null?5:threshold===-1?4:threshold;
@@ -169,6 +180,7 @@ function hoverHex(cell) {
 }
 function hexTooltip(cell) {
   const {entry,level}=cell;
+  if (hexView.metric==='crop') return cropHexTooltip(entry,level);
   if (hexView.metric==='population') {
     const population=hexView.populationRows.get(level.spacingKm)?.get(entry[1])?.get(entry[0]);
     const density=populationDensity(population);
@@ -194,7 +206,7 @@ function openHex(cell) {
     <ul class="metric-sources">${sourceMarkup(atlasSources.worldpop)}</ul>`:'';
   byId('hex-details-title').textContent=`约 ${level.spacingKm} 公里六角格`;
   const ratios=[['林地',forest],['耕地',crops],['城市用地',built],['水面',water],['其他地表',rest]];
-  byId('hex-details-content').innerHTML=`${estimated}<dl class="detail-lines">
+  byId('hex-details-content').innerHTML=`${hexView.metric==='crop'?cropHexDetails(q,r,level):estimated}<dl class="detail-lines">
     <div><dt>格点编号</dt><dd>${q}，${r}</dd></div>
     <div><dt>平均海拔</dt><dd>${elevation==null?'暂无样本':detailFormat.format(elevation)+' 米'}</dd></div>
     <div><dt>高程栅格样本</dt><dd>${dem} 个</dd></div>
@@ -210,6 +222,7 @@ function openHex(cell) {
 function setHexMetric(metric) {
   hexView.metric=metric;
   if (metric==='population') activateHexPopulation();
+  if (metric==='crop') activateCrops();
   if (layer==='hex') {
     updateLegend();
     queueDraw();

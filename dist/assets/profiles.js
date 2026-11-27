@@ -78,6 +78,26 @@ function profileHistory(region,profile) {
       <p class="profile-caption">表中年份按年鉴列出。<a href="${atlasSources.hainan.url}" target="_blank" rel="noopener noreferrer">海南统计年鉴 2024 表 3-12</a></p></details>`:''}</section>`;
 }
 
+function profileCensusDetails(profile) {
+  const sections=[];
+  if (profile?.occupationSample && profile.occupations) {
+    const labels=['机构负责人','专业技术人员','办事人员和有关人员','社会生产服务和生活服务人员','农林牧渔业生产及辅助人员','生产制造及有关人员','其他从业人员'];
+    const entries=labels.map((name,index)=>[name,profile.occupations[index]]).filter(([,count])=>count!=null);
+    sections.push(`<section class="profile-section"><h3>就业职业</h3><p class="profile-caption">2020 年七普长表 · 有职业记录 ${profilePopulation.format(profile.occupationSample)} 人</p>
+      ${profileBarList(entries,profile.occupationSample,'人')}</section>`);
+  }
+  if (profile?.registration) {
+    const labels=['本县其他乡镇或街道','本省其他县','省外'];
+    sections.push(`<section class="profile-section"><h3>户口登记地在外乡镇或街道</h3>
+      <p class="profile-caption">2020 年普查 · 按登记地分组的人数</p>
+      <dl class="detail-lines">${labels.map((name,index)=>{
+        const count=profile.registration[index];
+        return `<div><dt>${name}</dt><dd>${count==null?'暂无列值':profilePopulation.format(count)+' 人'}</dd></div>`;
+      }).join('')}</dl></section>`);
+  }
+  return sections.join('');
+}
+
 function regionProfileMarkup(region) {
   const profile=region.profile;
   const universities=region.universities;
@@ -89,6 +109,7 @@ function regionProfileMarkup(region) {
     ${profile?profileIndustry(region,profile):''}
     ${ageEntries.length?`<section class="profile-section"><h3>人口年龄</h3><p class="profile-caption">2020 年常住人口 · 全数普查</p>${profileBarList(ageEntries,profile.age.reduce((a,b)=>a+b),'人')}</section>`:''}
     ${educationEntries.length?`<section class="profile-section"><h3>受教育程度</h3><p class="profile-caption">2020 年七普 · 已列学历分项为分母</p>${profileBarList(educationEntries,profile.education.reduce((a,b)=>a+b),'人')}</section>`:''}
+    ${profileCensusDetails(profile)}
     ${universities?`<section class="profile-section"><h3>普通高等学校</h3><p class="profile-caption">2026 年 6 月 17 日 · 机构名录</p><dl class="detail-lines">
       <div><dt>本科</dt><dd>${universities.undergraduate} 所</dd></div><div><dt>高职（专科）</dt><dd>${universities.vocational} 所</dd></div>
       <div><dt>第二轮“双一流”民用高校</dt><dd>${universities.double_first_class} 所</dd></div></dl>
