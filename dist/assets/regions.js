@@ -5,14 +5,21 @@ const geography = {
   cityMarkers:new Map(), visible:[], rankingLayer:'population', page:0
 };
 const rankPageSize = 20;
+const regionBlockBatchSize = 4;
+const regionBlocks = {pending:new Map(),loaded:new Set(),size:new Map(),scope:[],view:null};
+const emptyRegionPath = new Path2D();
 
 function initializeRegions(data) {
   Object.assign(atlasSources,data.economySources);
   geography.censusProfile = data.censusProfile;
+  geography.coverage = data.coverage;
+  regionBlocks.revision = data.blockRevision;
   geography.all = data.regions;
   geography.byId = new Map(data.regions.map(region => [String(region.id),region]));
   geography.byLevel = new Map(Object.keys(levelLabels).map(level => [level, data.regions.filter(region => region.level === level)]));
   for (const region of data.regions) {
+    region.metrics ??= {};
+    if (region.block) regionBlocks.size.set(region.block,(regionBlocks.size.get(region.block)??0)+1);
     if (region.parent == null) continue;
     const siblings = geography.children.get(region.parent) ?? [];
     siblings.push(region);
@@ -38,12 +45,71 @@ function initializeRegions(data) {
   refreshActiveRegions();
 }
 
+function loadRegionBlock(block) {
+  if (regionBlocks.loaded.has(block)) return Promise.resolve();
+  if (!regionBlocks.pending.has(block)) {
+    const url = `assets/region-data/${block}.bin?v=${regionBlocks.revision}`;
+    const pending = loadGzipData(null,url).then(rows => {
+      if (!Array.isArray(rows) || rows.length!==regionBlocks.size.get(block) ||
+          new Set(rows.map(row=>row.id)).size!==rows.length ||
+          rows.some(row=>getRegion(row.id)?.block!==block)) throw new Error('区划数据与索引不匹配');
+      for (const row of rows) Object.assign(getRegion(row.id),row);
+      regionBlocks.loaded.add(block);
+    }).finally(()=>regionBlocks.pending.delete(block));
+    regionBlocks.pending.set(block,pending);
+  }
+  return regionBlocks.pending.get(block);
+}
+
+function regionScopeReady() {
+  return regionBlocks.scope.every(block=>regionBlocks.loaded.has(block));
+}
+
+function showRegionLoad(request) {
+  byId('region-load').hidden = !request;
+  byId('region-load-status').textContent = !request ? '' : request.error ? '区划数据载入失败。' : '正在载入当前区划数据…';
+  byId('region-load-retry').hidden = !request?.error;
+}
+
+function syncRegionView() {
+  if (!regionBlocks.revision) return null;
+  const chosen = selected?.type==='region' || panelMode==='details' ? selectedRegion()?.block : null;
+  const desired = [...new Set([...regionBlocks.scope,chosen])].filter(Boolean);
+  const required = desired.filter(block=>!regionBlocks.loaded.has(block));
+  const key = required.length ? desired.sort().join(',') : '';
+  if (key === (regionBlocks.view?.key??'')) return regionBlocks.view;
+  const request = key ? {key,error:false} : null;
+  regionBlocks.view = request;
+  showRegionLoad(request);
+  if (request) queueMicrotask(async () => {
+    // Topic changes may update scope and selection several times in one action.
+    try {
+      for (let offset=0;offset<required.length;offset+=regionBlockBatchSize) {
+        if (regionBlocks.view!==request) return;
+        const batch = required.slice(offset,offset+regionBlockBatchSize);
+        await Promise.all(batch.map(loadRegionBlock));
+      }
+    } catch (error) {
+      request.error = true;
+      console.error(error);
+    }
+    if (regionBlocks.view!==request) return;
+    if (request.error) showRegionLoad(request);
+    else syncRegionView();
+    updateLegend();
+    renderPanel();
+    queueDraw();
+  });
+  return request;
+}
+
 function getRegion(id) {
   return geography.byId.get(String(id));
 }
 function getRegionPath(region) {
   if (!region.shape) {
     const source = region.level === 'province' ? atlas.provinces.find(p => p.id === region.id).path : region.path;
+    if (!source) return emptyRegionPath;
     region.shape = new Path2D(source);
   }
   return region.shape;
@@ -66,6 +132,7 @@ function refreshActiveRegions() {
   const pool = geography.byLevel.get(geography.level);
   geography.visible = parent ? pool.filter(region => region.parent === parent.id
     || getRegion(region.parent)?.parent === parent.id) : pool;
+  regionBlocks.scope = [...new Set([parent?.block,...geography.visible.map(region=>region.block)].filter(Boolean))];
   geography.page = 0;
   document.querySelectorAll('[data-level]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.level === geography.level)));
@@ -76,6 +143,7 @@ function refreshActiveRegions() {
   trail.hidden = !parent;
   trail.innerHTML = parent ? `<button type="button" data-scope-home>全国</button>
     ${[...namedAncestors(parent),parent].map(item => `<span aria-hidden="true">›</span><button type="button" data-scope-id="${item.id}"${item===parent?' aria-current="location"':''}>${item.short}</button>`).join('')}` : '';
+  syncRegionView();
   updateLegend();
   if (isHazardLayer()) {
     hazardState[layer].page=0;
@@ -165,7 +233,7 @@ function intersectsView(region, viewport) {
   return r>=x0 && b>=y0 && l<=x1 && t<=y1;
 }
 function renderAreaLayer() {
-  if (isTransportPointLayer()) return;
+  if (isTransportPointLayer() || !regionScopeReady()) return;
   const {width,height,scale} = view;
   const start = worldAt(0,0);
   const end = worldAt(width,height);
@@ -203,7 +271,7 @@ function renderRegionBoundaries() {
   const end = worldAt(width,height);
   const viewport = [start.x,start.y,end.x,end.y];
   const thematic = Boolean(indicatorSpecs[layer]);
-  if (geography.level !== 'province') {
+  if (geography.level !== 'province' && regionScopeReady()) {
     context.strokeStyle = thematic ? '#171d1c91' : '#e4d6b06b';
     context.lineWidth = (geography.parent ? 1 : .6)/scale;
     for (const region of geography.visible) {
@@ -217,7 +285,7 @@ function renderRegionBoundaries() {
   }
 }
 function renderRegionCaptions() {
-  if (isTransportPointLayer()) return false;
+  if (isTransportPointLayer() || !regionScopeReady()) return false;
   const {scale,x,y,width,height} = view;
   if (!indicatorSpecs[layer] && !geography.parent && geography.level==='province') return false;
   const font = width<600 ? 10 : 12;
@@ -245,6 +313,7 @@ function renderRegionCaptions() {
   return true;
 }
 function findRegion(x,y) {
+  if (!regionScopeReady()) return null;
   if (!geography.parent && (x<0 || y<0 || x>atlas.width || y>atlas.height)) return null;
   const inside = item => {
     const [l,t,r,b] = item.bounds;
@@ -379,9 +448,18 @@ function renderRegionProfile() {
         `<div><dt><button type="button" data-show-metric="${key}">${meta.name}</button><small>${indicatorYear(meta,region.level)}</small></dt>
           <dd>${indicatorValue(region.metrics[meta.property],meta)}</dd></div>`).join('')}</dl></details>`;
     }).join('')}</div>`;
+  if (geography.restoreCropRegion===region.id) {
+    geography.restoreCropRegion = undefined;
+    byId('crop-region-profile').open = true;
+  }
 }
 
 function bindRegionFeatures() {
+  byId('region-load-retry').addEventListener('click',() => {
+    regionBlocks.view = null;
+    showRegionLoad(null);
+    renderPanel();
+  });
   byId('themes').addEventListener('click',() => { if (atlas) { renderThemePicker(); byId('theme-picker').showModal(); } });
   byId('theme-options').addEventListener('click',event => {
     const button = event.target.closest('[data-theme]');

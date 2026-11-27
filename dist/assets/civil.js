@@ -11,7 +11,7 @@ const civilLayers = {
   university:{name:'“双一流”高校',color:'#e9ca97',origin:'第二轮名单 · 民用高校代表点'},
   station:{name:'铁路站点名录',color:'#bdbadb',origin:'GeoNames · 含历史名称或站点'}
 };
-const civil = {data:null, points:[], path:{}, active:new Set(), pixels:[], error:false};
+const civil = {data:null, points:[], path:{}, active:new Set(), pixels:[], loading:false, error:false};
 const civilNaturalEarth='https://www.naturalearthdata.com/downloads/10m-cultural-vectors/';
 const civilPowerSource='https://datasets.wri.org/dataset/globalpowerplantdatabase';
 const civilHeritageSource='https://whc.unesco.org/en/list/';
@@ -19,6 +19,9 @@ const textHTML = value => String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;'
 const formatCivil = (value,unit) => value==null?'暂无数据':`${detailFormat.format(value)} ${unit}`;
 
 async function initializeCivil() {
+  if (civil.data || civil.loading) return;
+  civil.loading = true;
+  civil.error = false;
   try {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
@@ -35,8 +38,11 @@ async function initializeCivil() {
       civil.path[type]={main:new Path2D(group.main),extra:new Path2D(group.extra)};
     }
   } catch (error) {
+    civil.data=null;
     civil.error=true;
     console.error(error);
+  } finally {
+    civil.loading=false;
   }
   initializeKnowledgeSites();
   if (byId('objects-dialog').open) renderObjectSettings();
@@ -229,7 +235,9 @@ function openCivilObject(item) {
 function renderObjectSettings() {
   const form=byId('object-layers');
   if (!civil.data) {
-    form.querySelector('#civil-layers').textContent=civil.error?'地图对象载入失败。':'正在载入地图对象。';
+    form.querySelector('#civil-layers').innerHTML=civil.error
+      ? '<p role="status">地图对象载入失败。</p><button type="button" class="utility-button" data-civil-retry>重试</button>'
+      : '<p role="status">正在载入地图对象。</p>';
     return;
   }
   form.querySelector('#civil-layers').innerHTML=Object.entries(civilLayers).map(([key,meta])=>
@@ -255,9 +263,15 @@ function bindCivil() {
   byId('objects-button').addEventListener('click',()=>{
     renderObjectSettings();
     byId('objects-dialog').showModal();
+    initializeCivil();
   });
   byId('object-search').addEventListener('input',refreshObjectSearch);
   byId('object-layers').addEventListener('click',event=>{
+    if (event.target.closest('[data-civil-retry]')) {
+      initializeCivil();
+      renderObjectSettings();
+      return;
+    }
     const button=event.target.closest('[data-civil]');
     if (!button) return;
     const key=button.dataset.civil;
@@ -278,5 +292,4 @@ function bindCivil() {
     centerAt(...item.position,Math.max(view.scale,view.min*4.5),false);
     openCivilObject(item);
   });
-  initializeCivil();
 }

@@ -88,6 +88,7 @@ function dashboardFacilityCards() {
 function renderDashboard() {
   explorer.plot?.observer.disconnect();
   const topic=dashboardTopics[dashboard.topic];
+  if (dashboard.topic==='facilities' && !civil.error) initializeCivil();
   if (dashboard.topic==='resources') {
     if (!cropView.error) activateCrops();
     if (!cropView.adminError) activateCropAdmin();

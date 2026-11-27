@@ -461,6 +461,11 @@ function updateLegend() {
   if (spec) {
     const breaks = indicatorBreaks(spec,geography.level);
     const points=isTransportPointLayer();
+    if (!points && !regionScopeReady()) {
+      byId('map-kicker').textContent = spec.name;
+      byId('legend').textContent = spec.name;
+      return;
+    }
     const visibleRegions=points?transportPointRegions():geography.visible;
     if (isRosterLayer()) {
       items=rosterLegend;
@@ -669,6 +674,15 @@ function select(type,index) {
 function renderPanel() {
   if (!atlas) return;
   panelBody.scrollTop = 0;
+  const regionRequest = syncRegionView();
+  if (regionRequest && (panelMode==='details' || panelMode==='ranking' || explorerActive())) {
+    if (explorerActive()) {
+      explorer.plot?.observer.disconnect();
+      explorer.drag = null;
+    }
+    panelBody.innerHTML=`<p class="no-stat">${regionRequest.error?'区划数据载入失败，请重试。':'正在载入当前区划数据…'}</p>`;
+    return;
+  }
   if (panelMode === 'ranking') renderRanking();
   else if (panelMode === 'rail') renderRailPanel();
   else if (panelMode === 'airRoutes') renderAirRoutesPanel();
@@ -1068,7 +1082,7 @@ const atlasData = embedded ? Promise.resolve().then(() => JSON.parse(embedded.te
   });
 
 async function loadGzipData(templateId,url,signal) {
-  const embeddedData = byId(templateId).content.querySelector('script');
+  const embeddedData = templateId && byId(templateId).content.querySelector('script');
   let compressed;
   if (embeddedData) {
     const bytes = Uint8Array.from(atob(embeddedData.textContent),char => char.charCodeAt(0));
@@ -1081,7 +1095,7 @@ async function loadGzipData(templateId,url,signal) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=38');
+const adminData = loadGzipData('offline-regions','assets/regions-index.bin?v=38.3');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

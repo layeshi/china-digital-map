@@ -107,7 +107,9 @@ function openIndicatorSource(key,level = geography.level,id = null) {
   const visible=points||level!==geography.level?nationwide:geography.visible;
   const region=id==null?null:getRegion(id);
   const sourceRows=region?[region]:visible;
-  const count=rows=>rows.filter(row=>Number.isFinite(row.metrics[meta.property])).length;
+  const nationwideCount = !points && geography.coverage?.[level];
+  const count=rows=>rows===nationwide && nationwideCount ? (nationwideCount[meta.property]??0) :
+    rows.filter(row=>Number.isFinite(row.metrics[meta.property])).length;
   const title=points?'统计城市':visible===nationwide?'全国':geographyName();
   const scopeLabel=points?'点位':levelLabels[level];
   byId('indicator-source-title').textContent=meta.name;
@@ -312,6 +314,7 @@ function restoreSharedView() {
   selected=region?{type:'region',index:region.id}:{type:'city',index:city<0?0:city};
   citiesOn=state.get('cities')!=='0';
   civil.active = new Set((state.get('objects')??'').split(',').filter(key=>Object.hasOwn(civilLayers,key)));
+  if (civil.active.size) initializeCivil();
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
@@ -548,7 +551,10 @@ function restoreSharedView() {
   } else {
     showPanel(state.get('panel')==='ranking'?'ranking':'details',Boolean(region || city>=0));
     const cropProfile=byId('crop-region-profile');
-    if (state.get('cropRegion')==='1'&&cropProfile) cropProfile.open=true;
+    if (state.get('cropRegion')==='1') {
+      if (cropProfile) cropProfile.open=true;
+      else geography.restoreCropRegion=selectedRegion()?.id;
+    }
   }
   const at=(state.get('at')??'').split(',').map(Number);
   if (at.length===3 && at.every(Number.isFinite) && at[2]>0) {

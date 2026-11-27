@@ -17,6 +17,7 @@ function activateKnowledge() {
   if (knowledgeMode()==='research') { activateUniversityResearch(); return; }
   if (knowledgeMode()==='sites') {
     if (typeof knowledge.focus!=='string') knowledge.focus=null;
+    initializeCivil();
     return;
   }
   if (typeof knowledge.focus!=='number') knowledge.focus=null;

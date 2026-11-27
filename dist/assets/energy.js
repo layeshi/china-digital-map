@@ -32,6 +32,7 @@ const energyValue=(key,record)=>{
 function activateEnergy() {
   if (energyMode()==='plants') {
     if (typeof energy.focus!=='string') energy.focus=null;
+    initializeCivil();
     preparePowerPlants();
     return;
   }

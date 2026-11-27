@@ -99,7 +99,8 @@ function renderExplorer() {
   plotCanvas.addEventListener('pointercancel', cancelScatter);
   plotCanvas.addEventListener('pointerleave', () => {
     if (!explorer.drag) setExplorerHover(null);
-    byId('scatter-tip').hidden = true;
+    const tip = byId('scatter-tip');
+    if (tip) tip.hidden = true;
   });
   byId('explorer-query').addEventListener('input',event=>{
     explorer.query = event.target.value.trim();
@@ -386,6 +387,7 @@ function setExplorerHover(id) {
   if (!comparingActive() || explorer.hover===id) return;
   explorer.hover=id;
   const table=byId('explorer-table');
+  if (!table) return;
   table.querySelector('tr.hot')?.classList.remove('hot');
   if (id!=null) table.querySelector(`[data-explorer-id="${id}"]`)?.classList.add('hot');
   drawScatter();
@@ -404,7 +406,7 @@ function chooseExplorerRegion(id,locate = false) {
 }
 
 function drawExplorerOnMap() {
-  if (!comparingActive()) return;
+  if (!comparingActive() || !regionScopeReady()) return;
   const {scale,width,height}=view;
   const a=worldAt(0,0),b=worldAt(width,height);
   const box=[a.x,a.y,b.x,b.y];
