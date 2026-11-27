@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#131b1b">
+<meta name="description" content="用六角格探索中国地形、城市、人口与经济的交互图册。">
+<title>华夏图志 · 中国六角地图</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a4b787'/%3E%3Cpath d='M5 23l7-12 4 6 5-9 6 15z' fill='none' stroke='%231e2a20' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="i-brand" viewBox="0 0 36 36"><path d="M18 2 32 10v16l-14 8L4 26V10z"/><path d="m7 24 7-11 4 6 5-10 6 15M10 27h15m-12-8 1 1 2-1m5-4 2 1 2-1"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-1 .7-1.5 1.3-1.5 2.6M12 17h.01"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 5a3 3 0 0 1 0 6m1 3a4 4 0 0 1 4 4v2"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 4 16 4 16 0V6M4 12v6c0 4 16 4 16 0v-6"/></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m2.5 19.5 7-13 4 7 2.5-4 5.5 10zM7.2 11l2.3 2.2 2.1-2.1"/></symbol>
+  <symbol id="i-water" viewBox="0 0 24 24"><path d="M2.5 7c2.7 0 2.7-2 5.5-2s2.7 2 5.5 2 2.7-2 5.5-2c.9 0 1.7.3 2.5.7M2.5 13c2.7 0 2.7-2 5.5-2s2.7 2 5.5 2 2.7-2 5.5-2c.9 0 1.7.3 2.5.7M2.5 19c2.7 0 2.7-2 5.5-2s2.7 2 5.5 2 2.7-2 5.5-2c.9 0 1.7.3 2.5.7"/></symbol>
+  <symbol id="i-pins" viewBox="0 0 24 24"><path d="M19 9a7 7 0 1 0-14 0c0 4.4 7 12 7 12s7-7.6 7-12z"/><circle cx="12" cy="9" r="2"/></symbol>
+  <symbol id="i-fit" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5zM4 20h16M6 9v8m6-8v8m6-8v8"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m5 4V8m5 8V5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-2-1-6-1-9 2zm0 0v14M6 8l3 1m-3 3 3 1m6-4 3-1m-3 5 3-1"/></symbol>
+</svg>
+
+<header class="topbar">
+  <button type="button" id="home" class="brand" aria-label="华夏图志，返回全国视图">
+    <span class="brand-icon"><svg><use href="#i-brand"/></svg></span>
+    <span><strong>华夏图志</strong><small>中国六角地图</small></span>
+  </button>
+  <div class="indicators" aria-label="全国概况">
+    <button type="button" id="region-overview" class="indicator"><span class="indicator-icon"><svg><use href="#i-map"/></svg></span><span><b>34</b><small>省级地区</small></span></button>
+    <button type="button" id="pop-overview" class="indicator"><span class="indicator-icon jade"><svg><use href="#i-users"/></svg></span><span><b>14.12<span> 亿</span></b><small>大陆人口 · 2020</small></span></button>
+    <button type="button" id="gdp-overview" class="indicator"><span class="indicator-icon gold"><svg><use href="#i-coins"/></svg></span><span><b>134.81<span> 万亿元</span></b><small>国内生产总值 · 2024</small></span></button>
+  </div>
+  <div class="header-actions">
+    <div class="search">
+      <svg aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="search" autocomplete="off" placeholder="搜索城市或省区" aria-label="搜索城市或省区" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results">
+      <kbd>/</kbd>
+      <div id="results" class="results" role="listbox" aria-label="搜索结果" hidden></div>
+    </div>
+    <button id="help" type="button" class="icon-button help-button" title="使用说明和数据来源" aria-label="使用说明和数据来源"><svg><use href="#i-help"/></svg></button>
+  </div>
+</header>
+
+<main class="workspace">
+  <section class="map" id="map" aria-label="交互地图">
+    <canvas id="terrain" role="img" aria-label="六角地形底图"></canvas>
+    <div id="map-labels" class="map-labels"></div>
+    <div class="map-shading" aria-hidden="true"></div>
+    <div class="map-heading"><span id="map-kicker">六角地形图</span><h1>中国全境</h1><p>拖动探索 <i></i> 滚动缩放</p></div>
+    <div class="compass" aria-hidden="true"><span>北</span><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="M26 2v7m0 34v7M2 26h7m34 0h7"/><path d="m26 9-8 25 8-5 8 5z" class="needle"/><path d="M26 9v20l8 5z" class="needle-shade"/></svg></div>
+    <div id="map-tip" class="map-tip" aria-hidden="true" hidden></div>
+    <div id="load-status" class="load-status" role="status">正在绘制地图</div>
+    <div class="map-tools" aria-label="地图视角">
+      <button type="button" id="zoom-in" class="icon-button" title="放大（+）" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
+      <button type="button" id="zoom-out" class="icon-button" title="缩小（−）" aria-label="缩小"><svg><use href="#i-minus"/></svg></button>
+      <button type="button" id="fit" class="icon-button" title="返回全国视图（0）" aria-label="返回全国视图"><svg><use href="#i-fit"/></svg></button>
+    </div>
+    <figure class="south-inset" aria-label="南海诸岛附图"><canvas id="south" width="288" height="214"></canvas><figcaption>南海诸岛</figcaption></figure>
+    <div class="map-bottom">
+      <div class="map-legend" id="legend"></div>
+      <div class="scale" aria-label="近似比例尺"><span id="scale-bar"></span><b id="scale-text"></b></div>
+    </div>
+    <nav class="layer-bar" aria-label="地图图层">
+      <button class="layer" type="button" data-layer="terrain" aria-pressed="true"><svg><use href="#i-mountain"/></svg>地形</button>
+      <button class="layer" type="button" data-layer="population" aria-pressed="false"><svg><use href="#i-users"/></svg>人口</button>
+      <button class="layer" type="button" data-layer="economy" aria-pressed="false"><svg><use href="#i-coins"/></svg>经济</button>
+      <button class="layer" type="button" data-layer="waters" aria-pressed="false"><svg><use href="#i-water"/></svg>水系</button>
+      <span class="tool-divider"></span>
+      <button class="layer layer-toggle" type="button" id="toggle-cities" aria-pressed="true" aria-label="显示城市" title="显示或隐藏城市"><svg><use href="#i-pins"/></svg><span>城市</span></button>
+    </nav>
+  </section>
+
+  <aside class="sidebar" id="sidebar" aria-label="地图资料">
+    <header class="side-tabs">
+      <button type="button" data-panel="details" aria-pressed="true"><svg><use href="#i-pins"/></svg>地点档案</button>
+      <button type="button" data-panel="ranking" aria-pressed="false"><svg><use href="#i-chart"/></svg>地区排行</button>
+      <button type="button" class="icon-button close-sheet" id="close-sheet" aria-label="关闭资料"><svg><use href="#i-close"/></svg></button>
+    </header>
+    <div id="panel-body" class="panel-body"></div>
+    <div class="navigator">
+      <div class="nav-title"><strong>全图导航</strong><span>点击定位</span></div>
+      <button type="button" class="minimap" id="minimap" aria-label="全图导航，按回车返回全国视图"><canvas id="mini-canvas"></canvas></button>
+    </div>
+    <footer class="source-bar"><button type="button" id="sources"><svg><use href="#i-book"/></svg>数据来源与说明</button></footer>
+  </aside>
+</main>
+
+<button class="mobile-ranking" id="mobile-ranking" type="button" aria-label="查看地区排行"><svg><use href="#i-chart"/></svg></button>
+<dialog id="about" aria-labelledby="about-title">
+  <div class="dialog-head"><h2 id="about-title">使用说明与数据来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></form></div>
+  <div class="dialog-content">
+    <h3>地图操作</h3><p>拖动平移，滚轮或双指缩放。点击城市或省区查看档案，切换地形、人口、经济和水系图层。键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国视图。</p>
+    <h3>来源与口径</h3>
+    <ul>
+      <li><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">阿里云 DataV.GeoAtlas</a> 提供中国省级轮廓，用于游戏风格的地理示意。</li>
+      <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">地形瓦片公开数据</a> 提供高程。地形着色经过艺术化处理，城市高程是中心点附近的格网估计。</li>
+      <li><a href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/" target="_blank" rel="noopener">Natural Earth</a> 提供主要河流、湖泊和周边陆地轮廓。水系图仅显示该数据集收录的代表性水体。</li>
+      <li><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html" target="_blank" rel="noopener">第七次全国人口普查公报</a> 提供大陆 31 个省级地区 2020 年常住人口。</li>
+      <li><a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg" target="_blank" rel="noopener">《中国统计年鉴 2025》表 3-9</a> 提供 2024 年地区生产总值初步核算值。顶部全国值取<a href="https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html" target="_blank" rel="noopener">国家统计局最终核实公告</a>。港澳台未纳入这两组省级统计。</li>
+    </ul>
+    <p>交互创意参考 <a href="https://karpathy.ai/usaciv/" target="_blank" rel="noopener">Karpathy 的美国六角地图</a>。</p>
+  </div>
+</dialog>
+<template id="offline-data"></template>
+</body>
+</html>
