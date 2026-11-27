@@ -27,7 +27,7 @@ function prepareCatalog() {
   catalogState.error=false;
   catalogState.load=Promise.resolve().then(async()=>{
     const embed=byId('offline-catalog').content.querySelector('script');
-    const data=embed?JSON.parse(embed.textContent):await fetch('assets/catalog.json?v=34').then(response=>{
+    const data=embed?JSON.parse(embed.textContent):await fetch('assets/catalog.json?v=35').then(response=>{
       if (!response.ok) throw new Error('数据目录载入失败');
       return response.json();
     });
@@ -62,7 +62,7 @@ function bindCatalog() {
     button.disabled=true;
     try {
       const embedded=byId(item.download.template).content.querySelector('script');
-      const bytes=embedded?Uint8Array.from(atob(embedded.textContent.trim()),char=>char.charCodeAt(0)):await fetch('assets/'+item.asset+'?v=34').then(response=>{
+      const bytes=embedded?Uint8Array.from(atob(embedded.textContent.trim()),char=>char.charCodeAt(0)):await fetch('assets/'+item.asset+'?v=35').then(response=>{
         if (!response.ok) throw new Error('派生数据载入失败');
         return response.arrayBuffer();
       });

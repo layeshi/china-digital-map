@@ -23,7 +23,7 @@ function activateKnowledge() {
   knowledge.last[knowledgeMode()]=layer;
   if (knowledge.data || knowledge.loading) return;
   knowledge.error=false;
-  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=34').then(data=>{
+  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=35').then(data=>{
     knowledge.data=data;
   }).catch(()=>{
     knowledge.error=true;

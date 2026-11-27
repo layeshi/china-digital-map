@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=34`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=35`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -87,7 +87,7 @@ function publicServiceValue(value,column) {
 }
 
 function serviceColumnAtLevel(data,column,level) {
-  const decimals=data.displayDecimals?.[level];
+  const decimals=column.decimalsByLevel?.[level]??data.displayDecimals?.[level];
   return Number.isInteger(decimals)?{...column,decimals}:column;
 }
 
@@ -108,9 +108,9 @@ function publicServiceColumnGroups(columns) {
 function renderAnnualSeries(title,entries,selectedYear,format) {
   const maximum=Math.max(0,...entries.map(({value})=>Number.isFinite(value)?value:0));
   return `<section class="annual-series"><h3>${textHTML(title)}</h3><ol>
-    ${entries.map(({year,value,label,annotation})=>`<li${year===selectedYear?' class="current-year"':''}>
+    ${entries.map(({year,value,label,annotation,formatted})=>`<li${year===selectedYear?' class="current-year"':''}>
       <span>${textHTML(label??year)}</span><i aria-hidden="true" style="--year-fill:${maximum>0&&Number.isFinite(value)?Math.max(0,value/maximum*100):0}%"></i>
-      <b>${textHTML(format(value))}${annotation?`<small>${textHTML(annotation)}</small>`:''}</b></li>`).join('')}</ol></section>`;
+    <b>${textHTML(formatted??format(value))}${annotation?`<small>${textHTML(annotation)}</small>`:''}</b></li>`).join('')}</ol></section>`;
 }
 
 function publicServiceRows(data,topic) {
@@ -351,7 +351,6 @@ function openPublicServiceRegion(region,locate=false) {
   const province=namedAncestors(region).find(parent=>parent.level==='province');
   const reference=data.scopeSources?.[province?.id]??data.source;
   const scopedSource=serviceColumnSource(data,column,region.level)??reference;
-  const regionColumn=serviceColumnAtLevel(data,column,region.level);
   const referenceEntries=selectedColumns.map(column=>{
     const local=(topic.recordSources||topic.monitoring)?atlasSources[region.localSources?.[column.key]]:null;
     const source=local?{title:local.name,url:local.url,publisher:local.owner}:serviceColumnSource(data,column,region.level)??reference;
@@ -362,6 +361,7 @@ function openPublicServiceRegion(region,locate=false) {
   byId('public-service-title').textContent=`${region.name} · ${topic.label}`;
   const series=data.years?.length>1?data.columns.filter(entry=>entry.baseKey===column.baseKey).map(entry=>({
     year:entry.year,value:row[entry.key],
+    formatted:publicServiceValue(row[entry.key],serviceColumnAtLevel(data,entry,region.level)),
     annotation:data.coverage?'有效面积 '+coverageAreaText(airQualityCoverage(data,region.id,entry.year)):null,
   })):[];
   const sample=topic.allLevels?airQualityCoverage(data,region.id,column.year):null;
@@ -381,7 +381,7 @@ function openPublicServiceRegion(region,locate=false) {
       查看${textHTML(item.heading)}</button>`).join('')}
     ${[...sections].map(([name,columns])=>`<section class="service-details-section"><h3>${textHTML(name)}</h3>
     <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],serviceColumnAtLevel(data,column,region.level))}</dd></div>`).join('')}</dl></section>`).join('')}
-    ${series.length?renderAnnualSeries(column.name,series,column.year,value=>publicServiceValue(value,regionColumn)):''}
+    ${series.length?renderAnnualSeries(column.name,series,column.year):''}
     ${earlier.length?`<details class="service-turnover"><summary>上一版报告的同年原值</summary>
       <dl class="detail-lines">${earlier.map(column=>{
         const {value,source}=previous[column.key];
