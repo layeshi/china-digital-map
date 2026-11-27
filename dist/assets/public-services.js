@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=31`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=32`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -53,7 +53,8 @@ function withinPublicServiceLayer(next) {
   if (!current) return;
   if (current.allLevels) {
     publicServiceSelection.scopePage=0;
-    if (current.scope&&publicServiceMode()!==publicServiceMode(next)&&!parentWithinStatisticScope(current.scope)) {
+    if (current.scope&&publicServiceMode()!==publicServiceMode(next)&&
+        (!parentWithinStatisticScope(current.scope)||(current.levels&&!current.levels.includes(geography.level)))) {
       drillRegion(getRegion(current.scope));
     }
     setLayer(next);
@@ -367,12 +368,16 @@ function openPublicServiceRegion(region,locate=false) {
   const earlier=selectedColumns.filter(column=>previous?.[column.key]);
   const childLevels=geography.children.get(region.id)?.map(child=>child.level)??[];
   const canDrill=topic.allLevels&&childLevels.some(level=>!topic.levels||topic.levels.includes(level));
+  const related=Object.entries(localServiceTopics).filter(([key,item])=>key!==publicServiceMode()&&
+    item.scope===region.id&&region.level==='city'&&item.levels?.includes('county'));
   const drillLabel=topic.family==='local-services'?'查看下辖区域统计':'查看下辖区域空气质量';
   const rowNotes=[...(data.annotations?.[String(region.id)]??[]),
     ...(data.annotationsByYear?.[String(region.id)]?.[column.year]??[])];
   byId('public-service-content').innerHTML=`<p class="profile-caption">${textHTML(column.year?`${column.year} 年`:topic.period)} · ${textHTML(scopedSource.publisher)}</p>
     ${sample?`<p class="profile-caption">有效格网面积 ${coverageAreaText(sample)} · ${fullServiceNumber.format(sample.validCells)} / ${fullServiceNumber.format(sample.sampleCells)} 个格点</p>`:''}
     ${canDrill?`<button type="button" class="utility-button" ${topic.family==='local-services'?'data-service-drill':'data-air-quality-drill'}="${textHTML(region.id)}">${drillLabel}</button>`:''}
+    ${related.map(([,item])=>`<button type="button" class="utility-button" data-linked-local-service="${textHTML(item.defaultKey)}">
+      查看${textHTML(item.heading)}</button>`).join('')}
     ${[...sections].map(([name,columns])=>`<section class="service-details-section"><h3>${textHTML(name)}</h3>
     <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],serviceColumnAtLevel(data,column,region.level))}</dd></div>`).join('')}</dl></section>`).join('')}
     ${series.length?renderAnnualSeries(column.name,series,column.year,value=>publicServiceValue(value,regionColumn)):''}
@@ -394,6 +399,12 @@ function bindPublicServices() {
     if (event.target.closest('#public-service-show-panel')) showPanel('publicServices');
   });
   byId('public-service-content').addEventListener('click',event=>{
+    const linked=event.target.closest('[data-linked-local-service]')?.dataset.linkedLocalService;
+    if (linked&&isPublicServiceLayer(linked)) {
+      byId('public-service-detail').close();
+      withinPublicServiceLayer(linked);
+      return;
+    }
     const button=event.target.closest('[data-air-quality-drill],[data-service-drill]');
     if (!button||!statisticTopic()?.allLevels) return;
     const region=getRegion(button.dataset.serviceDrill??button.dataset.airQualityDrill);

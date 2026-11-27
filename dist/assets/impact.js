@@ -16,7 +16,7 @@ function activateImpact() {
   if (impact.data[mode] || impact.loading.has(mode)) return;
   impact.errors.delete(mode);
   impact.loading.add(mode);
-  loadGzipData(asset.template,`assets/${asset.file}?v=31`).then(data => {
+  loadGzipData(asset.template,`assets/${asset.file}?v=32`).then(data => {
     impact.data[mode]=data;
     if (mode==='cases' && !data.cases.some(item=>item.id===impact.focus)) impact.focus=null;
   }).catch(() => impact.errors.add(mode)).finally(() => {

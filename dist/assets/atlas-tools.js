@@ -233,6 +233,11 @@ function sharedViewURL() {
       state.set('poyangMetric',poyangStudy.metric);
       if (poyangStudy.depth!=='all') state.set('poyangDepth',poyangStudy.depth);
     }
+    if (surfaceWater.mode==='poyangFlood') {
+      state.set('floodYear',floodStudy.year);
+      state.set('floodMetric',floodStudy.metric);
+      if (floodStudy.query) state.set('floodQuery',floodStudy.query);
+    }
     if (surfaceWater.focus) state.set('waterFocus',surfaceWater.focus);
   }
   if (legendBand!==null) state.set('band',legendBand);
@@ -326,6 +331,14 @@ function restoreSharedView() {
     if (Object.hasOwn(waterModes,mode)) surfaceWater.mode=mode;
     surfaceWater.focus=/^[a-z0-9_-]{1,40}$/i.test(focus??'')?focus:null;
     surfaceWater.date=/^2014-\d{2}-\d{2}$/.test(date??'')?date:'all';
+    if (surfaceWater.mode==='poyangFlood') {
+      const metric=state.get('floodMetric');
+      floodStudy.year=state.get('floodYear')==='2021'?2021:2022;
+      floodStudy.metric=/^[a-zA-Z0-9_-]{1,40}$/.test(metric??'')?metric:'totalPhosphorus';
+      floodStudy.query=(state.get('floodQuery')??'').slice(0,60);
+      if (floodStudy.data&&!floodMetric()) floodStudy.metric=floodStudy.data.variables[0].key;
+      floodStudy.fitOnLoad=!state.has('at');
+    }
     if (surfaceWater.mode==='poyang') {
       const year=Number(state.get('poyangYear'));
       const metric=state.get('poyangMetric');
