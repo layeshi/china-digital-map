@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=28`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=29`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{

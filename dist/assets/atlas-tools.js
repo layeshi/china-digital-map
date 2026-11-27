@@ -161,6 +161,10 @@ function sharedViewURL() {
       state.set('commodityMetric',selected.column.key);
     }
   }
+  if (layer==='universityResearch') {
+    state.set('universityMetric',universityResearch.metric);
+    if (universityResearch.focus!==null) state.set('universityFocus',universityResearch.focus);
+  }
   if (isKnowledgeLayer(layer)) {
     if (knowledge.focus!==null) state.set('knowledgeFocus',knowledge.focus);
     if (layer==='knowledgeSites') {
@@ -216,6 +220,12 @@ function sharedViewURL() {
     state.set('waterYear',surfaceWater.year);
     state.set('waterMode',surfaceWater.mode);
     if (surfaceWater.mode==='samples') state.set('waterDate',surfaceWater.date);
+    if (surfaceWater.mode==='stations') {
+      if (waterStations.month) state.set('waterStationMonth',waterStations.month);
+      if (waterStations.metric) state.set('waterStationMetric',waterStations.metric);
+      if (waterStations.city!=='all') state.set('waterStationCity',waterStations.city);
+      if (waterStations.query) state.set('waterStationQuery',waterStations.query);
+    }
     if (surfaceWater.focus) state.set('waterFocus',surfaceWater.focus);
   }
   if (legendBand!==null) state.set('band',legendBand);
@@ -309,6 +319,17 @@ function restoreSharedView() {
     if (Object.hasOwn(waterModes,mode)) surfaceWater.mode=mode;
     surfaceWater.focus=/^[a-z0-9_-]{1,40}$/i.test(focus??'')?focus:null;
     surfaceWater.date=/^2014-\d{2}-\d{2}$/.test(date??'')?date:'all';
+    if (surfaceWater.mode==='stations') {
+      const month=state.get('waterStationMonth'), metric=state.get('waterStationMetric');
+      waterStations.city=(state.get('waterStationCity')??'all').slice(0,30);
+      waterStations.query=(state.get('waterStationQuery')??'').slice(0,70);
+      waterStations.month=/^\d{4}-\d{2}$/.test(month??'')?month:null;
+      if (/^[a-z0-9_-]{1,40}$/i.test(metric??'')) waterStations.metric=metric;
+      if (waterStations.data&&!waterStations.data.variables.some(item=>item.key===waterStations.metric)) {
+        waterStations.metric=waterStations.data.variables[0].key;
+      }
+      waterStations.fitOnLoad=!state.has('at');
+    }
   }
   if (isPublicServiceLayer(sharedLayer)) {
     const record=getRegion(state.get('publicServiceFocus'));
@@ -317,6 +338,11 @@ function restoreSharedView() {
     publicServiceSelection.commodities[publicServiceMode(sharedLayer)]={
       year:Number(commodityYear),metric:state.get('commodityMetric'),open:/^\d{4}$/.test(commodityYear??''),
     };
+  }
+  if (sharedLayer==='universityResearch') {
+    const metric=state.get('universityMetric'), school=state.get('universityFocus');
+    if (Object.hasOwn(universityResearchMetrics,metric)) universityResearch.metric=metric;
+    universityResearch.focus=/^university-\d{10}$/.test(school??'')?school:null;
   }
   if (isKnowledgeLayer(sharedLayer)) {
     const id=state.get('knowledgeFocus');

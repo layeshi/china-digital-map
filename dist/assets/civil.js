@@ -23,7 +23,7 @@ async function initializeCivil() {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
     else {
-      const response=await fetch('assets/civil.json?v=28');
+      const response=await fetch('assets/civil.json?v=29');
       if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
       civil.data=await response.json();
     }
@@ -78,7 +78,8 @@ function drawCivilPoints() {
   context.save();
   for (const item of civil.points) {
     if (!civil.active.has(item.kind) || (layer==='powerPlants' && item.kind==='power') ||
-        (layer==='knowledgeSites' && Object.hasOwn(knowledgePlaceGroups,item.kind))) continue;
+        (layer==='knowledgeSites' && Object.hasOwn(knowledgePlaceGroups,item.kind)) ||
+        (layer==='universityResearch' && item.kind==='university')) continue;
     const px=x+item.position[0]*scale,py=y+item.position[1]*scale;
     if (px<0 || py<0 || px>width || py>height) continue;
     const key=Math.floor(px/cell)+','+Math.floor(py/cell);

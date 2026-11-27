@@ -22,6 +22,7 @@ const layers = {
   hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   railLink: {title:'铁路直达联系',legend:'计划班次',items:railLegend},
   airRoutes: {title:'航空航段实绩',legend:'公开机场对统计',items:[['#8cd7e1','公开航段'],['#f1d694','原表列报机场']]},
+  universityResearch: {title:'高校科技支出决算',legend:'高校部门决算',items:[]},
   knowledgeSites: {title:'科教文化地标',legend:'名录代表点',items:[]},
   cityIndustry: {title:'城市产业',legend:'2020 年七普长表 · 特色行业分组',items:[]},
   urbanCenters: {title:'城市聚居区',legend:'2025 年 · GHS-UCDB',items:urbanLegend},
@@ -87,6 +88,7 @@ function setup(data, image, adminData) {
   bindResources();
   bindUrbanCenters();
   bindSurfaceWater();
+  bindWaterStations();
   bindFreightRoads();
   bindCatalog();
   bindHazards();
@@ -95,6 +97,7 @@ function setup(data, image, adminData) {
   bindIndustryCities();
   bindEnergy();
   bindKnowledge();
+  bindUniversityResearch();
   bindPublicServices();
   bindAirRoutes();
   bindAtlasTools();
@@ -336,7 +339,7 @@ function drawCityMarkers() {
   for (const city of candidates) {
     const px = x+city.x*scale;
     const py = y+city.y*scale;
-    const visible = citiesOn && !isTransportPointLayer() && layer!=='knowledgeSites' && layer!=='cityIndustry' && !isUrbanLayer() && layer!=='freightRoads' && layer!=='surfaceWater' && layer!=='powerPlants' && layer!=='railLink' && layer!=='airRoutes' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
+    const visible = citiesOn && !isTransportPointLayer() && layer!=='knowledgeSites' && layer!=='universityResearch' && layer!=='cityIndustry' && !isUrbanLayer() && layer!=='freightRoads' && layer!=='surfaceWater' && layer!=='powerPlants' && layer!=='railLink' && layer!=='airRoutes' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
     city.button.hidden = !visible;
     if (!visible) continue;
     const isSelected = city === selectedCity;
@@ -491,6 +494,7 @@ function updateLegend() {
   if (layer==='freightRoads') ({description,items}=freightRoadLegend());
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
+  if (layer==='universityResearch') ({description,items}=universityResearchLegend());
   const portLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.pointsOnly);
   const flowLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.flowPorts);
   const ferryLegend=layer==='airRoutes'&&!portLegend&&!flowLegend&&Boolean(airRouteDataset()?.periods);
@@ -786,7 +790,7 @@ function updateHover(point) {
   if (comparingActive()) setExplorerHover(province?.id??null);
   const spec = indicatorSpecs[layer];
   const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
-  drawMapTip(industry?industryCityTip(industry):facility?civilTip(facility):weather?climateTip(weather):affected?`${affected.name} · 典型灾害`:historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more,point);
+  drawMapTip(industry?industryCityTip(industry):facility?(layer==='universityResearch'?researchSchoolTooltip(facility):civilTip(facility)):weather?climateTip(weather):affected?`${affected.name} · 典型灾害`:historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more,point);
 }
 const contacts = new Map();
 let gesture;
@@ -922,7 +926,7 @@ canvas.addEventListener('keydown',event => {
     return;
   }
   if (isKnowledgeLayer(layer)) {
-    if (layer==='knowledgeSites') openKnowledgeSite(hitKnowledgeSite(center));
+    if (layer==='knowledgeSites'||layer==='universityResearch') openKnowledgeSite(hitKnowledgeSite(center));
     else openKnowledgeProvince(findRegion(target.x,target.y));
     return;
   }
@@ -1064,7 +1068,7 @@ async function loadGzipData(templateId,url,signal) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=28');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=29');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

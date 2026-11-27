@@ -5,15 +5,16 @@ const knowledgePlaceGroups={
   heritage:{name:'世界遗产',rule:'联合国教科文组织列名的世界遗产代表点。'},
   park:{name:'首批国家公园',rule:'面积取各园 2023—2030 年总体规划。点位是图册代表位置。'}
 };
-const knowledgeModes={sites:'地标名录',science:'高校科研',culture:'公共文化'};
+const knowledgeModes={sites:'地标名录',science:'高校科研',research:'逐校决算',culture:'公共文化'};
 const knowledge={data:null,loading:null,error:false,group:'all',query:'',focus:null,page:0,points:[],visible:[],
-  last:{science:'rdSpending',culture:'libraryCount'}};
+  last:{science:'rdSpending',research:'universityResearch',culture:'libraryCount'}};
 const knowledgePageSize=18;
 const mapKnowledgeGroups = () => knowledge.group==='all'?Object.keys(knowledgePlaceGroups):[knowledge.group];
-const knowledgeMode = (key=layer) => key==='knowledgeSites'?'sites':indicatorSpecs[key]?.group;
+const knowledgeMode = (key=layer) => key==='knowledgeSites'?'sites':key==='universityResearch'?'research':indicatorSpecs[key]?.group;
 const isKnowledgeLayer = key => Object.hasOwn(knowledgeModes,knowledgeMode(key));
 
 function activateKnowledge() {
+  if (knowledgeMode()==='research') { activateUniversityResearch(); return; }
   if (knowledgeMode()==='sites') {
     if (typeof knowledge.focus!=='string') knowledge.focus=null;
     return;
@@ -22,7 +23,7 @@ function activateKnowledge() {
   knowledge.last[knowledgeMode()]=layer;
   if (knowledge.data || knowledge.loading) return;
   knowledge.error=false;
-  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=28').then(data=>{
+  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=29').then(data=>{
     knowledge.data=data;
   }).catch(()=>{
     knowledge.error=true;
@@ -65,6 +66,7 @@ function knowledgeSiteLegend() {
 }
 
 function drawKnowledgeSites() {
+  if (layer==='universityResearch') { drawResearchSchools(); return; }
   if (layer!=='knowledgeSites') return;
   const {x,y,width,height,scale,min}=view;
   const space=scale/min>2.5?18:27;
@@ -94,6 +96,7 @@ function drawKnowledgeSites() {
 }
 
 function hitKnowledgeSite(point) {
+  if (layer==='universityResearch') return hitResearchSchool(point);
   if (layer!=='knowledgeSites') return null;
   let closest=null,distance=120;
   for (const {item,px,py} of knowledge.visible) {
@@ -104,6 +107,7 @@ function hitKnowledgeSite(point) {
 }
 
 function openKnowledgeSite(item,locate=false) {
+  if (layer==='universityResearch') { openResearchSchool(item,locate); return; }
   if (!item) return;
   knowledge.focus=item.id;
   if (locate) centerAt(...item.position,Math.max(view.scale,view.min*2.45),false);
@@ -164,12 +168,14 @@ function renderKnowledgeStats(data) {
 
 function renderKnowledgePanel() {
   const mode=knowledgeMode(), data=knowledge.data?.[mode];
-  const time=mode==='sites'?'高校、世界遗产与国家公园':data?`${data.year} 年 · ${data.source.publisher}`:'省级统计';
+  const time=mode==='sites'?'高校、世界遗产与国家公园':mode==='research'?
+    (universityResearch.data?universityResearch.data.year+' 年 · 高校部门决算':'高校部门决算'):
+    data?`${data.year} 年 · ${data.source.publisher}`:'省级统计';
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
     <h2>科教与文化</h2><p>${textHTML(time)}</p></div></div>
     <nav class="analysis-switch" aria-label="科教文化主题">${Object.entries(knowledgeModes).map(([key,name])=>
       `<button type="button" data-knowledge-mode="${key}" aria-pressed="${key===mode}">${name}</button>`).join('')}</nav>
-    ${mode==='sites'?renderKnowledgeSites():data?renderKnowledgeStats(data):knowledge.error?
+    ${mode==='sites'?renderKnowledgeSites():mode==='research'?renderUniversityResearch():data?renderKnowledgeStats(data):knowledge.error?
       '<p>科教文化资料暂不可用。</p><button type="button" id="knowledge-retry" class="utility-button">重试</button>':
       '<p role="status">正在载入科教文化资料。</p>'}</section>`;
   byId('knowledge-search')?.addEventListener('submit',event=>{

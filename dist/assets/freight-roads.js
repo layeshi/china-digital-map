@@ -113,7 +113,7 @@ function activateFreightRoads(retry=false) {
   if (freightRoads.data||freightRoads.request||freightRoads.error) return;
   const controller=new AbortController(), asset=freightRoadAsset(freightRoads.province);
   freightRoads.request=controller;
-  loadGzipData('offline-'+asset,'assets/'+asset+'.bin?v=28',controller.signal).then(data=>{
+  loadGzipData('offline-'+asset,'assets/'+asset+'.bin?v=29',controller.signal).then(data=>{
     if (freightRoads.request!==controller) return;
     if (!data.segments?.length) throw new Error('freight road data');
     prepareFreightRoads(data);

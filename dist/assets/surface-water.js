@@ -1,7 +1,7 @@
 'use strict';
 
 const surfaceWater = {data:null,loading:null,error:false,year:2025,mode:'basins',date:'all',focus:null,dots:[]};
-const waterModes = {basins:'全国与流域',lakes:'重点湖库',cities:'城市排名',border:'跨省界断面',samples:'太湖现场采样'};
+const waterModes = {basins:'全国与流域',lakes:'重点湖库',cities:'城市排名',border:'跨省界断面',samples:'太湖现场采样',stations:'河川测站'};
 const waterClasses = ['Ⅰ类','Ⅱ类','Ⅲ类','Ⅳ类','Ⅴ类','劣Ⅴ类'];
 const waterColors = ['#6bcfec','#77a9ec','#99cf96','#e8cc7a','#e99468','#e47d82'];
 const waterSampleColor = '#7cddd6';
@@ -17,9 +17,10 @@ const waterSourceLink = (source,label) => source?.url?
   '<a href="'+textHTML(source.url)+'" target="_blank" rel="noopener noreferrer">'+textHTML(label??source.title)+'</a>':'';
 
 function activateSurfaceWater(retry=false) {
+  if (surfaceWater.mode==='stations') activateWaterStations();
   if (retry) surfaceWater.error=false;
   if (surfaceWater.data||surfaceWater.loading||surfaceWater.error) return;
-  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=28').then(data=>{
+  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=29').then(data=>{
     if (!Array.isArray(data.annual)||!data.annual.length) throw new Error('surface water data');
     surfaceWater.data=data;
     if (!waterYear()) surfaceWater.year=data.annual.at(-1).year;
@@ -40,6 +41,7 @@ function withinSurfaceWater() {
 }
 
 function surfaceWaterLegend() {
+  if (surfaceWater.mode==='stations') return waterStationLegend();
   if (!waterYear()) return {description:surfaceWater.error?'地表水质资料暂不可用':'正在载入地表水质',items:[]};
   if (surfaceWater.mode==='samples') return {description:'2014 年 · 太湖现场采样',items:[[waterSampleColor,'实测采样位置']]};
   let items=[];
@@ -50,6 +52,7 @@ function surfaceWaterLegend() {
 
 function waterPlaces(year=waterYear()) {
   if (surfaceWater.mode==='samples') return waterSamplePlaces();
+  if (surfaceWater.mode==='stations') return waterStationPlaces();
   if (!year) return [];
   if (surfaceWater.mode==='lakes') return year.lakes.map(entry=>({
     ...entry,key:entry.id,value:waterClassLabel(entry.waterClass),color:waterQualityColor(entry.waterClass)
@@ -71,8 +74,8 @@ function waterSamplePlaces() {
   }));
 }
 
-function focusWaterSampleArea() {
-  const places=waterSamplePlaces().filter(row=>row.point?.every(Number.isFinite));
+function focusWaterArea(available) {
+  const places=available.filter(row=>row.point?.every(Number.isFinite));
   if (!places.length) return;
   const xs=places.map(row=>row.point[0]), ys=places.map(row=>row.point[1]);
   const left=Math.min(...xs), right=Math.max(...xs), top=Math.min(...ys), bottom=Math.max(...ys);
@@ -119,7 +122,7 @@ function openWaterPlace(place,center=false) {
   surfaceWater.focus=place.key;
   showPanel('surfaceWater');
   if (center&&place.point?.every(Number.isFinite)) {
-    centerAt(...place.point,Math.max(view.scale,view.min*(surfaceWater.mode==='samples'?10:1.7)));
+    centerAt(...place.point,Math.max(view.scale,view.min*(['samples','stations'].includes(surfaceWater.mode)?10:1.7)));
   }
   const detail=byId('water-place-detail');
   detail?.focus({preventScroll:true});
@@ -245,22 +248,24 @@ function renderSurfaceWater() {
   const content={
     basins:()=>waterBasinPanel(year),lakes:()=>waterLakePanel(year,places,focused),
     cities:()=>waterCityPanel(year,places,focused),border:()=>waterBorderPanel(year),
-    samples:()=>waterSamplingPanel(places,focused),
+    samples:()=>waterSamplingPanel(places,focused),stations:()=>waterStationPanel(places,focused),
   };
+  const local=['samples','stations'].includes(surfaceWater.mode);
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
-    <h2>地表水质</h2><p>${surfaceWater.mode==='samples'?'野外研究原始样本':'生态环境部年度监测通报'}</p></div></div>
+    <h2>地表水质</h2><p>${surfaceWater.mode==='stations'?'实测河川水质':local?'野外研究原始样本':'生态环境部年度监测通报'}</p></div></div>
     ${year?`<div class="water-filters">
-    ${surfaceWater.mode==='samples'?'':`<label class="observed-picker">年份<select id="water-year">${surfaceWater.data.annual.map(row=>
+    ${local?'':`<label class="observed-picker">年份<select id="water-year">${surfaceWater.data.annual.map(row=>
       `<option value="${row.year}"${year===row?' selected':''}>${row.year} 年</option>`).join('')}</select></label>`}
     <label class="observed-picker">统计范围<select id="water-mode">${Object.entries(waterModes).map(([key,name])=>
       `<option value="${key}"${surfaceWater.mode===key?' selected':''}>${name}</option>`).join('')}</select></label></div>
     ${content[surfaceWater.mode]()}
-    ${surfaceWater.mode==='samples'?'':`<p class="profile-caption">${waterSourceLink(year.source,'查看生态环境部年度通报')}
+    ${local?'':`<p class="profile-caption">${waterSourceLink(year.source,'查看生态环境部年度通报')}
       ${year.sections.monitoredSectionSource?'<br>'+waterSourceLink(year.sections.monitoredSectionSource,'查看年度实际监测断面来源'):''}
       ${surfaceWater.mode==='border'&&year.borderSectionsSource?'<br>'+waterSourceLink(year.borderSectionsSource,'查看官方附表')+' · '+waterSourceLink({url:year.borderSectionsSource.continuationUrl},'续表'):''}</p>`}`:
     `<p role="status">${surfaceWater.error?'地表水质资料暂不可用。':'正在载入地表水质资料。'}</p>
       ${surfaceWater.error?'<button class="utility-button" id="water-retry" type="button">重试</button>':''}`}
     </section>`;
+  if (surfaceWater.mode==='stations') drawWaterStationChart();
 }
 
 function bindSurfaceWater() {
@@ -275,8 +280,15 @@ function bindSurfaceWater() {
     else if (id==='water-date') surfaceWater.date=value;
     else return;
     if (id!=='water-year') surfaceWater.focus=null;
-    if ((id==='water-mode'||id==='water-date')&&surfaceWater.mode==='samples') focusWaterSampleArea();
-    else if (previous==='samples'&&id==='water-mode') fit();
+    if ((id==='water-mode'||id==='water-date')&&surfaceWater.mode==='samples') {
+      focusWaterArea(waterSamplePlaces());
+    } else if (id==='water-mode'&&surfaceWater.mode==='stations') {
+      if (waterStations.data) focusWaterArea(waterStationPlaces());
+      else {
+        waterStations.fitOnLoad=true;
+        activateWaterStations();
+      }
+    } else if (['samples','stations'].includes(previous)&&id==='water-mode') fit();
     surfaceWater.dots=[];
     renderSurfaceWater();
     byId(id)?.focus({preventScroll:true});
@@ -291,7 +303,7 @@ function bindSurfaceWater() {
       activateSurfaceWater(true);
       renderSurfaceWater();
     } else if (button.id==='water-samples-map') {
-      focusWaterSampleArea();
+      focusWaterArea(waterSamplePlaces());
     } else if (button.id==='water-samples-export') {
       downloadWaterSamples();
     } else if (button.dataset.waterPlace) {
