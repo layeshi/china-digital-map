@@ -1,6 +1,6 @@
 'use strict';
 
-const publicServiceSelection = {data:{},loading:new Set(),errors:new Set(),focus:null,last:{}};
+const publicServiceSelection = {data:{},loading:new Set(),errors:new Set(),focus:null,last:{},commodities:{}};
 const statisticTopics = {...publicServiceTopics,...transportTopics};
 const publicServiceIndicatorTopics=Object.fromEntries(Object.entries(statisticTopics).flatMap(([topic,meta])=>meta.keys.map(key=>[key,topic])));
 const isPublicServiceLayer = key => Object.hasOwn(publicServiceIndicatorTopics,key);
@@ -16,7 +16,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=17`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=18`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -68,8 +68,8 @@ function publicServiceColumnGroups(columns) {
 function renderAnnualSeries(title,entries,selectedYear,format) {
   const maximum=Math.max(0,...entries.map(({value})=>Number.isFinite(value)?value:0));
   return `<section class="annual-series"><h3>${textHTML(title)}</h3><ol>
-    ${entries.map(({year,value})=>`<li${year===selectedYear?' class="current-year"':''}>
-      <span>${year}</span><i aria-hidden="true" style="--year-fill:${maximum>0&&Number.isFinite(value)?Math.max(0,value/maximum*100):0}%"></i>
+    ${entries.map(({year,value,label})=>`<li${year===selectedYear?' class="current-year"':''}>
+      <span>${textHTML(label??year)}</span><i aria-hidden="true" style="--year-fill:${maximum>0&&Number.isFinite(value)?Math.max(0,value/maximum*100):0}%"></i>
       <b>${textHTML(format(value))}</b></li>`).join('')}</ol></section>`;
 }
 
@@ -99,6 +99,7 @@ function renderPublicServiceStats(data,topic) {
     ${column.note?`<p class="profile-caption">${textHTML(column.note)}</p>`:''}
     ${nationalSource?`<p class="profile-caption">全国合计取自<a href="${textHTML(nationalSource.url)}" target="_blank" rel="noopener noreferrer">全国年度原表</a>。</p>`:''}
     ${data.nationalSupplement?renderNationalTurnover(data.nationalSupplement):''}
+    ${data.nationalCommodities?renderNationalCommodities(data.nationalCommodities):''}
     <ul class="topic-results service-results">${rows.map(([id,row])=>{
       const region=getRegion(id);
       const value=row[layer];
@@ -117,6 +118,51 @@ function renderNationalTurnover(data) {
     <p class="profile-caption">按运输量和距离统计。表中为全国原值。<a href="${textHTML(data.source.url)}" target="_blank" rel="noopener noreferrer">行业统计公报</a></p>
     ${statisticTopics.turnover?'<button type="button" data-public-service-mode="turnover" class="utility-button">查看分省周转量</button>':''}
     </details>`;
+}
+
+function nationalCommoditySelection(profile) {
+  const mode=publicServiceMode();
+  const state=publicServiceSelection.commodities[mode]??{};
+  const year=profile.years.includes(state.year)?state.year:profile.year;
+  const column=profile.columns.find(entry=>entry.key===state.metric)??profile.columns[0];
+  const rows=year===profile.year?profile.rows:profile.history[year];
+  return {year,column,rows,open:Boolean(state.open)};
+}
+
+function renderCommodityReport(profile) {
+  const {year,column,rows}=nationalCommoditySelection(profile);
+  const reference=profile.yearSources[year]??profile.source;
+  const scope=profile.yearScopes?.[year];
+  const categories=profile.categories.filter(category=>category.key!=='total')
+    .sort((a,b)=>(rows[b.key]?.[column.key]??-Infinity)-(rows[a.key]?.[column.key]??-Infinity));
+  const maximum=Math.max(1,...categories.map(category=>rows[category.key]?.[column.key]??0));
+  return `<label class="observed-picker">货类统计年份<select id="national-commodity-year">${[...profile.years].reverse().map(period=>
+    `<option value="${period}"${period===year?' selected':''}>${period} 年${profile.yearScopes?.[period]?' · '+textHTML(profile.yearScopes[period]):''}</option>`).join('')}</select></label>
+    <label class="observed-picker">货类指标<select id="national-commodity-indicator">${profile.columns.map(entry=>
+    `<option value="${entry.key}"${entry===column?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</select></label>
+    <p class="profile-caption">${year} 年${scope?' · '+textHTML(scope):''}原表合计 <strong>${textHTML(publicServiceValue(rows.total[column.key],column))}</strong></p>
+    <dl class="detail-lines commodity-lines">${categories.map(category=>{
+      const value=rows[category.key]?.[column.key];
+      return `<div data-commodity-key="${category.key}" style="--commodity-fill:${value==null?0:value/maximum*100}%"><dt>${textHTML(category.name)}</dt>
+        <dd>${textHTML(publicServiceValue(value,column))}</dd></div>`;
+    }).join('')}</dl>
+    <button type="button" id="national-commodity-download" class="utility-button">下载当年货类（CSV）</button>
+    ${(profile.notes??[]).map(note=>`<p class="profile-caption">${textHTML(note)}</p>`).join('')}
+    <p class="profile-caption"><a href="${textHTML(reference.url)}" target="_blank" rel="noopener noreferrer">${textHTML(reference.title)}</a></p>`;
+}
+
+function renderNationalCommodities(profile) {
+  const {open}=nationalCommoditySelection(profile);
+  return `<details id="national-commodities" class="service-turnover"${open?' open':''}><summary>${textHTML(profile.title)}</summary>
+    <div id="national-commodity-report">${renderCommodityReport(profile)}</div></details>`;
+}
+
+function downloadCommodityYear(profile) {
+  const {year,rows}=nationalCommoditySelection(profile);
+  const cells=[['货类',...profile.columns.map(column=>column.name+'（'+column.unit+'）')],
+    ...profile.categories.map(category=>[category.name,...profile.columns.map(column=>rows[category.key]?.[column.key]??'')])];
+  const csv='\uFEFF'+cells.map(row=>row.map(value=>'"'+String(value).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏图志-${year}年${profile.title}.csv`);
 }
 
 function renderPublicServices() {
@@ -175,6 +221,20 @@ function bindPublicServices() {
     if (event.target.closest('#public-service-show-panel')) showPanel('publicServices');
   });
   panelBody.addEventListener('change',event=>{
+    const {id,value}=event.target;
+    if (id==='national-commodity-year'||id==='national-commodity-indicator') {
+      const mode=publicServiceMode(), profile=publicServiceSelection.data[mode]?.nationalCommodities;
+      if (!profile) return;
+      const current=nationalCommoditySelection(profile);
+      publicServiceSelection.commodities[mode]={
+        year:id==='national-commodity-year'?Number(value):current.year,
+        metric:id==='national-commodity-indicator'?value:current.column.key,
+        open:true,
+      };
+      byId('national-commodity-report').innerHTML=renderCommodityReport(profile);
+      byId(id).focus({preventScroll:true});
+      return;
+    }
     if (event.target.id==='public-service-year') {
       const data=publicServiceSelection.data[publicServiceMode()];
       const current=data?.columns.find(entry=>entry.key===layer);
@@ -190,6 +250,10 @@ function bindPublicServices() {
   panelBody.addEventListener('click',event=>{
     const button=event.target.closest('button');
     if (!button || panelMode!=='publicServices') return;
+    if (button.id==='national-commodity-download') {
+      downloadCommodityYear(publicServiceSelection.data[publicServiceMode()].nationalCommodities);
+      return;
+    }
     const {publicServiceMode:mode,publicServiceRegion:region}=button.dataset;
     if (mode && mode!==publicServiceMode()) {
       withinPublicServiceLayer(publicServiceSelection.last[mode]??statisticTopics[mode].defaultKey);

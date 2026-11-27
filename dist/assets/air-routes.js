@@ -8,7 +8,7 @@ function activateAirRoutes() {
   if (airRouteState.data) { syncAirRouteSelection(); return; }
   if (airRouteState.loading) return;
   airRouteState.error=false;
-  airRouteState.loading=loadGzipData('offline-air-routes','assets/air-routes.bin?v=17')
+  airRouteState.loading=loadGzipData('offline-air-routes','assets/air-routes.bin?v=18')
     .then(data=>{
       airRouteState.data=data;
       syncAirRouteSelection();
@@ -98,7 +98,7 @@ function airRouteValue(route,column=airRouteMetric()) {
 
 function routeSegments(routes) {
   const {airports}=airRouteDataset();
-  return routes.flatMap(route=>(route.members??[route]).flatMap(({from,to})=>
+  return routes.filter(route=>route.hasLocation!==false).flatMap(route=>(route.members??[route]).flatMap(({from,to})=>
     airports[from]?.point&&airports[to]?.point?[{route,from,to}]:[]));
 }
 
@@ -328,6 +328,34 @@ function airRouteSourceLinks(sources=[]) {
     `<a href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">${textHTML(source.title)}</a>`).join(' · ')}</p>`;
 }
 
+function renderPortGroupTotals(period,column) {
+  const groups=(period?.groupTotals??[]).filter(group=>Number.isFinite(group.values[column?.key]));
+  if (!groups.length) return '';
+  return `<section class="service-details-section"><h3>原表分组合计</h3><dl class="detail-lines">${groups.map(group=>
+    `<div><dt>${textHTML(group.name)}</dt><dd>${textHTML(airRouteStandardValue(group.values[column.key],column))}</dd></div>`).join('')}</dl></section>`;
+}
+
+function renderRouteTimeline(data,period,route,column) {
+  const cadence=data.flowPorts?'month':period.timeline;
+  if (!cadence) return '';
+  const entries=Object.entries(data.periods).filter(([,entry])=>entry.group===period.group&&entry.timeline===cadence)
+    .sort((a,b)=>a[1].sequence-b[1].sequence).map(([key,entry])=>{
+      let value;
+      if (route) value=entry.routes.find(row=>row.id===route.id)?.[column.key];
+      else if (data.pointsOnly) value=entry.totals[column.key];
+      else {
+        const amounts=entry.routes.filter(row=>!airRouteState.containerPort||row.to===airRouteState.containerPort)
+          .map(row=>row[column.key]).filter(Number.isFinite);
+        value=amounts.length?amounts.reduce((sum,amount)=>sum+amount,0):null;
+      }
+      return {year:key,label:entry.timelineLabel,value};
+    });
+  if (!entries.some(entry=>Number.isFinite(entry.value))) return '';
+  const name=route?airRouteName(route):'所选范围';
+  const title=name+(cadence==='month'?'逐月':'逐年')+column.name;
+  return renderAnnualSeries(title,entries,airRouteState.periodKey,value=>airRouteStandardValue(value,column));
+}
+
 function renderAirRoutesPanel() {
   const data=airRouteDataset();
   const period=airRoutePeriod();
@@ -363,7 +391,7 @@ function renderAirRoutesPanel() {
         `<button type="button" data-air-scope="${key}" aria-pressed="${airRouteState.scope===key}">${label}</button>`).join('')}</nav>
       ${data.years?.length>1?`<label class="observed-picker">统计年份<select id="air-route-year">${[...data.years].reverse().map(year=>
         `<option value="${year}"${year===period.year?' selected':''}>${year} 年</option>`).join('')}</select></label>`:''}
-      ${data.periodGroups?`<label class="observed-picker">统计范围<select id="port-traffic-group">${Object.entries(data.periodGroups).map(([id,entry])=>
+      ${data.periodGroups?`<label class="observed-picker">${flow?'统计年份':'统计范围'}<select id="port-traffic-group">${Object.entries(data.periodGroups).map(([id,entry])=>
         `<option value="${id}"${period.group===id?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</select></label>`:''}
       ${periodPicker?`<label class="observed-picker">统计期间<select id="air-route-period">${periodOptions.map(([id,entry])=>
         `<option value="${id}"${period===entry?' selected':''}>${textHTML(entry.optionLabel??entry.periodLabel)}</option>`).join('')}</select></label>`:''}
@@ -374,14 +402,16 @@ function renderAirRoutesPanel() {
       <div class="observed-totals"><span>${points?'当前指标列报':flow?'有列报港对':periodPicker?'收录'+recordLabel:'公布航段'}<strong>${points?`${reported.length} / ${routes.length} 港`:flow?`${reported.length} 对`:routes.length+' '+(data.grouped?'个':'条')}</strong></span>
       ${Number.isFinite(rollup)?`<span>${textHTML(period.totalTitle??(periodPicker?'列报合计':'样本合计'))}<strong>${textHTML(period.totalLabels?.[airRouteState.metric]??airRouteStandardValue(rollup))}</strong></span>`:''}</div>
       <button type="button" id="air-route-fit" class="utility-button">查看全部${recordLabel}</button>`}
-      ${flow?`<p class="profile-caption">当前指标可定位 ${reported.filter(row=>data.airports[row.from]?.point&&data.airports[row.to]?.point).length} 个港对。地图突出所选及运量较大的港对，列表保留全部列报记录。</p><button type="button" id="container-flow-download" class="utility-button">下载当前港对（CSV）</button>`:''}
+      ${flow?`<p class="profile-caption">当前指标可定位 ${reported.filter(row=>row.hasLocation!==false&&data.airports[row.from]?.point&&data.airports[row.to]?.point).length} 个港对。地图突出所选及运量较大的港对，列表保留全部列报记录。</p><button type="button" id="container-flow-download" class="utility-button">下载当前港对（CSV）</button>`:''}
       ${rail?'<button type="button" id="rail-freight-download" class="utility-button">下载全国流向表（CSV）</button>':''}
       ${rail?`<p class="profile-caption"><a href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">国家统计局 · 统计原表</a>${source.yearBasisUrl?` · <a href="${textHTML(source.yearBasisUrl)}" target="_blank" rel="noopener noreferrer">统计年份依据</a>`:''} · 地图连接省级代表点，列表含省内和原表空白。</p>`:''}
       ${(period.notes??data.notes??[]).map(note=>`<p class="profile-caption">${textHTML(note)}</p>`).join('')}
+      ${renderPortGroupTotals(period,column)}
       ${route?`<section class="service-details-section"><h3>${textHTML(airRouteName(route))}</h3><dl class="detail-lines">${columns.map(entry=>
        `<div><dt>${textHTML(entry.name)}</dt><dd>${textHTML(airRouteValue(route,entry))}</dd></div>`).join('')}</dl>
        ${route.note?`<p class="profile-caption">${textHTML(route.note)}</p>`:''}${airRouteSourceLinks(route.sources)}</section>`:''}
       ${rail&&series.length>1?renderAnnualSeries(historicalTitle,series,period.year,airRouteStandardValue):''}
+      ${periodPicker?renderRouteTimeline(data,period,route,column):''}
       <ul class="topic-results">${routes.map(entry=>`<li><button type="button" data-air-route="${entry.id}" aria-pressed="${entry.id===route?.id}">
        <span><strong>${textHTML(airRouteName(entry))}</strong></span><b>${textHTML(airRouteValue(entry))}</b></button></li>`).join('')}</ul>
       ${!rail&&series.some(entry=>Number.isFinite(entry.value))?renderAnnualSeries(historicalTitle,series,period.year,airRouteStandardValue):''}

@@ -646,6 +646,7 @@ dialog::backdrop{background:#070f10bb}
 
 .service-turnover{margin:10px 0;color:#cdddbc;font-size:13px}
 .service-turnover summary{cursor:pointer}
+.commodity-lines>div{background:linear-gradient(90deg,#7999b02e var(--commodity-fill),transparent var(--commodity-fill))}
 .annual-series{margin:16px 0;color:#cbdcc5}
 .annual-series h3{font-size:14px;margin:0 0 7px}
 .annual-series ol{list-style:none;padding:0;margin:0;display:grid;gap:5px}

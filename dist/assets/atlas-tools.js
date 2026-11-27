@@ -146,7 +146,15 @@ function sharedViewURL() {
     state.set('crop',cropView.active);
     state.set('cropMeasure',cropView.measure);
   }
-  if (isPublicServiceLayer(layer) && publicServiceSelection.focus!==null) state.set('publicServiceFocus',publicServiceSelection.focus);
+  if (isPublicServiceLayer(layer)) {
+    if (publicServiceSelection.focus!==null) state.set('publicServiceFocus',publicServiceSelection.focus);
+    const profile=publicServiceSelection.data[publicServiceMode()]?.nationalCommodities;
+    if (profile&&panelMode==='publicServices'&&byId('national-commodities')?.open) {
+      const selected=nationalCommoditySelection(profile);
+      state.set('commodityYear',selected.year);
+      state.set('commodityMetric',selected.column.key);
+    }
+  }
   if (isKnowledgeLayer(layer)) {
     if (knowledge.focus!==null) state.set('knowledgeFocus',knowledge.focus);
     if (layer==='knowledgeSites') {
@@ -253,6 +261,10 @@ function restoreSharedView() {
   if (isPublicServiceLayer(sharedLayer)) {
     const record=getRegion(state.get('publicServiceFocus'));
     publicServiceSelection.focus=record&&statisticRegionIsVisible(record,statisticTopic(sharedLayer))?record.id:null;
+    const commodityYear=state.get('commodityYear');
+    publicServiceSelection.commodities[publicServiceMode(sharedLayer)]={
+      year:Number(commodityYear),metric:state.get('commodityMetric'),open:/^\d{4}$/.test(commodityYear??''),
+    };
   }
   if (isKnowledgeLayer(sharedLayer)) {
     const id=state.get('knowledgeFocus');
