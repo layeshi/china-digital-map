@@ -228,6 +228,11 @@ function sharedViewURL() {
       if (waterStations.city!=='all') state.set('waterStationCity',waterStations.city);
       if (waterStations.query) state.set('waterStationQuery',waterStations.query);
     }
+    if (surfaceWater.mode==='poyang') {
+      state.set('poyangYear',poyangStudy.year);
+      state.set('poyangMetric',poyangStudy.metric);
+      if (poyangStudy.depth!=='all') state.set('poyangDepth',poyangStudy.depth);
+    }
     if (surfaceWater.focus) state.set('waterFocus',surfaceWater.focus);
   }
   if (legendBand!==null) state.set('band',legendBand);
@@ -321,6 +326,17 @@ function restoreSharedView() {
     if (Object.hasOwn(waterModes,mode)) surfaceWater.mode=mode;
     surfaceWater.focus=/^[a-z0-9_-]{1,40}$/i.test(focus??'')?focus:null;
     surfaceWater.date=/^2014-\d{2}-\d{2}$/.test(date??'')?date:'all';
+    if (surfaceWater.mode==='poyang') {
+      const year=Number(state.get('poyangYear'));
+      const metric=state.get('poyangMetric');
+      poyangStudy.year=year>=2013&&year<=2018?year:2018;
+      poyangStudy.depth=(state.get('poyangDepth')??'all').slice(0,70);
+      poyangStudy.metric=/^[a-z0-9_-]{1,40}$/i.test(metric??'')?metric:'do';
+      if (poyangStudy.data&&!poyangStudy.data.variables.some(item=>item.key===poyangStudy.metric)) {
+        poyangStudy.metric=poyangStudy.data.variables[0].key;
+      }
+      poyangStudy.fitOnLoad=!state.has('at');
+    }
     if (surfaceWater.mode==='stations') {
       const month=state.get('waterStationMonth'), metric=state.get('waterStationMetric');
       waterStations.year=state.get('waterStationYear')==='2024'?2024:2025;

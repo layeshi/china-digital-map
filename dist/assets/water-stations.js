@@ -7,7 +7,7 @@ const waterStationPageSize=22;
 function activateWaterStations(retry=false) {
   if (retry) waterStations.error=false;
   if (waterStations.data||waterStations.loading||waterStations.error) return;
-  waterStations.loading=loadGzipData('offline-water-stations','assets/water-stations.bin?v=30').then(data=>{
+  waterStations.loading=loadGzipData('offline-water-stations','assets/water-stations.bin?v=31').then(data=>{
     if (!data.stations?.length||!data.variables?.length) throw new Error('water station data');
     waterStations.data=data;
     if (!data.years.includes(waterStations.year)) waterStations.year=data.year;
@@ -93,7 +93,10 @@ function drawWaterStationChart() {
   const station=allWaterStations().find(row=>row.id===surfaceWater.focus);
   if (!plot||!station) return;
   const {metric}=waterStationPeriod(station);
-  const lines=waterStationChartSeries(station,metric.key);
+  drawMonthlyWaterChart(plot,waterStationChartSeries(station,metric.key),waterStations.year);
+}
+
+function drawMonthlyWaterChart(plot,lines,activeYear) {
   const series=lines.flatMap(line=>line.rows);
   if (!series.length) return;
   const ctx=plot.getContext('2d');
@@ -124,7 +127,7 @@ function drawWaterStationChart() {
     ctx.strokeStyle=line.color;
     ctx.fillStyle=line.color;
     ctx.lineWidth=3;
-    ctx.setLineDash(line.year===waterStations.year?[]:[7,5]);
+    ctx.setLineDash(line.year===activeYear?[]:[7,5]);
     ctx.beginPath();
     let previous=0;
     for (const row of line.rows) {
