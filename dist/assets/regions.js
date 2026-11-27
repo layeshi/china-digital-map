@@ -77,7 +77,11 @@ function refreshActiveRegions() {
   trail.innerHTML = parent ? `<button type="button" data-scope-home>全国</button>
     ${[...namedAncestors(parent),parent].map(item => `<span aria-hidden="true">›</span><button type="button" data-scope-id="${item.id}"${item===parent?' aria-current="location"':''}>${item.short}</button>`).join('')}` : '';
   updateLegend();
-  if (panelMode === 'ranking' || explorerActive()) renderPanel();
+  if (isHazardLayer()) {
+    hazardState[layer].page=0;
+    refreshHazards(layer);
+  }
+  if (panelMode === 'ranking' || explorerActive() || panelMode==='history') renderPanel();
   clearHover();
   queueDraw();
 }
@@ -247,7 +251,10 @@ function renderThemePicker() {
   const resourceTheme=`<section class="theme-group" style="--theme-color:#e4b276"><h3>${icon('mountain')}资源与农业</h3>
     <div><button type="button" data-theme="crop" aria-pressed="${layer==='hex'&&hexView.metric==='crop'}"><strong>作物格网</strong><small>2020 年模型估计</small></button>
     <button type="button" data-theme="mining" aria-pressed="${layer==='mining'}"><strong>矿业用地</strong><small>2019 年影像标绘</small></button></div></section>`;
-  byId('theme-options').innerHTML = railTheme + resourceTheme + Object.entries(indicatorGroups).map(([key,group]) => {
+  const historyTheme=`<section class="theme-group" style="--theme-color:#e9b588"><h3>${icon('map')}灾害历史</h3>
+    <div><button type="button" data-theme="quake" aria-pressed="${layer==='quake'}"><strong>历史地震</strong><small>1990–2025 年震中目录</small></button>
+    <button type="button" data-theme="cyclone" aria-pressed="${layer==='cyclone'}"><strong>历史热带气旋</strong><small>1980–2025 年最佳路径</small></button></div></section>`;
+  byId('theme-options').innerHTML = railTheme + resourceTheme + historyTheme + Object.entries(indicatorGroups).map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([,spec]) => spec.group===key);
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
@@ -335,6 +342,7 @@ function bindRegionFeatures() {
     byId('theme-picker').close();
     if (button.dataset.theme==='railLink') withinRailLayer();
     else if (button.dataset.theme==='crop') withinCropMap();
+    else if (isHazardLayer(button.dataset.theme)) withinHazardLayer(button.dataset.theme);
     else setLayer(button.dataset.theme);
   });
   document.querySelectorAll('[data-level]').forEach(button =>

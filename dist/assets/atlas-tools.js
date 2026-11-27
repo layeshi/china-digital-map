@@ -21,8 +21,10 @@ const atlasSources = {
 
 const indicatorNotes = {
   population:'常住人口为 2020 年 11 月 1 日零时普查数；区划代码和名称与现有地图能匹配时才展示。',
+  population2022:'采用地方统计年鉴或公报发布的 2022 年末常住人口。以万人公布的数值换算为人，原表精度维持。',
   density:'2020 年常住人口除以地图中该区划的近似面积，单位为人/平方公里。',
   urban:'城镇人口除以常住人口，采用普查的城乡分类口径。',
+  urbanization2022:'采用地方公布的 2022 年城镇化率。同一地方年鉴同时给出年末城镇和全部常住人口时，可据这两项计算。',
   child:'0–14 岁人口占总人口的比重，按普查年龄组汇总。',
   senior:'65 岁及以上人口占总人口的比重，按普查年龄组汇总。',
   gender:'每 100 位女性对应的男性人数。',
@@ -37,6 +39,7 @@ const indicatorNotes = {
   services:'第三产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
   retail:'地方统计年鉴报告的社会消费品零售总额，统一换算为亿元。',
   budgetRevenue:'地方统计年鉴报告的一般公共预算收入，统一换算为亿元。',
+  budgetExpenditure:'地方统计年鉴报告的一般公共预算支出，统一换算为亿元，按原表行政口径。',
   incomeAll:'统计年鉴报告的全体居民人均可支配收入，采用当年名义值。',
   incomeUrban:'统计年鉴报告的城镇居民人均可支配收入，采用当年名义值。',
   incomeRural:'统计年鉴报告的农村居民人均可支配收入，采用当年名义值。',
@@ -71,7 +74,8 @@ function sourcesForIndicator(indicator,level,rows) {
     }
     return [...references];
   }
-  if (['gdpPerCapita','gdpGrowth','retail','budgetRevenue','incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
+  if (['gdpPerCapita','gdpGrowth','retail','budgetRevenue','budgetExpenditure','population2022','urbanization2022',
+    'incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
   if (indicator==='population' && level==='province') return ['provincialPopulation'];
   if (indicator==='density') return [level==='province'?'provincialPopulation':'census','boundaries','taiwanBoundaries'];
   if (indicator==='area') return ['boundaries','taiwanBoundaries'];
@@ -141,6 +145,14 @@ function sharedViewURL() {
     if (rail.focus!=null) state.set('railCity',rail.focus);
     if (rail.direction==='in') state.set('railDir','in');
   }
+  if (isHazardLayer()) {
+    const history=hazardState[layer];
+    state.set('historyFrom',history.from);
+    state.set('historyTo',history.to);
+    if (layer==='quake') state.set('historyMin',history.minimum);
+    if (history.order==='strength') state.set('historyOrder','strength');
+    if (history.focus!=null) state.set('historyFocus',history.focus);
+  }
   state.set('at',[center.x.toFixed(3),center.y.toFixed(3),(view.scale/view.min).toFixed(4)].join(','));
   if (panelMode!=='details') state.set('panel',panelMode);
   if (explorerActive()) {
@@ -174,6 +186,21 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  if (sharedLayer && isHazardLayer(sharedLayer)) {
+    const spec=hazardSpecs[sharedLayer], history=hazardState[sharedLayer];
+    const year=(param,fallback)=>{
+      const input=state.get(param);
+      return /^\d{4}$/.test(input??'')?Math.max(spec.first,Math.min(spec.last,Number(input))):fallback;
+    };
+    history.from=year('historyFrom',spec.defaultFrom);
+    history.to=Math.max(history.from,year('historyTo',spec.last));
+    const min=Number(state.get('historyMin'));
+    history.minimum=[4.5,5,6,7,8].includes(min)?min:4.5;
+    history.order=state.get('historyOrder')==='strength'?'strength':'time';
+    const focus=state.get('historyFocus');
+    history.focus=/^[a-zA-Z0-9_-]{1,80}$/.test(focus??'')?focus:null;
+    history.page=0;
+  }
   const mode=state.get('hexMetric');
   hexView.metric=mode==='population'||mode==='crop'?mode:'elevation';
   const crop=state.get('crop');
@@ -206,6 +233,8 @@ function restoreSharedView() {
     showPanel('explorer',true);
   } else if (sharedLayer==='railLink' && state.get('panel')==='rail') {
     showPanel('rail',true);
+  } else if (sharedLayer && isHazardLayer(sharedLayer) && state.get('panel')==='history') {
+    showPanel('history',true);
   } else {
     showPanel(state.get('panel')==='ranking'?'ranking':'details',Boolean(region || city>=0));
   }

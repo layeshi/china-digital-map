@@ -527,3 +527,18 @@ dialog::backdrop{background:#070f10bb}
   .map.crop-legend .south-inset{bottom:210px}
   .map.crop-legend .map-tools{bottom:303px}
 }
+#history-detail-content{padding-top:12px}
+.side-tabs:has(#history-tab:not([hidden])){gap:5px;padding-inline:8px}
+.side-tabs:has(#history-tab:not([hidden])) button:not(.icon-button){padding-inline:3px;font-size:12px;white-space:nowrap}
+.side-tabs:has(#history-tab:not([hidden])) button:not(.icon-button) svg{display:none}
+.history-panel .analysis-switch{margin-bottom:7px}
+.history-filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.history-filters label{display:grid;gap:4px;color:#cfdbc0;font-size:12px}
+.history-filters input,.history-filters select{width:100%;min-width:0;padding:6px;background:#172822;color:#eaddbf;border:1px solid #64765d;border-radius:5px;font:inherit}
+.history-panel .rail-connections button span{display:grid;gap:3px}
+.history-panel .rail-connections button small{font-size:10px;color:#b0bfa3}
+.history-years{display:flex;align-items:stretch;gap:2px;height:34px;border-bottom:1px solid #74846e}
+.history-years button{flex:1;min-width:0;position:relative;background:#1d3028;border:1px solid transparent;border-radius:2px 2px 0 0}
+.history-years button:hover,.history-years button:focus-visible{border-color:#edc789}
+.history-years i{position:absolute;inset:auto 0 0;height:var(--count);background:#b6a66f;border-radius:2px 2px 0 0}
+.history-years-ends{display:flex;justify-content:space-between;color:#bcc8ac;font-size:10px;margin-top:3px}

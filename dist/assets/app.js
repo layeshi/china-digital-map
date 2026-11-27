@@ -22,6 +22,8 @@ const layers = {
   hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   railLink: {title:'铁路直达联系',legend:'计划班次',items:railLegend},
   mining: {title:'矿业用地',legend:'2019 年影像标绘',items:miningLegend},
+  quake: {title:'历史地震',legend:'目录震级',items:quakeLegend},
+  cyclone: {title:'历史热带气旋',legend:'轨迹记录',items:cycloneLegend},
   waters: {title:'主要河流与湖泊', legend:'水系图例', items:[['#7bccdd','主要河流'], ['#4e8790','其他收录河流'], ['#54b5be','湖泊']]}
 };
 
@@ -71,6 +73,7 @@ function setup(data, image, adminData) {
   bindRail();
   bindResources();
   bindCatalog();
+  bindHazards();
   bindAtlasTools();
   bindCivil();
   setLayer('terrain');
@@ -137,8 +140,9 @@ function fit() {
 }
 function constrain() {
   const center = worldAt(view.width/2,view.height/2);
-  const x = Math.min(1000,Math.max(34,center.x));
-  const y = Math.min(geography.parent ? 1050 : 800,Math.max(7,center.y));
+  const extent=layer==='cyclone'?hazardState.cyclone.extent:null;
+  const x = Math.min(Math.max(1000,extent?.[2]??1000),Math.max(Math.min(34,extent?.[0]??34),center.x));
+  const y = Math.min(Math.max(geography.parent?1050:800,extent?.[3]??800),Math.max(Math.min(7,extent?.[1]??7),center.y));
   view.x = view.width/2-x*view.scale;
   view.y = view.height/2-y*view.scale;
 }
@@ -171,7 +175,7 @@ function draw() {
   context.scale(scale,scale);
   context.imageSmoothingEnabled = true;
   context.drawImage(relief,0,0,atlas.width,atlas.height);
-  if (layer==='railLink' || layer==='mining') {
+  if (layer==='railLink' || layer==='mining' || isHazardLayer()) {
     context.fillStyle='#12272b59';
     context.fillRect(0,0,atlas.width,atlas.height);
   }
@@ -237,6 +241,7 @@ function draw() {
   }
 
   context.restore();
+  drawHazardHistory();
   context.setTransform(ratio,0,0,ratio,0,0);
   drawCaptions();
   drawCivilPoints();
@@ -435,11 +440,12 @@ function updateLegend() {
   }
   if (layer==='mining' && !mining.data) description=mining.error?'矿业用地资料暂不可用':'正在载入矿业用地';
   const hexStatus=layer==='hex'?hexLegendStatus():null;
-  map.classList.toggle('dense-legend',layer==='railLink'||(layer==='hex'&&hexView.metric!=='elevation'));
+  map.classList.toggle('dense-legend',layer==='railLink'||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
   map.classList.toggle('crop-legend',layer==='hex'&&hexView.metric==='crop');
-  const legendTitle=layer==='hex'?hexStatus:layer==='railLink'?`${railDate()} · 计划直达车次数`:description;
+  const legendTitle=layer==='hex'?hexStatus:layer==='railLink'?`${railDate()} · 计划直达车次数`:isHazardLayer()?hazardLegendTitle(layer):description;
   byId('legend').innerHTML = `<div class="legend-title"><strong${layer==='hex'?' id="hex-spacing"':''}>${legendTitle}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
     ${layer==='railLink'?'<button id="rail-show-panel" type="button">班次明细</button>':''}
+    ${isHazardLayer()?'<button id="history-show-panel" type="button">筛选与详情</button>':''}
     ${layer==='hex'?`<button type="button" id="hex-metric-toggle">${hexView.metric==='elevation'?'查看人口估计':'查看平均海拔'}</button>`:''}
     ${layer==='hex'&&hexView.metric==='crop'?'<button type="button" id="crop-show-picker">选择作物与指标</button>':''}
     ${layer==='mining'&&mining.error?'<button type="button" id="retry-mining">重试</button>':''}
@@ -452,8 +458,9 @@ function setLayer(next) {
   if (layer!==next) legendBand = null;
   layer = next;
   hexView.hover=null;
-  canvas.tabIndex=next==='hex'||next==='mining'?0:-1;
-  canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':'六角地形底图');
+  canvas.tabIndex=next==='hex'||next==='mining'||isHazardLayer(next)?0:-1;
+  canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':
+    isHazardLayer(next)?'历史记录地图，回车查看地图中心附近记录':'六角地形底图');
   if (next==='hex') {
     activateHex();
     if (hexView.metric==='population') activateHexPopulation();
@@ -463,13 +470,18 @@ function setLayer(next) {
   byId('rail-tab').hidden=next!=='railLink';
   if (next==='railLink') activateRail();
   if (next!=='railLink' && panelMode==='rail') showPanel('details',false);
+  byId('history-tab').hidden=!isHazardLayer(next);
+  if (isHazardLayer(next)) {
+    activateHazard(next);
+    refreshHazards(next);
+  } else if (panelMode==='history') showPanel('details',false);
   if (indicatorSpecs[next]) {
     geography.rankingLayer = next;
     geography.page = 0;
   }
   document.querySelectorAll('[data-layer]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.layer === layer)));
-  byId('themes').classList.toggle('theme-active',layer==='railLink'||layer==='mining'||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
+  byId('themes').classList.toggle('theme-active',layer==='railLink'||layer==='mining'||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
   updateLegend();
   renderPanel();
   queueDraw();
@@ -511,6 +523,7 @@ function renderPanel() {
   panelBody.scrollTop = 0;
   if (panelMode === 'ranking') renderRanking();
   else if (panelMode === 'rail') renderRailPanel();
+  else if (panelMode === 'history') renderHazardPanel();
   else if (dashboardActive()) renderDashboard();
   else if (explorerActive()) renderExplorer();
   else renderRegionProfile();
@@ -579,18 +592,19 @@ function targetIsControl(event) {
 function updateHover(point) {
   const screen = worldAt(point.x,point.y);
   const railNode=hitRail(point);
+  const historical=hitHazard(screen.x,screen.y);
   const footprint=hitMining(screen.x,screen.y);
-  const object = railNode || footprint ? null : hitCivil(point);
+  const object = railNode || footprint || historical ? null : hitCivil(point);
   const cell = object ? null : hexAt(screen.x,screen.y);
-  const province = railNode || footprint || object || cell ? null : findRegion(screen.x,screen.y);
-  if (!railNode && !footprint && !province && !object && !cell) { clearHover(); return; }
+  const province = railNode || footprint || object || cell || historical ? null : findRegion(screen.x,screen.y);
+  if (!railNode && !footprint && !province && !object && !cell && !historical) { clearHover(); return; }
   hoverHex(cell);
   hoverMining(footprint);
   if (province !== hovered) { hovered = province; queueDraw(); }
   if (comparingActive()) setExplorerHover(province?.id??null);
   const spec = indicatorSpecs[layer];
   const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
-  tooltip.textContent = railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more;
+  tooltip.textContent = historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more;
   tooltip.hidden = false;
   tooltip.style.left = `${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
   tooltip.style.top = `${Math.min(view.height-30,point.y+15)}px`;
@@ -651,11 +665,13 @@ function release(event,click) {
     const point = pointFor(event);
     const target = worldAt(point.x,point.y);
     const railNode=hitRail(point);
+    const historical=hitHazard(target.x,target.y);
     const footprint=hitMining(target.x,target.y);
-    const object = railNode || footprint ? null : hitCivil(point);
+    const object = railNode || footprint || historical ? null : hitCivil(point);
     const cell = object ? null : hexAt(target.x,target.y);
-    const region = railNode || footprint || object || cell ? null : findRegion(target.x,target.y);
-    if (railNode) focusRailCity(railNode.id);
+    const region = railNode || footprint || object || cell || historical ? null : findRegion(target.x,target.y);
+    if (historical) viewHazardDetail(layer,historical);
+    else if (railNode) focusRailCity(railNode.id);
     else if (footprint) openMining(footprint);
     else if (object) openCivilObject(object);
     else if (cell) openHex(cell);
@@ -671,10 +687,15 @@ map.addEventListener('pointercancel',event => release(event,false));
 map.addEventListener('lostpointercapture',event => release(event,false));
 map.addEventListener('pointerleave',clearHover);
 canvas.addEventListener('keydown',event => {
-  if (event.key!=='Enter' || (layer!=='hex'&&layer!=='mining')) return;
+  if (event.key!=='Enter' || (layer!=='hex'&&layer!=='mining'&&!isHazardLayer())) return;
   event.preventDefault();
   if (event.repeat) return;
   const target=worldAt(view.width/2,view.height/2);
+  if (isHazardLayer()) {
+    const record=hitHazard(target.x,target.y);
+    if (record) viewHazardDetail(layer,record);
+    return;
+  }
   if (layer==='mining') {
     const footprint=hitMining(target.x,target.y);
     if (footprint) openMining(footprint);
@@ -794,7 +815,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=6');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=7');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);
