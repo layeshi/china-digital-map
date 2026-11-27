@@ -1,71 +1,132 @@
 'use strict';
 
-const freightRoads = {data:null,loading:null,error:false,metric:'ppm',province:'all',page:0,focus:null,
-  roads:[],byId:new Map(),buckets:[],breaks:[],provinces:[]};
+const freightRoads = {data:null,request:null,error:false,metric:'ppm',province:'overview',city:'all',district:'all',
+  page:0,focus:null,fitOnLoad:false,roads:[],byId:new Map(),cells:[],cities:[],districts:[]};
 const freightRoadMetrics = {
-  ppm:{name:'货车流量分配强度',unit:'ppm'},
-  routeCount:{name:'经过该路段的分配路线',unit:'条'},
+  ppm:{name:'货车流量分配强度',unit:'ppm',breaks:[500,2500,10000]},
+  routeCount:{name:'经过该路段的分配路线',unit:'条',breaks:[16,64,192]},
 };
-const freightRoadColors = ['#529e9f','#92cba8','#dfca80','#e48a63'];
-const freightRoadPageSize = 16;
-
-function freightRoadProvince(road) {
-  const region=getRegion(road.districtId)??getRegion(road.regionId);
-  return region?.level==='province'?region:namedAncestors(region??{}).find(row=>row.level==='province');
-}
+const freightRoadColors=['#5598aa','#88c7b5','#e1cf80','#e88e65'];
+const freightRoadPageSize=16;
+const freightRoadCellSize=8;
 
 function freightRoadValue(road,key=freightRoads.metric) {
   return fullServiceNumber.format(road[key])+' '+freightRoadMetrics[key].unit;
 }
 
-function prepareFreightRoads(data) {
-  const ordered=new Map();
-  for (const row of data.segments) {
-    const path=new Path2D(), bounds=[Infinity,Infinity,-Infinity,-Infinity];
-    for (const part of row.parts) {
-      path.moveTo(...part[0]);
-      for (const [i,[x,y]] of part.entries()) {
-        if (i) path.lineTo(x,y);
-        bounds[0]=Math.min(bounds[0],x);
-        bounds[1]=Math.min(bounds[1],y);
-        bounds[2]=Math.max(bounds[2],x);
-        bounds[3]=Math.max(bounds[3],y);
-      }
+function freightRoadScopeAllowed(value) {
+  return value==='overview'||value==='all'||Object.hasOwn(freightRoadIndex.provinces,value);
+}
+
+function freightRoadAsset(province) {
+  if (province==='all') return 'freight-roads';
+  return province==='overview'?'freight-road-overview':'freight-road-'+province;
+}
+
+function freightRoadCode(row,level) {
+  if (level==='city') return String(row.sourceCityCode??row.regionId??'');
+  return String(row.sourceDistrictCode??row.districtId??'');
+}
+
+function freightRoadCodes(rows,level) {
+  return [...new Set(rows.map(row=>freightRoadCode(row,level)).filter(Boolean))].sort();
+}
+
+function freightRoadCodeName(code) {
+  return getRegion(code)?.name??'原表区划 '+code;
+}
+
+function freightRoadBounds(parts) {
+  const bounds=[Infinity,Infinity,-Infinity,-Infinity];
+  for (const part of parts) {
+    for (const [x,y] of part) {
+      bounds[0]=Math.min(bounds[0],x);
+      bounds[1]=Math.min(bounds[1],y);
+      bounds[2]=Math.max(bounds[2],x);
+      bounds[3]=Math.max(bounds[3],y);
     }
-    const province=freightRoadProvince(row);
-    ordered.set(String(row.id),{...row,path,bounds,provinceId:province?.id});
   }
-  freightRoads.byId=ordered;
-  freightRoads.provinces=[...new Set([...ordered.values()].map(row=>row.provinceId).filter(Boolean))].sort((a,b)=>a-b);
-  if (!freightRoads.provinces.includes(freightRoads.province)) freightRoads.province='all';
+  return bounds;
+}
+
+function appendFreightRoad(path,parts) {
+  for (const part of parts) {
+    path.moveTo(part[0][0],part[0][1]);
+    for (let i=1;i<part.length;i++) path.lineTo(part[i][0],part[i][1]);
+  }
+}
+
+function prepareFreightRoads(data) {
+  freightRoads.byId=new Map(data.segments.map(row=>[String(row.id),{...row,bounds:freightRoadBounds(row.parts)}]));
   refreshFreightRoads();
 }
 
 function refreshFreightRoads() {
   const {byId,metric,province}=freightRoads;
-  const all=[...byId.values()].sort((a,b)=>a[metric]-b[metric]||Number(b.id)-Number(a.id));
-  freightRoads.breaks=[.25,.5,.75].map(q=>all[Math.floor((all.length-1)*q)]?.[metric]).filter(Number.isFinite);
-  freightRoads.roads=all.filter(row=>province==='all'||row.provinceId===province).reverse();
-  const buckets=freightRoadColors.map(()=>new Path2D());
+  const local=Object.hasOwn(freightRoadIndex.provinces,province);
+  const all=[...byId.values()];
+  freightRoads.cities=local?freightRoadCodes(all,'city'):[];
+  if (!freightRoads.cities.includes(freightRoads.city)) freightRoads.city='all';
+  const cityRoads=freightRoads.city==='all'?all:all.filter(row=>freightRoadCode(row,'city')===freightRoads.city);
+  const showDistricts=local&&(freightRoads.city!=='all'||freightRoads.cities.length===1);
+  freightRoads.districts=showDistricts?freightRoadCodes(cityRoads,'county'):[];
+  if (!freightRoads.districts.includes(freightRoads.district)) freightRoads.district='all';
+  freightRoads.roads=(freightRoads.district==='all'?cityRoads:cityRoads.filter(row=>
+    freightRoadCode(row,'county')===freightRoads.district)).sort((a,b)=>b[metric]-a[metric]||a.id-b.id);
+  const cells=new Map(), breaks=freightRoadMetrics[metric].breaks;
   for (const row of freightRoads.roads) {
-    const i=freightRoads.breaks.filter(value=>row[metric]>=value).length;
-    buckets[i].addPath(row.path);
+    const [left,top,right,bottom]=row.bounds;
+    const col=Math.floor((left+right)/2/freightRoadCellSize);
+    const rowIndex=Math.floor((top+bottom)/2/freightRoadCellSize);
+    const key=col+','+rowIndex;
+    if (!cells.has(key)) cells.set(key,{bounds:[...row.bounds],buckets:[],rows:[]});
+    const cell=cells.get(key);
+    cell.bounds[0]=Math.min(cell.bounds[0],left);
+    cell.bounds[1]=Math.min(cell.bounds[1],top);
+    cell.bounds[2]=Math.max(cell.bounds[2],right);
+    cell.bounds[3]=Math.max(cell.bounds[3],bottom);
+    cell.rows.push(row);
+    const color=breaks.filter(value=>row[metric]>=value).length;
+    cell.buckets[color]??=new Path2D();
+    appendFreightRoad(cell.buckets[color],row.parts);
   }
-  freightRoads.buckets=buckets;
+  freightRoads.cells=[...cells.values()];
   freightRoads.page=Math.min(freightRoads.page,Math.max(0,Math.ceil(freightRoads.roads.length/freightRoadPageSize)-1));
   if (!freightRoads.roads.some(row=>String(row.id)===freightRoads.focus)) freightRoads.focus=null;
 }
 
+function setFreightRoadScope(province) {
+  if (province===freightRoads.province) return;
+  freightRoads.request?.abort();
+  Object.assign(freightRoads,{province,city:'all',district:'all',request:null,data:null,error:false,
+    page:0,focus:null,fitOnLoad:false,roads:[],byId:new Map(),cells:[],cities:[],districts:[]});
+}
+
+function fitFreightRoadScope() {
+  const region=getRegion(freightRoads.district)??getRegion(freightRoads.city)??getRegion(freightRoads.province);
+  if (region) fitRegion(region,.75,false);
+  else fit();
+}
+
 function activateFreightRoads(retry=false) {
   if (retry) freightRoads.error=false;
-  if (freightRoads.data||freightRoads.loading||freightRoads.error) return;
-  freightRoads.loading=loadGzipData('offline-freight-roads','assets/freight-roads.bin?v=27').then(data=>{
+  if (freightRoads.data||freightRoads.request||freightRoads.error) return;
+  const controller=new AbortController(), asset=freightRoadAsset(freightRoads.province);
+  freightRoads.request=controller;
+  loadGzipData('offline-'+asset,'assets/'+asset+'.bin?v=28',controller.signal).then(data=>{
+    if (freightRoads.request!==controller) return;
     if (!data.segments?.length) throw new Error('freight road data');
     prepareFreightRoads(data);
     freightRoads.data=data;
-  }).catch(()=>{freightRoads.error=true;}).finally(()=>{
-    freightRoads.loading=null;
+  }).catch(()=>{
+    if (freightRoads.request===controller) freightRoads.error=true;
+  }).finally(()=>{
+    if (freightRoads.request!==controller) return;
+    freightRoads.request=null;
+    const locate=freightRoads.fitOnLoad;
+    freightRoads.fitOnLoad=false;
     if (layer!=='freightRoads') return;
+    if (freightRoads.data&&locate) fitFreightRoadScope();
     updateLegend();
     if (panelMode==='freightRoads') renderFreightRoads();
     queueDraw();
@@ -81,46 +142,63 @@ function withinFreightRoads() {
 function freightRoadLegend() {
   if (!freightRoads.data) return {description:freightRoads.error?'路段资料暂不可用':'正在载入路段资料',items:[]};
   const current=freightRoadMetrics[freightRoads.metric];
-  const breaks=freightRoads.breaks.map(value=>fullServiceNumber.format(value));
+  const breaks=current.breaks.map(value=>fullServiceNumber.format(value));
   const names=['＜'+breaks[0],breaks[0]+'–'+breaks[1],breaks[1]+'–'+breaks[2],'≥'+breaks[2]];
-  const items=freightRoadColors.map((color,i)=>[color,names[i]]).filter((item,i)=>i===0||i===3||breaks[i-1]!==breaks[i]);
-  return {description:current.name+' · '+current.unit,items};
+  return {description:current.name+' · '+current.unit,items:freightRoadColors.map((color,i)=>[color,names[i]])};
+}
+
+function freightBoundsIntersect([a,b,c,d],[left,top,right,bottom]) {
+  return a<=right&&c>=left&&b<=bottom&&d>=top;
 }
 
 function drawFreightRoads() {
   if (layer!=='freightRoads'||!freightRoads.data) return;
+  const first=worldAt(-3,-3), last=worldAt(view.width+3,view.height+3);
+  const onscreen=[first.x,first.y,last.x,last.y];
   context.save();
   context.lineWidth=1.45/view.scale;
   context.lineCap='round';
   context.lineJoin='round';
-  for (const [i,bucket] of freightRoads.buckets.entries()) {
-    context.strokeStyle=freightRoadColors[i];
-    context.stroke(bucket);
+  for (const cell of freightRoads.cells) {
+    if (!freightBoundsIntersect(cell.bounds,onscreen)) continue;
+    cell.buckets.forEach((bucket,i)=>{
+      context.strokeStyle=freightRoadColors[i];
+      context.stroke(bucket);
+    });
   }
   const selected=freightRoads.byId.get(freightRoads.focus);
   if (selected) {
+    const path=new Path2D();
+    appendFreightRoad(path,selected.parts);
     context.lineWidth=3.5/view.scale;
     context.strokeStyle='#fff4bc';
-    context.stroke(selected.path);
+    context.stroke(path);
   }
   context.restore();
+}
+
+function freightRoadDistance(row,x,y,best) {
+  for (const part of row.parts) {
+    for (let i=1;i<part.length;i++) {
+      const [xa,ya]=part[i-1], [xb,yb]=part[i], dx=xb-xa, dy=yb-ya;
+      const position=Math.max(0,Math.min(1,((x-xa)*dx+(y-ya)*dy)/(dx*dx+dy*dy||1)));
+      best=Math.min(best,(x-xa-position*dx)**2+(y-ya-position*dy)**2);
+    }
+  }
+  return best;
 }
 
 function hitFreightRoad(point) {
   if (layer!=='freightRoads'||!freightRoads.data) return null;
   const {x,y}=worldAt(point.x,point.y);
-  const radius=10/view.scale;
+  const radius=10/view.scale, bounds=[x-radius,y-radius,x+radius,y+radius];
   let nearest=null, distance=radius**2;
-  for (const road of freightRoads.roads) {
-    const [left,top,right,bottom]=road.bounds;
-    if (x<left-radius||x>right+radius||y<top-radius||y>bottom+radius) continue;
-    for (const part of road.parts) {
-      for (let i=1;i<part.length;i++) {
-        const [xa,ya]=part[i-1], [xb,yb]=part[i], dx=xb-xa, dy=yb-ya;
-        const position=Math.max(0,Math.min(1,((x-xa)*dx+(y-ya)*dy)/(dx*dx+dy*dy||1)));
-        const value=(x-xa-position*dx)**2+(y-ya-position*dy)**2;
-        if (value<distance) { nearest=road; distance=value; }
-      }
+  for (const cell of freightRoads.cells) {
+    if (!freightBoundsIntersect(cell.bounds,bounds)) continue;
+    for (const road of cell.rows) {
+      if (!freightBoundsIntersect(road.bounds,bounds)) continue;
+      const value=freightRoadDistance(road,x,y,distance);
+      if (value<distance) { nearest=road; distance=value; }
     }
   }
   return nearest;
@@ -128,7 +206,8 @@ function hitFreightRoad(point) {
 
 function freightRoadName(road) {
   const city=getRegion(road.regionId), district=getRegion(road.districtId);
-  return [city?.name,district&&city?.id!==district.id?district.name:null].filter(Boolean).join(' · ')||'路段 '+road.id;
+  return [city?.name,district&&city?.id!==district.id?district.name:null].filter(Boolean).join(' · ')||
+    freightRoadCodeName(freightRoadCode(road,'city'));
 }
 
 function openFreightRoad(road,locate=false) {
@@ -152,19 +231,38 @@ function freightRoadDetail(row) {
     <div><dt>原表路段长度</dt><dd>${fullServiceNumber.format(row.lengthKm)} 公里</dd></div></dl></div>`;
 }
 
+function freightRoadDistrictPicker(id,title,codes,selected) {
+  if (!codes.length) return '';
+  return `<label class="observed-picker">${title}<select id="${id}">
+    <option value="all">全部</option>${codes.map(code=>`<option value="${textHTML(code)}"${code===selected?' selected':''}>${textHTML(freightRoadCodeName(code))}</option>`).join('')}</select></label>`;
+}
+
+function freightRoadCoverageText(scope,data) {
+  if (scope==='all') return '全国分配强度最高的 5,000 条路段。';
+  if (scope==='overview') return '每个有源数据的省级地区选取 64 条，共 '+detailFormat.format(data.segments.length)+' 条。';
+  const {provinceSourceCount,provincePositiveCount}=data.coverage;
+  return `原表本省有 ${detailFormat.format(provinceSourceCount)} 条，含 ${detailFormat.format(provincePositiveCount)} 条分配值大于零的路段。`;
+}
+
 function renderFreightRoads() {
-  const {data,province,roads,page,focus,metric}=freightRoads;
+  const {data,province,roads,page,focus,metric,city,district}=freightRoads;
+  const active=document.activeElement?.id;
   const total=Math.max(1,Math.ceil(roads.length/freightRoadPageSize));
   const first=page*freightRoadPageSize;
   const current=freightRoads.byId.get(focus);
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
     <h2>干线货运分配路段</h2><p>科学数据银行 · 路网分配模型</p></div></div>
     <button type="button" class="utility-button" id="freight-road-city">查看城市汇总</button>
-    ${data?`<label class="observed-picker">显示范围<select id="freight-road-province"><option value="all">全国收录路段</option>
-    ${freightRoads.provinces.map(id=>`<option value="${id}"${province===id?' selected':''}>${textHTML(getRegion(id)?.name)}</option>`).join('')}</select></label>
+    <label class="observed-picker">显示范围<select id="freight-road-province">
+    <option value="overview"${province==='overview'?' selected':''}>全国分省概览</option>
+    <option value="all"${province==='all'?' selected':''}>全国强度前 5,000 条</option>
+    <optgroup label="省级全量正值">${Object.entries(freightRoadIndex.provinces).map(([id,row])=>
+      `<option value="${id}"${province===id?' selected':''}>${textHTML(getRegion(id)?.name??row.name)} · ${detailFormat.format(row.positiveCount)} 条</option>`).join('')}</optgroup></select></label>
+    ${data?`${freightRoadDistrictPicker('freight-road-city-scope','地市',freightRoads.cities,city)}
+    ${freightRoadDistrictPicker('freight-road-district','区县',freightRoads.districts,district)}
     <label class="observed-picker">颜色与排序<select id="freight-road-metric">
     ${Object.entries(freightRoadMetrics).map(([key,row])=>`<option value="${key}"${key===metric?' selected':''}>${textHTML(row.name)}</option>`).join('')}</select></label>
-    <p class="profile-caption">显示 ${detailFormat.format(roads.length)} 条。本图册收录全国原路段中按分配强度选取的 ${detailFormat.format(data.segments.length)} 条。</p>
+    <p class="profile-caption">显示 ${detailFormat.format(roads.length)} 条。${freightRoadCoverageText(province,data)}</p>
     ${current?freightRoadDetail(current):''}
     <button type="button" class="utility-button" id="freight-road-export">下载当前路段（CSV）</button>
     <ul class="topic-results">${roads.slice(first,first+freightRoadPageSize).map(road=>
@@ -173,7 +271,8 @@ function renderFreightRoads() {
     ${total>1?`<div class="rank-pages"><button type="button" data-freight-road-page="${page-1}"${page===0?' disabled':''}>上一页</button>
       <span>${page+1} / ${total}</span><button type="button" data-freight-road-page="${page+1}"${page+1===total?' disabled':''}>下一页</button></div>`:''}
     <details class="service-turnover"><summary>路段来源与选择规则</summary>
-      <p class="profile-caption">原表共 ${detailFormat.format(data.coverage.sourceCount)} 条，按分配强度降序选取。同强度按原路段编号升序。</p>
+      <p class="profile-caption">全国源表共 ${detailFormat.format(freightRoadIndex.coverage.sourceCount)} 条，其中 ${detailFormat.format(freightRoadIndex.coverage.positiveCount)} 条分配值大于零，来自 ${freightRoadIndex.coverage.provinceCount} 个省级地区。</p>
+      <p class="profile-caption">分配份额的观测时段未注明。源表未提供实际车次、货运吨数或城市对流量。</p>
       ${data.notes.map(note=>`<p class="profile-caption">${textHTML(note)}</p>`).join('')}</details>
     <p class="profile-caption">${textHTML(data.source.authors)}（${textHTML(data.source.version)}）<br>
       <a href="${textHTML(data.source.doi)}" target="_blank" rel="noopener noreferrer">模型源数据</a> ·
@@ -182,11 +281,12 @@ function renderFreightRoads() {
     `<p role="status">${freightRoads.error?'路段资料暂不可用。':'正在载入路段资料。'}</p>
     ${freightRoads.error?'<button type="button" id="freight-road-retry" class="utility-button">重试</button>':''}`}
     </section>`;
+  if (active?.startsWith('freight-road-')) byId(active)?.focus({preventScroll:true});
 }
 
 function exportFreightRoads() {
-  const rows=freightRoads.roads.map(row=>[row.id,row.regionId,getRegion(row.regionId)?.name,row.districtId,
-    getRegion(row.districtId)?.name,row.ppm,row.routeCount,row.lengthKm]);
+  const rows=freightRoads.roads.map(row=>[row.id,freightRoadCode(row,'city'),getRegion(row.regionId)?.name,
+    freightRoadCode(row,'county'),getRegion(row.districtId)?.name,row.ppm,row.routeCount,row.lengthKm]);
   saveUrbanCSV([['原路段编号','原地市代码','图册地市','原区县代码','图册区县',
     '货车流量分配强度（ppm）','分配路线数','路段长度（公里）'],...rows],'华夏图志-干线货运分配路段.csv');
 }
@@ -197,17 +297,23 @@ function bindFreightRoads() {
   });
   panelBody.addEventListener('change',event=>{
     const {id,value}=event.target;
-    if (id==='freight-road-metric'&&Object.hasOwn(freightRoadMetrics,value)) freightRoads.metric=value;
-    else if (id==='freight-road-province') {
-      freightRoads.province=value==='all'?'all':Number(value);
-      const province=getRegion(freightRoads.province);
-      if (province) fitRegion(province,.75,false);
-      else fit();
+    if (id==='freight-road-province'&&freightRoadScopeAllowed(value)) {
+      setFreightRoadScope(value);
+      freightRoads.fitOnLoad=true;
+      activateFreightRoads();
+    } else if (id==='freight-road-metric'&&Object.hasOwn(freightRoadMetrics,value)) {
+      freightRoads.metric=value;
+    } else if (id==='freight-road-city-scope'&&(value==='all'||freightRoads.cities.includes(value))) {
+      freightRoads.city=value;
+      freightRoads.district='all';
+      fitFreightRoadScope();
+    } else if (id==='freight-road-district'&&(value==='all'||freightRoads.districts.includes(value))) {
+      freightRoads.district=value;
+      fitFreightRoadScope();
     } else return;
     freightRoads.page=0;
-    refreshFreightRoads();
+    if (freightRoads.data) refreshFreightRoads();
     renderFreightRoads();
-    byId(id)?.focus({preventScroll:true});
     updateLegend();
     queueDraw();
   });

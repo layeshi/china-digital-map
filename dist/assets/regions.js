@@ -290,7 +290,7 @@ function renderThemePicker() {
     <button type="button" data-theme="libraryCount" aria-pressed="${knowledgeMode()==='culture'}"><strong>公共文化</strong><small>2024 年图书馆与国有博物馆</small></button></div></section>`;
   const freightCityThemes=`<section class="theme-group" style="--theme-color:#8ebcb2"><h3>${icon('map')}公路货运</h3>
     <div><button type="button" data-theme="${freightCityTopics.roadFreightCity.defaultKey}" aria-pressed="${publicServiceMode()==='roadFreightCity'}"><strong>货运充电与干线</strong><small>${textHTML(freightCityTopics.roadFreightCity.period)}</small></button>
-    <button type="button" data-theme="freightRoads" aria-pressed="${layer==='freightRoads'}"><strong>干线货运分配路段</strong><small>按模型分配强度选取的路段</small></button></div></section>`;
+    <button type="button" data-theme="freightRoads" aria-pressed="${layer==='freightRoads'}"><strong>干线货运分配路段</strong><small>29 个省级地区 · 可下钻至区县</small></button></div></section>`;
   const commutingThemes=`<section class="theme-group" style="--theme-color:#87b8b4"><h3>${icon('map')}城市通勤</h3>
     <div><button type="button" data-theme="${commutingTopics.commuting.defaultKey}" aria-pressed="${publicServiceMode()==='commuting'}"><strong>主要城市通勤</strong><small>${textHTML(commutingTopics.commuting.period)}</small></button></div></section>`;
   const localServiceThemes=`<section class="theme-group" style="--theme-color:#9abcbf"><h3>${icon('building')}市县医疗与通信</h3>

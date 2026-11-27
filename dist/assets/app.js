@@ -1050,21 +1050,21 @@ const atlasData = embedded ? Promise.resolve().then(() => JSON.parse(embedded.te
     return response.json();
   });
 
-async function loadGzipData(templateId,url) {
+async function loadGzipData(templateId,url,signal) {
   const embeddedData = byId(templateId).content.querySelector('script');
   let compressed;
   if (embeddedData) {
     const bytes = Uint8Array.from(atob(embeddedData.textContent),char => char.charCodeAt(0));
     compressed = new Blob([bytes]).stream();
   } else {
-    const response = await fetch(url);
+    const response = await fetch(url,{signal});
     if (!response.ok) throw new Error(`数据载入失败 ${response.status}`);
     compressed = response.body;
   }
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=27');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=28');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

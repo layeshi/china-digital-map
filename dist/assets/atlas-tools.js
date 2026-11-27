@@ -206,7 +206,9 @@ function sharedViewURL() {
   }
   if (layer==='freightRoads') {
     state.set('freightRoadMetric',freightRoads.metric);
-    if (freightRoads.province!=='all') state.set('freightRoadProvince',freightRoads.province);
+    state.set('freightRoadProvince',freightRoads.province);
+    if (freightRoads.city!=='all') state.set('freightRoadCity',freightRoads.city);
+    if (freightRoads.district!=='all') state.set('freightRoadDistrict',freightRoads.district);
     if (freightRoads.focus) state.set('freightRoadFocus',freightRoads.focus);
     if (freightRoads.page) state.set('freightRoadPage',freightRoads.page);
   }
@@ -287,10 +289,18 @@ function restoreSharedView() {
     const metric=state.get('freightRoadMetric'), province=state.get('freightRoadProvince'), focus=state.get('freightRoadFocus');
     const page=Number(state.get('freightRoadPage'));
     if (Object.hasOwn(freightRoadMetrics,metric)) freightRoads.metric=metric;
-    if (getRegion(province)?.level==='province') freightRoads.province=Number(province);
+    setFreightRoadScope(freightRoadScopeAllowed(province)?province:province?'overview':'all');
+    const cityCode=state.get('freightRoadCity'), districtCode=state.get('freightRoadDistrict');
+    freightRoads.city=/^\d{6}$/.test(cityCode??'')?cityCode:'all';
+    freightRoads.district=/^\d{6}$/.test(districtCode??'')?districtCode:'all';
+    freightRoads.fitOnLoad=!state.has('at')&&Object.hasOwn(freightRoadIndex.provinces,freightRoads.province);
     freightRoads.focus=/^\d{1,12}$/.test(focus??'')?focus:null;
     freightRoads.page=Number.isSafeInteger(page)&&page>0?page:0;
-    if (freightRoads.data) refreshFreightRoads();
+    if (freightRoads.data) {
+      refreshFreightRoads();
+      if (freightRoads.fitOnLoad) fitFreightRoadScope();
+      freightRoads.fitOnLoad=false;
+    }
   }
   if (sharedLayer==='surfaceWater') {
     const year=Number(state.get('waterYear'));

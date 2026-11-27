@@ -7,42 +7,43 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>华夏图志 · 中国六角地图</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a4b787'/%3E%3Cpath d='M5 23l7-12 4 6 5-9 6 15z' fill='none' stroke='%231e2a20' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css?v=27">
-<script defer src="assets/knowledge-indicators.js?v=27"></script>
-<script defer src="assets/public-service-indicators.js?v=27"></script>
-<script defer src="assets/transport-indicators.js?v=27"></script>
-<script defer src="assets/air-quality-indicators.js?v=27"></script>
-<script defer src="assets/monitoring-indicators.js?v=27"></script>
-<script defer src="assets/commuting-indicators.js?v=27"></script>
-<script defer src="assets/freight-city-indicators.js?v=27"></script>
-<script defer src="assets/local-service-indicators.js?v=27"></script>
-<script defer src="assets/county-economy-indicators.js?v=27"></script>
-<script defer src="assets/indicators.js?v=27"></script>
-<script defer src="assets/regions.js?v=27"></script>
-<script defer src="assets/explorer.js?v=27"></script>
-<script defer src="assets/atlas-tools.js?v=27"></script>
-<script defer src="assets/civil.js?v=27"></script>
-<script defer src="assets/profiles.js?v=27"></script>
-<script defer src="assets/dashboard.js?v=27"></script>
-<script defer src="assets/rail.js?v=27"></script>
-<script defer src="assets/resources.js?v=27"></script>
-<script defer src="assets/catalog.js?v=27"></script>
-<script defer src="assets/hazards.js?v=27"></script>
-<script defer src="assets/impact.js?v=27"></script>
-<script defer src="assets/climate.js?v=27"></script>
-<script defer src="assets/city-industry.js?v=27"></script>
-<script defer src="assets/energy.js?v=27"></script>
-<script defer src="assets/knowledge.js?v=27"></script>
-<script defer src="assets/public-services.js?v=27"></script>
-<script defer src="assets/transport-points.js?v=27"></script>
-<script defer src="assets/air-routes.js?v=27"></script>
-<script defer src="assets/urban-epochs.js?v=27"></script>
-<script defer src="assets/urban-wup-index.js?v=27"></script>
-<script defer src="assets/urban-centres.js?v=27"></script>
-<script defer src="assets/hex.js?v=27"></script>
-<script defer src="assets/surface-water.js?v=27"></script>
-<script defer src="assets/freight-roads.js?v=27"></script>
-<script defer src="assets/app.js?v=27"></script>
+<link rel="stylesheet" href="assets/style.css?v=28">
+<script defer src="assets/knowledge-indicators.js?v=28"></script>
+<script defer src="assets/public-service-indicators.js?v=28"></script>
+<script defer src="assets/transport-indicators.js?v=28"></script>
+<script defer src="assets/air-quality-indicators.js?v=28"></script>
+<script defer src="assets/monitoring-indicators.js?v=28"></script>
+<script defer src="assets/commuting-indicators.js?v=28"></script>
+<script defer src="assets/freight-city-indicators.js?v=28"></script>
+<script defer src="assets/local-service-indicators.js?v=28"></script>
+<script defer src="assets/county-economy-indicators.js?v=28"></script>
+<script defer src="assets/indicators.js?v=28"></script>
+<script defer src="assets/regions.js?v=28"></script>
+<script defer src="assets/explorer.js?v=28"></script>
+<script defer src="assets/atlas-tools.js?v=28"></script>
+<script defer src="assets/civil.js?v=28"></script>
+<script defer src="assets/profiles.js?v=28"></script>
+<script defer src="assets/dashboard.js?v=28"></script>
+<script defer src="assets/rail.js?v=28"></script>
+<script defer src="assets/resources.js?v=28"></script>
+<script defer src="assets/catalog.js?v=28"></script>
+<script defer src="assets/hazards.js?v=28"></script>
+<script defer src="assets/impact.js?v=28"></script>
+<script defer src="assets/climate.js?v=28"></script>
+<script defer src="assets/city-industry.js?v=28"></script>
+<script defer src="assets/energy.js?v=28"></script>
+<script defer src="assets/knowledge.js?v=28"></script>
+<script defer src="assets/public-services.js?v=28"></script>
+<script defer src="assets/transport-points.js?v=28"></script>
+<script defer src="assets/air-routes.js?v=28"></script>
+<script defer src="assets/urban-epochs.js?v=28"></script>
+<script defer src="assets/urban-wup-index.js?v=28"></script>
+<script defer src="assets/urban-centres.js?v=28"></script>
+<script defer src="assets/hex.js?v=28"></script>
+<script defer src="assets/surface-water.js?v=28"></script>
+<script defer src="assets/freight-road-index.js?v=28"></script>
+<script defer src="assets/freight-roads.js?v=28"></script>
+<script defer src="assets/app.js?v=28"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -300,6 +301,38 @@ SOFTWARE.
 <template id="offline-commuting"></template>
 <template id="offline-freight-city"></template>
 <template id="offline-freight-roads"></template>
+<!-- freight-province-templates -->
+<template id="offline-freight-road-overview"></template>
+<template id="offline-freight-road-110000"></template>
+<template id="offline-freight-road-120000"></template>
+<template id="offline-freight-road-130000"></template>
+<template id="offline-freight-road-140000"></template>
+<template id="offline-freight-road-150000"></template>
+<template id="offline-freight-road-210000"></template>
+<template id="offline-freight-road-220000"></template>
+<template id="offline-freight-road-230000"></template>
+<template id="offline-freight-road-310000"></template>
+<template id="offline-freight-road-320000"></template>
+<template id="offline-freight-road-330000"></template>
+<template id="offline-freight-road-340000"></template>
+<template id="offline-freight-road-350000"></template>
+<template id="offline-freight-road-360000"></template>
+<template id="offline-freight-road-370000"></template>
+<template id="offline-freight-road-410000"></template>
+<template id="offline-freight-road-420000"></template>
+<template id="offline-freight-road-430000"></template>
+<template id="offline-freight-road-440000"></template>
+<template id="offline-freight-road-450000"></template>
+<template id="offline-freight-road-500000"></template>
+<template id="offline-freight-road-510000"></template>
+<template id="offline-freight-road-520000"></template>
+<template id="offline-freight-road-530000"></template>
+<template id="offline-freight-road-610000"></template>
+<template id="offline-freight-road-620000"></template>
+<template id="offline-freight-road-630000"></template>
+<template id="offline-freight-road-640000"></template>
+<template id="offline-freight-road-650000"></template>
+<!-- /freight-province-templates -->
 <template id="offline-local-services"></template>
 <template id="offline-surface-water"></template>
 <template id="offline-urban-centres"></template>
