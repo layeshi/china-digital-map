@@ -457,7 +457,7 @@ function updateLegend() {
     counts.push(...items.map(()=>0));
     const points=isTransportPointLayer();
     for (const region of points?transportPointRegions():geography.visible) counts[indicatorBin(region,spec)]++;
-    if (points) description=`城市点位 · ${statisticTopic().period}`;
+    if (points) description=`城市代表点 · ${statisticTopic().family==='commuting'?indicatorYear(spec,geography.level):statisticTopic().period}`;
     title = spec.name;
     if (!points) description = `${levelLabels[geography.level]} · ${indicatorYear(spec,geography.level)}`;
   }
@@ -1038,7 +1038,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=24');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=25');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

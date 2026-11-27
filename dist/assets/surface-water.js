@@ -19,7 +19,7 @@ const waterSourceLink = (source,label) => source?.url?
 function activateSurfaceWater(retry=false) {
   if (retry) surfaceWater.error=false;
   if (surfaceWater.data||surfaceWater.loading||surfaceWater.error) return;
-  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=24').then(data=>{
+  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=25').then(data=>{
     if (!Array.isArray(data.annual)||!data.annual.length) throw new Error('surface water data');
     surfaceWater.data=data;
     if (!waterYear()) surfaceWater.year=data.annual.at(-1).year;
@@ -121,7 +121,9 @@ function openWaterPlace(place,center=false) {
   if (center&&place.point?.every(Number.isFinite)) {
     centerAt(...place.point,Math.max(view.scale,view.min*(surfaceWater.mode==='samples'?10:1.7)));
   }
-  byId('water-place-detail')?.focus({preventScroll:true});
+  const detail=byId('water-place-detail');
+  detail?.focus({preventScroll:true});
+  detail?.scrollIntoView({block:'nearest'});
 }
 
 function waterDetails(rows) {

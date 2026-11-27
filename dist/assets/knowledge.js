@@ -3,7 +3,7 @@
 const knowledgePlaceGroups={
   university:{name:'“双一流”高校',rule:'第二轮建设名单中已核对的高校代表点。'},
   heritage:{name:'世界遗产',rule:'联合国教科文组织列名的世界遗产代表点。'},
-  park:{name:'首批国家公园',rule:'国家林草局公布的首批国家公园总体规划代表点。'}
+  park:{name:'首批国家公园',rule:'面积取各园 2023—2030 年总体规划。点位是图册代表位置。'}
 };
 const knowledgeModes={sites:'地标名录',science:'高校科研',culture:'公共文化'};
 const knowledge={data:null,loading:null,error:false,group:'all',query:'',focus:null,page:0,points:[],visible:[],
@@ -22,7 +22,7 @@ function activateKnowledge() {
   knowledge.last[knowledgeMode()]=layer;
   if (knowledge.data || knowledge.loading) return;
   knowledge.error=false;
-  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=24').then(data=>{
+  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=25').then(data=>{
     knowledge.data=data;
   }).catch(()=>{
     knowledge.error=true;
@@ -41,8 +41,18 @@ function withinKnowledgeLayer(next) {
 function knowledgeSites() {
   const query=knowledge.query.toLowerCase();
   const groups=mapKnowledgeGroups();
-  return knowledge.points.filter(p=>groups.includes(p.kind)
-    && (!query || [p.name,p.province,p.city,p.disciplines].some(value=>String(value??'').toLowerCase().includes(query))));
+  const items=knowledge.points.filter(p=>groups.includes(p.kind)
+    && (!query || [p.name,p.province,p.city,p.disciplines,p.planning?.distribution].some(value=>String(value??'').toLowerCase().includes(query))));
+  return knowledge.group==='park'?items.sort((a,b)=>(b.planning?.areaKm2??0)-(a.planning?.areaKm2??0)):items;
+}
+
+function withinParkPlanning() {
+  knowledge.group='park';
+  knowledge.query='';
+  knowledge.focus=null;
+  knowledge.page=0;
+  if (geography.parent) resetNational();
+  withinKnowledgeLayer('knowledgeSites');
 }
 
 function initializeKnowledgeSites() {
@@ -114,11 +124,12 @@ function renderKnowledgeSites() {
     ${Object.entries(knowledgePlaceGroups).map(([key,meta])=>`<option value="${key}"${key===knowledge.group?' selected':''}>${meta.name}</option>`).join('')}</select></label>
     <form id="knowledge-search" class="energy-search"><label class="observed-picker">搜索名录<input type="search" id="knowledge-query" maxlength="60" value="${textHTML(knowledge.query)}" placeholder="名称、所在地或学科"></label>
       <button type="submit" class="utility-button">搜索</button></form>
-    <p class="profile-caption">已匹配 ${profilePopulation.format(items.length)} 处。地图使用名录代表点。</p>
+    <p class="profile-caption">已匹配 ${profilePopulation.format(items.length)} 处。${knowledge.group==='park'?'按规划总面积排序。':'地图使用名录代表点。'}</p>
     <ul class="topic-results">${items.slice(start,start+knowledgePageSize).map(item=>`<li>
       <button type="button" data-knowledge-site="${textHTML(item.id)}" aria-pressed="${item.id===knowledge.focus}">
        <i class="topic-dot" style="--topic-color:${civilLayers[item.kind].color}"></i><span><strong>${textHTML(item.name)}</strong>
-       <small>${knowledgePlaceGroups[item.kind].name}${item.city?' · '+textHTML(item.city):''}</small></span></button></li>`).join('')}</ul>
+       <small>${knowledgePlaceGroups[item.kind].name}${item.city?' · '+textHTML(item.city):''}</small></span>
+       ${knowledge.group==='park'&&item.planning?`<b>${detailFormat.format(item.planning.areaKm2)} 平方公里</b>`:''}</button></li>`).join('')}</ul>
     <div class="rank-pages"><button type="button" data-knowledge-page="-1"${knowledge.page===0?' disabled':''}>上一页</button>
       <span>${knowledge.page+1} / ${pages}</span><button type="button" data-knowledge-page="1"${knowledge.page+1>=pages?' disabled':''}>下一页</button></div>
     <ul class="archive-notes">${mapKnowledgeGroups().map(key=>`<li>${knowledgePlaceGroups[key].rule}</li>`).join('')}</ul>`;

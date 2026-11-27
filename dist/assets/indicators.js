@@ -2,6 +2,7 @@
 
 const indicatorGroups = {
   airQuality:{name:'空气质量',icon:'map',colors:['#375e60','#568882','#8fb296','#d5b66f','#db8065']},
+  commuting:{name:'城市通勤',icon:'map',colors:['#3c5869','#47788a','#62a4a4','#a3c69e','#e6d591']},
   countyEconomy:{name:'2024 年县域统计',icon:'coins',colors:['#493d50','#71516c','#916c82','#bc9197','#e7c3a5']},
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
   transport:{name:'交通运输统计',icon:'map',colors:['#304a54','#457184','#6997a2','#96b8ac','#cee2bd']},
@@ -57,6 +58,7 @@ const indicatorRows = [
   ...transportIndicatorRows,
   ...airQualityIndicatorRows,
   ...monitoringIndicatorRows,
+  ...commutingIndicatorRows,
   ...countyEconomyIndicatorRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],

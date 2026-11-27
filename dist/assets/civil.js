@@ -7,7 +7,7 @@ const civilLayers = {
   port:{name:'民用港口',color:'#91bde8',origin:'概化点位 · 部分附 2025 年吞吐量'},
   power:{name:'发电设施',color:'#e8b473',origin:'世界资源研究所 · 2021 年发布的历史清单'},
   heritage:{name:'世界遗产',color:'#dfb9e3',origin:'联合国教科文组织 · 名录代表点'},
-  park:{name:'国家公园',color:'#90c59a',origin:'国家林草局 · 首批规划示意点'},
+  park:{name:'国家公园',color:'#90c59a',origin:'国家林草局 · 首批国家公园总体规划'},
   university:{name:'“双一流”高校',color:'#e9ca97',origin:'第二轮名单 · 民用高校代表点'},
   station:{name:'铁路站点名录',color:'#bdbadb',origin:'GeoNames · 含历史名称或站点'}
 };
@@ -23,7 +23,7 @@ async function initializeCivil() {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
     else {
-      const response=await fetch('assets/civil.json?v=24');
+      const response=await fetch('assets/civil.json?v=25');
       if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
       civil.data=await response.json();
     }
@@ -137,7 +137,14 @@ function objectSources(item) {
   if (item.kind==='port') return [['港口点位',item.point_source==='wpi'?civil.data.portPointSource:civilNaturalEarth],
     ...(item.metrics?[['2025 年港口吞吐量',civil.data.portSource]]:[])];
   if (item.kind==='power') return [['全球发电设施数据库（CC BY 4.0）',civilPowerSource]];
-  if (item.kind==='park') return [['国家公园总体规划',item.point_source],['国家林草局规划目录','https://www.forestry.gov.cn/c/www/zrgjgy/518491.jhtml']];
+  if (item.kind==='park') {
+    const plan=item.planning;
+    return [
+      ['国家公园总体规划'+(plan?' · '+plan.source.table:''),item.point_source+(plan?'#page='+plan.source.page:'')],
+      ...(plan?[['总体规划分区图',item.point_source+'#page='+plan.source.figurePage]]:[]),
+      ['国家林草局规划目录',civil.data.parkPlanning.source.url],
+    ];
+  }
   if (item.kind==='university') return [['第二轮“双一流”高校名单','https://www.moe.gov.cn/srcsite/A22/s7065/202202/t20220211_598710.html'],
     ['2026 年高校名录',atlasSources.universities.url],['代表点坐标（Wikidata，CC0）',item.point_source]];
   if (item.kind==='station') return [['GeoNames 记录（CC BY 4.0）',`https://www.geonames.org/${encodeURIComponent(item.code)}/`]];
@@ -163,8 +170,21 @@ function openCivilObject(item) {
   if (item.kind==='power') details.push(['主要能源',extra[item.fuel.toLowerCase()]??item.fuel],
     ['名义装机容量',formatCivil(item.weight,'兆瓦')],['投运年',item.year??'暂无数据']);
   if (item.kind==='heritage') details.push(['列入年份',item.year],['遗产类型',({Cultural:'文化遗产',Natural:'自然遗产',Mixed:'文化与自然双重遗产'})[item.category]??item.category]);
-  if (item.kind==='park') details.push(['规划期','2023–2030 年'],['涉及地区',item.provinces.join('、')],
-    ['规划面积',formatCivil(item.area,'平方公里')],['点位口径',item.scope]);
+  let parkDetails='';
+  if (item.kind==='park') {
+    const plan=item.planning;
+    const squareKm=value=>detailFormat.format(value)+' 平方公里';
+    const zone=(value,share)=>squareKm(value)+' · '+detailFormat.format(share)+'%';
+    details.push(['规划期',civil.data.parkPlanning.period],['涉及地区',(plan?.provinces??item.provinces).join('、')],
+      ['规划总面积',squareKm(plan?.areaKm2??item.area)],['点位口径',item.scope]);
+    if (plan) {
+      details.push(['核心保护区',zone(plan.coreKm2,plan.corePercent)],['一般控制区',zone(plan.generalKm2,plan.generalPercent)]);
+      parkDetails=`<p class="profile-caption">${textHTML(plan.distribution)}</p>
+        ${plan.parts?.length?`<h3>规划分项面积</h3><dl class="detail-lines">${plan.parts.map(row=>
+          `<div><dt>${textHTML(row.name)}</dt><dd>${squareKm(row.areaKm2)}</dd></div>`).join('')}</dl>`:''}
+        <p class="profile-caption">${textHTML(plan.areaNote??'面积与占比保留总体规划原表精度。')}</p>`;
+    }
+  }
   if (item.kind==='university') details.push(['名录所在地',item.province+item.city.replace(item.province,'')],
     ['建设学科',item.disciplines],['点位口径','该校在公开地图上的代表点']);
   if (item.kind==='station') details.push(['名录口径','地名库中的站点或旧站名，服务状态、列车种类和客流暂无核实数据。']);
@@ -172,7 +192,7 @@ function openCivilObject(item) {
   byId('object-title').textContent=item.name;
   byId('object-content').innerHTML=`<p>${civilLayers[item.kind].origin}</p>
     <dl class="detail-lines">${details.map(([name,val])=>`<div><dt>${name}</dt><dd>${textHTML(val)}</dd></div>`).join('')}</dl>
-    <h3>来源</h3><ul>${objectSources(item).filter(([,url])=>typeof url==='string' && url.startsWith('https://')).map(([name,url])=>
+    ${parkDetails}<h3>来源</h3><ul>${objectSources(item).filter(([,url])=>typeof url==='string' && url.startsWith('https://')).map(([name,url])=>
       `<li><a href="${textHTML(url)}" target="_blank" rel="noopener noreferrer">${name}</a></li>`).join('')}</ul>`;
   byId('object-details').showModal();
 }
