@@ -59,7 +59,7 @@ function refreshFreightRoads() {
 function activateFreightRoads(retry=false) {
   if (retry) freightRoads.error=false;
   if (freightRoads.data||freightRoads.loading||freightRoads.error) return;
-  freightRoads.loading=loadGzipData('offline-freight-roads','assets/freight-roads.bin?v=26').then(data=>{
+  freightRoads.loading=loadGzipData('offline-freight-roads','assets/freight-roads.bin?v=27').then(data=>{
     if (!data.segments?.length) throw new Error('freight road data');
     prepareFreightRoads(data);
     freightRoads.data=data;

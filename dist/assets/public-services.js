@@ -1,7 +1,7 @@
 'use strict';
 
 const publicServiceSelection = {data:{},loading:new Set(),errors:new Set(),focus:null,last:{},commodities:{},scopePage:0};
-const statisticTopics = {...publicServiceTopics,...transportTopics,...airQualityTopics,...countyEconomyTopics,...monitoringTopics,...commutingTopics,...freightCityTopics};
+const statisticTopics = {...publicServiceTopics,...transportTopics,...airQualityTopics,...countyEconomyTopics,...monitoringTopics,...commutingTopics,...freightCityTopics,...localServiceTopics};
 const publicServiceIndicatorTopics=Object.fromEntries(Object.entries(statisticTopics).flatMap(([topic,meta])=>meta.keys.map(key=>[key,topic])));
 const isPublicServiceLayer = key => Object.hasOwn(publicServiceIndicatorTopics,key);
 const publicServiceMode = (key=layer) => publicServiceIndicatorTopics[key];
@@ -9,7 +9,7 @@ const statisticTopic = (key=layer) => statisticTopics[publicServiceMode(key)];
 const statisticFamily = (key=layer) => statisticTopic(key)?.family??'public-services';
 const statisticAssetFamily = (key=layer) => statisticTopic(key)?.assetFamily??statisticFamily(key);
 const isTransportPointLayer = (key=layer) => Boolean(statisticTopic(key)?.points);
-const statisticFamilyTab = (key=layer) => ({transport:'交通运行','air-quality':'空气质量','county-economy':'县域统计',commuting:'城市通勤','freight-city':'公路货运'})[statisticFamily(key)]??'公共服务';
+const statisticFamilyTab = (key=layer) => ({transport:'交通运行','air-quality':'空气质量','county-economy':'县域统计',commuting:'城市通勤','freight-city':'公路货运','local-services':'市县公共服务'})[statisticFamily(key)]??'公共服务';
 const statisticFamilyName = (key=layer) => statisticFamily(key)==='public-services'?'医疗与公共服务':statisticFamilyTab(key);
 
 function activatePublicServices() {
@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=26`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=27`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -53,6 +53,9 @@ function withinPublicServiceLayer(next) {
   if (!current) return;
   if (current.allLevels) {
     publicServiceSelection.scopePage=0;
+    if (current.scope&&publicServiceMode()!==publicServiceMode(next)&&!parentWithinStatisticScope(current.scope)) {
+      drillRegion(getRegion(current.scope));
+    }
     setLayer(next);
     showPanel('publicServices');
     return;
@@ -79,6 +82,15 @@ function publicServiceValue(value,column) {
     minimumFractionDigits:column.decimals,maximumFractionDigits:column.decimals
   }):fullServiceNumber.format(value);
   return format+(column.unit==='%'?'%':' '+column.unit);
+}
+
+function serviceColumnAtLevel(data,column,level) {
+  const decimals=data.displayDecimals?.[level];
+  return Number.isInteger(decimals)?{...column,decimals}:column;
+}
+
+function serviceColumnSource(data,column,level) {
+  return data.columnLinks?.[column.key]?.[level]??column.source;
 }
 
 function publicServiceColumnGroups(columns) {
@@ -128,10 +140,17 @@ function renderPublicServiceStats(data,topic) {
   const summaryId=topic.allLevels&&geography.parent?geography.parent.id:topic.summaryId;
   const total=data.rows[String(summaryId)]?.[layer];
   const scope=statisticScopeInView(topic);
-  const reference=column.source??data.scopeSources?.[scope]??data.source;
+  const level=geography.level;
+  const regionColumn=serviceColumnAtLevel(data,column,level);
+  const summaryColumn=serviceColumnAtLevel(data,column,getRegion(summaryId)?.level??level);
+  const reference=serviceColumnSource(data,column,level)??data.scopeSources?.[scope]??data.source;
   const nationalSource=column.nationalSource??data.nationalSource;
-  const areaLabel=topic.allLevels?(geography.parent?.name??topic.summaryLabel):topic.scope?getRegion(topic.scope).short:'全国';
-  const regionLevel=topic.allLevels?levelLabels[geography.level]:topic.points?'城市':topic.level==='city'?'地市':'省级';
+  const areaLabel=topic.allLevels?(geography.parent?.name??topic.summaryLabel??getRegion(topic.scope)?.name):
+    topic.scope?getRegion(topic.scope).short:'全国';
+  const isLocal=topic.family==='local-services';
+  const isCounty=topic.family==='county-economy';
+  const supplemental=data.supplementalRows?.[column.year];
+  const regionLevel=topic.points?'城市':levelLabels[topic.allLevels?level:topic.level]??'省级';
   const summaryCoverage=topic.allLevels?airQualityCoverage(data,summaryId,column.year):null;
   const paginate=topic.allLevels||topic.recordSources||topic.paged;
   const pageCount=paginate?Math.max(1,Math.ceil(rows.length/rankPageSize)):1;
@@ -144,9 +163,11 @@ function renderPublicServiceStats(data,topic) {
     ${!topic.allLevels||indicators.length>1?`<label class="observed-picker">统计指标<select id="public-service-indicator">
     ${[...groups].map(([name,columns])=>`<optgroup label="${textHTML(name)}">${columns.map(entry=>
       `<option value="${entry.key}"${entry===column?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</optgroup>`).join('')}</select></label>`:''}
+    ${isLocal&&!parentWithinStatisticScope(topic.scope)?`<button type="button" id="local-service-home" class="utility-button">${textHTML(getRegion(topic.scope).name)}分区查看</button>`:''}
+    ${topic.levels&&!topic.levels.includes(level)?`<p class="profile-caption">此专题公开的统计层级为${topic.levels.map(key=>levelLabels[key]).join('、')}。</p>`:''}
     <div class="observed-totals">${topic.summaryId===null?
       `<span>${topic.pointLabel?topic.pointLabel+'覆盖':topic.points?'原表列报':regionLevel+'覆盖'}<strong>${topic.points&&!topic.pointLabel?coverage+' 城':coverage+' / '+rows.length}</strong></span>`:
-      `<span>${textHTML(areaLabel)} · ${textHTML(column.name)}<strong>${publicServiceValue(total,column)}</strong></span>
+      `<span>${textHTML(areaLabel)} · ${textHTML(column.name)}<strong>${publicServiceValue(total,summaryColumn)}</strong></span>
       <span>${regionLevel}覆盖<strong>${coverage} / ${rows.length}</strong></span>`}</div>
     ${summaryCoverage?`<p class="profile-caption">汇总范围有效格网面积 ${coverageAreaText(summaryCoverage)}。</p>`:''}
     ${column.note?`<p class="profile-caption">${textHTML(column.note)}</p>`:''}
@@ -156,10 +177,14 @@ function renderPublicServiceStats(data,topic) {
     ${nationalSource?`<p class="profile-caption">全国合计取自<a href="${textHTML(nationalSource.url)}" target="_blank" rel="noopener noreferrer">全国年度原表</a>。</p>`:''}
     ${data.nationalSupplement?renderNationalTurnover(data.nationalSupplement):''}
     ${data.nationalCommodities?renderNationalCommodities(data.nationalCommodities):''}
-    ${topic.allLevels?`<button type="button" id="air-quality-export" class="utility-button">下载当前范围（CSV）</button>`:''}
-    ${topic.recordSources&&rows.length?`<button type="button" id="county-stats-export" class="utility-button">下载区县数据（CSV）</button>`:''}
+    ${supplemental?`<details class="service-turnover"><summary>原表单列功能区</summary>
+      <p class="profile-caption">${textHTML(column.name)} · ${column.year} 年</p><dl class="detail-lines">
+      ${Object.values(supplemental).map(row=>`<div><dt>${textHTML(row.name)}</dt><dd>${publicServiceValue(row[column.baseKey],column)}</dd></div>`).join('')}</dl>
+      <p class="profile-caption"><a href="${textHTML(reference.url)}" target="_blank" rel="noopener noreferrer">查看本项统计原表</a></p></details>`:''}
+    ${data.coverage?`<button type="button" id="air-quality-export" class="utility-button">下载当前范围（CSV）</button>`:''}
+    ${isCounty&&rows.length?`<button type="button" id="county-stats-export" class="utility-button">下载区县数据（CSV）</button>`:''}
     ${topic.family==='freight-city'?'<button type="button" id="freight-city-roads" class="utility-button">查看分配路段</button>':''}
-    ${statisticTableExport(topic)&&rows.length?`<button type="button" id="${statisticTableExport(topic)}" class="utility-button">下载${column.year?'本年':''}${topic.pointLabel??'城市'}数据（CSV）</button>`:''}
+    ${statisticTableExport(topic)&&rows.length?`<button type="button" id="${statisticTableExport(topic)}" class="utility-button">下载${column.year?'本年':''}${topic.pointLabel??(isLocal?regionLevel:'城市')}数据（CSV）</button>`:''}
     ${topic.monitoring&&rows.length?`<button type="button" id="monitoring-export" class="utility-button">下载城市监测汇总（CSV）</button>`:''}
     <ul class="topic-results service-results">${visible.map(([id,row])=>{
       const region=getRegion(id);
@@ -168,7 +193,7 @@ function renderPublicServiceStats(data,topic) {
       const from=Math.min(zero,end),to=Math.max(zero,end);
       const sample=topic.allLevels?airQualityCoverage(data,id,column.year):null;
       return `<li><button type="button" data-public-service-region="${id}" aria-pressed="${id===String(publicServiceSelection.focus)}" style="--service-start:${from}%;--service-end:${to}%;--service-color:${value<0?'#ac795c43':'#7999b032'}">
-        <span><strong>${textHTML(region.name)}</strong>${sample?`<small>有效格网面积 ${coverageAreaText(sample)}</small>`:''}</span><b>${publicServiceValue(value,column)}</b></button></li>`;
+        <span><strong>${textHTML(region.name)}</strong>${sample?`<small>有效格网面积 ${coverageAreaText(sample)}</small>`:''}</span><b>${publicServiceValue(value,regionColumn)}</b></button></li>`;
     }).join('')}</ul>
     ${pageCount>1?`<div class="rank-pages"><button type="button" data-service-page="${page-1}"${page===0?' disabled':''}>上一页</button>
       <span>${page+1} / ${pageCount}</span><button type="button" data-service-page="${page+1}"${page===pageCount-1?' disabled':''}>下一页</button></div>`:''}
@@ -261,7 +286,7 @@ function downloadCommodityYear(profile) {
 }
 
 function statisticTableExport(topic) {
-  return {commuting:'commuting-export','freight-city':'freight-city-export'}[topic?.family];
+  return {commuting:'commuting-export','freight-city':'freight-city-export','local-services':'local-services-export'}[topic?.family];
 }
 
 function statisticDatasetCredit(data) {
@@ -274,9 +299,15 @@ function statisticDatasetCredit(data) {
 function exportStatisticTable(data,topic) {
   const year=data.columns.find(column=>column.key===layer).year;
   const columns=data.columns.filter(column=>column.year===year);
-  const headers=['行政区划代码','行政单元',...(year?['观测年份']:[]),...columns.map(column=>column.name+'（'+column.unit+'）')];
-  const rows=publicServiceRows(data,topic).map(([id,record])=>[id,getRegion(id).name,...(year?[year]:[]),...columns.map(column=>record[column.key])]);
-  saveUrbanCSV([headers,...rows],`华夏图志-${year?year+'年':''}${topic.exportLabel??'城市通勤'}.csv`);
+  const headers=['行政区划代码','行政单元',...(topic.allLevels?['层级']:[]),...(year?['观测年份']:[]),
+    ...columns.map(column=>column.name+'（'+column.unit+'）')];
+  const rows=publicServiceRows(data,topic).map(([id,record])=>{
+    const region=getRegion(id);
+    return [id,region.name,...(topic.allLevels?[levelLabels[region.level]]:[]),...(year?[year]:[]),
+      ...columns.map(column=>record[column.key])];
+  });
+  const suffix=topic.allLevels?'-'+levelLabels[geography.level]:'';
+  saveUrbanCSV([headers,...rows],`华夏图志-${year?year+'年':''}${topic.exportLabel??'城市通勤'}${suffix}.csv`);
 }
 
 function renderPublicServices() {
@@ -286,8 +317,9 @@ function renderPublicServices() {
   const variants=Object.entries(statisticTopics).filter(([,entry])=>(entry.family??'public-services')===family);
   const current=data?.columns.find(entry=>entry.key===layer);
   const year=current?.year;
+  const publisher=data&&current?serviceColumnSource(data,current,geography.level)?.publisher??data.source.publisher:null;
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
-    <h2>${title}</h2><p>${textHTML(year?`${year} 年`:topic.period)}${data?' · '+textHTML(current?.source?.publisher??data.source.publisher):''}</p></div></div>
+    <h2>${textHTML(topic.heading??title)}</h2><p>${textHTML(year?`${year} 年`:topic.period)}${publisher?' · '+textHTML(publisher):''}</p></div></div>
     ${variants.length>1?`<nav class="analysis-switch public-service-nav" aria-label="${title}主题">${variants.map(([key,entry])=>
       `<button type="button" data-public-service-mode="${key}" aria-pressed="${mode===key}">${textHTML(entry.label)}</button>`).join('')}</nav>`: ''}
     ${data?renderPublicServiceStats(data,topic):publicServiceSelection.errors.has(statisticAssetFamily())?
@@ -316,9 +348,11 @@ function openPublicServiceRegion(region,locate=false) {
   const sections=publicServiceColumnGroups(selectedColumns);
   const province=namedAncestors(region).find(parent=>parent.level==='province');
   const reference=data.scopeSources?.[province?.id]??data.source;
+  const scopedSource=serviceColumnSource(data,column,region.level)??reference;
+  const regionColumn=serviceColumnAtLevel(data,column,region.level);
   const referenceEntries=selectedColumns.map(column=>{
     const local=(topic.recordSources||topic.monitoring)?atlasSources[region.localSources?.[column.key]]:null;
-    const source=local?{title:local.name,url:local.url,publisher:local.owner}:column.source??reference;
+    const source=local?{title:local.name,url:local.url,publisher:local.owner}:serviceColumnSource(data,column,region.level)??reference;
     return [source.url,source];
   });
   const contextSources=data.contextSources?.[String(region.id)]??[];
@@ -326,24 +360,29 @@ function openPublicServiceRegion(region,locate=false) {
   byId('public-service-title').textContent=`${region.name} · ${topic.label}`;
   const series=data.years?.length>1?data.columns.filter(entry=>entry.baseKey===column.baseKey).map(entry=>({
     year:entry.year,value:row[entry.key],
-    annotation:topic.allLevels?'有效面积 '+coverageAreaText(airQualityCoverage(data,region.id,entry.year)):null,
+    annotation:data.coverage?'有效面积 '+coverageAreaText(airQualityCoverage(data,region.id,entry.year)):null,
   })):[];
   const sample=topic.allLevels?airQualityCoverage(data,region.id,column.year):null;
   const previous=data.priorValues?.[region.id];
   const earlier=selectedColumns.filter(column=>previous?.[column.key]);
-  byId('public-service-content').innerHTML=`<p class="profile-caption">${textHTML(column.year?`${column.year} 年`:topic.period)} · ${textHTML(column.source?.publisher??reference.publisher)}</p>
+  const childLevels=geography.children.get(region.id)?.map(child=>child.level)??[];
+  const canDrill=topic.allLevels&&childLevels.some(level=>!topic.levels||topic.levels.includes(level));
+  const drillLabel=topic.family==='local-services'?'查看下辖区域统计':'查看下辖区域空气质量';
+  const rowNotes=[...(data.annotations?.[String(region.id)]??[]),
+    ...(data.annotationsByYear?.[String(region.id)]?.[column.year]??[])];
+  byId('public-service-content').innerHTML=`<p class="profile-caption">${textHTML(column.year?`${column.year} 年`:topic.period)} · ${textHTML(scopedSource.publisher)}</p>
     ${sample?`<p class="profile-caption">有效格网面积 ${coverageAreaText(sample)} · ${fullServiceNumber.format(sample.validCells)} / ${fullServiceNumber.format(sample.sampleCells)} 个格点</p>`:''}
-    ${topic.allLevels&&geography.children.get(region.id)?.length?`<button type="button" class="utility-button" data-air-quality-drill="${textHTML(region.id)}">查看下辖区域空气质量</button>`:''}
+    ${canDrill?`<button type="button" class="utility-button" ${topic.family==='local-services'?'data-service-drill':'data-air-quality-drill'}="${textHTML(region.id)}">${drillLabel}</button>`:''}
     ${[...sections].map(([name,columns])=>`<section class="service-details-section"><h3>${textHTML(name)}</h3>
-    <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],column)}</dd></div>`).join('')}</dl></section>`).join('')}
-    ${series.length?renderAnnualSeries(column.name,series,column.year,value=>publicServiceValue(value,column)):''}
+    <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],serviceColumnAtLevel(data,column,region.level))}</dd></div>`).join('')}</dl></section>`).join('')}
+    ${series.length?renderAnnualSeries(column.name,series,column.year,value=>publicServiceValue(value,regionColumn)):''}
     ${earlier.length?`<details class="service-turnover"><summary>上一版报告的同年原值</summary>
       <dl class="detail-lines">${earlier.map(column=>{
         const {value,source}=previous[column.key];
         return `<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(value,column)}
           <a class="topic-summary-source" href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">${source.reportYear} 版原表</a></dd></div>`;
       }).join('')}</dl></details>`:''}
-    ${(data.annotations?.[String(region.id)]??[]).map(line=>`<p class="profile-caption">${textHTML(line)}</p>`).join('')}
+     ${rowNotes.map(line=>`<p class="profile-caption">${textHTML(line)}</p>`).join('')}
     <ul>${(data.notes??[]).map(line=>`<li>${textHTML(line)}</li>`).join('')}</ul>${statisticDatasetCredit(data)}<ul>
       ${sources.map(source=>sourceMarkup({name:textHTML(source.title),owner:textHTML(source.publisher??data.source.publisher),url:textHTML(source.url)})).join('')}</ul>`;
   if (!byId('public-service-detail').open) byId('public-service-detail').showModal();
@@ -355,9 +394,9 @@ function bindPublicServices() {
     if (event.target.closest('#public-service-show-panel')) showPanel('publicServices');
   });
   byId('public-service-content').addEventListener('click',event=>{
-    const button=event.target.closest('[data-air-quality-drill]');
+    const button=event.target.closest('[data-air-quality-drill],[data-service-drill]');
     if (!button||!statisticTopic()?.allLevels) return;
-    const region=getRegion(button.dataset.airQualityDrill);
+    const region=getRegion(button.dataset.serviceDrill??button.dataset.airQualityDrill);
     if (!region) return;
     byId('public-service-detail').close();
     drillRegion(region);
@@ -422,6 +461,11 @@ function bindPublicServices() {
       exportMonitoring(data,topic);
       return;
     }
+    if (button.id==='local-service-home'&&topic?.family==='local-services') {
+      drillRegion(getRegion(topic.scope));
+      showPanel('publicServices');
+      return;
+    }
     if (button.id==='freight-city-roads'&&topic?.family==='freight-city') {
       withinFreightRoads();
       return;
@@ -450,5 +494,5 @@ function bindPublicServices() {
 }
 
 function publicServiceMetricNote(key) {
-  return publicServiceMetricNotes[key]??transportMetricNotes[key]??airQualityMetricNotes[key]??countyEconomyMetricNotes[key]??monitoringMetricNotes[key]??commutingMetricNotes[key]??freightCityMetricNotes[key]??'沿用来源原表的指标口径、单位和统计期间，保留原表空白。';
+  return publicServiceMetricNotes[key]??transportMetricNotes[key]??airQualityMetricNotes[key]??countyEconomyMetricNotes[key]??monitoringMetricNotes[key]??commutingMetricNotes[key]??freightCityMetricNotes[key]??localServiceMetricNotes[key]??'沿用来源原表的指标口径、单位和统计期间，保留原表空白。';
 }

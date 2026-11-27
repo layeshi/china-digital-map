@@ -2,6 +2,7 @@
 
 const indicatorGroups = {
   airQuality:{name:'空气质量',icon:'map',colors:['#375e60','#568882','#8fb296','#d5b66f','#db8065']},
+  localServices:{name:'市县医疗与通信',icon:'building',colors:['#394e60','#4e7386','#759f9a','#a5ba94','#e2ca8c']},
   freightRoad:{name:'公路货运与充电',icon:'map',colors:['#3b5268','#4e788a','#67a4a3','#a9c49b','#e4ce87']},
   commuting:{name:'城市通勤',icon:'map',colors:['#3c5869','#47788a','#62a4a4','#a3c69e','#e6d591']},
   countyEconomy:{name:'2024 年县域统计',icon:'coins',colors:['#493d50','#71516c','#916c82','#bc9197','#e7c3a5']},
@@ -61,6 +62,7 @@ const indicatorRows = [
   ...monitoringIndicatorRows,
   ...commutingIndicatorRows,
   ...freightCityIndicatorRows,
+  ...localServiceIndicatorRows,
   ...countyEconomyIndicatorRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
