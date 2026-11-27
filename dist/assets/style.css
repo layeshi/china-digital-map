@@ -14,7 +14,7 @@
 }
 *{box-sizing:border-box}
 html,body{width:100%;height:100%;margin:0;overflow:hidden}
-body{display:grid;grid-template-rows:72px minmax(0,1fr);height:100dvh;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:14px}
+body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:72px minmax(0,1fr);height:100dvh;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:14px}
 button,input{font:inherit;color:inherit}
 button{border:0;background:none;padding:0;cursor:pointer}
 button:disabled{cursor:default;opacity:.35}
@@ -379,8 +379,8 @@ dialog::backdrop{background:#070f10bb}
 }
 @media(max-width:600px){
   .topbar{gap:5px}
-  .header-actions{min-width:0;gap:4px}
-  .search{width:min(100%,155px)}
+  .header-actions{flex:1;min-width:0;justify-content:flex-end;gap:4px}
+  .search{min-width:0;flex:0 1 155px}
   .header-actions .icon-button{width:29px;height:32px;flex:none}
   .header-actions .icon-button svg{width:16px;height:16px}
   .side-tabs{gap:9px;padding-inline:10px}
@@ -415,3 +415,44 @@ dialog::backdrop{background:#070f10bb}
   #objects-button{padding-inline:5px}
 }
 @media(max-width:355px){#objects-button span{display:none}}
+
+.portrait-card{margin:13px 0;border:1px solid #748369;border-radius:6px;background:#24342a}
+.portrait-card>summary{cursor:pointer;padding:9px 10px;font-weight:670;color:#f0e6c6}
+.portrait-card>summary small{display:block;margin:3px 0 0 16px;color:#bcc8ac;font-size:12px;font-weight:500}
+.portrait-body{padding:0 10px 8px}
+.profile-section{padding:11px 0;border-top:1px solid #7583655c}
+.profile-section h3,.profile-section h4{font-size:14px;margin:0 0 4px;color:#f0e6c6}
+.profile-section h4{margin-top:9px}
+.profile-caption{font-size:12px;color:#bac7ad;line-height:1.45;margin:4px 0 7px}
+.profile-caption a{color:#e9ca97}
+.profile-signature{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:7px 0;color:#e7d5a2;font-size:12px}
+.profile-signature b{border:1px solid #a99664;border-radius:4px;background:#484230;padding:2px 5px}
+.profile-legend{display:flex;gap:9px;justify-content:flex-end;font-size:11px;color:#d3dbbe}
+.profile-legend span::before{content:'';display:inline-block;width:7px;height:7px;margin-right:5px;background:#abb980}
+.profile-legend span+span::before{background:#ffd59c}
+.profile-bars{list-style:none;padding:0;margin:5px 0 7px}
+.profile-bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 7px;margin:5px 0;color:#dfe6ce;font-size:12px;align-items:center}
+.profile-bars li b,.profile-bars li small{justify-self:end;font-variant-numeric:tabular-nums}
+.profile-bars li small{color:#c6ceb7;font-size:11px}
+.profile-meter{position:relative;display:block;height:6px;background:#17261e;border-radius:2px}
+.profile-meter i{display:block;width:var(--share);height:100%;border-radius:2px;background:#abb980}
+.profile-meter mark{position:absolute;top:-2px;left:var(--benchmark);width:2px;height:10px;background:#ffd59c}
+.profile-subdetails summary{cursor:pointer;color:#dfd9b9;font-size:12px;padding:5px 0}
+.profile-table{border-collapse:collapse;width:100%;font-size:12px;line-height:1.3;color:#dce4c7}
+.profile-table th,.profile-table td{text-align:right;padding:4px 2px;border-bottom:1px solid #75836545}
+.profile-table th:first-child{text-align:left;font-weight:500}
+.profile-peers{row-gap:4px;margin:4px 0}
+.profile-history-pair{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.profile-history-pair span{display:grid;gap:3px;background:#17281f;padding:6px;border-radius:4px}
+.profile-history-pair small{color:#c3cbb4;font-size:11px}
+.profile-history-pair b{font-size:12px;color:#eee0b9;font-variant-numeric:tabular-nums}
+#hex-details-content{padding-top:12px}
+.hex-layer{min-width:52px}
+@media(max-width:420px){
+  .layer-bar .layer svg{display:none}
+  .layer-bar .layer{padding-inline:6px}
+  .layer-bar #objects-button span{display:inline}
+  .hex-layer{min-width:0}
+}
+.city-profiled .city-label::before{content:'';width:5px;height:5px;flex:none;background:#e1b875;transform:rotate(45deg)}
+.dataset-license pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:#c5d0b8}

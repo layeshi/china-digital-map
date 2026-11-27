@@ -8,6 +8,7 @@ const rankPageSize = 20;
 
 function initializeRegions(data) {
   Object.assign(atlasSources,data.economySources);
+  geography.censusProfile = data.censusProfile;
   geography.all = data.regions;
   geography.byId = new Map(data.regions.map(region => [String(region.id),region]));
   geography.byLevel = new Map(Object.keys(levelLabels).map(level => [level, data.regions.filter(region => region.level === level)]));
@@ -23,7 +24,15 @@ function initializeRegions(data) {
     const names = new Set([city.name,...['市','县','区'].map(suffix=>city.name+suffix)]);
     const corresponding = branch.find(region=>names.has(region.name))
       ?? geography.byLevel.get('county').find(region=>names.has(region.name) && namedAncestors(region)[0]===province);
-    geography.cityMarkers.set(city.name,corresponding ?? province);
+    const region=corresponding ?? province;
+    geography.cityMarkers.set(city.name,region);
+    if (region?.profile?.industry) {
+      const signature=profileSignature(region,profileIndustryRows(region.profile));
+      if (signature) {
+        city.button.classList.add('city-profiled');
+        city.button.title=`${city.name} · ${signature.short}样本占比为全国的 ${profileRatio.format(signature.quotient)} 倍（2020 年七普长表）`;
+      }
+    }
   }
   byId('region-overview').title = `${data.counts.province} 个省级地区、${data.counts.city} 个地市、${data.counts.county} 个区县及同级区域`;
   refreshActiveRegions();
@@ -249,7 +258,9 @@ function renderRanking() {
   geography.page = Math.min(geography.page,last);
   const offset = geography.page*rankPageSize;
   const page = list.slice(offset,offset+rankPageSize);
-  const max = list[0]?.metrics[meta.property] || 1;
+  const maximum = Math.max(0,list[0]?.metrics[meta.property] ?? 0);
+  const minimum = Math.min(0,list.at(-1)?.metrics[meta.property] ?? 0);
+  const span = maximum-minimum || 1;
   panelBody.innerHTML = `<label class="ranking-control"><span>排行指标</span><select id="rank-metric">
     ${Object.entries(indicatorGroups).map(([group,groupData]) => `<optgroup label="${groupData.name}">${Object.entries(indicatorSpecs)
       .filter(([,s]) => s.group===group).map(([id,s]) => `<option value="${id}"${id===key?' selected':''}>${s.name}</option>`).join('')}</optgroup>`).join('')}
@@ -259,7 +270,7 @@ function renderRanking() {
       const value = entry.metrics[meta.property];
       return `<li><button type="button" data-region="${entry.id}"><span class="rank-index">${offset+i+1}</span><span>${entry.short}</span>
         <span class="rank-value">${indicatorValue(value,meta,true)}</span>
-        <span class="rank-bar" style="--value:${Math.max(0,value/max*78)}%"></span></button></li>`;
+        <span class="rank-bar" style="--value:${(value-minimum)/span*78}%"></span></button></li>`;
     }).join('')}</ol>` : '<p class="no-stat">当前范围没有这一指标的数据，可切换图层继续探索。</p>'}
     ${last ? `<div class="rank-pages"><button type="button" data-page="-1"${geography.page===0?' disabled':''}>上一页</button>
       <span>${geography.page+1} / ${last+1}</span><button type="button" data-page="1"${geography.page===last?' disabled':''}>下一页</button></div>` : ''}`;
@@ -300,6 +311,7 @@ function renderRegionProfile() {
     <div class="metrics">${highlightMetric(indicatorSpecs.population,region)}${highlightMetric(indicatorSpecs[featured],region)}</div>
     ${lineItems.length ? `<dl class="detail-lines">${lineItems.map(([name,value]) => `<div><dt>${name}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
     ${marker ? `<div class="places-list">${marker.tags.map(tag => `<span>${tag}</span>`).join('')}</div>` : ''}
+    ${regionProfileMarkup(region)}
     <div class="profile-groups">${Object.entries(indicatorGroups).map(([group,g]) => {
       const groupItems = Object.entries(indicatorSpecs).filter(([key,s]) => s.group===group && !excluded.has(key)
         && (region.metrics[s.property]!=null || key==='economy' || layer===key));

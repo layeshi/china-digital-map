@@ -11,6 +11,7 @@ const atlasSources = {
   beds:{name:'县域社会经济数据',url:'https://doi.org/10.6084/m9.figshare.21541719.v1',owner:'陈雅涵整理，CC BY 4.0'},
   elevation:{name:'地形瓦片公开数据',url:'https://registry.opendata.aws/terrain-tiles/',owner:'Mapzen'},
   land:{name:'卫星土地覆盖分类',url:'https://cds.climate.copernicus.eu/datasets/satellite-land-cover',owner:'哥白尼气候变化服务'},
+  universities:{name:'全国高等学校名单',url:'https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html',owner:'教育部，2026 年 6 月 17 日'},
   boundaries:{name:'DataV.GeoAtlas 地理小工具',url:'https://datav.aliyun.com/portal/school/atlas/area_selector',owner:'阿里云'},
   taiwanBoundaries:{name:'台澎县市边界资料',url:'https://github.com/ronnywang/twgeojson',owner:'原始边界由台湾地区测绘部门发布'}
 };
@@ -25,8 +26,10 @@ const indicatorNotes = {
   household:'家庭户人口的平均每户人数，采用普查的家庭户口径。',
   schooling:'普查分县资料所列的平均受教育年限，使用两性合计值。',
   higher:'大专及以上人口数除以常住人口，统计范围包含大学专科、本科及以上。',
+  universities:'按普通高校名录的所在地汇总，含普通本科和高职（专科）院校。一所学校计一个机构。区县仅保留名录中可直接匹配的所在地。',
   economy:'按现价计。省级采用初步核算数，地市采用全市或全地区口径，区县取已核对的地方公开表。比较时请查看层级及年份。',
   gdpPerCapita:'地方统计年鉴公布的 2022 年人均地区生产总值，采用年鉴原值。',
+  gdpGrowth:'地方统计年鉴公布的 2022 年地区生产总值同比增速，按可比价格计算。年鉴使用上年等于 100 的指数时，以指数减 100 换算。',
   industry:'第二产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
   services:'第三产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
   retail:'地方统计年鉴报告的社会消费品零售总额，统一换算为亿元。',
@@ -65,11 +68,12 @@ function sourcesForIndicator(indicator,level,rows) {
     }
     return [...references];
   }
-  if (['gdpPerCapita','retail','budgetRevenue','incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
+  if (['gdpPerCapita','gdpGrowth','retail','budgetRevenue','incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
   if (indicator==='population' && level==='province') return ['provincialPopulation'];
   if (indicator==='density') return [level==='province'?'provincialPopulation':'census','boundaries','taiwanBoundaries'];
   if (indicator==='area') return ['boundaries','taiwanBoundaries'];
   if (indicator==='elevation') return ['elevation'];
+  if (indicator==='universities') return ['universities'];
   if (['forest','cropland','built','watercover'].includes(indicator)) return ['land'];
   if (indicator==='beds') return ['beds'];
   return ['census'];

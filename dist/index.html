@@ -7,13 +7,15 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>华夏图志 · 中国六角地图</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a4b787'/%3E%3Cpath d='M5 23l7-12 4 6 5-9 6 15z' fill='none' stroke='%231e2a20' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css">
-<script defer src="assets/indicators.js"></script>
-<script defer src="assets/regions.js"></script>
-<script defer src="assets/explorer.js"></script>
-<script defer src="assets/atlas-tools.js"></script>
-<script defer src="assets/civil.js"></script>
-<script defer src="assets/app.js"></script>
+<link rel="stylesheet" href="assets/style.css?v=4">
+<script defer src="assets/indicators.js?v=4"></script>
+<script defer src="assets/regions.js?v=4"></script>
+<script defer src="assets/explorer.js?v=4"></script>
+<script defer src="assets/atlas-tools.js?v=4"></script>
+<script defer src="assets/civil.js?v=4"></script>
+<script defer src="assets/profiles.js?v=4"></script>
+<script defer src="assets/hex.js?v=4"></script>
+<script defer src="assets/app.js?v=4"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -88,6 +90,7 @@
     </div>
     <nav class="layer-bar" aria-label="地图图层">
       <button class="layer" type="button" data-layer="terrain" aria-pressed="true"><svg><use href="#i-mountain"/></svg>地形</button>
+      <button class="layer hex-layer" type="button" data-layer="hex" aria-pressed="false">六角格</button>
       <button class="layer" type="button" data-layer="population" aria-pressed="false"><svg><use href="#i-users"/></svg>人口</button>
       <button class="layer" type="button" data-layer="economy" aria-pressed="false"><svg><use href="#i-coins"/></svg>经济</button>
       <button class="layer" type="button" data-layer="waters" aria-pressed="false"><svg><use href="#i-water"/></svg>水系</button>
@@ -144,11 +147,15 @@
   <div class="dialog-head"><h2 id="object-title">地图对象</h2><form method="dialog"><button class="icon-button" aria-label="关闭对象档案"><svg><use href="#i-close"/></svg></button></form></div>
   <div id="object-content" class="dialog-content"></div>
 </dialog>
+<dialog id="hex-details" aria-labelledby="hex-details-title">
+  <div class="dialog-head"><h2 id="hex-details-title">六角格详情</h2><form method="dialog"><button class="icon-button" aria-label="关闭六角格详情"><svg><use href="#i-close"/></svg></button></form></div>
+  <div id="hex-details-content" class="dialog-content"></div>
+</dialog>
 <dialog id="about" aria-labelledby="about-title">
   <div class="dialog-head"><h2 id="about-title">使用说明与数据来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></form></div>
   <div class="dialog-content">
     <h3>地图操作</h3><p>拖动平移，滚轮或双指缩放。用左侧层级按钮切换省、地市、区县，或点击行政区后选择“查看下级区划”。搜索支持行政区名称和代码。用“数据探索”比较同一层级的两项指标，用“对象”查看道路、铁路、机场、港口、发电设施和世界遗产。</p>
-    <p>键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国省级视图。</p>
+    <p>“六角格”随缩放切换 150、50 和 15 公里三档，点格可查看高程及地表覆盖。地点档案内可展开地区画像。键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国。聚焦六角格画布后按回车，可读取地图中心的格点。</p>
     <h3>来源与口径</h3>
     <ul>
       <li><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">阿里云 DataV.GeoAtlas</a> 提供省、市、区县轮廓。台湾县市轮廓来自<a href="https://github.com/ronnywang/twgeojson" target="_blank" rel="noopener">台澎县市边界资料</a>，用于地图示意。行政区面积由所用边界估算。</li>
@@ -160,11 +167,34 @@
       <li>道路和铁路采用 <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/" target="_blank" rel="noopener">Natural Earth</a> 概化线网。机场和部分港口档案采用 2025 年官方吞吐量。发电设施为 2021 年发布的历史清单。世界遗产为名录代表点。</li>
     </ul>
     <p>不同图层与区划层级的数据年份、覆盖范围各异。图中灰色表示该指标暂无匹配数据。人口密度按普查人口与地图区划的近似面积计算。</p>
+    <details class="dataset-license"><summary>七普整理数据许可（MIT）</summary><pre>MIT License
+
+Copyright (c) 2022 Lei Dong
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre></details>
     <p>交互创意参考 <a href="https://karpathy.ai/usaciv/" target="_blank" rel="noopener">Karpathy 的美国六角地图</a>。</p>
   </div>
 </dialog>
 <template id="offline-data"></template>
 <template id="offline-regions"></template>
 <template id="offline-civil"></template>
+<template id="offline-hex"></template>
 </body>
 </html>

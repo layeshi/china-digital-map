@@ -19,6 +19,7 @@ const countryView = {left: 44, right: 922, top: 25, bottom: 751};
 const layers = {
   terrain: {title:'六角地形图', legend:'地形示意', items:[
     ['#688348','平原'], ['#496c49','丘陵'], ['#ab8d58','干旱盆地'], ['#928564','山地高原'], ['#c9bfa4','高山']]},
+  hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   waters: {title:'主要河流与湖泊', legend:'水系图例', items:[['#7bccdd','主要河流'], ['#4e8790','其他收录河流'], ['#54b5be','湖泊']]}
 };
 
@@ -177,6 +178,7 @@ function draw() {
   context.setLineDash([]);
 
   renderAreaLayer();
+  drawHexTerrain();
   if (layer === 'waters') {
     context.fillStyle = '#142b33a8';
     context.fill(countryPath,'evenodd');
@@ -409,7 +411,8 @@ function updateLegend() {
   }
   const maximum=Math.max(1,...counts);
   byId('map-kicker').textContent = title;
-  byId('legend').innerHTML = `<div class="legend-title"><strong>${description}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
+  const hexStatus=hexView.data?`平均海拔 · 约 ${hexResolution().spacingKm} 公里格点间距`:'正在载入六角格';
+  byId('legend').innerHTML = `<div class="legend-title"><strong${layer==='hex'?' id="hex-spacing"':''}>${layer==='hex'?hexStatus:description}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
     ${legendBand!==null&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
     <div class="swatches">${items.map(([color,label],i) => spec ?
       `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bar:${counts[i]*100/maximum}%;--swatch:${color}"></b></button>` :
@@ -418,6 +421,10 @@ function updateLegend() {
 function setLayer(next) {
   if (layer!==next) legendBand = null;
   layer = next;
+  hexView.hover=null;
+  canvas.tabIndex=next==='hex'?0:-1;
+  canvas.setAttribute('aria-label',next==='hex'?'六角格地形，回车查看地图中心格点':'六角地形底图');
+  if (next==='hex') activateHex();
   if (indicatorSpecs[next]) {
     geography.rankingLayer = next;
     geography.page = 0;
@@ -516,6 +523,7 @@ function chooseSearch(index) {
 const tooltip = byId('map-tip');
 function clearHover() {
   if (hovered) { hovered = null; queueDraw(); }
+  hoverHex(null);
   if (explorerActive()) setExplorerHover(null);
   tooltip.hidden = true;
 }
@@ -529,13 +537,15 @@ function targetIsControl(event) {
 function updateHover(point) {
   const screen = worldAt(point.x,point.y);
   const object = hitCivil(point);
-  const province = object ? null : findRegion(screen.x,screen.y);
-  if (!province && !object) { clearHover(); return; }
+  const cell = object ? null : hexAt(screen.x,screen.y);
+  const province = object || cell ? null : findRegion(screen.x,screen.y);
+  if (!province && !object && !cell) { clearHover(); return; }
+  hoverHex(cell);
   if (province !== hovered) { hovered = province; queueDraw(); }
   if (explorerActive()) setExplorerHover(province?.id??null);
   const spec = indicatorSpecs[layer];
   const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
-  tooltip.textContent = object ? civilTip(object) : province.name+more;
+  tooltip.textContent = object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more;
   tooltip.hidden = false;
   tooltip.style.left = `${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
   tooltip.style.top = `${Math.min(view.height-30,point.y+15)}px`;
@@ -596,8 +606,10 @@ function release(event,click) {
     const point = pointFor(event);
     const target = worldAt(point.x,point.y);
     const object = hitCivil(point);
-    const region = object ? null : findRegion(target.x,target.y);
+    const cell = object ? null : hexAt(target.x,target.y);
+    const region = object || cell ? null : findRegion(target.x,target.y);
     if (object) openCivilObject(object);
+    else if (cell) openHex(cell);
     else if (region && explorerActive() && (!mobile.matches || sidebar.classList.contains('is-open'))) chooseExplorerRegion(region.id);
     else if (region) selectRegion(region.id);
   }
@@ -609,6 +621,12 @@ map.addEventListener('pointerup',event => release(event,true));
 map.addEventListener('pointercancel',event => release(event,false));
 map.addEventListener('lostpointercapture',event => release(event,false));
 map.addEventListener('pointerleave',clearHover);
+canvas.addEventListener('keydown',event => {
+  if (event.key!=='Enter' || layer!=='hex') return;
+  const target=worldAt(view.width/2,view.height/2);
+  const cell=hexAt(target.x,target.y);
+  if (cell) openHex(cell);
+});
 map.addEventListener('wheel',event => {
   if (!atlas || targetIsControl(event)) return;
   event.preventDefault();
@@ -700,21 +718,21 @@ const atlasData = embedded ? Promise.resolve().then(() => JSON.parse(embedded.te
     return response.json();
   });
 
-const embeddedRegions = byId('offline-regions').content.querySelector('script');
-async function loadAdministrativeData() {
+async function loadGzipData(templateId,url) {
+  const embeddedData = byId(templateId).content.querySelector('script');
   let compressed;
-  if (embeddedRegions) {
-    const bytes = Uint8Array.from(atob(embeddedRegions.textContent),char => char.charCodeAt(0));
+  if (embeddedData) {
+    const bytes = Uint8Array.from(atob(embeddedData.textContent),char => char.charCodeAt(0));
     compressed = new Blob([bytes]).stream();
   } else {
-    const response = await fetch('assets/regions.bin');
-  if (!response.ok) throw new Error(`区划数据载入失败 ${response.status}`);
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`数据载入失败 ${response.status}`);
     compressed = response.body;
   }
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadAdministrativeData();
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=4');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

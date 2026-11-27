@@ -6,7 +6,10 @@ const civilLayers = {
   air:{name:'民用机场',color:'#92d8e3',origin:'民航局 · 2025 年吞吐量'},
   port:{name:'民用港口',color:'#91bde8',origin:'概化点位 · 部分附 2025 年吞吐量'},
   power:{name:'发电设施',color:'#e8b473',origin:'世界资源研究所 · 2021 年发布的历史清单'},
-  heritage:{name:'世界遗产',color:'#dfb9e3',origin:'联合国教科文组织 · 名录代表点'}
+  heritage:{name:'世界遗产',color:'#dfb9e3',origin:'联合国教科文组织 · 名录代表点'},
+  park:{name:'国家公园',color:'#90c59a',origin:'国家林草局 · 首批规划示意点'},
+  university:{name:'“双一流”高校',color:'#e9ca97',origin:'第二轮名单 · 民用高校代表点'},
+  station:{name:'铁路站点名录',color:'#bdbadb',origin:'GeoNames · 含历史名称或站点'}
 };
 const civil = {data:null, points:[], path:{}, active:new Set(), pixels:[], error:false};
 const civilNaturalEarth='https://www.naturalearthdata.com/downloads/10m-cultural-vectors/';
@@ -20,12 +23,12 @@ async function initializeCivil() {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
     else {
-      const response=await fetch('assets/civil.json');
+      const response=await fetch('assets/civil.json?v=4');
       if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
       civil.data=await response.json();
     }
     civil.points=[...civil.data.points].sort((a,b)=>{
-      const priority={heritage:4,air:3,port:2,power:1};
+      const priority={park:7,heritage:6,university:5,air:4,port:3,station:2,power:1};
       return priority[b.kind]-priority[a.kind] || b.weight-a.weight;
     });
     for (const [type,group] of Object.entries(civil.data.lines)) {
@@ -93,6 +96,12 @@ function drawCivilIcon(kind,x,y,r) {
   } else if (kind==='power') {
     context.moveTo(x-r*.2,y-r*.58);context.lineTo(x+r*.55,y-r*.58);context.lineTo(x+r*.08,y);
     context.lineTo(x+r*.42,y);context.lineTo(x-r*.45,y+r*.7);context.lineTo(x-r*.15,y+r*.12);context.lineTo(x-r*.5,y+r*.12);
+  } else if (kind==='park' || kind==='university') {
+    context.moveTo(x,y-r*.72);context.lineTo(x+r*.75,y+r*.12);context.lineTo(x-r*.75,y+r*.12);
+    if (kind==='park') context.rect(x-r*.12,y+r*.12,r*.24,r*.63);
+    else context.rect(x-r*.49,y+r*.31,r*.98,r*.32);
+  } else if (kind==='station') {
+    context.rect(x-r*.44,y-r*.58,r*.88,r*1.16);
   } else {
     context.moveTo(x,y-r*.72);context.lineTo(x+r*.67,y);context.lineTo(x,y+r*.72);context.lineTo(x-r*.67,y);
   }
@@ -121,6 +130,10 @@ function objectSources(item) {
   if (item.kind==='port') return [['港口点位',item.point_source==='wpi'?civil.data.portPointSource:civilNaturalEarth],
     ...(item.metrics?[['2025 年港口吞吐量',civil.data.portSource]]:[])];
   if (item.kind==='power') return [['全球发电设施数据库（CC BY 4.0）',civilPowerSource]];
+  if (item.kind==='park') return [['国家公园总体规划',item.point_source],['国家林草局规划目录','https://www.forestry.gov.cn/c/www/zrgjgy/518491.jhtml']];
+  if (item.kind==='university') return [['第二轮“双一流”高校名单','https://www.moe.gov.cn/srcsite/A22/s7065/202202/t20220211_598710.html'],
+    ['2026 年高校名录',atlasSources.universities.url],['代表点坐标（Wikidata，CC0）',item.point_source]];
+  if (item.kind==='station') return [['GeoNames 记录（CC BY 4.0）',`https://www.geonames.org/${encodeURIComponent(item.code)}/`]];
   return [['世界遗产名录',`https://whc.unesco.org/en/list/${encodeURIComponent(item.code)}/`]];
 }
 function openCivilObject(item) {
@@ -143,6 +156,11 @@ function openCivilObject(item) {
   if (item.kind==='power') details.push(['主要能源',extra[item.fuel.toLowerCase()]??item.fuel],
     ['名义装机容量',formatCivil(item.weight,'兆瓦')],['投运年',item.year??'暂无数据']);
   if (item.kind==='heritage') details.push(['列入年份',item.year],['遗产类型',({Cultural:'文化遗产',Natural:'自然遗产',Mixed:'文化与自然双重遗产'})[item.category]??item.category]);
+  if (item.kind==='park') details.push(['规划期','2023–2030 年'],['涉及地区',item.provinces.join('、')],
+    ['规划面积',formatCivil(item.area,'平方公里')],['点位口径',item.scope]);
+  if (item.kind==='university') details.push(['名录所在地',item.province+item.city.replace(item.province,'')],
+    ['建设学科',item.disciplines],['点位口径','该校在公开地图上的代表点']);
+  if (item.kind==='station') details.push(['名录口径','地名库中的站点或旧站名，服务状态、列车种类和客流暂无核实数据。']);
   details.push(['地图位置',`北纬 ${detailFormat.format(item.lat)}°，东经 ${detailFormat.format(item.lon)}°`]);
   byId('object-title').textContent=item.name;
   byId('object-content').innerHTML=`<p>${civilLayers[item.kind].origin}</p>
