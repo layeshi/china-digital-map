@@ -15,6 +15,7 @@ const atlasSources = {
   land:{name:'卫星土地覆盖分类',url:'https://cds.climate.copernicus.eu/datasets/satellite-land-cover',owner:'哥白尼气候变化服务'},
   worldpop:{name:'WorldPop 2020 · 联合国人口总量校准系列',url:'https://doi.org/10.5258/SOTON/WP00671',owner:'WorldPop / University of Southampton · CC BY 4.0'},
   mapspam:{name:'MapSPAM 2020 v2.0 Release 2',url:'https://doi.org/10.7910/DVN/SWPENT',owner:'国际食物政策研究所 IFPRI · 派生数据 CC BY-SA 4.0'},
+  mapspam2010:{name:'MapSPAM 2010 V2r0',url:'https://doi.org/10.7910/DVN/PRFF8V',owner:'国际食物政策研究所 IFPRI · CC BY 4.0'},
   mining:{name:'Global-scale mining polygons (Version 2)',url:'https://doi.pangaea.de/10.1594/PANGAEA.942325',owner:'Maus 等 · 派生数据 CC BY-SA 4.0'},
   universities:{name:'全国高等学校名单',url:'https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html',owner:'教育部，2026 年 6 月 17 日'},
   boundaries:{name:'DataV.GeoAtlas 地理小工具',url:'https://datav.aliyun.com/portal/school/atlas/area_selector',owner:'阿里云'},
@@ -143,6 +144,11 @@ function sharedViewURL() {
   if (layer==='hex' && hexView.metric==='population') state.set('hexMetric','population');
   if (layer==='hex' && hexView.metric==='crop') {
     state.set('hexMetric','crop');
+  }
+  const cropRegionOpen=panelMode==='details'&&byId('crop-region-profile')?.open;
+  if (cropRegionOpen) state.set('cropRegion','1');
+  if ((layer==='hex'&&hexView.metric==='crop')||cropRegionOpen||(dashboardActive()&&dashboard.topic==='resources')) {
+    if (cropView.year!==2020) state.set('cropYear',cropView.year);
     state.set('crop',cropView.active);
     state.set('cropMeasure',cropView.measure);
   }
@@ -334,8 +340,9 @@ function restoreSharedView() {
   }
   const mode=state.get('hexMetric');
   hexView.metric=mode==='population'||mode==='crop'?mode:'elevation';
+  setCropYear(state.get('cropYear')==='2010'?2010:2020,false);
   const crop=state.get('crop');
-  if (mode==='crop' && /^[a-z]{4}$/.test(crop??'') && (!cropView.data || cropView.data.crops.some(item=>item.code===crop))) cropView.active=crop;
+  if (/^[a-z]{4}$/.test(crop??'')&&(!cropView.data||cropView.data.crops.some(item=>item.code===crop))) cropView.active=crop;
   const measure=state.get('cropMeasure');
   if (Object.hasOwn(cropMeasures,measure)) cropView.measure=measure;
   if (sharedLayer==='airRoutes') {
@@ -396,6 +403,8 @@ function restoreSharedView() {
     showPanel('history',true);
   } else {
     showPanel(state.get('panel')==='ranking'?'ranking':'details',Boolean(region || city>=0));
+    const cropProfile=byId('crop-region-profile');
+    if (state.get('cropRegion')==='1'&&cropProfile) cropProfile.open=true;
   }
   const at=(state.get('at')??'').split(',').map(Number);
   if (at.length===3 && at.every(Number.isFinite) && at[2]>0) {

@@ -1,6 +1,7 @@
 'use strict';
 
-const cropView={active:'rice',measure:'area',data:null,levels:new Map(),legends:new Map(),loading:null,error:false,admin:null,adminLoading:null,adminError:false};
+const cropView={year:2020,active:'rice',measure:'area',data:null,levels:new Map(),legends:new Map(),loading:null,error:false,admin:null,adminLoading:null,adminError:false};
+const cropYears=[2020,2010];
 const cropMeasures={
   area:{name:'收获面积',unit:'公顷'},
   production:{name:'产量',unit:'吨'},
@@ -25,11 +26,36 @@ function indexCropLevels(levels) {
   return byLevel;
 }
 
-function activateCrops() {
-  if (cropView.loading) return;
+function cropSource() {
+  return cropView.year===2010?atlasSources.mapspam2010:atlasSources.mapspam;
+}
+
+function cropEditionLabel() {
+  return `${cropView.year} 年模型估计 · 主要参考期 ${cropView.year===2010?'2009—2011':'2019—2021'} 年`;
+}
+
+function setCropYear(year,refresh=true) {
+  if (!cropYears.includes(year)||year===cropView.year) return;
+  Object.assign(cropView,{year,data:null,admin:null,loading:null,adminLoading:null,error:false,adminError:false});
+  cropView.levels.clear();
+  cropView.legends.clear();
+  if (!refresh) return;
+  if (layer==='hex'&&hexView.metric==='crop') { activateCrops(); updateLegend(); queueDraw(); }
+  if (byId('crop-options').open) { activateCrops(); renderCropPicker(); }
+  if (dashboardActive()&&dashboard.topic==='resources') renderDashboard();
+  refreshCropRegionProfile();
+}
+
+function activateCrops(retry=false) {
+  if (cropView.data||cropView.loading||cropView.error&&!retry) return;
   cropView.error=false;
-  cropView.loading=loadGzipData('offline-crops','assets/hex-crops.bin?v=18').then(data=>{
-    if (data.version!==1 || data.year!==2020 || !data.crops.length) throw new Error('作物数据格式无法识别');
+  const year=cropView.year, suffix=year===2010?'-2010':'';
+  const load=loadGzipData('offline-crops'+suffix,`assets/hex-crops${suffix}.bin?v=19`);
+  cropView.loading=load;
+  load.then(data=>{
+    if (cropView.loading!==load) return;
+    if (data.version!==1 || data.year!==year || !data.crops.length) throw new Error('作物数据格式无法识别');
+    cropView.loading=null;
     cropView.data=data;
     if (!data.crops.some(crop=>crop.code===cropView.active)) cropView.active=data.crops[0].code;
     cropView.levels=indexCropLevels(data.levels);
@@ -39,6 +65,7 @@ function activateCrops() {
     if (dashboardActive() && dashboard.topic==='resources') renderDashboard();
     queueDraw();
   }).catch(error=>{
+    if (cropView.loading!==load) return;
     cropView.loading=null;
     cropView.error=true;
     if (layer==='hex') updateLegend();
@@ -48,11 +75,11 @@ function activateCrops() {
 }
 
 function cropIndex() {
-  return cropView.data?.crops.findIndex(crop=>crop.code===cropView.active) ?? -1;
+  return (cropView.data??cropView.admin)?.crops.findIndex(crop=>crop.code===cropView.active) ?? -1;
 }
 
 function cropName() {
-  return cropView.data?.crops[cropIndex()]?.name ?? '作物';
+  return (cropView.data??cropView.admin)?.crops[cropIndex()]?.name ?? '作物';
 }
 
 function cropValue(values,index,measure=cropView.measure) {
@@ -101,28 +128,34 @@ function cropHexDetails(q,r,level) {
   const index=cropIndex();
   const row=cropView.levels.get(level.spacingKm)?.rows.get(r)?.get(q);
   const samples=row?.[4]?.[index] ?? null;
-  return `<h3>${cropName()} · 2020 年</h3>
+  return `<h3>${cropName()} · ${cropView.year} 年</h3>
     <dl class="detail-lines">
       ${Object.entries(cropMeasures).map(([measure,meta])=>`<div><dt>模型${meta.name}</dt><dd>${cropValueText(cropValue(row?.[3],index,measure),measure)}</dd></div>`).join('')}
       <div><dt>该作物有效源像元</dt><dd>${samples==null?'暂无记录':samples+' 个'}</dd></div>
     </dl>
     <p>MapSPAM 用约 5 角分格网分配农业统计量。收获面积和产量按源像元中心归入当前格点，单产为产量除以收获面积。</p>
-    <ul class="metric-sources">${sourceMarkup(atlasSources.mapspam)}</ul>`;
+    <ul class="metric-sources">${sourceMarkup(cropSource())}</ul>`;
+}
+
+function cropYearPicker(attribute='data-crop-year') {
+  return `<nav class="analysis-switch" aria-label="作物估算年份">${cropYears.map(year=>
+    `<button type="button" ${attribute}="${year}" aria-pressed="${cropView.year===year}">${year} 年</button>`).join('')}</nav>`;
 }
 
 function renderCropPicker() {
   const host=byId('crop-options-content');
+  const years=cropYearPicker();
   if (!cropView.data) {
-    host.innerHTML=`<p role="status">${cropView.error?'暂时无法载入作物格网。':'正在载入作物格网。'}</p>
+    host.innerHTML=`${years}<p role="status">${cropView.error?'暂时无法载入作物格网。':`正在载入 ${cropView.year} 年作物格网。`}</p>
       ${cropView.error?'<button type="button" class="utility-button" data-crop-retry>重试</button>':''}`;
     return;
   }
-  host.innerHTML=`<nav class="analysis-switch" aria-label="作物">
+  host.innerHTML=`${years}<nav class="analysis-switch" aria-label="作物">
     ${cropView.data.crops.map(crop=>`<button type="button" data-crop-code="${textHTML(crop.code)}" aria-pressed="${cropView.active===crop.code}">${textHTML(crop.name)}</button>`).join('')}
     </nav><nav class="analysis-switch" aria-label="作物指标">
     ${Object.entries(cropMeasures).map(([id,meta])=>`<button type="button" data-crop-measure="${id}" aria-pressed="${cropView.measure===id}">${meta.name}</button>`).join('')}
-    </nav><p>2020 年模型估计。正值颜色按当前作物、指标和格网尺度分级。</p>
-    <ul class="metric-sources">${sourceMarkup(atlasSources.mapspam)}</ul>
+    </nav><p>${cropEditionLabel()}。颜色按所选版次、作物、指标和格网尺度分级。各版模型和输入有变化。</p>
+    <ul class="metric-sources">${sourceMarkup(cropSource())}</ul>
     <form method="dialog"><button class="utility-button" type="submit">返回地图</button></form>`;
 }
 
@@ -141,7 +174,7 @@ function withinCropMap() {
 function activateMining() {
   if (mining.loading) return;
   mining.error=false;
-  mining.loading=loadGzipData('offline-mining','assets/mining-footprints.bin?v=18').then(data=>{
+  mining.loading=loadGzipData('offline-mining','assets/mining-footprints.bin?v=19').then(data=>{
     if (data.version!==1 || !Array.isArray(data.features)) throw new Error('矿业用地数据格式无法识别');
     mining.data=data;
     mining.data.features.sort((a,b)=>b.area-a.area);
@@ -226,19 +259,56 @@ function openMining(feature) {
   byId('mining-details').showModal();
 }
 
-function activateCropAdmin() {
-  if (cropView.adminLoading) return;
+function activateCropAdmin(retry=false) {
+  if (cropView.admin||cropView.adminLoading||cropView.adminError&&!retry) return;
   cropView.adminError=false;
-  cropView.adminLoading=loadGzipData('offline-crop-admin','assets/crop-admin.bin?v=18').then(data=>{
-    if (data.version!==1 || data.year!==2020) throw new Error('行政区作物数据格式无法识别');
-    cropView.admin=new Map(data.levels.flatMap(level=>level.regions.map(row=>[String(row[0]),row])));
+  const year=cropView.year, suffix=year===2010?'-2010':'';
+  const load=loadGzipData('offline-crop-admin'+suffix,`assets/crop-admin${suffix}.bin?v=19`);
+  cropView.adminLoading=load;
+  load.then(data=>{
+    if (cropView.adminLoading!==load) return;
+    if (data.version!==1 || data.year!==year) throw new Error('行政区作物数据格式无法识别');
+    cropView.adminLoading=null;
+    cropView.admin={crops:data.crops,rows:new Map(data.levels.flatMap(level=>level.regions.map(row=>[String(row[0]),row])))};
     if (dashboardActive() && dashboard.topic==='resources') renderDashboard();
+    refreshCropRegionProfile();
   }).catch(error=>{
+    if (cropView.adminLoading!==load) return;
     cropView.adminLoading=null;
     cropView.adminError=true;
     if (dashboardActive() && dashboard.topic==='resources') renderDashboard();
+    refreshCropRegionProfile();
     console.error(error);
   });
+}
+
+function cropRegionProfileMarkup(region) {
+  return `<details class="crop-region-profile" id="crop-region-profile" data-region-code="${textHTML(region.id)}">
+    <summary>区划作物估计</summary><div id="crop-region-content"></div></details>`;
+}
+
+function refreshCropRegionProfile() {
+  const profile=byId('crop-region-profile');
+  if (!profile?.open) return;
+  const host=byId('crop-region-content'), edition=cropView.admin;
+  const years=cropYearPicker('data-crop-region-year');
+  if (!edition) {
+    if (!cropView.adminError) activateCropAdmin();
+    host.innerHTML=`${years}<p role="status">${cropView.adminError?'区划作物资料暂不可用。':`正在载入 ${cropView.year} 年区划资料。`}</p>
+      ${cropView.adminError?'<button class="utility-button" type="button" data-crop-region-retry>重试</button>':''}`;
+    return;
+  }
+  const row=edition.rows.get(profile.dataset.regionCode);
+  host.innerHTML=`${years}<p class="profile-caption">${cropEditionLabel()}<br>${row?`区划内 ${row[1]} 个源像元有配对估计`:'区划内暂无配对源像元'}</p>
+    <div class="crop-table-wrap"><table class="crop-region-table"><thead><tr><th scope="col">作物</th><th scope="col">收获面积（公顷）</th>
+      <th scope="col">产量（吨）</th><th scope="col">单产（吨/公顷）</th></tr></thead><tbody>
+      ${edition.crops.map((crop,index)=>`<tr data-region-crop="${textHTML(crop.code)}"><th scope="row">${textHTML(crop.name)}</th>
+        ${Object.keys(cropMeasures).map(measure=>{
+          const value=cropValue(row?.[2],index,measure);
+          return `<td>${value==null?'—':detailFormat.format(value)}</td>`;
+        }).join('')}</tr>`).join('')}</tbody></table></div>
+    <p class="profile-caption">收获面积按收获次数累计。空项表示无配对源估计，或收获面积为零时无可算单产。各版模型和输入有变化。</p>
+    <ul class="metric-sources">${sourceMarkup(cropSource())}</ul>`;
 }
 
 function resourceAdvisorMarkup() {
@@ -246,14 +316,14 @@ function resourceAdvisorMarkup() {
   const paintRows=(rows,text)=>`<ol class="rail-connections">${rows.slice(0,5).map(([region,value])=>
     `<li><button type="button" data-dashboard-region="${region.id}"><span>${textHTML(region.name)}</span><b>${text(value)}</b></button></li>`).join('')}</ol>`;
   const index=cropIndex();
-  const cropRows=scope.map(region=>[region,cropValue(cropView.admin?.get(String(region.id))?.[2],index)])
+  const cropRows=scope.map(region=>[region,cropValue(cropView.admin?.rows.get(String(region.id))?.[2],index)])
     .filter(([,value])=>value!=null).sort((a,b)=>b[1]-a[1]);
   const miningRows=scope.map(region=>[region,mining.areas.get(String(region.id))])
     .filter(([,value])=>value!=null).sort((a,b)=>b[1]-a[1]);
   const miningScope=scope.filter(region=>mining.covered.has(String(region.id))).length;
   return `<section class="dash-card dash-objects"><header><h3>${cropName()} · ${cropMeasures[cropView.measure].name}</h3>
     <button type="button" class="dash-source" data-resource-action="crop">作物格网</button></header>
-    <p class="dash-card-meta">2020 年模型估计 · ${cropRows.length} / ${scope.length} 个地区有源像元</p>
+    <p class="dash-card-meta">${cropView.year} 年模型估计 · ${cropRows.length} / ${scope.length} 个地区有源像元</p>
     ${cropRows.length?paintRows(cropRows,value=>cropValueText(value)):`<p class="dash-empty">${cropView.adminError?'行政区作物资料暂不可用。':cropView.admin?'当前范围无可用作物记录。':'正在准备数据。'}</p>`}
     <p class="profile-caption">按源像元中心归入区划，排名仅使用有模型值的地区。</p></section>
     <section class="dash-card dash-objects"><header><h3>已标绘矿业用地</h3>
@@ -271,7 +341,12 @@ function bindResources() {
   byId('crop-options-content').addEventListener('click',event=>{
     const button=event.target.closest('button');
     if (!button) return;
-    if (button.hasAttribute('data-crop-retry')) { activateCrops();renderCropPicker();return; }
+    if (button.hasAttribute('data-crop-retry')) { activateCrops(true);renderCropPicker();return; }
+    if (button.dataset.cropYear) {
+      setCropYear(Number(button.dataset.cropYear));
+      byId('crop-options-content').querySelector(`[data-crop-year="${cropView.year}"]`)?.focus({preventScroll:true});
+      return;
+    }
     const {cropCode,cropMeasure}=button.dataset;
     if (cropCode && cropView.data?.crops.some(crop=>crop.code===cropCode)) cropView.active=cropCode;
     else if (cropMeasure && Object.hasOwn(cropMeasures,cropMeasure)) cropView.measure=cropMeasure;
@@ -281,5 +356,16 @@ function bindResources() {
     updateLegend();
     queueDraw();
     if (dashboardActive() && dashboard.topic==='resources') renderDashboard();
+  });
+  panelBody.addEventListener('toggle',event=>{
+    if (event.target.id==='crop-region-profile'&&event.target.open) refreshCropRegionProfile();
+  },true);
+  panelBody.addEventListener('click',event=>{
+    const button=event.target.closest('button');
+    if (button?.dataset.cropRegionYear) {
+      setCropYear(Number(button.dataset.cropRegionYear));
+      byId('crop-region-content')?.querySelector(`[data-crop-region-year="${cropView.year}"]`)?.focus({preventScroll:true});
+    }
+    if (button?.hasAttribute('data-crop-region-retry')) { activateCropAdmin(true);refreshCropRegionProfile(); }
   });
 }

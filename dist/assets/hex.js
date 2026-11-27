@@ -14,7 +14,7 @@ const hexPopulationPalette=[
 function activateHexPopulation() {
   if (hexView.populationLoading) return;
   hexView.populationError=false;
-  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=18').then(data=>{
+  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=19').then(data=>{
     if (data.version!==1 || data.year!==2020) throw new Error('未知人口格网格式');
     hexView.population=data;
     for (const level of data.levels) {
@@ -40,8 +40,8 @@ function hexLegendStatus() {
   if (hexView.metric==='population' && !hexView.population) {
     return hexView.populationError?'人口格网载入失败 · 可切换后重试':'正在载入人口格网';
   }
-  if (hexView.metric==='crop' && !cropView.data) return cropView.error?'作物格网载入失败':'正在载入作物格网';
-  const name=hexView.metric==='crop'?`2020 年 ${cropName()}${cropMeasures[cropView.measure].name}估计`
+  if (hexView.metric==='crop' && !cropView.data) return cropView.error?'作物格网载入失败':`正在载入 ${cropView.year} 年作物格网`;
+  const name=hexView.metric==='crop'?`${cropView.year} 年 ${cropName()}${cropMeasures[cropView.measure].name}估计`
     :hexView.metric==='population'?'2020 年估算人口密度':'平均海拔';
   return `${name} · 约 ${hexResolution().spacingKm} 公里格点间距`;
 }

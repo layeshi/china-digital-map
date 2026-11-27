@@ -257,7 +257,7 @@ function renderThemePicker() {
     <button type="button" data-theme="portTraffic" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='portTraffic'}"><strong>两岸直航分港吞吐</strong><small>港口货物与集装箱</small></button>
     <button type="button" data-theme="containerFlows" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='containerFlows'}"><strong>实箱统计港对</strong><small>2025 年 · iMarine 开放数据</small></button></div></section>`;
   const resourceTheme=`<section class="theme-group" style="--theme-color:#e4b276"><h3>${icon('mountain')}资源与农业</h3>
-    <div><button type="button" data-theme="crop" aria-pressed="${layer==='hex'&&hexView.metric==='crop'}"><strong>作物格网</strong><small>2020 年模型估计</small></button>
+    <div><button type="button" data-theme="crop" aria-pressed="${layer==='hex'&&hexView.metric==='crop'}"><strong>作物格网</strong><small>2010、2020 年模型估计</small></button>
     <button type="button" data-theme="mining" aria-pressed="${layer==='mining'}"><strong>矿业用地</strong><small>2019 年影像标绘</small></button></div></section>`;
   const historyTheme=`<section class="theme-group" style="--theme-color:#e9b588"><h3>${icon('map')}灾害历史</h3>
     <div><button type="button" data-theme="quake" aria-pressed="${layer==='quake'}"><strong>历史地震</strong><small>1990–2025 年震中目录</small></button>
@@ -348,6 +348,7 @@ function renderRegionProfile() {
     ${lineItems.length ? `<dl class="detail-lines">${lineItems.map(([name,value]) => `<div><dt>${name}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
     ${marker ? `<div class="places-list">${marker.tags.map(tag => `<span>${tag}</span>`).join('')}</div>` : ''}
     ${regionProfileMarkup(region)}
+    ${cropRegionProfileMarkup(region)}
     <div class="profile-groups">${Object.entries(indicatorGroups).map(([group,g]) => {
       const groupItems = Object.entries(indicatorSpecs).filter(([key,s]) => s.group===group && !excluded.has(key)
         && (region.metrics[s.property]!=null || key==='economy' || layer===key));

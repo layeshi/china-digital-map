@@ -420,6 +420,13 @@ dialog::backdrop{background:#070f10bb}
 .portrait-card{margin:13px 0;border:1px solid #748369;border-radius:6px;background:#24342a}
 .portrait-card>summary{cursor:pointer;padding:9px 10px;font-weight:670;color:#f0e6c6}
 .portrait-card>summary small{display:block;margin:3px 0 0 16px;color:#bcc8ac;font-size:12px;font-weight:500}
+.crop-region-profile{margin:13px 0;border:1px solid #748369;border-radius:6px;background:#24342a}
+.crop-region-profile>summary{cursor:pointer;padding:9px 10px;font-weight:670;color:#f0e6c6}
+#crop-region-content{padding:0 10px 9px;min-width:0}
+.crop-table-wrap{overflow-x:auto}
+.crop-region-table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
+.crop-region-table th,.crop-region-table td{padding:6px 4px;border-bottom:1px solid var(--line);white-space:nowrap;text-align:right}
+.crop-region-table th:first-child{text-align:left;color:#e6e1c8}
 .portrait-body{padding:0 10px 8px}
 .profile-section{padding:11px 0;border-top:1px solid #7583655c}
 .profile-section h3,.profile-section h4{font-size:14px;margin:0 0 4px;color:#f0e6c6}
