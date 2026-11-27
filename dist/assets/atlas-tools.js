@@ -176,7 +176,7 @@ function sharedViewURL() {
   }
   if (isUrbanLayer()) {
     state.set('urbanMetric',urbanState.metric);
-    if (layer==='urbanEvolution') state.set('urbanYear',urbanState.year);
+    if (urbanState.index) state.set('urbanYear',urbanState.year);
     if (urbanState.province!=='all') state.set('urbanProvince',urbanState.province);
     if (urbanState.query) state.set('urbanQuery',urbanState.query);
     if (urbanState.focus) state.set('urbanFocus',urbanState.focus);
@@ -368,12 +368,14 @@ function restoreSharedView() {
   if (isUrbanLayer(sharedLayer)) {
     selectUrbanLayer(sharedLayer);
     const requestedYear=Number(state.get('urbanYear'));
-    if (sharedLayer==='urbanEvolution') selectUrbanEpoch(urbanEpochIndex.epochs.some(row=>row.year===requestedYear)?requestedYear:urbanEpochIndex.defaultYear,false);
+    const index=urbanState.index;
+    if (index) selectUrbanEpoch(index.epochs.some(row=>row.year===requestedYear)?requestedYear:index.defaultYear,false);
     const metric=state.get('urbanMetric'), province=state.get('urbanProvince'), focus=state.get('urbanFocus');
     urbanState.metric=urbanMetricAllowed(metric)?metric:'population';
     urbanState.province=province==='null'||/^\d{6}$/.test(province??'')?province:'all';
     urbanState.query=(state.get('urbanQuery')??'').slice(0,80);
-    urbanState.focus=/^\d+$/.test(focus??'')?focus:null;
+    const keyPattern=sharedLayer==='urbanWup'?/^wup-\d+$/:/^\d+$/;
+    urbanState.focus=keyPattern.test(focus??'')?focus:null;
     urbanState.page=0;
     refreshUrbanCenters();
   }

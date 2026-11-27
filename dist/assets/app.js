@@ -26,6 +26,7 @@ const layers = {
   cityIndustry: {title:'城市产业',legend:'2020 年七普长表 · 特色行业分组',items:[]},
   urbanCenters: {title:'城市聚居区',legend:'2025 年 · GHS-UCDB',items:urbanLegend},
   urbanEvolution: {title:'聚居区历年边界',legend:'逐时点聚居区模型',items:urbanLegend},
+  urbanWup: {title:'聚居区长期预测',legend:'世界城镇化展望 2025',items:urbanLegend},
   powerPlants: {title:'历史电厂名录',legend:'世界资源研究所 · 2021 年发布',items:[]},
   climate: {title:'城市气象',legend:'2024 年 · 主要城市',items:[]},
   disasterArchive: {title:'历年灾害统计',legend:'2024 年 · 最新地区范围',items:[['#a4c984','该指标有已公布地区数值']]},
@@ -1015,7 +1016,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=22');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=23');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

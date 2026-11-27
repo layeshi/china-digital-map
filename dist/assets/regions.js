@@ -272,11 +272,12 @@ function renderThemePicker() {
   const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象观测</h3>
     <div><button type="button" data-theme="climate" aria-pressed="${layer==='climate'}"><strong>城市气象</strong><small>2024 年逐月气温和降水</small></button></div></section>`;
   const airQualityThemes=`<section class="theme-group" style="--theme-color:#a6c9af"><h3>${icon('map')}空气质量</h3>
-    <div>${Object.entries(airQualityTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
+    <div>${Object.entries({...airQualityTopics,...monitoringTopics}).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const economyThemes=`<section class="theme-group" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
     <div><button type="button" data-theme="cityIndustry" aria-pressed="${layer==='cityIndustry'}"><strong>城市产业</strong><small>地市的代表行业与档案</small></button>
     <button type="button" data-theme="urbanCenters" aria-pressed="${layer==='urbanCenters'}"><strong>城市聚居区</strong><small>2025 年 · 范围、人口与海拔</small></button>
     <button type="button" data-theme="urbanEvolution" aria-pressed="${layer==='urbanEvolution'}"><strong>聚居区历年边界</strong><small>1975—2030 年 · 逐时点范围</small></button>
+    <button type="button" data-theme="urbanWup" aria-pressed="${layer==='urbanWup'}"><strong>聚居区长期预测</strong><small>1975—2100 年 · 世界城镇化展望</small></button>
     <button type="button" data-theme="powerPlants" aria-pressed="${layer==='powerPlants'}"><strong>历史电厂</strong><small>按能源类型和装机筛选</small></button>
     <button type="button" data-theme="pvTotal" aria-pressed="${energyLayers[layer]?.[0]==='pv'}"><strong>光伏装机</strong><small>2026 年前三季度</small></button>
     <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>2024 年国家能源局监测</small></button>
@@ -384,6 +385,7 @@ function bindRegionFeatures() {
     else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
     else if (button.dataset.theme==='urbanCenters') withinUrbanCenters();
     else if (button.dataset.theme==='urbanEvolution') withinUrbanCenters('urbanEvolution');
+    else if (button.dataset.theme==='urbanWup') withinUrbanCenters('urbanWup');
     else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);
     else if (isKnowledgeLayer(button.dataset.theme)) withinKnowledgeLayer(button.dataset.theme);
     else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);

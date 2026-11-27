@@ -7,35 +7,37 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>华夏图志 · 中国六角地图</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a4b787'/%3E%3Cpath d='M5 23l7-12 4 6 5-9 6 15z' fill='none' stroke='%231e2a20' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css?v=22">
-<script defer src="assets/knowledge-indicators.js?v=22"></script>
-<script defer src="assets/public-service-indicators.js?v=22"></script>
-<script defer src="assets/transport-indicators.js?v=22"></script>
-<script defer src="assets/air-quality-indicators.js?v=22"></script>
-<script defer src="assets/county-economy-indicators.js?v=22"></script>
-<script defer src="assets/indicators.js?v=22"></script>
-<script defer src="assets/regions.js?v=22"></script>
-<script defer src="assets/explorer.js?v=22"></script>
-<script defer src="assets/atlas-tools.js?v=22"></script>
-<script defer src="assets/civil.js?v=22"></script>
-<script defer src="assets/profiles.js?v=22"></script>
-<script defer src="assets/dashboard.js?v=22"></script>
-<script defer src="assets/rail.js?v=22"></script>
-<script defer src="assets/resources.js?v=22"></script>
-<script defer src="assets/catalog.js?v=22"></script>
-<script defer src="assets/hazards.js?v=22"></script>
-<script defer src="assets/impact.js?v=22"></script>
-<script defer src="assets/climate.js?v=22"></script>
-<script defer src="assets/city-industry.js?v=22"></script>
-<script defer src="assets/energy.js?v=22"></script>
-<script defer src="assets/knowledge.js?v=22"></script>
-<script defer src="assets/public-services.js?v=22"></script>
-<script defer src="assets/transport-points.js?v=22"></script>
-<script defer src="assets/air-routes.js?v=22"></script>
-<script defer src="assets/urban-epochs.js?v=22"></script>
-<script defer src="assets/urban-centres.js?v=22"></script>
-<script defer src="assets/hex.js?v=22"></script>
-<script defer src="assets/app.js?v=22"></script>
+<link rel="stylesheet" href="assets/style.css?v=23">
+<script defer src="assets/knowledge-indicators.js?v=23"></script>
+<script defer src="assets/public-service-indicators.js?v=23"></script>
+<script defer src="assets/transport-indicators.js?v=23"></script>
+<script defer src="assets/air-quality-indicators.js?v=23"></script>
+<script defer src="assets/monitoring-indicators.js?v=23"></script>
+<script defer src="assets/county-economy-indicators.js?v=23"></script>
+<script defer src="assets/indicators.js?v=23"></script>
+<script defer src="assets/regions.js?v=23"></script>
+<script defer src="assets/explorer.js?v=23"></script>
+<script defer src="assets/atlas-tools.js?v=23"></script>
+<script defer src="assets/civil.js?v=23"></script>
+<script defer src="assets/profiles.js?v=23"></script>
+<script defer src="assets/dashboard.js?v=23"></script>
+<script defer src="assets/rail.js?v=23"></script>
+<script defer src="assets/resources.js?v=23"></script>
+<script defer src="assets/catalog.js?v=23"></script>
+<script defer src="assets/hazards.js?v=23"></script>
+<script defer src="assets/impact.js?v=23"></script>
+<script defer src="assets/climate.js?v=23"></script>
+<script defer src="assets/city-industry.js?v=23"></script>
+<script defer src="assets/energy.js?v=23"></script>
+<script defer src="assets/knowledge.js?v=23"></script>
+<script defer src="assets/public-services.js?v=23"></script>
+<script defer src="assets/transport-points.js?v=23"></script>
+<script defer src="assets/air-routes.js?v=23"></script>
+<script defer src="assets/urban-epochs.js?v=23"></script>
+<script defer src="assets/urban-wup-index.js?v=23"></script>
+<script defer src="assets/urban-centres.js?v=23"></script>
+<script defer src="assets/hex.js?v=23"></script>
+<script defer src="assets/app.js?v=23"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -287,6 +289,7 @@ SOFTWARE.
 <template id="offline-public-services"></template>
 <template id="offline-transport"></template>
 <template id="offline-air-quality"></template>
+<template id="offline-air-monitoring"></template>
 <template id="offline-urban-centres"></template>
 <!-- urban-epoch-templates -->
 <template id="offline-urban-epoch-1975"></template>
@@ -302,6 +305,35 @@ SOFTWARE.
 <template id="offline-urban-epoch-2025"></template>
 <template id="offline-urban-epoch-2030"></template>
 <!-- /urban-epoch-templates -->
+<!-- urban-wup-templates -->
+<template id="offline-urban-wup-1975"></template>
+<template id="offline-urban-wup-1980"></template>
+<template id="offline-urban-wup-1985"></template>
+<template id="offline-urban-wup-1990"></template>
+<template id="offline-urban-wup-1995"></template>
+<template id="offline-urban-wup-2000"></template>
+<template id="offline-urban-wup-2005"></template>
+<template id="offline-urban-wup-2010"></template>
+<template id="offline-urban-wup-2015"></template>
+<template id="offline-urban-wup-2020"></template>
+<template id="offline-urban-wup-2025"></template>
+<template id="offline-urban-wup-2030"></template>
+<template id="offline-urban-wup-2035"></template>
+<template id="offline-urban-wup-2040"></template>
+<template id="offline-urban-wup-2045"></template>
+<template id="offline-urban-wup-2050"></template>
+<template id="offline-urban-wup-2055"></template>
+<template id="offline-urban-wup-2060"></template>
+<template id="offline-urban-wup-2065"></template>
+<template id="offline-urban-wup-2070"></template>
+<template id="offline-urban-wup-2075"></template>
+<template id="offline-urban-wup-2080"></template>
+<template id="offline-urban-wup-2085"></template>
+<template id="offline-urban-wup-2090"></template>
+<template id="offline-urban-wup-2095"></template>
+<template id="offline-urban-wup-2100"></template>
+<!-- /urban-wup-templates -->
+<template id="offline-urban-wup-backcast"></template>
 <template id="offline-county-economy"></template>
 <template id="offline-air-routes"></template>
 </body>

@@ -56,6 +56,7 @@ const indicatorRows = [
   ...publicServiceIndicatorRows,
   ...transportIndicatorRows,
   ...airQualityIndicatorRows,
+  ...monitoringIndicatorRows,
   ...countyEconomyIndicatorRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
