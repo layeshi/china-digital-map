@@ -501,7 +501,7 @@ function updateLegend() {
     ${layer==='railLink'?'<button id="rail-show-panel" type="button">班次明细</button>':''}
     ${layer==='airRoutes'?'<button id="air-routes-show-panel" type="button">流向明细</button>':''}
     ${layer==='cityIndustry'?'<button id="industry-show-panel" type="button">城市列表</button>':''}
-    ${isPublicServiceLayer(layer)?`<button id="public-service-show-panel" type="button">${statisticFamily()==='transport'?'交通运行':'公共服务'}</button>`:''}
+    ${isPublicServiceLayer(layer)?`<button id="public-service-show-panel" type="button">${statisticFamilyTab()}</button>`:''}
     ${isKnowledgeLayer(layer)?'<button id="knowledge-show-panel" type="button">科教文化</button>':''}
     ${isEnergyLayer(layer)?'<button id="energy-show-panel" type="button">电力专题</button>':''}
     ${layer==='climate'?'<button id="climate-show-panel" type="button">城市与月份</button>':''}
@@ -549,7 +549,7 @@ function setLayer(next) {
   if (next!=='cityIndustry' && panelMode==='industries') showPanel('details',false);
   byId('public-service-tab').hidden=!isPublicServiceLayer(next);
   if (isPublicServiceLayer(next)) {
-    byId('public-service-tab').textContent=statisticFamily(next)==='transport'?'交通运行':'公共服务';
+    byId('public-service-tab').textContent=statisticFamilyTab(next);
     activatePublicServices();
   }
   else if (panelMode==='publicServices') showPanel('details',false);
@@ -988,7 +988,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=19');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=20');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

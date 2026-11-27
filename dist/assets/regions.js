@@ -81,6 +81,10 @@ function refreshActiveRegions() {
     hazardState[layer].page=0;
     refreshHazards(layer);
   }
+  if (panelMode==='publicServices'&&statisticTopic()?.allLevels) {
+    publicServiceSelection.scopePage=0;
+    renderPanel();
+  }
   if (panelMode === 'ranking' || explorerActive() || panelMode==='history') renderPanel();
   clearHover();
   queueDraw();
@@ -267,6 +271,8 @@ function renderThemePicker() {
     </div></section>`;
   const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象观测</h3>
     <div><button type="button" data-theme="climate" aria-pressed="${layer==='climate'}"><strong>城市气象</strong><small>2024 年逐月气温和降水</small></button></div></section>`;
+  const airQualityThemes=`<section class="theme-group" style="--theme-color:#a6c9af"><h3>${icon('map')}空气质量</h3>
+    <div>${Object.entries(airQualityTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const economyThemes=`<section class="theme-group" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
     <div><button type="button" data-theme="cityIndustry" aria-pressed="${layer==='cityIndustry'}"><strong>城市产业</strong><small>地市的代表行业与档案</small></button>
     <button type="button" data-theme="powerPlants" aria-pressed="${layer==='powerPlants'}"><strong>历史电厂</strong><small>按能源类型和装机筛选</small></button>
@@ -278,7 +284,7 @@ function renderThemePicker() {
     <button type="button" data-theme="libraryCount" aria-pressed="${knowledgeMode()==='culture'}"><strong>公共文化</strong><small>2024 年图书馆与国有博物馆</small></button></div></section>`;
   const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
     <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
-  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
+  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + airQualityThemes + Object.entries(indicatorGroups).filter(([key])=>key!=='airQuality').map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;

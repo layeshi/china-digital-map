@@ -47,7 +47,7 @@ function activateHazard(kind) {
   if (state.loading) return;
   state.error=false;
   const spec=hazardSpecs[kind];
-  state.loading=loadGzipData(spec.template,'assets/'+spec.asset+'?v=19').then(data=>{
+  state.loading=loadGzipData(spec.template,'assets/'+spec.asset+'?v=20').then(data=>{
     if (data.version!==1) throw new Error('历史记录的格式无法识别');
     state.items=kind==='quake'?quakeRows(data):cycloneRows(data);
     if (kind==='cyclone' && state.items.length) {
