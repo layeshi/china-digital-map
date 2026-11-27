@@ -121,6 +121,7 @@ function indicatorBreaks(spec,level) {
   return Array.isArray(spec.breaks) ? spec.breaks : spec.breaks[level]??[];
 }
 function indicatorValue(value,spec,short = false) {
+  if (isRosterLayer(spec.property)) return rosterLegend[value===1?0:1][1];
   if (value == null) return '暂无数据';
   if (spec.property === 'pop' && value >= 10000) return `${countFormat.format(value/10000)} 万人`;
   if (short && spec.unit==='千元' && value>=100000) return `${countFormat.format(value/100000)} 亿元`;

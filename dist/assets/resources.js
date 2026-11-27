@@ -50,7 +50,7 @@ function activateCrops(retry=false) {
   if (cropView.data||cropView.loading||cropView.error&&!retry) return;
   cropView.error=false;
   const year=cropView.year, suffix=year===2010?'-2010':'';
-  const load=loadGzipData('offline-crops'+suffix,`assets/hex-crops${suffix}.bin?v=36`);
+  const load=loadGzipData('offline-crops'+suffix,`assets/hex-crops${suffix}.bin?v=37`);
   cropView.loading=load;
   load.then(data=>{
     if (cropView.loading!==load) return;
@@ -174,7 +174,7 @@ function withinCropMap() {
 function activateMining() {
   if (mining.loading) return;
   mining.error=false;
-  mining.loading=loadGzipData('offline-mining','assets/mining-footprints.bin?v=36').then(data=>{
+  mining.loading=loadGzipData('offline-mining','assets/mining-footprints.bin?v=37').then(data=>{
     if (data.version!==1 || !Array.isArray(data.features)) throw new Error('矿业用地数据格式无法识别');
     mining.data=data;
     mining.data.features.sort((a,b)=>b.area-a.area);
@@ -263,7 +263,7 @@ function activateCropAdmin(retry=false) {
   if (cropView.admin||cropView.adminLoading||cropView.adminError&&!retry) return;
   cropView.adminError=false;
   const year=cropView.year, suffix=year===2010?'-2010':'';
-  const load=loadGzipData('offline-crop-admin'+suffix,`assets/crop-admin${suffix}.bin?v=36`);
+  const load=loadGzipData('offline-crop-admin'+suffix,`assets/crop-admin${suffix}.bin?v=37`);
   cropView.adminLoading=load;
   load.then(data=>{
     if (cropView.adminLoading!==load) return;

@@ -462,7 +462,11 @@ function updateLegend() {
     const breaks = indicatorBreaks(spec,geography.level);
     const points=isTransportPointLayer();
     const visibleRegions=points?transportPointRegions():geography.visible;
-    if (breaks.length) {
+    if (isRosterLayer()) {
+      items=rosterLegend;
+      counts.push(0,0);
+      for (const region of visibleRegions) counts[indicatorBin(region,spec)]++;
+    } else if (breaks.length) {
       const fmt = value => indicatorValue(value,spec,true);
       const captions = ['＜'+fmt(breaks[0]),...breaks.slice(1).map((end,i) => fmt(breaks[i])+'–'+fmt(end)),'≥'+fmt(breaks.at(-1))];
       items = indicatorGroups[spec.group].colors.map((color,i) => [color,captions[i]]).concat([['#626b65','暂无数据']]);
@@ -1077,7 +1081,7 @@ async function loadGzipData(templateId,url,signal) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=36');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=37');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

@@ -6,7 +6,7 @@ const poyangColor='#dfc58f';
 function activatePoyangStudy(retry=false) {
   if (retry) poyangStudy.error=false;
   if (poyangStudy.data||poyangStudy.loading||poyangStudy.error) return;
-  poyangStudy.loading=loadGzipData('offline-water-poyang','assets/water-poyang.bin?v=36').then(data=>{
+  poyangStudy.loading=loadGzipData('offline-water-poyang','assets/water-poyang.bin?v=37').then(data=>{
     if (!data.stations?.length||!data.variables?.length||!data.years?.length) throw new Error('Poyang source data');
     poyangStudy.data=data;
     if (!data.years.includes(poyangStudy.year)) poyangStudy.year=data.years.at(-1);

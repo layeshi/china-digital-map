@@ -147,6 +147,7 @@ function regionHint(region) {
 }
 function indicatorBin(region,spec) {
   const value = region.metrics[spec.property];
+  if (isRosterLayer(spec.property)) return value===1?0:1;
   const breaks = indicatorBreaks(spec,geography.level);
   if (value == null||!breaks.length) return 5;
   const index = breaks.findIndex(limit => value < limit);
@@ -154,6 +155,7 @@ function indicatorBin(region,spec) {
 }
 function regionColor(region,spec) {
   const index = indicatorBin(region,spec);
+  if (isRosterLayer(spec.property)) return rosterLegend[index][0];
   const colors = indicatorGroups[spec.group].colors;
   return colors[index] ?? '#626b65';
 }
