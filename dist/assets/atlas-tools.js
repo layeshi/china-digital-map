@@ -238,6 +238,12 @@ function sharedViewURL() {
       state.set('floodMetric',floodStudy.metric);
       if (floodStudy.query) state.set('floodQuery',floodStudy.query);
     }
+    if (surfaceWater.mode==='gloria') {
+      state.set('gloriaLake',gloriaStudy.waterbody);
+      state.set('gloriaYear',gloriaStudy.year);
+      state.set('gloriaMetric',gloriaStudy.metric);
+      if (gloriaStudy.query) state.set('gloriaQuery',gloriaStudy.query);
+    }
     if (surfaceWater.focus) state.set('waterFocus',surfaceWater.focus);
   }
   if (legendBand!==null) state.set('band',legendBand);
@@ -331,6 +337,15 @@ function restoreSharedView() {
     if (Object.hasOwn(waterModes,mode)) surfaceWater.mode=mode;
     surfaceWater.focus=/^[a-z0-9_-]{1,40}$/i.test(focus??'')?focus:null;
     surfaceWater.date=/^2014-\d{2}-\d{2}$/.test(date??'')?date:'all';
+    if (surfaceWater.mode==='gloria') {
+      const lake=state.get('gloriaLake'), metric=state.get('gloriaMetric');
+      gloriaStudy.year=Number(state.get('gloriaYear'));
+      gloriaStudy.waterbody=/^[a-z0-9-]{1,40}$/.test(lake??'')?lake:'chaohu';
+      gloriaStudy.metric=/^[a-zA-Z0-9_-]{1,40}$/.test(metric??'')?metric:'chlorophyllA';
+      gloriaStudy.query=(state.get('gloriaQuery')??'').slice(0,60);
+      syncGloriaSelection();
+      gloriaStudy.fitOnLoad=!state.has('at');
+    }
     if (surfaceWater.mode==='poyangFlood') {
       const metric=state.get('floodMetric');
       floodStudy.year=state.get('floodYear')==='2021'?2021:2022;

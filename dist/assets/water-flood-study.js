@@ -10,15 +10,12 @@ function floodMetric() {
 function activateFloodStudy(retry=false) {
   if (retry) floodStudy.error=false;
   if (floodStudy.data||floodStudy.loading||floodStudy.error) return;
-  floodStudy.loading=loadGzipData('offline-water-poyang-flood','assets/water-poyang-flood.bin?v=32').then(data=>{
+  floodStudy.loading=loadGzipData('offline-water-poyang-flood','assets/water-poyang-flood.bin?v=33').then(data=>{
     if (!data.stations?.length||!data.years?.length||!data.variables?.length) throw new Error('Poyang flood data');
     floodStudy.data=data;
     if (!data.years.includes(floodStudy.year)) floodStudy.year=data.years.at(-1);
     if (!floodMetric()) floodStudy.metric=data.variables[0].key;
-    for (const {key} of data.variables) {
-      const values=data.stations.flatMap(station=>station.rows.map(row=>row[key])).filter(Number.isFinite).sort((a,b)=>a-b);
-      floodStudy.breaks[key]=[.25,.5,.75].map(point=>values[Math.floor(point*(values.length-1))]);
-    }
+    for (const {key} of data.variables) floodStudy.breaks[key]=waterSampleBreaks(data,key);
   }).catch(()=>{floodStudy.error=true;}).finally(()=>{
     floodStudy.loading=null;
     const locate=floodStudy.fitOnLoad;

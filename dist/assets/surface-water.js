@@ -1,7 +1,7 @@
 'use strict';
 
 const surfaceWater = {data:null,loading:null,error:false,year:2025,mode:'basins',date:'all',focus:null,dots:[]};
-const waterModes = {basins:'全国与流域',lakes:'重点湖库',cities:'城市排名',border:'跨省界断面',samples:'太湖现场采样',stations:'河川测站',poyang:'鄱阳湖现场监测',poyangFlood:'鄱阳湖丰水期调查'};
+const waterModes = {basins:'全国与流域',lakes:'重点湖库',cities:'城市排名',border:'跨省界断面',samples:'太湖现场采样',stations:'河川测站',poyang:'鄱阳湖现场监测',poyangFlood:'鄱阳湖丰水期调查',gloria:'多湖泊现场采样'};
 const waterClasses = ['Ⅰ类','Ⅱ类','Ⅲ类','Ⅳ类','Ⅴ类','劣Ⅴ类'];
 const waterColors = ['#6bcfec','#77a9ec','#99cf96','#e8cc7a','#e99468','#e47d82'];
 const waterSampleColor = '#7cddd6';
@@ -16,13 +16,19 @@ const waterQualityColor = label => waterColors[waterClasses.indexOf(waterClassLa
 const waterSourceLink = (source,label) => source?.url?
   '<a href="'+textHTML(source.url)+'" target="_blank" rel="noopener noreferrer">'+textHTML(label??source.title)+'</a>':'';
 
+function waterSampleBreaks(data,key) {
+  const values=data.stations.flatMap(station=>station.rows.map(row=>row[key])).filter(Number.isFinite).sort((a,b)=>a-b);
+  return [.25,.5,.75].map(point=>values[Math.floor(point*(values.length-1))]);
+}
+
 function activateSurfaceWater(retry=false) {
   if (surfaceWater.mode==='stations') activateWaterStations();
   if (surfaceWater.mode==='poyang') activatePoyangStudy();
   if (surfaceWater.mode==='poyangFlood') activateFloodStudy();
+  if (surfaceWater.mode==='gloria') activateGloriaStudy();
   if (retry) surfaceWater.error=false;
   if (surfaceWater.data||surfaceWater.loading||surfaceWater.error) return;
-  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=32').then(data=>{
+  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=33').then(data=>{
     if (!Array.isArray(data.annual)||!data.annual.length) throw new Error('surface water data');
     surfaceWater.data=data;
     if (!waterYear()) surfaceWater.year=data.annual.at(-1).year;
@@ -46,6 +52,7 @@ function surfaceWaterLegend() {
   if (surfaceWater.mode==='stations') return waterStationLegend();
   if (surfaceWater.mode==='poyang') return poyangLegend();
   if (surfaceWater.mode==='poyangFlood') return floodLegend();
+  if (surfaceWater.mode==='gloria') return gloriaLegend();
   if (!waterYear()) return {description:surfaceWater.error?'地表水质资料暂不可用':'正在载入地表水质',items:[]};
   if (surfaceWater.mode==='samples') return {description:'2014 年 · 太湖现场采样',items:[[waterSampleColor,'实测采样位置']]};
   let items=[];
@@ -59,6 +66,7 @@ function waterPlaces(year=waterYear()) {
   if (surfaceWater.mode==='stations') return waterStationPlaces();
   if (surfaceWater.mode==='poyang') return poyangPlaces();
   if (surfaceWater.mode==='poyangFlood') return floodPlaces();
+  if (surfaceWater.mode==='gloria') return gloriaPlaces();
   if (!year) return [];
   if (surfaceWater.mode==='lakes') return year.lakes.map(entry=>({
     ...entry,key:entry.id,value:waterClassLabel(entry.waterClass),color:waterQualityColor(entry.waterClass)
@@ -128,7 +136,7 @@ function openWaterPlace(place,center=false) {
   surfaceWater.focus=place.key;
   showPanel('surfaceWater');
   if (center&&place.point?.every(Number.isFinite)) {
-    centerAt(...place.point,Math.max(view.scale,view.min*(['samples','stations','poyang','poyangFlood'].includes(surfaceWater.mode)?10:1.7)));
+    centerAt(...place.point,Math.max(view.scale,view.min*(['samples','stations','poyang','poyangFlood','gloria'].includes(surfaceWater.mode)?10:1.7)));
   }
   const detail=byId('water-place-detail');
   detail?.focus({preventScroll:true});
@@ -256,10 +264,11 @@ function renderSurfaceWater() {
     cities:()=>waterCityPanel(year,places,focused),border:()=>waterBorderPanel(year),
     samples:()=>waterSamplingPanel(places,focused),stations:()=>waterStationPanel(places,focused),
     poyang:()=>renderPoyangStudy(places,focused),poyangFlood:()=>renderFloodStudy(places,focused),
+    gloria:()=>renderGloriaStudy(places,focused),
   };
-  const local=['samples','stations','poyang','poyangFlood'].includes(surfaceWater.mode);
+  const local=['samples','stations','poyang','poyangFlood','gloria'].includes(surfaceWater.mode);
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
-    <h2>地表水质</h2><p>${surfaceWater.mode==='stations'?'实测河川水质':['poyang','poyangFlood'].includes(surfaceWater.mode)?'湖泊现场观测':local?'野外研究原始样本':'生态环境部年度监测通报'}</p></div></div>
+    <h2>地表水质</h2><p>${surfaceWater.mode==='stations'?'实测河川水质':['poyang','poyangFlood','gloria'].includes(surfaceWater.mode)?'湖泊现场观测':local?'野外研究原始样本':'生态环境部年度监测通报'}</p></div></div>
     ${year?`<div class="water-filters">
     ${local?'':`<label class="observed-picker">年份<select id="water-year">${surfaceWater.data.annual.map(row=>
       `<option value="${row.year}"${year===row?' selected':''}>${row.year} 年</option>`).join('')}</select></label>`}
@@ -308,7 +317,13 @@ function bindSurfaceWater() {
         floodStudy.fitOnLoad=true;
         activateFloodStudy();
       }
-    } else if (['samples','stations','poyang','poyangFlood'].includes(previous)&&id==='water-mode') fit();
+    } else if (id==='water-mode'&&surfaceWater.mode==='gloria') {
+      if (gloriaStudy.data) focusWaterArea(gloriaPlaces());
+      else {
+        gloriaStudy.fitOnLoad=true;
+        activateGloriaStudy();
+      }
+    } else if (['samples','stations','poyang','poyangFlood','gloria'].includes(previous)&&id==='water-mode') fit();
     surfaceWater.dots=[];
     renderSurfaceWater();
     byId(id)?.focus({preventScroll:true});

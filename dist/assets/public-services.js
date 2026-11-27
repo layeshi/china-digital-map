@@ -18,7 +18,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=32`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=33`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -178,7 +178,7 @@ function renderPublicServiceStats(data,topic) {
     ${nationalSource?`<p class="profile-caption">全国合计取自<a href="${textHTML(nationalSource.url)}" target="_blank" rel="noopener noreferrer">全国年度原表</a>。</p>`:''}
     ${data.nationalSupplement?renderNationalTurnover(data.nationalSupplement):''}
     ${data.nationalCommodities?renderNationalCommodities(data.nationalCommodities):''}
-    ${supplemental?`<details class="service-turnover"><summary>原表单列功能区</summary>
+    ${supplemental?`<details class="service-turnover"><summary>${textHTML(data.supplementalTitle??'原表单列功能区')}</summary>
       <p class="profile-caption">${textHTML(column.name)} · ${column.year} 年</p><dl class="detail-lines">
       ${Object.values(supplemental).map(row=>`<div><dt>${textHTML(row.name)}</dt><dd>${publicServiceValue(row[column.baseKey],column)}</dd></div>`).join('')}</dl>
       <p class="profile-caption"><a href="${textHTML(reference.url)}" target="_blank" rel="noopener noreferrer">查看本项统计原表</a></p></details>`:''}
