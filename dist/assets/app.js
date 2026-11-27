@@ -21,7 +21,7 @@ const layers = {
     ['#688348','平原'], ['#496c49','丘陵'], ['#ab8d58','干旱盆地'], ['#928564','山地高原'], ['#c9bfa4','高山']]},
   hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   railLink: {title:'铁路直达联系',legend:'计划班次',items:railLegend},
-  airRoutes: {title:'松山机场航段实绩',legend:'2025 年 · 全年双向合计',items:[['#8cd7e1','公开航段'],['#f1d694','台北松山机场']]},
+  airRoutes: {title:'航空航段实绩',legend:'公开机场对统计',items:[['#8cd7e1','公开航段'],['#f1d694','原表列报机场']]},
   knowledgeSites: {title:'科教文化地标',legend:'名录代表点',items:[]},
   cityIndustry: {title:'城市产业',legend:'2020 年七普长表 · 特色行业分组',items:[]},
   powerPlants: {title:'历史电厂名录',legend:'世界资源研究所 · 2021 年发布',items:[]},
@@ -471,7 +471,7 @@ function updateLegend() {
   if (layer==='cityIndustry') items=cityIndustryLegend();
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
-  if (layer==='airRoutes' && airRouteMetric()) description='2025 年 · 线宽表示'+airRouteMetric().name;
+  if (layer==='airRoutes' && airRouteMetric()) description=airRoutePeriodLabel()+' · 线宽表示'+airRouteMetric().name;
   const hexStatus=layer==='hex'?hexLegendStatus():null;
   map.classList.toggle('dense-legend',layer==='railLink'||layer==='airRoutes'||layer==='cityIndustry'||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
   map.classList.toggle('crop-legend',layer==='hex'&&hexView.metric==='crop');
@@ -501,7 +501,7 @@ function setLayer(next) {
   canvas.tabIndex=next==='airRoutes'||next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
   canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':
     next==='cityIndustry'?'城市产业，回车查看地图中心附近城市':isEnergyLayer(next)?'电力专题，回车查看地图中心数据':
-    next==='airRoutes'?'松山机场航段，回车查看地图中心航段':
+    next==='airRoutes'?'航空航段，回车查看地图中心航段':
     isPublicServiceLayer(next)?statisticFamilyName(next)+'，回车查看地图中心数据':
     isKnowledgeLayer(next)?'科教与文化，回车查看地图中心数据':
     next==='climate'?'城市气象，回车查看地图中心附近城市':next==='disasterCases'?'典型灾害，回车查看地图中心所在省份':
@@ -966,7 +966,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=13');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=14');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

@@ -595,6 +595,482 @@ const transportIndicatorRows = [
       35.37,
       44.85
     ]
+  ],
+  [
+    "roadPassengerTurnover2019",
+    "transport",
+    "公路旅客周转量（2019年）",
+    "亿人公里",
+    {
+      "province": "2019 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2019",
+    "transport",
+    "水运旅客周转量（2019年）",
+    "亿人公里",
+    {
+      "province": "2019 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2019",
+    "transport",
+    "公路货物周转量（2019年）",
+    "亿吨公里",
+    {
+      "province": "2019 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2019",
+    "transport",
+    "水运货物周转量（2019年）",
+    "亿吨公里",
+    {
+      "province": "2019 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
+  ],
+  [
+    "roadPassengerTurnover2020",
+    "transport",
+    "公路旅客周转量（2020年）",
+    "亿人公里",
+    {
+      "province": "2020 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2020",
+    "transport",
+    "水运旅客周转量（2020年）",
+    "亿人公里",
+    {
+      "province": "2020 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2020",
+    "transport",
+    "公路货物周转量（2020年）",
+    "亿吨公里",
+    {
+      "province": "2020 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2020",
+    "transport",
+    "水运货物周转量（2020年）",
+    "亿吨公里",
+    {
+      "province": "2020 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
+  ],
+  [
+    "roadPassengerTurnover2021",
+    "transport",
+    "公路旅客周转量（2021年）",
+    "亿人公里",
+    {
+      "province": "2021 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2021",
+    "transport",
+    "水运旅客周转量（2021年）",
+    "亿人公里",
+    {
+      "province": "2021 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2021",
+    "transport",
+    "公路货物周转量（2021年）",
+    "亿吨公里",
+    {
+      "province": "2021 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2021",
+    "transport",
+    "水运货物周转量（2021年）",
+    "亿吨公里",
+    {
+      "province": "2021 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
+  ],
+  [
+    "roadPassengerTurnover2022",
+    "transport",
+    "公路旅客周转量（2022年）",
+    "亿人公里",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2022",
+    "transport",
+    "水运旅客周转量（2022年）",
+    "亿人公里",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2022",
+    "transport",
+    "公路货物周转量（2022年）",
+    "亿吨公里",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2022",
+    "transport",
+    "水运货物周转量（2022年）",
+    "亿吨公里",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
+  ],
+  [
+    "roadPassengerTurnover2023",
+    "transport",
+    "公路旅客周转量（2023年）",
+    "亿人公里",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2023",
+    "transport",
+    "水运旅客周转量（2023年）",
+    "亿人公里",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2023",
+    "transport",
+    "公路货物周转量（2023年）",
+    "亿吨公里",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2023",
+    "transport",
+    "水运货物周转量（2023年）",
+    "亿吨公里",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
+  ],
+  [
+    "roadPassengerTurnover2024",
+    "transport",
+    "公路旅客周转量（2024年）",
+    "亿人公里",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2024",
+    "transport",
+    "水运旅客周转量（2024年）",
+    "亿人公里",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2024",
+    "transport",
+    "公路货物周转量（2024年）",
+    "亿吨公里",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2024",
+    "transport",
+    "水运货物周转量（2024年）",
+    "亿吨公里",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
+  ],
+  [
+    "roadPassengerTurnover2025",
+    "transport",
+    "公路旅客周转量（2025年）",
+    "亿人公里",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      54.16,
+      108.49,
+      153.02,
+      243.93
+    ]
+  ],
+  [
+    "waterPassengerTurnover2025",
+    "transport",
+    "水运旅客周转量（2025年）",
+    "亿人公里",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      0.33,
+      0.92,
+      2.14,
+      4.08
+    ]
+  ],
+  [
+    "roadFreightTurnover2025",
+    "transport",
+    "公路货物周转量（2025年）",
+    "亿吨公里",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      684.6,
+      1276.68,
+      2055.13,
+      3247.08
+    ]
+  ],
+  [
+    "waterFreightTurnover2025",
+    "transport",
+    "水运货物周转量（2025年）",
+    "亿吨公里",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      51.09,
+      966.91,
+      2739.94,
+      9403.93
+    ]
   ]
 ];
 
@@ -731,6 +1207,47 @@ const transportTopics = {
       341100,
       411000
     ]
+  },
+  "turnover": {
+    "label": "历年周转",
+    "period": "2019—2025 年",
+    "family": "transport",
+    "level": "province",
+    "points": false,
+    "scope": null,
+    "summaryId": 100000,
+    "defaultKey": "roadPassengerTurnover2025",
+    "keys": [
+      "roadPassengerTurnover2019",
+      "waterPassengerTurnover2019",
+      "roadFreightTurnover2019",
+      "waterFreightTurnover2019",
+      "roadPassengerTurnover2020",
+      "waterPassengerTurnover2020",
+      "roadFreightTurnover2020",
+      "waterFreightTurnover2020",
+      "roadPassengerTurnover2021",
+      "waterPassengerTurnover2021",
+      "roadFreightTurnover2021",
+      "waterFreightTurnover2021",
+      "roadPassengerTurnover2022",
+      "waterPassengerTurnover2022",
+      "roadFreightTurnover2022",
+      "waterFreightTurnover2022",
+      "roadPassengerTurnover2023",
+      "waterPassengerTurnover2023",
+      "roadFreightTurnover2023",
+      "waterFreightTurnover2023",
+      "roadPassengerTurnover2024",
+      "waterPassengerTurnover2024",
+      "roadFreightTurnover2024",
+      "waterFreightTurnover2024",
+      "roadPassengerTurnover2025",
+      "waterPassengerTurnover2025",
+      "roadFreightTurnover2025",
+      "waterFreightTurnover2025"
+    ],
+    "regions": []
   }
 };
 
@@ -769,6 +1286,34 @@ const transportMetricNotes = {
   "metroPassengerIntensity": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
   "metroPassengerFlowDensity": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
   "metroMaxDailyLineTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
-  "metroMaxDailyStationTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。"
+  "metroMaxDailyStationTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "roadPassengerTurnover2019": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2019": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2019": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2019": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadPassengerTurnover2020": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2020": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2020": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2020": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadPassengerTurnover2021": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2021": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2021": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2021": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadPassengerTurnover2022": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2022": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2022": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2022": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadPassengerTurnover2023": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2023": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2023": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2023": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadPassengerTurnover2024": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2024": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2024": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2024": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadPassengerTurnover2025": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
+  "waterPassengerTurnover2025": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "roadFreightTurnover2025": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
+  "waterFreightTurnover2025": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。"
 };
 

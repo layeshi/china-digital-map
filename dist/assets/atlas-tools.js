@@ -191,6 +191,8 @@ function sharedViewURL() {
   if (layer==='airRoutes') {
     if (airRouteState.focus!==null) state.set('airRoute',airRouteState.focus);
     if (airRouteState.metric!=='passengers') state.set('airMetric',airRouteState.metric);
+    if (airRouteState.scope!=='songshan') state.set('airScope',airRouteState.scope);
+    if (airRouteState.scope==='songshan' && airRouteState.year!==2025) state.set('airYear',airRouteState.year);
   }
   if (layer==='railLink') {
     if (rail.focus!=null) state.set('railCity',rail.focus);
@@ -315,9 +317,11 @@ function restoreSharedView() {
   const measure=state.get('cropMeasure');
   if (Object.hasOwn(cropMeasures,measure)) cropView.measure=measure;
   if (sharedLayer==='airRoutes') {
-    const id=state.get('airRoute'), metric=state.get('airMetric');
+    const id=state.get('airRoute'), metric=state.get('airMetric'), scope=state.get('airScope'), year=Number(state.get('airYear'));
     airRouteState.focus=/^[A-Z]{3}-[A-Z]{3}$/.test(id??'')?id:null;
     airRouteState.metric=airRouteColumns.includes(metric)?metric:'passengers';
+    airRouteState.scope=Object.hasOwn(airRouteScopes,scope)?scope:'songshan';
+    airRouteState.year=Number.isInteger(year)&&year>=2021&&year<=2025?year:2025;
   }
   rail.focus=sharedLayer==='railLink'?state.get('railCity'):null;
   rail.direction=state.get('railDir')==='in'?'in':'out';

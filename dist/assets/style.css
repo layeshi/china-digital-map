@@ -645,3 +645,11 @@ dialog::backdrop{background:#070f10bb}
 
 .service-turnover{margin:10px 0;color:#cdddbc;font-size:13px}
 .service-turnover summary{cursor:pointer}
+.annual-series{margin:16px 0;color:#cbdcc5}
+.annual-series h3{font-size:14px;margin:0 0 7px}
+.annual-series ol{list-style:none;padding:0;margin:0;display:grid;gap:5px}
+.annual-series li{display:grid;grid-template-columns:35px minmax(35px,1fr) max-content;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-size:12px}
+.annual-series li i{height:5px;border-radius:3px;background:linear-gradient(90deg,#83bdba var(--year-fill),#334c47 var(--year-fill))}
+.annual-series li b{font-weight:500;text-align:right}
+.annual-series li.current-year{color:#fae5a5}
+.annual-series li.current-year i{background:linear-gradient(90deg,#e3c566 var(--year-fill),#334c47 var(--year-fill))}

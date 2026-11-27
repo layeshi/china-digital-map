@@ -68,14 +68,15 @@ function profileIndustry(region,profile) {
 function profileHistory(region,profile) {
   const population=profile?.populationHistory;
   const history=region.gdpHistory;
+  const historySource=region.gdpHistorySource??{name:'海南统计年鉴 2024 表 3-12',url:atlasSources.hainan.url};
   if (!population && !history) return '';
   return `<section class="profile-section" aria-label="历史观察"><h3>历史观察</h3>
     ${population?`<div class="profile-history-pair">${population.map((value,index)=>`<span><small>${2010+index*10} 年常住人口</small><b>${profilePopulation.format(value)} 人</b></span>`).join('')}</div>
     <p class="profile-caption">两期变化 ${profilePercent.format(population[1]/population[0]-1)}。人口资料已由整理者尽量统一两期区划。</p>`:''}
     ${history?`<details class="profile-subdetails"><summary>历年现价地区生产总值 · 亿元</summary>
       <table class="profile-table"><thead><tr><th scope="col">年份</th><th scope="col">GDP</th></tr></thead>
-        <tbody>${history.map(([year,gdp])=>`<tr><th scope="row">${year}</th><td>${detailFormat.format(gdp)}</td></tr>`).join('')}</tbody></table>
-      <p class="profile-caption">表中年份按年鉴列出。<a href="${atlasSources.hainan.url}" target="_blank" rel="noopener noreferrer">海南统计年鉴 2024 表 3-12</a></p></details>`:''}</section>`;
+        <tbody>${history.map(([year,gdp])=>`<tr><th scope="row">${year}</th><td>${fullServiceNumber.format(gdp)}</td></tr>`).join('')}</tbody></table>
+      <p class="profile-caption">表中年份按年鉴列出。<a href="${textHTML(historySource.url)}" target="_blank" rel="noopener noreferrer">${textHTML(historySource.name)}</a></p></details>`:''}</section>`;
 }
 
 function profileCensusDetails(profile) {

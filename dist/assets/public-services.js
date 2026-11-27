@@ -16,7 +16,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=13`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=14`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -65,9 +65,17 @@ function publicServiceColumnGroups(columns) {
   return groups;
 }
 
+function renderAnnualSeries(title,entries,selectedYear,format) {
+  const maximum=Math.max(0,...entries.map(({value})=>Number.isFinite(value)?value:0));
+  return `<section class="annual-series"><h3>${textHTML(title)}</h3><ol>
+    ${entries.map(({year,value})=>`<li${year===selectedYear?' class="current-year"':''}>
+      <span>${year}</span><i aria-hidden="true" style="--year-fill:${maximum>0&&Number.isFinite(value)?Math.max(0,value/maximum*100):0}%"></i>
+      <b>${textHTML(format(value))}</b></li>`).join('')}</ol></section>`;
+}
+
 function renderPublicServiceStats(data,topic) {
   const column=data.columns.find(entry=>entry.key===layer);
-  const groups=publicServiceColumnGroups(data.columns.filter(entry=>isPublicServiceLayer(entry.key)));
+  const groups=publicServiceColumnGroups(data.columns.filter(entry=>isPublicServiceLayer(entry.key)&&entry.year===column.year));
   const rows=Object.entries(data.rows)
     .filter(([id])=>statisticRegionIsVisible(getRegion(id),topic))
     .sort((a,b)=>(b[1][layer]??-Infinity)-(a[1][layer]??-Infinity) || a[0].localeCompare(b[0]));
@@ -78,12 +86,15 @@ function renderPublicServiceStats(data,topic) {
   const total=data.rows[String(topic.summaryId)]?.[layer];
   const reference=column.source??data.source;
   const areaLabel=topic.scope?getRegion(topic.scope).short:'全国';
-  return `<label class="observed-picker">统计指标<select id="public-service-indicator">
+  return `${data.years?`<label class="observed-picker">统计年份<select id="public-service-year">
+    ${[...data.years].reverse().map(year=>`<option value="${year}"${year===column.year?' selected':''}>${year} 年</option>`).join('')}</select></label>`:''}
+    <label class="observed-picker">统计指标<select id="public-service-indicator">
     ${[...groups].map(([name,columns])=>`<optgroup label="${textHTML(name)}">${columns.map(entry=>
       `<option value="${entry.key}"${entry===column?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</optgroup>`).join('')}</select></label>
     <div class="observed-totals"><span>${textHTML(areaLabel)} · ${textHTML(column.name)}<strong>${publicServiceValue(total,column)}</strong></span>
     <span>${topic.points?'城市':topic.level==='city'?'地市':'省级'}覆盖<strong>${coverage} / ${rows.length}</strong></span></div>
     ${column.note?`<p class="profile-caption">${textHTML(column.note)}</p>`:''}
+    ${data.nationalSource?`<p class="profile-caption">全国合计取自<a href="${textHTML(data.nationalSource.url)}" target="_blank" rel="noopener noreferrer">全国年度原表</a>。</p>`:''}
     ${data.nationalSupplement?renderNationalTurnover(data.nationalSupplement):''}
     <ul class="topic-results service-results">${rows.map(([id,row])=>{
       const region=getRegion(id);
@@ -101,6 +112,7 @@ function renderNationalTurnover(data) {
   return `<details class="service-turnover"><summary>全国运输周转量</summary>
     <dl class="detail-lines">${data.columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],column)}</dd></div>`).join('')}</dl>
     <p class="profile-caption">按运输量和距离统计。表中为全国原值。<a href="${textHTML(data.source.url)}" target="_blank" rel="noopener noreferrer">行业统计公报</a></p>
+    ${statisticTopics.turnover?'<button type="button" data-public-service-mode="turnover" class="utility-button">查看分省周转量</button>':''}
     </details>`;
 }
 
@@ -109,8 +121,9 @@ function renderPublicServices() {
   const data=publicServiceSelection.data[mode];
   const topic=statisticTopic(), family=statisticFamily(), title=statisticFamilyName();
   const variants=Object.entries(statisticTopics).filter(([,entry])=>(entry.family??'public-services')===family);
+  const year=data?.columns.find(entry=>entry.key===layer)?.year;
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
-    <h2>${title}</h2><p>${textHTML(topic.period)}${data?' · '+textHTML(data.source.publisher):''}</p></div></div>
+    <h2>${title}</h2><p>${textHTML(year?`${year} 年`:topic.period)}${data?' · '+textHTML(data.source.publisher):''}</p></div></div>
     <nav class="analysis-switch public-service-nav" aria-label="${title}主题">${variants.map(([key,entry])=>
       `<button type="button" data-public-service-mode="${key}" aria-pressed="${mode===key}">${textHTML(entry.label)}</button>`).join('')}</nav>
     ${data?renderPublicServiceStats(data,topic):publicServiceSelection.errors.has(family)?
@@ -134,15 +147,19 @@ function openPublicServiceRegion(region,locate=false) {
   for (const button of panelBody.querySelectorAll('[data-public-service-region]')) {
     button.setAttribute('aria-pressed',String(Number(button.dataset.publicServiceRegion)===region.id));
   }
-  const sections=publicServiceColumnGroups(data.columns);
-  const sources=[...new Map(data.columns.map(column=>{
+  const column=data.columns.find(entry=>entry.key===layer);
+  const selectedColumns=data.columns.filter(entry=>entry.year===column.year);
+  const sections=publicServiceColumnGroups(selectedColumns);
+  const sources=[...new Map(selectedColumns.map(column=>{
     const source=column.source??data.source;
     return [source.url,source];
   })).values()];
   byId('public-service-title').textContent=`${region.name} · ${topic.label}`;
-  byId('public-service-content').innerHTML=`<p class="profile-caption">${textHTML(topic.period)} · ${textHTML(data.source.publisher)}</p>
+  const series=column.year?data.columns.filter(entry=>entry.baseKey===column.baseKey).map(entry=>({year:entry.year,value:row[entry.key]})):[];
+  byId('public-service-content').innerHTML=`<p class="profile-caption">${textHTML(column.year?`${column.year} 年`:topic.period)} · ${textHTML(data.source.publisher)}</p>
     ${[...sections].map(([name,columns])=>`<section class="service-details-section"><h3>${textHTML(name)}</h3>
     <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${publicServiceValue(row[column.key],column)}</dd></div>`).join('')}</dl></section>`).join('')}
+    ${series.length?renderAnnualSeries(column.name,series,column.year,value=>publicServiceValue(value,column)):''}
     ${(data.annotations?.[String(region.id)]??[]).map(line=>`<p class="profile-caption">${textHTML(line)}</p>`).join('')}
     <ul>${(data.notes??[]).map(line=>`<li>${textHTML(line)}</li>`).join('')}</ul><ul>
       ${sources.map(source=>sourceMarkup({name:textHTML(source.title),owner:textHTML(source.publisher??data.source.publisher),url:textHTML(source.url)})).join('')}</ul>`;
@@ -155,6 +172,14 @@ function bindPublicServices() {
     if (event.target.closest('#public-service-show-panel')) showPanel('publicServices');
   });
   panelBody.addEventListener('change',event=>{
+    if (event.target.id==='public-service-year') {
+      const data=publicServiceSelection.data[publicServiceMode()];
+      const current=data?.columns.find(entry=>entry.key===layer);
+      const next=data?.columns.find(entry=>entry.baseKey===current?.baseKey&&entry.year===Number(event.target.value));
+      if (next) withinPublicServiceLayer(next.key);
+      byId('public-service-year')?.focus({preventScroll:true});
+      return;
+    }
     if (event.target.id!=='public-service-indicator') return;
     withinPublicServiceLayer(event.target.value);
     byId('public-service-indicator')?.focus({preventScroll:true});
