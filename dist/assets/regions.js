@@ -253,7 +253,9 @@ function renderThemePicker() {
     ${Object.entries(transportTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}
     <button type="button" data-theme="airRoutes" aria-pressed="${layer==='airRoutes'&&['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)}"><strong>航空航段实绩</strong><small>松山历年 · 两岸机场对</small></button>
     <button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>铁路货物流向</strong><small>国家铁路 · 31 省区市</small></button>
-    <button type="button" data-theme="ferryRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope.startsWith('ferry')}"><strong>小三通客运</strong><small>四条航线与两航区</small></button></div></section>`;
+    <button type="button" data-theme="ferryRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope.startsWith('ferry')}"><strong>小三通客运</strong><small>四条航线与两航区</small></button>
+    <button type="button" data-theme="portTraffic" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='portTraffic'}"><strong>两岸直航分港吞吐</strong><small>港口货物与集装箱</small></button>
+    <button type="button" data-theme="containerFlows" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='containerFlows'}"><strong>实箱统计港对</strong><small>2025 年 · iMarine 开放数据</small></button></div></section>`;
   const resourceTheme=`<section class="theme-group" style="--theme-color:#e4b276"><h3>${icon('mountain')}资源与农业</h3>
     <div><button type="button" data-theme="crop" aria-pressed="${layer==='hex'&&hexView.metric==='crop'}"><strong>作物格网</strong><small>2020 年模型估计</small></button>
     <button type="button" data-theme="mining" aria-pressed="${layer==='mining'}"><strong>矿业用地</strong><small>2019 年影像标绘</small></button></div></section>`;
@@ -366,6 +368,8 @@ function bindRegionFeatures() {
     else if (button.dataset.theme==='airRoutes') withinAirRoutes(['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)?airRouteState.scope:'songshan');
     else if (button.dataset.theme==='railFreightRoutes') withinAirRoutes('rail-freight');
     else if (button.dataset.theme==='ferryRoutes') withinAirRoutes('ferry');
+    else if (button.dataset.theme==='portTraffic') withinAirRoutes('portTraffic');
+    else if (button.dataset.theme==='containerFlows') withinAirRoutes('containerFlows');
     else if (button.dataset.theme==='crop') withinCropMap();
     else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
     else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);

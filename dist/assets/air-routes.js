@@ -1,14 +1,14 @@
 'use strict';
 
-const airRouteState={data:null,loading:null,error:false,focus:null,metric:'passengers',year:2025,scope:'songshan',railRegion:null,railDirection:'out',railYear:2024,ferryPeriod:null,fitOnLoad:false};
+const airRouteState={data:null,loading:null,error:false,focus:null,metric:'passengers',year:2025,scope:'songshan',railRegion:null,railDirection:'out',railYear:2024,periodKey:null,containerPort:null,fitOnLoad:false};
 const airRouteScopes={songshan:'松山历年','cross-strait-year':'两岸全年','cross-strait':'两岸 1 月','rail-freight':'铁路货运',
-  ferry:'小三通航线','ferryCorridors':'小三通航区'};
+  ferry:'小三通航线','ferryCorridors':'小三通航区',portTraffic:'分港吞吐',containerFlows:'实箱港对'};
 
 function activateAirRoutes() {
   if (airRouteState.data) { syncAirRouteSelection(); return; }
   if (airRouteState.loading) return;
   airRouteState.error=false;
-  airRouteState.loading=loadGzipData('offline-air-routes','assets/air-routes.bin?v=16')
+  airRouteState.loading=loadGzipData('offline-air-routes','assets/air-routes.bin?v=17')
     .then(data=>{
       airRouteState.data=data;
       syncAirRouteSelection();
@@ -30,9 +30,10 @@ function syncAirRouteSelection() {
   if (!airRouteState.data) return;
   if (airRouteState.scope!=='songshan'&&!airRouteState.data.datasets?.[airRouteState.scope]) airRouteState.scope='songshan';
   const current=airRouteDataset();
+  if (current.flowPorts&&!Object.hasOwn(current.flowPorts,airRouteState.containerPort)) airRouteState.containerPort=null;
   if (current.matrix&&(!current.years||!current.years.includes(airRouteState.railYear))) airRouteState.railYear=current.year;
-  if (current.periods&&!Object.hasOwn(current.periods,airRouteState.ferryPeriod)) airRouteState.ferryPeriod=current.defaultPeriod;
-  if (!airRouteMetric()) airRouteState.metric=current.matrix?'railFreight':'passengers';
+  if (current.periods&&!Object.hasOwn(current.periods,airRouteState.periodKey)) airRouteState.periodKey=current.defaultPeriod;
+  if (!airRouteMetric()) airRouteState.metric=airRoutePeriod()?.defaultMetric??current.defaultMetric??(current.matrix?'railFreight':'passengers');
   if (current.matrix&&!current.regionIds.includes(airRouteState.railRegion)) airRouteState.railRegion=current.defaultRegion;
   if (!airRouteRows().some(route=>route.id===airRouteState.focus)) airRouteState.focus=null;
 }
@@ -49,7 +50,7 @@ function airRouteDataset() {
 
 function airRoutePeriod() {
   const data=airRouteDataset();
-  if (data?.periods) return data.periods[airRouteState.ferryPeriod]??data.periods[data.defaultPeriod];
+  if (data?.periods) return data.periods[airRouteState.periodKey]??data.periods[data.defaultPeriod];
   const year=data?.matrix?airRouteState.railYear:airRouteState.year;
   return data?.history?.[year]??data;
 }
@@ -61,7 +62,11 @@ function airRoutePeriodLabel() {
 
 function airRouteRows() {
   const period=airRoutePeriod();
-  if (!period?.matrix) return period?.routes??[];
+  if (!period?.matrix) {
+    const rows=period?.routes??[];
+    const port=airRouteDataset()?.flowPorts&&airRouteState.containerPort;
+    return port?rows.filter(row=>row.to===port):rows;
+  }
   const selected=airRouteState.railRegion??period.defaultRegion;
   const index=period.regionIds.indexOf(selected);
   return period.regionIds.map((id,i)=>{
@@ -72,6 +77,10 @@ function airRouteRows() {
 }
 
 function airRouteName(route) {
+  if (route.endpointNames&&airRouteDataset().flowPorts) {
+    const [mainland,taiwan]=route.endpointNames;
+    return airRouteState.metric.startsWith('fromIsland')?taiwan+' → '+mainland:mainland+' → '+taiwan;
+  }
   if (route.name) return route.name;
   const {airports,matrix}=airRouteDataset();
   if (route.from===route.to) return `${airports[route.from].name} · 省内`;
@@ -88,12 +97,19 @@ function airRouteValue(route,column=airRouteMetric()) {
 }
 
 function routeSegments(routes) {
-  return routes.flatMap(route=>(route.members??[route]).map(({from,to})=>({route,from,to})));
+  const {airports}=airRouteDataset();
+  return routes.flatMap(route=>(route.members??[route]).flatMap(({from,to})=>
+    airports[from]?.point&&airports[to]?.point?[{route,from,to}]:[]));
 }
 
 function visibleRouteSegments() {
-  const rail=Boolean(airRouteDataset().matrix);
-  return routeSegments(airRouteRows().filter(route=>!rail||(route.from!==route.to&&route.railFreight>0)));
+  const {matrix,flowPorts}=airRouteDataset();
+  const segments=routeSegments(airRouteRows().filter(route=>
+    (!matrix||(route.from!==route.to&&route.railFreight>0))&&(!flowPorts||route[airRouteState.metric]>0)));
+  if (!flowPorts||segments.length<=48) return segments;
+  const key=airRouteState.metric;
+  return segments.sort((a,b)=>Number(b.route.id===airRouteState.focus)-Number(a.route.id===airRouteState.focus)
+    ||b.route[key]-a.route[key]).slice(0,48);
 }
 
 function airCurve(route) {
@@ -107,12 +123,42 @@ function airScreen(x,y) {
   return [view.x+x*view.scale,view.y+y*view.scale];
 }
 
+function drawPortTraffic(rows,ports) {
+  const key=airRouteState.metric;
+  const maximum=Math.max(1,...rows.map(row=>row[key]??0));
+  const ordered=[...rows].sort((a,b)=>Number(a.id===airRouteState.focus)-Number(b.id===airRouteState.focus));
+  context.save();
+  context.font='600 11px "PingFang SC",sans-serif';
+  context.textAlign='left';
+  context.textBaseline='bottom';
+  for (const row of ordered) {
+    const [x,y]=airScreen(...ports[row.id].point);
+    const focus=row.id===airRouteState.focus;
+    const radius=4+7*Math.sqrt((row[key]??0)/maximum);
+    context.beginPath();
+    context.arc(x,y,radius,0,Math.PI*2);
+    context.fillStyle=focus?'#f1d694':row[key]==null?'#637577':'#79c7d2';
+    context.fill();
+    context.strokeStyle=focus?'#fff0c2':'#18393d';
+    context.lineWidth=1.5;
+    context.stroke();
+    context.lineWidth=3;
+    context.strokeStyle='#253539';
+    context.strokeText(row.name,x+radius+4,y-3);
+    context.fillStyle='#f3e8c7';
+    context.fillText(row.name,x+radius+4,y-3);
+  }
+  context.restore();
+}
+
 function drawAirRoutes() {
   if (layer!=='airRoutes'||!airRouteState.data) return;
-  const {airports,matrix,maxValue,comparisonMax,periods,grouped}=airRouteDataset();
+  const {airports,matrix,maxValue,comparisonMax,periods,grouped,pointsOnly,flowPorts}=airRouteDataset();
+  if (pointsOnly) { drawPortTraffic(airRouteRows(),airports); return; }
   const key=airRouteState.metric;
   const segments=visibleRouteSegments();
   const endpoints=new Set(segments.flatMap(({from,to})=>[from,to]));
+  const focusLine=flowPorts?segments.find(segment=>segment.route.id===airRouteState.focus):null;
   const origins=new Set(matrix?[airRouteState.railRegion]:segments.map(segment=>segment.from));
   const max=comparisonMax??maxValue??Math.max(1,...segments.map(({route})=>route[key]??0));
   const fixedWidth=airRoutePeriod().fixedWidth;
@@ -134,7 +180,7 @@ function drawAirRoutes() {
     if (periods&&!fixedWidth) context.setLineDash(route[key]==null?[4,5]:[]);
     context.stroke();
     context.setLineDash([]);
-    if (direction && !grouped && (matrix||view.scale>=view.min*1.7) && route[key]>0 && Math.hypot(dx-sx,dy-sy)>16) {
+    if (direction && !grouped && (matrix||flowPorts||view.scale>=view.min*1.7) && route[key]>0 && Math.hypot(dx-sx,dy-sy)>16) {
       const x=.25*sx+.5*mx+.25*dx,y=.25*sy+.5*my+.25*dy;
       const a=Math.atan2((dy-sy)*direction,(dx-sx)*direction);
       context.beginPath();
@@ -154,8 +200,9 @@ function drawAirRoutes() {
     context.arc(x,y,origin?6:4,0,Math.PI*2);
     context.fillStyle=origin?'#f1d694':'#d4edf0';
     context.fill();
-    if (!origin && view.scale<view.min*2.5) continue;
-    if (!origin && shown.some(([px,py])=>Math.abs(px-x)<42&&Math.abs(py-y)<17)) continue;
+    const labeled=flowPorts?airport.iata===focusLine?.from||airport.iata===focusLine?.to:origin;
+    if (!labeled && view.scale<view.min*2.5) continue;
+    if (!labeled && shown.some(([px,py])=>Math.abs(px-x)<(flowPorts?65:42)&&Math.abs(py-y)<17)) continue;
     shown.push([x,y]);
     context.font='600 10px "PingFang SC",sans-serif';
     context.textAlign='left';
@@ -172,6 +219,16 @@ function drawAirRoutes() {
 
 function hitAirRoute(point) {
   if (layer!=='airRoutes'||!airRouteState.data) return null;
+  const {pointsOnly,airports}=airRouteDataset();
+  if (pointsOnly) {
+    let closest=13, hit=null;
+    for (const row of airRouteRows()) {
+      const [x,y]=airScreen(...airports[row.id].point);
+      const distance=Math.hypot(point.x-x,point.y-y);
+      if (distance<closest) { closest=distance; hit=row; }
+    }
+    return hit;
+  }
   let closest=9, hit=null;
   for (const segment of visibleRouteSegments()) {
     const {x0,y0,x1,y1,cx,cy}=airCurve(segment);
@@ -186,7 +243,9 @@ function hitAirRoute(point) {
 }
 
 function fitAirRoutes(routes) {
-  const coords=routeSegments(routes).flatMap(segment=>{
+  const {pointsOnly,airports,flowPorts}=airRouteDataset();
+  const visible=flowPorts?routes.filter(row=>row[airRouteState.metric]>0):routes;
+  const coords=pointsOnly?visible.map(row=>airports[row.id].point):routeSegments(visible).flatMap(segment=>{
     const {x0,y0,x1,y1,cx,cy}=airCurve(segment);
     return [[x0,y0],[x1,y1],[cx,cy]];
   });
@@ -194,15 +253,27 @@ function fitAirRoutes(routes) {
   const xs=coords.map(p=>p[0]), ys=coords.map(p=>p[1]);
   const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
   const width=Math.max(24,right-left), height=Math.max(24,bottom-top);
-  const heightShare=mobile.matches ? .45 : .68;
-  centerAt((left+right)/2,(top+bottom)/2,Math.min(view.width*.65/width,view.height*heightShare/height,view.max),true);
+  let fitWidth=view.width*.65, fitHeight=view.height*.68, anchor;
+  if (mobile.matches&&sidebar.classList.contains('is-open')) {
+    const bounds=canvas.getBoundingClientRect(), sheet=sidebar.getBoundingClientRect();
+    if (sheet.width>=bounds.width*.85) {
+      const available=Math.max(80,Math.min(view.height,sheet.top-bounds.top));
+      fitHeight=available*.82;
+      anchor={x:view.width/2,y:available/2};
+    } else {
+      const available=Math.max(80,Math.min(view.width,sheet.left-bounds.left));
+      fitWidth=available*.82;
+      anchor={x:available/2,y:view.height*.47};
+    }
+  }
+  centerAt((left+right)/2,(top+bottom)/2,Math.min(fitWidth/width,fitHeight/height,view.max),true,anchor);
 }
 
 function selectAirRoute(route,locate=false) {
   if (!route) return;
   airRouteState.focus=route.id;
-  if (locate) fitAirRoutes([route]);
   showPanel('airRoutes');
+  if (locate) fitAirRoutes([route]);
   if (locate) panelBody.querySelector(`[data-air-route="${route.id}"]`)?.focus({preventScroll:true});
 }
 
@@ -224,6 +295,14 @@ function downloadRailFreight(data) {
   const rows=[['发送地区／到达地区（万吨）','合计',...names],['合计',data.total,...data.destinationTotals],
     ...data.matrix.map((row,index)=>[names[index],data.originTotals[index],...row])];
   downloadFile(new Blob(['\uFEFF'+rows.map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),`华夏图志-${data.year}年国家铁路分省货物流向.csv`);
+}
+
+function downloadContainerFlows() {
+  const period=airRoutePeriod(), columns=period.columns;
+  const rows=[['大陆端港口代码','台湾端港口代码','大陆端显示名称','台湾端显示名称',...columns.map(column=>column.name+'（TEU）')],
+    ...airRouteRows().map(row=>[row.from.toUpperCase(),row.to.toUpperCase(),...row.endpointNames,...columns.map(column=>row[column.key])])];
+  const csv='\uFEFF'+rows.map(row=>row.map(cell=>'"'+String(cell??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏图志-${period.periodLabel.replaceAll(' ','')}-实箱港对.csv`);
 }
 
 function airRouteSeries(data,route) {
@@ -257,16 +336,20 @@ function renderAirRoutesPanel() {
   if (!period?.fixedWidth) routes.sort((a,b)=>(b[airRouteState.metric]??-1)-(a[airRouteState.metric]??-1));
   const route=routes.find(entry=>entry.id===airRouteState.focus);
   const rail=Boolean(data?.matrix);
-  const ferry=Boolean(data?.periods);
+  const points=Boolean(data?.pointsOnly);
+  const flow=Boolean(data?.flowPorts);
+  const periodPicker=Boolean(data?.periods);
   const source=period?.source;
   const columns=period?.columns??data?.columns??[];
   const series=airRouteSeries(data,route);
-  const rollup=period?.totals?.[airRouteState.metric];
-  const recordLabel=ferry?(data.grouped?'航区':'航线'):'航段';
+  const reported=routes.filter(row=>Number.isFinite(row[airRouteState.metric]));
+  const rollup=flow?(reported.length?reported.reduce((sum,row)=>sum+row[airRouteState.metric],0):undefined):period?.totals?.[airRouteState.metric];
+  const recordLabel=points?'港口':flow?'港对':periodPicker?(data.grouped?'航区':'航线'):'航段';
+  const periodOptions=Object.entries(data?.periods??{}).filter(([,entry])=>!data.periodGroups||entry.group===period.group);
   const historicalTitle=rail?(route?'所选起讫对历年货运量':'所选省区历年合计'):
     (route?'该航段历年':'样本历年')+(column?.name??'');
-  const sources=ferry?[...(period.sources??[]),...(data.sources??[])]:[];
-  if (!rail&&!ferry&&source) {
+  const sources=periodPicker?[...(period.sources??[]),...(data.sources??[])]:[];
+  if (!rail&&!periodPicker&&source) {
     sources.push({url:source.url,title:airRoutePeriodLabel()+'统计原表'});
     if (data.source.licenseUrl) sources.push({url:data.source.licenseUrl,title:'开放说明'});
     if (data.source.coordinateUrl) sources.push({url:data.source.coordinateUrl,title:'机场坐标'});
@@ -280,15 +363,20 @@ function renderAirRoutesPanel() {
         `<button type="button" data-air-scope="${key}" aria-pressed="${airRouteState.scope===key}">${label}</button>`).join('')}</nav>
       ${data.years?.length>1?`<label class="observed-picker">统计年份<select id="air-route-year">${[...data.years].reverse().map(year=>
         `<option value="${year}"${year===period.year?' selected':''}>${year} 年</option>`).join('')}</select></label>`:''}
-      ${ferry?`<label class="observed-picker">统计期间<select id="air-route-period">${Object.entries(data.periods).map(([id,entry])=>
+      ${data.periodGroups?`<label class="observed-picker">统计范围<select id="port-traffic-group">${Object.entries(data.periodGroups).map(([id,entry])=>
+        `<option value="${id}"${period.group===id?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</select></label>`:''}
+      ${periodPicker?`<label class="observed-picker">统计期间<select id="air-route-period">${periodOptions.map(([id,entry])=>
         `<option value="${id}"${period===entry?' selected':''}>${textHTML(entry.optionLabel??entry.periodLabel)}</option>`).join('')}</select></label>`:''}
+      ${flow?`<label class="observed-picker">台湾端港口<select id="container-flow-port"><option value="">全部列报港口</option>${Object.entries(data.flowPorts).map(([id,name])=>
+        `<option value="${id}"${airRouteState.containerPort===id?' selected':''}>${textHTML(name)}</option>`).join('')}</select></label>`:''}
       ${rail?railFreightPicker(period):`<label class="observed-picker">${recordLabel}指标<select id="air-route-metric">${columns.map(entry=>
         `<option value="${entry.key}"${entry.key===airRouteState.metric?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</select></label>
-      <div class="observed-totals"><span>${ferry?(data.grouped?'收录航区':'收录航线'):'公布航段'}<strong>${routes.length} ${data.grouped?'个':'条'}</strong></span>
-      ${Number.isFinite(rollup)?`<span>${ferry?'列报合计':'样本合计'}<strong>${airRouteStandardValue(rollup)}</strong></span>`:''}</div>
+      <div class="observed-totals"><span>${points?'当前指标列报':flow?'有列报港对':periodPicker?'收录'+recordLabel:'公布航段'}<strong>${points?`${reported.length} / ${routes.length} 港`:flow?`${reported.length} 对`:routes.length+' '+(data.grouped?'个':'条')}</strong></span>
+      ${Number.isFinite(rollup)?`<span>${textHTML(period.totalTitle??(periodPicker?'列报合计':'样本合计'))}<strong>${textHTML(period.totalLabels?.[airRouteState.metric]??airRouteStandardValue(rollup))}</strong></span>`:''}</div>
       <button type="button" id="air-route-fit" class="utility-button">查看全部${recordLabel}</button>`}
+      ${flow?`<p class="profile-caption">当前指标可定位 ${reported.filter(row=>data.airports[row.from]?.point&&data.airports[row.to]?.point).length} 个港对。地图突出所选及运量较大的港对，列表保留全部列报记录。</p><button type="button" id="container-flow-download" class="utility-button">下载当前港对（CSV）</button>`:''}
       ${rail?'<button type="button" id="rail-freight-download" class="utility-button">下载全国流向表（CSV）</button>':''}
-      ${rail?`<p class="profile-caption"><a href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">国家统计局 · 统计原表</a> · 地图连接省级代表点，列表含省内和原表空白。</p>`:''}
+      ${rail?`<p class="profile-caption"><a href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">国家统计局 · 统计原表</a>${source.yearBasisUrl?` · <a href="${textHTML(source.yearBasisUrl)}" target="_blank" rel="noopener noreferrer">统计年份依据</a>`:''} · 地图连接省级代表点，列表含省内和原表空白。</p>`:''}
       ${(period.notes??data.notes??[]).map(note=>`<p class="profile-caption">${textHTML(note)}</p>`).join('')}
       ${route?`<section class="service-details-section"><h3>${textHTML(airRouteName(route))}</h3><dl class="detail-lines">${columns.map(entry=>
        `<div><dt>${textHTML(entry.name)}</dt><dd>${textHTML(airRouteValue(route,entry))}</dd></div>`).join('')}</dl>
@@ -309,12 +397,12 @@ function changeAirRouteScope(scope) {
 function withinAirRoutes(scope) {
   if (geography.level!=='province'||geography.parent) resetNational();
   if (scope&&scope!==airRouteState.scope) changeAirRouteScope(scope);
-  if (scope==='ferry'||scope==='ferryCorridors') {
+  setLayer('airRoutes');
+  showPanel('airRoutes');
+  if (scope==='ferry'||scope==='ferryCorridors'||scope==='portTraffic'||scope==='containerFlows') {
     if (airRouteState.data) fitAirRoutes(airRouteRows());
     else airRouteState.fitOnLoad=true;
   }
-  setLayer('airRoutes');
-  showPanel('airRoutes');
 }
 
 function bindAirRoutes() {
@@ -323,12 +411,17 @@ function bindAirRoutes() {
   });
   panelBody.addEventListener('change',event=>{
     const {id,value}=event.target;
+    const groupPeriod=airRouteDataset()?.periodGroups?.[value]?.defaultPeriod;
     if (id==='air-route-year' && airRouteDataset()?.years?.includes(Number(value))) {
       if (airRouteDataset().matrix) airRouteState.railYear=Number(value);
       else airRouteState.year=Number(value);
       syncAirRouteSelection();
-    } else if (id==='air-route-period'&&Object.hasOwn(airRouteDataset()?.periods??{},value)) {
-      airRouteState.ferryPeriod=value;
+    } else if ((id==='port-traffic-group'&&groupPeriod)||(id==='air-route-period'&&Object.hasOwn(airRouteDataset()?.periods??{},value))) {
+      airRouteState.periodKey=id==='port-traffic-group'?groupPeriod:value;
+      syncAirRouteSelection();
+      fitAirRoutes(airRouteRows());
+    } else if (id==='container-flow-port'&&(!value||Object.hasOwn(airRouteDataset().flowPorts,value))) {
+      airRouteState.containerPort=value||null;
       syncAirRouteSelection();
       fitAirRoutes(airRouteRows());
     } else if (id==='air-route-metric' && (airRoutePeriod()?.columns??airRouteDataset()?.columns??[]).some(column=>column.key===value)) {
@@ -360,6 +453,7 @@ function bindAirRoutes() {
     if (button.dataset.airRoute) selectAirRoute(airRouteRows().find(row=>row.id===button.dataset.airRoute),true);
     if (button.id==='air-route-fit') fitAirRoutes(airRouteRows());
     if (button.id==='rail-freight-download') downloadRailFreight(airRoutePeriod());
+    if (button.id==='container-flow-download') downloadContainerFlows();
     if (button.id==='air-routes-retry') {
       activateAirRoutes();
       renderAirRoutesPanel();

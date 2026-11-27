@@ -161,10 +161,11 @@ function constrain() {
   view.x = view.width/2-x*view.scale;
   view.y = view.height/2-y*view.scale;
 }
-function centerAt(x,y,scale,withDetails = true) {
+function centerAt(x,y,scale,withDetails = true,anchor) {
   view.scale = Math.max(view.min,Math.min(view.max,scale));
-  view.x = view.width*.5-x*view.scale;
-  view.y = view.height*(mobile.matches && withDetails && sidebar.classList.contains('is-open') ? .225 : .47)-y*view.scale;
+  const defaultY=view.height*(mobile.matches && withDetails && sidebar.classList.contains('is-open') ? .225 : .47);
+  view.x = (anchor?.x??view.width*.5)-x*view.scale;
+  view.y = (anchor?.y??defaultY)-y*view.scale;
   centerOnResize = true;
   clearHover();
   queueDraw();
@@ -471,12 +472,21 @@ function updateLegend() {
   if (layer==='cityIndustry') items=cityIndustryLegend();
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
-  const ferryLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.periods);
+  const portLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.pointsOnly);
+  const flowLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.flowPorts);
+  const ferryLegend=layer==='airRoutes'&&!portLegend&&!flowLegend&&Boolean(airRouteDataset()?.periods);
   if (layer==='airRoutes' && airRouteMetric()) {
     description=airRoutePeriodLabel()+' · 线宽表示'+airRouteMetric().name;
     if (airRouteDataset().matrix) {
       byId('map-kicker').textContent='铁路货物流向';
       items=[['#8cd7e1','铁路货物流向'],['#f1d694','选定省级地区']];
+    } else if (portLegend) {
+      byId('map-kicker').textContent='分港直航吞吐';
+      description=airRoutePeriodLabel()+' · 圆点大小表示'+airRouteMetric().name;
+      items=[['#79c7d2','列报港口'],['#f1d694','所选港口']];
+    } else if (flowLegend) {
+      byId('map-kicker').textContent='实箱统计港对';
+      items=[['#8cd7e1','可定位统计港对'],['#f1d694','大陆端港口']];
     } else if (ferryLegend) {
       byId('map-kicker').textContent='小三通客运';
       if (airRoutePeriod().fixedWidth) description=airRoutePeriodLabel()+' · 航线连线示意';
@@ -978,7 +988,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=16');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=17');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);
