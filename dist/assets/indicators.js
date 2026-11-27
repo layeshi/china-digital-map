@@ -2,7 +2,7 @@
 
 const indicatorGroups = {
   airQuality:{name:'空气质量',icon:'map',colors:['#375e60','#568882','#8fb296','#d5b66f','#db8065']},
-  countyEconomy:{name:'2024 年河南县域统计',icon:'coins',colors:['#493d50','#71516c','#916c82','#bc9197','#e7c3a5']},
+  countyEconomy:{name:'2024 年县域统计',icon:'coins',colors:['#493d50','#71516c','#916c82','#bc9197','#e7c3a5']},
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
   transport:{name:'交通运输统计',icon:'map',colors:['#304a54','#457184','#6997a2','#96b8ac','#cee2bd']},
   urbanRail:{name:'城市轨道交通',icon:'chart',colors:['#365765','#517f90','#77a6b6','#a5bdcc','#e4d8b3']},

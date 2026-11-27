@@ -7,10 +7,36 @@ const urbanMetrics={
   elevation:{name:'平均海拔',unit:'米'},
   builtArea:{name:'建筑底面面积估计',unit:'平方公里'},
 };
-const urbanState={data:null,loading:null,error:false,metric:'population',province:'all',query:'',focus:null,page:0,
-  items:[],dots:[],outlines:[],paths:new Map()};
+function createUrbanState(year) {
+  return {year,data:null,loading:null,error:false,metric:'population',province:'all',query:'',focus:null,page:0,
+    items:[],dots:[],outlines:[],paths:new Map()};
+}
+const urbanFixed=createUrbanState(2025);
+const urbanEpoch=createUrbanState(urbanEpochIndex.defaultYear);
+let urbanState=urbanFixed;
 const urbanPageSize=18;
 const urbanLegend=[['#8dc6c2','聚居区范围'],['#f6d78e','所选聚居区']];
+const isUrbanLayer=(key=layer)=>key==='urbanCenters'||key==='urbanEvolution';
+const urbanLayerTitle=()=>urbanState===urbanEpoch?'聚居区历年边界':'城市聚居区';
+const urbanPeriod=()=>urbanState===urbanEpoch?urbanEpochIndex.epochs.find(period=>period.year===urbanState.year):null;
+const urbanMetricAllowed=key=>Object.hasOwn(urbanMetrics,key)&&(urbanState!==urbanEpoch||['population','area','density'].includes(key));
+const urbanMetricName=key=>urbanState===urbanEpoch&&key==='population'&&!urbanPeriod()?.projected?'模型估计人口':urbanMetrics[key].name;
+
+function selectUrbanLayer(next) {
+  urbanState=next==='urbanEvolution'?urbanEpoch:urbanFixed;
+  refreshUrbanCenters();
+}
+
+function selectUrbanEpoch(year,refresh=true) {
+  if (urbanState!==urbanEpoch||year===urbanState.year||!urbanEpochIndex.epochs.some(period=>period.year===year)) return;
+  Object.assign(urbanState,{year,data:null,loading:null,error:false,items:[],dots:[],outlines:[],page:0});
+  urbanState.paths.clear();
+  if (!refresh) return;
+  activateUrbanCenters();
+  renderUrbanPanel();
+  updateLegend();
+  queueDraw();
+}
 
 function urbanValue(entry,key=urbanState.metric) {
   if (key==='builtArea') return Number.isFinite(entry.builtUpM2)?entry.builtUpM2/1e6:null;
@@ -37,34 +63,43 @@ function refreshUrbanCenters() {
   const query=urbanState.query.trim().toLowerCase();
   urbanState.items=urbanState.data.places.filter(entry=>{
     if (urbanState.province!=='all'&&String(entry.provinceId)!==urbanState.province) return false;
+    if (/^\d+$/.test(query)) return String(entry.id)===query;
     return !query||[urbanName(entry),entry.sourceName,entry.id,...urbanAdminNames(entry)].some(value=>String(value??'').toLowerCase().includes(query));
   }).sort((a,b)=>(urbanValue(b)??-Infinity)-(urbanValue(a)??-Infinity)||String(a.id).localeCompare(String(b.id)));
-  if (!urbanState.items.some(entry=>String(entry.id)===urbanState.focus)) urbanState.focus=null;
+  if (urbanState===urbanFixed&&!urbanState.items.some(entry=>String(entry.id)===urbanState.focus)) urbanState.focus=null;
   urbanState.page=Math.min(urbanState.page,Math.max(0,Math.ceil(urbanState.items.length/urbanPageSize)-1));
 }
 
 function activateUrbanCenters(retry=false) {
-  if (urbanState.data||urbanState.loading||urbanState.error&&!retry) return;
-  urbanState.error=false;
-  urbanState.loading=loadGzipData('offline-urban-centres','assets/urban-centres.bin?v=21').then(data=>{
-    if (data.year!==2025||!Array.isArray(data.places)) throw new Error('聚居区数据格式无法识别');
-    urbanState.data=data;
-    refreshUrbanCenters();
+  const state=urbanState;
+  if (state.data||state.loading||state.error&&!retry) return;
+  state.error=false;
+  const year=state.year;
+  const leaf=state===urbanEpoch?'urban-epoch-'+year:'urban-centres';
+  const request=loadGzipData('offline-'+leaf,`assets/${leaf}.bin?v=22`);
+  state.loading=request;
+  request.then(data=>{
+    if (state.loading!==request) return;
+    if (data.year!==year||!Array.isArray(data.places)) throw new Error('聚居区数据格式无法识别');
+    state.data=data;
+    if (state===urbanState) refreshUrbanCenters();
   }).catch(error=>{
-    urbanState.error=true;
+    if (state.loading!==request) return;
+    state.error=true;
     console.error(error);
   }).finally(()=>{
-    urbanState.loading=null;
-    if (layer!=='urbanCenters') return;
+    if (state.loading!==request) return;
+    state.loading=null;
+    if (!isUrbanLayer()||urbanState!==state) return;
     updateLegend();
     if (panelMode==='urbanCenters') renderUrbanPanel();
     queueDraw();
   });
 }
 
-function withinUrbanCenters() {
+function withinUrbanCenters(next='urbanCenters') {
   if (geography.parent) resetNational();
-  setLayer('urbanCenters');
+  setLayer(next);
   showPanel('urbanCenters');
 }
 
@@ -84,7 +119,7 @@ function urbanOutline(entry) {
 }
 
 function drawUrbanCenters() {
-  if (layer!=='urbanCenters'||!urbanState.data) return;
+  if (!isUrbanLayer()||!urbanState.data) return;
   const {x,y,width,height,scale,min}=view;
   const local=scale/min>2.3;
   const items=urbanState.items;
@@ -135,7 +170,7 @@ function drawUrbanCenters() {
 }
 
 function hitUrbanCenter(point) {
-  if (layer!=='urbanCenters'||!urbanState.data) return null;
+  if (!isUrbanLayer()||!urbanState.data) return null;
   const w=worldAt(point.x,point.y);
   for (const item of urbanState.outlines) {
     const [l,t,r,b]=item.bounds;
@@ -172,9 +207,13 @@ function renderUrbanHistory(dataset,entry) {
 
 function renderUrbanPanel() {
   const dataset=urbanState.data;
+  const moving=urbanState===urbanEpoch;
+  const period=urbanPeriod();
+  const dateControl=moving?`<label class="observed-picker">边界时点<select id="urban-epoch">${urbanEpochIndex.epochs.map(entry=>
+    `<option value="${entry.year}"${entry.year===urbanState.year?' selected':''}>${entry.year} 年${entry.projected?' · 模型投影':''}</option>`).join('')}</select></label>`:'';
   if (!dataset) {
-    panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><h2>城市聚居区</h2></div>
-      <p role="status">${urbanState.error?'城市聚居区资料暂不可用。':'正在载入城市聚居区资料。'}</p>
+    panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><h2>${urbanLayerTitle()}</h2></div>
+      ${dateControl}<p role="status">${urbanState.error?'城市聚居区资料暂不可用。':'正在载入城市聚居区资料。'}</p>
       ${urbanState.error?'<button class="utility-button" id="urban-retry" type="button">重试</button>':''}</section>`;
     return;
   }
@@ -186,8 +225,10 @@ function renderUrbanPanel() {
   const region=focus&&getRegion(focus.countyId??focus.cityId??focus.provinceId);
   const names=focus?urbanAdminNames(focus):[];
   const source=dataset.source;
+  const metrics=Object.entries(urbanMetrics).filter(([key])=>urbanMetricAllowed(key));
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
-    <h2>城市聚居区</h2><p>2025 年固定范围 · GHS-UCDB</p></div></div>
+    <h2>${urbanLayerTitle()}</h2><p>${moving?`${dataset.year} 年${period?.projected?'投影':''} · 逐时点边界`:'2025 年固定范围 · GHS-UCDB'}</p></div></div>
+    ${dateControl}
     <form class="urban-search" id="urban-search"><label class="observed-picker">查找聚居区<input id="urban-query" type="search"
        placeholder="名称、所在区划或编号" value="${textHTML(urbanState.query)}"></label>
       <button type="submit" class="utility-button">查找</button></form>
@@ -195,14 +236,16 @@ function renderUrbanPanel() {
       ${provinces.map(id=>`<option value="${textHTML(id)}"${urbanState.province===String(id)?' selected':''}>${textHTML(getRegion(id).name)}</option>`).join('')}
       ${dataset.places.some(entry=>entry.provinceId==null)?`<option value="null"${urbanState.province==='null'?' selected':''}>未匹配行政区</option>`:''}
     </select></label>
-    <label class="observed-picker">排行与点大小<select id="urban-metric">${Object.entries(urbanMetrics).map(([key,item])=>
-      `<option value="${key}"${key===urbanState.metric?' selected':''}>${item.name}</option>`).join('')}</select></label>
+    <label class="observed-picker">排行与点大小<select id="urban-metric">${metrics.map(([key,item])=>
+      `<option value="${key}"${key===urbanState.metric?' selected':''}>${urbanMetricName(key)}</option>`).join('')}</select></label>
     <div class="observed-totals"><span>当前范围<strong>${fullServiceNumber.format(items.length)} 个聚居区</strong></span></div>
     ${focus?`<section class="service-details-section"><h3>${textHTML(urbanName(focus))}</h3>
-      <dl class="detail-lines">${Object.entries(urbanMetrics).map(([key,item])=>`<div><dt>${item.name}</dt><dd>${textHTML(urbanValueText(focus,key))}</dd></div>`).join('')}
+      <dl class="detail-lines">${metrics.map(([key,item])=>`<div><dt>${moving&&key==='population'?(period?.projected?'人口投影':'模型估计人口'):item.name}</dt><dd>${textHTML(urbanValueText(focus,key))}</dd></div>`).join('')}
       <div><dt>源数据名称与编号</dt><dd>${textHTML(focus.sourceName)} · ${textHTML(focus.id)}</dd></div>
       <div><dt>中心点所在行政区</dt><dd>${textHTML(names.join(' · ')||'未匹配')}</dd></div></dl>
-      ${region?`<button type="button" class="utility-button" data-urban-admin="${textHTML(region.id)}">查看所在行政区档案</button>`:''}${renderUrbanHistory(dataset,focus)}</section>`:''}
+      ${!moving?`<button type="button" class="utility-button" data-urban-track="${textHTML(focus.id)}">查看这个聚居区的历年边界</button>`:''}
+      ${region?`<button type="button" class="utility-button" data-urban-admin="${textHTML(region.id)}">查看所在行政区档案</button>`:''}${renderUrbanHistory(dataset,focus)}</section>`:
+      moving&&urbanState.focus?'<p class="profile-caption">所选聚居区没有当前时点的独立记录，或不在当前筛选范围内。</p>':''}
     ${items.length?`<button type="button" id="urban-export" class="utility-button">下载当前列表（CSV）</button>
       <ul class="topic-results">${items.slice(urbanState.page*urbanPageSize,(urbanState.page+1)*urbanPageSize).map(entry=>
       `<li><button type="button" data-urban-center="${textHTML(entry.id)}" aria-pressed="${String(entry.id)===urbanState.focus}">
@@ -210,16 +253,26 @@ function renderUrbanPanel() {
       <b>${textHTML(urbanValueText(entry))}</b></button></li>`).join('')}</ul>`:'<p>没有符合条件的聚居区。</p>'}
     ${pages>1?`<div class="rank-pages"><button type="button" data-urban-page="${urbanState.page-1}"${urbanState.page===0?' disabled':''}>上一页</button>
       <span>${urbanState.page+1} / ${pages}</span><button type="button" data-urban-page="${urbanState.page+1}"${urbanState.page+1===pages?' disabled':''}>下一页</button></div>`:''}
-    <p class="profile-caption">放大可查看聚居区轮廓。聚居区按人口格网划定，可跨多个行政区。行政区标签标示源中心点所在地。</p>
+    <p class="profile-caption">${moving?'追踪图册收录的 1,995 个 2025 年聚居区。各期显示源数据对应边界，未形成或无独立记录的实体留空。':'放大可查看聚居区轮廓。聚居区按人口格网划定，可跨多个行政区。'}行政区标签标示源中心点所在地。</p>
     <p class="profile-caption"><a href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">欧盟联合研究中心 · 原始数据与许可</a></p></section>`;
 }
 
 function downloadUrbanCenters() {
+  if (urbanState===urbanEpoch) {
+    const rows=[['源编号','显示名称','源名称','源分类','边界时点','模型人口（人）','聚居区面积（平方公里）','中心点所在地'],
+      ...urbanState.items.map(entry=>[entry.id,urbanName(entry),entry.sourceName,entry.sourceTag,urbanState.year,entry.population,entry.area,urbanAdminNames(entry).join(' · ')])];
+    saveUrbanCSV(rows,`华夏图志-${urbanState.year}年聚居区边界.csv`);
+    return;
+  }
   const rows=[['源编号','图册显示名称','源名称','源分类','2025年人口投影','聚居区面积（平方公里）','估计人口密度（人/平方公里）','平均海拔（米）','2025年建筑底面面积（平方米）','中心点所在行政区'],
     ...urbanState.items.map(entry=>[entry.id,urbanName(entry),entry.sourceName,entry.sourceTag,entry.population,entry.area,
       urbanValue(entry,'density'),entry.elevation,entry.builtUpM2,urbanAdminNames(entry).join(' · ')])];
+  saveUrbanCSV(rows,'华夏图志-2025年城市聚居区.csv');
+}
+
+function saveUrbanCSV(rows,name) {
   const csv='\uFEFF'+rows.map(row=>row.map(cell=>'"'+String(cell??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),'华夏图志-2025年城市聚居区.csv');
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),name);
 }
 
 function bindUrbanCenters() {
@@ -230,6 +283,7 @@ function bindUrbanCenters() {
     if (event.target.id!=='urban-search') return;
     event.preventDefault();
     urbanState.query=byId('urban-query').value.trim();
+    urbanState.focus=null;
     urbanState.page=0;
     refreshUrbanCenters();
     renderUrbanPanel();
@@ -238,9 +292,11 @@ function bindUrbanCenters() {
   });
   panelBody.addEventListener('change',event=>{
     const {id,value}=event.target;
-    if (id==='urban-metric'&&Object.hasOwn(urbanMetrics,value)) urbanState.metric=value;
+    if (id==='urban-epoch') { selectUrbanEpoch(Number(value)); return; }
+    if (id==='urban-metric'&&urbanMetricAllowed(value)) urbanState.metric=value;
     else if (id==='urban-province') {
       urbanState.province=value;
+      urbanState.focus=null;
       const province=getRegion(value);
       if (province) fitRegion(province,.74,true);
       else fit();
@@ -256,9 +312,15 @@ function bindUrbanCenters() {
   panelBody.addEventListener('click',event=>{
     const button=event.target.closest('button');
     if (!button||panelMode!=='urbanCenters') return;
-    const {urbanCenter,urbanAdmin,urbanPage}=button.dataset;
+    const {urbanCenter,urbanAdmin,urbanPage,urbanTrack}=button.dataset;
     if (urbanCenter) openUrbanCenter(urbanState.items.find(entry=>String(entry.id)===urbanCenter),true);
     else if (urbanAdmin) selectRegion(urbanAdmin,true);
+    else if (urbanTrack) {
+      urbanEpoch.query=urbanEpoch.focus=urbanTrack;
+      urbanEpoch.province='all';
+      urbanEpoch.page=0;
+      withinUrbanCenters('urbanEvolution');
+    }
     else if (urbanPage!=null) {
       urbanState.page=Number(urbanPage);
       renderUrbanPanel();

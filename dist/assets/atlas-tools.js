@@ -174,8 +174,9 @@ function sharedViewURL() {
     if (cityIndustries.focus!=null) state.set('industryCity',cityIndustries.focus);
     if (cityIndustries.page) state.set('industryPage',cityIndustries.page);
   }
-  if (layer==='urbanCenters') {
+  if (isUrbanLayer()) {
     state.set('urbanMetric',urbanState.metric);
+    if (layer==='urbanEvolution') state.set('urbanYear',urbanState.year);
     if (urbanState.province!=='all') state.set('urbanProvince',urbanState.province);
     if (urbanState.query) state.set('urbanQuery',urbanState.query);
     if (urbanState.focus) state.set('urbanFocus',urbanState.focus);
@@ -364,9 +365,12 @@ function restoreSharedView() {
     airRouteState.periodKey=state.get('portPeriod')??state.get('containerPeriod')??state.get('ferryPeriod');
     airRouteState.containerPort=state.get('containerPort');
   }
-  if (sharedLayer==='urbanCenters') {
+  if (isUrbanLayer(sharedLayer)) {
+    selectUrbanLayer(sharedLayer);
+    const requestedYear=Number(state.get('urbanYear'));
+    if (sharedLayer==='urbanEvolution') selectUrbanEpoch(urbanEpochIndex.epochs.some(row=>row.year===requestedYear)?requestedYear:urbanEpochIndex.defaultYear,false);
     const metric=state.get('urbanMetric'), province=state.get('urbanProvince'), focus=state.get('urbanFocus');
-    urbanState.metric=Object.hasOwn(urbanMetrics,metric)?metric:'population';
+    urbanState.metric=urbanMetricAllowed(metric)?metric:'population';
     urbanState.province=province==='null'||/^\d{6}$/.test(province??'')?province:'all';
     urbanState.query=(state.get('urbanQuery')??'').slice(0,80);
     urbanState.focus=/^\d+$/.test(focus??'')?focus:null;
@@ -412,7 +416,7 @@ function restoreSharedView() {
     showPanel('impact',true);
   } else if (sharedLayer==='airRoutes' && state.get('panel')==='airRoutes') {
     showPanel('airRoutes',true);
-  } else if (sharedLayer==='urbanCenters' && state.get('panel')==='urbanCenters') {
+  } else if (isUrbanLayer(sharedLayer) && state.get('panel')==='urbanCenters') {
     showPanel('urbanCenters',true);
   } else if (sharedLayer==='railLink' && state.get('panel')==='rail') {
     showPanel('rail',true);

@@ -17,7 +17,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=21`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=22`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -43,6 +43,10 @@ function parentWithinStatisticScope(scope) {
   return false;
 }
 
+function statisticScopeInView(topic) {
+  return topic.scopes?.find(scope=>parentWithinStatisticScope(scope))??null;
+}
+
 function withinPublicServiceLayer(next) {
   const current=statisticTopic(next);
   if (!current) return;
@@ -53,7 +57,11 @@ function withinPublicServiceLayer(next) {
     return;
   }
   if (current.recordSources) publicServiceSelection.scopePage=0;
-  if (current.scope) {
+  if (current.scopes) {
+    const national=publicServiceMode()===publicServiceMode(next)&&!geography.parent&&geography.level===current.level;
+    if (!statisticScopeInView(current)&&!national) drillRegion(getRegion(current.scope));
+    if (geography.level!==current.level) changeLevel(current.level);
+  } else if (current.scope) {
     if (!parentWithinStatisticScope(current.scope)) drillRegion(getRegion(current.scope));
     if (geography.level!==current.level) changeLevel(current.level);
   } else if (!current.scope) {
@@ -118,7 +126,8 @@ function renderPublicServiceStats(data,topic) {
   const zero=bottom<0?100*Math.abs(bottom)/(top-bottom):0;
   const summaryId=topic.allLevels&&geography.parent?geography.parent.id:topic.summaryId;
   const total=data.rows[String(summaryId)]?.[layer];
-  const reference=column.source??data.source;
+  const scope=statisticScopeInView(topic);
+  const reference=column.source??data.scopeSources?.[scope]??data.source;
   const nationalSource=column.nationalSource??data.nationalSource;
   const areaLabel=topic.allLevels?(geography.parent?.name??topic.summaryLabel):topic.scope?getRegion(topic.scope).short:'全国';
   const regionLevel=topic.allLevels?levelLabels[geography.level]:topic.points?'城市':topic.level==='city'?'地市':'省级';
@@ -129,6 +138,8 @@ function renderPublicServiceStats(data,topic) {
   const visible=paginate?rows.slice(page*rankPageSize,(page+1)*rankPageSize):rows;
   return `${data.years?`<label class="observed-picker">统计年份<select id="public-service-year">
     ${[...data.years].reverse().map(year=>`<option value="${year}"${year===column.year?' selected':''}>${year} 年</option>`).join('')}</select></label>`:''}
+    ${topic.scopes?`<label class="observed-picker">统计范围<select id="county-stats-scope"><option value="all">所有已收录省份</option>
+      ${topic.scopes.map(id=>`<option value="${id}"${scope===id?' selected':''}>${textHTML(getRegion(id).name)}</option>`).join('')}</select></label>`:''}
     ${!topic.allLevels||indicators.length>1?`<label class="observed-picker">统计指标<select id="public-service-indicator">
     ${[...groups].map(([name,columns])=>`<optgroup label="${textHTML(name)}">${columns.map(entry=>
       `<option value="${entry.key}"${entry===column?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</optgroup>`).join('')}</select></label>`:''}
@@ -181,7 +192,9 @@ function exportCountyStatistics(data,topic) {
   const cells=[['区划代码','区划名称','统计年份',...data.columns.map(col=>col.name+'（'+col.unit+'）')],
     ...publicServiceRows(data,topic).map(([id,row])=>[id,getRegion(id).name,data.columns[0].year,...data.columns.map(col=>row[col.key])])];
   const csv='\uFEFF'+cells.map(row=>row.map(cell=>'"'+String(cell??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),'华夏图志-2024年河南县域统计.csv');
+  const scope=statisticScopeInView(topic);
+  const place=scope?getRegion(scope).short:'已收录省份';
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏图志-2024年${place}县域统计.csv`);
 }
 
 function nationalCommoditySelection(profile) {
@@ -302,6 +315,18 @@ function bindPublicServices() {
   });
   panelBody.addEventListener('change',event=>{
     const {id,value}=event.target;
+    if (id==='county-stats-scope') {
+      const topic=statisticTopic(), next=layer;
+      if (!topic?.scopes) return;
+      if (value==='all') resetNational();
+      else if (topic.scopes.includes(Number(value))) drillRegion(getRegion(value));
+      else return;
+      changeLevel(topic.level);
+      setLayer(next);
+      showPanel('publicServices');
+      byId(id)?.focus({preventScroll:true});
+      return;
+    }
     if (id==='national-commodity-year'||id==='national-commodity-indicator') {
       const mode=publicServiceMode(), profile=publicServiceSelection.data[mode]?.nationalCommodities;
       if (!profile) return;
