@@ -668,3 +668,17 @@ dialog::backdrop{background:#070f10bb}
 .annual-series li b small{display:block;color:#aebfb3;font-size:11px;font-weight:400}
 .annual-series li.current-year{color:#fae5a5}
 .annual-series li.current-year i{background:linear-gradient(90deg,#e3c566 var(--year-fill),#334c47 var(--year-fill))}
+
+.water-filters{display:grid;grid-template-columns:1fr 1.3fr;gap:10px}
+.water-band{display:flex;gap:1px;height:8px;border-radius:4px;overflow:hidden;margin:10px 0 5px}
+.water-band i{flex-basis:0;background:var(--water-class)}
+.water-table{width:100%;border-collapse:collapse;font-size:12px;color:#e1e5d3;line-height:1.4}
+.water-table caption{text-align:left;padding:8px 0;color:#cbd5b7}
+.water-table th,.water-table td{text-align:left;font-weight:400;padding:6px 4px 6px 0;border-bottom:1px solid var(--line)}
+.water-table thead th{color:#cbd5b7;white-space:nowrap}
+.water-table td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.water-table th small{display:block;margin-top:2px;color:#acbeab}
+#water-place-detail h4{color:#e8d5a4;margin:10px 0}
+
+.water-basin-detail{margin:6px 0;padding:4px 0;border-top:1px solid var(--line)}
+.water-basin-detail summary{cursor:pointer;font-size:12px;color:#d8cfa7;padding:5px 0}

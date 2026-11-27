@@ -14,7 +14,7 @@ const hexPopulationPalette=[
 function activateHexPopulation() {
   if (hexView.populationLoading) return;
   hexView.populationError=false;
-  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=23').then(data=>{
+  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=24').then(data=>{
     if (data.version!==1 || data.year!==2020) throw new Error('未知人口格网格式');
     hexView.population=data;
     for (const level of data.levels) {

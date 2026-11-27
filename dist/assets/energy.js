@@ -39,7 +39,7 @@ function activateEnergy() {
   energy.last[energyMode()]=layer;
   if (energy.data || energy.loading) return;
   energy.error=false;
-  energy.loading=loadGzipData('offline-energy','assets/energy.bin?v=23').then(data=>{
+  energy.loading=loadGzipData('offline-energy','assets/energy.bin?v=24').then(data=>{
     energy.data=data;
   }).catch(()=>{
     energy.error=true;

@@ -204,6 +204,12 @@ function sharedViewURL() {
       state.set('archiveYear',impact.archiveYear);
     }
   }
+  if (layer==='surfaceWater') {
+    state.set('waterYear',surfaceWater.year);
+    state.set('waterMode',surfaceWater.mode);
+    if (surfaceWater.mode==='samples') state.set('waterDate',surfaceWater.date);
+    if (surfaceWater.focus) state.set('waterFocus',surfaceWater.focus);
+  }
   if (legendBand!==null) state.set('band',legendBand);
   if (selected?.type==='region') state.set('region',selected.index);
   if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
@@ -271,6 +277,14 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  if (sharedLayer==='surfaceWater') {
+    const year=Number(state.get('waterYear'));
+    const mode=state.get('waterMode'), focus=state.get('waterFocus'), date=state.get('waterDate');
+    if (year>=2000&&year<=2100) surfaceWater.year=year;
+    if (Object.hasOwn(waterModes,mode)) surfaceWater.mode=mode;
+    surfaceWater.focus=/^[a-z0-9_-]{1,40}$/i.test(focus??'')?focus:null;
+    surfaceWater.date=/^2014-\d{2}-\d{2}$/.test(date??'')?date:'all';
+  }
   if (isPublicServiceLayer(sharedLayer)) {
     const record=getRegion(state.get('publicServiceFocus'));
     publicServiceSelection.focus=record&&statisticRegionIsVisible(record,statisticTopic(sharedLayer))?record.id:null;
@@ -418,6 +432,8 @@ function restoreSharedView() {
     showPanel('impact',true);
   } else if (sharedLayer==='airRoutes' && state.get('panel')==='airRoutes') {
     showPanel('airRoutes',true);
+  } else if (sharedLayer==='surfaceWater' && state.get('panel')==='surfaceWater') {
+    showPanel('surfaceWater',true);
   } else if (isUrbanLayer(sharedLayer) && state.get('panel')==='urbanCenters') {
     showPanel('urbanCenters',true);
   } else if (sharedLayer==='railLink' && state.get('panel')==='rail') {

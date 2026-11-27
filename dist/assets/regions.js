@@ -269,8 +269,9 @@ function renderThemePicker() {
     <button type="button" data-theme="disasterCases" aria-pressed="${layer==='disasterCases'}"><strong>典型灾害</strong><small>2024 年应急管理部发布</small></button>
     <button type="button" data-theme="disasterArchive" aria-pressed="${layer==='disasterArchive'}"><strong>历年灾害统计</strong><small>地质灾害与地震灾害</small></button>
     </div></section>`;
-  const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象观测</h3>
-    <div><button type="button" data-theme="climate" aria-pressed="${layer==='climate'}"><strong>城市气象</strong><small>2024 年逐月气温和降水</small></button></div></section>`;
+  const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象与水质</h3>
+    <div><button type="button" data-theme="climate" aria-pressed="${layer==='climate'}"><strong>城市气象</strong><small>2024 年逐月气温和降水</small></button>
+    <button type="button" data-theme="surfaceWater" aria-pressed="${layer==='surfaceWater'}"><strong>地表水质</strong><small>年度断面、流域与重点湖库</small></button></div></section>`;
   const airQualityThemes=`<section class="theme-group" style="--theme-color:#a6c9af"><h3>${icon('map')}空气质量</h3>
     <div>${Object.entries({...airQualityTopics,...monitoringTopics}).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const economyThemes=`<section class="theme-group" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
@@ -390,6 +391,7 @@ function bindRegionFeatures() {
     else if (isKnowledgeLayer(button.dataset.theme)) withinKnowledgeLayer(button.dataset.theme);
     else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);
     else if (button.dataset.theme==='climate') withinClimateLayer();
+    else if (button.dataset.theme==='surfaceWater') withinSurfaceWater();
     else if (isImpactLayer(button.dataset.theme)) withinImpactLayer(button.dataset.theme);
     else if (isHazardLayer(button.dataset.theme)) withinHazardLayer(button.dataset.theme);
     else setLayer(button.dataset.theme);
