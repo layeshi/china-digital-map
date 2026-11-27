@@ -23,7 +23,7 @@ async function initializeCivil() {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
     else {
-      const response=await fetch('assets/civil.json?v=9');
+      const response=await fetch('assets/civil.json?v=10');
       if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
       civil.data=await response.json();
     }
@@ -40,6 +40,10 @@ async function initializeCivil() {
   }
   if (byId('objects-dialog').open) renderObjectSettings();
   if (dashboardActive() && dashboard.topic==='facilities') renderDashboard();
+  if (layer==='powerPlants') {
+    preparePowerPlants();
+    if (panelMode==='energy') renderEnergyPanel();
+  }
   queueDraw();
 }
 
@@ -72,7 +76,7 @@ function drawCivilPoints() {
   const occupied=new Set();
   context.save();
   for (const item of civil.points) {
-    if (!civil.active.has(item.kind)) continue;
+    if (!civil.active.has(item.kind) || (layer==='powerPlants' && item.kind==='power')) continue;
     const px=x+item.position[0]*scale,py=y+item.position[1]*scale;
     if (px<0 || py<0 || px>width || py>height) continue;
     const key=Math.floor(px/cell)+','+Math.floor(py/cell);

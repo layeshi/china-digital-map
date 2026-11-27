@@ -259,8 +259,13 @@ function renderThemePicker() {
     </div></section>`;
   const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象观测</h3>
     <div><button type="button" data-theme="climate" aria-pressed="${layer==='climate'}"><strong>城市气象</strong><small>2024 年逐月气温和降水</small></button></div></section>`;
-  byId('theme-options').innerHTML = railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
-    const items = Object.entries(indicatorSpecs).filter(([,spec]) => spec.group===key);
+  const economyThemes=`<section class="theme-group" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
+    <div><button type="button" data-theme="cityIndustry" aria-pressed="${layer==='cityIndustry'}"><strong>城市产业</strong><small>地市的代表行业与档案</small></button>
+    <button type="button" data-theme="powerPlants" aria-pressed="${layer==='powerPlants'}"><strong>历史电厂</strong><small>按能源类型和装机筛选</small></button>
+    <button type="button" data-theme="pvTotal" aria-pressed="${energyLayers[layer]?.[0]==='pv'}"><strong>光伏装机</strong><small>2026 年前三季度</small></button>
+    <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>2024 年国家能源局监测</small></button></div></section>`;
+  byId('theme-options').innerHTML = economyThemes + railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
+    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption'].includes(id));
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
   }).join('');
@@ -347,6 +352,8 @@ function bindRegionFeatures() {
     byId('theme-picker').close();
     if (button.dataset.theme==='railLink') withinRailLayer();
     else if (button.dataset.theme==='crop') withinCropMap();
+    else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
+    else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);
     else if (button.dataset.theme==='climate') withinClimateLayer();
     else if (isImpactLayer(button.dataset.theme)) withinImpactLayer(button.dataset.theme);
     else if (isHazardLayer(button.dataset.theme)) withinHazardLayer(button.dataset.theme);

@@ -2,6 +2,7 @@
 
 const indicatorGroups = {
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
+  energy: {name:'省级电力与可再生能源',icon:'map',colors:['#374c49','#57675c','#78846a','#b0aa75','#e0cd83']},
   impact: {name:'省级自然灾害影响',icon:'map',colors:['#4d4e44','#6d6049','#917750','#bd8b5d','#ecad77']},
   education: {name:'教育',icon:'book',colors:['#403e55','#585478','#746791','#9f85a3','#d0b5cc']},
   economy: {name:'经济与就业',icon:'coins',colors:['#514641','#786048','#9c754d','#c3935d','#ebba76']},
@@ -24,7 +25,24 @@ const impactRows = [
   ['impactCollapsedRooms','倒塌房屋间数','万间',[0.1,0.3,0.6,1.2]],
   ['impactDirectLoss','自然灾害直接经济损失','亿元',[25,60,120,250]]
 ].map(([key,name,unit,breaks])=>[key,'impact',name,unit,impactYear,breaks]);
+const energyRows = [
+  ['pvTotal','累计光伏装机','万千瓦',[300,1000,3500,6500],'2026 年 9 月底'],
+  ['pvCentralized','累计集中式光伏装机','万千瓦',[100,600,1800,3600],'2026 年 9 月底'],
+  ['pvDistributed','累计分布式光伏装机','万千瓦',[150,450,1500,3300],'2026 年 9 月底'],
+  ['pvHousehold','累计户用光伏装机','万千瓦',[35,150,700,1600],'2026 年 9 月底'],
+  ['pvNewTotal','新增光伏装机','万千瓦',[40,150,400,850],'2026 年前三季度'],
+  ['pvNewCentralized','新增集中式光伏装机','万千瓦',[0,55,170,400],'2026 年前三季度'],
+  ['pvNewDistributed','新增分布式光伏装机','万千瓦',[30,80,220,480],'2026 年前三季度'],
+  ['pvNewHousehold','新增户用光伏装机','万千瓦',[12,40,150,360],'2026 年前三季度'],
+  ['energyTotalConsumption','可再生能源电力消纳占比','%',[20,32,48,65],'2024 年'],
+  ['energyNonHydroConsumption','非水可再生能源电力消纳占比','%',[12,18,27,37],'2024 年'],
+  ['energyWindUse','风电利用率','%',[82,90,95,98],'2024 年'],
+  ['energySolarUse','光伏发电利用率','%',[75,88,94,98],'2024 年']
+].map(([key,name,unit,breaks,year])=>[key,'energy',name,unit,{
+  province:year+' · 省级',city:'仅列省级统计',county:'仅列省级统计'
+},breaks]);
 const indicatorRows = [
+  ...energyRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
   ['population2022','population','年末常住人口','人',{province:'2022 年末 · 部分省份',city:'2022 年末 · 部分地市',county:'2022 年末 · 部分区县'},{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]}],

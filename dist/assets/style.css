@@ -606,3 +606,21 @@ dialog::backdrop{background:#070f10bb}
   .metric-filter-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}
   .metric-filter-key{grid-column:1/-1}
 }
+
+.side-tabs:has(#energy-tab:not([hidden]),#city-industry-tab:not([hidden])){gap:5px;padding-inline:8px}
+.side-tabs:has(#energy-tab:not([hidden]),#city-industry-tab:not([hidden])) button:not(.icon-button){padding-inline:3px;font-size:12px;white-space:nowrap}
+.side-tabs:has(#energy-tab:not([hidden]),#city-industry-tab:not([hidden])) button:not(.icon-button) svg{display:none}
+.atlas-topic-panel .analysis-switch{margin-bottom:8px}
+.topic-results{list-style:none;padding:0;margin:8px 0}
+.topic-results li{border-bottom:1px solid var(--line)}
+.topic-results button{width:100%;padding:8px 3px;display:flex;align-items:center;gap:7px;text-align:left;color:#dee7d1}
+.topic-results button:is(:hover,[aria-pressed=true]){color:#f7da9e;background:#4e54313d}
+.topic-results span{min-width:0;overflow-wrap:anywhere}
+.topic-results small{display:block;color:#acbeab;font-size:11px;line-height:1.4}
+.topic-results b{margin-inline-start:auto;white-space:nowrap;color:#eed39a;font-size:12px;font-variant-numeric:tabular-nums}
+.topic-dot{width:9px;height:9px;flex:none;border-radius:2px;background:var(--topic-color)}
+.energy-filters,.energy-search{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px;align-items:end}
+.energy-search{grid-template-columns:minmax(0,1fr) auto;padding-bottom:6px}
+.energy-search button{margin-bottom:9px}
+.atlas-topic-panel a{color:#c7db9f}
+#industry-city-content,#energy-detail-content{padding-top:10px}

@@ -68,7 +68,7 @@ function sourcesForIndicator(indicator,level,rows) {
   const matched=rows.filter(row=>Number.isFinite(row.metrics[prop]));
   const local=matched.filter(row=>row.localSources?.[prop]);
   const references=new Set(local.map(row=>row.localSources[prop]));
-  if (isImpactLayer(indicator)) return [...references];
+  if (isImpactLayer(indicator) || isEnergyLayer(indicator)) return [...references];
   if (indicator==='economy' && level==='province') return ['provincialGDP'];
   if (['economy','industry','services'].includes(indicator)) {
     if (level==='city' && (matched.length!==local.length || !matched.length)) references.add('cityEconomy');
@@ -112,7 +112,7 @@ function openIndicatorSource(key,level = geography.level,id = null) {
     <div><dt>时间或口径</dt><dd>${indicatorYear(meta,level)}</dd></div><div><dt>数据单位</dt><dd>${meta.unit||'比值'}</dd></div>
     <div><dt>${title} · ${levelLabels[level]}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
     ${visible!==nationwide?`<div><dt>全国 · ${levelLabels[level]}覆盖</dt><dd>${count(nationwide)} / ${nationwide.length} 有数据</dd></div>`:''}</dl>
-    <h3>计算口径</h3><p>${indicatorNotes[key]??'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。'}</p>
+    <h3>计算口径</h3><p>${indicatorNotes[key]??(isEnergyLayer(key)?energyMetricNote(key):'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。')}</p>
     <h3>来源</h3>${sourceRows.some(row=>Number.isFinite(row.metrics[meta.property]))?
       `<ul class="metric-sources">${sourcesForIndicator(key,level,sourceRows).filter(source=>atlasSources[source]).map(source=>sourceMarkup(atlasSources[source])).join('')}</ul>`:
       '<p>选定范围内暂无匹配记录。</p>'}`;
@@ -143,6 +143,20 @@ function sharedViewURL() {
     state.set('hexMetric','crop');
     state.set('crop',cropView.active);
     state.set('cropMeasure',cropView.measure);
+  }
+  if (layer==='cityIndustry') {
+    state.set('industryGroup',cityIndustries.group);
+    if (cityIndustries.focus!=null) state.set('industryCity',cityIndustries.focus);
+    if (cityIndustries.page) state.set('industryPage',cityIndustries.page);
+  }
+  if (isEnergyLayer(layer)) {
+    if (energy.focus!==null) state.set('energyFocus',energy.focus);
+    if (layer==='powerPlants') {
+      if (energy.fuel!=='all') state.set('fuel',energy.fuel);
+      if (energy.minimum!==0) state.set('powerMin',energy.minimum);
+      if (energy.query) state.set('powerQuery',energy.query);
+      if (energy.page) state.set('powerPage',energy.page);
+    }
   }
   if (layer==='climate') {
     state.set('climateMode',climate.mode);
@@ -209,6 +223,26 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  if (sharedLayer==='cityIndustry') {
+    const group=state.get('industryGroup'), id=state.get('industryCity');
+    const page=Number(state.get('industryPage'));
+    cityIndustries.group=Object.hasOwn(cityIndustryGroups,group)?group:'all';
+    cityIndustries.focus=cityIndustries.places.find(city=>String(city.region.id)===id)?.region.id??null;
+    cityIndustries.page=Number.isSafeInteger(page)&&page>0?page:0;
+  }
+  if (isEnergyLayer(sharedLayer)) {
+    const id=state.get('energyFocus');
+    if (sharedLayer==='powerPlants') {
+      const fuel=state.get('fuel'), minimum=Number(state.get('powerMin')), page=Number(state.get('powerPage'));
+      energy.fuel=Object.hasOwn(powerFuels,fuel)?fuel:'all';
+      energy.minimum=Number.isFinite(minimum)&&minimum>0?minimum:0;
+      energy.page=Number.isSafeInteger(page)&&page>0?page:0;
+      energy.query=(state.get('powerQuery')??'').slice(0,60);
+      energy.focus=/^power-[A-Z0-9_]{1,40}$/i.test(id??'')?id:null;
+    } else {
+      energy.focus=getRegion(id)?.level==='province'?Number(id):null;
+    }
+  }
   if (sharedLayer==='climate') {
     const metric=state.get('climateMode');
     if (Object.hasOwn(climateModes,metric)) climate.mode=metric;
@@ -274,6 +308,10 @@ function restoreSharedView() {
     explorer.focus=getRegion(state.get('focus'))?.id??null;
     restoreExplorerSettings(state);
     showPanel('explorer',true);
+  } else if (sharedLayer==='cityIndustry' && state.get('panel')==='industries') {
+    showPanel('industries',true);
+  } else if (isEnergyLayer(sharedLayer) && state.get('panel')==='energy') {
+    showPanel('energy',true);
   } else if (sharedLayer==='climate' && state.get('panel')==='climate') {
     showPanel('climate',true);
   } else if (isImpactLayer(sharedLayer) && state.get('panel')==='impact') {
