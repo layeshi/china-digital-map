@@ -7,20 +7,22 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>华夏图志 · 中国六角地图</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a4b787'/%3E%3Cpath d='M5 23l7-12 4 6 5-9 6 15z' fill='none' stroke='%231e2a20' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css?v=7">
-<script defer src="assets/indicators.js?v=7"></script>
-<script defer src="assets/regions.js?v=7"></script>
-<script defer src="assets/explorer.js?v=7"></script>
-<script defer src="assets/atlas-tools.js?v=7"></script>
-<script defer src="assets/civil.js?v=7"></script>
-<script defer src="assets/profiles.js?v=7"></script>
-<script defer src="assets/dashboard.js?v=7"></script>
-<script defer src="assets/rail.js?v=7"></script>
-<script defer src="assets/resources.js?v=7"></script>
-<script defer src="assets/catalog.js?v=7"></script>
-<script defer src="assets/hazards.js?v=7"></script>
-<script defer src="assets/hex.js?v=7"></script>
-<script defer src="assets/app.js?v=7"></script>
+<link rel="stylesheet" href="assets/style.css?v=8">
+<script defer src="assets/indicators.js?v=8"></script>
+<script defer src="assets/regions.js?v=8"></script>
+<script defer src="assets/explorer.js?v=8"></script>
+<script defer src="assets/atlas-tools.js?v=8"></script>
+<script defer src="assets/civil.js?v=8"></script>
+<script defer src="assets/profiles.js?v=8"></script>
+<script defer src="assets/dashboard.js?v=8"></script>
+<script defer src="assets/rail.js?v=8"></script>
+<script defer src="assets/resources.js?v=8"></script>
+<script defer src="assets/catalog.js?v=8"></script>
+<script defer src="assets/hazards.js?v=8"></script>
+<script defer src="assets/impact.js?v=8"></script>
+<script defer src="assets/climate.js?v=8"></script>
+<script defer src="assets/hex.js?v=8"></script>
+<script defer src="assets/app.js?v=8"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -112,6 +114,8 @@
       <button type="button" data-panel="explorer" aria-pressed="false"><svg><use href="#i-chart"/></svg>数据探索</button>
       <button type="button" data-panel="rail" id="rail-tab" aria-pressed="false" hidden>铁路联系</button>
       <button type="button" data-panel="history" id="history-tab" aria-pressed="false" hidden>历史记录</button>
+      <button type="button" data-panel="impact" id="impact-tab" aria-pressed="false" hidden>灾害影响</button>
+      <button type="button" data-panel="climate" id="climate-tab" aria-pressed="false" hidden>城市气象</button>
       <button type="button" class="icon-button close-sheet" id="close-sheet" aria-label="关闭资料"><svg><use href="#i-close"/></svg></button>
     </header>
     <div id="panel-body" class="panel-body"></div>
@@ -169,6 +173,14 @@
 <dialog id="history-detail" aria-labelledby="history-detail-title">
   <div class="dialog-head"><h2 id="history-detail-title">历史记录</h2><form method="dialog"><button class="icon-button" aria-label="关闭历史记录"><svg><use href="#i-close"/></svg></button></form></div>
   <div class="dialog-content" id="history-detail-content"></div>
+</dialog>
+<dialog id="climate-detail" aria-labelledby="climate-detail-title">
+  <div class="dialog-head"><h2 id="climate-detail-title">逐月气象</h2><form method="dialog"><button class="icon-button" aria-label="关闭气象详情"><svg><use href="#i-close"/></svg></button></form></div>
+  <div class="dialog-content" id="climate-detail-content"></div>
+</dialog>
+<dialog id="impact-detail" aria-labelledby="impact-detail-title">
+  <div class="dialog-head"><h2 id="impact-detail-title">灾害案例</h2><form method="dialog"><button class="icon-button" aria-label="关闭灾害详情"><svg><use href="#i-close"/></svg></button></form></div>
+  <div class="dialog-content" id="impact-detail-content"></div>
 </dialog>
 <dialog id="about" aria-labelledby="about-title">
   <div class="dialog-head"><h2 id="about-title">使用说明与数据来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></form></div>
@@ -229,5 +241,9 @@ SOFTWARE.
 <template id="offline-catalog"></template>
 <template id="offline-earthquakes"></template>
 <template id="offline-cyclones"></template>
+<template id="offline-disaster-loss"></template>
+<template id="offline-disaster-cases"></template>
+<template id="offline-disaster-archive"></template>
+<template id="offline-climate"></template>
 </body>
 </html>

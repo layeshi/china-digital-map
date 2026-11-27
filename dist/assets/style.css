@@ -542,3 +542,35 @@ dialog::backdrop{background:#070f10bb}
 .history-years button:hover,.history-years button:focus-visible{border-color:#edc789}
 .history-years i{position:absolute;inset:auto 0 0;height:var(--count);background:#b6a66f;border-radius:2px 2px 0 0}
 .history-years-ends{display:flex;justify-content:space-between;color:#bcc8ac;font-size:10px;margin-top:3px}
+
+.side-tabs:has(#impact-tab:not([hidden]),#climate-tab:not([hidden])){gap:5px;padding-inline:8px}
+.side-tabs:has(#impact-tab:not([hidden]),#climate-tab:not([hidden])) button:not(.icon-button){padding-inline:3px;font-size:12px;white-space:nowrap}
+.side-tabs:has(#impact-tab:not([hidden]),#climate-tab:not([hidden])) button:not(.icon-button) svg{display:none}
+.observed-picker{display:grid;gap:4px;margin:9px 0;color:#cbd5b7;font-size:12px}
+.observed-picker select{min-width:0;max-width:100%;padding:6px;background:#172822;color:#eaddbf;border:1px solid #64765d;border-radius:5px;font:inherit}
+.observed-totals{display:flex;flex-wrap:wrap;gap:8px;margin:7px 0 12px}
+.observed-totals span{flex:1 1 125px;display:grid;gap:3px;padding:8px 10px;background:#21332b;border:1px solid var(--line);border-radius:5px;color:#cbd5b7;font-size:12px}
+.observed-totals strong{color:#f0d9a4;font-size:18px;font-variant-numeric:tabular-nums}
+.observed-table td small{display:block;color:#b9c5ad;font-size:11px}
+.history-panel .rail-connections button[aria-pressed="true"]{color:#ffdd9f}
+#climate-detail .dialog-content,#impact-detail .dialog-content{padding-top:10px}
+.climate-figure{margin:9px 0 16px}
+.climate-figure figcaption{font-size:13px;color:#d6e0b9}
+.climate-bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin-top:3px}
+.climate-month{display:grid;grid-template-rows:auto 76px auto;min-width:0;text-align:center;color:#cbdbc3;font-size:10px;font-variant-numeric:tabular-nums}
+.climate-month div{position:relative;background:#24372e}
+.climate-month div::before{content:"";position:absolute;bottom:var(--baseline);height:1px;inset-inline:0;background:#859182}
+.climate-month i{position:absolute;bottom:var(--low);height:var(--height);inset-inline:2px;background:var(--bar-color);border-radius:2px}
+@media(max-width:510px){
+  .climate-month{grid-template-rows:60px auto}
+  .climate-month>span:first-child{display:none}
+  .climate-bars{gap:2px}
+}
+.archive-picker{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.archive-years>span{flex:1;min-width:0}
+.archive-years button[aria-pressed="true"]{border-color:#f0d9a4}
+.archive-years button[aria-pressed="true"] i{background:#f0d9a4}
+.archive-details{margin-top:8px;color:#d6dfc2;font-size:12px}
+.archive-details summary{cursor:pointer}
+.archive-notes{padding-left:17px;color:#c5cfb7;font-size:11px}
+.archive-notes a{color:#c7db9f}

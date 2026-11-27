@@ -21,6 +21,9 @@ const layers = {
     ['#688348','平原'], ['#496c49','丘陵'], ['#ab8d58','干旱盆地'], ['#928564','山地高原'], ['#c9bfa4','高山']]},
   hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   railLink: {title:'铁路直达联系',legend:'计划班次',items:railLegend},
+  climate: {title:'城市气象',legend:'2024 年 · 主要城市',items:[]},
+  disasterArchive: {title:'历年灾害统计',legend:'2024 年 · 最新地区范围',items:[['#a4c984','该指标有已公布地区数值']]},
+  disasterCases: {title:'典型灾害',legend:'2024 年 · 应急管理部发布',items:impactLegend},
   mining: {title:'矿业用地',legend:'2019 年影像标绘',items:miningLegend},
   quake: {title:'历史地震',legend:'目录震级',items:quakeLegend},
   cyclone: {title:'历史热带气旋',legend:'轨迹记录',items:cycloneLegend},
@@ -74,6 +77,8 @@ function setup(data, image, adminData) {
   bindResources();
   bindCatalog();
   bindHazards();
+  bindImpact();
+  bindClimate();
   bindAtlasTools();
   bindCivil();
   setLayer('terrain');
@@ -175,7 +180,7 @@ function draw() {
   context.scale(scale,scale);
   context.imageSmoothingEnabled = true;
   context.drawImage(relief,0,0,atlas.width,atlas.height);
-  if (layer==='railLink' || layer==='mining' || isHazardLayer()) {
+  if (layer==='railLink' || layer==='mining' || layer==='climate' || isImpactLayer(layer) || isHazardLayer()) {
     context.fillStyle='#12272b59';
     context.fillRect(0,0,atlas.width,atlas.height);
   }
@@ -221,6 +226,7 @@ function draw() {
   context.stroke(countryPath);
   drawRailLinks();
   drawMining();
+  drawImpactAreas();
 
   if (hovered) {
     context.fillStyle = '#f7eed01c';
@@ -246,6 +252,7 @@ function draw() {
   drawCaptions();
   drawCivilPoints();
   drawRailNodes();
+  drawClimatePoints();
   context.setTransform(1,0,0,1,0,0);
   drawCityMarkers();
   drawMini();
@@ -301,7 +308,7 @@ function drawCityMarkers() {
   for (const city of candidates) {
     const px = x+city.x*scale;
     const py = y+city.y*scale;
-    const visible = citiesOn && layer!=='railLink' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
+    const visible = citiesOn && layer!=='railLink' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
     city.button.hidden = !visible;
     if (!visible) continue;
     const isSelected = city === selectedCity;
@@ -439,12 +446,19 @@ function updateLegend() {
     items=cropDistribution(hexView.data?hexResolution():null).items;
   }
   if (layer==='mining' && !mining.data) description=mining.error?'矿业用地资料暂不可用':'正在载入矿业用地';
+  if (layer==='climate') {
+    const summary=climateLegend();
+    items=summary.items;
+    description=summary.title;
+  }
   const hexStatus=layer==='hex'?hexLegendStatus():null;
-  map.classList.toggle('dense-legend',layer==='railLink'||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
+  map.classList.toggle('dense-legend',layer==='railLink'||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
   map.classList.toggle('crop-legend',layer==='hex'&&hexView.metric==='crop');
   const legendTitle=layer==='hex'?hexStatus:layer==='railLink'?`${railDate()} · 计划直达车次数`:isHazardLayer()?hazardLegendTitle(layer):description;
   byId('legend').innerHTML = `<div class="legend-title"><strong${layer==='hex'?' id="hex-spacing"':''}>${legendTitle}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
     ${layer==='railLink'?'<button id="rail-show-panel" type="button">班次明细</button>':''}
+    ${layer==='climate'?'<button id="climate-show-panel" type="button">城市与月份</button>':''}
+    ${isImpactLayer(layer)?'<button id="impact-show-panel" type="button">灾损与案例</button>':''}
     ${isHazardLayer()?'<button id="history-show-panel" type="button">筛选与详情</button>':''}
     ${layer==='hex'?`<button type="button" id="hex-metric-toggle">${hexView.metric==='elevation'?'查看人口估计':'查看平均海拔'}</button>`:''}
     ${layer==='hex'&&hexView.metric==='crop'?'<button type="button" id="crop-show-picker">选择作物与指标</button>':''}
@@ -458,8 +472,9 @@ function setLayer(next) {
   if (layer!==next) legendBand = null;
   layer = next;
   hexView.hover=null;
-  canvas.tabIndex=next==='hex'||next==='mining'||isHazardLayer(next)?0:-1;
+  canvas.tabIndex=next==='hex'||next==='mining'||next==='climate'||next==='disasterCases'||isHazardLayer(next)?0:-1;
   canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':
+    next==='climate'?'城市气象，回车查看地图中心附近城市':next==='disasterCases'?'典型灾害，回车查看地图中心所在省份':
     isHazardLayer(next)?'历史记录地图，回车查看地图中心附近记录':'六角地形底图');
   if (next==='hex') {
     activateHex();
@@ -475,13 +490,21 @@ function setLayer(next) {
     activateHazard(next);
     refreshHazards(next);
   } else if (panelMode==='history') showPanel('details',false);
+  byId('climate-tab').hidden=next!=='climate';
+  if (next==='climate') activateClimate();
+  else if (panelMode==='climate') showPanel('details',false);
+  byId('impact-tab').hidden=!isImpactLayer(next);
+  if (isImpactLayer(next)) {
+    if (indicatorSpecs[next]?.group==='impact') impact.annualLayer=next;
+    activateImpact();
+  } else if (panelMode==='impact') showPanel('details',false);
   if (indicatorSpecs[next]) {
     geography.rankingLayer = next;
     geography.page = 0;
   }
   document.querySelectorAll('[data-layer]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.layer === layer)));
-  byId('themes').classList.toggle('theme-active',layer==='railLink'||layer==='mining'||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
+  byId('themes').classList.toggle('theme-active',layer==='railLink'||layer==='mining'||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
   updateLegend();
   renderPanel();
   queueDraw();
@@ -524,6 +547,8 @@ function renderPanel() {
   if (panelMode === 'ranking') renderRanking();
   else if (panelMode === 'rail') renderRailPanel();
   else if (panelMode === 'history') renderHazardPanel();
+  else if (panelMode === 'climate') renderClimatePanel();
+  else if (panelMode === 'impact') renderImpactPanel();
   else if (dashboardActive()) renderDashboard();
   else if (explorerActive()) renderExplorer();
   else renderRegionProfile();
@@ -571,6 +596,7 @@ function chooseSearch(index) {
   closeResults();
   search.blur();
   if (layer==='railLink' && focusRailCity(item.id,true)) return;
+  if (layer==='climate' && openClimateCity(climate.points.find(city=>city.id===Number(item.id)),true)) return;
   selectRegion(item.id,true);
 }
 
@@ -593,18 +619,20 @@ function updateHover(point) {
   const screen = worldAt(point.x,point.y);
   const railNode=hitRail(point);
   const historical=hitHazard(screen.x,screen.y);
+  const weather=hitClimate(point);
+  const affected=hitImpactArea(screen.x,screen.y);
   const footprint=hitMining(screen.x,screen.y);
-  const object = railNode || footprint || historical ? null : hitCivil(point);
+  const object = railNode || footprint || historical || weather || affected ? null : hitCivil(point);
   const cell = object ? null : hexAt(screen.x,screen.y);
-  const province = railNode || footprint || object || cell || historical ? null : findRegion(screen.x,screen.y);
-  if (!railNode && !footprint && !province && !object && !cell && !historical) { clearHover(); return; }
+  const province = affected ?? (railNode || footprint || object || cell || historical || weather ? null : findRegion(screen.x,screen.y));
+  if (!railNode && !footprint && !province && !object && !cell && !historical && !weather) { clearHover(); return; }
   hoverHex(cell);
   hoverMining(footprint);
   if (province !== hovered) { hovered = province; queueDraw(); }
   if (comparingActive()) setExplorerHover(province?.id??null);
   const spec = indicatorSpecs[layer];
   const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
-  tooltip.textContent = historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more;
+  tooltip.textContent = weather?climateTip(weather):affected?`${affected.name} · 典型灾害`:historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more;
   tooltip.hidden = false;
   tooltip.style.left = `${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
   tooltip.style.top = `${Math.min(view.height-30,point.y+15)}px`;
@@ -666,11 +694,15 @@ function release(event,click) {
     const target = worldAt(point.x,point.y);
     const railNode=hitRail(point);
     const historical=hitHazard(target.x,target.y);
+    const weather=hitClimate(point);
+    const affected=hitImpactArea(target.x,target.y);
     const footprint=hitMining(target.x,target.y);
-    const object = railNode || footprint || historical ? null : hitCivil(point);
+    const object = railNode || footprint || historical || weather || affected ? null : hitCivil(point);
     const cell = object ? null : hexAt(target.x,target.y);
-    const region = railNode || footprint || object || cell || historical ? null : findRegion(target.x,target.y);
-    if (historical) viewHazardDetail(layer,historical);
+    const region = railNode || footprint || object || cell || historical || weather || affected ? null : findRegion(target.x,target.y);
+    if (weather) openClimateCity(weather);
+    else if (affected) focusImpactProvince(affected);
+    else if (historical) viewHazardDetail(layer,historical);
     else if (railNode) focusRailCity(railNode.id);
     else if (footprint) openMining(footprint);
     else if (object) openCivilObject(object);
@@ -687,10 +719,20 @@ map.addEventListener('pointercancel',event => release(event,false));
 map.addEventListener('lostpointercapture',event => release(event,false));
 map.addEventListener('pointerleave',clearHover);
 canvas.addEventListener('keydown',event => {
-  if (event.key!=='Enter' || (layer!=='hex'&&layer!=='mining'&&!isHazardLayer())) return;
+  if (event.key!=='Enter' || canvas.tabIndex<0) return;
   event.preventDefault();
   if (event.repeat) return;
-  const target=worldAt(view.width/2,view.height/2);
+  const center={x:view.width/2,y:view.height/2};
+  const target=worldAt(center.x,center.y);
+  if (layer==='climate') {
+    openClimateCity(hitClimate(center));
+    return;
+  }
+  if (layer==='disasterCases') {
+    const region=hitImpactArea(target.x,target.y);
+    if (region) focusImpactProvince(region);
+    return;
+  }
   if (isHazardLayer()) {
     const record=hitHazard(target.x,target.y);
     if (record) viewHazardDetail(layer,record);
@@ -815,7 +857,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=7');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=8');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

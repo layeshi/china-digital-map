@@ -253,8 +253,13 @@ function renderThemePicker() {
     <button type="button" data-theme="mining" aria-pressed="${layer==='mining'}"><strong>矿业用地</strong><small>2019 年影像标绘</small></button></div></section>`;
   const historyTheme=`<section class="theme-group" style="--theme-color:#e9b588"><h3>${icon('map')}灾害历史</h3>
     <div><button type="button" data-theme="quake" aria-pressed="${layer==='quake'}"><strong>历史地震</strong><small>1990–2025 年震中目录</small></button>
-    <button type="button" data-theme="cyclone" aria-pressed="${layer==='cyclone'}"><strong>历史热带气旋</strong><small>1980–2025 年最佳路径</small></button></div></section>`;
-  byId('theme-options').innerHTML = railTheme + resourceTheme + historyTheme + Object.entries(indicatorGroups).map(([key,group]) => {
+    <button type="button" data-theme="cyclone" aria-pressed="${layer==='cyclone'}"><strong>历史热带气旋</strong><small>1980–2025 年最佳路径</small></button>
+    <button type="button" data-theme="disasterCases" aria-pressed="${layer==='disasterCases'}"><strong>典型灾害</strong><small>2024 年应急管理部发布</small></button>
+    <button type="button" data-theme="disasterArchive" aria-pressed="${layer==='disasterArchive'}"><strong>历年灾害统计</strong><small>地质灾害与地震灾害</small></button>
+    </div></section>`;
+  const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象观测</h3>
+    <div><button type="button" data-theme="climate" aria-pressed="${layer==='climate'}"><strong>城市气象</strong><small>2024 年逐月气温和降水</small></button></div></section>`;
+  byId('theme-options').innerHTML = railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([,spec]) => spec.group===key);
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
@@ -342,6 +347,8 @@ function bindRegionFeatures() {
     byId('theme-picker').close();
     if (button.dataset.theme==='railLink') withinRailLayer();
     else if (button.dataset.theme==='crop') withinCropMap();
+    else if (button.dataset.theme==='climate') withinClimateLayer();
+    else if (isImpactLayer(button.dataset.theme)) withinImpactLayer(button.dataset.theme);
     else if (isHazardLayer(button.dataset.theme)) withinHazardLayer(button.dataset.theme);
     else setLayer(button.dataset.theme);
   });

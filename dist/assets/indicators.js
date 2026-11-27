@@ -2,6 +2,7 @@
 
 const indicatorGroups = {
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
+  impact: {name:'省级自然灾害影响',icon:'map',colors:['#4d4e44','#6d6049','#917750','#bd8b5d','#ecad77']},
   education: {name:'教育',icon:'book',colors:['#403e55','#585478','#746791','#9f85a3','#d0b5cc']},
   economy: {name:'经济与就业',icon:'coins',colors:['#514641','#786048','#9c754d','#c3935d','#ebba76']},
   living: {name:'住房与公共服务',icon:'building',colors:['#30464c','#3b6068','#517f84','#79aca8','#a9d1bd']},
@@ -10,7 +11,21 @@ const indicatorGroups = {
 
 const censusYear = '2020 年七普';
 const coverageYear = '2020 年遥感估算';
+const impactYear = {province:'2024 年 · 省级统计',city:'仅发布省级统计',county:'仅发布省级统计'};
+const impactRows = [
+  ['impactCropAffected','农作物受灾面积','千公顷',[50,150,300,600]],
+  ['impactDroughtCrop','旱灾农作物受灾面积','千公顷',[5,25,100,200]],
+  ['impactFloodLandslideCrop','洪涝和地质灾害农作物受灾面积','千公顷',[10,50,150,400]],
+  ['impactTyphoonCrop','台风农作物受灾面积','千公顷',[2,20,60,140]],
+  ['impactWindHailCrop','风雹农作物受灾面积','千公顷',[2,20,75,150]],
+  ['impactColdSnowCrop','低温冷冻和雪灾农作物受灾面积','千公顷',[2,20,75,200]],
+  ['impactAffectedPopulation','受灾人口','万人次',[50,150,400,700]],
+  ['impactDeadMissing','死亡失踪人口','人',[5,15,40,75]],
+  ['impactCollapsedRooms','倒塌房屋间数','万间',[0.1,0.3,0.6,1.2]],
+  ['impactDirectLoss','自然灾害直接经济损失','亿元',[25,60,120,250]]
+].map(([key,name,unit,breaks])=>[key,'impact',name,unit,impactYear,breaks]);
 const indicatorRows = [
+  ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
   ['population2022','population','年末常住人口','人','2022 年末 · 部分市县',{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]}],
   ['density','population','人口密度','人/平方公里',censusYear,[50,150,400,1000]],

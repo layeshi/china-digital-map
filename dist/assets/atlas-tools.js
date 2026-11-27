@@ -63,6 +63,7 @@ function sourcesForIndicator(indicator,level,rows) {
   const matched=rows.filter(row=>Number.isFinite(row.metrics[prop]));
   const local=matched.filter(row=>row.localSources?.[prop]);
   const references=new Set(local.map(row=>row.localSources[prop]));
+  if (isImpactLayer(indicator)) return [...references];
   if (indicator==='economy' && level==='province') return ['provincialGDP'];
   if (['economy','industry','services'].includes(indicator)) {
     if (level==='city' && (matched.length!==local.length || !matched.length)) references.add('cityEconomy');
@@ -104,7 +105,7 @@ function openIndicatorSource(key,level = geography.level,id = null) {
     <div><dt>时间或口径</dt><dd>${indicatorYear(meta,level)}</dd></div><div><dt>数据单位</dt><dd>${meta.unit||'比值'}</dd></div>
     <div><dt>${title} · ${levelLabels[level]}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
     ${visible!==nationwide?`<div><dt>全国 · ${levelLabels[level]}覆盖</dt><dd>${count(nationwide)} / ${nationwide.length} 有数据</dd></div>`:''}</dl>
-    <h3>计算口径</h3><p>${indicatorNotes[key]}</p>
+    <h3>计算口径</h3><p>${indicatorNotes[key]??'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。'}</p>
     <h3>来源</h3>${sourceRows.some(row=>Number.isFinite(row.metrics[meta.property]))?
       `<ul class="metric-sources">${sourcesForIndicator(key,level,sourceRows).filter(source=>atlasSources[source]).map(source=>sourceMarkup(atlasSources[source])).join('')}</ul>`:
       '<p>选定范围内暂无匹配记录。</p>'}`;
@@ -135,6 +136,20 @@ function sharedViewURL() {
     state.set('hexMetric','crop');
     state.set('crop',cropView.active);
     state.set('cropMeasure',cropView.measure);
+  }
+  if (layer==='climate') {
+    state.set('climateMode',climate.mode);
+    if (climate.focus!=null) state.set('climateCity',climate.focus);
+  }
+  if (isImpactLayer(layer)) {
+    state.set('annualImpact',impact.annualLayer);
+    if (impact.focus!=null) state.set('impactCase',impact.focus);
+    if (impact.province!=null) state.set('impactProvince',impact.province);
+    if (layer==='disasterArchive') {
+      if (impact.archiveTable) state.set('archiveTable',impact.archiveTable);
+      if (impact.archiveMetric) state.set('archiveMetric',impact.archiveMetric);
+      state.set('archiveYear',impact.archiveYear);
+    }
   }
   if (legendBand!==null) state.set('band',legendBand);
   if (selected?.type==='region') state.set('region',selected.index);
@@ -186,6 +201,25 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  if (sharedLayer==='climate') {
+    const metric=state.get('climateMode');
+    if (Object.hasOwn(climateModes,metric)) climate.mode=metric;
+    climate.focus=getRegion(state.get('climateCity'))?.id??null;
+  }
+  if (isImpactLayer(sharedLayer)) {
+    const annual=state.get('annualImpact');
+    if (indicatorSpecs[annual]?.group==='impact') impact.annualLayer=annual;
+    const number=Number(state.get('impactCase'));
+    impact.focus=Number.isInteger(number) && number>=1 && number<=10?number:null;
+    const province=getRegion(state.get('impactProvince'));
+    impact.province=province?.level==='province'?province.id:null;
+    if (sharedLayer==='disasterArchive') {
+      impact.archiveTable=state.get('archiveTable');
+      impact.archiveMetric=state.get('archiveMetric');
+      const year=Number(state.get('archiveYear'));
+      impact.archiveYear=year===2000 || (Number.isInteger(year) && year>=2005 && year<=2024)?year:2024;
+    }
+  }
   if (sharedLayer && isHazardLayer(sharedLayer)) {
     const spec=hazardSpecs[sharedLayer], history=hazardState[sharedLayer];
     const year=(param,fallback)=>{
@@ -231,6 +265,10 @@ function restoreSharedView() {
     explorer.query=(state.get('q')??'').slice(0,36);
     explorer.focus=getRegion(state.get('focus'))?.id??null;
     showPanel('explorer',true);
+  } else if (sharedLayer==='climate' && state.get('panel')==='climate') {
+    showPanel('climate',true);
+  } else if (isImpactLayer(sharedLayer) && state.get('panel')==='impact') {
+    showPanel('impact',true);
   } else if (sharedLayer==='railLink' && state.get('panel')==='rail') {
     showPanel('rail',true);
   } else if (sharedLayer && isHazardLayer(sharedLayer) && state.get('panel')==='history') {
