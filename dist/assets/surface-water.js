@@ -20,7 +20,7 @@ function activateSurfaceWater(retry=false) {
   if (surfaceWater.mode==='stations') activateWaterStations();
   if (retry) surfaceWater.error=false;
   if (surfaceWater.data||surfaceWater.loading||surfaceWater.error) return;
-  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=29').then(data=>{
+  surfaceWater.loading=loadGzipData('offline-surface-water','assets/surface-water.bin?v=30').then(data=>{
     if (!Array.isArray(data.annual)||!data.annual.length) throw new Error('surface water data');
     surfaceWater.data=data;
     if (!waterYear()) surfaceWater.year=data.annual.at(-1).year;

@@ -1,6 +1,6 @@
 'use strict';
 
-const universityResearch={data:null,loading:null,error:false,metric:'scienceExpenditure',focus:null,visible:[]};
+const universityResearch={data:null,loading:null,error:false,year:2025,metric:'scienceExpenditure',focus:null,visible:[]};
 const universityResearchMetrics={
   scienceExpenditure:'科学技术支出（206 类）',
   fiscalScienceExpenditure:'财政拨款科学技术支出（206 类）',
@@ -11,9 +11,11 @@ const universityResearchColor='#97cfc4';
 function activateUniversityResearch(retry=false) {
   if (retry) universityResearch.error=false;
   if (universityResearch.data||universityResearch.loading||universityResearch.error) return;
-  universityResearch.loading=loadGzipData('offline-university-research','assets/university-research.bin?v=29').then(data=>{
+  universityResearch.loading=loadGzipData('offline-university-research','assets/university-research.bin?v=30').then(data=>{
     if (!data.schools?.length) throw new Error('university decision statements');
     universityResearch.data=data;
+    if (!data.years.includes(universityResearch.year)) universityResearch.year=data.year;
+    if (!universityResearchMetricAllowed(universityResearch.metric)) universityResearch.metric='scienceExpenditure';
   }).catch(()=>{universityResearch.error=true;}).finally(()=>{
     universityResearch.loading=null;
     if (layer!=='universityResearch') return;
@@ -23,9 +25,19 @@ function activateUniversityResearch(retry=false) {
   });
 }
 
+function universityResearchMetricAllowed(metric) {
+  return Object.hasOwn(universityResearchMetrics,metric)&&
+    (metric!=='researchFundingReceived'||universityResearch.year===2025);
+}
+
+function universityResearchArchive(year=universityResearch.year) {
+  const data=universityResearch.data;
+  return data?.year===year?data:data?.archives?.[year];
+}
+
 function universityResearchRows() {
   const {data,metric}=universityResearch;
-  return (metric==='researchFundingReceived'?data?.receipts.records:data?.schools)??[];
+  return (metric==='researchFundingReceived'?data?.receipts.records:universityResearchArchive()?.schools)??[];
 }
 
 function universityResearchValue(value) {
@@ -35,7 +47,7 @@ function universityResearchValue(value) {
 function universityResearchLegend() {
   const {data,error,metric}=universityResearch;
   if (!data) return {description:error?'高校决算资料暂不可用':'正在载入高校决算',items:[]};
-  return {description:data.year+' 年 · '+universityResearchMetrics[metric],
+  return {description:universityResearch.year+' 年 · '+universityResearchMetrics[metric],
     items:[[universityResearchColor,'圆点按支出规模'],['#71837e','原表未列报']]};
 }
 
@@ -112,24 +124,40 @@ function openResearchSchool(school,locate=false) {
     return;
   }
   byId('knowledge-detail-title').textContent=school.name+' · 科技支出决算';
-  byId('knowledge-detail-content').innerHTML=`<p class="profile-caption">${universityResearch.data.year} 年部门决算</p>
-    ${researchBudgetDetails(school)}
-    <p class="profile-caption">${textHTML(school.scope)}</p>
-    <p class="profile-caption">地图使用${textHTML(school.campus??'该校')}代表点，金额采用该校决算报表范围。</p>
-    <p class="profile-caption">${researchSourceMarkup(school.source,'查看该校原决算表')}
-        · ${researchSourceMarkup(school.fiscalSource,'财政拨款科目原表')} · ${researchSourceMarkup(school.annualSource,'收支合计原表')} ·
-        ${researchSourceMarkup(school.pointSource,'学校代表点来源')}</p>`;
+  const year=universityResearch.year, otherYear=year===2025?2024:2025;
+  const other=universityResearchArchive(otherYear)?.schools.find(row=>row.id===school.id);
+  const comparison=universityResearch.data.comparisons?.[school.id];
+  const statusLabel={comparable:'两年公开编报范围一致',changed:'两年公开编报范围有变化',unverified:'两年编报范围仍待确认'};
+  const periods=[{year,school},...(other?[{year:otherYear,school:other}]:[])];
+  byId('knowledge-detail-content').innerHTML=`${comparison?`<p class="profile-caption"><strong>${textHTML(statusLabel[comparison.status])}</strong> · ${textHTML(comparison.note)}</p>
+    <p class="profile-caption">${researchSourceMarkup(comparison.scopeSource2024,'2024 年编报范围')}
+      · ${researchSourceMarkup(comparison.scopeSource2025,'2025 年编报范围')}</p>
+    ${comparison.status==='comparable'&&Number.isFinite(comparison.scienceChangePct)?
+      `<p class="profile-caption">2025 年科学技术支出同比 ${comparison.scienceChangePct>0?'+':''}${detailFormat.format(comparison.scienceChangePct)}%</p>`:''}`:''}
+    ${periods.map(({year,school})=>`<section class="service-details-section">
+      <h3>${year} 年部门决算</h3>${researchBudgetDetails(school)}
+      <p class="profile-caption">${textHTML(school.scope)}</p>
+      <p class="profile-caption">${researchSourceMarkup(school.source,'查看 '+year+' 年原决算表')}
+        ${school.fiscalSource.url!==school.source.url?' · '+researchSourceMarkup(school.fiscalSource,'财政拨款原表'):''}
+        ${school.annualSource.url!==school.source.url?' · '+researchSourceMarkup(school.annualSource,'收支合计原表'):''}</p>
+    </section>`).join('')}
+    <p class="profile-caption">地图使用${textHTML(school.campus??'该校')}代表点，金额采用该校决算报表范围。
+      ${researchSourceMarkup(school.pointSource,'学校代表点来源')}</p>`;
   if (!byId('knowledge-detail').open) byId('knowledge-detail').showModal();
 }
 
 function renderUniversityResearch() {
-  const {data,metric,focus,error}=universityResearch;
+  const {data,metric,focus,error,year}=universityResearch;
   if (!data) return error?'<p role="status">高校决算资料暂不可用。</p><button type="button" id="research-retry" class="utility-button">重试</button>':
     '<p role="status">正在载入高校决算资料。</p>';
   const receipts=metric==='researchFundingReceived';
   const rows=[...universityResearchRows()].sort((a,b)=>(b[metric]??-1)-(a[metric]??-1)||a.name.localeCompare(b.name,'zh-CN'));
   const located=rows.filter(row=>row.position).length;
-  return `<label class="observed-picker">统计指标<select id="research-metric">${Object.entries(universityResearchMetrics).map(([key,name])=>
+  return `<label class="observed-picker">会计年度<select id="research-year">
+    ${[...data.years].reverse().map(value=>`<option value="${value}"${value===year?' selected':''}>${value} 年</option>`).join('')}
+    </select></label>
+    <label class="observed-picker">统计指标<select id="research-metric">${Object.entries(universityResearchMetrics)
+      .filter(([key])=>universityResearchMetricAllowed(key)).map(([key,name])=>
     `<option value="${key}"${metric===key?' selected':''}>${textHTML(name)}</option>`).join('')}</select></label>
     <p class="profile-caption">已核 ${rows.length} 所高校的${receipts?'科研经费到账':'部门决算'}，其中 ${located} 所有校区代表点。</p>
     <button type="button" id="research-export" class="utility-button">下载当前资料（CSV）</button>
@@ -140,11 +168,11 @@ function renderUniversityResearch() {
       ${data.receipts.minimumOnly.map(row=>`<li>${textHTML(row.name)} · 已超过 ${detailFormat.format(row.originalAmount)} ${textHTML(row.originalUnit)}
         · ${researchSourceMarkup(row.source,'校方原文')}</li>`).join('')}</ul></details>`:''}
     <details class="service-turnover"><summary>数据口径与覆盖</summary>
-      ${(receipts?data.receipts.notes:data.notes).map(note=>`<p class="profile-caption">${textHTML(note)}</p>`).join('')}</details>`;
+      ${(receipts?data.receipts.notes:universityResearchArchive().notes).map(note=>`<p class="profile-caption">${textHTML(note)}</p>`).join('')}</details>`;
 }
 
 function downloadUniversityResearch() {
-  const {data,metric}=universityResearch;
+  const {data,metric,year}=universityResearch;
   if (metric==='researchFundingReceived') {
     saveUrbanCSV([['学校','年份','科研经费到账（万元）','原文金额','原文单位','范围','出处'],
       ...data.receipts.records.map(school=>[school.name,data.year,school.researchFundingReceived,
@@ -154,19 +182,24 @@ function downloadUniversityResearch() {
   }
   saveUrbanCSV([['学校','来源城市','决算年份',universityResearchMetrics.scienceExpenditure+'（万元）',
     universityResearchMetrics.fiscalScienceExpenditure+'（万元）',
-    '本年支出合计（万元）','本年收入合计（万元）','部门范围','部门决算原表','财政拨款原表'],...data.schools.map(school=>
-      [school.name,school.city,data.year,school.scienceExpenditure,school.fiscalScienceExpenditure,
+    '本年支出合计（万元）','本年收入合计（万元）','部门范围','部门决算原表','财政拨款原表'],...universityResearchRows().map(school=>
+      [school.name,school.city,year,school.scienceExpenditure,school.fiscalScienceExpenditure,
         school.totalExpenditure,school.totalIncome,school.scope,school.source.url,school.fiscalSource?.url])],
-    `华夏图志-${data.year}年高校科技支出决算.csv`);
+    `华夏图志-${year}年高校科技支出决算.csv`);
 }
 
 function bindUniversityResearch() {
   panelBody.addEventListener('change',event=>{
-    if (event.target.id!=='research-metric'||!Object.hasOwn(universityResearchMetrics,event.target.value)) return;
-    universityResearch.metric=event.target.value;
+    if (layer!=='universityResearch'||panelMode!=='knowledge') return;
+    const {id,value}=event.target;
+    if (id==='research-year'&&universityResearch.data?.years.includes(Number(value))) {
+      universityResearch.year=Number(value);
+      if (!universityResearchMetricAllowed(universityResearch.metric)) universityResearch.metric='scienceExpenditure';
+    } else if (id==='research-metric'&&universityResearchMetricAllowed(value)) universityResearch.metric=value;
+    else return;
     if (!universityResearchRows().some(row=>row.id===universityResearch.focus)) universityResearch.focus=null;
     renderKnowledgePanel();
-    byId('research-metric')?.focus({preventScroll:true});
+    byId(id)?.focus({preventScroll:true});
     updateLegend();
     queueDraw();
   });

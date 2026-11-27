@@ -23,7 +23,7 @@ function activateKnowledge() {
   knowledge.last[knowledgeMode()]=layer;
   if (knowledge.data || knowledge.loading) return;
   knowledge.error=false;
-  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=29').then(data=>{
+  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=30').then(data=>{
     knowledge.data=data;
   }).catch(()=>{
     knowledge.error=true;
@@ -169,7 +169,7 @@ function renderKnowledgeStats(data) {
 function renderKnowledgePanel() {
   const mode=knowledgeMode(), data=knowledge.data?.[mode];
   const time=mode==='sites'?'高校、世界遗产与国家公园':mode==='research'?
-    (universityResearch.data?universityResearch.data.year+' 年 · 高校部门决算':'高校部门决算'):
+    (universityResearch.data?universityResearch.year+' 年 · 高校公开财务':'高校部门决算'):
     data?`${data.year} 年 · ${data.source.publisher}`:'省级统计';
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel"><div class="explorer-heading"><div>
     <h2>科教与文化</h2><p>${textHTML(time)}</p></div></div>

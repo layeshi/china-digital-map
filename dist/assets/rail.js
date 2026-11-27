@@ -12,7 +12,7 @@ function railDate() {
 function activateRail() {
   if (rail.loading) return;
   rail.error=false;
-  rail.loading=loadGzipData('offline-rail','assets/rail-links.bin?v=29').then(data=>{
+  rail.loading=loadGzipData('offline-rail','assets/rail-links.bin?v=30').then(data=>{
     if (data.version!==1 || data.scale!==1 || data.years.length!==1) throw new Error('铁路资料格式无法识别');
     rail.data=data;
     const markers=new Map();

@@ -162,6 +162,7 @@ function sharedViewURL() {
     }
   }
   if (layer==='universityResearch') {
+    state.set('universityYear',universityResearch.year);
     state.set('universityMetric',universityResearch.metric);
     if (universityResearch.focus!==null) state.set('universityFocus',universityResearch.focus);
   }
@@ -221,6 +222,7 @@ function sharedViewURL() {
     state.set('waterMode',surfaceWater.mode);
     if (surfaceWater.mode==='samples') state.set('waterDate',surfaceWater.date);
     if (surfaceWater.mode==='stations') {
+      state.set('waterStationYear',waterStations.year);
       if (waterStations.month) state.set('waterStationMonth',waterStations.month);
       if (waterStations.metric) state.set('waterStationMetric',waterStations.metric);
       if (waterStations.city!=='all') state.set('waterStationCity',waterStations.city);
@@ -321,6 +323,7 @@ function restoreSharedView() {
     surfaceWater.date=/^2014-\d{2}-\d{2}$/.test(date??'')?date:'all';
     if (surfaceWater.mode==='stations') {
       const month=state.get('waterStationMonth'), metric=state.get('waterStationMetric');
+      waterStations.year=state.get('waterStationYear')==='2024'?2024:2025;
       waterStations.city=(state.get('waterStationCity')??'all').slice(0,30);
       waterStations.query=(state.get('waterStationQuery')??'').slice(0,70);
       waterStations.month=/^\d{4}-\d{2}$/.test(month??'')?month:null;
@@ -341,7 +344,8 @@ function restoreSharedView() {
   }
   if (sharedLayer==='universityResearch') {
     const metric=state.get('universityMetric'), school=state.get('universityFocus');
-    if (Object.hasOwn(universityResearchMetrics,metric)) universityResearch.metric=metric;
+    universityResearch.year=state.get('universityYear')==='2024'?2024:2025;
+    if (universityResearchMetricAllowed(metric)) universityResearch.metric=metric;
     universityResearch.focus=/^university-\d{10}$/.test(school??'')?school:null;
   }
   if (isKnowledgeLayer(sharedLayer)) {
