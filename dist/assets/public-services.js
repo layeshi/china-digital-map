@@ -16,7 +16,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=14`)
+  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=15`)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -85,16 +85,19 @@ function renderPublicServiceStats(data,topic) {
   const zero=bottom<0?100*Math.abs(bottom)/(top-bottom):0;
   const total=data.rows[String(topic.summaryId)]?.[layer];
   const reference=column.source??data.source;
+  const nationalSource=column.nationalSource??data.nationalSource;
   const areaLabel=topic.scope?getRegion(topic.scope).short:'全国';
   return `${data.years?`<label class="observed-picker">统计年份<select id="public-service-year">
     ${[...data.years].reverse().map(year=>`<option value="${year}"${year===column.year?' selected':''}>${year} 年</option>`).join('')}</select></label>`:''}
     <label class="observed-picker">统计指标<select id="public-service-indicator">
     ${[...groups].map(([name,columns])=>`<optgroup label="${textHTML(name)}">${columns.map(entry=>
       `<option value="${entry.key}"${entry===column?' selected':''}>${textHTML(entry.name)}</option>`).join('')}</optgroup>`).join('')}</select></label>
-    <div class="observed-totals"><span>${textHTML(areaLabel)} · ${textHTML(column.name)}<strong>${publicServiceValue(total,column)}</strong></span>
-    <span>${topic.points?'城市':topic.level==='city'?'地市':'省级'}覆盖<strong>${coverage} / ${rows.length}</strong></span></div>
+    <div class="observed-totals">${topic.summaryId===null?
+      `<span>原表列报<strong>${coverage} 城</strong></span>`:
+      `<span>${textHTML(areaLabel)} · ${textHTML(column.name)}<strong>${publicServiceValue(total,column)}</strong></span>
+      <span>${topic.points?'城市':topic.level==='city'?'地市':'省级'}覆盖<strong>${coverage} / ${rows.length}</strong></span>`}</div>
     ${column.note?`<p class="profile-caption">${textHTML(column.note)}</p>`:''}
-    ${data.nationalSource?`<p class="profile-caption">全国合计取自<a href="${textHTML(data.nationalSource.url)}" target="_blank" rel="noopener noreferrer">全国年度原表</a>。</p>`:''}
+    ${nationalSource?`<p class="profile-caption">全国合计取自<a href="${textHTML(nationalSource.url)}" target="_blank" rel="noopener noreferrer">全国年度原表</a>。</p>`:''}
     ${data.nationalSupplement?renderNationalTurnover(data.nationalSupplement):''}
     <ul class="topic-results service-results">${rows.map(([id,row])=>{
       const region=getRegion(id);

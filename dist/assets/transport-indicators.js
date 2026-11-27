@@ -1071,6 +1071,448 @@ const transportIndicatorRows = [
       2739.94,
       9403.93
     ]
+  ],
+  [
+    "railPassengerVolume2024",
+    "transport",
+    "铁路客运量（2024年）",
+    "万人",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      5957,
+      10496,
+      14242,
+      21302
+    ]
+  ],
+  [
+    "railPassengerVolume2025",
+    "transport",
+    "铁路客运量（2025年）",
+    "万人",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      5957,
+      10496,
+      14242,
+      21302
+    ]
+  ],
+  [
+    "railPassengerTurnover2024",
+    "transport",
+    "铁路旅客周转量（2024年）",
+    "亿人公里",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      192.56,
+      322.44,
+      592.56,
+      913.7
+    ]
+  ],
+  [
+    "railPassengerTurnover2025",
+    "transport",
+    "铁路旅客周转量（2025年）",
+    "亿人公里",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      192.56,
+      322.44,
+      592.56,
+      913.7
+    ]
+  ],
+  [
+    "railFreightVolume2024",
+    "transport",
+    "铁路货运量（2024年）",
+    "万吨",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4393,
+      6356,
+      11317,
+      18934
+    ]
+  ],
+  [
+    "railFreightVolume2025",
+    "transport",
+    "铁路货运量（2025年）",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4393,
+      6356,
+      11317,
+      18934
+    ]
+  ],
+  [
+    "railFreightTurnover2024",
+    "transport",
+    "铁路货物周转量（2024年）",
+    "亿吨公里",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      316.76,
+      582.79,
+      892.23,
+      1979.78
+    ]
+  ],
+  [
+    "railFreightTurnover2025",
+    "transport",
+    "铁路货物周转量（2025年）",
+    "亿吨公里",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      316.76,
+      582.79,
+      892.23,
+      1979.78
+    ]
+  ],
+  [
+    "expressVolume2022",
+    "transport",
+    "快递业务量（2022年）",
+    "万件",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      49204.6,
+      145024.6,
+      292000.0,
+      621000.0
+    ]
+  ],
+  [
+    "expressRevenue2022",
+    "transport",
+    "快递业务收入（2022年）",
+    "亿元",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      72.6716,
+      136.4,
+      265.3,
+      457.5
+    ]
+  ],
+  [
+    "expressVolumeYoY2022",
+    "transport",
+    "快递业务量同比（2022年）",
+    "%",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.2,
+      16.0,
+      23.7,
+      32.2
+    ]
+  ],
+  [
+    "expressRevenueYoY2022",
+    "transport",
+    "快递业务收入同比（2022年）",
+    "%",
+    {
+      "province": "2022 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.0,
+      9.9,
+      14.5,
+      20.3
+    ]
+  ],
+  [
+    "expressVolume2023",
+    "transport",
+    "快递业务量（2023年）",
+    "万件",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      49204.6,
+      145024.6,
+      292000.0,
+      621000.0
+    ]
+  ],
+  [
+    "expressRevenue2023",
+    "transport",
+    "快递业务收入（2023年）",
+    "亿元",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      72.6716,
+      136.4,
+      265.3,
+      457.5
+    ]
+  ],
+  [
+    "expressVolumeYoY2023",
+    "transport",
+    "快递业务量同比（2023年）",
+    "%",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.2,
+      16.0,
+      23.7,
+      32.2
+    ]
+  ],
+  [
+    "expressRevenueYoY2023",
+    "transport",
+    "快递业务收入同比（2023年）",
+    "%",
+    {
+      "province": "2023 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.0,
+      9.9,
+      14.5,
+      20.3
+    ]
+  ],
+  [
+    "expressVolume2024",
+    "transport",
+    "快递业务量（2024年）",
+    "万件",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      49204.6,
+      145024.6,
+      292000.0,
+      621000.0
+    ]
+  ],
+  [
+    "expressRevenue2024",
+    "transport",
+    "快递业务收入（2024年）",
+    "亿元",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      72.6716,
+      136.4,
+      265.3,
+      457.5
+    ]
+  ],
+  [
+    "expressVolumeYoY2024",
+    "transport",
+    "快递业务量同比（2024年）",
+    "%",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.2,
+      16.0,
+      23.7,
+      32.2
+    ]
+  ],
+  [
+    "expressRevenueYoY2024",
+    "transport",
+    "快递业务收入同比（2024年）",
+    "%",
+    {
+      "province": "2024 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.0,
+      9.9,
+      14.5,
+      20.3
+    ]
+  ],
+  [
+    "expressVolume2025",
+    "transport",
+    "快递业务量（2025年）",
+    "万件",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      49204.6,
+      145024.6,
+      292000.0,
+      621000.0
+    ]
+  ],
+  [
+    "expressRevenue2025",
+    "transport",
+    "快递业务收入（2025年）",
+    "亿元",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      72.6716,
+      136.4,
+      265.3,
+      457.5
+    ]
+  ],
+  [
+    "expressVolumeYoY2025",
+    "transport",
+    "快递业务量同比（2025年）",
+    "%",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.2,
+      16.0,
+      23.7,
+      32.2
+    ]
+  ],
+  [
+    "expressRevenueYoY2025",
+    "transport",
+    "快递业务收入同比（2025年）",
+    "%",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      4.0,
+      9.9,
+      14.5,
+      20.3
+    ]
+  ],
+  [
+    "expressCityRevenue",
+    "transport",
+    "快递业务收入",
+    "亿元",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 榜单城市",
+      "county": "按运营统计城市列示"
+    },
+    [
+      82.3,
+      121.4,
+      152.1,
+      234.5
+    ]
+  ],
+  [
+    "expressCityProcessed",
+    "transport",
+    "快递处理量",
+    "万件",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 榜单城市",
+      "county": "按运营统计城市列示"
+    },
+    [
+      238105.1,
+      316541.1,
+      440970.5,
+      679658.6
+    ]
   ]
 ];
 
@@ -1248,6 +1690,123 @@ const transportTopics = {
       "waterFreightTurnover2025"
     ],
     "regions": []
+  },
+  "railOperations": {
+    "label": "分省铁路",
+    "period": "2024—2025 年全年",
+    "family": "transport",
+    "level": "province",
+    "points": false,
+    "scope": null,
+    "summaryId": 100000,
+    "defaultKey": "railFreightVolume2025",
+    "keys": [
+      "railPassengerVolume2024",
+      "railPassengerVolume2025",
+      "railPassengerTurnover2024",
+      "railPassengerTurnover2025",
+      "railFreightVolume2024",
+      "railFreightVolume2025",
+      "railFreightTurnover2024",
+      "railFreightTurnover2025"
+    ],
+    "regions": []
+  },
+  "express": {
+    "label": "分省快递",
+    "period": "2022—2025 年",
+    "family": "transport",
+    "level": "province",
+    "points": false,
+    "scope": null,
+    "summaryId": 100000,
+    "defaultKey": "expressVolume2025",
+    "keys": [
+      "expressVolume2022",
+      "expressRevenue2022",
+      "expressVolumeYoY2022",
+      "expressRevenueYoY2022",
+      "expressVolume2023",
+      "expressRevenue2023",
+      "expressVolumeYoY2023",
+      "expressRevenueYoY2023",
+      "expressVolume2024",
+      "expressRevenue2024",
+      "expressVolumeYoY2024",
+      "expressRevenueYoY2024",
+      "expressVolume2025",
+      "expressRevenue2025",
+      "expressVolumeYoY2025",
+      "expressRevenueYoY2025"
+    ],
+    "regions": []
+  },
+  "expressCities": {
+    "label": "快递城市",
+    "period": "2025 年 · 榜单城市",
+    "family": "transport",
+    "level": "city",
+    "points": true,
+    "scope": null,
+    "summaryId": null,
+    "defaultKey": "expressCityProcessed",
+    "keys": [
+      "expressCityRevenue",
+      "expressCityProcessed"
+    ],
+    "regions": [
+      310000,
+      320100,
+      440100,
+      370200,
+      440300,
+      210100,
+      330700,
+      131000,
+      330100,
+      360100,
+      441900,
+      370100,
+      320500,
+      442000,
+      110000,
+      320200,
+      510100,
+      371300,
+      410100,
+      350200,
+      445200,
+      320600,
+      420100,
+      530100,
+      440600,
+      350100,
+      120000,
+      441300,
+      440500,
+      230100,
+      500000,
+      450100,
+      330400,
+      331000,
+      330200,
+      130500,
+      350500,
+      320400,
+      430100,
+      130900,
+      610100,
+      330600,
+      130600,
+      411400,
+      130100,
+      320300,
+      330300,
+      220100,
+      340100,
+      370700,
+      610400
+    ]
   }
 };
 
@@ -1314,6 +1873,32 @@ const transportMetricNotes = {
   "roadPassengerTurnover2025": "2024 年起公路营业性客运统计口径调整，纳入班车包车、公交城际城乡、出租汽车城际城乡客运，旅客周转量口径相应变化。",
   "waterPassengerTurnover2025": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
   "roadFreightTurnover2025": "2019 年道路货物运输专项调查调整公路货物周转量口径，2019 年与 2018 年不可直接比较。",
-  "waterFreightTurnover2025": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。"
+  "waterFreightTurnover2025": "截至 2026 年 11 月 27 日，国家数据公开查询覆盖 2019—2025 年的 31 个省区市。全国行另取同库全国年度原值。",
+  "railPassengerVolume2024": "全行业铁路分地区统计。",
+  "railPassengerVolume2025": "全行业铁路分地区统计。",
+  "railPassengerTurnover2024": "全行业铁路。运输量与运距的乘积之和。",
+  "railPassengerTurnover2025": "全行业铁路。运输量与运距的乘积之和。",
+  "railFreightVolume2024": "全行业铁路分地区统计。",
+  "railFreightVolume2025": "全行业铁路分地区统计。",
+  "railFreightTurnover2024": "全行业铁路。运输量与运距的乘积之和。",
+  "railFreightTurnover2025": "全行业铁路。运输量与运距的乘积之和。",
+  "expressVolume2022": "按快递业务量原表列示，包含同城、异地及国际/港澳台分类。",
+  "expressRevenue2022": "以亿元比较。2022 和 2023 年原表以万元计，按原公布精度换算。",
+  "expressVolumeYoY2022": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressRevenueYoY2022": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressVolume2023": "按快递业务量原表列示，包含同城、异地及国际/港澳台分类。",
+  "expressRevenue2023": "以亿元比较。2022 和 2023 年原表以万元计，按原公布精度换算。",
+  "expressVolumeYoY2023": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressRevenueYoY2023": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressVolume2024": "2024 年原表的亿件换算为万件，保留原表公布精度。",
+  "expressRevenue2024": "以亿元比较。2022 和 2023 年原表以万元计，按原公布精度换算。",
+  "expressVolumeYoY2024": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressRevenueYoY2024": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressVolume2025": "按快递业务量原表列示，包含同城、异地及国际/港澳台分类。",
+  "expressRevenue2025": "以亿元比较。2022 和 2023 年原表以万元计，按原公布精度换算。",
+  "expressVolumeYoY2025": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressRevenueYoY2025": "采用官方同比。部分企业业务统计口径会调整，原报增速按可比口径计算。",
+  "expressCityRevenue": "公布范围为快递业务收入前 50 城市。",
+  "expressCityProcessed": "快递处理量为快递业务量与快递投递量之和。公布范围为该指标的前 50 城市。"
 };
 

@@ -471,14 +471,20 @@ function updateLegend() {
   if (layer==='cityIndustry') items=cityIndustryLegend();
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
-  if (layer==='airRoutes' && airRouteMetric()) description=airRoutePeriodLabel()+' · 线宽表示'+airRouteMetric().name;
+  if (layer==='airRoutes' && airRouteMetric()) {
+    description=airRoutePeriodLabel()+' · 线宽表示'+airRouteMetric().name;
+    if (airRouteDataset().matrix) {
+      byId('map-kicker').textContent='铁路货物流向';
+      items=[['#8cd7e1','铁路货物流向'],['#f1d694','选定省级地区']];
+    }
+  }
   const hexStatus=layer==='hex'?hexLegendStatus():null;
   map.classList.toggle('dense-legend',layer==='railLink'||layer==='airRoutes'||layer==='cityIndustry'||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
   map.classList.toggle('crop-legend',layer==='hex'&&hexView.metric==='crop');
   const legendTitle=layer==='hex'?hexStatus:layer==='railLink'?`${railDate()} · 计划直达车次数`:isHazardLayer()?hazardLegendTitle(layer):description;
   byId('legend').innerHTML = `<div class="legend-title"><strong${layer==='hex'?' id="hex-spacing"':''}>${legendTitle}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
     ${layer==='railLink'?'<button id="rail-show-panel" type="button">班次明细</button>':''}
-    ${layer==='airRoutes'?'<button id="air-routes-show-panel" type="button">航段实绩</button>':''}
+    ${layer==='airRoutes'?'<button id="air-routes-show-panel" type="button">流向明细</button>':''}
     ${layer==='cityIndustry'?'<button id="industry-show-panel" type="button">城市列表</button>':''}
     ${isPublicServiceLayer(layer)?`<button id="public-service-show-panel" type="button">${statisticFamily()==='transport'?'交通运行':'公共服务'}</button>`:''}
     ${isKnowledgeLayer(layer)?'<button id="knowledge-show-panel" type="button">科教文化</button>':''}
@@ -501,7 +507,7 @@ function setLayer(next) {
   canvas.tabIndex=next==='airRoutes'||next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
   canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':
     next==='cityIndustry'?'城市产业，回车查看地图中心附近城市':isEnergyLayer(next)?'电力专题，回车查看地图中心数据':
-    next==='airRoutes'?'航空航段，回车查看地图中心航段':
+    next==='airRoutes'?'客货流向，回车查看地图中心线路':
     isPublicServiceLayer(next)?statisticFamilyName(next)+'，回车查看地图中心数据':
     isKnowledgeLayer(next)?'科教与文化，回车查看地图中心数据':
     next==='climate'?'城市气象，回车查看地图中心附近城市':next==='disasterCases'?'典型灾害，回车查看地图中心所在省份':
@@ -966,7 +972,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=14');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=15');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);
