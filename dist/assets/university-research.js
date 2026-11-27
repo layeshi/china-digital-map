@@ -177,7 +177,7 @@ function downloadUniversityResearch() {
     saveUrbanCSV([['学校','年份','科研经费到账（万元）','原文金额','原文单位','范围','出处'],
       ...data.receipts.records.map(school=>[school.name,data.year,school.researchFundingReceived,
         school.originalAmount,school.originalUnit,school.scope,school.source.url])],
-      `华夏图志-${data.year}年高校科研经费到账.csv`);
+      `华夏数图-${data.year}年高校科研经费到账.csv`);
     return;
   }
   saveUrbanCSV([['学校','来源城市','决算年份',universityResearchMetrics.scienceExpenditure+'（万元）',
@@ -185,7 +185,7 @@ function downloadUniversityResearch() {
     '本年支出合计（万元）','本年收入合计（万元）','部门范围','部门决算原表','财政拨款原表'],...universityResearchRows().map(school=>
       [school.name,school.city,year,school.scienceExpenditure,school.fiscalScienceExpenditure,
         school.totalExpenditure,school.totalIncome,school.scope,school.source.url,school.fiscalSource?.url])],
-    `华夏图志-${year}年高校科技支出决算.csv`);
+    `华夏数图-${year}年高校科技支出决算.csv`);
 }
 
 function bindUniversityResearch() {

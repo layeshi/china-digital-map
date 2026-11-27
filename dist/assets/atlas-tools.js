@@ -605,7 +605,7 @@ function exportAtlasPNG() {
   ctx.textAlign='left';
   ctx.font='700 20px "Songti SC","SimSun",serif';
   ctx.fillStyle='#efe4c2';
-  ctx.fillText(`华夏图志 · ${byId('map-title').textContent}`,14,25,view.width-28);
+  ctx.fillText(`华夏数图 · ${byId('map-title').textContent}`,14,25,view.width-28);
   ctx.font='12px "PingFang SC",sans-serif';
   ctx.fillStyle='#b9c7b5';
   ctx.fillText(`${byId('map-kicker').textContent} · ${levelLabels[geography.level]}`,14,46,view.width-28);
@@ -624,7 +624,7 @@ function exportAtlasPNG() {
     dx+=text+25;
   }
   if (dy<=bottom+54) ctx.fillText(`近似比例尺 ${byId('scale-text').textContent}`,14,bottom+65);
-  out.toBlob(blob=>{ if (blob) downloadFile(blob,`华夏图志-${geographyName()}-${byId('map-kicker').textContent}.png`); },'image/png');
+  out.toBlob(blob=>{ if (blob) downloadFile(blob,`华夏数图-${geographyName()}-${byId('map-kicker').textContent}.png`); },'image/png');
 }
 
 function bindAtlasTools() {

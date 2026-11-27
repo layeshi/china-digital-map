@@ -107,7 +107,7 @@ function exportPoyang(station) {
   saveUrbanCSV([header,...rows.map(row=>[station.id,row.time,row.depth,row.sourceDepth,row.sourceStationId,
     ...row.sourceLonLat,...variables.map(item=>row[item.key]),
     row.reported?JSON.stringify(row.reported):'',row.sourceRows.join(' · ')])],
-    `华夏图志-鄱阳湖-${station.id}-${poyangStudy.year}年实测.csv`);
+    `华夏数图-鄱阳湖-${station.id}-${poyangStudy.year}年实测.csv`);
 }
 
 function bindPoyangStudy() {

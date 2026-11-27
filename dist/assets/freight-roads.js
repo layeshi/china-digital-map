@@ -288,7 +288,7 @@ function exportFreightRoads() {
   const rows=freightRoads.roads.map(row=>[row.id,freightRoadCode(row,'city'),getRegion(row.regionId)?.name,
     freightRoadCode(row,'county'),getRegion(row.districtId)?.name,row.ppm,row.routeCount,row.lengthKm]);
   saveUrbanCSV([['原路段编号','原地市代码','图册地市','原区县代码','图册区县',
-    '货车流量分配强度（ppm）','分配路线数','路段长度（公里）'],...rows],'华夏图志-干线货运分配路段.csv');
+    '货车流量分配强度（ppm）','分配路线数','路段长度（公里）'],...rows],'华夏数图-干线货运分配路段.csv');
 }
 
 function bindFreightRoads() {

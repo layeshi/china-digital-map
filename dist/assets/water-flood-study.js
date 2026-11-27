@@ -93,7 +93,7 @@ function exportFloodStudy(station) {
   const header=['原点号','原采样时间','采样水深（米）','经度','纬度',
     ...variables.map(item=>item.label+'（'+item.unit+'）'),'原表行'];
   saveUrbanCSV([header,...station.rows.map(row=>[row.sourceStationId,row.time,row.depthM,...station.lonLat,
-    ...variables.map(item=>row[item.key]),row.sourceRow])],`华夏图志-鄱阳湖丰水期-${station.sourceStationId}.csv`);
+    ...variables.map(item=>row[item.key]),row.sourceRow])],`华夏数图-鄱阳湖丰水期-${station.sourceStationId}.csv`);
 }
 
 function bindFloodStudy() {

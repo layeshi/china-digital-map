@@ -212,7 +212,7 @@ function downloadWaterStation(station) {
   const {month,rows}=waterStationPeriod(station);
   const header=['测站编号','测站名称','采样时间',...vars.map(item=>item.label+(item.unit?'（'+item.unit+'）':''))];
   const values=rows.map(row=>[station.id,station.name,row.time,...vars.map(item=>row[item.key]??row.reported?.[item.key])]);
-  saveUrbanCSV([header,...values],`华夏图志-${station.name}-${month}河川水质采样.csv`);
+  saveUrbanCSV([header,...values],`华夏数图-${station.name}-${month}河川水质采样.csv`);
 }
 
 function refreshWaterStationSelection() {
