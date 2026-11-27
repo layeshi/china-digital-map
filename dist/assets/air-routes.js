@@ -8,7 +8,7 @@ function activateAirRoutes() {
   if (airRouteState.data) { syncAirRouteSelection(); return; }
   if (airRouteState.loading) return;
   airRouteState.error=false;
-  airRouteState.loading=loadGzipData('offline-air-routes','assets/air-routes.bin?v=20')
+  airRouteState.loading=loadGzipData('offline-air-routes','assets/air-routes.bin?v=21')
     .then(data=>{
       airRouteState.data=data;
       syncAirRouteSelection();

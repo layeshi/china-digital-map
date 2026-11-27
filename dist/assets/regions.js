@@ -81,7 +81,7 @@ function refreshActiveRegions() {
     hazardState[layer].page=0;
     refreshHazards(layer);
   }
-  if (panelMode==='publicServices'&&statisticTopic()?.allLevels) {
+  if (panelMode==='publicServices'&&(statisticTopic()?.allLevels||statisticTopic()?.recordSources)) {
     publicServiceSelection.scopePage=0;
     renderPanel();
   }
@@ -275,16 +275,18 @@ function renderThemePicker() {
     <div>${Object.entries(airQualityTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const economyThemes=`<section class="theme-group" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
     <div><button type="button" data-theme="cityIndustry" aria-pressed="${layer==='cityIndustry'}"><strong>城市产业</strong><small>地市的代表行业与档案</small></button>
+    <button type="button" data-theme="urbanCenters" aria-pressed="${layer==='urbanCenters'}"><strong>城市聚居区</strong><small>2025 年 · 范围、人口与海拔</small></button>
     <button type="button" data-theme="powerPlants" aria-pressed="${layer==='powerPlants'}"><strong>历史电厂</strong><small>按能源类型和装机筛选</small></button>
     <button type="button" data-theme="pvTotal" aria-pressed="${energyLayers[layer]?.[0]==='pv'}"><strong>光伏装机</strong><small>2026 年前三季度</small></button>
-    <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>2024 年国家能源局监测</small></button></div></section>`;
+    <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>2024 年国家能源局监测</small></button>
+    ${Object.entries(countyEconomyTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const knowledgeThemes=`<section class="theme-group" style="--theme-color:#bec9dd"><h3>${icon('book')}科教与文化</h3>
     <div><button type="button" data-theme="knowledgeSites" aria-pressed="${layer==='knowledgeSites'}"><strong>地标名录</strong><small>高校、世界遗产与国家公园</small></button>
     <button type="button" data-theme="rdSpending" aria-pressed="${knowledgeMode()==='science'}"><strong>高校科研</strong><small>2023 年教育部统计</small></button>
     <button type="button" data-theme="libraryCount" aria-pressed="${knowledgeMode()==='culture'}"><strong>公共文化</strong><small>2024 年图书馆与国有博物馆</small></button></div></section>`;
   const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
     <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
-  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + airQualityThemes + Object.entries(indicatorGroups).filter(([key])=>key!=='airQuality').map(([key,group]) => {
+  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + airQualityThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy'].includes(key)).map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
@@ -379,6 +381,7 @@ function bindRegionFeatures() {
     else if (button.dataset.theme==='containerFlows') withinAirRoutes('containerFlows');
     else if (button.dataset.theme==='crop') withinCropMap();
     else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
+    else if (button.dataset.theme==='urbanCenters') withinUrbanCenters();
     else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);
     else if (isKnowledgeLayer(button.dataset.theme)) withinKnowledgeLayer(button.dataset.theme);
     else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);
