@@ -2,6 +2,9 @@
 
 const indicatorGroups = {
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
+  healthServices:{name:'医疗服务',icon:'building',colors:['#30404b','#365771','#477b91','#70a5aa','#b5ccbb']},
+  broadband:{name:'宽带通信',icon:'map',colors:['#37434b','#4b586f','#666f92','#8e93bd','#c0badc']},
+  welfare:{name:'社会服务',icon:'users',colors:['#44463b','#646847','#808254','#a1a26e','#d9c98e']},
   science:{name:'高校科研',icon:'book',colors:['#3b4658','#4d5d78','#657ca0','#889cc0','#b8c0e0']},
   culture:{name:'公共文化',icon:'building',colors:['#55404f','#78566a','#9a7083','#bf9099','#dec0ae']},
   energy: {name:'省级电力与可再生能源',icon:'map',colors:['#374c49','#57675c','#78846a','#b0aa75','#e0cd83']},
@@ -46,6 +49,7 @@ const energyRows = [
 const indicatorRows = [
   ...energyRows,
   ...knowledgeIndicatorRows,
+  ...publicServiceIndicatorRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
   ['population2022','population','年末常住人口','人',{province:'2022 年末 · 部分省份',city:'2022 年末 · 部分地市',county:'2022 年末 · 部分区县'},{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]}],
@@ -94,6 +98,7 @@ const indicatorSpecs = Object.fromEntries(indicatorRows.map(([key,group,name,uni
 const levelLabels = {province:'省级',city:'地市',county:'区县'};
 const countFormat = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:1});
 const detailFormat = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:2});
+const fullServiceNumber = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:4});
 
 function indicatorYear(spec,level) {
   return typeof spec.year === 'string' ? spec.year : spec.year[level];
@@ -106,5 +111,5 @@ function indicatorValue(value,spec,short = false) {
   if (spec.property === 'pop' && value >= 10000) return `${countFormat.format(value/10000)} 万人`;
   if (short && spec.unit==='千元' && value>=100000) return `${countFormat.format(value/100000)} 亿元`;
   if (spec.property === 'gdp' && short && value >= 10000) return `${countFormat.format(value/10000)} 万亿元`;
-  return `${(short ? countFormat : detailFormat).format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
+  return `${(isPublicServiceLayer(spec.property) ? fullServiceNumber : short ? countFormat : detailFormat).format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
 }

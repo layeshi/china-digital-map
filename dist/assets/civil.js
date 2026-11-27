@@ -23,7 +23,7 @@ async function initializeCivil() {
     const embedded = byId('offline-civil').content.querySelector('script');
     if (embedded) civil.data=JSON.parse(embedded.textContent);
     else {
-      const response=await fetch('assets/civil.json?v=11');
+      const response=await fetch('assets/civil.json?v=12');
       if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
       civil.data=await response.json();
     }

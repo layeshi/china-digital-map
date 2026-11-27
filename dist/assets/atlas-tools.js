@@ -68,7 +68,7 @@ function sourcesForIndicator(indicator,level,rows) {
   const matched=rows.filter(row=>Number.isFinite(row.metrics[prop]));
   const local=matched.filter(row=>row.localSources?.[prop]);
   const references=new Set(local.map(row=>row.localSources[prop]));
-  if (isImpactLayer(indicator) || isEnergyLayer(indicator) || isKnowledgeLayer(indicator)) return [...references];
+  if (isImpactLayer(indicator) || isEnergyLayer(indicator) || isKnowledgeLayer(indicator) || isPublicServiceLayer(indicator)) return [...references];
   if (indicator==='economy' && level==='province') return ['provincialGDP'];
   if (['economy','industry','services'].includes(indicator)) {
     if (level==='city' && (matched.length!==local.length || !matched.length)) references.add('cityEconomy');
@@ -112,7 +112,7 @@ function openIndicatorSource(key,level = geography.level,id = null) {
     <div><dt>时间或口径</dt><dd>${indicatorYear(meta,level)}</dd></div><div><dt>数据单位</dt><dd>${meta.unit||'比值'}</dd></div>
     <div><dt>${title} · ${levelLabels[level]}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
     ${visible!==nationwide?`<div><dt>全国 · ${levelLabels[level]}覆盖</dt><dd>${count(nationwide)} / ${nationwide.length} 有数据</dd></div>`:''}</dl>
-    <h3>计算口径</h3><p>${indicatorNotes[key]??(isEnergyLayer(key)?energyMetricNote(key):isKnowledgeLayer(key)?knowledgeMetricNote(key):'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。')}</p>
+    <h3>计算口径</h3><p>${indicatorNotes[key]??(isEnergyLayer(key)?energyMetricNote(key):isKnowledgeLayer(key)?knowledgeMetricNote(key):isPublicServiceLayer(key)?publicServiceMetricNote(key):'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。')}</p>
     <h3>来源</h3>${sourceRows.some(row=>Number.isFinite(row.metrics[meta.property]))?
       `<ul class="metric-sources">${sourcesForIndicator(key,level,sourceRows).filter(source=>atlasSources[source]).map(source=>sourceMarkup(atlasSources[source])).join('')}</ul>`:
       '<p>选定范围内暂无匹配记录。</p>'}`;
@@ -144,6 +144,7 @@ function sharedViewURL() {
     state.set('crop',cropView.active);
     state.set('cropMeasure',cropView.measure);
   }
+  if (isPublicServiceLayer(layer) && publicServiceSelection.focus!==null) state.set('publicServiceFocus',publicServiceSelection.focus);
   if (isKnowledgeLayer(layer)) {
     if (knowledge.focus!==null) state.set('knowledgeFocus',knowledge.focus);
     if (layer==='knowledgeSites') {
@@ -231,6 +232,10 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  if (isPublicServiceLayer(sharedLayer)) {
+    const record=getRegion(state.get('publicServiceFocus'));
+    publicServiceSelection.focus=record?.level===publicServiceTopics[publicServiceMode(sharedLayer)].level?record.id:null;
+  }
   if (isKnowledgeLayer(sharedLayer)) {
     const id=state.get('knowledgeFocus');
     if (sharedLayer==='knowledgeSites') {
@@ -328,6 +333,8 @@ function restoreSharedView() {
     explorer.focus=getRegion(state.get('focus'))?.id??null;
     restoreExplorerSettings(state);
     showPanel('explorer',true);
+  } else if (isPublicServiceLayer(sharedLayer) && state.get('panel')==='publicServices') {
+    showPanel('publicServices',true);
   } else if (isKnowledgeLayer(sharedLayer) && state.get('panel')==='knowledge') {
     showPanel('knowledge',true);
   } else if (sharedLayer==='cityIndustry' && state.get('panel')==='industries') {

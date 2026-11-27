@@ -268,8 +268,10 @@ function renderThemePicker() {
     <div><button type="button" data-theme="knowledgeSites" aria-pressed="${layer==='knowledgeSites'}"><strong>地标名录</strong><small>高校、世界遗产与国家公园</small></button>
     <button type="button" data-theme="rdSpending" aria-pressed="${knowledgeMode()==='science'}"><strong>高校科研</strong><small>2023 年教育部统计</small></button>
     <button type="button" data-theme="libraryCount" aria-pressed="${knowledgeMode()==='culture'}"><strong>公共文化</strong><small>2024 年图书馆与国有博物馆</small></button></div></section>`;
-  byId('theme-options').innerHTML = economyThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
-    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id));
+  const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
+    <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
+  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
+    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(publicServiceTopics).some(topic=>topic.defaultKey===id));
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
   }).join('');
@@ -357,6 +359,7 @@ function bindRegionFeatures() {
     if (button.dataset.theme==='railLink') withinRailLayer();
     else if (button.dataset.theme==='crop') withinCropMap();
     else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
+    else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);
     else if (isKnowledgeLayer(button.dataset.theme)) withinKnowledgeLayer(button.dataset.theme);
     else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);
     else if (button.dataset.theme==='climate') withinClimateLayer();
