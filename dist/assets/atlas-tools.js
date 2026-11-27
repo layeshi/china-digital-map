@@ -204,6 +204,12 @@ function sharedViewURL() {
       state.set('archiveYear',impact.archiveYear);
     }
   }
+  if (layer==='freightRoads') {
+    state.set('freightRoadMetric',freightRoads.metric);
+    if (freightRoads.province!=='all') state.set('freightRoadProvince',freightRoads.province);
+    if (freightRoads.focus) state.set('freightRoadFocus',freightRoads.focus);
+    if (freightRoads.page) state.set('freightRoadPage',freightRoads.page);
+  }
   if (layer==='surfaceWater') {
     state.set('waterYear',surfaceWater.year);
     state.set('waterMode',surfaceWater.mode);
@@ -277,6 +283,15 @@ function restoreSharedView() {
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
   const sharedLayer=state.get('layer');
+  if (sharedLayer==='freightRoads') {
+    const metric=state.get('freightRoadMetric'), province=state.get('freightRoadProvince'), focus=state.get('freightRoadFocus');
+    const page=Number(state.get('freightRoadPage'));
+    if (Object.hasOwn(freightRoadMetrics,metric)) freightRoads.metric=metric;
+    if (getRegion(province)?.level==='province') freightRoads.province=Number(province);
+    freightRoads.focus=/^\d{1,12}$/.test(focus??'')?focus:null;
+    freightRoads.page=Number.isSafeInteger(page)&&page>0?page:0;
+    if (freightRoads.data) refreshFreightRoads();
+  }
   if (sharedLayer==='surfaceWater') {
     const year=Number(state.get('waterYear'));
     const mode=state.get('waterMode'), focus=state.get('waterFocus'), date=state.get('waterDate');
@@ -432,6 +447,8 @@ function restoreSharedView() {
     showPanel('impact',true);
   } else if (sharedLayer==='airRoutes' && state.get('panel')==='airRoutes') {
     showPanel('airRoutes',true);
+  } else if (sharedLayer==='freightRoads' && state.get('panel')==='freightRoads') {
+    showPanel('freightRoads',true);
   } else if (sharedLayer==='surfaceWater' && state.get('panel')==='surfaceWater') {
     showPanel('surfaceWater',true);
   } else if (isUrbanLayer(sharedLayer) && state.get('panel')==='urbanCenters') {

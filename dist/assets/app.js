@@ -34,6 +34,7 @@ const layers = {
   mining: {title:'矿业用地',legend:'2019 年影像标绘',items:miningLegend},
   quake: {title:'历史地震',legend:'目录震级',items:quakeLegend},
   cyclone: {title:'历史热带气旋',legend:'轨迹记录',items:cycloneLegend},
+  freightRoads: {title:'干线货运分配路段',legend:'干线路网分配模型',items:[]},
   surfaceWater: {title:'地表水质',legend:'生态环境部年度监测',items:[]},
   waters: {title:'主要河流与湖泊', legend:'水系图例', items:[['#7bccdd','主要河流'], ['#4e8790','其他收录河流'], ['#54b5be','湖泊']]}
 };
@@ -86,6 +87,7 @@ function setup(data, image, adminData) {
   bindResources();
   bindUrbanCenters();
   bindSurfaceWater();
+  bindFreightRoads();
   bindCatalog();
   bindHazards();
   bindImpact();
@@ -197,7 +199,7 @@ function draw() {
   context.scale(scale,scale);
   context.imageSmoothingEnabled = true;
   context.drawImage(relief,0,0,atlas.width,atlas.height);
-  if (layer==='railLink' || layer==='airRoutes' || layer==='mining' || layer==='climate' || layer==='cityIndustry' || isUrbanLayer() || isPublicServiceLayer(layer) || isKnowledgeLayer(layer) || isEnergyLayer(layer) || isImpactLayer(layer) || isHazardLayer()) {
+  if (layer==='freightRoads' || layer==='railLink' || layer==='airRoutes' || layer==='mining' || layer==='climate' || layer==='cityIndustry' || isUrbanLayer() || isPublicServiceLayer(layer) || isKnowledgeLayer(layer) || isEnergyLayer(layer) || isImpactLayer(layer) || isHazardLayer()) {
     context.fillStyle='#12272b59';
     context.fillRect(0,0,atlas.width,atlas.height);
   }
@@ -238,6 +240,7 @@ function draw() {
 
   drawCivilLines();
   renderRegionBoundaries();
+  drawFreightRoads();
   drawExplorerOnMap();
   context.strokeStyle = geography.parent ? '#aab48d77' : waterBase ? '#c0ccae' : '#d6c798b8';
   context.lineWidth = (geography.parent ? .8 : 1.24)/scale;
@@ -333,7 +336,7 @@ function drawCityMarkers() {
   for (const city of candidates) {
     const px = x+city.x*scale;
     const py = y+city.y*scale;
-    const visible = citiesOn && !isTransportPointLayer() && layer!=='knowledgeSites' && layer!=='cityIndustry' && !isUrbanLayer() && layer!=='surfaceWater' && layer!=='powerPlants' && layer!=='railLink' && layer!=='airRoutes' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
+    const visible = citiesOn && !isTransportPointLayer() && layer!=='knowledgeSites' && layer!=='cityIndustry' && !isUrbanLayer() && layer!=='freightRoads' && layer!=='surfaceWater' && layer!=='powerPlants' && layer!=='railLink' && layer!=='airRoutes' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
     city.button.hidden = !visible;
     if (!visible) continue;
     const isSelected = city === selectedCity;
@@ -457,7 +460,11 @@ function updateLegend() {
     counts.push(...items.map(()=>0));
     const points=isTransportPointLayer();
     for (const region of points?transportPointRegions():geography.visible) counts[indicatorBin(region,spec)]++;
-    if (points) description=`城市代表点 · ${statisticTopic().family==='commuting'?indicatorYear(spec,geography.level):statisticTopic().period}`;
+    if (points) {
+      const topic=statisticTopic();
+      const period=['commuting','freight-city'].includes(topic.family)?indicatorYear(spec,geography.level):topic.period;
+      description=`${topic.pointLabel??'城市'}代表点 · ${period}`;
+    }
     title = spec.name;
     if (!points) description = `${levelLabels[geography.level]} · ${indicatorYear(spec,geography.level)}`;
   }
@@ -481,6 +488,7 @@ function updateLegend() {
   if (layer==='cityIndustry') items=cityIndustryLegend();
   if (isUrbanLayer()) description=urbanState.year+' 年'+(urbanPeriod()?.projected?'投影':'')+' · 点大小表示'+urbanMetricName(urbanState.metric);
   if (layer==='surfaceWater') ({description,items}=surfaceWaterLegend());
+  if (layer==='freightRoads') ({description,items}=freightRoadLegend());
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
   const portLegend=layer==='airRoutes'&&Boolean(airRouteDataset()?.pointsOnly);
@@ -514,6 +522,7 @@ function updateLegend() {
     ${layer==='cityIndustry'?'<button id="industry-show-panel" type="button">城市列表</button>':''}
     ${isUrbanLayer()?'<button id="urban-show-panel" type="button">聚居区列表</button>':''}
     ${layer==='surfaceWater'?'<button id="water-show-panel" type="button">年度水质数据</button>':''}
+    ${layer==='freightRoads'?'<button id="freight-road-show-panel" type="button">路段与来源</button>':''}
     ${isPublicServiceLayer(layer)?`<button id="public-service-show-panel" type="button">${statisticFamilyTab()}</button>`:''}
     ${isKnowledgeLayer(layer)?'<button id="knowledge-show-panel" type="button">科教文化</button>':''}
     ${isEnergyLayer(layer)?'<button id="energy-show-panel" type="button">电力专题</button>':''}
@@ -527,16 +536,18 @@ function updateLegend() {
     <div class="swatches">${items.map(([color,label],i) => spec ?
       `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bar:${counts[i]*100/maximum}%;--swatch:${color}"></b></button>` :
       `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>
+    ${layer==='freightRoads'?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">路网 © OpenStreetMap 贡献者</a>':''}
     ${ferryLegend?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">码头坐标 © OpenStreetMap 贡献者</a>':''}`;
 }
 function setLayer(next) {
   if (layer!==next) legendBand = null;
   layer = next;
   hexView.hover=null;
-  canvas.tabIndex=next==='airRoutes'||next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||next==='surfaceWater'||isUrbanLayer(next)||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
+  canvas.tabIndex=next==='freightRoads'||next==='airRoutes'||next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||next==='surfaceWater'||isUrbanLayer(next)||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
   canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':
     next==='cityIndustry'?'城市产业，回车查看地图中心附近城市':isEnergyLayer(next)?'电力专题，回车查看地图中心数据':
     next==='airRoutes'?'客货流向，回车查看地图中心线路':
+    next==='freightRoads'?'干线货运分配，回车查看地图中心附近的路段':
     next==='surfaceWater'?'地表水质，回车查看中心附近水体或统计城市':
     isUrbanLayer(next)?'城市聚居区，回车查看地图中心附近的聚居区':
     isPublicServiceLayer(next)?statisticFamilyName(next)+'，回车查看地图中心数据':
@@ -569,6 +580,9 @@ function setLayer(next) {
     activateUrbanCenters();
   }
   else if (panelMode==='urbanCenters') showPanel('details',false);
+  byId('freight-road-tab').hidden=next!=='freightRoads';
+  if (next==='freightRoads') activateFreightRoads();
+  else if (panelMode==='freightRoads') showPanel('details',false);
   byId('water-tab').hidden=next!=='surfaceWater';
   if (next==='surfaceWater') activateSurfaceWater();
   else if (panelMode==='surfaceWater') showPanel('details',false);
@@ -598,7 +612,7 @@ function setLayer(next) {
   }
   document.querySelectorAll('[data-layer]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.layer === layer)));
-  byId('themes').classList.toggle('theme-active',layer==='surfaceWater'||layer==='railLink'||layer==='airRoutes'||layer==='mining'||layer==='cityIndustry'||isUrbanLayer()||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
+  byId('themes').classList.toggle('theme-active',layer==='freightRoads'||layer==='surfaceWater'||layer==='railLink'||layer==='airRoutes'||layer==='mining'||layer==='cityIndustry'||isUrbanLayer()||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
   updateLegend();
   renderPanel();
   queueDraw();
@@ -647,6 +661,7 @@ function renderPanel() {
   else if (panelMode === 'industries') renderIndustryCities();
   else if (panelMode === 'urbanCenters') renderUrbanPanel();
   else if (panelMode === 'surfaceWater') renderSurfaceWater();
+  else if (panelMode === 'freightRoads') renderFreightRoads();
   else if (panelMode === 'energy') renderEnergyPanel();
   else if (panelMode === 'knowledge') renderKnowledgePanel();
   else if (panelMode === 'publicServices') renderPublicServices();
@@ -727,6 +742,12 @@ function drawMapTip(text,point) {
   tooltip.style.top=`${Math.min(view.height-30,point.y+15)}px`;
 }
 function updateHover(point) {
+  if (layer==='freightRoads') {
+    const road=hitFreightRoad(point);
+    clearHover();
+    if (road) drawMapTip(freightRoadName(road)+' · '+freightRoadValue(road),point);
+    return;
+  }
   if (layer==='surfaceWater') {
     const place=hitSurfaceWater(point);
     clearHover();
@@ -836,7 +857,8 @@ function release(event,click) {
     const cell = object ? null : hexAt(target.x,target.y);
     const region = transportPoint ?? (railNode || footprint || object || cell || historical || weather || affected || industry || facility
       ? null : isTransportPointLayer()?null:findRegion(target.x,target.y));
-    if (layer==='surfaceWater') openWaterPlace(hitSurfaceWater(point));
+    if (layer==='freightRoads') openFreightRoad(hitFreightRoad(point));
+    else if (layer==='surfaceWater') openWaterPlace(hitSurfaceWater(point));
     else if (air) selectAirRoute(air);
     else if (urban) openUrbanCenter(urban);
     else if (industry) openIndustryCity(industry);
@@ -877,6 +899,10 @@ canvas.addEventListener('keydown',event => {
   const target=worldAt(center.x,center.y);
   if (layer==='airRoutes') {
     selectAirRoute(hitAirRoute(center));
+    return;
+  }
+  if (layer==='freightRoads') {
+    openFreightRoad(hitFreightRoad(center));
     return;
   }
   if (layer==='surfaceWater') {
@@ -1038,7 +1064,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=25');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=26');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

@@ -288,11 +288,14 @@ function renderThemePicker() {
     <button type="button" data-theme="parkPlanning" aria-pressed="${layer==='knowledgeSites'&&knowledge.group==='park'}"><strong>国家公园规划</strong><small>首批五园的规划面积和分区</small></button>
     <button type="button" data-theme="rdSpending" aria-pressed="${knowledgeMode()==='science'}"><strong>高校科研</strong><small>2023 年教育部统计</small></button>
     <button type="button" data-theme="libraryCount" aria-pressed="${knowledgeMode()==='culture'}"><strong>公共文化</strong><small>2024 年图书馆与国有博物馆</small></button></div></section>`;
+  const freightCityThemes=`<section class="theme-group" style="--theme-color:#8ebcb2"><h3>${icon('map')}公路货运</h3>
+    <div><button type="button" data-theme="${freightCityTopics.roadFreightCity.defaultKey}" aria-pressed="${publicServiceMode()==='roadFreightCity'}"><strong>货运充电与干线</strong><small>${textHTML(freightCityTopics.roadFreightCity.period)}</small></button>
+    <button type="button" data-theme="freightRoads" aria-pressed="${layer==='freightRoads'}"><strong>干线货运分配路段</strong><small>按模型分配强度选取的路段</small></button></div></section>`;
   const commutingThemes=`<section class="theme-group" style="--theme-color:#87b8b4"><h3>${icon('map')}城市通勤</h3>
     <div><button type="button" data-theme="${commutingTopics.commuting.defaultKey}" aria-pressed="${publicServiceMode()==='commuting'}"><strong>主要城市通勤</strong><small>${textHTML(commutingTopics.commuting.period)}</small></button></div></section>`;
   const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
     <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
-  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + airQualityThemes + commutingThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy','commuting'].includes(key)).map(([key,group]) => {
+  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + airQualityThemes + commutingThemes + freightCityThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy','commuting','freightRoad'].includes(key)).map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
@@ -396,6 +399,7 @@ function bindRegionFeatures() {
     else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);
     else if (button.dataset.theme==='climate') withinClimateLayer();
     else if (button.dataset.theme==='surfaceWater') withinSurfaceWater();
+    else if (button.dataset.theme==='freightRoads') withinFreightRoads();
     else if (isImpactLayer(button.dataset.theme)) withinImpactLayer(button.dataset.theme);
     else if (isHazardLayer(button.dataset.theme)) withinHazardLayer(button.dataset.theme);
     else setLayer(button.dataset.theme);
