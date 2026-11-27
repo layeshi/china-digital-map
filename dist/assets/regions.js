@@ -159,6 +159,7 @@ function intersectsView(region, viewport) {
   return r>=x0 && b>=y0 && l<=x1 && t<=y1;
 }
 function renderAreaLayer() {
+  if (isTransportPointLayer()) return;
   const {width,height,scale} = view;
   const start = worldAt(0,0);
   const end = worldAt(width,height);
@@ -210,6 +211,7 @@ function renderRegionBoundaries() {
   }
 }
 function renderRegionCaptions() {
+  if (isTransportPointLayer()) return false;
   const {scale,x,y,width,height} = view;
   if (!indicatorSpecs[layer] && !geography.parent && geography.level==='province') return false;
   const font = width<600 ? 10 : 12;
@@ -247,7 +249,9 @@ function findRegion(x,y) {
 
 function renderThemePicker() {
   const railTheme=`<section class="theme-group" style="--theme-color:#d5b97f"><h3>${icon('map')}交通网络</h3>
-    <div><button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button></div></section>`;
+    <div><button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button>
+    ${Object.entries(transportTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}
+    <button type="button" data-theme="airRoutes" aria-pressed="${layer==='airRoutes'}"><strong>松山机场航段实绩</strong><small>2025 年 · 6 条公开航段</small></button></div></section>`;
   const resourceTheme=`<section class="theme-group" style="--theme-color:#e4b276"><h3>${icon('mountain')}资源与农业</h3>
     <div><button type="button" data-theme="crop" aria-pressed="${layer==='hex'&&hexView.metric==='crop'}"><strong>作物格网</strong><small>2020 年模型估计</small></button>
     <button type="button" data-theme="mining" aria-pressed="${layer==='mining'}"><strong>矿业用地</strong><small>2019 年影像标绘</small></button></div></section>`;
@@ -271,7 +275,7 @@ function renderThemePicker() {
   const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
     <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   byId('theme-options').innerHTML = economyThemes + publicServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + Object.entries(indicatorGroups).map(([key,group]) => {
-    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(publicServiceTopics).some(topic=>topic.defaultKey===id));
+    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
   }).join('');
@@ -357,6 +361,7 @@ function bindRegionFeatures() {
     if (!button) return;
     byId('theme-picker').close();
     if (button.dataset.theme==='railLink') withinRailLayer();
+    else if (button.dataset.theme==='airRoutes') withinAirRoutes();
     else if (button.dataset.theme==='crop') withinCropMap();
     else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
     else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);

@@ -101,16 +101,18 @@ function sourceMarkup(source) {
 function openIndicatorSource(key,level = geography.level,id = null) {
   const meta=indicatorSpecs[key];
   if (!meta) return;
-  const visible=level===geography.level?geography.visible:geography.byLevel.get(level);
-  const nationwide=geography.byLevel.get(level);
+  const points=isTransportPointLayer(key);
+  const nationwide=points?transportPointRegions(key):geography.byLevel.get(level);
+  const visible=points||level!==geography.level?nationwide:geography.visible;
   const region=id==null?null:getRegion(id);
   const sourceRows=region?[region]:visible;
   const count=rows=>rows.filter(row=>Number.isFinite(row.metrics[meta.property])).length;
-  const title=visible===nationwide?'全国':geographyName();
+  const title=points?'统计城市':visible===nationwide?'全国':geographyName();
+  const scopeLabel=points?'点位':levelLabels[level];
   byId('indicator-source-title').textContent=meta.name;
   byId('indicator-source-content').innerHTML=`<dl class="detail-lines">
     <div><dt>时间或口径</dt><dd>${indicatorYear(meta,level)}</dd></div><div><dt>数据单位</dt><dd>${meta.unit||'比值'}</dd></div>
-    <div><dt>${title} · ${levelLabels[level]}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
+    <div><dt>${title} · ${scopeLabel}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
     ${visible!==nationwide?`<div><dt>全国 · ${levelLabels[level]}覆盖</dt><dd>${count(nationwide)} / ${nationwide.length} 有数据</dd></div>`:''}</dl>
     <h3>计算口径</h3><p>${indicatorNotes[key]??(isEnergyLayer(key)?energyMetricNote(key):isKnowledgeLayer(key)?knowledgeMetricNote(key):isPublicServiceLayer(key)?publicServiceMetricNote(key):'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。')}</p>
     <h3>来源</h3>${sourceRows.some(row=>Number.isFinite(row.metrics[meta.property]))?
@@ -186,6 +188,10 @@ function sharedViewURL() {
   if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
   if (!citiesOn) state.set('cities','0');
   if (civil.active.size) state.set('objects',[...civil.active].join(','));
+  if (layer==='airRoutes') {
+    if (airRouteState.focus!==null) state.set('airRoute',airRouteState.focus);
+    if (airRouteState.metric!=='passengers') state.set('airMetric',airRouteState.metric);
+  }
   if (layer==='railLink') {
     if (rail.focus!=null) state.set('railCity',rail.focus);
     if (rail.direction==='in') state.set('railDir','in');
@@ -234,7 +240,7 @@ function restoreSharedView() {
   const sharedLayer=state.get('layer');
   if (isPublicServiceLayer(sharedLayer)) {
     const record=getRegion(state.get('publicServiceFocus'));
-    publicServiceSelection.focus=record?.level===publicServiceTopics[publicServiceMode(sharedLayer)].level?record.id:null;
+    publicServiceSelection.focus=record&&statisticRegionIsVisible(record,statisticTopic(sharedLayer))?record.id:null;
   }
   if (isKnowledgeLayer(sharedLayer)) {
     const id=state.get('knowledgeFocus');
@@ -308,6 +314,11 @@ function restoreSharedView() {
   if (mode==='crop' && /^[a-z]{4}$/.test(crop??'') && (!cropView.data || cropView.data.crops.some(item=>item.code===crop))) cropView.active=crop;
   const measure=state.get('cropMeasure');
   if (Object.hasOwn(cropMeasures,measure)) cropView.measure=measure;
+  if (sharedLayer==='airRoutes') {
+    const id=state.get('airRoute'), metric=state.get('airMetric');
+    airRouteState.focus=/^[A-Z]{3}-[A-Z]{3}$/.test(id??'')?id:null;
+    airRouteState.metric=airRouteColumns.includes(metric)?metric:'passengers';
+  }
   rail.focus=sharedLayer==='railLink'?state.get('railCity'):null;
   rail.direction=state.get('railDir')==='in'?'in':'out';
   refreshActiveRegions();
@@ -345,6 +356,8 @@ function restoreSharedView() {
     showPanel('climate',true);
   } else if (isImpactLayer(sharedLayer) && state.get('panel')==='impact') {
     showPanel('impact',true);
+  } else if (sharedLayer==='airRoutes' && state.get('panel')==='airRoutes') {
+    showPanel('airRoutes',true);
   } else if (sharedLayer==='railLink' && state.get('panel')==='rail') {
     showPanel('rail',true);
   } else if (sharedLayer && isHazardLayer(sharedLayer) && state.get('panel')==='history') {

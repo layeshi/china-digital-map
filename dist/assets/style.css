@@ -638,3 +638,10 @@ dialog::backdrop{background:#070f10bb}
 .service-results button:is(:hover,[aria-pressed=true]){background:linear-gradient(90deg,#544d3936 var(--service-start),#c9bd7a45 var(--service-start) var(--service-end),#544d3936 var(--service-end))}
 #public-service-content{padding-top:10px}
 .service-details-section h3{margin-top:16px;color:#d8cfa7}
+
+.side-tabs:has(#air-route-tab:not([hidden])){gap:5px;padding-inline:8px}
+.side-tabs:has(#air-route-tab:not([hidden])) button:not(.icon-button){padding-inline:3px;font-size:12px;white-space:nowrap}
+.side-tabs:has(#air-route-tab:not([hidden])) button:not(.icon-button) svg{display:none}
+
+.service-turnover{margin:10px 0;color:#cdddbc;font-size:13px}
+.service-turnover summary{cursor:pointer}

@@ -2,6 +2,8 @@
 
 const indicatorGroups = {
   population: {name:'人口',icon:'users',colors:['#344747','#476455','#63865e','#96a769','#ced691']},
+  transport:{name:'交通运输统计',icon:'map',colors:['#304a54','#457184','#6997a2','#96b8ac','#cee2bd']},
+  urbanRail:{name:'城市轨道交通',icon:'chart',colors:['#365765','#517f90','#77a6b6','#a5bdcc','#e4d8b3']},
   healthServices:{name:'医疗服务',icon:'building',colors:['#30404b','#365771','#477b91','#70a5aa','#b5ccbb']},
   broadband:{name:'宽带通信',icon:'map',colors:['#37434b','#4b586f','#666f92','#8e93bd','#c0badc']},
   welfare:{name:'社会服务',icon:'users',colors:['#44463b','#646847','#808254','#a1a26e','#d9c98e']},
@@ -50,6 +52,7 @@ const indicatorRows = [
   ...energyRows,
   ...knowledgeIndicatorRows,
   ...publicServiceIndicatorRows,
+  ...transportIndicatorRows,
   ...impactRows,
   ['population','population','常住人口','人',censusYear,{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]},'pop'],
   ['population2022','population','年末常住人口','人',{province:'2022 年末 · 部分省份',city:'2022 年末 · 部分地市',county:'2022 年末 · 部分区县'},{province:[2e7,4e7,6.5e7,9e7],city:[.75e6,2e6,4e6,8e6],county:[.1e6,.25e6,.5e6,1e6]}],

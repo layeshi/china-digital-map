@@ -1,0 +1,774 @@
+'use strict';
+
+const transportIndicatorRows = [
+  [
+    "roadPassengerTrips",
+    "transport",
+    "公路营业性客运量",
+    "万人次",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      19047,
+      30554,
+      37157,
+      58202
+    ]
+  ],
+  [
+    "roadPassengerTripsYoyPct",
+    "transport",
+    "公路营业性客运量同比",
+    "%",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      -6.3,
+      -2.8,
+      -1.7,
+      2.7
+    ]
+  ],
+  [
+    "waterPassengerTrips",
+    "transport",
+    "水路营业性客运量",
+    "万人次",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      182,
+      323,
+      714,
+      1532
+    ]
+  ],
+  [
+    "waterPassengerTripsYoyPct",
+    "transport",
+    "水路营业性客运量同比",
+    "%",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      -13.0,
+      -6.1,
+      2.5,
+      11.2
+    ]
+  ],
+  [
+    "roadFreightTons",
+    "transport",
+    "公路营业性货运量",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      48056,
+      116711,
+      164841,
+      214175
+    ]
+  ],
+  [
+    "roadFreightTonsYoyPct",
+    "transport",
+    "公路营业性货运量同比",
+    "%",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      1.3,
+      2.6,
+      3.8,
+      5.2
+    ]
+  ],
+  [
+    "waterFreightTons",
+    "transport",
+    "水路营业性货运量",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      6783,
+      18869,
+      30859,
+      104173
+    ]
+  ],
+  [
+    "waterFreightTonsYoyPct",
+    "transport",
+    "水路营业性货运量同比",
+    "%",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      -1.4,
+      1.5,
+      3.8,
+      7.9
+    ]
+  ],
+  [
+    "portCargoTons",
+    "transport",
+    "港口货物吞吐量合计",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      5027,
+      30616,
+      75656,
+      144862
+    ]
+  ],
+  [
+    "portForeignTradeCargoTons",
+    "transport",
+    "港口外贸货物吞吐量合计",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      168,
+      2153,
+      23069,
+      70588
+    ]
+  ],
+  [
+    "portContainerTeu",
+    "transport",
+    "港口集装箱吞吐量合计",
+    "万TEU",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      91,
+      314,
+      1197,
+      2952
+    ]
+  ],
+  [
+    "coastalPortCargoTons",
+    "transport",
+    "沿海港口货物吞吐量",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      59485,
+      73328,
+      81153,
+      177653
+    ]
+  ],
+  [
+    "coastalPortForeignTradeCargoTons",
+    "transport",
+    "沿海港口外贸货物吞吐量",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      22950,
+      30346,
+      47761,
+      70207
+    ]
+  ],
+  [
+    "coastalPortContainerTeu",
+    "transport",
+    "沿海港口集装箱吞吐量",
+    "万TEU",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      818,
+      1368,
+      2403,
+      5061
+    ]
+  ],
+  [
+    "inlandPortCargoTons",
+    "transport",
+    "内河港口货物吞吐量",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      1905,
+      8032,
+      28649,
+      44076
+    ]
+  ],
+  [
+    "inlandPortForeignTradeCargoTons",
+    "transport",
+    "内河港口外贸货物吞吐量",
+    "万吨",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      14,
+      168,
+      560,
+      2193
+    ]
+  ],
+  [
+    "inlandPortContainerTeu",
+    "transport",
+    "内河港口集装箱吞吐量",
+    "万TEU",
+    {
+      "province": "2025 年 · 省级",
+      "city": "仅列省级统计",
+      "county": "仅列省级统计"
+    },
+    [
+      6,
+      91,
+      191,
+      314
+    ]
+  ],
+  [
+    "metroOperatingLengthKm",
+    "urbanRail",
+    "运营线路总里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      44.83,
+      94.46,
+      165.85,
+      397.55
+    ]
+  ],
+  [
+    "metroSubwayLengthKm",
+    "urbanRail",
+    "地铁运营里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      74.28,
+      120.47,
+      198.4,
+      403.02
+    ]
+  ],
+  [
+    "metroRegionalRapidLengthKm",
+    "urbanRail",
+    "市域快轨运营里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      33.7,
+      46.38,
+      76.43,
+      115.33
+    ]
+  ],
+  [
+    "metroTramLengthKm",
+    "urbanRail",
+    "有轨电车运营里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      13.8,
+      20.76,
+      26.3,
+      39.8
+    ]
+  ],
+  [
+    "metroUndergroundLengthKm",
+    "urbanRail",
+    "地下线运营里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      45.84,
+      93.42,
+      181.9,
+      340.64
+    ]
+  ],
+  [
+    "metroGroundLengthKm",
+    "urbanRail",
+    "地面线运营里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      1.86,
+      13.4,
+      20.07,
+      44.59
+    ]
+  ],
+  [
+    "metroElevatedLengthKm",
+    "urbanRail",
+    "高架线运营里程",
+    "公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      7.31,
+      22.03,
+      42.1,
+      89.08
+    ]
+  ],
+  [
+    "metroStationCount",
+    "urbanRail",
+    "车站数",
+    "座",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      31.0,
+      60.0,
+      129.0,
+      259.0
+    ]
+  ],
+  [
+    "metroTransferStationCount",
+    "urbanRail",
+    "换乘站数",
+    "座",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      6.0,
+      15.0,
+      36.0,
+      59.0
+    ]
+  ],
+  [
+    "metroYardCount",
+    "urbanRail",
+    "车辆段或停车场数",
+    "座",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      6.0,
+      11.0,
+      19.0,
+      31.0
+    ]
+  ],
+  [
+    "metroPassengerTrips",
+    "urbanRail",
+    "全年客运量",
+    "万人次",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      4878.24,
+      14368.94,
+      40265.43,
+      113393.62
+    ]
+  ],
+  [
+    "metroDailyPassengerTrips",
+    "urbanRail",
+    "日均客运量",
+    "万人次",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      13.37,
+      39.37,
+      110.32,
+      310.67
+    ]
+  ],
+  [
+    "metroStationEntries",
+    "urbanRail",
+    "全年进站量",
+    "万人次",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      4270.89,
+      12339.12,
+      23548.33,
+      66704.36
+    ]
+  ],
+  [
+    "metroPassengerTurnover",
+    "urbanRail",
+    "客运周转量",
+    "万人次公里",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      44748.09,
+      110344.28,
+      256979.94,
+      929105.54
+    ]
+  ],
+  [
+    "metroPassengerIntensity",
+    "urbanRail",
+    "客运强度",
+    "万人次/公里·日",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      0.23,
+      0.45,
+      0.58,
+      0.82
+    ]
+  ],
+  [
+    "metroPassengerFlowDensity",
+    "urbanRail",
+    "客流密度",
+    "万人次公里/公里·日",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      2.25,
+      3.69,
+      4.41,
+      6.71
+    ]
+  ],
+  [
+    "metroMaxDailyLineTrips",
+    "urbanRail",
+    "线路最高日客运量",
+    "万人次",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      24.75,
+      44.17,
+      62.42,
+      119.05
+    ]
+  ],
+  [
+    "metroMaxDailyStationTrips",
+    "urbanRail",
+    "车站最高日乘降量",
+    "万人次",
+    {
+      "province": "2025 年 · 直辖城市点",
+      "city": "2025 年 · 城市轨道交通",
+      "county": "按运营统计城市列示"
+    },
+    [
+      15.85,
+      23.72,
+      35.37,
+      44.85
+    ]
+  ]
+];
+
+const transportTopics = {
+  "roadWater": {
+    "label": "公路水路",
+    "period": "2025 年",
+    "family": "transport",
+    "level": "province",
+    "points": false,
+    "scope": null,
+    "summaryId": 100000,
+    "defaultKey": "roadFreightTons",
+    "keys": [
+      "roadPassengerTrips",
+      "roadPassengerTripsYoyPct",
+      "waterPassengerTrips",
+      "waterPassengerTripsYoyPct",
+      "roadFreightTons",
+      "roadFreightTonsYoyPct",
+      "waterFreightTons",
+      "waterFreightTonsYoyPct"
+    ],
+    "regions": []
+  },
+  "ports": {
+    "label": "港口吞吐",
+    "period": "2025 年",
+    "family": "transport",
+    "level": "province",
+    "points": false,
+    "scope": null,
+    "summaryId": 100000,
+    "defaultKey": "portCargoTons",
+    "keys": [
+      "portCargoTons",
+      "portForeignTradeCargoTons",
+      "portContainerTeu",
+      "coastalPortCargoTons",
+      "coastalPortForeignTradeCargoTons",
+      "coastalPortContainerTeu",
+      "inlandPortCargoTons",
+      "inlandPortForeignTradeCargoTons",
+      "inlandPortContainerTeu"
+    ],
+    "regions": []
+  },
+  "metro": {
+    "label": "城市轨道",
+    "period": "2025 年 · 城市轨道交通",
+    "family": "transport",
+    "level": "city",
+    "points": true,
+    "scope": null,
+    "summaryId": 100000,
+    "defaultKey": "metroOperatingLengthKm",
+    "keys": [
+      "metroOperatingLengthKm",
+      "metroSubwayLengthKm",
+      "metroRegionalRapidLengthKm",
+      "metroTramLengthKm",
+      "metroUndergroundLengthKm",
+      "metroGroundLengthKm",
+      "metroElevatedLengthKm",
+      "metroStationCount",
+      "metroTransferStationCount",
+      "metroYardCount",
+      "metroPassengerTrips",
+      "metroDailyPassengerTrips",
+      "metroStationEntries",
+      "metroPassengerTurnover",
+      "metroPassengerIntensity",
+      "metroPassengerFlowDensity",
+      "metroMaxDailyLineTrips",
+      "metroMaxDailyStationTrips"
+    ],
+    "regions": [
+      110000,
+      310000,
+      120000,
+      500000,
+      440100,
+      440300,
+      420100,
+      320100,
+      210100,
+      220100,
+      210200,
+      510100,
+      610100,
+      230100,
+      320500,
+      410100,
+      530100,
+      330100,
+      440600,
+      430100,
+      330200,
+      320200,
+      360100,
+      620100,
+      370200,
+      320800,
+      350100,
+      441900,
+      450100,
+      340100,
+      130100,
+      520100,
+      350200,
+      650100,
+      330300,
+      370100,
+      320400,
+      320300,
+      150100,
+      620500,
+      460200,
+      140100,
+      430200,
+      511500,
+      410300,
+      330400,
+      330600,
+      532600,
+      340200,
+      350700,
+      330700,
+      320600,
+      331000,
+      420200,
+      320900,
+      532500,
+      341100,
+      411000
+    ]
+  }
+};
+
+const transportMetricNotes = {
+  "roadPassengerTrips": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "roadPassengerTripsYoyPct": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "waterPassengerTrips": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "waterPassengerTripsYoyPct": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "roadFreightTons": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "roadFreightTonsYoyPct": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "waterFreightTons": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "waterFreightTonsYoyPct": "2025 年 1—12 月累计量和同比来自交通运输部年度运输量原表。全国及分省按表保留，空格记为 null。",
+  "portCargoTons": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "portForeignTradeCargoTons": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "portContainerTeu": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "coastalPortCargoTons": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "coastalPortForeignTradeCargoTons": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "coastalPortContainerTeu": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "inlandPortCargoTons": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "inlandPortForeignTradeCargoTons": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "inlandPortContainerTeu": "2025 年全年累计。全国直接取原表发布值。21 个省区市有沿海或内河省级行，省级合计按已列报分组求和。",
+  "metroOperatingLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroSubwayLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroRegionalRapidLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroTramLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroUndergroundLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroGroundLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroElevatedLengthKm": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroStationCount": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroTransferStationCount": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroYardCount": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroPassengerTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroDailyPassengerTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroStationEntries": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroPassengerTurnover": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroPassengerIntensity": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroPassengerFlowDensity": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroMaxDailyLineTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。",
+  "metroMaxDailyStationTrips": "2025 年协会全制式城市轨道交通统计。城市点使用主要行政区标签位置，表示运营统计城市。"
+};
+

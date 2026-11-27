@@ -21,6 +21,7 @@ const layers = {
     ['#688348','平原'], ['#496c49','丘陵'], ['#ab8d58','干旱盆地'], ['#928564','山地高原'], ['#c9bfa4','高山']]},
   hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   railLink: {title:'铁路直达联系',legend:'计划班次',items:railLegend},
+  airRoutes: {title:'松山机场航段实绩',legend:'2025 年 · 全年双向合计',items:[['#8cd7e1','公开航段'],['#f1d694','台北松山机场']]},
   knowledgeSites: {title:'科教文化地标',legend:'名录代表点',items:[]},
   cityIndustry: {title:'城市产业',legend:'2020 年七普长表 · 特色行业分组',items:[]},
   powerPlants: {title:'历史电厂名录',legend:'世界资源研究所 · 2021 年发布',items:[]},
@@ -87,6 +88,7 @@ function setup(data, image, adminData) {
   bindEnergy();
   bindKnowledge();
   bindPublicServices();
+  bindAirRoutes();
   bindAtlasTools();
   bindCivil();
   setLayer('terrain');
@@ -188,7 +190,7 @@ function draw() {
   context.scale(scale,scale);
   context.imageSmoothingEnabled = true;
   context.drawImage(relief,0,0,atlas.width,atlas.height);
-  if (layer==='railLink' || layer==='mining' || layer==='climate' || layer==='cityIndustry' || isPublicServiceLayer(layer) || isKnowledgeLayer(layer) || isEnergyLayer(layer) || isImpactLayer(layer) || isHazardLayer()) {
+  if (layer==='railLink' || layer==='airRoutes' || layer==='mining' || layer==='climate' || layer==='cityIndustry' || isPublicServiceLayer(layer) || isKnowledgeLayer(layer) || isEnergyLayer(layer) || isImpactLayer(layer) || isHazardLayer()) {
     context.fillStyle='#12272b59';
     context.fillRect(0,0,atlas.width,atlas.height);
   }
@@ -236,7 +238,7 @@ function draw() {
   drawMining();
   drawImpactAreas();
 
-  if (hovered) {
+  if (hovered && !isTransportPointLayer()) {
     context.fillStyle = '#f7eed01c';
     context.fill(getRegionPath(hovered),'evenodd');
     context.strokeStyle = '#f4df95dc';
@@ -264,6 +266,8 @@ function draw() {
   drawEnergyPlants();
   drawKnowledgeSites();
   drawIndustryCities();
+  drawTransportPoints();
+  drawAirRoutes();
   context.setTransform(1,0,0,1,0,0);
   drawCityMarkers();
   drawMini();
@@ -319,7 +323,7 @@ function drawCityMarkers() {
   for (const city of candidates) {
     const px = x+city.x*scale;
     const py = y+city.y*scale;
-    const visible = citiesOn && layer!=='knowledgeSites' && layer!=='cityIndustry' && layer!=='powerPlants' && layer!=='railLink' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
+    const visible = citiesOn && !isTransportPointLayer() && layer!=='knowledgeSites' && layer!=='cityIndustry' && layer!=='powerPlants' && layer!=='railLink' && layer!=='airRoutes' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
     city.button.hidden = !visible;
     if (!visible) continue;
     const isSelected = city === selectedCity;
@@ -441,9 +445,11 @@ function updateLegend() {
     const captions = ['＜'+fmt(breaks[0]),...breaks.slice(1).map((end,i) => fmt(breaks[i])+'–'+fmt(end)),'≥'+fmt(breaks.at(-1))];
     items = indicatorGroups[spec.group].colors.map((color,i) => [color,captions[i]]).concat([['#626b65','暂无数据']]);
     counts.push(...items.map(()=>0));
-    for (const region of geography.visible) counts[indicatorBin(region,spec)]++;
+    const points=isTransportPointLayer();
+    for (const region of points?transportPointRegions():geography.visible) counts[indicatorBin(region,spec)]++;
+    if (points) description=`城市点位 · ${statisticTopic().period}`;
     title = spec.name;
-    description = `${levelLabels[geography.level]} · ${indicatorYear(spec,geography.level)}`;
+    if (!points) description = `${levelLabels[geography.level]} · ${indicatorYear(spec,geography.level)}`;
   }
   const maximum=Math.max(1,...counts);
   byId('map-kicker').textContent = title;
@@ -465,14 +471,16 @@ function updateLegend() {
   if (layer==='cityIndustry') items=cityIndustryLegend();
   if (layer==='powerPlants') items=powerPlantLegend();
   if (layer==='knowledgeSites') items=knowledgeSiteLegend();
+  if (layer==='airRoutes' && airRouteMetric()) description='2025 年 · 线宽表示'+airRouteMetric().name;
   const hexStatus=layer==='hex'?hexLegendStatus():null;
-  map.classList.toggle('dense-legend',layer==='railLink'||layer==='cityIndustry'||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
+  map.classList.toggle('dense-legend',layer==='railLink'||layer==='airRoutes'||layer==='cityIndustry'||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric!=='elevation'));
   map.classList.toggle('crop-legend',layer==='hex'&&hexView.metric==='crop');
   const legendTitle=layer==='hex'?hexStatus:layer==='railLink'?`${railDate()} · 计划直达车次数`:isHazardLayer()?hazardLegendTitle(layer):description;
   byId('legend').innerHTML = `<div class="legend-title"><strong${layer==='hex'?' id="hex-spacing"':''}>${legendTitle}</strong>${spec?`<button type="button" data-metric-source="${layer}">查看口径</button>`:''}
     ${layer==='railLink'?'<button id="rail-show-panel" type="button">班次明细</button>':''}
+    ${layer==='airRoutes'?'<button id="air-routes-show-panel" type="button">航段实绩</button>':''}
     ${layer==='cityIndustry'?'<button id="industry-show-panel" type="button">城市列表</button>':''}
-    ${isPublicServiceLayer(layer)?'<button id="public-service-show-panel" type="button">公共服务</button>':''}
+    ${isPublicServiceLayer(layer)?`<button id="public-service-show-panel" type="button">${statisticFamily()==='transport'?'交通运行':'公共服务'}</button>`:''}
     ${isKnowledgeLayer(layer)?'<button id="knowledge-show-panel" type="button">科教文化</button>':''}
     ${isEnergyLayer(layer)?'<button id="energy-show-panel" type="button">电力专题</button>':''}
     ${layer==='climate'?'<button id="climate-show-panel" type="button">城市与月份</button>':''}
@@ -490,10 +498,11 @@ function setLayer(next) {
   if (layer!==next) legendBand = null;
   layer = next;
   hexView.hover=null;
-  canvas.tabIndex=next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
+  canvas.tabIndex=next==='airRoutes'||next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
   canvas.setAttribute('aria-label',next==='mining'?'矿业用地，回车查看地图中心附近图斑':next==='hex'?'六角格，回车查看地图中心格点':
     next==='cityIndustry'?'城市产业，回车查看地图中心附近城市':isEnergyLayer(next)?'电力专题，回车查看地图中心数据':
-    isPublicServiceLayer(next)?'医疗与公共服务，回车查看地图中心数据':
+    next==='airRoutes'?'松山机场航段，回车查看地图中心航段':
+    isPublicServiceLayer(next)?statisticFamilyName(next)+'，回车查看地图中心数据':
     isKnowledgeLayer(next)?'科教与文化，回车查看地图中心数据':
     next==='climate'?'城市气象，回车查看地图中心附近城市':next==='disasterCases'?'典型灾害，回车查看地图中心所在省份':
     isHazardLayer(next)?'历史记录地图，回车查看地图中心附近记录':'六角地形底图');
@@ -506,6 +515,9 @@ function setLayer(next) {
   byId('rail-tab').hidden=next!=='railLink';
   if (next==='railLink') activateRail();
   if (next!=='railLink' && panelMode==='rail') showPanel('details',false);
+  byId('air-route-tab').hidden=next!=='airRoutes';
+  if (next==='airRoutes') activateAirRoutes();
+  else if (panelMode==='airRoutes') showPanel('details',false);
   byId('history-tab').hidden=!isHazardLayer(next);
   if (isHazardLayer(next)) {
     activateHazard(next);
@@ -514,7 +526,10 @@ function setLayer(next) {
   byId('city-industry-tab').hidden=next!=='cityIndustry';
   if (next!=='cityIndustry' && panelMode==='industries') showPanel('details',false);
   byId('public-service-tab').hidden=!isPublicServiceLayer(next);
-  if (isPublicServiceLayer(next)) activatePublicServices();
+  if (isPublicServiceLayer(next)) {
+    byId('public-service-tab').textContent=statisticFamily(next)==='transport'?'交通运行':'公共服务';
+    activatePublicServices();
+  }
   else if (panelMode==='publicServices') showPanel('details',false);
   byId('knowledge-tab').hidden=!isKnowledgeLayer(next);
   if (isKnowledgeLayer(next)) activateKnowledge();
@@ -536,7 +551,7 @@ function setLayer(next) {
   }
   document.querySelectorAll('[data-layer]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.layer === layer)));
-  byId('themes').classList.toggle('theme-active',layer==='railLink'||layer==='mining'||layer==='cityIndustry'||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
+  byId('themes').classList.toggle('theme-active',layer==='railLink'||layer==='airRoutes'||layer==='mining'||layer==='cityIndustry'||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
   updateLegend();
   renderPanel();
   queueDraw();
@@ -578,6 +593,7 @@ function renderPanel() {
   panelBody.scrollTop = 0;
   if (panelMode === 'ranking') renderRanking();
   else if (panelMode === 'rail') renderRailPanel();
+  else if (panelMode === 'airRoutes') renderAirRoutesPanel();
   else if (panelMode === 'history') renderHazardPanel();
   else if (panelMode === 'climate') renderClimatePanel();
   else if (panelMode === 'impact') renderImpactPanel();
@@ -655,7 +671,19 @@ function pointFor(event) {
 function targetIsControl(event) {
   return Boolean(event.target.closest('button'));
 }
+function drawMapTip(text,point) {
+  tooltip.textContent=text;
+  tooltip.hidden=false;
+  tooltip.style.left=`${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
+  tooltip.style.top=`${Math.min(view.height-30,point.y+15)}px`;
+}
 function updateHover(point) {
+  const air=hitAirRoute(point);
+  if (air) {
+    clearHover();
+    drawMapTip(airRouteName(air)+' · '+airRouteStandardValue(air[airRouteState.metric]),point);
+    return;
+  }
   const screen = worldAt(point.x,point.y);
   const railNode=hitRail(point);
   const historical=hitHazard(screen.x,screen.y);
@@ -664,9 +692,11 @@ function updateHover(point) {
   const weather=hitClimate(point);
   const affected=hitImpactArea(screen.x,screen.y);
   const footprint=hitMining(screen.x,screen.y);
-  const object = railNode || footprint || historical || weather || affected || industry || facility ? null : hitCivil(point);
+  const transportPoint=hitTransportPoint(point);
+  const object = railNode || footprint || historical || weather || affected || industry || facility || transportPoint ? null : hitCivil(point);
   const cell = object ? null : hexAt(screen.x,screen.y);
-  const province = affected ?? (railNode || footprint || object || cell || historical || weather || industry || facility ? null : findRegion(screen.x,screen.y));
+  const province = transportPoint ?? affected ?? (railNode || footprint || object || cell || historical || weather || industry || facility
+    ? null : isTransportPointLayer()?null:findRegion(screen.x,screen.y));
   if (!railNode && !footprint && !province && !object && !cell && !historical && !weather && !industry && !facility) { clearHover(); return; }
   hoverHex(cell);
   hoverMining(footprint);
@@ -674,10 +704,7 @@ function updateHover(point) {
   if (comparingActive()) setExplorerHover(province?.id??null);
   const spec = indicatorSpecs[layer];
   const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
-  tooltip.textContent = industry?industryCityTip(industry):facility?civilTip(facility):weather?climateTip(weather):affected?`${affected.name} · 典型灾害`:historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more;
-  tooltip.hidden = false;
-  tooltip.style.left = `${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
-  tooltip.style.top = `${Math.min(view.height-30,point.y+15)}px`;
+  drawMapTip(industry?industryCityTip(industry):facility?civilTip(facility):weather?climateTip(weather):affected?`${affected.name} · 典型灾害`:historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more,point);
 }
 const contacts = new Map();
 let gesture;
@@ -733,6 +760,7 @@ function release(event,click) {
   if (!contacts.has(event.pointerId)) return;
   if (click && contacts.size === 1 && !gesture.moved) {
     const point = pointFor(event);
+    const air=hitAirRoute(point);
     const target = worldAt(point.x,point.y);
     const railNode=hitRail(point);
     const historical=hitHazard(target.x,target.y);
@@ -741,10 +769,13 @@ function release(event,click) {
     const weather=hitClimate(point);
     const affected=hitImpactArea(target.x,target.y);
     const footprint=hitMining(target.x,target.y);
-    const object = railNode || footprint || historical || weather || affected || industry || facility ? null : hitCivil(point);
+    const transportPoint=hitTransportPoint(point);
+    const object = railNode || footprint || historical || weather || affected || industry || facility || transportPoint ? null : hitCivil(point);
     const cell = object ? null : hexAt(target.x,target.y);
-    const region = railNode || footprint || object || cell || historical || weather || affected || industry || facility ? null : findRegion(target.x,target.y);
-    if (industry) openIndustryCity(industry);
+    const region = transportPoint ?? (railNode || footprint || object || cell || historical || weather || affected || industry || facility
+      ? null : isTransportPointLayer()?null:findRegion(target.x,target.y));
+    if (air) selectAirRoute(air);
+    else if (industry) openIndustryCity(industry);
     else if (facility) {
       if (layer==='powerPlants') openEnergyPlant(facility); else openKnowledgeSite(facility);
     }
@@ -780,12 +811,16 @@ canvas.addEventListener('keydown',event => {
   if (event.repeat) return;
   const center={x:view.width/2,y:view.height/2};
   const target=worldAt(center.x,center.y);
+  if (layer==='airRoutes') {
+    selectAirRoute(hitAirRoute(center));
+    return;
+  }
   if (layer==='cityIndustry') {
     openIndustryCity(hitIndustryCity(center));
     return;
   }
   if (isPublicServiceLayer(layer)) {
-    openPublicServiceRegion(findRegion(target.x,target.y));
+    openPublicServiceRegion(isTransportPointLayer()?hitTransportPoint(center):findRegion(target.x,target.y));
     return;
   }
   if (isKnowledgeLayer(layer)) {
@@ -931,7 +966,7 @@ async function loadGzipData(templateId,url) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions.bin?v=12');
+const adminData = loadGzipData('offline-regions','assets/regions.bin?v=13');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);
