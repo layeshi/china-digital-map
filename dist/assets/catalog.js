@@ -27,7 +27,7 @@ function prepareCatalog() {
   catalogState.error=false;
   catalogState.load=Promise.resolve().then(async()=>{
     const embed=byId('offline-catalog').content.querySelector('script');
-    const data=embed?JSON.parse(embed.textContent):await fetch('assets/catalog.json?v=38').then(response=>{
+    const data=embed?JSON.parse(embed.textContent):await fetch('assets/catalog.json?v=39').then(response=>{
       if (!response.ok) throw new Error('数据目录载入失败');
       return response.json();
     });

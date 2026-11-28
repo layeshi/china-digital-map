@@ -73,8 +73,7 @@ function refreshUrbanCenters() {
   urbanState.page=Math.min(urbanState.page,Math.max(0,Math.ceil(urbanState.items.length/urbanPageSize)-1));
 }
 
-function activateUrbanCenters(retry=false) {
-  const state=urbanState;
+function activateUrbanCenters(retry=false,state=urbanState) {
   if (state.data||state.loading||state.error&&!retry) return;
   state.error=false;
   const year=state.year;
@@ -93,6 +92,7 @@ function activateUrbanCenters(retry=false) {
   }).finally(()=>{
     if (state.loading!==request) return;
     state.loading=null;
+    if (state===urbanFixed) refreshCityArchive();
     if (!isUrbanLayer()||urbanState!==state) return;
     updateLegend();
     if (panelMode==='urbanCenters') renderUrbanPanel();
@@ -106,8 +106,8 @@ function withinUrbanCenters(next='urbanCenters') {
   showPanel('urbanCenters');
 }
 
-function urbanOutline(entry) {
-  if (!urbanState.paths.has(entry.id)) {
+function urbanOutline(entry,state=urbanState) {
+  if (!state.paths.has(entry.id)) {
     const outline=new Path2D();
     for (const polygon of entry.parts) {
       for (const ring of polygon) {
@@ -116,9 +116,9 @@ function urbanOutline(entry) {
         outline.closePath();
       }
     }
-    urbanState.paths.set(entry.id,outline);
+    state.paths.set(entry.id,outline);
   }
-  return urbanState.paths.get(entry.id);
+  return state.paths.get(entry.id);
 }
 
 function drawUrbanCenters() {

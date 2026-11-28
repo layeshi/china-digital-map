@@ -86,6 +86,8 @@ const indicatorRows = [
   ['retail','economy','社会消费品零售总额','亿元','2022 年 · 部分市县',{province:[5000,10000,20000,40000],city:[300,1000,3000,7000],county:[40,100,250,550]}],
   ['budgetRevenue','economy','一般公共预算收入','亿元','2022 年 · 部分市县',{province:[800,2500,5000,9000],city:[70,150,400,1000],county:[8,25,60,130]}],
   ['budgetExpenditure','economy','一般公共预算支出','亿元','2022 年 · 部分市县',{province:[2000,4000,6500,10000],city:[100,250,500,1200],county:[20,40,70,150]}],
+  ['agricultureJobs','economy','农林牧渔就业占比','%',censusYear+'长表',[5,15,30,50]],
+  ['knowledgeJobs','economy','知识服务就业占比','%',censusYear+'长表',[4,7,10,15]],
   ['manufacturing','economy','制造业就业占比','%',censusYear+'长表',[5,12,20,30]],
   ['information','economy','信息技术行业就业占比','%',censusYear+'长表',[.5,1,2,4]],
   ['healthcare','living','卫生和社会工作就业占比','%',censusYear+'长表',[1,2,3,5]],

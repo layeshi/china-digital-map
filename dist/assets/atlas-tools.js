@@ -49,6 +49,8 @@ const indicatorNotes = {
   incomeAll:'统计年鉴报告的全体居民人均可支配收入，采用当年名义值。',
   incomeUrban:'统计年鉴报告的城镇居民人均可支配收入，采用当年名义值。',
   incomeRural:'统计年鉴报告的农村居民人均可支配收入，采用当年名义值。',
+  agricultureJobs:'农林牧渔业就业人数除以七普长表有行业记录的就业人数。',
+  knowledgeJobs:'信息传输、软件和信息技术服务业，科学研究和技术服务业，以及教育三项就业人数之和，除以七普长表有行业记录的就业人数。',
   manufacturing:'制造业就业人数占普查长表中有行业记录的就业人数的比重。',
   information:'信息传输、软件和信息技术服务业就业人数占普查长表中有行业记录的就业人数的比重。',
   healthcare:'卫生和社会工作就业人数占普查长表中有行业记录的就业人数的比重。',
@@ -107,7 +109,7 @@ function openIndicatorSource(key,level = geography.level,id = null) {
   const visible=points||level!==geography.level?nationwide:geography.visible;
   const region=id==null?null:getRegion(id);
   const sourceRows=region?[region]:visible;
-  const nationwideCount = !points && geography.coverage?.[level];
+  const nationwideCount = !points && !['agricultureJobs','knowledgeJobs'].includes(key) && geography.coverage?.[level];
   const count=rows=>rows===nationwide && nationwideCount ? (nationwideCount[meta.property]??0) :
     rows.filter(row=>Number.isFinite(row.metrics[meta.property])).length;
   const title=points?'统计城市':visible===nationwide?'全国':geographyName();
@@ -251,10 +253,17 @@ function sharedViewURL() {
     if (surfaceWater.focus) state.set('waterFocus',surfaceWater.focus);
   }
   if (legendBand!==null) state.set('band',legendBand);
+  if (legendRange) state.set('values',legendRange.join(','));
+  if (sidebar.hidden) state.set('closed','1');
   if (selected?.type==='region') state.set('region',selected.index);
   if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
+  if (!sidebar.hidden && panelMode==='details' && cityArchive.region===selectedRegion()?.id && cityArchive.focus) {
+    state.set('cityKind',cityArchive.focus.kind);
+    state.set('cityPoint',cityArchive.focus.id);
+  }
   if (!citiesOn) state.set('cities','0');
   if (civil.active.size) state.set('objects',[...civil.active].join(','));
+  if (civil.disabled.size) state.set('hideObjects',[...civil.disabled].join(','));
   if (layer==='airRoutes') {
     if (airRouteState.focus!==null) state.set('airRoute',airRouteState.focus);
     if (airRouteState.metric!=='passengers') state.set('airMetric',airRouteState.metric);
@@ -262,6 +271,7 @@ function sharedViewURL() {
     if (airRouteState.scope==='songshan' && airRouteState.year!==2025) state.set('airYear',airRouteState.year);
     if (airRouteState.scope==='rail-freight') {
       if (airRouteState.railRegion) state.set('railFreightRegion',airRouteState.railRegion);
+      if (airRouteState.railPartner) state.set('railFreightPartner',airRouteState.railPartner);
       if (airRouteState.railDirection==='in') state.set('railFreightDirection','in');
       if (airRouteState.railYear!==2024) state.set('railFreightYear',airRouteState.railYear);
     }
@@ -285,6 +295,7 @@ function sharedViewURL() {
   }
   state.set('at',[center.x.toFixed(3),center.y.toFixed(3),(view.scale/view.min).toFixed(4)].join(','));
   if (panelMode!=='details') state.set('panel',panelMode);
+  if (panelMode==='ranking') state.set('rank',geography.rankingLayer);
   if (explorerActive()) {
     if (dashboardActive()) {
       state.set('analysis','dashboard');
@@ -302,6 +313,8 @@ function sharedViewURL() {
 }
 
 function restoreSharedView() {
+  if (!atlas) return;
+  clearTimeout(viewHistory.timer);
   const state=new URLSearchParams(location.hash.slice(1));
   if (state.get('map')!=='1') return;
   const sharedLevel=state.get('level');
@@ -311,9 +324,22 @@ function restoreSharedView() {
   geography.parent=parent && order.indexOf(parent.level)<order.indexOf(geography.level) ? parent : null;
   const region=getRegion(state.get('region'));
   const city=atlas.cities.findIndex(item=>item.name===state.get('city'));
-  selected=region?{type:'region',index:region.id}:{type:'city',index:city<0?0:city};
+  const legacyRegion=city<0?null:geography.cityMarkers.get(atlas.cities[city].name);
+  const target=region??legacyRegion;
+  selected=target?{type:'region',index:target.id}:null;
+  cityArchive.returnView=null;
+  cityArchive.previous=null;
+  cityArchive.region=target?.id??null;
+  cityArchive.focus=null;
+  cityArchive.open.clear();
+  const cityKind=state.get('cityKind'), cityPoint=state.get('cityPoint');
+  if (strategyCities.has(target?.id) && ['facility','settlement'].includes(cityKind) && cityPoint?.length<=100) {
+    cityArchive.focus={kind:cityKind,id:cityPoint};
+    cityArchive.open.add(cityKind);
+  }
   citiesOn=state.get('cities')!=='0';
   civil.active = new Set((state.get('objects')??'').split(',').filter(key=>Object.hasOwn(civilLayers,key)));
+  civil.disabled = new Set((state.get('hideObjects')??'').split(',').filter(key=>Object.hasOwn(civilLayers,key)));
   if (civil.active.size) initializeCivil();
   updateObjectButton();
   byId('toggle-cities').setAttribute('aria-pressed',String(citiesOn));
@@ -480,6 +506,7 @@ function restoreSharedView() {
     airRouteState.year=Number.isInteger(year)&&year>=2021&&year<=2025?year:2025;
     const railRegion=state.get('railFreightRegion');
     airRouteState.railRegion=/^\d{6}$/.test(railRegion??'')?railRegion:null;
+    airRouteState.railPartner=state.get('railFreightPartner');
     airRouteState.railDirection=state.get('railFreightDirection')==='in'?'in':'out';
     airRouteState.railYear=Number(state.get('railFreightYear')??2024);
     airRouteState.periodKey=state.get('portPeriod')??state.get('containerPeriod')??state.get('ferryPeriod');
@@ -508,8 +535,11 @@ function restoreSharedView() {
     rebuildRailEdges();
   }
   const band=state.get('band');
+  legendRange=indicatorSpecs[layer] && !isRosterLayer()?parseLegendBounds(state.get('values')):null;
   legendBand=Object.hasOwn(indicatorSpecs,layer) && /^[0-5]$/.test(band??'')?Number(band):null;
   updateLegend();
+  const rank=state.get('rank');
+  if (Object.hasOwn(indicatorSpecs,rank)) geography.rankingLayer=rank;
   if (state.get('panel')==='explorer') {
     explorer.mode=state.get('analysis')==='dashboard'?'dashboard':'compare';
     const sharedTopic=state.get('topic');
@@ -549,13 +579,15 @@ function restoreSharedView() {
   } else if (sharedLayer && isHazardLayer(sharedLayer) && state.get('panel')==='history') {
     showPanel('history',true);
   } else {
-    showPanel(state.get('panel')==='ranking'?'ranking':'details',Boolean(region || city>=0));
+    showPanel(state.get('panel')==='ranking'?'ranking':'details',state.get('panel')==='ranking'||Boolean(target));
+    if (!target && state.get('panel')!=='ranking') closeSheet();
     const cropProfile=byId('crop-region-profile');
     if (state.get('cropRegion')==='1') {
       if (cropProfile) cropProfile.open=true;
       else geography.restoreCropRegion=selectedRegion()?.id;
     }
   }
+  if (state.get('closed')==='1') closeSheet();
   const at=(state.get('at')??'').split(',').map(Number);
   if (at.length===3 && at.every(Number.isFinite) && at[2]>0) {
     resize();
@@ -565,14 +597,16 @@ function restoreSharedView() {
     constrain();
     centerOnResize=true;
   }
+  viewHistory.key=viewRouteKey();
   queueDraw();
 }
 
 function exportAtlasPNG() {
   if (!atlas || !view.width) return;
+  draw();
   const ratio=Math.min(3,Math.max(1,1600/view.width));
   const out=document.createElement('canvas');
-  const header=61, footer=view.width<620?98:74;
+  const header=61, footer=view.width<620?128:110;
   out.width=Math.round(view.width*ratio);
   out.height=Math.round((view.height+header+footer)*ratio);
   const ctx=out.getContext('2d');
@@ -593,21 +627,6 @@ function exportAtlasPNG() {
   ctx.fillStyle='#d4daca';
   ctx.fillText('南海诸岛',right+8,top+height+13);
 
-  ctx.textAlign='center';
-  ctx.font='600 12px "PingFang SC","Microsoft YaHei",sans-serif';
-  for (const city of atlas.cities) {
-    if (city.button.hidden) continue;
-    const x=view.x+city.x*view.scale;
-    const y=header+view.y+city.y*view.scale;
-    ctx.fillStyle='#ead7a6';
-    ctx.beginPath();ctx.arc(x,y,3,0,2*Math.PI);ctx.fill();
-    if (city.button.classList.contains('dot-only')) continue;
-    const label=city.name==='北京'?'★ 北京':city.name;
-    const text=ctx.measureText(label).width;
-    ctx.fillStyle='#243228';ctx.fillRect(x-text/2-5,y-24,text+10,17);
-    ctx.strokeStyle='#b3a776';ctx.strokeRect(x-text/2-5,y-24,text+10,17);
-    ctx.fillStyle='#f4ebcf';ctx.fillText(label,x,y-11);
-  }
   ctx.textAlign='left';
   ctx.font='700 20px "Songti SC","SimSun",serif';
   ctx.fillStyle='#efe4c2';
@@ -629,7 +648,16 @@ function exportAtlasPNG() {
     ctx.fillText(value,dx+12,dy,view.width-28);
     dx+=text+25;
   }
-  if (dy<=bottom+54) ctx.fillText(`近似比例尺 ${byId('scale-text').textContent}`,14,bottom+65);
+  const metric=indicatorSpecs[layer];
+  const subtitle=[`近似比例尺 ${byId('scale-text').textContent}`];
+  if (legendRange && metric) subtitle.push(`筛选 ${legendRange.map(value=>indicatorValue(value,metric)).join('–')}`);
+  ctx.fillText(subtitle.join(' · '),14,Math.min(bottom+footer-32,dy+23),view.width-28);
+  const refs=metric?sourcesForIndicator(layer,geography.level,geography.visible):[
+    'elevation','land','boundaries',
+  ];
+  const credits=refs.slice(0,2).map(key=>atlasSources[key]?.owner).filter(Boolean);
+  const sourceFallback=layer==='airRoutes'?(airRoutePeriod()?.source?.publisher??'客货流向原表'):'华夏数图 · 数据来源与说明';
+  ctx.fillText('数据：'+([...new Set(credits)].join('、')||sourceFallback),14,bottom+footer-12,view.width-28);
   out.toBlob(blob=>{ if (blob) downloadFile(blob,`华夏数图-${geographyName()}-${byId('map-kicker').textContent}.png`); },'image/png');
 }
 
@@ -642,12 +670,12 @@ function bindAtlasTools() {
     const button=event.target.closest('[data-band], [data-band-reset]');
     if (!button) return;
     const band=button.dataset.band==null?null:Number(button.dataset.band);
+    legendRange=null;
     legendBand=band===legendBand?null:band;
-    updateLegend();
-    if (band!==null) byId('legend').querySelector(`[data-band="${band}"]`).focus({preventScroll:true});
-    queueDraw();
+    applyLegendFilter(band===null?'[data-legend-min]':`[data-band="${band}"]`);
   });
   byId('share-view').addEventListener('click',()=>{
+    scheduleViewHistory(true);
     byId('share-url').value=sharedViewURL();
     byId('share-status').textContent=location.protocol==='file:'?'离线页面链接仅在能访问同一文件的设备上打开。':'链接包含地图位置、区划层级和专题。';
     byId('share-dialog').showModal();

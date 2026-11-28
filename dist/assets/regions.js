@@ -19,6 +19,7 @@ function initializeRegions(data) {
   geography.byLevel = new Map(Object.keys(levelLabels).map(level => [level, data.regions.filter(region => region.level === level)]));
   for (const region of data.regions) {
     region.metrics ??= {};
+    setEmploymentMetrics(region);
     if (region.block) regionBlocks.size.set(region.block,(regionBlocks.size.get(region.block)??0)+1);
     if (region.parent == null) continue;
     const siblings = geography.children.get(region.parent) ?? [];
@@ -53,7 +54,11 @@ function loadRegionBlock(block) {
       if (!Array.isArray(rows) || rows.length!==regionBlocks.size.get(block) ||
           new Set(rows.map(row=>row.id)).size!==rows.length ||
           rows.some(row=>getRegion(row.id)?.block!==block)) throw new Error('区划数据与索引不匹配');
-      for (const row of rows) Object.assign(getRegion(row.id),row);
+      for (const row of rows) {
+        const region=getRegion(row.id);
+        Object.assign(region,row);
+        setEmploymentMetrics(region);
+      }
       regionBlocks.loaded.add(block);
     }).finally(()=>regionBlocks.pending.delete(block));
     regionBlocks.pending.set(block,pending);
@@ -172,6 +177,9 @@ function resetNational() {
   if (!atlas) return;
   geography.level = 'province';
   geography.parent = null;
+  selected = null;
+  cityArchive.previous = null;
+  cityArchive.returnView=null;
   refreshActiveRegions();
   closeSheet();
   fit();
@@ -193,7 +201,7 @@ function drillRegion(region) {
   showPanel('details',false);
   fitRegion(region,.76,false);
 }
-function selectRegion(id,locate = false) {
+function selectRegion(id,locate = false,returnView=null) {
   const region = getRegion(id);
   if (!region) return;
   if (locate) {
@@ -202,9 +210,15 @@ function selectRegion(id,locate = false) {
     refreshActiveRegions();
   }
   selected = {type:'region',index:region.id};
+  cityArchive.returnView=returnView;
+  if (cityArchive.region!==region.id) {
+    cityArchive.region=region.id;
+    cityArchive.focus=null;
+    cityArchive.open.clear();
+  }
   clearHover();
   showPanel('details');
-  if (locate) fitRegion(region);
+  if (locate || strategyCities.has(region.id) && layer==='terrain') fitRegion(region);
   else if (mobile.matches) centerAt(region.x,region.y,view.scale);
   queueDraw();
 }
@@ -253,10 +267,10 @@ function renderAreaLayer() {
   if (meta) {
     context.globalAlpha = geography.level === 'province' ? .87 : .9;
     for (const region of current) {
-      const inBand = legendBand===null || indicatorBin(region,meta)===legendBand;
+      const inBand = matchesLegend(region,meta);
       context.fillStyle = inBand ? regionColor(region,meta) : '#273330';
       context.fill(getRegionPath(region),'evenodd');
-      if (legendBand!==null && inBand) {
+      if (legendFiltered() && inBand) {
         context.lineWidth=1.12/scale;
         context.strokeStyle='#ecd898b0';
         context.stroke(getRegionPath(region));
@@ -327,7 +341,7 @@ function renderThemePicker() {
     <div><button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button>
     ${Object.entries(transportTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}
     <button type="button" data-theme="airRoutes" aria-pressed="${layer==='airRoutes'&&['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)}"><strong>航空航段实绩</strong><small>松山历年 · 两岸机场对</small></button>
-    <button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>铁路货物流向</strong><small>国家铁路 · 31 省区市</small></button>
+    <button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>省际贸易与货运</strong><small>国家铁路货物流向 · 2015—2024 年 · 万吨</small></button>
     <button type="button" data-theme="ferryRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope.startsWith('ferry')}"><strong>小三通客运</strong><small>四条航线与两航区</small></button>
     <button type="button" data-theme="portTraffic" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='portTraffic'}"><strong>两岸直航分港吞吐</strong><small>港口货物与集装箱</small></button>
     <button type="button" data-theme="containerFlows" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='containerFlows'}"><strong>实箱统计港对</strong><small>2025 年 · iMarine 开放数据</small></button></div></section>`;
@@ -379,7 +393,8 @@ function renderRanking() {
   const key = geography.rankingLayer;
   const meta = indicatorSpecs[key];
   const candidates = geography.visible;
-  const list = candidates.filter(region => region.metrics[meta.property]!=null)
+  const valid=candidates.filter(region=>Number.isFinite(region.metrics[meta.property]));
+  const list = valid.filter(region => key!==layer || matchesLegend(region,meta))
     .sort((a,b) => b.metrics[meta.property]-a.metrics[meta.property]);
   const last = Math.max(0,Math.ceil(list.length/rankPageSize)-1);
   geography.page = Math.min(geography.page,last);
@@ -388,11 +403,11 @@ function renderRanking() {
   const maximum = Math.max(0,list[0]?.metrics[meta.property] ?? 0);
   const minimum = Math.min(0,list.at(-1)?.metrics[meta.property] ?? 0);
   const span = maximum-minimum || 1;
-  panelBody.innerHTML = `<label class="ranking-control"><span>排行指标</span><select id="rank-metric">
+  panelBody.innerHTML = `${nationalReport(key)}<label class="ranking-control"><span>排行指标</span><select id="rank-metric">
     ${Object.entries(indicatorGroups).map(([group,groupData]) => `<optgroup label="${groupData.name}">${Object.entries(indicatorSpecs)
       .filter(([,s]) => s.group===group).map(([id,s]) => `<option value="${id}"${id===key?' selected':''}>${s.name}</option>`).join('')}</optgroup>`).join('')}
     </select></label>
-    <p class="ranking-note">${geography.parent?.name || '全国'} · ${levelLabels[geography.level]} · ${indicatorYear(meta,geography.level)}<br>有数据 ${list.length} / ${candidates.length} 个</p>
+    <p class="ranking-note">${geography.parent?.name || '全国'} · ${levelLabels[geography.level]} · ${indicatorYear(meta,geography.level)}<br>有数据 ${valid.length} / ${candidates.length} 个${key===layer&&legendFiltered()?` · 筛中 ${list.length} 个`:''}</p>
     ${page.length ? `<ol class="rank-list" start="${offset+1}">${page.map((entry,i) => {
       const value = entry.metrics[meta.property];
       return `<li><button type="button" data-region="${entry.id}"><span class="rank-index">${offset+i+1}</span><span>${entry.short}</span>
@@ -412,9 +427,9 @@ function highlightMetric(meta,region) {
     <button type="button" class="metric-source-link" data-metric-source="${meta.property==='pop'?'population':meta.property==='gdp'?'economy':meta.property}" data-metric-level="${region.level}" data-metric-region="${region.id}">口径</button></div>`;
 }
 function renderRegionProfile() {
-  const marker = selected.type === 'city' ? atlas.cities[selected.index] : null;
+  const marker = selected.type === 'city' ? atlas.cities[selected.index] : strategyCities.get(selectedRegion()?.id)?.original;
   const region = selectedRegion();
-  const title = marker?.name ?? region.name;
+  const title = region.name;
   const location = namedAncestors(region);
   const children = geography.children.get(region.id) ?? [];
   const level = marker ? marker.kind : levelLabels[region.level];
@@ -430,14 +445,17 @@ function renderRegionProfile() {
     `<details class="child-regions"><summary>下级区划（${children.length}）</summary><div class="places-list">${children.map(child =>
       `<button type="button" data-region="${child.id}">${child.name}</button>`).join('')}</div></details>` : '';
   panelBody.innerHTML = `${location.length ? `<nav class="place-trail" aria-label="上级区划">${location.map(p => `<button type="button" data-region="${p.id}">${p.short}</button>`).join('<span aria-hidden="true">›</span>')}</nav>` : ''}
+    ${cityArchive.returnView?'<button type="button" class="utility-button" data-back-to-indicator>返回指标分析</button>':''}
     <div class="place-hero"><span class="kind">${level}</span><h2 class="${title.length>5?'long-name':''}">${title}</h2>
      <svg class="hero-icon" aria-hidden="true"><use href="#i-${title==='北京'?'building':'map'}"/></svg></div>
+    ${citySignatureMarkup(region)}
     ${marker ? `<p class="place-intro">${marker.note}</p>` : ''}
     ${children.length && region!==geography.parent ? `<button type="button" class="drill-button" data-drill="${region.id}">${icon('map')}查看下级区划<span>${children.length} 个</span></button>` : childLinks}
     <h3 class="details-title stats-title">${marker && marker.name+'市'!==region.name ? region.name+' · ' : ''}${levelLabels[region.level]}数据</h3>
     <div class="metrics">${highlightMetric(indicatorSpecs.population,region)}${highlightMetric(indicatorSpecs[featured],region)}</div>
     ${lineItems.length ? `<dl class="detail-lines">${lineItems.map(([name,value]) => `<div><dt>${name}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
     ${marker ? `<div class="places-list">${marker.tags.map(tag => `<span>${tag}</span>`).join('')}</div>` : ''}
+    ${cityArchiveMarkup(region)}
     ${regionProfileMarkup(region)}
     ${cropRegionProfileMarkup(region)}
     <div class="profile-groups">${Object.entries(indicatorGroups).map(([group,g]) => {
@@ -448,6 +466,7 @@ function renderRegionProfile() {
         `<div><dt><button type="button" data-show-metric="${key}">${meta.name}</button><small>${indicatorYear(meta,region.level)}</small></dt>
           <dd>${indicatorValue(region.metrics[meta.property],meta)}</dd></div>`).join('')}</dl></details>`;
     }).join('')}</div>`;
+  if (strategyCities.has(region.id)) requestCityArchive();
   if (geography.restoreCropRegion===region.id) {
     geography.restoreCropRegion = undefined;
     byId('crop-region-profile').open = true;
@@ -504,9 +523,19 @@ function bindRegionFeatures() {
     const button = event.target.closest('button');
     if (!button || !atlas) return;
     const {region,drill,page,showMetric} = button.dataset;
-    if (region) selectRegion(region,true);
+    if (region) {
+      const returnView=panelMode==='ranking'||dashboardActive()?sharedViewURL():null;
+      cityArchive.previous=button.closest('.profile-peers')?selectedRegion()?.id??null:null;
+      selectRegion(region,true,returnView);
+    }
     if (drill) drillRegion(getRegion(drill));
     if (page) { geography.page += Number(page); renderPanel(); }
     if (showMetric) setLayer(showMetric);
+    if (button.hasAttribute('data-back-to-indicator') && cityArchive.returnView) {
+      const url=cityArchive.returnView;
+      cityArchive.returnView=null;
+      history.pushState(null,'',url);
+      restoreSharedView();
+    }
   });
 }

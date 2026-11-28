@@ -182,10 +182,12 @@ function refreshExplorer() {
   const rows=pool.map(region=>({region,x:explorerDatum(region,explorer.x),y:explorerDatum(region,explorer.y)}));
   const canPlot=({x,y})=>Number.isFinite(x) && Number.isFinite(y);
   explorer.pairs=rows.filter(canPlot);
-  explorer.shown=rows.filter(({region,x,y})=>(!query || belongsTo(region,query))
+  const mapMetric=indicatorSpecs[layer];
+  explorer.shown=rows.filter(({region,x,y})=>(!mapMetric || matchesLegend(region,mapMetric))
+    && (!query || belongsTo(region,query))
     && explorerWithin(x,xmin,xmax) && explorerWithin(y,ymin,ymax)
     && filters.every(({metric,min,max})=>explorerWithin(explorerDatum(region,metric),min,max)));
-  explorer.matching=explorer.box || query || filters.length?new Set(explorer.shown.map(row=>row.region.id)):null;
+  explorer.matching=explorer.box || query || filters.length || legendFiltered()?new Set(explorer.shown.map(row=>row.region.id)):null;
   if (!explorer.shown.some(item=>item.region.id===explorer.focus)) explorer.focus=null;
   const sort=explorerSortField();
   explorer.shown.sort(({region:a},{region:b})=>{
@@ -202,7 +204,7 @@ function refreshExplorer() {
   const sameYear=indicatorYear(explorerMetric('x'),geography.level)===indicatorYear(explorerMetric('y'),geography.level);
   byId('explorer-summary').textContent=`表格 ${explorer.shown.length} / ${pool.length} 个地区 · 可绘图 ${explorer.shown.filter(canPlot).length} 个${sameYear?'':' · 两轴口径或年份不同'}`;
   byId('explorer-filter-count').textContent=filters.length?String(filters.length):'';
-  byId('explorer-clear').disabled=!explorer.matching && !explorer.filters.length;
+  byId('explorer-clear').disabled=!explorer.box && !query && !explorer.filters.length;
   byId('explorer-export').disabled=!explorer.shown.length;
   updateExplorerEncoding();
   drawScatter();

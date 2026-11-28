@@ -1,6 +1,6 @@
 'use strict';
 
-const airRouteState={data:null,loading:null,error:false,focus:null,metric:'passengers',year:2025,scope:'songshan',railRegion:null,railDirection:'out',railYear:2024,periodKey:null,containerPort:null,fitOnLoad:false};
+const airRouteState={data:null,loading:null,error:false,focus:null,metric:'passengers',year:2025,scope:'songshan',railRegion:null,railPartner:null,railDirection:'out',railYear:2024,periodKey:null,containerPort:null,fitOnLoad:false};
 const airRouteScopes={songshan:'松山历年','cross-strait-year':'两岸全年','cross-strait':'两岸 1 月','rail-freight':'铁路货运',
   ferry:'小三通航线','ferryCorridors':'小三通航区',portTraffic:'分港吞吐',containerFlows:'实箱港对'};
 
@@ -35,6 +35,7 @@ function syncAirRouteSelection() {
   if (current.periods&&!Object.hasOwn(current.periods,airRouteState.periodKey)) airRouteState.periodKey=current.defaultPeriod;
   if (!airRouteMetric()) airRouteState.metric=airRoutePeriod()?.defaultMetric??current.defaultMetric??(current.matrix?'railFreight':'passengers');
   if (current.matrix&&!current.regionIds.includes(airRouteState.railRegion)) airRouteState.railRegion=current.defaultRegion;
+  if (current.matrix&&!current.regionIds.includes(airRouteState.railPartner)) airRouteState.railPartner=null;
   if (!airRouteRows().some(route=>route.id===airRouteState.focus)) airRouteState.focus=null;
 }
 
@@ -69,7 +70,9 @@ function airRouteRows() {
   }
   const selected=airRouteState.railRegion??period.defaultRegion;
   const index=period.regionIds.indexOf(selected);
-  return period.regionIds.map((id,i)=>{
+  const partners=airRouteState.railPartner?[airRouteState.railPartner]:period.regionIds;
+  return partners.map(id=>{
+    const i=period.regionIds.indexOf(id);
     const outbound=airRouteState.railDirection==='out';
     const [from,to]=outbound?[selected,id]:[id,selected];
     return {id:`${from}-${to}`,from,to,railFreight:outbound?period.matrix[index][i]:period.matrix[i][index]};
@@ -284,10 +287,18 @@ function railFreightPicker(data) {
   const regionTotal=(outbound?data.originTotals:data.destinationTotals)[index];
   return `<label class="observed-picker">方向<select id="rail-freight-direction">
     <option value="out"${outbound?' selected':''}>从选定地区发出</option><option value="in"${outbound?'':' selected'}>到达选定地区</option></select></label>
-    <label class="observed-picker">省级地区<select id="rail-freight-region">${data.regionIds.map(id=>
+    <label class="observed-picker">${outbound?'发送省级地区':'到达省级地区'}<select id="rail-freight-region">${data.regionIds.map(id=>
       `<option value="${id}"${id===region?' selected':''}>${textHTML(airRouteDataset().airports[id].name)}</option>`).join('')}</select></label>
+    <label class="observed-picker">${outbound?'到达省级地区':'发送省级地区'}<select id="rail-freight-partner">
+      <option value="">全部伙伴</option>${data.regionIds.map(id=>
+        `<option value="${id}"${id===airRouteState.railPartner?' selected':''}>${textHTML(airRouteDataset().airports[id].name)}</option>`).join('')}</select></label>
     <div class="observed-totals"><span>${outbound?'该地区发送合计':'该地区到达合计'}<strong>${airRouteStandardValue(regionTotal)}</strong></span>
     <span>原表全国合计<strong>${airRouteStandardValue(data.total)}</strong></span></div>`;
+}
+
+function airRouteResultList(routes,focus) {
+  return `<ul class="topic-results">${routes.map(entry=>`<li><button type="button" data-air-route="${entry.id}" aria-pressed="${entry.id===focus?.id}">
+    <span><strong>${textHTML(airRouteName(entry))}</strong></span><b>${textHTML(airRouteValue(entry))}</b></button></li>`).join('')}</ul>`;
 }
 
 function downloadRailFreight(data) {
@@ -412,8 +423,11 @@ function renderAirRoutesPanel() {
        ${route.note?`<p class="profile-caption">${textHTML(route.note)}</p>`:''}${airRouteSourceLinks(route.sources)}</section>`:''}
       ${rail&&series.length>1?renderAnnualSeries(historicalTitle,series,period.year,airRouteStandardValue):''}
       ${periodPicker?renderRouteTimeline(data,period,route,column):''}
-      <ul class="topic-results">${routes.map(entry=>`<li><button type="button" data-air-route="${entry.id}" aria-pressed="${entry.id===route?.id}">
-       <span><strong>${textHTML(airRouteName(entry))}</strong></span><b>${textHTML(airRouteValue(entry))}</b></button></li>`).join('')}</ul>
+      ${rail?[
+        ['主要省际伙伴',routes.filter(entry=>entry.from!==entry.to)],
+        ['省内流量',routes.filter(entry=>entry.from===entry.to)],
+      ].filter(([,items])=>items.length).map(([title,items])=>`<section class="service-details-section"><h3>${title}</h3>${airRouteResultList(items,route)}</section>`).join(''):
+        airRouteResultList(routes,route)}
       ${!rail&&series.some(entry=>Number.isFinite(entry.value))?renderAnnualSeries(historicalTitle,series,period.year,airRouteStandardValue):''}
       ${airRouteSourceLinks(sources)}`}</section>`;
 }
@@ -459,6 +473,9 @@ function bindAirRoutes() {
     } else if (id==='rail-freight-direction' && ['in','out'].includes(value)) {
       airRouteState.railDirection=value;
       airRouteState.focus=null;
+    } else if (id==='rail-freight-partner' && (!value||airRouteDataset()?.regionIds?.includes(value))) {
+      airRouteState.railPartner=value||null;
+      airRouteState.focus=airRouteRows().length===1?airRouteRows()[0].id:null;
     } else if (id==='rail-freight-region' && airRouteDataset()?.regionIds?.includes(value)) {
       airRouteState.railRegion=value;
       airRouteState.focus=null;

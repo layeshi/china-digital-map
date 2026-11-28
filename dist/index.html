@@ -7,29 +7,29 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>华夏数图</title>
 <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
-<link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=38.3" crossorigin>
+<link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=39" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/atlas.json" crossorigin>
 <link data-online-preload rel="preload" as="image" href="assets/relief.webp">
-<link rel="stylesheet" href="assets/style.css?v=38.2">
-<script defer src="assets/knowledge-indicators.js?v=38"></script>
-<script defer src="assets/public-service-indicators.js?v=38"></script>
-<script defer src="assets/transport-indicators.js?v=38"></script>
-<script defer src="assets/air-quality-indicators.js?v=38"></script>
-<script defer src="assets/monitoring-indicators.js?v=38"></script>
-<script defer src="assets/commuting-indicators.js?v=38"></script>
-<script defer src="assets/freight-city-indicators.js?v=38"></script>
-<script defer src="assets/local-service-indicators.js?v=38"></script>
-<script defer src="assets/county-economy-indicators.js?v=38"></script>
-<script defer src="assets/indicators.js?v=38"></script>
-<script defer src="assets/regions.js?v=38.3"></script>
-<script defer src="assets/explorer.js?v=38.3"></script>
-<script defer src="assets/atlas-tools.js?v=38.3"></script>
-<script defer src="assets/civil.js?v=38.3"></script>
+<link rel="stylesheet" href="assets/style.css?v=39">
+<script defer src="assets/knowledge-indicators.js?v=39"></script>
+<script defer src="assets/public-service-indicators.js?v=39"></script>
+<script defer src="assets/transport-indicators.js?v=39"></script>
+<script defer src="assets/air-quality-indicators.js?v=39"></script>
+<script defer src="assets/monitoring-indicators.js?v=39"></script>
+<script defer src="assets/commuting-indicators.js?v=39"></script>
+<script defer src="assets/freight-city-indicators.js?v=39"></script>
+<script defer src="assets/local-service-indicators.js?v=39"></script>
+<script defer src="assets/county-economy-indicators.js?v=39"></script>
+<script defer src="assets/indicators.js?v=39"></script>
+<script defer src="assets/regions.js?v=39"></script>
+<script defer src="assets/explorer.js?v=39"></script>
+<script defer src="assets/atlas-tools.js?v=39"></script>
+<script defer src="assets/civil.js?v=39"></script>
 <script defer src="assets/profiles.js?v=38"></script>
-<script defer src="assets/dashboard.js?v=38.3"></script>
+<script defer src="assets/dashboard.js?v=39"></script>
 <script defer src="assets/rail.js?v=38"></script>
 <script defer src="assets/resources.js?v=38"></script>
-<script defer src="assets/catalog.js?v=38"></script>
+<script defer src="assets/catalog.js?v=39"></script>
 <script defer src="assets/hazards.js?v=38"></script>
 <script defer src="assets/impact.js?v=38"></script>
 <script defer src="assets/climate.js?v=38"></script>
@@ -37,12 +37,12 @@
 <script defer src="assets/energy.js?v=38.3"></script>
 <script defer src="assets/knowledge.js?v=38.3"></script>
 <script defer src="assets/university-research.js?v=38.1"></script>
-<script defer src="assets/public-services.js?v=38.1"></script>
-<script defer src="assets/transport-points.js?v=38"></script>
-<script defer src="assets/air-routes.js?v=38.1"></script>
+<script defer src="assets/public-services.js?v=39"></script>
+<script defer src="assets/transport-points.js?v=39"></script>
+<script defer src="assets/air-routes.js?v=39"></script>
 <script defer src="assets/urban-epochs.js?v=38"></script>
 <script defer src="assets/urban-wup-index.js?v=38"></script>
-<script defer src="assets/urban-centres.js?v=38.1"></script>
+<script defer src="assets/urban-centres.js?v=39"></script>
 <script defer src="assets/hex.js?v=38"></script>
 <script defer src="assets/surface-water.js?v=38.1"></script>
 <script defer src="assets/water-stations.js?v=38.1"></script>
@@ -51,7 +51,9 @@
 <script defer src="assets/water-gloria.js?v=38.1"></script>
 <script defer src="assets/freight-road-index.js?v=38"></script>
 <script defer src="assets/freight-roads.js?v=38.1"></script>
-<script defer src="assets/app.js?v=38.3"></script>
+<script defer src="assets/map-filters.js?v=39"></script>
+<script defer src="assets/strategy-map.js?v=39"></script>
+<script defer src="assets/app.js?v=39"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -80,8 +82,11 @@
   </button>
   <div class="indicators" aria-label="全国概况">
     <button type="button" id="region-overview" class="indicator"><span class="indicator-icon"><svg><use href="#i-map"/></svg></span><span><b>34</b><small>省级地区</small></span></button>
-    <button type="button" id="pop-overview" class="indicator"><span class="indicator-icon jade"><svg><use href="#i-users"/></svg></span><span><b>14.12<span> 亿</span></b><small>大陆人口 · 2020</small></span></button>
-    <button type="button" id="gdp-overview" class="indicator"><span class="indicator-icon gold"><svg><use href="#i-coins"/></svg></span><span><b>134.81<span> 万亿元</span></b><small>国内生产总值 · 2024</small></span></button>
+    <button type="button" id="pop-overview" data-national="population" class="indicator"><span class="indicator-icon jade"><svg><use href="#i-users"/></svg></span><span><b>14.12<span> 亿</span></b><small>大陆人口 · 2020</small></span></button>
+    <button type="button" id="gdp-overview" data-national="economy" class="indicator"><span class="indicator-icon gold"><svg><use href="#i-coins"/></svg></span><span><b>134.81<span> 万亿元</span></b><small>国内生产总值 · 2024</small></span></button>
+    <button type="button" class="indicator" data-national="agricultureJobs"><span><b></b><small>农业就业</small></span></button>
+    <button type="button" class="indicator" data-national="manufacturing"><span><b></b><small>制造业就业</small></span></button>
+    <button type="button" class="indicator" data-national="knowledgeJobs"><span><b></b><small>知识服务就业</small></span></button>
   </div>
   <div class="header-actions">
     <div class="search">
@@ -117,10 +122,15 @@
       <span id="region-load-status" role="status"></span>
       <button id="region-load-retry" type="button" class="utility-button" hidden>重试</button>
     </div>
+    <button type="button" id="map-ranking" class="icon-button map-ranking" aria-label="查看地区排行" title="地区排行"><svg><use href="#i-chart"/></svg></button>
     <div class="map-tools" aria-label="地图视角">
       <button type="button" id="zoom-in" class="icon-button" title="放大（+）" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
       <button type="button" id="zoom-out" class="icon-button" title="缩小（−）" aria-label="缩小"><svg><use href="#i-minus"/></svg></button>
       <button type="button" id="fit" class="icon-button" title="返回全国视图（0）" aria-label="返回全国视图"><svg><use href="#i-fit"/></svg></button>
+    </div>
+    <div class="navigator">
+      <div class="nav-title"><strong>全图导航</strong><span>点击定位</span></div>
+      <button type="button" class="minimap" id="minimap" aria-label="全图导航，按回车返回全国视图"><canvas id="mini-canvas"></canvas></button>
     </div>
     <figure class="south-inset" aria-label="南海诸岛附图"><canvas id="south" width="288" height="214"></canvas><figcaption>南海诸岛</figcaption></figure>
     <div class="map-bottom">
@@ -139,7 +149,7 @@
     </nav>
   </section>
 
-  <aside class="sidebar" id="sidebar" aria-label="地图资料">
+  <aside class="sidebar" id="sidebar" hidden aria-label="地图资料">
     <header class="side-tabs">
       <button type="button" data-panel="details" aria-pressed="true"><svg><use href="#i-pins"/></svg>地点档案</button>
       <button type="button" data-panel="ranking" aria-pressed="false"><svg><use href="#i-chart"/></svg>地区排行</button>
@@ -156,13 +166,9 @@
       <button type="button" data-panel="knowledge" id="knowledge-tab" aria-pressed="false" hidden>科教文化</button>
       <button type="button" data-panel="publicServices" id="public-service-tab" aria-pressed="false" hidden>公共服务</button>
       <button type="button" data-panel="airRoutes" id="air-route-tab" aria-pressed="false" hidden>流向实绩</button>
-      <button type="button" class="icon-button close-sheet" id="close-sheet" aria-label="关闭资料"><svg><use href="#i-close"/></svg></button>
+      <button type="button" class="icon-button close-sheet" id="close-sheet" aria-label="关闭资料面板"><svg><use href="#i-close"/></svg></button>
     </header>
     <div id="panel-body" class="panel-body"></div>
-    <div class="navigator">
-      <div class="nav-title"><strong>全图导航</strong><span>点击定位</span></div>
-      <button type="button" class="minimap" id="minimap" aria-label="全图导航，按回车返回全国视图"><canvas id="mini-canvas"></canvas></button>
-    </div>
     <footer class="source-bar"><button type="button" id="sources"><svg><use href="#i-book"/></svg>数据来源与说明</button></footer>
   </aside>
 </main>
@@ -243,7 +249,7 @@
   <div class="dialog-content">
     <p><button type="button" class="utility-button" id="open-catalog">浏览数据目录</button></p>
     <h3>地图操作</h3><p>拖动平移，滚轮或双指缩放。用左侧层级按钮切换省、地市、区县，或点击行政区后选择“查看下级区划”。搜索支持行政区名称和代码。用“数据探索”比较同一层级的两项指标，用“对象”查看道路、铁路、机场、港口、发电设施和世界遗产。</p>
-    <p>“六角格”随缩放切换 150、50 和 15 公里三档，可查看高程、地表覆盖和 2020 年人口估计。“专题”中的铁路直达联系按单日计划时刻表计算。数据探索里的专题顾问可查看指标分布和覆盖率，地点档案内可展开地区画像。</p>
+    <p>地形随缩放显示六角地块和地貌符号。“六角格”专题提供 150、50 和 15 公里三档，可查询高程、地表覆盖和 2020 年人口估计。点击城市旗帜可查看产业、设施与模型聚居区。“专题”中的铁路直达联系按单日计划时刻表计算，国家铁路货运另按原表列报省际起讫与万吨数。数据探索里的专题顾问可查看指标分布和覆盖率，地点档案内可展开地区画像。</p>
     <p>键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国。聚焦六角格画布后按回车，可读取地图中心的格点。</p>
     <h3>来源与口径</h3>
     <ul>

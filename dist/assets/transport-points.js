@@ -18,7 +18,7 @@ function drawTransportPoints() {
     if (x<0||x>view.width||y<0||y>view.height) continue;
     const value=row.metrics[spec.property];
     const strong=hovered===row||row.id===focus;
-    const hit=legendBand===null||legendBand===indicatorBin(row,spec);
+    const hit=matchesLegend(row,spec);
     const radius=limit>0&&value!=null?4+6*Math.sqrt(Math.max(0,value)/limit):4;
     context.globalAlpha=hit||strong?1:.35;
     context.beginPath();

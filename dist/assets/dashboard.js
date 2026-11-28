@@ -2,7 +2,7 @@
 
 const dashboardTopics = {
   people:{name:'人口与教育',icon:'users',metrics:['population','population2022','density','urban','urbanization2022','child','senior','outOfProvinceHukouPct','schooling','higher','universities']},
-  economy:{name:'区域经济',icon:'coins',metrics:['economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure','manufacturing']},
+  economy:{name:'区域经济',icon:'coins',metrics:['economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure','agricultureJobs','manufacturing','knowledgeJobs']},
   living:{name:'生活与公共服务',icon:'building',metrics:['incomeAll','incomeUrban','incomeRural','housing','rentalHousingPct','ownerSourceHousingPct','tapwater','cars','beds']},
   land:{name:'地形与土地覆盖',icon:'mountain',metrics:['area','elevation','forest','cropland','built','watercover']},
   facilities:{name:'交通与设施',icon:'map',metrics:[]},
@@ -131,11 +131,12 @@ function bindDashboard() {
       setLayer(dashboardMetric);
       panelBody.querySelector(`[data-dashboard-metric="${dashboardMetric}"]`)?.focus({preventScroll:true});
     }
-    if (dashboardRegion) selectRegion(dashboardRegion,true);
+    if (dashboardRegion) selectRegion(dashboardRegion,true,sharedViewURL());
     if (dashboardObject) {
       const item=civil.data?.points.find(obj=>obj.id===dashboardObject);
       if (!item) return;
       civil.active.add(item.kind);
+      civil.disabled.delete(item.kind);
       updateObjectButton();
       centerAt(...item.position,Math.max(view.scale,view.min*4.5),false);
       openCivilObject(item);

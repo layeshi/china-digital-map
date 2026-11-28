@@ -11,7 +11,7 @@ const civilLayers = {
   university:{name:'“双一流”高校',color:'#e9ca97',origin:'第二轮名单 · 民用高校代表点'},
   station:{name:'铁路站点名录',color:'#bdbadb',origin:'GeoNames · 含历史名称或站点'}
 };
-const civil = {data:null, points:[], path:{}, active:new Set(), pixels:[], loading:false, error:false};
+const civil = {data:null, points:[], path:{}, active:new Set(), disabled:new Set(), pixels:[], loading:false, error:false};
 const civilNaturalEarth='https://www.naturalearthdata.com/downloads/10m-cultural-vectors/';
 const civilPowerSource='https://datasets.wri.org/dataset/globalpowerplantdatabase';
 const civilHeritageSource='https://whc.unesco.org/en/list/';
@@ -51,12 +51,13 @@ async function initializeCivil() {
     preparePowerPlants();
     if (panelMode==='energy') renderEnergyPanel();
   }
+  refreshCityArchive();
   queueDraw();
 }
 
 function drawCivilLines() {
   for (const type of ['road','rail']) {
-    if (!civil.active.has(type) || !civil.path[type]) continue;
+    if (!strategyObjectVisible(type) || !civil.path[type]) continue;
     const {scale}=view;
     const local = scale/view.min>1.7;
     context.save();
@@ -78,22 +79,32 @@ function drawCivilLines() {
 function drawCivilPoints() {
   const {scale,width,height,x,y}=view;
   civil.pixels=[];
-  if (!civil.active.size || !civil.points.length) return;
+  if (!civil.points.length) return;
   const cell=scale/view.min>4?17:26;
   const occupied=new Set();
   context.save();
-  for (const item of civil.points) {
-    if (!civil.active.has(item.kind) || (layer==='powerPlants' && item.kind==='power') ||
+  const featured = cityArchive.focus?.kind==='facility' && civil.points.find(item=>String(item.id)===String(cityArchive.focus.id));
+  const candidates = featured ? [featured,...civil.points.filter(item=>item!==featured)] : civil.points;
+  for (const item of candidates) {
+    const selected = item===featured && sidebar.classList.contains('is-open') && panelMode==='details';
+    if ((!selected && !strategyObjectVisible(item.kind,item)) || (layer==='powerPlants' && item.kind==='power') ||
         (layer==='knowledgeSites' && Object.hasOwn(knowledgePlaceGroups,item.kind)) ||
         (layer==='universityResearch' && item.kind==='university')) continue;
     const px=x+item.position[0]*scale,py=y+item.position[1]*scale;
     if (px<0 || py<0 || px>width || py>height) continue;
     const key=Math.floor(px/cell)+','+Math.floor(py/cell);
-    if (occupied.has(key)) continue;
+    if (occupied.has(key) || !selected && strategyFlags.some(flag=>px>=flag.left-6&&px<=flag.right+6&&py>=flag.top-6&&py<=flag.bottom+6)) continue;
     occupied.add(key);
     const size=item.kind==='air'&&item.weight>=10000000?6.4:item.kind==='heritage'?5.7:4.9;
     civil.pixels.push({item,px,py});
     drawCivilIcon(item.kind,px,py,size);
+    if (selected) {
+      context.beginPath();
+      context.arc(px,py,size+5,0,Math.PI*2);
+      context.strokeStyle='#f5d780';
+      context.lineWidth=2;
+      context.stroke();
+    }
   }
   context.restore();
 }
@@ -241,7 +252,7 @@ function renderObjectSettings() {
     return;
   }
   form.querySelector('#civil-layers').innerHTML=Object.entries(civilLayers).map(([key,meta])=>
-    `<button type="button" data-civil="${key}" aria-pressed="${civil.active.has(key)}"><i style="--object-color:${meta.color}"></i>
+    `<button type="button" data-civil="${key}" aria-pressed="${strategyObjectVisible(key)}"><i style="--object-color:${meta.color}"></i>
     <span><strong>${meta.name}</strong><small>${meta.origin}</small></span>
     <span>${civil.data.counts[key]}${key==='road'||key==='rail'?' 段':' 处'}</span></button>`).join('');
   refreshObjectSearch();
@@ -275,9 +286,14 @@ function bindCivil() {
     const button=event.target.closest('[data-civil]');
     if (!button) return;
     const key=button.dataset.civil;
-    if (civil.active.has(key)) civil.active.delete(key);
-    else civil.active.add(key);
-    button.setAttribute('aria-pressed',String(civil.active.has(key)));
+    if (strategyObjectVisible(key)) {
+      civil.active.delete(key);
+      civil.disabled.add(key);
+    } else {
+      civil.active.add(key);
+      civil.disabled.delete(key);
+    }
+    button.setAttribute('aria-pressed',String(strategyObjectVisible(key)));
     updateObjectButton();
     queueDraw();
   });
@@ -287,6 +303,7 @@ function bindCivil() {
     const item=civil.points.find(point=>point.id===button.dataset.civilItem);
     if (!item) return;
     civil.active.add(item.kind);
+    civil.disabled.delete(item.kind);
     updateObjectButton();
     byId('objects-dialog').close();
     centerAt(...item.position,Math.max(view.scale,view.min*4.5),false);

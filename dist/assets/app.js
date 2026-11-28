@@ -71,16 +71,16 @@ function setup(data, image, adminData) {
     button.type = 'button';
     button.className = `city${city.rank > 1 ? ' secondary' : ''}`;
     button.setAttribute('aria-label',city.name);
-    button.innerHTML = `<span class="city-label">${city.name === '北京' ? '<span class="capital" aria-hidden="true">★</span>' : ''}${city.name}</span><span aria-hidden="true" class="city-marker"></span>`;
-    button.addEventListener('click', () => select('city',index));
+    button.addEventListener('click', () => selectAtlasCity(index));
     labelLayer.append(button);
     city.button = button;
-    city.labelWidth = city.name.length*13 + 16 + (city.name === '北京' ? 13 : 0);
   });
 
-  selected = {type:'city',index:0};
+  selected = null;
   initializeRegions(adminData);
   initializeCityIndustries();
+  initializeStrategyMap();
+  initializeNationalIndicators();
   bindRegionFeatures();
   bindExplorer();
   bindDashboard();
@@ -104,16 +104,20 @@ function setup(data, image, adminData) {
   bindPublicServices();
   bindAirRoutes();
   bindAtlasTools();
+  bindCityArchive();
+  bindMapFilters();
   bindCivil();
   setLayer('terrain');
   renderPanel();
   resize();
   drawSouth();
   restoreSharedView();
+  initializeViewHistory();
   new ResizeObserver(resize).observe(map);
   new ResizeObserver(queueDraw).observe(byId('minimap'));
   mobile.addEventListener('change', () => { closeSheet(); queueDraw(); });
   byId('load-status').hidden = true;
+  scheduleStrategyTerrain();
 }
 
 function resize() {
@@ -122,7 +126,7 @@ function resize() {
   if (!width || !height || (width === view.width && height === view.height)) return;
 
   const last = view.width && centerOnResize ? worldAt(view.width/2,view.height/2) : null;
-  const multiplier = view.scale / view.min;
+  const lastScale = view.scale;
   view.width = width;
   view.height = height;
   view.ratio = Math.min(devicePixelRatio || 1,2);
@@ -135,7 +139,7 @@ function resize() {
   view.min = Math.min(horizontal/(countryView.right-countryView.left), Math.max(140,vertical)/(countryView.bottom-countryView.top));
   view.max = 42;
   if (last) {
-    view.scale = Math.min(view.max,view.min * multiplier);
+    view.scale = Math.min(view.max,Math.max(view.min,lastScale));
     view.x = width/2-last.x*view.scale;
     view.y = height/2-last.y*view.scale;
     constrain();
@@ -149,7 +153,10 @@ function queueDraw() {
   if (!atlas || pendingFrame) return;
   pendingFrame = requestAnimationFrame(() => {
     pendingFrame = 0;
-    if (view.width && view.height) draw();
+    if (view.width && view.height) {
+      draw();
+      scheduleViewHistory();
+    }
   });
 }
 
@@ -221,6 +228,7 @@ function draw() {
   context.stroke(gridPath);
   context.setLineDash([]);
 
+  drawStrategyTerrain();
   renderAreaLayer();
   drawHexTerrain();
   const waterBase=layer==='waters'||layer==='surfaceWater';
@@ -244,7 +252,9 @@ function draw() {
   context.stroke(majorRivers);
   context.restore();
 
+  if (layer==='terrain' && view.scale/view.min>=1.3 && !civil.data && !civil.loading && !civil.error) initializeCivil();
   drawCivilLines();
+  drawCitySettlement();
   renderRegionBoundaries();
   drawFreightRoads();
   drawExplorerOnMap();
@@ -277,6 +287,7 @@ function draw() {
   drawHazardHistory();
   context.setTransform(ratio,0,0,ratio,0,0);
   drawCaptions();
+  drawCityMarkers();
   drawCivilPoints();
   drawRailNodes();
   drawClimatePoints();
@@ -287,8 +298,8 @@ function draw() {
   drawAirRoutes();
   drawUrbanCenters();
   drawSurfaceWater();
+  drawStrategyFlags();
   context.setTransform(1,0,0,1,0,0);
-  drawCityMarkers();
   drawMini();
   updateScale();
 }
@@ -329,31 +340,6 @@ function drawCaptions() {
       context.strokeText(name,px,py);
       context.fillText(name,px,py);
     }
-  }
-}
-
-function drawCityMarkers() {
-  const {scale,x,y,width,height} = view;
-  const small = width < 600;
-  const selectedCity = selected?.type === 'city' ? atlas.cities[selected.index] : null;
-  const candidates = atlas.cities.filter(city => city !== selectedCity).sort((a,b) => a.rank-b.rank);
-  if (selectedCity) candidates.unshift(selectedCity);
-  const occupied = [];
-  for (const city of candidates) {
-    const px = x+city.x*scale;
-    const py = y+city.y*scale;
-    const visible = citiesOn && !isTransportPointLayer() && layer!=='knowledgeSites' && layer!=='universityResearch' && layer!=='cityIndustry' && !isUrbanLayer() && layer!=='freightRoads' && layer!=='surfaceWater' && layer!=='powerPlants' && layer!=='railLink' && layer!=='airRoutes' && layer!=='climate' && layer!=='disasterCases' && layer!=='disasterArchive' && geography.level!=='county' && px > 5 && px < width-5 && py > 12 && py < height-18;
-    city.button.hidden = !visible;
-    if (!visible) continue;
-    const isSelected = city === selectedCity;
-    city.button.style.transform = `translate(${px.toFixed(1)}px,${py.toFixed(1)}px) translate(-50%,-50%)`;
-    city.button.classList.toggle('selected',isSelected);
-    const half = city.labelWidth*(small?.36:.5);
-    const rect = {l:px-half,r:px+half,t:py-28,b:py-6};
-    const caption = isSelected || (city.rank === 1 || scale > view.min*(small ? 1.8 : 1.12))
-      && !occupied.some(a => rect.l < a.r && rect.r > a.l && rect.t < a.b && rect.b > a.t);
-    city.button.classList.toggle('dot-only',!caption);
-    if (caption) occupied.push(rect);
   }
 }
 
@@ -554,15 +540,19 @@ function updateLegend() {
     ${layer==='hex'?`<button type="button" id="hex-metric-toggle">${hexView.metric==='elevation'?'查看人口估计':'查看平均海拔'}</button>`:''}
     ${layer==='hex'&&hexView.metric==='crop'?'<button type="button" id="crop-show-picker">选择作物与指标</button>':''}
     ${layer==='mining'&&mining.error?'<button type="button" id="retry-mining">重试</button>':''}
-    ${legendBand!==null&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
+    ${legendFiltered()&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
     <div class="swatches">${items.map(([color,label],i) => spec ?
       `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bar:${counts[i]*100/maximum}%;--swatch:${color}"></b></button>` :
       `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>
+    ${spec?continuousLegend(spec):''}
     ${layer==='freightRoads'?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">路网 © OpenStreetMap 贡献者</a>':''}
     ${ferryLegend?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">码头坐标 © OpenStreetMap 贡献者</a>':''}`;
 }
 function setLayer(next) {
-  if (layer!==next) legendBand = null;
+  if (layer!==next) {
+    legendBand=null;
+    legendRange=null;
+  }
   layer = next;
   hexView.hover=null;
   canvas.tabIndex=next==='freightRoads'||next==='airRoutes'||next==='hex'||next==='mining'||next==='climate'||next==='cityIndustry'||next==='surfaceWater'||isUrbanLayer(next)||isPublicServiceLayer(next)||isKnowledgeLayer(next)||isEnergyLayer(next)||next==='disasterCases'||isHazardLayer(next)?0:-1;
@@ -640,8 +630,13 @@ function setLayer(next) {
   queueDraw();
 }
 function closeSheet() {
+  if (!sidebar.classList.contains('is-open')) return;
   sidebar.classList.remove('is-open');
   document.body.classList.remove('sheet-open');
+  sidebar.hidden = true;
+  centerOnResize = true;
+  resize();
+  queueDraw();
 }
 function showPanel(mode,open = true) {
   panelMode = mode;
@@ -653,22 +648,14 @@ function showPanel(mode,open = true) {
   }
   document.querySelectorAll('[data-panel]').forEach(button =>
     button.setAttribute('aria-pressed',String(button.dataset.panel === mode)));
-  renderPanel();
-  if (open && mobile.matches) {
+  if (open && !sidebar.classList.contains('is-open')) {
+    sidebar.hidden = false;
     sidebar.classList.add('is-open');
     document.body.classList.add('sheet-open');
+    centerOnResize = true;
   }
-  queueDraw();
-}
-function select(type,index) {
-  if (!atlas) return;
-  selected = {type,index};
-  clearHover();
-  showPanel('details');
-  if (mobile.matches) {
-    const entry = atlas.cities[index];
-    centerAt(entry.x,entry.y,view.scale);
-  }
+  if (open) resize();
+  renderPanel();
   queueDraw();
 }
 function renderPanel() {
@@ -698,7 +685,8 @@ function renderPanel() {
   else if (panelMode === 'publicServices') renderPublicServices();
   else if (dashboardActive()) renderDashboard();
   else if (explorerActive()) renderExplorer();
-  else renderRegionProfile();
+  else if (selectedRegion()) renderRegionProfile();
+  else panelBody.innerHTML='<p class="no-stat">在地图中选择一个地点，或搜索区划名称。</p>';
 }
 
 function lookup() {
@@ -764,7 +752,7 @@ function pointFor(event) {
   return {x:event.clientX-bounds.left,y:event.clientY-bounds.top};
 }
 function targetIsControl(event) {
-  return Boolean(event.target.closest('button'));
+  return Boolean(event.target.closest('button,input,summary,form,a,.histogram-bars'));
 }
 function drawMapTip(text,point) {
   tooltip.textContent=text;
@@ -1063,9 +1051,13 @@ byId('toggle-cities').addEventListener('click',event => {
   queueDraw();
 });
 byId('region-overview').addEventListener('click',() => { if (atlas) { resetNational(); showPanel('ranking'); } });
+byId('map-ranking').addEventListener('click',() => { if (atlas) showPanel('ranking'); });
 byId('mobile-ranking').addEventListener('click',() => { if (atlas) showPanel('ranking'); });
-byId('pop-overview').addEventListener('click',() => { if (atlas) { resetNational(); setLayer('population'); showPanel('ranking'); } });
-byId('gdp-overview').addEventListener('click',() => { if (atlas) { resetNational(); setLayer('economy'); showPanel('ranking'); } });
+document.querySelectorAll('[data-national]').forEach(button=>button.addEventListener('click',()=>{
+  if (!atlas) return;
+  setLayer(button.dataset.national);
+  showPanel('ranking');
+}));
 function showTouchHint() {
   map.querySelector('.map-heading p').innerHTML = touchHelp.matches ? '拖动探索 <i></i> 双指缩放' : '拖动探索 <i></i> 滚动缩放';
 }
@@ -1095,7 +1087,7 @@ async function loadGzipData(templateId,url,signal) {
   const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
   return new Response(decompressed).json();
 }
-const adminData = loadGzipData('offline-regions','assets/regions-index.bin?v=38.3');
+const adminData = loadGzipData('offline-regions','assets/regions-index.bin?v=39');
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);
