@@ -1,0 +1,112 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "华夏数图",
+    "navigationBarBackgroundColor": "#141d1c",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#131b1b"
+  },
+  "sitemapLocation": "sitemap.json",
+  "subpackages": [
+    {
+      "root": "pkg-regions-1",
+      "name": "pkg-regions-1",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-regions-2",
+      "name": "pkg-regions-2",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-hex-base",
+      "name": "pkg-hex-base",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-hex-crops",
+      "name": "pkg-hex-crops",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-thematic-1",
+      "name": "pkg-thematic-1",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-thematic-2",
+      "name": "pkg-thematic-2",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-hazards",
+      "name": "pkg-hazards",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-urban-1",
+      "name": "pkg-urban-1",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-urban-2",
+      "name": "pkg-urban-2",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-urban-3",
+      "name": "pkg-urban-3",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-urban-4",
+      "name": "pkg-urban-4",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-freight-1",
+      "name": "pkg-freight-1",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-freight-2",
+      "name": "pkg-freight-2",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-freight-3",
+      "name": "pkg-freight-3",
+      "pages": [
+        "stub/index"
+      ]
+    }
+  ]
+}
