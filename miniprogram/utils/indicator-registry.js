@@ -77,6 +77,8 @@ const baseRows = [
   ['retail','economy','社会消费品零售总额','亿元','2022 年 · 部分市县',{province:[5000,10000,20000,40000],city:[300,1000,3000,7000],county:[40,100,250,550]}],
   ['budgetRevenue','economy','一般公共预算收入','亿元','2022 年 · 部分市县',{province:[800,2500,5000,9000],city:[70,150,400,1000],county:[8,25,60,130]}],
   ['budgetExpenditure','economy','一般公共预算支出','亿元','2022 年 · 部分市县',{province:[2000,4000,6500,10000],city:[100,250,500,1200],county:[20,40,70,150]}],
+  ['agricultureJobs','economy','农林牧渔就业占比','%',censusYear+'长表',[5,15,30,50]],
+  ['knowledgeJobs','economy','知识服务就业占比','%',censusYear+'长表',[4,7,10,15]],
   ['manufacturing','economy','制造业就业占比','%',censusYear+'长表',[5,12,20,30]],
   ['information','economy','信息技术行业就业占比','%',censusYear+'长表',[.5,1,2,4]],
   ['healthcare','living','卫生和社会工作就业占比','%',censusYear+'长表',[1,2,3,5]],
@@ -155,6 +157,8 @@ const indicatorNotes = {
   incomeAll:'统计年鉴报告的全体居民人均可支配收入，采用当年名义值。',
   incomeUrban:'统计年鉴报告的城镇居民人均可支配收入，采用当年名义值。',
   incomeRural:'统计年鉴报告的农村居民人均可支配收入，采用当年名义值。',
+  agricultureJobs:'农林牧渔业就业人数除以七普长表有行业记录的就业人数。',
+  knowledgeJobs:'信息传输、软件和信息技术服务业，科学研究和技术服务业，以及教育三项就业人数之和，除以七普长表有行业记录的就业人数。',
   manufacturing:'制造业就业人数占普查长表中有行业记录的就业人数的比重。',
   information:'信息传输、软件和信息技术服务业就业人数占普查长表中有行业记录的就业人数的比重。',
   healthcare:'卫生和社会工作就业人数占普查长表中有行业记录的就业人数的比重。',
@@ -209,6 +213,14 @@ function createIndicatorRegistry(bundles = {}, economySources = {}) {
     if (!Number.isFinite(value) || !breaks.length) return 5;
     const index = breaks.findIndex(limit => value < limit);
     return index === -1 ? breaks.length : index;
+  }
+
+  function matchesLegend(region, spec, level, legendBand = null, legendRange = null) {
+    if (legendRange) {
+      const value = region.metrics?.[spec.property];
+      return Number.isFinite(value) && value >= legendRange[0] && value <= legendRange[1];
+    }
+    return legendBand === null || indicatorBin(region, spec, level) === legendBand;
   }
 
   function regionColor(region, spec, level) {
@@ -282,7 +294,7 @@ function createIndicatorRegistry(bundles = {}, economySources = {}) {
     const visible = points || level !== store.level ? nationwide : store.visible;
     const record = regionId == null ? null : store.getRegion(regionId);
     const valid = row => Number.isFinite(row.metrics?.[spec.property]);
-    const total = !points && store.coverage?.[level];
+    const total = !points && !['agricultureJobs','knowledgeJobs'].includes(key) && store.coverage?.[level];
     const covered = nationwideRows => nationwideRows === nationwide && total
       ? total[spec.property] ?? 0 : nationwideRows.filter(valid).length;
     const coverageLine = (title, rows, label) => ({
@@ -376,7 +388,7 @@ function createIndicatorRegistry(bundles = {}, economySources = {}) {
 
   return {
     indicatorGroups, indicatorRows, indicatorSpecs, levelLabels, indicatorYear, indicatorBreaks,
-    indicatorBin, regionColor, isRosterLayer, rosterLegend, statisticTopics, isPublicServiceLayer,
+    indicatorBin, matchesLegend, regionColor, isRosterLayer, rosterLegend, statisticTopics, isPublicServiceLayer,
     publicServiceMode, statisticTopic, atlasSources, indicatorNotes, sourcesForIndicator,
     buildIndicatorSourceView, getThemeGroups, getLegend, energyRows, impactRows
   };

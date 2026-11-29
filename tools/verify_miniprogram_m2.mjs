@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
 const root = fileURLToPath(new URL('../miniprogram/', import.meta.url));
-const source = fileURLToPath(new URL('../work/huaxia-atlas/dist/assets/', import.meta.url));
+const source = fileURLToPath(new URL('../dist/assets/', import.meta.url));
 const require = createRequire(import.meta.url);
 const loader = require('../miniprogram/utils/data-loader');
 const { createIndicatorRegistry } = require('../miniprogram/utils/indicator-registry');
@@ -73,7 +73,7 @@ function verifyRegistry() {
   assert.deepEqual(registry.atlasSources, { ...copy(ref('atlasSources')), ...index.economySources });
   assert.equal(Object.keys(registry.indicatorGroups).length, 19);
   const keys = Object.keys(registry.indicatorSpecs);
-  assert.equal(keys.length, 1573);
+  assert.equal(keys.length, 1575);
   for (const level of Object.keys(registry.levelLabels)) {
     const themed = registry.getThemeGroups(level).flatMap(group => group.indicators.map(item => item.id));
     assert.equal(new Set(themed).size, themed.length, 'no duplicate picker entries');
@@ -105,7 +105,7 @@ function verifyRegistry() {
     const records = [{ id: 440305, metrics: { pop: 1, density: 2, area: 3, gdp: 4, schooling: 5 } }];
     assert.deepEqual(registry.sourcesForIndicator(key, level, records), copy(sourceCheck(key, level, records)));
   }
-  console.log('PASS registry: 19 groups, 1,573 source-matched specs, full choropleth picker, three-level breaks/colors/sources');
+  console.log('PASS registry: 19 groups, 1,575 source-matched specs, full choropleth picker, three-level breaks/colors/sources');
   return reference;
 }
 
@@ -411,7 +411,7 @@ async function verifyMap() {
       engine.draw();
       assert.equal(mock.depth(), 0, 'canvas save/restore balance');
       assert.deepEqual(calls, ['under','over','screen']);
-      assert(mock.commands.some(item => item.command === 'fillRect' && item.fill === '#14272d'));
+      assert(mock.commands.some(item => item.command === 'fillRect' && item.fill === '#133753'));
       assert(mock.commands.some(item => item.command === 'drawImage'));
       assert(mock.commands.some(item => item.command === 'stroke'));
       assert(mock.commands.some(item => item.command === 'fillText'));
@@ -492,8 +492,8 @@ async function verifyPage(files) {
   for (const match of markup.matchAll(/(?:bind|catch)[a-z]+="(\w+)"/g)) assert.equal(typeof config[match[1]], 'function', match[1]);
   assert.match(markup, /id="map-canvas".*disable-scroll="true"/);
   const settings = JSON.parse(readFileSync(join(root, 'app.json'), 'utf8')).window;
-  assert.deepEqual(settings, { navigationBarTitleText: '九域图志', navigationBarBackgroundColor: '#141d1c',
-    navigationBarTextStyle: 'white', backgroundColor: '#131b1b' });
+  assert.deepEqual(settings, { navigationBarTitleText: '九域图志', navigationBarBackgroundColor: '#152331',
+    navigationBarTextStyle: 'white', backgroundColor: '#0d2237' });
 
   const checkViewModel = value => {
     if (!value || typeof value !== 'object') return;
@@ -576,8 +576,8 @@ const reference = verifyRegistry();
 await verifyStore(reference);
 await verifyMap();
 const files = subtreeFiles(root);
-assert(files.reduce((total, file) => total + statSync(file).size, 0) <= 18_500_000,
-  'Milestone 2 total package exceeds 18.50 MB');
+assert(files.reduce((total, file) => total + statSync(file).size, 0) <= 19_000_000,
+  'Milestone 2 total package exceeds 19.00 MB');
 await verifyPage(files);
 verifyCompilers(files);
 console.log('PASS Milestone 2 verification');

@@ -72,21 +72,32 @@ function parseSvgPath(d) {
 }
 
 function buildCanvasPath(canvas, ringsOrPathStr) {
-  const rings = typeof ringsOrPathStr === 'string'
+  const rings = (typeof ringsOrPathStr === 'string'
     ? readSvgPath(ringsOrPathStr)
-    : ringsOrPathStr.map(ring => ({ ring, closed: ring.closed !== false }));
+    : ringsOrPathStr.map(ring => ({ ring, closed: ring.closed !== false })))
+    .filter(({ ring }) => ring.length && ring.length % 2 === 0 && ring.every(Number.isFinite));
   function trace(target) {
     for (const { ring, closed } of rings) {
-      if (ring.length === 0) continue;
       target.moveTo(ring[0], ring[1]);
       for (let i = 2; i < ring.length; i += 2) target.lineTo(ring[i], ring[i + 1]);
       if (closed) target.closePath();
     }
   }
-  if (typeof canvas.createPath2D !== 'function') return { trace };
+  if (typeof canvas?.createPath2D !== 'function') return { trace };
   const path = canvas.createPath2D();
   trace(path);
   return path;
+}
+
+function shape(ctx, path, mode, rule) {
+  if (!path) return;
+  if (typeof path.trace === 'function') {
+    ctx.beginPath();
+    path.trace(ctx);
+    if (rule) ctx[mode](rule);
+    else ctx[mode]();
+  } else if (rule) ctx[mode](path, rule);
+  else ctx[mode](path);
 }
 
 function pointInRings(x, y, rings) {
@@ -139,4 +150,4 @@ function pointToPolylineDistSq(x, y, parts) {
   return closest;
 }
 
-module.exports = { readSvgPath, parseSvgPath, buildCanvasPath, pointInRings, pointInRegion, pointToPolylineDistSq };
+module.exports = { readSvgPath, parseSvgPath, buildCanvasPath, shape, pointInRings, pointInRegion, pointToPolylineDistSq };

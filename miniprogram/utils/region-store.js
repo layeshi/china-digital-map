@@ -7,11 +7,35 @@ const { formatCount, formatDetail, indicatorValue } = require('./format');
 const levels = Object.keys(levelLabels);
 const blockBatchSize = 4;
 const featuredRegions = [110108, 310115, 440305, 510100, 330100, 540100];
+const municipalities = new Set([110000, 120000, 310000, 500000]);
+const employmentGroups = { agricultureJobs: [0], manufacturing: [2], knowledgeJobs: [8, 12, 15] };
 const industryShortNames = [
   '农林牧渔','采矿','制造业','电力、燃气和水','建筑','批发和零售','交通运输和邮政','住宿和餐饮',
   '信息技术服务','金融','房地产','租赁和商务服务','科研和技术服务','水利、环境和公共设施',
   '居民服务和修理','教育','卫生和社会工作','文化、体育和娱乐','公共管理和社会保障','国际组织'
 ];
+
+function employmentShare(counts, total, indices) {
+  if (!(total > 0) || !counts || counts.reduce((sum, count) => sum + (count ?? 0), 0) !== total) return null;
+  return 100 * indices.reduce((sum, index) => sum + (counts[index] ?? 0), 0) / total;
+}
+
+function setEmploymentMetrics(region) {
+  const profile = region.profile;
+  if (!profile?.industry) return;
+  // The loader can share the original metrics across stores.
+  const metrics = { ...region.metrics };
+  for (const [key, indices] of Object.entries(employmentGroups)) {
+    const value = employmentShare(profile.industry, profile.industrySample, indices);
+    if (value !== null) metrics[key] = value;
+  }
+  region.metrics = metrics;
+}
+
+function historicalPopulationGrowth(region) {
+  const [before, after] = region.profile?.populationHistory ?? [];
+  return Number.isFinite(before) && before > 0 && Number.isFinite(after) && after > 0 ? after / before - 1 : null;
+}
 
 function profileIndustryRows(profile, census) {
   if (!profile?.industry || !profile.industrySample || !census?.sample) return [];
@@ -77,6 +101,7 @@ class RegionStore {
       records: new Map(), loaded: new Set(), request: null, batch: Promise.resolve()
     };
     for (const region of this.all) {
+      setEmploymentMetrics(region);
       this.byLevel.get(region.level).push(region);
       if (region.block) {
         if (!blocks.records.has(region.block)) blocks.records.set(region.block, []);
@@ -105,6 +130,21 @@ class RegionStore {
 
   getRegion(id) {
     return this.byId.get(String(id));
+  }
+
+  similarIndustryCities(region, includeMunicipality = false, limit = 3) {
+    if (region.level !== 'city' && !(includeMunicipality && municipalities.has(region.id))) return [];
+    const { industry, industrySample } = region.profile ?? {};
+    if (!industry || !industrySample) return [];
+    const values = industry.map(count => Math.sqrt((count ?? 0) / industrySample));
+    return this.byLevel.get('city')
+      .filter(other => other !== region && other.profile?.industry && other.profile.industrySample)
+      .map(other => {
+        const profile = other.profile;
+        const distance = values.reduce((sum, value, index) =>
+          sum + (value - Math.sqrt((profile.industry[index] ?? 0) / profile.industrySample)) ** 2, 0);
+        return { other, distance };
+      }).sort((a, b) => a.distance - b.distance || a.other.id - b.other.id).slice(0, limit).map(item => item.other);
   }
 
   namedAncestors(region) {
@@ -198,11 +238,28 @@ class RegionStore {
       throw new Error('区划数据与索引不匹配');
     }
     for (const row of rows) {
+      const region = this.getRegion(row.id);
       const descriptors = Object.getOwnPropertyDescriptors(row);
       // Preserve the lazy SVG getter and let the renderer use rings directly.
-      Object.defineProperties(this.getRegion(row.id), descriptors);
+      Object.defineProperties(region, descriptors);
+      setEmploymentMetrics(region);
     }
     state.loaded.add(block);
+  }
+
+  async loadRegionBlocks(blocks, current = () => true) {
+    const state = this.blocks;
+    for (;;) {
+      const previous = state.batch;
+      await previous;
+      if (this.blocks !== state || !current()) return;
+      if (state.batch !== previous) continue;
+      const remaining = blocks.filter(block => !state.loaded.has(block));
+      if (!remaining.length) return;
+      state.batch = Promise.allSettled(remaining.slice(0, blockBatchSize).map(block => this.loadBlock(block, state)));
+      const failed = (await state.batch).find(result => result.status === 'rejected');
+      if (failed) throw failed.reason;
+    }
   }
 
   syncRegionView(selected = this.selected, panelMode = 'details', onChange) {
@@ -231,17 +288,7 @@ class RegionStore {
     request.promise = Promise.resolve().then(async () => {
       if (!loading) return request.status;
       try {
-        let remaining;
-        do {
-          await state.batch;
-          if (!current()) return request.status;
-          remaining = desired.filter(block => !state.loaded.has(block));
-          if (!remaining.length) break;
-          const batch = Promise.allSettled(remaining.slice(0, blockBatchSize).map(block => this.loadBlock(block, state)));
-          state.batch = batch;
-          const failed = (await batch).find(result => result.status === 'rejected');
-          if (failed) throw failed.reason;
-        } while (current());
+        await this.loadRegionBlocks(desired,current);
         request.status = { loading: false, error: null };
       } catch (error) {
         request.status = { loading: false, error };
@@ -291,13 +338,14 @@ class RegionStore {
     return matches.sort((a, b) => a.score - b.score).slice(0, 12);
   }
 
-  getRankingPage(indicatorKey = this.rankingLayer, page = this.page, pageSize = 20) {
-    const { indicatorSpecs, indicatorYear } = this.registry;
+  getRankingPage(indicatorKey = this.rankingLayer, page = this.page, pageSize = 20, { legendBand, legendRange } = {}) {
+    const { indicatorSpecs, indicatorYear, matchesLegend } = this.registry;
     const spec = indicatorSpecs[indicatorKey];
     if (!spec) return null;
     const property = spec.property;
     const candidates = this.visible;
-    const sorted = candidates.filter(region => Number.isFinite(region.metrics[property]))
+    const valid = candidates.filter(region => Number.isFinite(region.metrics[property]));
+    const sorted = valid.filter(region => matchesLegend(region, spec, this.level, legendBand, legendRange))
       .sort((a, b) => b.metrics[property] - a.metrics[property]);
     const size = Number.isFinite(pageSize) ? Math.max(1, Math.floor(pageSize)) : 20;
     const pages = Math.max(1, Math.ceil(sorted.length / size));
@@ -313,7 +361,7 @@ class RegionStore {
     });
     return {
       key: indicatorKey, title: spec.name, year: indicatorYear(spec, this.level), level: levelLabels[this.level],
-      scope: this.parent?.name || '全国', covered: sorted.length, total: candidates.length,
+      scope: this.parent?.name || '全国', covered: valid.length, total: candidates.length,
       page: current, pages, pageSize: size, rows
     };
   }
@@ -361,4 +409,7 @@ function createRegionStore(loader) {
   return new RegionStore(loader);
 }
 
-module.exports = Object.assign(createRegionStore(), { createRegionStore, profileIndustryRows, profileSignature });
+module.exports = Object.assign(createRegionStore(), {
+  createRegionStore, profileIndustryRows, profileSignature,
+  municipalities, employmentGroups, employmentShare, historicalPopulationGrowth
+});

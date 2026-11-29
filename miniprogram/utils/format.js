@@ -47,15 +47,23 @@ const formatCount = numberFormatter(1);
 const formatDetail = numberFormatter(2);
 const formatFull = numberFormatter(4);
 
+function formatTrillionYuan(value) {
+  return formatDetail(value / 10000);
+}
+
+function formatGrowth(value) {
+  return (value > 0 ? '+' : '') + (value * 100).toFixed(2) + '%';
+}
+
 function indicatorValue(value, spec, short = false) {
   const { property, unit } = spec;
   if (rosterKeys.indexOf(property) !== -1) return value === 1 ? '列入 2021 年名单' : '其余区县';
   if (value == null) return '暂无数据';
   if (property === 'pop' && value >= 10000) return formatCount(value / 10000) + ' 万人';
   if (short && unit === '千元' && value >= 100000) return formatCount(value / 100000) + ' 亿元';
-  if (property === 'gdp' && short && value >= 10000) return formatCount(value / 10000) + ' 万亿元';
+  if (property === 'gdp' && short && value >= 10000) return formatTrillionYuan(value) + ' 万亿元';
   const format = publicService.test(property) ? formatFull : short ? formatCount : formatDetail;
   return format(value) + (unit ? (unit === '%' ? '%' : ' ' + unit) : '');
 }
 
-module.exports = { formatCount, formatDetail, formatFull, indicatorValue };
+module.exports = { formatCount, formatDetail, formatFull, formatTrillionYuan, formatGrowth, indicatorValue };

@@ -131,6 +131,7 @@ function createRail(engine) {
 
   return {
     title:'铁路直达联系', group:'交通与流动', dim:true, hideCities:true,
+    nodes:indexed,
     defaults:{ direction:'out', query:'', focus:'' },
     assets:() => ['rail-links'],
     legend:() => legend('铁路直达联系','计划直达班次',[['#c29152','较少班次'],['#ffe0a3','较多班次']]),
@@ -189,7 +190,13 @@ function createAirRoutes(engine) {
     if (current.matrix&&(!current.years||!current.years.some(year=>String(year)===String(airRouteState.railYear)))) airRouteState.railYear=current.year;
     if (current.periods&&!Object.prototype.hasOwnProperty.call(current.periods,airRouteState.periodKey)) airRouteState.periodKey=current.defaultPeriod;
     if (!airRouteMetric()) airRouteState.metric=airRoutePeriod()?.defaultMetric??current.defaultMetric??(current.matrix?'railFreight':'passengers');
-    if (current.matrix&&!current.regionIds.includes(airRouteState.railRegion)) airRouteState.railRegion=current.defaultRegion;
+    if (current.matrix) {
+      const { regionIds, defaultRegion = current.defaultRegion } = airRoutePeriod();
+      if (!regionIds.includes(airRouteState.railRegion)) {
+        airRouteState.railRegion = regionIds.includes(defaultRegion) ? defaultRegion : regionIds[0];
+      }
+      if (!regionIds.includes(airRouteState.railPartner)) airRouteState.railPartner = '';
+    }
     if (!airRouteRows().some(route=>route.id===airRouteState.focus)) airRouteState.focus=null;
   }
 
@@ -224,7 +231,9 @@ function createAirRoutes(engine) {
     }
     const selected=airRouteState.railRegion??period.defaultRegion;
     const index=period.regionIds.indexOf(selected);
-    return period.regionIds.map((id,i)=>{
+    const partners=airRouteState.railPartner?[airRouteState.railPartner]:period.regionIds;
+    return partners.map(id=>{
+      const i=period.regionIds.indexOf(id);
       const outbound=airRouteState.railDirection==='out';
       const [from,to]=outbound?[selected,id]:[id,selected];
       return {id:`${from}-${to}`,from,to,railFreight:outbound?period.matrix[index][i]:period.matrix[i][index]};
@@ -404,7 +413,7 @@ function createAirRoutes(engine) {
         const ids=historical.regionIds;
         const index=ids.indexOf(airRouteState.railRegion);
         const totals=airRouteState.railDirection==='out'?historical.originTotals:historical.destinationTotals;
-        const value=route?historical.matrix[ids.indexOf(route.from)][ids.indexOf(route.to)]:totals[index];
+        const value=route?historical.matrix[ids.indexOf(route.from)]?.[ids.indexOf(route.to)]:totals[index];
         return {year,value};
       }
       const values=route?historical.routes.find(entry=>entry.id===route.id):historical.totals;
@@ -419,8 +428,13 @@ function createAirRoutes(engine) {
     if (data.periods) list.push(select('periodKey','统计期',Object.entries(data.periods).map(([id,item]) =>
       [id,item.periodLabel ?? id]),s.periodKey));
     else if (data.years) list.push(select(data.matrix ? 'railYear' : 'year','统计年份',data.years,s[data.matrix ? 'railYear' : 'year']));
-    if (data.matrix) list.push(select('railDirection','方向',[['out','从选定地区发出'],['in','到达选定地区']],s.railDirection,true),
-      select('railRegion','省级地区',data.regionIds.map(id => [id,data.airports[id].name]),s.railRegion));
+    if (data.matrix) {
+      const outbound = s.railDirection === 'out';
+      const regions = period.regionIds.map(id => [id,data.airports[id].name]);
+      list.push(select('railDirection','方向',[['out','从选定地区发出'],['in','到达选定地区']],s.railDirection,true),
+        select('railRegion',outbound ? '发送省级地区' : '到达省级地区',regions,s.railRegion),
+        select('railPartner',outbound ? '到达省级地区' : '发送省级地区',[['','全部伙伴'],...regions],s.railPartner));
+    }
     if (data.flowPorts) list.push(select('containerPort','台湾端港口',[['','全部'],...Object.keys(data.flowPorts)
       .map(id => [id,data.airports[id]?.name ?? id])],s.containerPort));
     const columns = period?.columns ?? data.columns;
@@ -430,12 +444,14 @@ function createAirRoutes(engine) {
 
   return {
     title:'航线、港口与货物流向', group:'交通与流动', dim:true, hideCities:true,
-    defaults:{ scope:'songshan', metric:'passengers', year:2025, railYear:2024, railRegion:null, railDirection:'out',
+    defaults:{ scope:'songshan', metric:'passengers', year:2025, railYear:2024, railRegion:null, railPartner:'', railDirection:'out',
       containerPort:null, periodKey:null, focus:null },
     assets:() => ['air-routes'],
     change(id,value,s) {
-      if (id === 'railRegion') s.railRegion = airRouteDataset()?.regionIds.find(key => String(key) === value);
-      else s[id] = value;
+      if (id === 'railRegion' || id === 'railPartner') {
+        s[id] = airRoutePeriod()?.regionIds?.find(key => String(key) === value) ?? (id === 'railPartner' ? '' : null);
+        if (id === 'railPartner') s.focus = s.railPartner ? airRouteRows()[0]?.id ?? null : null;
+      } else s[id] = value;
       if (id === 'scope') Object.assign(s,{ metric:'',focus:null,periodKey:null });
       if (id === 'periodKey') s.metric = '';
     },

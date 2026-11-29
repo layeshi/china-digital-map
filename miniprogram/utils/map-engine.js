@@ -1,6 +1,9 @@
 'use strict';
 
 const geometry = require('./geometry');
+const { shape } = geometry;
+const terrainArt = require('./art-terrain');
+const { radialGradient, offscreen, makePattern } = require('./art-sprites');
 const { formatCount } = require('./format');
 
 const worldBounds = { width: 1040, height: 790 };
@@ -25,17 +28,6 @@ function midpoint([a, b]) {
 
 function distance(a, b) {
   return Math.hypot(a.x - b.x, a.y - b.y);
-}
-
-function shape(ctx, path, mode, rule) {
-  if (!path) return;
-  if (typeof path.trace === 'function') {
-    ctx.beginPath();
-    path.trace(ctx);
-    if (rule) ctx[mode](rule);
-    else ctx[mode]();
-  } else if (rule) ctx[mode](path, rule);
-  else ctx[mode](path);
 }
 
 function collides(rect, other) {
@@ -70,6 +62,7 @@ class MapEngine {
     this.view = { width: 0, height: 0, ratio: 1, scale: 1, min: 1, max: 42, x: 0, y: 0 };
     this.layer = 'terrain';
     this.legendBand = null;
+    this.legendRange = null;
     this.citiesOn = true;
     this.overlays = [];
     this.shapes = new WeakMap();
@@ -124,15 +117,32 @@ class MapEngine {
     image.src = path;
   }
 
+  setHexTerrainData(hexData) {
+    if (this.hexTerrainData === hexData) return;
+    this.hexTerrainData = hexData;
+    this.hexTerrainLevels = hexData ? terrainArt.levelRows(hexData) : [];
+    this.terrainSurface = null;
+    this.terrainScene = null;
+    this.changed();
+  }
+
+  setStrategyMap(strategyMap) {
+    this.strategyMap = strategyMap;
+    this.cityLabelBoxes = [];
+    this.changed();
+  }
+
   changed() {
     if (this.onChange) this.onChange();
   }
 
   resize(width, height, dpr = 1) {
-    if (width <= 0 || height <= 0) return;
+    if (![width,height].every(Number.isFinite) || width <= 0 || height <= 0) return;
     const view = this.view;
-    const ratio = clamp(dpr || 1, 1, 2);
+    const ratio = Number.isFinite(dpr) ? clamp(dpr || 1, 1, 2) : 1;
     if (width === view.width && height === view.height && ratio === view.ratio) return;
+    this.cancelCamera();
+    this.oceanBrush = null;
     const last = view.width && this.keepCenter ? this.worldAt(view.width / 2, view.height / 2) : null;
     const multiplier = view.scale / view.min;
     Object.assign(view, { width, height, ratio });
@@ -154,6 +164,7 @@ class MapEngine {
   }
 
   fit() {
+    this.cancelCamera();
     const view = this.view;
     if (!view.width) return;
     this.keepCenter = false;
@@ -164,23 +175,57 @@ class MapEngine {
     this.changed();
   }
 
-  fitRegion(region, fill = 0.76, sheetOpen = false) {
+  fitRegion(region, fill = 0.76, sheetOpen = false, animate = false) {
     if (!region?.bounds) return;
     const [left, top, right, bottom] = region.bounds;
     const view = this.view;
     const usableHeight = view.height * (view.width <= 850 && sheetOpen ? 0.29 : fill);
     const scale = Math.min(view.max, view.width * fill / Math.max(2, right - left),
       usableHeight / Math.max(2, bottom - top));
-    this.centerAt((left + right) / 2, (top + bottom) / 2, scale, sheetOpen);
+    this.centerAt((left + right) / 2, (top + bottom) / 2, scale, sheetOpen, animate);
   }
 
-  centerAt(x, y, scale, sheetOpen = false) {
-    const view = this.view;
-    view.scale = clamp(scale, view.min, view.max);
-    view.x = view.width * 0.5 - x * view.scale;
-    view.y = view.height * (view.width <= 850 && sheetOpen ? 0.225 : 0.47) - y * view.scale;
+  cancelCamera() {
+    const camera = this.camera;
+    this.camera = null;
+    if (camera?.frame != null) camera.cancel(camera.frame);
+  }
+
+  centerAt(x, y, scale, sheetOpen = false, animate = false) {
+    if (![x,y,scale].every(Number.isFinite)) return;
+    this.cancelCamera();
+    const { view,canvas } = this;
+    const target = clamp(scale, view.min, view.max);
+    const anchorX = view.width * 0.5;
+    const anchorY = view.height * (view.width <= 850 && sheetOpen ? 0.225 : 0.47);
     this.keepCenter = true;
-    this.changed();
+    const from = { scale:view.scale,x:view.x+x*view.scale,y:view.y+y*view.scale };
+    const step = progress => {
+      view.scale = progress===1 ? target : from.scale*(target/from.scale)**progress;
+      const screenX=progress===1 ? anchorX : from.x+(anchorX-from.x)*progress;
+      const screenY=progress===1 ? anchorY : from.y+(anchorY-from.y)*progress;
+      view.x = screenX-x*view.scale;
+      view.y = screenY-y*view.scale;
+      this.changed();
+    };
+    if (!animate || !view.width || (from.scale===target && from.x===anchorX && from.y===anchorY)) {
+      step(1);
+      return;
+    }
+    const native = typeof canvas.requestAnimationFrame==='function' && typeof canvas.cancelAnimationFrame==='function';
+    const request = native ? callback=>canvas.requestAnimationFrame(callback) : callback=>setTimeout(callback,16);
+    const camera = {frame:null,cancel:native ? frame=>canvas.cancelAnimationFrame(frame) : clearTimeout};
+    this.camera = camera;
+    const start = this.clock();
+    const frame = () => {
+      if (this.camera!==camera) return;
+      const progress = clamp((this.clock()-start)/290,0,1);
+      step(1-(1-progress)**3);
+      if (this.camera!==camera) return;
+      if (progress<1) camera.frame=request(frame);
+      else this.camera=null;
+    };
+    camera.frame=request(frame);
   }
 
   zoom(factor, cx = this.view.width / 2, cy = this.view.height / 2) {
@@ -189,6 +234,8 @@ class MapEngine {
   }
 
   anchorAt(anchor, scale, point) {
+    if (![anchor.x,anchor.y,scale,point.x,point.y].every(Number.isFinite)) return;
+    this.cancelCamera();
     const view = this.view;
     view.scale = clamp(scale, view.min, view.max);
     view.x = point.x - anchor.x * view.scale;
@@ -263,11 +310,12 @@ class MapEngine {
   }
 
   touchStart(touches) {
-    this.setGesture(Array.from(touches, touchPoint), false);
+    this.cancelCamera();
+    this.setGesture(Array.from(touches, touchPoint).filter(point=>[point.x,point.y].every(Number.isFinite)), false);
   }
 
   touchMove(touches) {
-    const points = Array.from(touches, touchPoint);
+    const points = Array.from(touches, touchPoint).filter(point=>[point.x,point.y].every(Number.isFinite));
     const count = Math.min(points.length, 2);
     if (!count) return;
     if (!this.gesture || this.gesture.count !== count) this.setGesture(points, true);
@@ -289,12 +337,12 @@ class MapEngine {
   }
 
   touchEnd(touches = [], changedTouches = [], timestamp = this.clock()) {
-    const remaining = Array.from(touches, touchPoint);
+    const remaining = Array.from(touches, touchPoint).filter(point=>[point.x,point.y].every(Number.isFinite));
     const gesture = this.gesture;
     this.setGesture(remaining, remaining.length > 0);
     if (!gesture || remaining.length || gesture.moved || gesture.count !== 1) return null;
     const point = changedTouches.length ? touchPoint(changedTouches[0]) : gesture.last;
-    if (distance(point, gesture.start) >= 4) {
+    if (![point.x,point.y].every(Number.isFinite) || distance(point, gesture.start) >= 4) {
       this.lastTap = null;
       return null;
     }
@@ -320,6 +368,7 @@ class MapEngine {
   }
 
   touchCancel() {
+    this.cancelCamera();
     this.gesture = null;
     this.lastTap = null;
   }
@@ -340,6 +389,7 @@ class MapEngine {
   }
 
   hitTest(sx, sy) {
+    if (![sx,sy].every(Number.isFinite)) return null;
     const point = { x: sx, y: sy };
     const world = this.worldAt(sx, sy);
     for (let index = this.overlays.length - 1; index >= 0; index--) {
@@ -359,19 +409,24 @@ class MapEngine {
       }
       return region ? { type: 'region', region } : null;
     }
-    let nearest = 11;
-    let marker;
-    for (const entry of this.cityOrder) {
-      const center = this.screenAt(entry.city.x, entry.city.y);
-      if (!this.visibleCity(center)) continue;
-      const span = distance(point, center);
-      if (span < nearest || (!marker && this.cityLabelBoxes?.some(box => box.index === entry.index &&
-          sx >= box.l && sx <= box.r && sy >= box.t && sy <= box.b))) {
-        nearest = Math.min(nearest, span);
-        marker = entry;
+    if (this.strategyMap) {
+      const flag = this.strategyMap.hitFlag(point);
+      if (flag) return flag;
+    } else {
+      let nearest = 11;
+      let marker;
+      for (const entry of this.cityOrder) {
+        const center = this.screenAt(entry.city.x, entry.city.y);
+        if (!this.visibleCity(center)) continue;
+        const span = distance(point, center);
+        if (span < nearest || (!marker && this.cityLabelBoxes?.some(box => box.index === entry.index &&
+            sx >= box.l && sx <= box.r && sy >= box.t && sy <= box.b))) {
+          nearest = Math.min(nearest, span);
+          marker = entry;
+        }
       }
+      if (marker) return { type: 'city', index: marker.index, region: this.store.cityMarkers.get(marker.city.name) };
     }
-    if (marker) return { type: 'city', index: marker.index, region: this.store.cityMarkers.get(marker.city.name) };
     const inside = region => geometry.pointInRegion(world.x, world.y, region, row => this.regionShape(row)?.rings);
     const region = this.store.visible.find(inside) || this.store.byLevel.get('province').find(inside);
     return region ? { type: 'region', region } : null;
@@ -390,98 +445,233 @@ class MapEngine {
     };
   }
 
+  drawOcean(ctx,width,height) {
+    if (!this.oceanBrush) {
+      this.oceanBrush=radialGradient(ctx,width*.66,height*.4,0,width*.53,height*.5,Math.hypot(width,height)*.62,
+        [[0,'#24597a'],[.56,'#133753'],[1,'#0d223c']]);
+    }
+    ctx.fillStyle=this.oceanBrush;
+    ctx.fillRect(0,0,width,height);
+  }
+
+  drawCoastalWash(ctx,canvas,countryPath,scale,start,end) {
+    const {width,min}=this.view;
+    const outer=[start.x,start.y,end.x,start.y,end.x,end.y,start.x,end.y];
+    const key=outer.join(':');
+    if (this.coastalMask?.key!==key || this.coastalMask.canvas!==canvas) {
+      this.coastalMask={key,canvas,path:geometry.buildCanvasPath(canvas,[outer,...this.getCountryRings()])};
+    }
+    const mask=this.coastalMask.path;
+    ctx.save();
+    try {
+      shape(ctx,mask,'clip','evenodd');
+      ctx.lineJoin='round';
+      const spread=width<600?.53:scale/min<1.8?.72:1;
+      for (const [weight,color] of [[18,'#3098b313'],[11,'#54bfcb23'],[5.5,'#68c9d048'],[2,'#b1e4db7b']]) {
+        ctx.lineWidth=weight*spread/scale;
+        ctx.strokeStyle=color;
+        shape(ctx,countryPath,'stroke');
+      }
+    } finally {
+      ctx.restore();
+    }
+  }
+
+  drawGraticule(ctx,path,scale) {
+    ctx.lineWidth=.64/scale;
+    ctx.setLineDash([1.4/scale,3.6/scale]);
+    ctx.strokeStyle='#9ac8d143';
+    shape(ctx,path,'stroke');
+    ctx.setLineDash([]);
+  }
+
+  drawMapWater(ctx,scale,strategy,paths=this.base) {
+    const {country,lakes,major,minor}=paths;
+    const water=this.layer==='waters' || this.layer==='surfaceWater';
+    if (water) {
+      ctx.fillStyle='#142b33a8';
+      shape(ctx,country?.path,'fill','evenodd');
+      ctx.fillStyle='#4fb5bd';
+      shape(ctx,lakes?.path,'fill','evenodd');
+    }
+    ctx.save();
+    try {
+      shape(ctx,country?.path,'clip','evenodd');
+      ctx.lineJoin=ctx.lineCap='round';
+      if (strategy) {
+        const close=this.view.scale/this.view.min>=2.2;
+        ctx.fillStyle='#4e9fb9';
+        shape(ctx,lakes?.path,'fill','evenodd');
+        ctx.strokeStyle='#dbecd399';
+        ctx.lineWidth=(close?1.45:.65)/scale;
+        shape(ctx,lakes?.path,'stroke');
+        ctx.strokeStyle='#294c53a9';
+        ctx.lineWidth=(close?2.8:1.8)/scale;
+        shape(ctx,major?.path,'stroke');
+      }
+      ctx.strokeStyle=water?'#64a7b6ca':strategy?'#71bbd19c':'#488a9e84';
+      ctx.lineWidth=(water?1.05:.65)/scale;
+      shape(ctx,minor?.path,'stroke');
+      ctx.strokeStyle=water?'#86d9e4':strategy?'#83c8db':'#81baceb7';
+      ctx.lineWidth=(water?1.75:strategy?1.3:.96)/scale;
+      shape(ctx,major?.path,'stroke');
+    } finally {
+      ctx.restore();
+    }
+  }
+
+  paintTerrain(ctx,canvas,scene,paths,scale,dpr,start,end) {
+    const pattern=makePattern(ctx,'ocean',176/2**Math.round(Math.log2(scale)),dpr,terrainArt.paintOceanTexture);
+    if (pattern) {
+      ctx.save();
+      ctx.globalAlpha=.13;
+      ctx.fillStyle=pattern;
+      ctx.fillRect(start.x,start.y,end.x-start.x,end.y-start.y);
+      ctx.restore();
+    }
+    this.drawCoastalWash(ctx,canvas,paths.country?.path,scale,start,end);
+    this.drawGraticule(ctx,paths.grid?.path,scale);
+    terrainArt.draw(ctx,canvas,scene,paths.country?.path,scale,dpr,start,end);
+    this.drawMapWater(ctx,scale,true,paths);
+  }
+
+  drawTerrainSurface(ctx,start,end) {
+    const {view,hexTerrainData,hexTerrainLevels}=this;
+    const {width,height,scale,ratio:dpr}=view;
+    const level=terrainArt.getLevel(hexTerrainLevels,view);
+    if (!level) return false;
+    const step=2**(Math.round(Math.log2(scale)*12)/12);
+    const key=[width,height,dpr,step,level.spacingKm,scale/view.min>=2.2].join(':');
+    let surface=this.terrainSurface;
+    if (!surface || surface.key!==key || start.x<surface.first.x || start.y<surface.first.y ||
+        end.x>surface.last.x || end.y>surface.last.y) {
+      const pad=width<600?96:156;
+      const px=Math.floor(start.x*step)-pad, py=Math.floor(start.y*step)-pad;
+      const pixelWidth=Math.ceil((Math.ceil(end.x*step)-px+pad)*dpr);
+      const pixelHeight=Math.ceil((Math.ceil(end.y*step)-py+pad)*dpr);
+      const image=typeof ctx.drawImage==='function' && pixelWidth*pixelHeight<=6_000_000
+        ? offscreen(pixelWidth,pixelHeight) : null;
+      const brush=image?.getContext('2d');
+      surface=null;
+      if (brush && typeof brush.setTransform==='function') {
+        const first={x:px/step,y:py/step};
+        const last={x:(px+pixelWidth/dpr)/step,y:(py+pixelHeight/dpr)/step};
+        const scene=terrainArt.prepare(hexTerrainData,hexTerrainLevels,level,first,last);
+        const paths=Object.fromEntries(Object.entries(this.base).map(([id,item])=>
+          [id,item&&{path:geometry.buildCanvasPath(image,item.rings)}]));
+        brush.setTransform(step*dpr,0,0,step*dpr,-px*dpr,-py*dpr);
+        brush.lineCap=brush.lineJoin='round';
+        this.paintTerrain(brush,image,scene,paths,step,dpr,first,last);
+        surface={key,image,first,last};
+      }
+      this.terrainSurface=surface;
+    }
+    if (surface) {
+      const {image,first,last}=surface;
+      this.terrainScene=terrainArt.prepare(hexTerrainData,hexTerrainLevels,level,first,last);
+      ctx.drawImage(image,first.x,first.y,last.x-first.x,last.y-first.y);
+    } else {
+      this.terrainScene=terrainArt.prepare(hexTerrainData,hexTerrainLevels,level,start,end);
+      this.paintTerrain(ctx,this.canvas,this.terrainScene,this.base,scale,dpr,start,end);
+    }
+    return true;
+  }
+
   draw() {
     const { ctx, atlas, view, base, store, registry } = this;
     const { width, height, ratio, x, y, scale } = view;
-    if (!width || !height) return;
+    if (![width,height,ratio,x,y,scale].every(Number.isFinite) || !width || !height || scale<=0) return;
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-    ctx.fillStyle = '#14272d';
-    ctx.fillRect(0, 0, width, height);
+    this.drawOverlays('prepareFrame');
+    this.drawOcean(ctx,width,height);
     ctx.translate(x, y);
     ctx.scale(scale, scale);
     ctx.imageSmoothingEnabled = true;
-    if (this.relief) ctx.drawImage(this.relief, 0, 0, atlas.width, atlas.height);
+    const start=this.worldAt(0,0), end=this.worldAt(width,height);
+    const strategy=this.layer==='terrain' && this.hexTerrainData && this.drawTerrainSurface(ctx,start,end);
+    if (!strategy) {
+      this.terrainSurface=null;
+      this.terrainScene=null;
+      terrainArt.reset();
+      this.drawCoastalWash(ctx,this.canvas,base.country?.path,scale,start,end);
+      if (this.relief) ctx.drawImage(this.relief, 0, 0, atlas.width, atlas.height);
+    }
     const water = this.layer === 'waters' || this.layer === 'surfaceWater';
     const spec = registry.indicatorSpecs[this.layer];
     if ((spec && ['science','culture','energy','impact'].includes(spec.group)) || registry.isPublicServiceLayer(this.layer) || this.overlays.some(hook => hook.dimBackdrop?.())) {
-      ctx.fillStyle = '#12272b59';
+      ctx.fillStyle = '#10253a65';
       ctx.fillRect(0, 0, atlas.width, atlas.height);
     }
-    ctx.save();
-    ctx.beginPath();
-    ctx.rect(0, 0, atlas.width, store.parent ? 1040 : atlas.height);
-    ctx.clip();
-    ctx.lineJoin = 'round';
-    ctx.lineCap = 'round';
-    ctx.lineWidth = 0.7 / scale;
-    ctx.setLineDash([1.2 / scale, 3.9 / scale]);
-    ctx.strokeStyle = '#bfccad29';
-    shape(ctx, base.grid?.path, 'stroke');
-    ctx.setLineDash([]);
-
     const { visible, provinces } = this.viewRegions();
     const ready = store.regionScopeReady();
     const points = this.pointTopic();
-    if (!points) this.drawAreas(visible, spec, ready);
-    if (this.overlays.some(hook => hook.drawUnderWater)) {
-      ctx.save();
-      shape(ctx, base.country?.path, 'clip', 'evenodd');
-      this.drawOverlays('drawUnderWater');
+    const cityView=this.strategyMap?.cityView;
+    ctx.save();
+    try {
+      ctx.beginPath();
+      ctx.rect(0, 0, atlas.width, store.parent ? 1040 : atlas.height);
+      ctx.clip();
+      ctx.lineJoin = 'round';
+      ctx.lineCap = 'round';
+      if (!strategy) this.drawGraticule(ctx,base.grid?.path,scale);
+
+      if (!points) this.drawAreas(visible, spec, ready);
+      if (this.overlays.some(hook => hook.drawUnderWater)) {
+        ctx.save();
+        try {
+          shape(ctx, base.country?.path, 'clip', 'evenodd');
+          this.drawOverlays('drawUnderWater');
+        } finally {
+          ctx.restore();
+        }
+      }
+      if (!strategy) this.drawMapWater(ctx,scale,false);
+      this.drawOverlays('drawUnderBorders');
+      if (strategy) this.strategyMap?.drawCities(ctx,'underBorders');
+
+      if (store.level !== 'province' && ready) {
+        ctx.strokeStyle = spec ? '#171d1c91' : '#e4d6b06b';
+        ctx.lineWidth = (store.parent ? 1 : 0.6) / scale;
+        for (const region of visible) shape(ctx, this.regionShape(region)?.path, 'stroke');
+      }
+      ctx.strokeStyle = spec || store.level !== 'province' ? '#292e28a6' : '#2639269c';
+      ctx.lineWidth = (store.level === 'province' ? 0.95 : 1.25) / scale;
+      for (const region of provinces) shape(ctx, this.regionShape(region)?.path, 'stroke');
+
+      ctx.strokeStyle = store.parent ? '#aab48d77' : water ? '#c0ccae' : '#d6c798b8';
+      ctx.lineWidth = (store.parent ? 0.8 : 1.24) / scale;
+      shape(ctx, base.country?.path, 'stroke');
+      this.drawOverlays('drawOverBorders');
+      if (strategy) this.strategyMap?.drawCities(ctx,'overBorders');
+
+      const selected = store.selected?.type === 'region' ? store.selectedRegion() : null;
+      if (selected && !cityView?.active) {
+        const path = this.regionShape(selected)?.path;
+        ctx.fillStyle = '#ffe5a022';
+        shape(ctx, path, 'fill', 'evenodd');
+        ctx.strokeStyle = '#ffe2a3';
+        ctx.lineWidth = 2 / scale;
+        shape(ctx, path, 'stroke');
+      }
+    } finally {
       ctx.restore();
     }
-    if (water) {
-      ctx.fillStyle = '#142b33a8';
-      shape(ctx, base.country?.path, 'fill', 'evenodd');
-      ctx.fillStyle = '#4fb5bd';
-      shape(ctx, base.lakes?.path, 'fill', 'evenodd');
-    }
-    ctx.strokeStyle = '#729fa12c';
-    ctx.lineWidth = 0.7 / scale;
-    shape(ctx, base.major?.path, 'stroke');
-    ctx.save();
-    shape(ctx, base.country?.path, 'clip', 'evenodd');
-    ctx.strokeStyle = water ? '#528e99b5' : '#42969e70';
-    ctx.lineWidth = (water ? 1.05 : 0.63) / scale;
-    shape(ctx, base.minor?.path, 'stroke');
-    ctx.strokeStyle = water ? '#7bd1df' : '#79b8b2b0';
-    ctx.lineWidth = (water ? 1.75 : 0.96) / scale;
-    shape(ctx, base.major?.path, 'stroke');
-    ctx.restore();
-    this.drawOverlays('drawUnderBorders');
-
-    if (store.level !== 'province' && ready) {
-      ctx.strokeStyle = spec ? '#171d1c91' : '#e4d6b06b';
-      ctx.lineWidth = (store.parent ? 1 : 0.6) / scale;
-      for (const region of visible) shape(ctx, this.regionShape(region)?.path, 'stroke');
-    }
-    ctx.strokeStyle = spec || store.level !== 'province' ? '#292e28a6' : '#2639269c';
-    ctx.lineWidth = (store.level === 'province' ? 0.95 : 1.25) / scale;
-    for (const region of provinces) shape(ctx, this.regionShape(region)?.path, 'stroke');
-
-    ctx.strokeStyle = store.parent ? '#aab48d77' : water ? '#c0ccae' : '#d6c798b8';
-    ctx.lineWidth = (store.parent ? 0.8 : 1.24) / scale;
-    shape(ctx, base.country?.path, 'stroke');
-    this.drawOverlays('drawOverBorders');
-
-    const selected = store.selected?.type === 'region' ? store.selectedRegion() : null;
-    if (selected) {
-      const path = this.regionShape(selected)?.path;
-      ctx.fillStyle = '#ffe5a022';
-      shape(ctx, path, 'fill', 'evenodd');
-      ctx.strokeStyle = '#ffe2a3';
-      ctx.lineWidth = 2 / scale;
-      shape(ctx, path, 'stroke');
-    }
-    ctx.restore();
     this.drawOverlays('drawUnclipped');
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    if (cityView?.active) {
+      const region=store.getRegion(cityView.regionId);
+      if (region) this.strategyMap.drawCityViewFocus(ctx,region,cityView.settlements??[]);
+    }
+    this.strategyMap?.layoutAndDrawFlags(ctx,{
+      ...this.strategyOptions,...this.overlays.find(hook=>hook.strategyOptions)?.strategyOptions()
+    });
     this.drawLabels(visible, spec, ready && !points);
     if (points && !this.overlays.some(hook => hook.handlesPoints?.())) this.drawStatisticPoints(points, spec);
     this.drawOverlays('drawScreen');
   }
 
   drawAreas(visible, spec, ready) {
-    const { ctx, store, registry, view, legendBand } = this;
+    const { ctx, store, registry, view, legendBand, legendRange } = this;
     if (!ready) return;
     if (store.parent) {
       if (spec) {
@@ -496,10 +686,10 @@ class MapEngine {
     ctx.globalAlpha = store.level === 'province' ? 0.87 : 0.9;
     for (const region of visible) {
       const path = this.regionShape(region)?.path;
-      const active = legendBand === null || registry.indicatorBin(region, spec, store.level) === legendBand;
+      const active = registry.matchesLegend(region, spec, store.level, legendBand, legendRange);
       ctx.fillStyle = active ? registry.regionColor(region, spec, store.level) : '#273330';
       shape(ctx, path, 'fill', 'evenodd');
-      if (legendBand !== null && active) {
+      if ((legendBand !== null || legendRange) && active) {
         ctx.lineWidth = 1.12 / view.scale;
         ctx.strokeStyle = '#ecd898b0';
         shape(ctx, path, 'stroke');
@@ -512,7 +702,7 @@ class MapEngine {
     const { ctx, view, store } = this;
     const { width, height, scale, min } = view;
     const small = width < 600;
-    const occupied = [];
+    const occupied = this.strategyMap?.flags?.map(({left,top,right,bottom})=>({l:left,t:top,r:right,b:bottom})) ?? [];
     const cityLabels = [];
     function reserve(box, force = false) {
       if (box.r <= 0 || box.l >= width || box.b <= 0 || box.t >= height) return false;
@@ -528,7 +718,7 @@ class MapEngine {
     const markerOrder = selectedCity < 0 ? this.cityOrder
       : [{ city: this.atlas.cities[selectedCity], index: selectedCity }, ...this.cityOrder.filter(entry => entry.index !== selectedCity)];
     const markers = [];
-    for (const { city, index } of markerOrder) {
+    for (const { city, index } of this.strategyMap ? [] : markerOrder) {
       const point = this.screenAt(city.x, city.y);
       if (!this.visibleCity(point)) continue;
       const selected = index === selectedCity;
@@ -542,6 +732,7 @@ class MapEngine {
     this.cityLabelBoxes = cityLabels.map(label => label.box);
 
     const putText = (name, point, size, angle, fill, stroke, lineWidth = 2.4) => {
+      if (![point.x,point.y,angle].every(Number.isFinite)) return;
       const span = ctx.measureText(name).width / 2 + 4;
       const tilt = Math.abs(Math.sin(angle)) * span;
       const box = { l: point.x - span, r: point.x + span, t: point.y - size / 2 - tilt, b: point.y + size / 2 + tilt };
@@ -606,7 +797,7 @@ class MapEngine {
   }
 
   drawStatisticPoints(topic, spec) {
-    const { ctx, view, store, registry, legendBand } = this;
+    const { ctx, view, store, registry, legendBand, legendRange } = this;
     const selected = store.selectedRegion();
     const rows = this.pointRegions(topic).sort((a, b) =>
       (b.metrics[spec.property] ?? 0) - (a.metrics[spec.property] ?? 0));
@@ -618,12 +809,11 @@ class MapEngine {
     ctx.font = '600 10px sans-serif';
     for (const row of rows) {
       const { x, y } = this.screenAt(row.x, row.y);
-      if (x < 0 || x > view.width || y < 0 || y > view.height) continue;
+      if (![x,y].every(Number.isFinite) || x < 0 || x > view.width || y < 0 || y > view.height) continue;
       const value = row.metrics[spec.property];
       const strong = row === selected;
-      const bin = registry.indicatorBin(row, spec, store.level);
-      const radius = maximum > 0 && value != null ? 4 + 6 * Math.sqrt(Math.max(0, value) / maximum) : 4;
-      ctx.globalAlpha = legendBand === null || legendBand === bin || strong ? 1 : 0.35;
+      const radius = Number.isFinite(maximum) && maximum > 0 && Number.isFinite(value) ? 4 + 6 * Math.sqrt(Math.max(0, value) / maximum) : 4;
+      ctx.globalAlpha = registry.matchesLegend(row, spec, store.level, legendBand, legendRange) || strong ? 1 : 0.35;
       ctx.beginPath();
       ctx.arc(x, y, radius + (strong ? 2 : 0), 0, Math.PI * 2);
       ctx.fillStyle = registry.regionColor(row, spec, store.level);
@@ -644,8 +834,8 @@ class MapEngine {
 }
 
 function drawSouthInset(canvas, ctx, width, height, dpr, atlas) {
-  if (width <= 0 || height <= 0) return;
-  const ratio = clamp(dpr || 1, 1, 2);
+  if (![width,height].every(Number.isFinite) || width <= 0 || height <= 0) return;
+  const ratio = Number.isFinite(dpr) ? clamp(dpr || 1, 1, 2) : 1;
   const scaledWidth = Math.round(width * ratio);
   const scaledHeight = Math.round(height * ratio);
   if (canvas.width !== scaledWidth) canvas.width = scaledWidth;
@@ -654,6 +844,7 @@ function drawSouthInset(canvas, ctx, width, height, dpr, atlas) {
   const pixel = (lon, lat) => [(lon - 104.9) / 20.6 * width, (25.5 - lat) / 23 * (height - 14) + 3];
   function line(points, close = false) {
     ctx.beginPath();
+    if (!points.every(point=>point.every(Number.isFinite))) return;
     points.forEach((point, index) => {
       const [x, y] = pixel(point[0], point[1]);
       if (index) ctx.lineTo(x, y);
@@ -665,7 +856,7 @@ function drawSouthInset(canvas, ctx, width, height, dpr, atlas) {
     }
     ctx.stroke();
   }
-  ctx.fillStyle = '#1b3a44';
+  ctx.fillStyle = '#133753';
   ctx.fillRect(0, 0, width, height);
   ctx.fillStyle = '#53614a';
   ctx.strokeStyle = '#9da885';

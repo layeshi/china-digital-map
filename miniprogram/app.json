@@ -4,9 +4,9 @@
   ],
   "window": {
     "navigationBarTitleText": "九域图志",
-    "navigationBarBackgroundColor": "#141d1c",
+    "navigationBarBackgroundColor": "#152331",
     "navigationBarTextStyle": "white",
-    "backgroundColor": "#131b1b"
+    "backgroundColor": "#0d2237"
   },
   "sitemapLocation": "sitemap.json",
   "subpackages": [

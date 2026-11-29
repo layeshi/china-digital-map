@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = ROOT / "work/huaxia-atlas/dist/assets"
+SOURCE = ROOT / "dist/assets"
 MINIPROGRAM = ROOT / "miniprogram"
 MAIN_LIMIT = 1_600_000
 BIN_LIMIT = 1_750_000

@@ -242,9 +242,9 @@ function createRegionalStatistics(engine,key) {
         engine.fitRegion(store.parent,.76,true);
       }
     },
-    legend:topic?.points ? c => registry.getLegend(key,store.level,rows(c).map(item => ({
+    legendRows:topic?.points ? c => rows(c).map(item => ({
       metrics:{ [spec.property]:item.value }
-    }))) : null,
+    })) : null,
     panel(c) {
       const data = get(c), all = rows(c), s = c.state;
       const controls = [];
@@ -293,8 +293,7 @@ function createRegionalStatistics(engine,key) {
         const strong = id === c.state.focus;
         const radius = (max>0 && value != null ? 4+6*Math.sqrt(Math.max(0,value)/max) : 4)+(strong ? 2 : 0);
         const display = { ...region,metrics:{ ...region.metrics,[spec.property]:value } };
-        const band = registry.indicatorBin(display,spec,store.level);
-        ctx.globalAlpha = engine.legendBand == null || engine.legendBand === band || strong ? 1 : .35;
+        ctx.globalAlpha = registry.matchesLegend(display,spec,store.level,engine.legendBand,engine.legendRange) || strong ? 1 : .35;
         dot(ctx,x,y,radius,registry.regionColor(display,spec,store.level),strong ? '#fff1b4' : '#b5cad5ce',strong ? 2 : 1);
         pixels.push({ x,y,item });
         if (!strong && (engine.view.scale<engine.view.min*2 || labels.some(([px,py]) => Math.abs(px-x)<50 && Math.abs(py-y)<16))) continue;
@@ -350,4 +349,4 @@ function createRegionalStatistics(engine,key) {
   };
 }
 
-module.exports = { createFacilities, createResearch, createRegionalStatistics, energyFields };
+module.exports = { createFacilities, createResearch, createRegionalStatistics, energyFields, powerFuels };

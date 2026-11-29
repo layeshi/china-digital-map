@@ -1,7 +1,7 @@
 'use strict';
 
 const { indicatorValue } = require('../format');
-const { profileIndustryRows, profileSignature } = require('../region-store');
+const { municipalities, profileIndustryRows, profileSignature } = require('../region-store');
 const { number, detail, legend, select, input, matching, listed, row, csv, dot, nearest, visible,
   worldBounds, intersects, memoize, shape, buildCanvasPath, pointInRings } = require('./view');
 
@@ -19,6 +19,12 @@ function urbanValue(item,key) {
   return item[key];
 }
 
+function urbanName(item,store) {
+  if (/[\u3400-\u9fff]/.test(item.name)) return item.name;
+  const admin = store.getRegion(item.countyId ?? item.cityId ?? item.provinceId)?.name;
+  return (admin ? admin+'附近 · ' : '')+'聚居区 '+(item.sourceId ?? item.id);
+}
+
 function createUrban(engine,mode) {
   const [title,prefix,last] = urbanModes[mode];
   const moving = mode !== 'urbanCenters', forecast = mode === 'urbanWup';
@@ -27,8 +33,7 @@ function createUrban(engine,mode) {
   const get = c => c.asset(asset(c.state));
   const admin = id => engine.store.getRegion(id)?.name;
   const adminNames = item => [...new Set([item.provinceId,item.cityId,item.countyId].map(admin).filter(Boolean))];
-  const name = item => /[\u3400-\u9fff]/.test(item.name) ? item.name :
-    ((admin(item.countyId ?? item.cityId ?? item.provinceId) || '')+'附近 · ').replace(/^附近 · $/,'')+'聚居区 '+(item.sourceId ?? item.id);
+  const name = item => urbanName(item,engine.store);
   const metricNames = (s,key) => key === 'population' && moving && Number(s.year) < 2025 ? '模型估计人口' : urbanMetrics[key][0];
   const value = (item,key) => number(urbanValue(item,key),urbanMetrics[key][1],key === 'population' ? 0 : 2);
   const metrics = moving ? ['population','area','density'] : Object.keys(urbanMetrics);
@@ -153,7 +158,12 @@ const industryGroups = {
   knowledge:['信息、科研、教育','研','#aabbeb',[8,12,15]],services:['文化与公共服务','服','#dfa8c8',[13,16,17,18,19]],
   unclassified:['未列特色行业','·','#a3aaa0',[]]
 };
-const municipalities = [110000,120000,310000,500000];
+function describeIndustry(region,census) {
+  const industries = profileIndustryRows(region.profile,census);
+  const signature = profileSignature(region,industries);
+  const group = Object.keys(industryGroups).find(key => industryGroups[key][3].includes(signature?.index)) ?? 'unclassified';
+  return { industries,signature,group };
+}
 
 function createIndustry(engine) {
   const store = engine.store;
@@ -163,13 +173,10 @@ function createIndustry(engine) {
     if (!data) return [];
     if (source === data) return cities;
     source = data;
-    const records = [...data.flat(),...municipalities.map(id => store.getRegion(id))];
+    const records = [...data.flat(),...[...municipalities].map(id => store.getRegion(id)).filter(Boolean)];
     cities = records.map(region => {
-      const industries = profileIndustryRows(region.profile,store.censusProfile);
-      const signature = profileSignature(region,industries);
-      const group = Object.keys(industryGroups).find(key => industryGroups[key][3].includes(signature?.index)) ?? 'unclassified';
       const marker = engine.atlas.cities.find(city => city.name === region.short && store.cityMarkers.get(city.name)?.id === region.id);
-      return { region,industries,signature,group,x:marker?.x ?? region.x,y:marker?.y ?? region.y };
+      return { region,...describeIndustry(region,store.censusProfile),x:marker?.x ?? region.x,y:marker?.y ?? region.y };
     }).sort((a,b) => (b.region.metrics.pop ?? 0) - (a.region.metrics.pop ?? 0));
     return cities;
   }
@@ -256,4 +263,4 @@ function createIndustry(engine) {
   };
 }
 
-module.exports = { createUrban, createIndustry, urbanModes };
+module.exports = { createUrban, createIndustry, urbanModes, industryGroups, describeIndustry, urbanName };

@@ -327,7 +327,7 @@ async function verifyLayers() {
       const regionHit = atlas.provinces.map(region => hitAt(region.x,region.y)).find(hit => hit?.hit?.kind === key);
       feature(regionHit);
     }
-    assert(mock.log.includes('#12272b59'),key+' dimmed backdrop');
+    assert(mock.log.includes('#10253a65'),key+' dimmed backdrop');
     const result = firstRow();
     if (key === 'climate') {
       assert.equal(result.lines.length,14);

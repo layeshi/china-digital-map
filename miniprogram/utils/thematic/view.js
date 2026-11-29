@@ -1,7 +1,6 @@
 'use strict';
 
-const { buildCanvasPath, parseSvgPath, pointInRings, pointToPolylineDistSq } = require('../geometry');
-const { shape } = require('../map-engine');
+const { buildCanvasPath, parseSvgPath, pointInRings, pointToPolylineDistSq, shape } = require('../geometry');
 
 function number(value, unit = '', digits = 2) {
   return Number.isFinite(value) ? value.toLocaleString('zh-CN', { maximumFractionDigits: digits }) +

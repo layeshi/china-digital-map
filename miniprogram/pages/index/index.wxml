@@ -30,7 +30,9 @@
     </view>
     <view class="topic-chips">
       <button class="button text-link" wx:if="{{card.layerKey}}" data-key="{{card.layerKey}}" bindtap="layerTap">查看地图图层</button>
-      <button class="button text-link" wx:if="{{card.regionId}}" data-id="{{card.regionId}}" bindtap="featureRegion">查看地区档案</button>
+      <button class="button text-link" wx:if="{{card.regionId && advisor}}" data-action="advisorRegion"
+        data-id="{{card.regionId}}" data-locate="{{true}}" bindtap="thematicAction">定位领先地区</button>
+      <button class="button text-link" wx:elif="{{card.regionId}}" data-id="{{card.regionId}}" bindtap="featureRegion">查看地区档案</button>
       <button class="button text-link" wx:if="{{card.source}}" data-source="{{card.source}}" bindtap="copyFeatureSource">复制来源网址</button>
     </view>
   </view>
@@ -75,7 +77,338 @@
   </view>
 </template>
 
-<view class="atlas-page">
+<template name="legend-distribution">
+  <view wx:if="{{distribution}}" class="distribution">
+    <button class="button distribution-toggle" bindtap="toggleLegendDistribution" aria-expanded="{{expanded}}">
+      <text>数值分布</text><text>{{expanded ? '−' : '+'}}</text>
+    </button>
+    <view wx:if="{{expanded}}">
+      <view class="caption">筛中 {{distribution.matching}} · 有效 {{distribution.valid}} · 缺失 {{distribution.missing}}</view>
+      <view class="histogram-bars" wx:if="{{distribution.bars.length}}">
+        <view wx:for="{{distribution.bars}}" wx:key="id" class="histogram-bin {{item.outside ? 'bin-outside' : ''}}"
+          style="height:{{item.height}}%"></view>
+      </view>
+      <view class="histogram-axis" wx:if="{{distribution.valid}}"><text>{{distribution.lowText}}</text><text>{{distribution.highText}}</text></view>
+      <view class="distribution-form">
+        <input class="topic-picker" data-key="minValue" value="{{distribution.minValue}}" placeholder="下限"
+          placeholder-class="input-placeholder" maxlength="24" bindinput="legendInput" />
+        <input class="topic-picker" data-key="maxValue" value="{{distribution.maxValue}}" placeholder="上限"
+          placeholder-class="input-placeholder" maxlength="24" bindinput="legendInput" bindconfirm="applyLegendRange" />
+        <button class="button outline-button" bindtap="applyLegendRange">应用</button>
+        <button class="button text-link" bindtap="clearBand">清除范围</button>
+      </view>
+    </view>
+  </view>
+</template>
+
+<template name="recent-lenses">
+  <scroll-view class="recent-lenses" scroll-x="true" enhanced="true" show-scrollbar="{{false}}" aria-label="最近专题">
+    <view class="recent-line">
+      <text class="caption">最近专题</text>
+      <button class="button tag" wx:for="{{lenses}}" wx:key="id" data-key="{{item.id}}" data-close="{{close}}" bindtap="recentLensTap">{{item.label}}</button>
+    </view>
+  </scroll-view>
+</template>
+
+<template name="city-kpis">
+  <view class="metric-grid city-kpis">
+    <view class="metric-card" wx:for="{{kpis}}" wx:key="key">
+      <text class="metric-name">{{item.name}}</text>
+      <text class="metric-value">{{item.formatted}}</text>
+      <text class="caption" wx:if="{{item.year}}">{{item.year}}</text>
+      <text class="caption city-{{item.tone}}" wx:if="{{item.arrow}}">{{item.arrow}} {{item.medianText}}</text>
+    </view>
+  </view>
+</template>
+
+<template name="city-industry">
+  <view class="industry-row city-industry">
+    <view class="industry-line"><text>{{industry.short}}</text>
+      <text class="city-quotient {{industry.specialized ? 'quotient-specialized' : ''}}">{{industry.quotientText}}</text></view>
+    <view class="industry-track">
+      <view class="industry-bar" style="width:{{industry.bar}}%;background:{{industry.accent}}"></view>
+      <view class="industry-benchmark" style="left:{{industry.benchmark}}%"></view>
+    </view>
+    <view class="histogram-axis"><text>本地 {{industry.localShare}}</text><text>全国 {{industry.baselineShare}}</text></view>
+  </view>
+</template>
+
+<template name="city-site-rows">
+  <button class="button topic-row {{item.active ? 'linked-row' : ''}}" wx:for="{{rows}}" wx:key="id"
+    data-kind="{{item.kind}}" data-id="{{item.id}}" bindtap="focusCitySite">
+    <view class="topic-row-name"><text>{{item.name}}</text><text class="caption">{{item.note}}</text></view><text class="caption">定位 ›</text>
+  </button>
+</template>
+
+<template name="city-sheet">
+  <view class="city-header" id="city-{{city.tab}}">
+    <button class="button text-link" bindtap="exitCityView">‹ 返回地点档案</button>
+    <view class="city-hero">
+      <view wx:if="{{city.crest}}" class="city-crest" aria-label="常住人口">{{city.crest}}</view>
+      <view>
+        <text class="place-title">{{city.name}}</text>
+        <view class="city-subtitle"><text class="caption">{{city.subtitle}}</text>
+          <text wx:if="{{city.archetype}}" class="city-archetype" style="color:{{city.accent}}">{{city.archetype}}</text></view>
+      </view>
+    </view>
+    <view class="city-ranks" aria-label="全国城市排名">
+      <view class="city-rank" wx:for="{{city.ranks}}" wx:key="key">
+        <text class="medal medal-{{item.tier}}">#{{item.rank}}</text><text>{{item.short}}</text>
+        <text class="city-rank-value">{{item.formatted}}</text><text class="caption">{{item.year}} · {{item.total}} 城</text>
+      </view>
+    </view>
+    <view class="caption" wx:if="{{city.statisticsLoading}}">正在汇总全国城市排名和中位数…</view>
+    <view class="caption" wx:elif="{{city.statisticsError}}">全国城市统计载入失败
+      <button class="button text-link" data-kind="statistics" bindtap="retryCityView">重试</button>
+    </view>
+  </view>
+  <view class="phase-tabs" aria-label="城市视角资料">
+    <button class="button phase-tab {{item.active ? 'phase-selected' : ''}}" wx:for="{{city.tabs}}" wx:key="id"
+      data-id="tab" data-value="{{item.id}}" bindtap="cityControl" aria-pressed="{{item.active}}">{{item.label}}</button>
+  </view>
+
+  <block wx:if="{{city.tab === 'citizens'}}">
+    <template is="city-kpis" data="{{kpis:city.kpis}}" />
+    <view wx:if="{{city.standout}}" class="city-callout">
+      <text class="section-title">{{city.standout.title}}</text><text class="caption">{{city.standout.note}}</text>
+    </view>
+    <view class="topic-card" wx:for="{{city.composition}}" wx:for-item="composition" wx:key="id">
+      <view class="phase-card-head"><text class="section-title">{{composition.title}}</text><text class="caption">{{composition.total}}</text></view>
+      <view class="city-figures" aria-hidden="true">
+        <view class="city-person" wx:for="{{composition.slots}}" wx:key="index" style="color:{{item.color}}"></view>
+      </view>
+      <view class="phase-stack" aria-hidden="true">
+        <view wx:for="{{composition.stripes}}" wx:key="index" style="width:{{item.width}}%;background:{{item.color}}"></view>
+      </view>
+      <view class="phase-key">
+        <view class="phase-key-row" wx:for="{{composition.legend}}" wx:key="label">
+          <view class="swatch-dot" style="background:{{item.color}}"></view><text>{{item.label}}</text><text>{{item.percent}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="caption">2020 年七普 · 职业结构采用长表，图例显示实际占比。</view>
+  </block>
+  <block wx:elif="{{city.tab === 'districts'}}">
+    <view wx:if="{{city.specialists.length}}" class="topic-card">
+      <text class="section-title">特色产业</text>
+      <template is="city-industry" wx:for="{{city.specialists}}" wx:key="id" data="{{industry:item}}" />
+    </view>
+    <text class="section-title">全部行业</text>
+    <view class="caption">2020 年七普长表 · 按本地就业样本数排序 · 金线表示全国占比</view>
+    <template is="city-industry" wx:for="{{city.industries}}" wx:key="id" data="{{industry:item}}" />
+    <view class="empty" wx:if="{{!city.industries.length}}">当前城市暂无七普行业分项。</view>
+  </block>
+  <block wx:elif="{{city.tab === 'economy'}}">
+    <template is="city-kpis" data="{{kpis:city.kpis}}" />
+    <view class="topic-card" wx:if="{{city.censusHistory}}">
+      <view class="phase-card-head"><text class="section-title">两次人口普查</text><text class="city-rank-value">{{city.censusHistory.growth}}</text></view>
+      <view class="city-industry" wx:for="{{city.censusHistory.rows}}" wx:key="year">
+        <view class="industry-line"><text>{{item.year}} 年</text><text>{{item.formatted}}</text></view>
+        <view class="industry-track"><view class="industry-bar" style="width:{{item.bar}}%"></view></view>
+      </view>
+    </view>
+    <text class="section-title">生活与通勤</text>
+    <template is="city-kpis" data="{{kpis:city.livingKpis}}" />
+  </block>
+  <block wx:elif="{{city.tab === 'sites'}}">
+    <view class="empty" wx:if="{{city.loading}}">正在载入设施与聚居区…</view>
+    <view class="empty" wx:elif="{{city.error}}">设施或聚居区载入失败。<button class="button text-link" bindtap="retryCityView">重试</button></view>
+    <view class="topic-card" wx:for="{{city.groups}}" wx:for-item="group" wx:key="id">
+      <view class="phase-card-head"><text class="section-title">{{group.title}}</text><text class="caption">{{group.count}} 项</text></view>
+      <template is="city-site-rows" data="{{rows:group.rows}}" />
+      <view class="caption" wx:if="{{!group.count && !city.loading && !city.error}}">边界内暂无收录记录。</view>
+      <view class="pagination" wx:if="{{group.pages > 1}}">
+        <button class="button outline-button" data-id="sitePage" data-value="{{group.id}}" data-step="-1" disabled="{{group.page === 0}}" bindtap="cityControl">上一页</button>
+        <text>{{group.page + 1}} / {{group.pages}}</text>
+        <button class="button outline-button" data-id="sitePage" data-value="{{group.id}}" data-step="1" disabled="{{group.page === group.pages - 1}}" bindtap="cityControl">下一页</button>
+      </view>
+    </view>
+  </block>
+  <block wx:elif="{{city.tab === 'compare'}}">
+    <text class="section-title" wx:if="{{city.peers.length}}">行业相近城市</text>
+    <view class="topic-chips peer-chips" wx:if="{{city.peers.length}}">
+      <button class="button tag {{item.active ? 'topic-selected' : ''}}" wx:for="{{city.peers}}" wx:key="id"
+        data-id="peer" data-value="{{item.id}}" bindtap="cityControl">{{item.name}}</button>
+    </view>
+    <input class="topic-picker peer-search" value="{{city.peerQuery}}" placeholder="搜索对比城市名称或代码"
+      placeholder-class="input-placeholder" data-id="peerQuery" maxlength="60" bindinput="cityControl" />
+    <scroll-view class="peer-match-scroll" scroll-x="true" show-scrollbar="{{false}}" enhanced="true">
+      <view class="recent-line">
+        <button class="button tag {{item.active ? 'topic-selected' : ''}}" wx:for="{{city.peerMatches}}" wx:key="id"
+          data-id="peer" data-value="{{item.id}}" bindtap="cityControl">{{item.name}}</button>
+      </view>
+    </scroll-view>
+    <view class="caption" wx:if="{{!city.peerMatches.length}}">暂无匹配城市。</view>
+    <view wx:if="{{city.peer}}" class="city-compare">
+      <view class="city-compare-row city-compare-head"><text>指标</text><text>{{city.name}}</text><text>{{city.peer.name}}</text></view>
+      <view class="city-compare-row" wx:for="{{city.table}}" wx:key="key">
+        <text>{{item.name}}</text><text>{{item.local}}</text><text>{{item.peer}}</text>
+        <view wx:if="{{item.bar}}" class="city-diff diff-{{item.tone}}"><view style="width:{{item.bar}}%"></view></view>
+        <text wx:if="{{item.note}}" class="caption compare-note">{{item.note}}</text>
+      </view>
+      <button class="button brass-action" data-id="{{city.peer.id}}" data-from="{{city.id}}" bindtap="launchCityView">
+        <text>查看 {{city.peer.name}}</text><text>›</text>
+      </button>
+    </view>
+  </block>
+</template>
+
+<template name="advisor-rows">
+  <view wx:if="{{!rows.length}}" class="caption">当前范围暂无记录。</view>
+  <block wx:for="{{rows}}" wx:key="id">
+    <button wx:if="{{item.regionId || item.objectId}}"
+      class="button topic-row advisor-row {{(item.regionId && item.regionId === regionId) || (item.objectId && item.objectId === objectId) ? 'linked-row' : ''}}"
+      data-action="{{item.regionId ? 'advisorRegion' : 'advisorObject'}}" data-id="{{item.regionId || item.objectId}}" data-locate="{{true}}" bindtap="thematicAction">
+      <view class="topic-row-name"><text>{{item.name}}</text><text wx:if="{{item.note}}" class="caption">{{item.note}}</text></view>
+      <text class="topic-row-value">{{item.formatted || '›'}}</text>
+      <view wx:if="{{item.width}}" class="topic-bar {{item.negative ? 'negative-bar' : ''}}" style="width:{{item.width}}%"></view>
+    </button>
+    <view wx:else class="topic-row advisor-row">
+      <view class="topic-row-name"><text>{{item.name}}</text><text wx:if="{{item.note}}" class="caption">{{item.note}}</text></view>
+      <text class="topic-row-value">{{item.formatted}}</text>
+      <view wx:if="{{item.width}}" class="topic-bar" style="width:{{item.width}}%"></view>
+    </view>
+  </block>
+</template>
+
+<template name="advisors-council">
+  <scroll-view class="advisor-rail" scroll-x="true" enhanced="true" show-scrollbar="{{false}}" aria-label="顾问内阁">
+    <view class="advisor-rail-line">
+      <button class="button advisor-tab {{item.active ? 'phase-selected' : ''}}" wx:for="{{vm.advisorRail}}" wx:key="id"
+        style="color:{{item.color}}" data-action="explorerControl" data-id="topic" data-value="{{item.id}}" bindtap="thematicAction"
+        aria-label="{{item.role}} {{item.name}}" aria-pressed="{{item.active}}">{{item.role}}</button>
+    </view>
+  </scroll-view>
+  <view class="advisor-echo" aria-live="polite">{{vm.advisorEcho}}</view>
+  <view wx:if="{{vm.advisorIntro}}" class="advisor-intro">
+    <text class="advisor-badge" style="color:{{vm.advisorIntro.color}}">{{vm.advisorIntro.role}}</text>
+    <view><text class="section-title">{{vm.advisorIntro.name}}</text><text class="caption">{{vm.advisorIntro.blurb}}</text></view>
+  </view>
+  <view wx:else class="advisor-directory">
+    <button class="button advisor-directory-card" wx:for="{{vm.advisorDirectory}}" wx:key="id"
+      data-action="explorerControl" data-id="topic" data-value="{{item.id}}" bindtap="thematicAction">
+      <text class="advisor-badge" style="color:{{item.color}}">{{item.role}}</text><text class="section-title">{{item.name}}</text>
+      <text class="caption">{{item.blurb}}</text>
+    </button>
+  </view>
+  <view class="topic-card advisor-chart" wx:for="{{vm.advisorCharts}}" wx:for-item="chart" wx:key="id">
+    <button wx:if="{{chart.type === 'stations'}}" class="button disclosure" data-action="advisorControl" data-id="stationsOpen"
+      bindtap="thematicAction" aria-expanded="{{chart.open}}"><text>{{chart.title}}</text><text>{{chart.count}} 处 {{chart.open ? '−' : '+'}}</text></button>
+    <text wx:else class="section-title">{{chart.title}}</text>
+    <view wx:if="{{chart.type !== 'stations' || chart.open}}" class="caption">{{chart.note}}</view>
+    <block wx:if="{{chart.type === 'histogram'}}">
+      <view class="histogram-bars" wx:if="{{chart.bars.length}}">
+        <view class="histogram-bin" wx:for="{{chart.bars}}" wx:key="id" aria-label="{{item.label}}" style="height:{{item.height}}%"></view>
+      </view>
+      <view class="histogram-axis" wx:if="{{chart.bars.length}}"><text>{{chart.lowText}}</text><text>{{chart.highText}}</text></view>
+      <view class="caption" wx:else>当前范围暂无数据。</view>
+    </block>
+    <view wx:elif="{{chart.type === 'movers'}}" class="advisor-movers">
+      <view><text class="caption">增幅领先</text>
+        <template is="advisor-rows" data="{{rows:chart.rising,regionId:vm.advisorRegionId,objectId:vm.advisorObjectId}}" /></view>
+      <view><text class="caption">降幅领先</text>
+        <template is="advisor-rows" data="{{rows:chart.falling,regionId:vm.advisorRegionId,objectId:vm.advisorObjectId}}" /></view>
+    </view>
+    <block wx:elif="{{chart.type === 'stack' || chart.type === 'fuelStack'}}">
+      <view class="phase-stack" wx:if="{{chart.stripes.length}}">
+        <view wx:for="{{chart.stripes}}" wx:key="name" style="width:{{item.width}}%;background:{{item.color}}"></view>
+      </view>
+      <view class="phase-key">
+        <view class="phase-key-row" wx:for="{{chart.stripes}}" wx:key="name" aria-label="{{item.name}} {{item.formatted}}">
+          <view class="swatch-dot" style="background:{{item.color}}"></view><text>{{item.name}}</text><text>{{item.percent}}</text>
+        </view>
+      </view>
+      <view class="caption" wx:if="{{!chart.stripes.length}}">当前范围暂无数据。</view>
+    </block>
+    <block wx:elif="{{chart.type !== 'stations' || chart.open}}">
+      <view class="phase-tabs" wx:if="{{chart.tabs.length}}">
+        <button class="button phase-tab {{item.active ? 'phase-selected' : ''}}" wx:for="{{chart.tabs}}" wx:key="id"
+          data-action="advisorControl" data-id="culture" data-value="{{item.id}}" bindtap="thematicAction">{{item.label}} {{item.count}}</button>
+      </view>
+      <template is="advisor-rows" data="{{rows:chart.rows,regionId:vm.advisorRegionId,objectId:vm.advisorObjectId}}" />
+      <view class="pagination" wx:if="{{chart.pages > 1}}">
+        <button class="button outline-button" data-action="advisorControl" data-id="{{chart.type === 'stations' ? 'stationPage' : 'culturePage'}}"
+          data-value="-1" disabled="{{chart.page === 0}}" bindtap="thematicAction">上一页</button>
+        <text>{{chart.page + 1}} / {{chart.pages}}</text>
+        <button class="button outline-button" data-action="advisorControl" data-id="{{chart.type === 'stations' ? 'stationPage' : 'culturePage'}}"
+          data-value="1" disabled="{{chart.page === chart.pages - 1}}" bindtap="thematicAction">下一页</button>
+      </view>
+    </block>
+  </view>
+</template>
+
+<template name="national-report">
+  <view class="topic-card national-report">
+    <view class="phase-card-head"><text class="section-title">全国报告 · {{report.title}}</text></view>
+    <view class="report-total" style="color:{{report.color}}">{{report.total}}</view>
+    <view class="caption">{{report.year}}</view>
+    <view wx:if="{{report.note}}" class="caption">{{report.note}}</view>
+    <view class="topic-chips report-controls">
+      <button class="button tag {{report.scope === 'province' ? 'topic-selected' : ''}}" data-id="scope" data-value="province" bindtap="reportControl">省级</button>
+      <button class="button tag {{report.scope === 'city' ? 'topic-selected' : ''}}" data-id="scope" data-value="city" bindtap="reportControl">地市</button>
+      <button wx:if="{{report.canGrow}}" class="button tag {{report.mode === 'size' ? 'topic-selected' : ''}}" data-id="mode" data-value="size" bindtap="reportControl">规模</button>
+      <button wx:if="{{report.canGrow}}" class="button tag {{report.mode === 'growth' ? 'topic-selected' : ''}}" data-id="mode" data-value="growth" bindtap="reportControl">十年增速</button>
+    </view>
+    <view class="caption">{{report.coverage}}</view>
+    <view wx:if="{{report.loading}}" class="caption">正在载入全国地市记录…</view>
+    <view wx:elif="{{report.error}}" class="caption">地市资料载入失败。<button class="button text-link" data-id="retry" bindtap="reportControl">重试</button></view>
+    <view class="report-movers">
+      <view wx:for="{{report.groups}}" wx:for-item="group" wx:key="id">
+        <text class="section-title">{{group.title}}</text>
+        <button class="button topic-row" wx:for="{{group.rows}}" wx:key="id" data-id="{{item.id}}" bindtap="reportRegion">
+          <text class="topic-row-name">{{item.name}}</text><text class="topic-row-value">{{item.formatted}}</text>
+          <view class="topic-bar {{item.negative ? 'negative-bar' : ''}}" style="width:{{item.bar}}%"></view>
+        </button>
+        <text class="caption" wx:if="{{!group.rows.length && !report.loading}}">暂无可比记录</text>
+      </view>
+    </view>
+    <view class="report-footer">
+      <button class="button text-link" wx:if="{{report.sourceUrl}}" data-source="{{report.sourceUrl}}" bindtap="copyFeatureSource">{{report.source}}</button>
+      <button class="button text-link" wx:if="{{report.growthSource}}" data-source="{{report.growthSource}}" bindtap="copyFeatureSource">十年增速来源</button>
+      <button class="button outline-button" data-topic="{{report.advisor}}" bindtap="openAdvisors">进入专题顾问 ›</button>
+    </view>
+  </view>
+</template>
+
+<template name="almanac-chapter">
+  <text class="section-title">{{vm.title}}</text>
+  <view class="body-copy">{{vm.intro}}</view>
+  <view wx:if="{{vm.chapter === 'about'}}" class="topic-chips">
+    <button class="button outline-button" bindtap="exportMap">导出地图图片</button>
+    <button class="button outline-button" open-type="share">分享当前视角</button>
+    <button class="button outline-button" bindtap="openCatalog">浏览数据目录 ›</button>
+  </view>
+  <view class="empty" wx:if="{{vm.loading}}">正在载入离线资料…</view>
+  <view class="empty" wx:elif="{{vm.error}}">离线资料载入失败。<button class="button text-link" data-retry="{{true}}" bindtap="almanacChapterTap">重试</button></view>
+  <view class="almanac-row" wx:for="{{vm.rows}}" wx:key="id">
+    <view class="almanac-label"><view wx:if="{{item.color}}" class="almanac-swatch" style="background:{{item.color}}"></view><text>{{item.name}}</text></view>
+    <view class="caption">{{item.note}} <text wx:if="{{item.count}}" class="almanac-count">{{item.count}}</text></view>
+  </view>
+  <block wx:if="{{vm.chapter === 'yields'}}">
+    <text class="section-title">城市类型与区位商 ×N</text>
+    <view class="body-copy">区位商等于本地行业占比除以全国同一行业占比。旗帜从样本至少 100、当地占比至少 3%、区位商至少 1.2 的行业中选取区位商最高的一项。</view>
+  </block>
+  <block wx:if="{{vm.chapter === 'sources'}}">
+    <text class="section-title">主要数据来源</text>
+    <view class="almanac-row" wx:for="{{vm.primarySources}}" wx:key="id">
+      <text>{{item.name}}</text>
+      <view class="caption">{{item.note}} <button class="button text-link" data-source="{{item.url}}" bindtap="copyFeatureSource">复制网址</button></view>
+    </view>
+    <text class="section-title">各专题数据来源</text>
+    <button class="button result-row" wx:for="{{vm.secondarySources}}" wx:key="id" data-source="{{item.url}}" bindtap="copyFeatureSource">
+      <text>{{item.name}}</text><text class="caption">复制网址</text>
+    </button>
+    <view class="pagination" wx:if="{{vm.pages > 1}}">
+      <button class="button outline-button" data-step="-1" disabled="{{vm.page === 0}}" bindtap="almanacPageTap">上一页</button>
+      <text>{{vm.page + 1}} / {{vm.pages}}</text>
+      <button class="button outline-button" data-step="1" disabled="{{vm.page === vm.pages - 1}}" bindtap="almanacPageTap">下一页</button>
+    </view>
+    <button class="button disclosure" bindtap="almanacLicenseTap" aria-expanded="{{!!vm.license}}"><text>七普整理数据许可（MIT）</text><text>{{vm.license ? '−' : '+'}}</text></button>
+    <text wx:if="{{vm.license}}" class="license-text" selectable="true">{{vm.license}}</text>
+  </block>
+</template>
+
+<view class="atlas-page {{sheet !== 'full' && !cityFocus && !boot ? 'with-national-strip' : ''}}">
   <canvas type="2d" id="map-canvas" class="map-canvas" disable-scroll="true"
     aria-label="九域图志地图" bindtouchstart="touchStart" catchtouchmove="touchMove"
     bindtouchend="touchEnd" bindtouchcancel="touchCancel"></canvas>
@@ -88,10 +421,23 @@
     <button class="button search-pill" bindtap="openSearch" disabled="{{!!boot}}">
       <view class="search-icon" aria-hidden="true"></view><text>搜索地区</text>
     </button>
+    <button class="button help-button advisor-shortcut" bindtap="openAdvisors" disabled="{{!!boot}}">顾问</button>
     <button class="button help-button" bindtap="openAbout" aria-label="使用说明与数据目录">帮助</button>
   </view>
 
-  <view class="map-heading">
+  <scroll-view wx:if="{{sheet !== 'full' && !cityFocus && !boot}}" class="national-strip" scroll-x="true"
+    enhanced="true" show-scrollbar="{{false}}" aria-label="全国指标">
+    <view class="national-strip-line">
+      <button class="button national-indicator" wx:for="{{nationalIndicators}}" wx:key="id" data-key="{{item.id}}" bindtap="nationalTap">
+        <text style="color:{{item.color}}">{{item.value}}</text><text class="caption">{{item.label}}</text>
+      </button>
+    </view>
+  </scroll-view>
+
+  <view wx:if="{{cityFocus}}" class="city-focus-pill">
+    <text>城市视角 · {{cityFocus.name}}</text><button class="button outline-button" bindtap="exitCityView">退出</button>
+  </view>
+  <view wx:else class="map-heading">
     <text class="map-kicker">{{mapKicker}}</text>
     <text class="map-title">{{mapTitle}}</text>
     <view class="segment" aria-label="区划层级">
@@ -144,6 +490,7 @@
           <view wx:else class="swatch"><view class="swatch-dot" style="background:{{item.color}}"></view><text>{{item.label}}</text></view>
         </block>
       </view>
+      <template is="legend-distribution" data="{{distribution:legendDistribution,expanded:legendExpanded}}" />
       <button class="button text-link clear-band" wx:if="{{legendBand !== null}}" bindtap="clearBand">清除区间</button>
     </view>
     <view class="map-scale" wx:if="{{scale}}">
@@ -161,7 +508,7 @@
           </button>
         </block>
         <block wx:else>
-          <view class="sheet-tabs">
+          <view class="sheet-tabs" wx:if="{{panel !== 'cityView'}}">
             <button class="button sheet-tab {{panel === 'details' ? 'selected-tab' : ''}}" data-panel="details" bindtap="panelTap">地点档案</button>
             <button class="button sheet-tab {{panel === 'ranking' ? 'selected-tab' : ''}}" data-panel="ranking" bindtap="panelTap">地区排行</button>
             <button wx:if="{{thematicTab}}" class="button sheet-tab {{panel === 'thematic' ? 'selected-tab' : ''}}"
@@ -169,12 +516,13 @@
             <button class="button sheet-tab {{panel === 'explorer' ? 'selected-tab' : ''}}" data-panel="explorer"
               bindtap="panelTap">数据探索</button>
           </view>
+          <text wx:else class="city-sheet-label">城市视角</text>
           <button class="button sheet-action" bindtap="toggleSheet" aria-label="{{sheet === 'half' ? '展开档案' : '收起档案'}}">{{sheet === 'half' ? '⌃' : '⌄'}}</button>
           <button class="button sheet-action" bindtap="closeSheet" aria-label="关闭资料">×</button>
         </block>
       </view>
 
-      <scroll-view wx:if="{{sheet !== 'collapsed'}}" scroll-y="true" class="sheet-scroll">
+      <scroll-view wx:if="{{sheet !== 'collapsed'}}" scroll-y="true" class="sheet-scroll" scroll-into-view="{{panel === 'cityView' ? 'city-' + cityView.tab : ''}}">
         <view class="sheet-content">
           <block wx:if="{{panel === 'details' && profile}}">
             <view class="profile-trail" wx:if="{{profile.ancestors.length}}">
@@ -185,6 +533,35 @@
               <text class="place-kind">{{profile.level}}</text><text class="place-title">{{profile.title}}</text>
             </view>
             <view class="place-intro" wx:if="{{profile.note}}">{{profile.note}}</view>
+            <button wx:if="{{profile.canOpenCityView}}" class="button brass-action" data-id="{{profile.id}}" bindtap="launchCityView">
+              <text>进入城市视角</text><text>›</text>
+            </button>
+            <view class="city-callout" wx:if="{{profile.citySignature}}">
+              <text class="section-title">{{profile.citySignature.short}}</text>
+              <text class="caption">{{profile.citySignature.quotientText}} · {{profile.citySignature.caption}}</text>
+            </view>
+            <button class="button text-link" wx:if="{{profile.cityBack}}" data-id="{{profile.cityBack.id}}" data-back="{{true}}" bindtap="cityPeerArchive">
+              ‹ 返回 {{profile.cityBack.name}}
+            </button>
+            <view class="peer-section" wx:if="{{profile.similarCities.length}}">
+              <text class="section-title">行业相近城市</text>
+              <view class="topic-chips">
+                <button class="button tag" wx:for="{{profile.similarCities}}" wx:key="id" data-id="{{item.id}}" bindtap="cityPeerArchive">{{item.name}}</button>
+              </view>
+            </view>
+            <view class="stat-group" wx:for="{{profile.cityArchive}}" wx:for-item="archive" wx:key="id">
+              <button class="button disclosure" data-id="{{archive.id}}" bindtap="cityArchiveToggle" aria-expanded="{{archive.open}}">
+                <text>{{archive.title}}</text><text>{{archive.open ? '−' : '+'}}</text>
+              </button>
+              <block wx:if="{{archive.open}}">
+                <view class="empty" wx:if="{{archive.loading}}">正在载入离线资料…</view>
+                <view class="empty" wx:elif="{{archive.error}}">资料载入失败。
+                  <button class="button text-link" data-id="{{archive.id}}" data-retry="{{true}}" bindtap="cityArchiveToggle">重试</button>
+                </view>
+                <view class="empty" wx:elif="{{!archive.rows.length}}">城市边界内暂无收录记录。</view>
+                <template is="city-site-rows" data="{{rows:archive.rows}}" />
+              </block>
+            </view>
             <button class="button outline-button drill-button" wx:if="{{profile.drill}}" data-id="{{profile.id}}" bindtap="drillTap">
               <text>查看下级区划</text><text>{{profile.childCount}} 个 ›</text>
             </button>
@@ -215,7 +592,7 @@
             <view class="industry-card" wx:if="{{profile.industry}}">
               <text class="section-title">{{profile.industry.title}}</text>
               <text class="caption">{{profile.industry.caption}}</text>
-              <view class="signature" wx:if="{{profile.industry.signature}}">
+              <view class="signature" wx:if="{{profile.industry.signature && !profile.citySignature}}">
                 <text>{{profile.industry.signature.name}}</text><text class="signature-text">{{profile.industry.signature.text}}</text>
               </view>
               <view class="industry-legend"><text class="local-key">本地占比</text><text class="national-key">全国占比</text></view>
@@ -246,12 +623,20 @@
                   <button class="button text-link" data-key="{{item.key}}" data-level="{{profile.regionLevel}}"
                     data-id="{{profile.id}}" bindtap="openSource">口径</button>
                 </view>
-                <button class="button more-button" wx:if="{{group.more}}" data-key="{{group.key}}" bindtap="moreGroup">更多指标</button>
+                <view class="pagination" wx:if="{{group.pages > 1}}">
+                  <button class="button outline-button" data-key="{{group.key}}" data-step="-1" disabled="{{group.page === 0}}" bindtap="moreGroup">上一页</button>
+                  <text>{{group.page + 1}} / {{group.pages}}</text>
+                  <button class="button outline-button" data-key="{{group.key}}" data-step="1" disabled="{{group.page === group.pages - 1}}" bindtap="moreGroup">下一页</button>
+                </view>
               </block>
             </view>
           </block>
 
+          <template wx:elif="{{panel === 'cityView' && cityView}}" is="city-sheet" data="{{city:cityView}}" />
+
           <block wx:elif="{{panel === 'ranking' && ranking}}">
+            <template wx:if="{{nationalReport}}" is="national-report" data="{{report:nationalReport}}" />
+            <template is="legend-distribution" data="{{distribution:legendDistribution,expanded:legendExpanded}}" />
             <button class="button outline-button rank-control" data-mode="ranking" bindtap="openTheme">
               <text>排行指标</text><text>{{ranking.title}} ›</text>
             </button>
@@ -296,6 +681,7 @@
             </view>
             <template is="topic-status" data="{{vm:explorer,retry:'explorerRetry'}}" />
             <block wx:if="{{explorer.mode === 'compare'}}">
+              <template is="legend-distribution" data="{{distribution:legendDistribution,expanded:legendExpanded}}" />
               <canvas type="2d" id="scatter-canvas" class="scatter-canvas" aria-label="地区指标散点图" bindtouchend="scatterTap"></canvas>
               <view class="detail-line caption" wx:for="{{explorer.encodings}}" wx:key="id">
                 <text>{{item.title}}</text><text>{{item.value}}</text>
@@ -326,8 +712,11 @@
               <template is="topic-rows" data="{{vm:explorer,mode:'explorer'}}" />
             </block>
             <block wx:else>
-              <block wx:for="{{explorer.cards}}" wx:key="id">
-                <template is="feature-detail" data="{{card:item}}" />
+              <template is="advisors-council" data="{{vm:explorer}}" />
+              <block wx:if="{{explorer.topic !== 'facilities'}}">
+                <block wx:for="{{explorer.cards}}" wx:key="id">
+                  <template is="feature-detail" data="{{card:item,advisor:true}}" />
+                </block>
               </block>
             </block>
           </block>
@@ -347,6 +736,7 @@
       <view class="dock-preview">
         <button class="button preview-item {{(item.key === 'hex' && activeLayer === 'hex') || (item.key === 'objects' && modal === 'objects') || (item.key === 'explorer' && sheet !== 'collapsed' && panel === 'explorer') ? 'dock-active' : ''}}"
           wx:for="{{tools}}" wx:key="key" data-key="{{item.key}}" bindtap="previewTap">{{item.label}}</button>
+        <template wx:if="{{recentLenses.length}}" is="recent-lenses" data="{{lenses:recentLenses}}" />
       </view>
     </view>
   </view>
@@ -355,19 +745,26 @@
     <view class="modal-mask" bindtap="closeModal"></view>
     <view class="modal-card" role="dialog" aria-modal="true">
       <view class="modal-head">
-        <text class="modal-title">{{modal === 'search' ? '搜索地区' : modal === 'theme' ? (themeMode === 'ranking' ? '选择排行指标' : themeMode === 'explorer' ? '选择探索指标' : '专题图层') : modal === 'source' ? source.title : modal === 'catalog' ? '离线数据目录' : modal === 'objects' ? '地图对象' : modal === 'feature' ? feature.title : '使用说明与数据来源'}}</text>
+        <text class="modal-title">{{modal === 'search' ? '搜索地区' : modal === 'theme' ? (themeMode === 'ranking' ? '选择排行指标' : themeMode === 'explorer' ? '选择探索指标' : '专题图层') : modal === 'source' ? source.title : modal === 'catalog' ? '离线数据目录' : modal === 'objects' ? '地图对象' : modal === 'feature' ? feature.title : '图志百科'}}</text>
         <button class="button modal-close" bindtap="closeModal" aria-label="关闭">×</button>
       </view>
 
       <view class="search-field" wx:if="{{modal === 'search'}}">
         <input class="input" value="{{query}}" focus="{{modal === 'search'}}" placeholder="名称或行政区划代码" placeholder-class="input-placeholder"
-          confirm-type="search" bindinput="searchInput" bindconfirm="confirmSearch" />
+          maxlength="60" confirm-type="search" bindinput="searchInput" bindconfirm="confirmSearch" />
       </view>
       <view class="search-field" wx:elif="{{modal === 'theme'}}">
-        <input class="input" value="{{themeQuery}}" placeholder="查找指标" placeholder-class="input-placeholder" bindinput="themeInput" />
+        <input class="input" value="{{themeQuery}}" placeholder="查找指标" placeholder-class="input-placeholder" maxlength="60" bindinput="themeInput" />
       </view>
 
-      <scroll-view class="modal-scroll" scroll-y="true">
+      <scroll-view wx:if="{{modal === 'about'}}" class="almanac-nav" scroll-x="true" enhanced="true" show-scrollbar="{{false}}" aria-label="百科章节">
+        <view class="advisor-rail-line">
+          <button class="button advisor-tab {{item.active ? 'phase-selected' : ''}}" wx:for="{{almanac.chapters}}" wx:key="id"
+            data-id="{{item.id}}" bindtap="almanacChapterTap" aria-pressed="{{item.active}}">{{item.label}}</button>
+        </view>
+      </scroll-view>
+
+      <scroll-view class="modal-scroll" scroll-y="true" scroll-into-view="{{modal === 'about' ? 'almanac-' + almanac.chapter : ''}}">
         <view class="modal-body">
           <block wx:if="{{modal === 'search'}}">
             <button class="button result-row" wx:for="{{results}}" wx:key="id" data-id="{{item.id}}" bindtap="selectResult">
@@ -386,17 +783,26 @@
                 <text class="caption">{{item.count}} {{item.enabled ? '已开' : '关闭'}}</text>
               </button>
             </view>
+            <button class="button outline-button" data-action="toggleHideAll" bindtap="thematicAction">
+              {{objects.hiddenAll ? '恢复地图对象' : '隐藏所有地图对象'}}
+            </button>
             <input class="topic-picker object-search" value="{{objects.query}}" placeholder="搜索对象名称或编号"
-              placeholder-class="input-placeholder" bindinput="objectInput" />
+              placeholder-class="input-placeholder" maxlength="60" bindinput="objectInput" />
             <template is="topic-rows" data="{{vm:objects,mode:'objects'}}" />
             <view class="empty" wx:if="{{objects.query && !objects.count && !objects.loading}}">没有匹配的已收录对象。</view>
           </block>
 
           <block wx:elif="{{modal === 'feature' && feature}}">
             <template is="feature-detail" data="{{card:feature,hideTitle:true}}" />
+            <view class="pagination" wx:if="{{feature.pages > 1}}">
+              <button class="button outline-button" data-step="-1" disabled="{{feature.page === 0}}" bindtap="featurePageTap">上一页</button>
+              <text>{{feature.page + 1}} / {{feature.pages}}</text>
+              <button class="button outline-button" data-step="1" disabled="{{feature.page === feature.pages - 1}}" bindtap="featurePageTap">下一页</button>
+            </view>
           </block>
 
           <block wx:elif="{{modal === 'theme'}}">
+            <template wx:if="{{themeMode === 'layer' && recentLenses.length}}" is="recent-lenses" data="{{lenses:recentLenses,close:true}}" />
             <button class="button outline-button topic-export" wx:if="{{themeMode === 'explorer' && metricOptional}}"
               data-key="" bindtap="themeTap">无</button>
             <view class="theme-groups" wx:if="{{themeGroups.length}}">
@@ -430,25 +836,16 @@
               <button class="button text-link" bindtap="copySource" data-id="{{item.id}}">复制来源网址</button>
             </view>
             <view wx:if="{{!source.hasData}}" class="empty">{{blockLoading ? '正在载入区划记录…' : '选定范围内暂无匹配记录。'}}</view>
-            <button class="button more-button" wx:if="{{source.more}}" bindtap="moreSources">更多来源</button>
+            <view class="pagination" wx:if="{{source.pages > 1}}">
+              <button class="button outline-button" data-step="-1" disabled="{{source.page === 0}}" bindtap="moreSources">上一页</button>
+              <text>{{source.page + 1}} / {{source.pages}}</text>
+              <button class="button outline-button" data-step="1" disabled="{{source.page === source.pages - 1}}" bindtap="moreSources">下一页</button>
+            </view>
           </block>
 
-          <block wx:elif="{{modal === 'about'}}">
-            <view class="topic-chips">
-              <button class="button outline-button" bindtap="exportMap">导出地图图片</button>
-              <button class="button outline-button" open-type="share">分享当前视角</button>
-              <button class="button outline-button" bindtap="openCatalog">浏览数据目录 ›</button>
-            </view>
-            <view class="section-title">地图操作</view>
-            <view class="body-copy">拖动平移，双指或用 +、− 缩放。通过层级按钮切换省级、地市、区县，或点选行政区后查看下级区划。搜索支持行政区名称和代码。</view>
-            <view class="body-copy">点击图例色块可单独查看数值区间。地点档案提供指标口径和七普行业结构，地区排行按当前区划范围统计。</view>
-            <view class="section-title">图层与数据探索</view>
-            <view class="body-copy">六角格可查看高程、人口密度和作物分布。「对象」支持地图对象叠加与检索，「专题」可浏览全部专题图层。</view>
-            <view class="body-copy">在「探索」中用散点图比较指标，或查看专题顾问。专题和指标对比面板支持复制 CSV。可从本页导出地图图片或分享当前视角。</view>
-            <view class="section-title">来源与口径</view>
-            <view class="body-copy">区划轮廓来自阿里云 DataV.GeoAtlas 和台澎县市边界资料，面积按图上边界估算。格网高程来自公开地形瓦片，水系为 Natural Earth 收录的代表性水体。</view>
-            <view class="body-copy">指标年份和覆盖范围随图层与区划层级变化。图中灰色表示该指标暂无匹配数据。详情可查看指标口径和离线数据目录。</view>
-          </block>
+          <view wx:elif="{{modal === 'about'}}" id="almanac-{{almanac.chapter}}">
+            <template is="almanac-chapter" data="{{vm:almanac}}" />
+          </view>
 
           <block wx:elif="{{modal === 'catalog'}}">
             <view wx:if="{{catalogLoading}}" class="empty">正在载入数据目录。</view>

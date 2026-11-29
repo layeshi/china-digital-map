@@ -7,7 +7,7 @@ import vm from 'node:vm';
 import { constants, gzipSync, gunzipSync as sourceGunzip } from 'node:zlib';
 
 const root = fileURLToPath(new URL('../miniprogram/', import.meta.url));
-const source = fileURLToPath(new URL('../work/huaxia-atlas/dist/assets/', import.meta.url));
+const source = fileURLToPath(new URL('../dist/assets/', import.meta.url));
 const require = createRequire(import.meta.url);
 const loader = require('../miniprogram/utils/data-loader');
 const geometry = require('../miniprogram/utils/geometry');

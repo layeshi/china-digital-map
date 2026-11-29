@@ -1,18 +1,19 @@
 'use strict';
 
 const { indicatorValue } = require('../format');
-const { civilLayers } = require('./civil');
 const { cropValue, cropMeasures } = require('./hex-resources');
+const { createAdvisors,advisors } = require('./advisors');
 const { number, detail, select, input, matching, listed, row, csv, dot, nearest, intersects, worldBounds,
-  shape, pointInRings, memoize } = require('./view');
+  shape, memoize } = require('./view');
 
 const topics = {
   people:['人口与教育','population','population2022','density','urban','urbanization2022','child','senior','outOfProvinceHukouPct',
     'schooling','higher','universities'],
-  economy:['区域经济','economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure','manufacturing'],
+  economy:['区域经济','economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure',
+    'agricultureJobs','manufacturing','knowledgeJobs'],
   living:['生活与公共服务','incomeAll','incomeUrban','incomeRural','housing','rentalHousingPct','ownerSourceHousingPct','tapwater','cars','beds'],
   land:['地形与土地覆盖','area','elevation','forest','cropland','built','watercover'],
-  facilities:['交通与设施'],resources:['资源与农业']
+  facilities:['交通与设施'],resources:['资源与农业'],culture:['奇观与人文'],council:['内阁总览']
 };
 const channels = { x:'横轴',y:'纵轴',size:'点大小',color:'点颜色' };
 const modes = [['compare','指标对比'],['dashboard','专题顾问']];
@@ -34,10 +35,12 @@ function within(value,[min,max]) {
   return (min == null && max == null) || (Number.isFinite(value) && (min == null || value >= min) && (max == null || value <= max));
 }
 
-function createExplorer(engine,asset,cropSettings) {
+function createExplorer(engine,asset,cropSettings,railNodes) {
   const {store,registry} = engine, specs = registry.indicatorSpecs;
   const state = { active:false,mode:'compare',topic:'people',x:'schooling',y:'manufacturing',size:'',color:'',query:'',
     box:[],filters:[],sort:'',direction:'-1',focus:'',page:0 };
+  const council=createAdvisors(engine,asset,quantile,railNodes);
+  const dashboardActive=()=>state.active && state.mode==='dashboard';
   const datum = (region,key) => region.metrics?.[specs[key]?.property];
   const value = (region,key) => indicatorValue(datum(region,key),specs[key],true);
   const fields = () => [...new Set(Object.keys(channels).map(key => state[key]).filter(Boolean))];
@@ -49,14 +52,17 @@ function createExplorer(engine,asset,cropSettings) {
     const pool = store.visible;
     const {x,y,query,filters,box,sort,direction} = state;
     const ready = store.regionScopeReady();
-    const stamp = JSON.stringify([ready,x,y,query,filters,box,sort,direction]);
+    const {layer,legendBand,legendRange}=engine;
+    const legendSpec=specs[layer], legendFiltered=legendSpec && (legendBand!=null || legendRange!=null);
+    const stamp = JSON.stringify([ready,x,y,query,filters,box,sort,direction,layer,legendBand,legendRange]);
     if (cached?.pool === pool && cached.stamp === stamp) return cached;
     const rows = (ready ? pool : []).map(region => ({ region,x:datum(region,x),y:datum(region,y) }));
     const pairs = rows.filter(item => Number.isFinite(item.x) && Number.isFinite(item.y));
     const requested = filters.map(item => ({ metric:item.metric,bounds:normalizedBounds(item.min,item.max) }))
       .filter(item => item.bounds.some(bound => bound != null));
     const xb = normalizedBounds(box[0],box[1]), yb = normalizedBounds(box[2],box[3]);
-    const shown = rows.filter(item => (!query || [item.region.name,item.region.short,item.region.id,
+    const shown = rows.filter(item => (!legendFiltered || registry.matchesLegend(item.region,legendSpec,store.level,legendBand,legendRange)) &&
+      (!query || [item.region.name,item.region.short,item.region.id,
       ...store.namedAncestors(item.region).map(item => item.name)].some(label => matching(label,query))) &&
       within(item.x,xb) && within(item.y,yb) && requested.every(filter => within(datum(item.region,filter.metric),filter.bounds)));
     const order = sort || y;
@@ -67,7 +73,7 @@ function createExplorer(engine,asset,cropSettings) {
       return Number.isFinite(p) && Number.isFinite(q) ? Number(direction)*(p-q) || name :
         Number(Number.isFinite(q))-Number(Number.isFinite(p)) || name;
     });
-    const filtered = Boolean(query || requested.length || [...xb,...yb].some(limit => limit != null));
+    const filtered = Boolean(legendFiltered || query || requested.length || [...xb,...yb].some(limit => limit != null));
     const matched = filtered ? new Set(shown.map(item => String(item.region.id))) : null;
     cached = { pool,stamp,pairs,shown,matched,xb,yb };
     return cached;
@@ -114,8 +120,9 @@ function createExplorer(engine,asset,cropSettings) {
   const miningAreas = memoize(data => new Map(data.areas.map(item => [String(item.id),item.area])));
   function dashboard() {
     const [title,...metrics] = topics[state.topic];
-    const controls = [...modeControls(),select('topic','专题',Object.entries(topics).map(([id,[label]]) => [id,label]),state.topic)];
+    const controls = modeControls();
     const pool = store.visible, total = pool.length;
+    const advisorView=council.view(state.topic);
     let cards = metrics.map(key => {
       const spec = specs[key];
       const records = pool.filter(region => Number.isFinite(datum(region,key))).sort((a,b) => datum(a,key)-datum(b,key));
@@ -127,15 +134,8 @@ function createExplorer(engine,asset,cropSettings) {
         { id:key,layerKey:key,regionId:top?.id,bar:records.length/Math.max(1,total)*100 });
     });
     if (state.topic === 'facilities' && asset('civil')) {
-      const parent = store.parent, outline = parent && engine.regionShape(parent)?.rings;
-      const items = asset('civil').points.filter(item => !parent || (intersects(parent.bounds,
-        [item.position[0],item.position[1],item.position[0],item.position[1]]) && outline && pointInRings(...item.position,outline)));
-      cards = [detail('收录地图对象',Object.entries(civilLayers).filter(([key]) => !['road','rail'].includes(key)).map(([key,item]) =>
-        [item.name,number(items.filter(record => record.kind === key).length,'处')]),'按地图所收录的对象点位计数。',{ id:'facilities' })];
-      for (const [kind,key,label,unit] of [['air','passengers','2025 年机场旅客吞吐量','人次'],
-        ['port','cargo_tonnes','2025 年港口货物吞吐量','吨']]) cards.push(detail(label,items.filter(item =>
-          item.kind === kind && Number.isFinite(item.metrics?.[key])).sort((a,b) => b.metrics[key]-a.metrics[key])
-          .slice(0,3).map(item => [item.name,number(item.metrics[key],unit)]),'',{ id:kind }));
+      cards = advisorView.advisorCharts.filter(item=>['counts','air','port'].includes(item.id)).map(item=>
+        detail(item.title,item.rows.map(row=>[row.name,row.formatted]),item.note,{id:item.id}));
     }
     if (state.topic === 'resources') {
       const crops = asset(cropAsset()), mining = asset('mining-footprints');
@@ -158,7 +158,7 @@ function createExplorer(engine,asset,cropSettings) {
           '2019 年影像 · '+records.length+' 个地区有标绘记录',{ id:'mining',layerKey:'mining' }));
       }
     }
-    return { title:'专题顾问',mode:state.mode,controls,cards,note:scopeName()+' · '+title,rows:[] };
+    return { title:'专题顾问',mode:state.mode,topic:state.topic,controls,cards,note:scopeName()+' · '+title,rows:[],...advisorView };
   }
 
   function drawScatter(canvas,ctx,width,height,dpr = 1) {
@@ -240,16 +240,26 @@ function createExplorer(engine,asset,cropSettings) {
   }
 
   return {
-    state,drawScatter,choose,
-    needed:() => state.mode !== 'dashboard' ? [] : state.topic === 'facilities' ? ['civil'] :
-      state.topic === 'resources' ? [cropAsset(),'mining-footprints'] : [],
+    state,drawScatter,choose,council,dashboardActive,
+    needed:() => state.mode !== 'dashboard' ? [] : state.topic === 'facilities' ? ['civil','rail-links'] :
+      state.topic === 'resources' ? ['civil',cropAsset(),'mining-footprints'] : state.topic==='culture' ? ['civil'] : [],
     view:() => state.mode === 'dashboard' ? dashboard() : compare(),
     selectScatter(point) {
       const region = nearest(point,plotted.map(item => ({ ...item,radius:Math.max(8,item.radius+4) })),196);
       return region ? choose(region.id,false) : null;
     },
     change(id,value) {
-      if (id === 'setRange') state.box = value.slice(0,4);
+      if (id === 'topic') {
+        if (!Object.prototype.hasOwnProperty.call(advisors,value)) return;
+        if (value==='explorer') state.mode='compare';
+        else Object.assign(state,{topic:value,mode:'dashboard'});
+        council.clear();
+      } else if (id === 'mode') {
+        if (!modes.some(([key])=>key===value)) return;
+        if (value==='dashboard' && state.mode!=='dashboard') state.topic='people';
+        state.mode=value;
+        council.clear();
+      } else if (id === 'setRange') state.box = value.slice(0,4);
       else if (id === 'setFilters') state.filters = value.map(item => ({ ...item }));
       else if (/^range[0-3]$/.test(id)) state.box[Number(id.slice(-1))] = value;
       else if (/^filter(Metric|Min|Max)\d+$/.test(id)) {
@@ -273,6 +283,7 @@ function createExplorer(engine,asset,cropSettings) {
       state.page = 0;
     },
     drawOverBorders(ctx) {
+      if (dashboardActive()) return council.drawAdvisorRegionHighlight(ctx);
       if (!state.active || state.mode !== 'compare' || !store.regionScopeReady()) return;
       const {matched} = model(), bounds = worldBounds(engine);
       function paint(region,fill,stroke,width) {

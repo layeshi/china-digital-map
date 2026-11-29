@@ -1,5 +1,6 @@
 'use strict';
 
+const { levelRows } = require('../art-terrain');
 const { number, detail, legend, select, dot, worldBounds, intersects, path, memoize, shape, buildCanvasPath,
   parseSvgPath, pointInRings } = require('./view');
 
@@ -15,17 +16,6 @@ const cropColors = ['#626852','#89855a','#afa25c','#cfc173','#f2d98f'];
 const measures = { area: ['收获面积','公顷'], production: ['产量','吨'], yield: ['单产','吨/公顷'] };
 const metrics = [['elevation','平均海拔'], ['population','人口密度'], ['crop','作物估计']];
 const suffix = year => String(year) === '2010' ? '-2010' : '';
-
-function levelRows(data) {
-  return data.levels.map(level => {
-    const rows = new Map();
-    for (const entry of level.cells) {
-      if (!rows.has(entry[1])) rows.set(entry[1], new Map());
-      rows.get(entry[1]).set(entry[0], entry);
-    }
-    return { ...level, rows };
-  });
-}
 
 function cropValue(values, index, measure) {
   const area = values?.[index * 2];
@@ -46,7 +36,7 @@ function cropRegionProfile(data, id) {
 }
 
 function createHex(engine) {
-  const index = memoize(levelRows);
+  const index = levelRows;
   const distributions = new WeakMap();
   const key = (name, state) => name + suffix(state.year);
   const get = c => {
