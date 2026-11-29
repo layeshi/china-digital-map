@@ -252,7 +252,7 @@ function downloadWaterSamples() {
   if (!study) return;
   const columns=['原样本编号','采样日期','原表时间','东经','北纬',...study.columns.map(column=>column.name+'（'+column.unit+'）')];
   const data=waterSamplePlaces().map(row=>[row.id,row.date,row.time,row.lon,row.lat,...study.columns.map(column=>row[column.key])]);
-  saveUrbanCSV([columns,...data],'华夏数图-2014年太湖现场采样.csv');
+  saveUrbanCSV([columns,...data],'九域图志-2014年太湖现场采样.csv');
 }
 
 function renderSurfaceWater() {

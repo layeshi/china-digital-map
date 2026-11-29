@@ -492,7 +492,7 @@ async function verifyPage(files) {
   for (const match of markup.matchAll(/(?:bind|catch)[a-z]+="(\w+)"/g)) assert.equal(typeof config[match[1]], 'function', match[1]);
   assert.match(markup, /id="map-canvas".*disable-scroll="true"/);
   const settings = JSON.parse(readFileSync(join(root, 'app.json'), 'utf8')).window;
-  assert.deepEqual(settings, { navigationBarTitleText: '华夏数图', navigationBarBackgroundColor: '#141d1c',
+  assert.deepEqual(settings, { navigationBarTitleText: '九域图志', navigationBarBackgroundColor: '#141d1c',
     navigationBarTextStyle: 'white', backgroundColor: '#131b1b' });
 
   const checkViewModel = value => {

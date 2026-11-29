@@ -77,13 +77,13 @@
 
 <view class="atlas-page">
   <canvas type="2d" id="map-canvas" class="map-canvas" disable-scroll="true"
-    aria-label="华夏数图地图" bindtouchstart="touchStart" catchtouchmove="touchMove"
+    aria-label="九域图志地图" bindtouchstart="touchStart" catchtouchmove="touchMove"
     bindtouchend="touchEnd" bindtouchcancel="touchCancel"></canvas>
 
   <view class="topbar">
-    <button class="button brand" bindtap="resetNational" aria-label="华夏数图，返回全国">
-      <view class="brand-mark" aria-hidden="true">山</view>
-      <text>华夏数图</text>
+    <button class="button brand" bindtap="resetNational" aria-label="九域图志，返回全国">
+      <image class="brand-mark" src="/assets/brand.webp" mode="aspectFit" aria-hidden="true" />
+      <text>九域图志</text>
     </button>
     <button class="button search-pill" bindtap="openSearch" disabled="{{!!boot}}">
       <view class="search-icon" aria-hidden="true"></view><text>搜索地区</text>

@@ -234,7 +234,7 @@ function exportAirQuality(data,topic) {
       return [id,region.name,levelLabels[region.level],column.year,row[layer],sample?.validCells,sample?.sampleCells,sample?.validAreaPct];
     })];
   const csv='\uFEFF'+cells.map(row=>row.map(value=>'"'+String(value??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏数图-${column.year}年${topic.exportName}-${levelLabels[geography.level]}.csv`);
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-${column.year}年${topic.exportName}-${levelLabels[geography.level]}.csv`);
 }
 
 function exportCountyStatistics(data,topic) {
@@ -243,7 +243,7 @@ function exportCountyStatistics(data,topic) {
   const csv='\uFEFF'+cells.map(row=>row.map(cell=>'"'+String(cell??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
   const scope=statisticScopeInView(topic);
   const place=scope?getRegion(scope).short:'已收录省份';
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏数图-2024年${place}县域统计.csv`);
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-2024年${place}县域统计.csv`);
 }
 
 function exportMonitoring(data,topic) {
@@ -254,7 +254,7 @@ function exportMonitoring(data,topic) {
       return [id,source?.name??getRegion(id).name,source?.number,columns[0].year,...columns.map(col=>row[col.key])];
     })];
   const csv='\uFEFF'+rows.map(row=>row.map(value=>'"'+String(value??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏数图-${columns[0].year}年城市空气质量监测.csv`);
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-${columns[0].year}年城市空气质量监测.csv`);
 }
 
 function nationalCommoditySelection(profile) {
@@ -299,7 +299,7 @@ function downloadCommodityYear(profile) {
   const cells=[['货类',...profile.columns.map(column=>column.name+'（'+column.unit+'）')],
     ...profile.categories.map(category=>[category.name,...profile.columns.map(column=>rows[category.key]?.[column.key]??'')])];
   const csv='\uFEFF'+cells.map(row=>row.map(value=>'"'+String(value).replaceAll('"','""')+'"').join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏数图-${year}年${profile.title}.csv`);
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-${year}年${profile.title}.csv`);
 }
 
 function statisticTableExport(topic) {
@@ -325,14 +325,14 @@ function exportStatisticTable(data,topic) {
       ...columns.map(column=>record[column.key])];
   });
   const suffix=topic.allLevels?'-'+levelLabels[geography.level]:'';
-  saveUrbanCSV([headers,...rows],`华夏数图-${period?period+'-':year?year+'年':''}${topic.exportLabel??'城市通勤'}${suffix}.csv`);
+  saveUrbanCSV([headers,...rows],`九域图志-${period?period+'-':year?year+'年':''}${topic.exportLabel??'城市通勤'}${suffix}.csv`);
 }
 
 function exportRuralPartnerships(data,topic) {
   const headers=['行政区划代码','区县','社会组织','业务主管单位或所属地区','名单年份','原表页','原表链接'];
   const rows=publicServiceRows(data,topic).flatMap(([id])=>data.partnerships[id].map(org=>
     [id,getRegion(id).name,org.name,org.supervisor,2023,org.page,data.partnershipSource.url+'#page='+org.page]));
-  saveUrbanCSV([headers,...rows],'华夏数图-2023年乡村振兴结对帮扶明细.csv');
+  saveUrbanCSV([headers,...rows],'九域图志-2023年乡村振兴结对帮扶明细.csv');
 }
 
 function renderPublicServices() {

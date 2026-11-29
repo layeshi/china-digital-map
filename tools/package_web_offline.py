@@ -64,5 +64,5 @@ def package(target):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("output", type=Path, nargs="?", default=ROOT / "outputs/华夏数图-策略地图.html")
+    parser.add_argument("output", type=Path, nargs="?", default=ROOT / "outputs/九域图志-策略地图.html")
     package(parser.parse_args().output)

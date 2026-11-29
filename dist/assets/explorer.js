@@ -445,7 +445,7 @@ function exportExplorer() {
     ...explorer.shown.map(({region})=>[region.id,region.name,namedAncestors(region).map(p=>p.name).join(' / '),levelLabels[region.level],
       ...fields.flatMap(key=>[explorerDatum(region,key),indicatorYear(indicatorSpecs[key],region.level)])])];
   const csv = '\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏数图-${geographyName()}-${levelLabels[geography.level]}-探索.csv`);
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-${geographyName()}-${levelLabels[geography.level]}-探索.csv`);
 }
 
 function bindExplorer() {

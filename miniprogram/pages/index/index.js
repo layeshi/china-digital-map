@@ -60,7 +60,7 @@ const page = {
     const layer = this.thematic?.getShareLayer() ?? 'terrain';
     const level = this.store?.level ?? 'province';
     const region = this.store?.selectedRegion();
-    return { title:'华夏数图 · '+(this.data.legend?.title ?? '离线地图'),
+    return { title:'九域图志 · '+(this.data.legend?.title ?? '离线地图'),
       path:'/pages/index/index?layer='+encodeURIComponent(layer)+'&level='+encodeURIComponent(level)+
         (region ? '&region='+encodeURIComponent(region.id) : '') };
   },

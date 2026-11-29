@@ -109,13 +109,13 @@ function verifyPackages() {
   assert.deepEqual(ascending(app.subpackages.map(entry => entry.root)), ascending(roots));
   assert.equal(subpackageNames.size, roots.length);
   assert.deepEqual(app.pages, ['pages/index/index']);
-  assert.equal(app.window.navigationBarTitleText, '华夏数图');
+  assert.equal(app.window.navigationBarTitleText, '九域图志');
   assert.equal(app.sitemapLocation, 'sitemap.json');
   assert(Array.isArray(readConfig('sitemap.json').rules));
   registration('app.js', 'App');
   registration('pages/index/index.js', 'Page');
   assert(readConfig('pages/index/index.json'));
-  assert.match(readPackage('pages/index/index.wxml').toString(), /华夏数图/);
+  assert.match(readPackage('pages/index/index.wxml').toString(), /九域图志/);
   assert(readPackage('pages/index/index.wxss').length);
 
   for (const { root: packageRoot, name, pages } of app.subpackages) {
@@ -168,7 +168,7 @@ function verifyPackages() {
 }
 
 function verifyGunzip() {
-  const payload = Buffer.from('华夏数图 🧭 UTF-8, overlap, and back-references\n'.repeat(4096));
+  const payload = Buffer.from('九域图志 🧭 UTF-8, overlap, and back-references\n'.repeat(4096));
   const modes = [
     [0, gzipSync(payload, { level: 0 })],
     [1, gzipSync(payload, { strategy: constants.Z_FIXED })],

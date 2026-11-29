@@ -290,13 +290,13 @@ function downloadUrbanCenters() {
   if (urbanState.index) {
     const rows=[['源编号','显示名称','源名称','源分类','边界时点','模型人口（人）','聚居区面积（平方公里）','中心点所在地'],
       ...urbanState.items.map(entry=>[entry.sourceId??entry.id,urbanName(entry),entry.sourceName,entry.sourceTag,urbanState.year,entry.population,entry.area,urbanAdminNames(entry).join(' · ')])];
-    saveUrbanCSV(rows,`华夏数图-${urbanState.year}年${urbanState===urbanForecast?'WUP聚居区':'聚居区边界'}.csv`);
+    saveUrbanCSV(rows,`九域图志-${urbanState.year}年${urbanState===urbanForecast?'WUP聚居区':'聚居区边界'}.csv`);
     return;
   }
   const rows=[['源编号','图册显示名称','源名称','源分类','2025年人口投影','聚居区面积（平方公里）','估计人口密度（人/平方公里）','平均海拔（米）','2025年建筑底面面积（平方米）','中心点所在行政区'],
     ...urbanState.items.map(entry=>[entry.id,urbanName(entry),entry.sourceName,entry.sourceTag,entry.population,entry.area,
       urbanValue(entry,'density'),entry.elevation,entry.builtUpM2,urbanAdminNames(entry).join(' · ')])];
-  saveUrbanCSV(rows,'华夏数图-2025年城市聚居区.csv');
+  saveUrbanCSV(rows,'九域图志-2025年城市聚居区.csv');
 }
 
 function saveUrbanCSV(rows,name) {

@@ -1,5 +1,6 @@
 {
   "appid": "touristappid",
+  "projectname": "九域图志",
   "compileType": "miniprogram",
   "libVersion": "3.5.0",
   "packOptions": {

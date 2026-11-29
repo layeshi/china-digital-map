@@ -305,7 +305,7 @@ function downloadRailFreight(data) {
   const names=data.regionNames;
   const rows=[['发送地区／到达地区（万吨）','合计',...names],['合计',data.total,...data.destinationTotals],
     ...data.matrix.map((row,index)=>[names[index],data.originTotals[index],...row])];
-  downloadFile(new Blob(['\uFEFF'+rows.map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),`华夏数图-${data.year}年国家铁路分省货物流向.csv`);
+  downloadFile(new Blob(['\uFEFF'+rows.map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),`九域图志-${data.year}年国家铁路分省货物流向.csv`);
 }
 
 function downloadContainerFlows() {
@@ -313,7 +313,7 @@ function downloadContainerFlows() {
   const rows=[['大陆端港口代码','台湾端港口代码','大陆端显示名称','台湾端显示名称',...columns.map(column=>column.name+'（TEU）')],
     ...airRouteRows().map(row=>[row.from.toUpperCase(),row.to.toUpperCase(),...row.endpointNames,...columns.map(column=>row[column.key])])];
   const csv='\uFEFF'+rows.map(row=>row.map(cell=>'"'+String(cell??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
-  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`华夏数图-${period.periodLabel.replaceAll(' ','')}-实箱港对.csv`);
+  downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-${period.periodLabel.replaceAll(' ','')}-实箱港对.csv`);
 }
 
 function airRouteSeries(data,route) {

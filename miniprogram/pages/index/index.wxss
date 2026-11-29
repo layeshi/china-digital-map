@@ -48,13 +48,8 @@
 .brand-mark {
   width: 40rpx;
   height: 40rpx;
-  line-height: 39rpx;
-  font-size: 27rpx;
-  text-align: center;
   border: 1rpx solid #b99d64;
   border-radius: 7rpx;
-  color: #d4ba7c;
-  background: #29362c;
 }
 .search-pill {
   display: flex;

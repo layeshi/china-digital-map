@@ -630,7 +630,7 @@ function exportAtlasPNG() {
   ctx.textAlign='left';
   ctx.font='700 20px "Songti SC","SimSun",serif';
   ctx.fillStyle='#efe4c2';
-  ctx.fillText(`华夏数图 · ${byId('map-title').textContent}`,14,25,view.width-28);
+  ctx.fillText(`九域图志 · ${byId('map-title').textContent}`,14,25,view.width-28);
   ctx.font='12px "PingFang SC",sans-serif';
   ctx.fillStyle='#b9c7b5';
   ctx.fillText(`${byId('map-kicker').textContent} · ${levelLabels[geography.level]}`,14,46,view.width-28);
@@ -656,9 +656,9 @@ function exportAtlasPNG() {
     'elevation','land','boundaries',
   ];
   const credits=refs.slice(0,2).map(key=>atlasSources[key]?.owner).filter(Boolean);
-  const sourceFallback=layer==='airRoutes'?(airRoutePeriod()?.source?.publisher??'客货流向原表'):'华夏数图 · 数据来源与说明';
+  const sourceFallback=layer==='airRoutes'?(airRoutePeriod()?.source?.publisher??'客货流向原表'):'九域图志 · 数据来源与说明';
   ctx.fillText('数据：'+([...new Set(credits)].join('、')||sourceFallback),14,bottom+footer-12,view.width-28);
-  out.toBlob(blob=>{ if (blob) downloadFile(blob,`华夏数图-${geographyName()}-${byId('map-kicker').textContent}.png`); },'image/png');
+  out.toBlob(blob=>{ if (blob) downloadFile(blob,`九域图志-${geographyName()}-${byId('map-kicker').textContent}.png`); },'image/png');
 }
 
 function bindAtlasTools() {

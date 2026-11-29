@@ -169,7 +169,7 @@ function exportGloriaStudy() {
       sample.reported?JSON.stringify(sample.reported):'']:
     [waterbody,sample.sourceSampleId,sample.gloriaId,sample.time,sample.sourceTime,...lonLat,sample.depth,
       ...variables.map(item=>sample[item.key]),sample.sourceRow]));
-  saveUrbanCSV([header,...rows],`华夏数图-${gloriaLake().name}-${study.year}年${survey?'星地同步':'GLORIA'}现场水质.csv`);
+  saveUrbanCSV([header,...rows],`九域图志-${gloriaLake().name}-${study.year}年${survey?'星地同步':'GLORIA'}现场水质.csv`);
 }
 
 function redrawGloriaStudy(control,locate=false) {
