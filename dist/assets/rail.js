@@ -40,6 +40,8 @@ function activateRail() {
     if (layer==='railLink') updateLegend();
     if (panelMode==='rail') renderRailPanel();
     console.error(error);
+  }).finally(()=>{
+    if (advisorCouncilVisible() && dashboard.topic==='facilities') renderDashboard();
   });
 }
 

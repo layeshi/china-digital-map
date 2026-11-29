@@ -116,6 +116,10 @@ const countFormat = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:1});
 const detailFormat = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:2});
 const fullServiceNumber = new Intl.NumberFormat('zh-CN',{maximumFractionDigits:4});
 
+function formatTrillionYuan(value) {
+  return detailFormat.format(value/10000);
+}
+
 function indicatorYear(spec,level) {
   return typeof spec.year === 'string' ? spec.year : spec.year[level];
 }
@@ -127,6 +131,6 @@ function indicatorValue(value,spec,short = false) {
   if (value == null) return '暂无数据';
   if (spec.property === 'pop' && value >= 10000) return `${countFormat.format(value/10000)} 万人`;
   if (short && spec.unit==='千元' && value>=100000) return `${countFormat.format(value/100000)} 亿元`;
-  if (spec.property === 'gdp' && short && value >= 10000) return `${countFormat.format(value/10000)} 万亿元`;
+  if (spec.property === 'gdp' && short && value >= 10000) return `${formatTrillionYuan(value)} 万亿元`;
   return `${(isPublicServiceLayer(spec.property) ? fullServiceNumber : short ? countFormat : detailFormat).format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
 }

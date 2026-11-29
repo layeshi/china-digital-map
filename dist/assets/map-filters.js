@@ -8,6 +8,8 @@ const employmentGroups={
 let legendRange=null;
 let legendDrag=null;
 const viewHistory={ready:false,key:null,timer:null};
+const reportState={scope:null,mode:'size'};
+const reportIcons={population:'users',economy:'coins',agricultureJobs:'wheat',manufacturing:'gear',knowledgeJobs:'flask'};
 
 function employmentShare(counts,total,indices) {
   if (!(total>0) || !counts || counts.reduce((sum,count)=>sum+(count??0),0)!==total) return null;
@@ -41,11 +43,39 @@ function nationalReport(key) {
   const year=Object.hasOwn(employmentGroups,key)?'2020 年七普长表 · 全国有行业记录的就业样本':key==='population'?'2020 年 · 中国大陆':'2024 年 · 全国最终核实';
   const source=Object.hasOwn(employmentGroups,key)?atlasSources.census:key==='population'?atlasSources.provincialPopulation:
     {name:'国家统计局 GDP 最终核实公告',url:'https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html',owner:'国家统计局'};
-  return `<section class="national-report" aria-label="全国指标"><h2>${meta.name}</h2>
-    <div><strong>${value}</strong><small>${year}</small></div>
+  const growthSource=key==='population'&&reportState.mode==='growth'?sourceMarkup(atlasSources.census):'';
+  return `<section class="national-report" aria-label="全国指标">
+    <header class="report-header"><span class="report-icon">${icon(reportIcons[key])}</span>
+      <div><small>全国报告</small><h2>${meta.name}</h2></div></header>
+    <div class="report-total"><strong>${value}</strong><small>${year}</small></div>
     ${Object.hasOwn(employmentGroups,key)?`<p>${indicatorNotes[key]}</p>`:''}
-    <ul class="metric-sources">${sourceMarkup(source)}</ul>
-    <button type="button" class="utility-button" data-national-advisor="${key}">进入专题顾问</button></section>`;
+    ${nationalMovers(key,meta)}
+    <footer class="report-footer"><ul class="metric-sources">${sourceMarkup(source)}${growthSource}</ul>
+      <button type="button" class="utility-button" data-national-advisor="${key}">进入专题顾问</button></footer></section>`;
+}
+
+function nationalMovers(key,meta) {
+  const scope=reportState.scope??(geography.level==='city'?'city':'province');
+  const growth=key==='population'&&reportState.mode==='growth';
+  const candidates=geography.byLevel.get(scope);
+  const data=candidates.map(region=>({region,value:growth?historicalPopulationGrowth(region):region.metrics[meta.property]}))
+    .filter(row=>Number.isFinite(row.value)).sort((a,b)=>b.value-a.value||Number(a.region.id)-Number(b.region.id));
+  const top=data.slice(0,3);
+  const bottom=[...data].reverse().slice(0,3);
+  const max=Math.max(0,...data.map(({value})=>Math.abs(value)))||1;
+  const rows=(title,items)=>items.length?`<section class="report-group"><h3>${title}</h3><ol>${items.map(({region,value})=>
+    `<li><button type="button" data-report-region="${region.id}" class="${growth?(value<0?'negative':'positive'):''}">
+      <span>${textHTML(region.name)}</span><b>${growth?cityGrowthFormat.format(value):indicatorValue(value,meta,true)}</b>
+      <span class="report-bar" aria-hidden="true"><i style="width:${Math.abs(value)/max*100}%"></i></span>
+    </button></li>`).join('')}</ol></section>`:'';
+  const toggle=(type,labels,active)=>`<div class="report-toggle" role="group" aria-label="${type==='scope'?'报告范围':'人口统计方式'}">
+    ${Object.entries(labels).map(([value,label])=>`<button type="button" data-report-${type}="${value}"
+      aria-pressed="${value===active}">${label}</button>`).join('')}</div>`;
+  return `<div class="report-controls">${toggle('scope',{province:'省级',city:'地市'},scope)}
+    ${key==='population'?toggle('mode',{size:'规模',growth:'十年增速'},growth?'growth':'size'):''}</div>
+    <p class="report-coverage">${growth?'2010–2020 年 · 两期均有记录':indicatorYear(meta,scope)} · <span>有数据 ${data.length} / ${candidates.length} 个</span></p>
+    ${rows(growth?'增长最快':'领先',top)}${rows(growth?(bottom.every(row=>row.value<0)?'收缩最快':'增速靠后'):'靠后',bottom)}
+    ${data.length?'':'<p class="no-stat">这一层级暂无可比记录。</p>'}`;
 }
 
 const legendFiltered=()=>legendBand!==null || legendRange!==null;
@@ -159,17 +189,28 @@ function bindMapFilters() {
     legendDrag=null;
   });
   panelBody.addEventListener('click',event=>{
-    const key=event.target.closest('[data-national-advisor]')?.dataset.nationalAdvisor;
+    const button=event.target.closest('button');
+    if (!button) return;
+    const {nationalAdvisor:key,reportScope,reportMode,reportRegion}=button.dataset;
+    if (reportScope || reportMode) {
+      if (reportScope) reportState.scope=reportScope;
+      if (reportMode) reportState.mode=reportMode;
+      const report=button.closest('.national-report');
+      const focus=reportScope?`[data-report-scope="${reportScope}"]`:`[data-report-mode="${reportMode}"]`;
+      report.outerHTML=nationalReport(geography.rankingLayer);
+      panelBody.querySelector(focus)?.focus({preventScroll:true});
+      scheduleViewHistory(true);
+    }
+    if (reportRegion) selectRegion(reportRegion,true,sharedViewURL(),true);
     if (!key) return;
-    explorer.mode='dashboard';
-    dashboard.topic=key==='population'?'people':'economy';
-    showPanel('explorer');
+    openAdvisors(key==='population'?'people':'economy');
   });
 }
 
 function viewRouteKey() {
   return [layer,selectedRegion()?.id,geography.level,geography.parent?.id,
-    layer==='airRoutes'?airRouteState.scope:null,sidebar.hidden?null:panelMode].join('|');
+    layer==='airRoutes'?airRouteState.scope:null,sidebar.hidden?null:panelMode,
+    cityViewState.active?cityViewState.regionId:null].join('|');
 }
 
 function initializeViewHistory() {

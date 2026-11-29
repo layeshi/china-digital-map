@@ -1,14 +1,16 @@
 'use strict';
 
 const dashboardTopics = {
-  people:{name:'人口与教育',icon:'users',metrics:['population','population2022','density','urban','urbanization2022','child','senior','outOfProvinceHukouPct','schooling','higher','universities']},
-  economy:{name:'区域经济',icon:'coins',metrics:['economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure','agricultureJobs','manufacturing','knowledgeJobs']},
-  living:{name:'生活与公共服务',icon:'building',metrics:['incomeAll','incomeUrban','incomeRural','housing','rentalHousingPct','ownerSourceHousingPct','tapwater','cars','beds']},
-  land:{name:'地形与土地覆盖',icon:'mountain',metrics:['area','elevation','forest','cropland','built','watercover']},
-  facilities:{name:'交通与设施',icon:'map',metrics:[]},
-  resources:{name:'资源与农业',icon:'mountain',metrics:[]}
+  people:{metrics:['population','population2022','density','urban','urbanization2022','child','senior','outOfProvinceHukouPct','schooling','higher','universities']},
+  economy:{metrics:['economy','gdpPerCapita','gdpGrowth','industry','services','retail','budgetRevenue','budgetExpenditure','agricultureJobs','manufacturing','knowledgeJobs']},
+  living:{metrics:['incomeAll','incomeUrban','incomeRural','housing','rentalHousingPct','ownerSourceHousingPct','tapwater','cars','beds']},
+  land:{metrics:['area','elevation','forest','cropland','built','watercover']},
+  facilities:{metrics:[]},
+  resources:{metrics:[]},
+  culture:{metrics:[]},
+  council:{metrics:[]}
 };
-const dashboard = {topic:'people'};
+const dashboard = {topic:'council'};
 const dashboardActive = () => explorerActive() && explorer.mode==='dashboard';
 
 function explorerModeNav() {
@@ -58,15 +60,8 @@ function dashboardMetricCard(key) {
 }
 
 function dashboardFacilityCards() {
-  if (!civil.data) return `<p class="dash-empty">${civil.error?'交通与设施数据暂未载入。':'正在载入交通与设施数据。'}</p>`;
-  const parent=geography.parent;
-  const shape=parent?getRegionPath(parent):null;
-  const bounds=parent?.bounds;
-  const points=civil.data.points.filter(item=>{
-    if (!shape) return true;
-    const [x,y]=item.position;
-    return x>=bounds[0] && x<=bounds[2] && y>=bounds[1] && y<=bounds[3] && context.isPointInPath(shape,x,y,'evenodd');
-  });
+  if (!civil.data) return advisorCivilLoading();
+  const points=advisorCivilPoints();
   const types=['air','port','station','power','university','park','heritage'];
   const countRows=types.map(type=>{
     const meta=civilLayers[type];
@@ -82,29 +77,35 @@ function dashboardFacilityCards() {
   return `<p class="dash-note">按地图所收录的对象点位计数。港口吞吐量按原统计口径，可涵盖多个港区。</p>
     <ul class="dash-counts">${countRows.join('')}</ul>
     ${leaders('air','passengers','2025 年机场旅客吞吐量','人次')}
-    ${leaders('port','cargo_tonnes','2025 年港口货物吞吐量','吨')}`;
+    ${leaders('port','cargo_tonnes','2025 年港口货物吞吐量','吨')}
+    ${advisorRailHubs()}
+    <details class="advisor-hubs"><summary>铁路站点名录</summary><ul class="advisor-sites">${points.filter(item=>item.kind==='station')
+      .sort((a,b)=>civilDisplayName(a).localeCompare(civilDisplayName(b),'zh-CN'))
+      .map(item=>`<li><button type="button" data-advisor-object="${textHTML(item.id)}">${textHTML(civilDisplayName(item))}${icon('pins')}</button></li>`).join('')}</ul>
+      <p class="dash-note">按名称排列，收录历史名称或站点。</p></details>`;
 }
 
 function renderDashboard() {
   explorer.plot?.observer.disconnect();
-  const topic=dashboardTopics[dashboard.topic];
-  if (dashboard.topic==='facilities' && !civil.error) initializeCivil();
-  if (dashboard.topic==='resources') {
+  setAdvisorHighlight(null);
+  const {topic}=dashboard;
+  if (['facilities','resources','culture'].includes(topic) && !civil.error) initializeCivil();
+  if (topic==='facilities' && !rail.error) activateRail();
+  if (topic==='resources') {
     if (!cropView.error) activateCrops();
     if (!cropView.adminError) activateCropAdmin();
     if (!mining.error) activateMining();
   }
-  const label=dashboard.topic==='facilities'?geographyName():`${geographyName()} · ${levelLabels[geography.level]}`;
+  const metrics=dashboardTopics[topic].metrics;
   panelBody.innerHTML=`<section class="explorer-panel dashboard-panel" aria-label="专题顾问">
-    <div class="explorer-heading"><div><h2>专题顾问</h2><p>${label}</p></div></div>
-    ${explorerModeNav()}
-    <nav class="dashboard-topics" aria-label="专题">
-      ${Object.entries(dashboardTopics).map(([id,meta])=>`<button type="button" data-dashboard-topic="${id}" aria-pressed="${id===dashboard.topic}">${icon(meta.icon)}${meta.name}</button>`).join('')}
-    </nav>
-    ${dashboard.topic==='facilities'?dashboardFacilityCards():dashboard.topic==='resources'?resourceAdvisorMarkup():`
-    <p class="dash-note">按当前层级统计已有数据的地区。中位数和四分位数把每个地区等权计入。</p>
-    <div class="dashboard-cards">${topic.metrics.map(dashboardMetricCard).join('')}</div>`}
+    <div class="explorer-heading"><div><h2>专题顾问</h2><p>${geographyName()} · ${levelLabels[geography.level]}</p></div></div>
+    ${explorerModeNav()}${advisorSwitcher()}${advisorSummary()}
+    ${topic==='facilities'?dashboardFacilityCards():topic==='resources'?resourceAdvisorMarkup():''}
+    ${metrics.length?`<p class="dash-note">有数据的地区等权计入中位数和四分位数。</p>
+      <div class="dashboard-cards">${metrics.map(dashboardMetricCard).join('')}</div>`:''}
   </section>`;
+  prepareAdvisorEcho();
+
 }
 
 function bindDashboard() {
@@ -112,20 +113,33 @@ function bindDashboard() {
     if (!explorerActive()) return;
     const button=event.target.closest('button');
     if (!button) return;
-    const {analysisMode,dashboardTopic,dashboardMetric,dashboardRegion,dashboardObject}=button.dataset;
+    const {analysisMode,dashboardMetric,advisorCulture}=button.dataset;
+    const dashboardTopic=button.dataset.dashboardTopic??button.dataset.advisorOpen;
+    const dashboardRegion=button.dataset.dashboardRegion??button.dataset.advisorRegion;
+    const dashboardObject=button.dataset.dashboardObject??button.dataset.advisorObject;
+    if (button.hasAttribute('data-advisor-retry')) {
+      initializeCivil();
+      renderDashboard();
+    }
     if (button.dataset.resourceAction==='crop') withinCropMap();
     if (button.dataset.resourceAction==='mining') setLayer('mining');
-    if (analysisMode && ['compare','dashboard'].includes(analysisMode)) {
-      explorer.mode=analysisMode;
-      explorer.hover=null;
-      renderPanel();
-      panelBody.querySelector(`[data-analysis-mode="${analysisMode}"]`)?.focus({preventScroll:true});
-      queueDraw();
+    if (analysisMode==='dashboard') {
+      openAdvisors();
+      panelBody.querySelector('[data-analysis-mode="dashboard"]')?.focus({preventScroll:true});
     }
-    if (dashboardTopic && Object.hasOwn(dashboardTopics,dashboardTopic)) {
-      dashboard.topic=dashboardTopic;
+    if (analysisMode==='compare' || dashboardTopic==='explorer') {
+      explorer.mode='compare';
+      explorer.hover=null;
+      showPanel('explorer');
+      panelBody.querySelector('[data-analysis-mode="compare"]')?.focus({preventScroll:true});
+    } else if (dashboardTopic && Object.hasOwn(dashboardTopics,dashboardTopic)) {
+      openAdvisors(dashboardTopic);
+      panelBody.querySelector(`.advisor-rail [data-dashboard-topic="${dashboardTopic}"]`)?.focus({preventScroll:true});
+    }
+    if (advisorCulture) {
+      advisorState.culture=advisorCulture;
       renderDashboard();
-      panelBody.querySelector(`[data-dashboard-topic="${dashboardTopic}"]`)?.focus({preventScroll:true});
+      panelBody.querySelector(`[data-advisor-culture="${advisorCulture}"]`)?.focus({preventScroll:true});
     }
     if (dashboardMetric && indicatorSpecs[dashboardMetric]) {
       setLayer(dashboardMetric);
@@ -137,6 +151,7 @@ function bindDashboard() {
       if (!item) return;
       civil.active.add(item.kind);
       civil.disabled.delete(item.kind);
+      strategyObjectsHidden=false;
       updateObjectButton();
       centerAt(...item.position,Math.max(view.scale,view.min*4.5),false);
       openCivilObject(item);

@@ -44,7 +44,8 @@ function knowledgeSites() {
   const query=knowledge.query.toLowerCase();
   const groups=mapKnowledgeGroups();
   const items=knowledge.points.filter(p=>groups.includes(p.kind)
-    && (!query || [p.name,p.province,p.city,p.disciplines,p.planning?.distribution].some(value=>String(value??'').toLowerCase().includes(query))));
+    && (!query || civilNameMatches(p,query) ||
+      [p.province,p.city,p.disciplines,p.planning?.distribution].some(value=>String(value??'').toLowerCase().includes(query))));
   return knowledge.group==='park'?items.sort((a,b)=>(b.planning?.areaKm2??0)-(a.planning?.areaKm2??0)):items;
 }
 
@@ -58,7 +59,8 @@ function withinParkPlanning() {
 }
 
 function initializeKnowledgeSites() {
-  knowledge.points=civil.points.filter(p=>Object.hasOwn(knowledgePlaceGroups,p.kind)).sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
+  knowledge.points=civil.points.filter(p=>Object.hasOwn(knowledgePlaceGroups,p.kind))
+    .sort((a,b)=>civilDisplayName(a).localeCompare(civilDisplayName(b),'zh-CN'));
   if (layer==='knowledgeSites'&&panelMode==='knowledge') renderKnowledgePanel();
 }
 
@@ -132,7 +134,7 @@ function renderKnowledgeSites() {
     <p class="profile-caption">已匹配 ${profilePopulation.format(items.length)} 处。${knowledge.group==='park'?'按规划总面积排序。':'地图使用名录代表点。'}</p>
     <ul class="topic-results">${items.slice(start,start+knowledgePageSize).map(item=>`<li>
       <button type="button" data-knowledge-site="${textHTML(item.id)}" aria-pressed="${item.id===knowledge.focus}">
-       <i class="topic-dot" style="--topic-color:${civilLayers[item.kind].color}"></i><span><strong>${textHTML(item.name)}</strong>
+       <i class="topic-dot" style="--topic-color:${civilLayers[item.kind].color}"></i><span><strong>${textHTML(civilDisplayName(item))}</strong>
        <small>${knowledgePlaceGroups[item.kind].name}${item.city?' · '+textHTML(item.city):''}</small></span>
        ${knowledge.group==='park'&&item.planning?`<b>${detailFormat.format(item.planning.areaKm2)} 平方公里</b>`:''}</button></li>`).join('')}</ul>
     <div class="rank-pages"><button type="button" data-knowledge-page="-1"${knowledge.page===0?' disabled':''}>上一页</button>

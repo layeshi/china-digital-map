@@ -91,6 +91,45 @@ function hexCorners(out,level,q,r) {
   out.closePath();
 }
 
+function hexColorGeometry(level,viewport) {
+  const isPopulation=hexView.metric==='population';
+  const crop=hexView.metric==='crop'?cropDistribution(level):null;
+  const palette=crop?.items??(isPopulation?hexPopulationPalette:hexPalette);
+  const limits=isPopulation?[10,50,200,1000]:[100,500,1500,3000];
+  const population=hexView.populationRows.get(level.spacingKm);
+  const cropRows=crop?cropView.levels.get(level.spacingKm)?.rows:null;
+  const bins=palette.map(()=>new Path2D());
+  const ox=hexView.data.origin[0];
+
+  function add(q,r,entry) {
+    if (crop) {
+      const value=cropValue(cropRows?.get(r)?.get(q)?.[3],crop.index);
+      hexCorners(bins[cropBin(value,crop)],level,q,r);
+      return;
+    }
+    const value=isPopulation?populationDensity(population?.get(r)?.get(q)):entry[2];
+    const threshold=value==null?-1:limits.findIndex(limit=>value<limit);
+    const bin=value==null?5:threshold===-1?4:threshold;
+    hexCorners(bins[bin],level,q,r);
+  }
+
+  if (!viewport) {
+    for (const entry of level.cells) add(entry[0],entry[1],entry);
+  } else {
+    for (let r=viewport.firstR;r<=viewport.lastR;r++) {
+      const row=level.rows.get(r);
+      if (!row) continue;
+      const firstQ=Math.floor((viewport.left-ox)/level.spacing-r/2)-1;
+      const lastQ=Math.ceil((viewport.right-ox)/level.spacing-r/2)+1;
+      for (let q=firstQ;q<=lastQ;q++) {
+        const entry=row.get(q);
+        if (entry) add(q,r,entry);
+      }
+    }
+  }
+  return {palette,bins};
+}
+
 function drawHexTerrain() {
   if (layer!=='hex' || !hexView.data) return;
   const level=hexResolution();
@@ -100,38 +139,12 @@ function drawHexTerrain() {
     if (hexView.metric==='crop') updateLegend();
     else byId('hex-spacing').textContent=hexLegendStatus();
   }
-  const [ox,oy]=hexView.data.origin;
+  const [,oy]=hexView.data.origin;
   const {x,y,scale,width,height}=view;
   const stride=level.spacing*Math.sqrt(3)/2;
   const firstR=Math.floor((-y/scale-oy)/stride)-1;
   const lastR=Math.ceil(((height-y)/scale-oy)/stride)+1;
-  const isPopulation=hexView.metric==='population';
-  const isCrop=hexView.metric==='crop';
-  const crop=isCrop?cropDistribution(level):null;
-  const palette=crop?.items ?? (isPopulation?hexPopulationPalette:hexPalette);
-  const limits=isPopulation?[10,50,200,1000]:[100,500,1500,3000];
-  const population=hexView.populationRows.get(level.spacingKm);
-  const cropRows=isCrop?cropView.levels.get(level.spacingKm)?.rows:null;
-  const bins=palette.map(()=>new Path2D());
-  for (let r=firstR;r<=lastR;r++) {
-    const row=level.rows.get(r);
-    if (!row) continue;
-    const firstQ=Math.floor((-x/scale-ox)/level.spacing-r/2)-1;
-    const lastQ=Math.ceil(((width-x)/scale-ox)/level.spacing-r/2)+1;
-    for (let q=firstQ;q<=lastQ;q++) {
-      const entry=row.get(q);
-      if (!entry) continue;
-      if (crop) {
-        const value=cropValue(cropRows?.get(r)?.get(q)?.[3],crop.index);
-        hexCorners(bins[cropBin(value,crop)],level,q,r);
-        continue;
-      }
-      const value=isPopulation?populationDensity(population?.get(r)?.get(q)):entry[2];
-      const threshold=value==null?-1:limits.findIndex(limit=>value<limit);
-      const bin=value==null?5:threshold===-1?4:threshold;
-      hexCorners(bins[bin],level,q,r);
-    }
-  }
+  const {palette,bins}=hexColorGeometry(level,{firstR,lastR,left:-x/scale,right:(width-x)/scale});
   context.save();
   context.clip(countryPath,'evenodd');
   context.lineWidth=.65/scale;
@@ -157,9 +170,16 @@ function drawHexTerrain() {
 }
 
 function hexAt(x,y) {
-  if (layer!=='hex' || !hexView.level || y<0 || y>(geography.parent?1040:atlas.height) ||
+  return layer==='hex'?hexCellAt(x,y,hexView.level):null;
+}
+
+function terrainHexAt(x,y) {
+  return hexView.data?hexCellAt(x,y,terrainArt.getLevel()):null;
+}
+
+function hexCellAt(x,y,level) {
+  if (!level || y<0 || y>(geography.parent?1040:atlas.height) ||
       x<0 || x>atlas.width || !context.isPointInPath(countryPath,x,y,'evenodd')) return null;
-  const level=hexView.level;
   const [ox,oy]=hexView.data.origin;
   const rf=(y-oy)*2/(level.spacing*Math.sqrt(3));
   const qf=(x-ox)/level.spacing-rf/2;
@@ -171,6 +191,22 @@ function hexAt(x,y) {
   else if (rError>sError) r=-q-s;
   const entry=level.rows.get(r)?.get(q);
   return entry ? {entry,level} : null;
+}
+
+function terrainHexReadout({entry}) {
+  const [,,elevation,samples,forest,crops,built,water,cover]=entry;
+  const parts=[];
+  if (samples>0 && Number.isFinite(elevation)) parts.push(`海拔 ${detailFormat.format(elevation)} 米`);
+  if (cover>0) {
+    const cells=[['林地',forest],['耕地',crops],['城市用地',built],['水面',water]];
+    if (cells.every(([,value])=>Number.isFinite(value))) {
+      const rest=100-cells.reduce((total,[,value])=>total+value,0);
+      if (rest>0) cells.push(['其他地表',rest]);
+    }
+    parts.push(...cells.filter(([,value])=>Number.isFinite(value)&&value>0).sort((a,b)=>b[1]-a[1])
+      .slice(0,2).map(([name,value])=>`${name} ${value}%`));
+  }
+  return parts.join(' · ')||'暂无格点样本';
 }
 
 function hoverHex(cell) {

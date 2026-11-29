@@ -9,8 +9,9 @@
 <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
 <link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=39" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/atlas.json" crossorigin>
+<link data-online-preload rel="preload" as="fetch" href="assets/hex-terrain.bin" crossorigin>
 <link data-online-preload rel="preload" as="image" href="assets/relief.webp">
-<link rel="stylesheet" href="assets/style.css?v=39">
+<link rel="stylesheet" href="assets/style.css?v=44">
 <script defer src="assets/knowledge-indicators.js?v=39"></script>
 <script defer src="assets/public-service-indicators.js?v=39"></script>
 <script defer src="assets/transport-indicators.js?v=39"></script>
@@ -20,30 +21,30 @@
 <script defer src="assets/freight-city-indicators.js?v=39"></script>
 <script defer src="assets/local-service-indicators.js?v=39"></script>
 <script defer src="assets/county-economy-indicators.js?v=39"></script>
-<script defer src="assets/indicators.js?v=39"></script>
-<script defer src="assets/regions.js?v=39"></script>
+<script defer src="assets/indicators.js?v=44"></script>
+<script defer src="assets/regions.js?v=43"></script>
 <script defer src="assets/explorer.js?v=40"></script>
-<script defer src="assets/atlas-tools.js?v=40"></script>
-<script defer src="assets/civil.js?v=39"></script>
-<script defer src="assets/profiles.js?v=38"></script>
-<script defer src="assets/dashboard.js?v=39"></script>
-<script defer src="assets/rail.js?v=38"></script>
+<script defer src="assets/atlas-tools.js?v=42"></script>
+<script defer src="assets/civil.js?v=44"></script>
+<script defer src="assets/profiles.js?v=42"></script>
+<script defer src="assets/dashboard.js?v=44"></script>
+<script defer src="assets/rail.js?v=43"></script>
 <script defer src="assets/resources.js?v=38"></script>
 <script defer src="assets/catalog.js?v=39"></script>
 <script defer src="assets/hazards.js?v=38"></script>
 <script defer src="assets/impact.js?v=38"></script>
 <script defer src="assets/climate.js?v=38"></script>
 <script defer src="assets/city-industry.js?v=38"></script>
-<script defer src="assets/energy.js?v=38.3"></script>
-<script defer src="assets/knowledge.js?v=38.3"></script>
+<script defer src="assets/energy.js?v=44"></script>
+<script defer src="assets/knowledge.js?v=44"></script>
 <script defer src="assets/university-research.js?v=40"></script>
 <script defer src="assets/public-services.js?v=40"></script>
-<script defer src="assets/transport-points.js?v=39"></script>
+<script defer src="assets/transport-points.js?v=43"></script>
 <script defer src="assets/air-routes.js?v=40"></script>
 <script defer src="assets/urban-epochs.js?v=38"></script>
 <script defer src="assets/urban-wup-index.js?v=38"></script>
-<script defer src="assets/urban-centres.js?v=40"></script>
-<script defer src="assets/hex.js?v=38"></script>
+<script defer src="assets/urban-centres.js?v=41"></script>
+<script defer src="assets/hex.js?v=43"></script>
 <script defer src="assets/surface-water.js?v=40"></script>
 <script defer src="assets/water-stations.js?v=40"></script>
 <script defer src="assets/water-poyang.js?v=40"></script>
@@ -51,9 +52,16 @@
 <script defer src="assets/water-gloria.js?v=40"></script>
 <script defer src="assets/freight-road-index.js?v=38"></script>
 <script defer src="assets/freight-roads.js?v=40"></script>
-<script defer src="assets/map-filters.js?v=39"></script>
-<script defer src="assets/strategy-map.js?v=39"></script>
-<script defer src="assets/app.js?v=39"></script>
+<script defer src="assets/map-filters.js?v=43"></script>
+<script defer src="assets/art-sprites.js?v=41"></script>
+<script defer src="assets/art-terrain.js?v=43"></script>
+<script defer src="assets/art-cities.js?v=41"></script>
+<script defer src="assets/art-banners.js?v=44"></script>
+<script defer src="assets/strategy-map.js?v=44"></script>
+<script defer src="assets/city-view.js?v=44"></script>
+<script defer src="assets/advisors.js?v=44"></script>
+<script defer src="assets/almanac.js?v=43"></script>
+<script defer src="assets/app.js?v=44"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -71,8 +79,22 @@
   <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5zM4 20h16M6 9v8m6-8v8m6-8v8"/></symbol>
   <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m5 4V8m5 8V5"/></symbol>
+  <symbol id="i-council" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5M4 9h16M6 11v6m6-6v6m6-6v6M4 19h16M3 21h18"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-2-1-6-1-9 2zm0 0v14M6 8l3 1m-3 3 3 1m6-4 3-1m-3 5 3-1"/></symbol>
   <symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></symbol>
+  <symbol id="i-hex" viewBox="0 0 24 24"><path d="m12 2 8.7 5v10L12 22l-8.7-5V7z"/><path d="m8.5 12 2.3 2.3 4.7-4.6"/></symbol>
+  <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M12 22V7m0 3c-3-1-4.5-2.4-4.5-5 3 0 4.5 2 4.5 5Zm0 5c-3.9-.3-5.8-2.1-6-5.1 3.9.2 6 2 6 5.1Zm0 4c-3.9-.3-5.8-2.1-6-5.1 3.9.2 6 2 6 5.1Zm0-9c3-1 4.5-2.4 4.5-5-3 0-4.5 2-4.5 5Zm0 5c3.9-.3 5.8-2.1 6-5.1-3.9.2-6 2-6 5.1Zm0 4c3.9-.3 5.8-2.1 6-5.1-3.9.2-6 2-6 5.1Zm0-11c-2-2-2-4-.1-6 2 2 2 4 .1 6Z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="m10 3-.4 2.4-1.5.8-2.3-.9-2 3.4 1.9 1.6v1.8L3.8 14l2 3.5 2.3-.9 1.5.8.4 2.6h4l.4-2.6 1.5-.8 2.3.9 2-3.5-1.9-1.8v-1.8l1.9-1.6-2-3.4-2.3.9-1.5-.8L14 3z"/><circle cx="12" cy="11.5" r="3"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6m-5 0v6l-5.5 8.6A2.2 2.2 0 0 0 6.4 21h11.2a2.2 2.2 0 0 0 1.9-3.4L14 9V3M7 14h10m-6 3h.1m3 1h.1"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.6 5.9 4.1 9.4 10 10-5.9.6-9.4 4.1-10 10-.6-5.9-4.1-9.4-10-10 5.9-.6 9.4-4.1 10-10Z"/></symbol>
+  <symbol id="i-city-person" viewBox="0 0 16 26">
+    <path d="M1 25h14" stroke="#030e17" opacity=".7"/>
+    <path d="M5 17h6l.5 7.3H8.7L8 20l-.7 4.3H4.5z" fill="#35465a" stroke="#0e1d30" stroke-width=".7"/>
+    <path d="M5 10.5h6c2.1 1.1 2.8 4.6 2.6 7.8h-2l-.5-3.8-.3 4.5H5.2L5 14.5l-.6 3.8h-2c-.2-3.2.5-6.7 2.6-7.8Z" fill="currentColor" stroke="#152331" stroke-width=".8"/>
+    <path d="m5.7 11.3 2.3 2 2.3-2" fill="none" stroke="#f1e4c5" stroke-opacity=".7" stroke-width="1"/>
+    <circle cx="8" cy="6.6" r="3.4" fill="#eac49b" stroke="#152331" stroke-width=".8"/>
+    <path d="M4.5 6.1c-.3-2.8 1.6-3.8 3.5-3.8 2 0 3.9 1.4 3.6 4L9 4.5 6.6 5.7z" fill="#564336"/>
+  </symbol>
 </svg>
 
 <header class="topbar">
@@ -84,9 +106,9 @@
     <button type="button" id="region-overview" class="indicator"><span class="indicator-icon"><svg><use href="#i-map"/></svg></span><span><b>34</b><small>省级地区</small></span></button>
     <button type="button" id="pop-overview" data-national="population" class="indicator"><span class="indicator-icon jade"><svg><use href="#i-users"/></svg></span><span><b>14.12<span> 亿</span></b><small>大陆人口 · 2020</small></span></button>
     <button type="button" id="gdp-overview" data-national="economy" class="indicator"><span class="indicator-icon gold"><svg><use href="#i-coins"/></svg></span><span><b>134.81<span> 万亿元</span></b><small>国内生产总值 · 2024</small></span></button>
-    <button type="button" class="indicator" data-national="agricultureJobs"><span><b></b><small>农业就业</small></span></button>
-    <button type="button" class="indicator" data-national="manufacturing"><span><b></b><small>制造业就业</small></span></button>
-    <button type="button" class="indicator" data-national="knowledgeJobs"><span><b></b><small>知识服务就业</small></span></button>
+    <button type="button" class="indicator" data-national="agricultureJobs"><span class="indicator-icon yield-farm"><svg aria-hidden="true"><use href="#i-wheat"/></svg></span><span><b></b><small>农业就业</small></span></button>
+    <button type="button" class="indicator" data-national="manufacturing"><span class="indicator-icon yield-industry"><svg aria-hidden="true"><use href="#i-gear"/></svg></span><span><b></b><small>制造业就业</small></span></button>
+    <button type="button" class="indicator" data-national="knowledgeJobs"><span class="indicator-icon yield-knowledge"><svg aria-hidden="true"><use href="#i-flask"/></svg></span><span><b></b><small>知识服务就业</small></span></button>
   </div>
   <div class="header-actions">
     <div class="search">
@@ -95,6 +117,7 @@
       <kbd>/</kbd>
       <div id="results" class="results" role="listbox" aria-label="搜索结果" hidden></div>
     </div>
+    <button id="open-advisors" type="button" class="icon-button" title="顾问内阁（A）" aria-label="顾问内阁" aria-pressed="false"><svg><use href="#i-council"/></svg></button>
     <button id="open-explorer" type="button" class="icon-button explorer-shortcut" title="数据探索器" aria-label="打开数据探索器"><svg><use href="#i-chart"/></svg></button>
     <button id="share-view" type="button" class="icon-button" title="分享视角或导出图片" aria-label="分享视角或导出图片"><svg><use href="#i-share"/></svg></button>
     <button id="help" type="button" class="icon-button help-button" title="使用说明和数据来源" aria-label="使用说明和数据来源"><svg><use href="#i-help"/></svg></button>
@@ -116,6 +139,8 @@
       <nav id="scope-trail" class="scope-trail" aria-label="当前地图范围" hidden></nav>
     </div>
     <div class="compass" aria-hidden="true"><span>北</span><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="M26 2v7m0 34v7M2 26h7m34 0h7"/><path d="m26 9-8 25 8-5 8 5z" class="needle"/><path d="M26 9v20l8 5z" class="needle-shade"/></svg></div>
+    <div class="city-view-focus" id="city-view-focus" hidden><span>城市视角 · <b id="city-view-focus-name"></b></span><button type="button">退出</button></div>
+    <div class="map-toast" id="map-toast" role="status" aria-live="polite"></div>
     <div id="map-tip" class="map-tip" aria-hidden="true" hidden></div>
     <div id="load-status" class="load-status" role="status">正在绘制地图</div>
     <div id="region-load" class="load-status" hidden>
@@ -123,6 +148,7 @@
       <button id="region-load-retry" type="button" class="utility-button" hidden>重试</button>
     </div>
     <button type="button" id="map-ranking" class="icon-button map-ranking" aria-label="查看地区排行" title="地区排行"><svg><use href="#i-chart"/></svg></button>
+    <button class="mobile-ranking" id="mobile-ranking" type="button" aria-label="查看地区排行"><svg><use href="#i-chart"/></svg></button>
     <div class="map-tools" aria-label="地图视角">
       <button type="button" id="zoom-in" class="icon-button" title="放大（+）" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
       <button type="button" id="zoom-out" class="icon-button" title="缩小（−）" aria-label="缩小"><svg><use href="#i-minus"/></svg></button>
@@ -144,8 +170,9 @@
       <button class="layer" type="button" data-layer="economy" aria-pressed="false"><svg><use href="#i-coins"/></svg>经济</button>
       <button class="layer" type="button" data-layer="waters" aria-pressed="false"><svg><use href="#i-water"/></svg>水系</button>
       <span class="tool-divider"></span>
+      <div id="recent-lenses" class="recent-lenses" aria-label="最近专题" hidden></div>
       <button class="layer theme-button" type="button" id="themes" aria-haspopup="dialog" aria-label="全部专题图层"><svg><use href="#i-chart"/></svg><span>专题</span></button>
-      <button class="layer theme-button" type="button" id="objects-button" aria-haspopup="dialog" aria-label="地图对象"><svg><use href="#i-pins"/></svg><span>对象</span></button>
+      <button class="layer theme-button" type="button" id="objects-button" aria-haspopup="dialog" aria-controls="objects-dialog" aria-expanded="false" aria-label="地图对象"><svg><use href="#i-pins"/></svg><span>对象</span><b id="object-layer-count" aria-hidden="true">1</b></button>
     </nav>
   </section>
 
@@ -173,9 +200,9 @@
   </aside>
 </main>
 
-<button class="mobile-ranking" id="mobile-ranking" type="button" aria-label="查看地区排行"><svg><use href="#i-chart"/></svg></button>
 <dialog id="theme-picker" class="theme-picker" aria-labelledby="theme-title">
   <div class="dialog-head"><h2 id="theme-title">专题图层</h2><form method="dialog"><button class="icon-button" aria-label="关闭专题图层"><svg><use href="#i-close"/></svg></button></form></div>
+  <div class="theme-search-row"><label for="theme-search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="theme-search" type="search" placeholder="搜索专题或指标…" aria-label="搜索专题或指标" autocomplete="off"></label><span id="theme-search-status" role="status"></span></div>
   <div id="theme-options" class="theme-options"></div>
 </dialog>
 <dialog id="indicator-source" aria-labelledby="indicator-source-title">
@@ -194,7 +221,7 @@
 <dialog id="objects-dialog" aria-labelledby="objects-title">
   <div class="dialog-head"><h2 id="objects-title">地图对象</h2><form method="dialog"><button class="icon-button" aria-label="关闭地图对象"><svg><use href="#i-close"/></svg></button></form></div>
   <div class="dialog-content object-settings" id="object-layers">
-    <button class="layer layer-toggle city-toggle" type="button" id="toggle-cities" aria-pressed="true" aria-label="显示城市点位"><svg><use href="#i-pins"/></svg>城市点位</button>
+    <button class="layer layer-toggle city-toggle" type="button" id="toggle-cities" aria-pressed="true" aria-label="显示城市点位"><svg><use href="#i-pins"/></svg><strong>城市点位</strong><span class="object-count" id="city-object-count"></span><i class="object-switch" aria-hidden="true"></i></button>
     <div id="civil-layers" class="civil-layers"></div>
     <label for="object-search">查找对象</label><input id="object-search" type="search" placeholder="例如上海浦东机场或故宫">
     <div id="object-results" class="object-results"></div>
@@ -245,13 +272,14 @@
   <div class="dialog-content" id="public-service-content"></div>
 </dialog>
 <dialog id="about" aria-labelledby="about-title">
-  <div class="dialog-head"><h2 id="about-title">使用说明与数据来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></form></div>
-  <div class="dialog-content">
-    <p><button type="button" class="utility-button" id="open-catalog">浏览数据目录</button></p>
-    <h3>地图操作</h3><p>拖动平移，滚轮或双指缩放。用左侧层级按钮切换省、地市、区县，或点击行政区后选择“查看下级区划”。搜索支持行政区名称和代码。用“数据探索”比较同一层级的两项指标，用“对象”查看道路、铁路、机场、港口、发电设施和世界遗产。</p>
-    <p>地形随缩放显示六角地块和地貌符号。“六角格”专题提供 150、50 和 15 公里三档，可查询高程、地表覆盖和 2020 年人口估计。点击城市旗帜可查看产业、设施与模型聚居区。“专题”中的铁路直达联系按单日计划时刻表计算，国家铁路货运另按原表列报省际起讫与万吨数。数据探索里的专题顾问可查看指标分布和覆盖率，地点档案内可展开地区画像。</p>
-    <p>键盘可用 <kbd>/</kbd> 搜索，<kbd>+</kbd> 和 <kbd>−</kbd> 缩放，<kbd>0</kbd> 返回全国。聚焦六角格画布后按回车，可读取地图中心的格点。</p>
-    <h3>来源与口径</h3>
+  <div class="dialog-head"><h2 id="about-title">图志百科</h2><form method="dialog"><button class="icon-button" aria-label="关闭"><svg><use href="#i-close"/></svg></button></form></div>
+  <div class="almanac-layout">
+    <nav id="almanac-nav" aria-label="百科章节"></nav>
+    <div id="almanac-content" class="dialog-content">
+      <section class="almanac-page" data-almanac-page="sources" hidden>
+        <h3 class="almanac-heading"><svg aria-hidden="true"><use href="#i-book"/></svg>来源与许可</h3>
+        <p><button type="button" class="utility-button" id="open-catalog">浏览数据目录</button></p>
+    <h3>主要数据来源</h3>
     <ul>
       <li><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">阿里云 DataV.GeoAtlas</a> 提供省、市、区县轮廓。台湾县市轮廓来自<a href="https://github.com/ronnywang/twgeojson" target="_blank" rel="noopener">台澎县市边界资料</a>，用于地图示意。行政区面积由所用边界估算。</li>
       <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">地形瓦片公开数据</a> 提供格网高程。地形着色经过艺术化处理。</li>
@@ -259,9 +287,10 @@
       <li><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html" target="_blank" rel="noopener">第七次全国人口普查公报</a>提供省级人口。其余普查指标取自董磊等整理的<a href="https://github.com/leiii/census/tree/main/data/census" target="_blank" rel="noopener">《中国人口普查分县资料—2020》电子数据</a>。就业占比按长表有行业记录的就业人员计算，住房设施及汽车指标按长表家庭户计算。</li>
       <li>省级生产总值取<a href="https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg" target="_blank" rel="noopener">《中国统计年鉴 2025》表 3-9</a>，顶部全国值取<a href="https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html" target="_blank" rel="noopener">国家统计局最终核实公告</a>。2022 年地市数据采用《中国城市统计年鉴 2023》<a href="https://github.com/Cause-114/CityEdu-Eco/blob/main/data/DATA_NOTES.md" target="_blank" rel="noopener">公开整理表</a>和地方年鉴。区县 GDP、收入和零售等来自已核对的地方年鉴或公报，可按区划进入指标口径查看具体来源。</li>
       <li>部分区县卫生机构床位取陈雅涵整理的<a href="https://doi.org/10.6084/m9.figshare.21541719.v1" target="_blank" rel="noopener">县域社会经济数据</a>（CC BY 4.0）。2020 年土地覆盖由<a href="https://cds.climate.copernicus.eu/datasets/satellite-land-cover" target="_blank" rel="noopener">哥白尼气候变化服务土地覆盖数据</a>按区划聚合，按格网面积加权估算。</li>
-      <li>道路和铁路采用 <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/" target="_blank" rel="noopener">Natural Earth</a> 概化线网。机场和部分港口档案采用 2025 年官方吞吐量。发电设施为 2021 年发布的历史清单。世界遗产为名录代表点。</li>
+      <li>道路和铁路采用 <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/" target="_blank" rel="noopener">Natural Earth</a> 概化线网。机场和部分港口档案采用 <a href="https://www.caac.gov.cn/XXGK/XXGK/TJSJ/202602/t20260226_230119.html" target="_blank" rel="noopener">民航局</a>及交通运输部门公开的 2025 年吞吐量。发电设施采用 <a href="https://datasets.wri.org/datasets/global-power-plant-database" target="_blank" rel="noopener">WRI 全球电厂数据库</a> 2021 年发布的历史清单。世界遗产采用 <a href="https://whc.unesco.org/en/statesparties/cn/" target="_blank" rel="noopener">联合国教科文组织名录</a>的代表点。</li>
     </ul>
     <p>不同图层与区划层级的数据年份、覆盖范围各异。图中灰色表示该指标暂无匹配数据。人口密度按普查人口与地图区划的近似面积计算。</p>
+    <details class="dataset-license"><summary>各专题数据来源</summary><ul id="almanac-dataset-sources"></ul></details>
     <details class="dataset-license"><summary>七普整理数据许可（MIT）</summary><pre>MIT License
 
 Copyright (c) 2022 Lei Dong
@@ -284,7 +313,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 </pre></details>
-    <p>交互创意参考 <a href="https://karpathy.ai/usaciv/" target="_blank" rel="noopener">Karpathy 的美国六角地图</a>。</p>
+    <p>交互创意参考 <a href="https://karpathy.ai/usaciv/" target="_blank" rel="noopener">Karpathy 的 usaciv</a>。</p>
+      </section>
+    </div>
   </div>
 </dialog>
 <dialog id="catalog" aria-labelledby="catalog-title">

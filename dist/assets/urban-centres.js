@@ -21,7 +21,7 @@ const urbanPageSize=18;
 const urbanLegend=[['#8dc6c2','聚居区范围'],['#f6d78e','所选聚居区']];
 const isUrbanLayer=(key=layer)=>Object.hasOwn(urbanLayers,key);
 const urbanLayerTitle=()=>urbanState===urbanForecast?'聚居区长期预测':urbanState===urbanEpoch?'聚居区历年边界':'城市聚居区';
-const urbanPeriod=()=>urbanState.index?.epochs.find(period=>period.year===urbanState.year);
+const urbanPeriod=(state=urbanState)=>state.index?.epochs.find(period=>period.year===state.year);
 const urbanMetricAllowed=key=>Object.hasOwn(urbanMetrics,key)&&(!urbanState.index||['population','area','density'].includes(key));
 const urbanMetricName=key=>urbanState.index&&key==='population'&&!urbanPeriod()?.projected?'模型估计人口':urbanMetrics[key].name;
 
@@ -77,7 +77,7 @@ function activateUrbanCenters(retry=false,state=urbanState) {
   if (state.data||state.loading||state.error&&!retry) return;
   state.error=false;
   const year=state.year;
-  const leaf=urbanPeriod()?.asset.replace(/\.bin$/,'')??'urban-centres';
+  const leaf=urbanPeriod(state)?.asset.replace(/\.bin$/,'')??'urban-centres';
   const request=loadGzipData('offline-'+leaf,`assets/${leaf}.bin?v=38`);
   state.loading=request;
   request.then(data=>{

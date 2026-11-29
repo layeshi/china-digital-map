@@ -13,12 +13,13 @@ const results = byId('results');
 const sidebar = byId('sidebar');
 const mobile = matchMedia('(max-width: 850px)');
 const touchHelp = matchMedia('(pointer: coarse)');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const view = {width: 0, height: 0, ratio: 1, scale: 1, min: 1, max: 5, x: 0, y: 0};
 const countryView = {left: 44, right: 922, top: 25, bottom: 751};
 
 const layers = {
   terrain: {title:'六角地形图', legend:'地形示意', items:[
-    ['#688348','平原'], ['#496c49','丘陵'], ['#ab8d58','干旱盆地'], ['#928564','山地高原'], ['#c9bfa4','高山']]},
+    ['#a5b763','平原'], ['#597f49','丘陵'], ['#c4ab75','干旱盆地'], ['#a9a089','山地高原'], ['#d6d7c8','高山']]},
   hex: {title:'六角格地形',legend:'平均海拔',items:hexPalette},
   railLink: {title:'铁路直达联系',legend:'计划班次',items:railLegend},
   airRoutes: {title:'航空航段实绩',legend:'公开机场对统计',items:[['#8cd7e1','公开航段'],['#f1d694','原表列报机场']]},
@@ -43,6 +44,10 @@ const layers = {
 let atlas;
 let relief;
 let countryPath;
+let outsideCountry;
+let foreignRelief;
+let oceanBrush;
+const terrainSurface={image:null,key:null,bounds:null};
 let gridPath;
 let majorRivers;
 let minorRivers;
@@ -53,6 +58,8 @@ let layer = 'terrain';
 let legendBand = null;
 let panelMode = 'details';
 let citiesOn = true;
+let strategyObjectsHidden = false;
+let cameraFrame = 0;
 let pendingFrame = 0;
 let searchMatches = [];
 let searchIndex = 0;
@@ -62,6 +69,10 @@ function setup(data, image, adminData) {
   atlas = data;
   relief = image;
   countryPath = new Path2D(data.country);
+  outsideCountry = new Path2D();
+  outsideCountry.rect(0,0,data.width,1100);
+  outsideCountry.addPath(countryPath);
+  foreignRelief = tintForeignRelief(image,data);
   gridPath = new Path2D(data.graticule.join(' '));
   majorRivers = new Path2D(data.rivers.filter(r => r.major).map(r => r.p).join(' '));
   minorRivers = new Path2D(data.rivers.filter(r => !r.major).map(r => r.p).join(' '));
@@ -84,6 +95,8 @@ function setup(data, image, adminData) {
   bindRegionFeatures();
   bindExplorer();
   bindDashboard();
+  bindAdvisors();
+  bindAlmanac();
   bindRail();
   bindResources();
   bindUrbanCenters();
@@ -105,6 +118,7 @@ function setup(data, image, adminData) {
   bindAirRoutes();
   bindAtlasTools();
   bindCityArchive();
+  bindCityView();
   bindMapFilters();
   bindCivil();
   setLayer('terrain');
@@ -115,15 +129,17 @@ function setup(data, image, adminData) {
   initializeViewHistory();
   new ResizeObserver(resize).observe(map);
   new ResizeObserver(queueDraw).observe(byId('minimap'));
+  new ResizeObserver(updateNavigatorInset).observe(map.querySelector('.map-bottom'));
   mobile.addEventListener('change', () => { closeSheet(); queueDraw(); });
   byId('load-status').hidden = true;
-  scheduleStrategyTerrain();
+
 }
 
 function resize() {
   const width = map.clientWidth;
   const height = map.clientHeight;
   if (!width || !height || (width === view.width && height === view.height)) return;
+  cancelMapCamera();
 
   const last = view.width && centerOnResize ? worldAt(view.width/2,view.height/2) : null;
   const lastScale = view.scale;
@@ -166,6 +182,9 @@ function worldAt(x,y) {
 
 function fit() {
   if (!atlas || !view.width) return;
+  clearTimeout(mapClickTimer);
+  cancelMapCamera();
+  strategyCityHover = null;
   centerOnResize = null;
   view.scale = view.min;
   view.x = view.width/2 -(countryView.left+countryView.right)/2 * view.scale;
@@ -182,17 +201,23 @@ function constrain() {
   view.x = view.width/2-x*view.scale;
   view.y = view.height/2-y*view.scale;
 }
+function detailAnchorY(withDetails) {
+  return view.height*(mobile.matches && withDetails && sidebar.classList.contains('is-open') ? .225 : .47);
+}
 function centerAt(x,y,scale,withDetails = true,anchor) {
+  cancelMapCamera();
+  strategyCityHover = null;
   view.scale = Math.max(view.min,Math.min(view.max,scale));
-  const defaultY=view.height*(mobile.matches && withDetails && sidebar.classList.contains('is-open') ? .225 : .47);
   view.x = (anchor?.x??view.width*.5)-x*view.scale;
-  view.y = (anchor?.y??defaultY)-y*view.scale;
+  view.y = (anchor?.y??detailAnchorY(withDetails))-y*view.scale;
   centerOnResize = true;
   clearHover();
   queueDraw();
 }
 function zoom(factor,x = view.width/2,y = view.height/2) {
   if (!atlas) return;
+  cancelMapCamera();
+  strategyCityHover = null;
   const point = worldAt(x,y);
   view.scale = Math.max(view.min,Math.min(view.max,view.scale*factor));
   view.x = x-point.x*view.scale;
@@ -203,17 +228,191 @@ function zoom(factor,x = view.width/2,y = view.height/2) {
   queueDraw();
 }
 
+function cancelMapCamera() {
+  cancelAnimationFrame(cameraFrame);
+  cameraFrame=0;
+}
+
+function animateMapCamera(worldX,worldY,scale,anchorX,anchorY,limit=false) {
+  cancelMapCamera();
+  stopKeyboardPan();
+  clearHover();
+  strategyCityHover=null;
+  centerOnResize=true;
+  scale=Math.max(view.min,Math.min(view.max,scale));
+  const from={scale:view.scale,x:view.x+worldX*view.scale,y:view.y+worldY*view.scale};
+  const step=t=>{
+    view.scale=from.scale*(scale/from.scale)**t;
+    view.x=from.x+(anchorX-from.x)*t-worldX*view.scale;
+    view.y=from.y+(anchorY-from.y)*t-worldY*view.scale;
+    if (limit) constrain();
+    queueDraw();
+  };
+  if (reduceMotion.matches) {
+    step(1);
+    return;
+  }
+  const start=performance.now();
+  const frame=now=>{
+    const progress=Math.min(1,(now-start)/290);
+    step(1-(1-progress)**3);
+    cameraFrame=progress<1?requestAnimationFrame(frame):0;
+  };
+  cameraFrame=requestAnimationFrame(frame);
+}
+
+function tintForeignRelief(image,data) {
+  const surface=document.createElement('canvas');
+  surface.width=data.width;
+  surface.height=data.height;
+  const g=surface.getContext('2d',{willReadFrequently:true});
+  g.drawImage(image,0,0,surface.width,surface.height);
+  const frame=g.getImageData(0,0,surface.width,surface.height);
+  const pixels=frame.data;
+  for (let i=0;i<pixels.length;i+=4) {
+    const red=pixels[i],green=pixels[i+1],blue=pixels[i+2];
+    const x=(i/4)%surface.width,y=Math.floor(i/4/surface.width);
+    const fade=Math.min(1,x/95,(surface.width-1-x)/95,y/30,(surface.height-1-y)/30);
+    const opacity=Math.max(0,Math.min(1,(green-blue+2)/10))*fade;
+    const light=red*.34+green*.23+blue*.10;
+    pixels[i]=25+light*.50;
+    pixels[i+1]=39+light*.49;
+    pixels[i+2]=48+light*.32;
+    pixels[i+3]=Math.round(opacity*238);
+  }
+  g.putImageData(frame,0,0);
+  return surface;
+}
+
+function drawOcean(width,height) {
+  if (!oceanBrush || oceanBrush.width!==width || oceanBrush.height!==height) {
+    const fill=context.createRadialGradient(width*.66,height*.40,0,width*.53,height*.5,Math.hypot(width,height)*.62);
+    fill.addColorStop(0,'#24597a');
+    fill.addColorStop(.56,'#133753');
+    fill.addColorStop(1,'#0d223c');
+    oceanBrush={width,height,fill};
+  }
+  context.fillStyle=oceanBrush.fill;
+  context.fillRect(0,0,width,height);
+}
+
+function drawCoastalWash(g,scale) {
+  g.save();
+  g.clip(outsideCountry,'evenodd');
+  g.lineJoin='round';
+  const zoom=scale/view.min;
+  const spread=view.width<600?.53:zoom<1.8?.72:1;
+  for (const [width,color] of [[18,'#3098b313'],[11,'#54bfcb23'],[5.5,'#68c9d048'],[2,'#b1e4db7b']]) {
+    g.lineWidth=width*spread/scale;
+    g.strokeStyle=color;
+    g.stroke(countryPath);
+  }
+  g.drawImage(foreignRelief,0,0);
+  g.restore();
+}
+
+function drawGraticule(g,scale) {
+  g.lineWidth=.64/scale;
+  g.setLineDash([1.4/scale,3.6/scale]);
+  g.strokeStyle='#9ac8d143';
+  g.stroke(gridPath);
+  g.setLineDash([]);
+}
+
+function drawMapWater(g,scale,strategy) {
+  const waterBase=layer==='waters'||layer==='surfaceWater';
+  if (waterBase) {
+    g.fillStyle='#142b33a8';
+    g.fill(countryPath,'evenodd');
+    g.fillStyle='#4fb5bd';
+    g.fill(lakes,'evenodd');
+  }
+  g.save();
+  g.clip(countryPath,'evenodd');
+  g.lineJoin=g.lineCap='round';
+  if (strategy) {
+    g.fillStyle='#4e9fb9';
+    g.strokeStyle='#dbecd399';
+    g.lineWidth=(scale/view.min>=2.2?1.45:.65)/scale;
+    g.stroke(lakes);
+    g.fill(lakes,'evenodd');
+    g.strokeStyle='#294c53a9';
+    g.lineWidth=(scale/view.min>=2.2?2.8:1.8)/scale;
+    g.stroke(majorRivers);
+  }
+  g.strokeStyle=waterBase?'#64a7b6ca':strategy?'#71bbd19c':'#488a9e84';
+  g.lineWidth=(waterBase?1.05:.65)/scale;
+  g.stroke(minorRivers);
+  g.strokeStyle=waterBase?'#86d9e4':strategy?'#83c8db':'#81baceb7';
+  g.lineWidth=(waterBase?1.75:strategy?1.3:.96)/scale;
+  g.stroke(majorRivers);
+  g.restore();
+}
+
+function drawTerrainSurface() {
+  // Rasterize fixed artwork once for the viewport and its panning margin. Small
+  // zoom changes reuse the same paint until the next scale or hex-resolution step.
+  const {width,height,scale,ratio:dpr}=view;
+  const level=terrainArt.getLevel();
+  const step=2**(Math.round(Math.log2(scale)*12)/12);
+  const start=worldAt(0,0),end=worldAt(width,height);
+  const roads=Boolean(civil.path.road && strategyObjectVisible('road'));
+  const rails=Boolean(civil.path.rail && strategyObjectVisible('rail'));
+  const key=[width,height,dpr,step,level.spacingKm,roads,rails,scale/view.min>=1.7].join(':');
+  const old=terrainSurface.bounds;
+  if (terrainSurface.key!==key || start.x<old.x || start.y<old.y || end.x>old.right || end.y>old.bottom) {
+    const pad=width<600?96:156;
+    const px=Math.floor(start.x*step)-pad,py=Math.floor(start.y*step)-pad;
+    const pw=Math.ceil(end.x*step)-px+pad,ph=Math.ceil(end.y*step)-py+pad;
+    const frame=terrainSurface.image??document.createElement('canvas');
+    if (frame.width!==Math.ceil(pw*dpr)) frame.width=Math.ceil(pw*dpr);
+    if (frame.height!==Math.ceil(ph*dpr)) frame.height=Math.ceil(ph*dpr);
+    const g=frame.getContext('2d');
+    g.setTransform(1,0,0,1,0,0);
+    g.clearRect(0,0,frame.width,frame.height);
+    g.setTransform(step*dpr,0,0,step*dpr,-px*dpr,-py*dpr);
+    g.lineJoin=g.lineCap='round';
+    const bounds={x:px/step,y:py/step,right:(px+frame.width/dpr)/step,bottom:(py+frame.height/dpr)/step};
+    const last={x:bounds.right,y:bounds.bottom};
+    const scene=terrainArt.prepare(level,bounds,last);
+    g.save();
+    g.globalAlpha=.13;
+    const waveSpacing=176/2**Math.round(Math.log2(step));
+    g.fillStyle=atlasArt.makePattern(g,'ocean',waveSpacing,dpr,terrainArt.paintOceanTexture);
+    g.fillRect(bounds.x,bounds.y,last.x-bounds.x,last.y-bounds.y);
+    g.restore();
+    drawCoastalWash(g,step);
+    drawGraticule(g,step);
+    terrainArt.draw(g,scene,step,dpr,bounds,last);
+    drawMapWater(g,step,true);
+    drawCivilLines(g,step);
+    Object.assign(terrainSurface,{image:frame,key,bounds});
+  }
+  const {image,bounds}=terrainSurface;
+  context.drawImage(image,bounds.x,bounds.y,bounds.right-bounds.x,bounds.bottom-bounds.y);
+}
+
 function draw() {
   const {width,height,ratio,scale,x,y} = view;
   context.setTransform(ratio,0,0,ratio,0,0);
-  context.fillStyle = '#14272d';
-  context.fillRect(0,0,width,height);
+  drawOcean(width,height);
   context.translate(x,y);
   context.scale(scale,scale);
   context.imageSmoothingEnabled = true;
-  context.drawImage(relief,0,0,atlas.width,atlas.height);
+  const strategy=layer==='terrain' && Boolean(hexView.data);
+  if (strategy) {
+    drawTerrainSurface();
+  } else {
+    terrainArt.reset();
+    terrainSurface.key=null;
+    context.drawImage(foreignRelief,0,0);
+    context.save();
+    context.clip(countryPath,'evenodd');
+    context.drawImage(relief,0,0,atlas.width,atlas.height);
+    context.restore();
+  }
   if (layer==='freightRoads' || layer==='railLink' || layer==='airRoutes' || layer==='mining' || layer==='climate' || layer==='cityIndustry' || isUrbanLayer() || isPublicServiceLayer(layer) || isKnowledgeLayer(layer) || isEnergyLayer(layer) || isImpactLayer(layer) || isHazardLayer()) {
-    context.fillStyle='#12272b59';
+    context.fillStyle='#10253a65';
     context.fillRect(0,0,atlas.width,atlas.height);
   }
   context.save();
@@ -222,48 +421,26 @@ function draw() {
   context.clip();
   context.lineJoin = 'round';
   context.lineCap = 'round';
-  context.lineWidth = .7/scale;
-  context.setLineDash([1.2/scale,3.9/scale]);
-  context.strokeStyle = '#bfccad29';
-  context.stroke(gridPath);
-  context.setLineDash([]);
-
-  drawStrategyTerrain();
+  if (!strategy) drawGraticule(context,scale);
   renderAreaLayer();
   drawHexTerrain();
   const waterBase=layer==='waters'||layer==='surfaceWater';
-  if (waterBase) {
-    context.fillStyle = '#142b33a8';
-    context.fill(countryPath,'evenodd');
-    context.fillStyle = '#4fb5bd';
-    context.fill(lakes,'evenodd');
-  }
+  if (!strategy) drawMapWater(context,scale,false);
 
-  context.strokeStyle = '#729fa12c';
-  context.lineWidth = .7/scale;
-  context.stroke(majorRivers);
-  context.save();
-  context.clip(countryPath,'evenodd');
-  context.strokeStyle = waterBase ? '#528e99b5' : '#42969e70';
-  context.lineWidth = (waterBase ? 1.05 : .63)/scale;
-  context.stroke(minorRivers);
-  context.strokeStyle = waterBase ? '#7bd1df' : '#79b8b2b0';
-  context.lineWidth = (waterBase ? 1.75 : .96)/scale;
-  context.stroke(majorRivers);
-  context.restore();
-
-  if (layer==='terrain' && view.scale/view.min>=1.3 && !civil.data && !civil.loading && !civil.error) initializeCivil();
-  drawCivilLines();
+  if (layer==='terrain' && scale/view.min>=1.3 && !civil.data && !civil.loading && !civil.error) initializeCivil();
+  if (!strategy) drawCivilLines();
   drawCitySettlement();
   renderRegionBoundaries();
   drawFreightRoads();
   drawExplorerOnMap();
-  context.strokeStyle = geography.parent ? '#aab48d77' : waterBase ? '#c0ccae' : '#d6c798b8';
+  context.strokeStyle = geography.parent ? '#ead3a080' : waterBase ? '#c0d9cc' : '#eadec1d9';
   context.lineWidth = (geography.parent ? .8 : 1.24)/scale;
   context.stroke(countryPath);
   drawRailLinks();
   drawMining();
   drawImpactAreas();
+  const activeCity=sidebar.classList.contains('is-open')?selectedRegion()?.id:null;
+  cityArt.draw(strategyCityOrder,activeCity);
 
   if (hovered && !isTransportPointLayer()) {
     context.fillStyle = '#f7eed01c';
@@ -272,7 +449,7 @@ function draw() {
     context.lineWidth = 1.7/scale;
     context.stroke(getRegionPath(hovered));
   }
-  if (selected?.type === 'region') {
+  if (selected?.type === 'region' && !cityViewState.active) {
     const region = selectedRegion();
     if (region !== geography.parent || region.level !== geography.level) {
       context.fillStyle = '#ffe5a022';
@@ -283,11 +460,12 @@ function draw() {
     }
   }
 
+  drawAdvisorRegionHighlight();
   context.restore();
   drawHazardHistory();
   context.setTransform(ratio,0,0,ratio,0,0);
-  drawCaptions();
   drawCityMarkers();
+  drawCaptions();
   drawCivilPoints();
   drawRailNodes();
   drawClimatePoints();
@@ -298,10 +476,13 @@ function draw() {
   drawAirRoutes();
   drawUrbanCenters();
   drawSurfaceWater();
+  drawCityViewFocus();
   drawStrategyFlags();
+  drawAdvisorObjectHighlight();
   context.setTransform(1,0,0,1,0,0);
   drawMini();
   updateScale();
+  updateObjectButton();
 }
 
 function drawCaptions() {
@@ -320,8 +501,8 @@ function drawCaptions() {
     context.translate(x+px*scale,y+py*scale);
     context.rotate(angle*Math.PI/180);
     const sea = geographic && index >= 13;
-    context.strokeStyle = sea ? '#13282bc1' : '#1b251f92';
-    context.fillStyle = sea ? '#9bbeb9a6' : '#eee9bcbd';
+    context.strokeStyle = sea ? '#112940d9' : '#2f3728af';
+    context.fillStyle = sea ? '#92c5d7c8' : '#f9e9bfd0';
     context.lineWidth = sea ? 2 : 1.6;
     context.strokeText(name,0,0);
     context.fillText(name,0,0);
@@ -352,7 +533,12 @@ function updateScale() {
   byId('zoom-out').disabled = view.scale <= view.min+.0001;
 }
 
-const mini = {scale:0,x:0,y:0};
+function updateNavigatorInset() {
+  const footer=map.querySelector('.map-bottom');
+  map.style.setProperty('--legend-inset',`${map.clientHeight-footer.offsetTop+8}px`);
+}
+
+const mini = {scale:0,x:0,y:0,background:null,key:null};
 function drawMini() {
   const width = miniCanvas.clientWidth;
   const height = miniCanvas.clientHeight;
@@ -364,19 +550,72 @@ function drawMini() {
   }
   const ctx = miniCanvas.getContext('2d');
   ctx.setTransform(ratio,0,0,ratio,0,0);
-  ctx.fillStyle = '#14282d';
-  ctx.fillRect(0,0,width,height);
   mini.scale = Math.min((width-8)/atlas.width,(height-5)/atlas.height);
   mini.x = (width-atlas.width*mini.scale)/2;
   mini.y = (height-atlas.height*mini.scale)/2;
-  ctx.drawImage(relief,mini.x,mini.y,atlas.width*mini.scale,atlas.height*mini.scale);
+  const base=terrainArt.nationalGeometry();
+  const spec=!isTransportPointLayer()&&regionScopeReady()?indicatorSpecs[layer]:null;
+  const coarseHex=layer==='hex'?hexView.levels.find(level=>level.spacingKm===150):null;
+  const waterBase=layer==='waters'||layer==='surfaceWater';
+  const key=[width,height,ratio,Boolean(base),layer,geography.level,geography.parent?.id,
+    legendBand,legendRange,Boolean(spec),hexView.metric,Boolean(coarseHex),Boolean(hexView.population),
+    cropView.active,cropView.year,cropView.measure,cropView.data?.year].join(':');
+  if (key!==mini.key) {
+    mini.key=key;
+    const image=document.createElement('canvas');
+    image.width=miniCanvas.width;
+    image.height=miniCanvas.height;
+    const g=image.getContext('2d');
+    g.scale(ratio,ratio);
+    g.fillStyle='#153956';
+    g.fillRect(0,0,width,height);
+    g.translate(mini.x,mini.y);
+    g.scale(mini.scale,mini.scale);
+    if (spec || waterBase || coarseHex) {
+      g.drawImage(foreignRelief,0,0);
+      g.save();
+      g.clip(countryPath,'evenodd');
+      g.fillStyle=waterBase?'#273e50':'#273330';
+      g.fillRect(0,0,atlas.width,atlas.height);
+      if (spec) {
+        for (const region of geography.visible) {
+          g.fillStyle=matchesLegend(region,spec)?indicatorColor(region,spec):'#273330';
+          g.fill(getRegionPath(region),'evenodd');
+        }
+      } else if (coarseHex) {
+        const {palette,bins}=hexColorGeometry(coarseHex);
+        bins.forEach((path,index)=>{
+          g.fillStyle=palette[index][0];
+          g.fill(path);
+        });
+      } else {
+        drawMapWater(g,mini.scale,false);
+      }
+      g.restore();
+    } else if (base) {
+      g.drawImage(foreignRelief,0,0);
+      g.save();
+      g.clip(countryPath,'evenodd');
+      g.fillStyle='#68755e';
+      g.fillRect(0,0,atlas.width,atlas.height);
+      terrainArt.fillBiomes(g,base,2);
+      g.restore();
+      g.strokeStyle='#d2c58c';
+      g.lineWidth=3;
+      g.stroke(countryPath);
+    } else {
+      g.drawImage(relief,0,0,atlas.width,atlas.height);
+    }
+    mini.background=image;
+  }
+  ctx.drawImage(mini.background,0,0,width,height);
   const first = worldAt(0,0);
   const last = worldAt(view.width,view.height);
   const left = Math.max(0,first.x);
   const top = Math.max(0,first.y);
   const right = Math.min(atlas.width,last.x);
   const bottom = Math.min(atlas.height,last.y);
-  ctx.strokeStyle = '#e1d6a3';
+  ctx.strokeStyle = '#ffe1a1';
   ctx.lineWidth = 1;
   ctx.strokeRect(mini.x+left*mini.scale,mini.y+top*mini.scale,(right-left)*mini.scale,(bottom-top)*mini.scale);
   const active = selected?.type === 'city' ? atlas.cities[selected.index] : selectedRegion();
@@ -394,10 +633,10 @@ function drawSouth() {
   const {width,height} = south;
   const fromLon = 104.9, toLon = 125.5, fromLat = 2.5, toLat = 25.5;
   const pixel = (lon,lat) => [(lon-fromLon)/(toLon-fromLon)*width,(toLat-lat)/(toLat-fromLat)*(height-22)+4];
-  ctx.fillStyle = '#1b3a44';
+  ctx.fillStyle = atlasArt.gradient(ctx,0,height,'#235674','#153653','#10263e');
   ctx.fillRect(0,0,width,height);
-  ctx.fillStyle = '#53614a';
-  ctx.strokeStyle = '#9da885';
+  ctx.fillStyle = '#687557';
+  ctx.strokeStyle = '#a9b59a';
   ctx.lineWidth = 1;
   for (const ring of atlas.southernCoast) {
     ctx.beginPath();
@@ -406,7 +645,7 @@ function drawSouth() {
     ctx.fill();
     ctx.stroke();
   }
-  ctx.strokeStyle = '#92afaa38';
+  ctx.strokeStyle = '#abcfdf45';
   ctx.lineWidth = 1;
   for (const lon of [110,115,120]) {
     const [x] = pixel(lon,0);
@@ -423,7 +662,7 @@ function drawSouth() {
     line.forEach((point,i) => i ? ctx.lineTo(...pixel(...point)) : ctx.moveTo(...pixel(...point)));
     ctx.stroke();
   }
-  ctx.fillStyle = '#dbcc95';
+  ctx.fillStyle = '#f1db9f';
   for (const island of atlas.islands) {
     const [x,y] = pixel(...island[0]);
     ctx.fillRect(x,y,2.5,2.5);
@@ -438,7 +677,9 @@ function drawSouth() {
 }
 
 function updateLegend() {
+  updateRecentLenses();
   const spec = indicatorSpecs[layer];
+  map.classList.toggle('mini-colored',layer==='hex'||layer==='surfaceWater'||Boolean(spec&&!isTransportPointLayer()));
   const basic = layers[layer];
   let items = basic?.items;
   let title = basic?.title;
@@ -475,7 +716,7 @@ function updateLegend() {
     title = spec.name;
     if (!points) description = `${levelLabels[geography.level]} · ${indicatorYear(spec,geography.level)}`;
   }
-  const maximum=Math.max(1,...counts);
+  const total=Math.max(1,counts.reduce((sum,count)=>sum+count,0));
   byId('map-kicker').textContent = title;
   if (layer==='hex' && hexView.metric==='population') {
     title='六角格人口估计';
@@ -542,13 +783,14 @@ function updateLegend() {
     ${layer==='mining'&&mining.error?'<button type="button" id="retry-mining">重试</button>':''}
     ${legendFiltered()&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
     <div class="swatches">${items.map(([color,label],i) => spec ?
-      `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bar:${counts[i]*100/maximum}%;--swatch:${color}"></b></button>` :
+      `<button type="button" class="swatch thematic-swatch" data-band="${i}" aria-pressed="${legendBand===i}" aria-label="${label}，${counts[i]} 个地区" title="${counts[i]} 个地区"><i style="--swatch:${color}"></i>${label}<b aria-hidden="true" style="--bin-share:${counts[i]*100/total}%;--swatch:${color}"></b></button>` :
       `<span class="swatch"><i style="--swatch:${color}"></i>${label}</span>`).join('')}</div>
     ${spec?continuousLegend(spec):''}
     ${layer==='freightRoads'?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">路网 © OpenStreetMap 贡献者</a>':''}
     ${ferryLegend?'<a class="map-source-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">码头坐标 © OpenStreetMap 贡献者</a>':''}`;
 }
 function setLayer(next) {
+  clearTimeout(mapClickTimer);
   if (layer!==next) {
     legendBand=null;
     legendRange=null;
@@ -631,14 +873,21 @@ function setLayer(next) {
 }
 function closeSheet() {
   if (!sidebar.classList.contains('is-open')) return;
+  if (cityViewState.active) {
+    setCityView(null);
+    panelMode='details';
+    sidebar.querySelector('[data-panel="details"]').setAttribute('aria-pressed','true');
+  }
   sidebar.classList.remove('is-open');
   document.body.classList.remove('sheet-open');
   sidebar.hidden = true;
+  syncAdvisorPanel();
   centerOnResize = true;
   resize();
   queueDraw();
 }
 function showPanel(mode,open = true) {
+  if (mode!=='cityView' && cityViewState.active) setCityView(null);
   panelMode = mode;
   sidebar.classList.toggle('explorer-open',mode==='explorer');
   sidebar.closest('.workspace').classList.toggle('exploring',mode==='explorer');
@@ -654,7 +903,9 @@ function showPanel(mode,open = true) {
     document.body.classList.add('sheet-open');
     centerOnResize = true;
   }
+  syncAdvisorPanel();
   if (open) resize();
+  updateNavigatorInset();
   renderPanel();
   queueDraw();
 }
@@ -662,7 +913,7 @@ function renderPanel() {
   if (!atlas) return;
   panelBody.scrollTop = 0;
   const regionRequest = syncRegionView();
-  if (regionRequest && (panelMode==='details' || panelMode==='ranking' || explorerActive())) {
+  if (regionRequest && (panelMode==='details' || panelMode==='cityView' || panelMode==='ranking' || explorerActive())) {
     if (explorerActive()) {
       explorer.plot?.observer.disconnect();
       explorer.drag = null;
@@ -670,7 +921,8 @@ function renderPanel() {
     panelBody.innerHTML=`<p class="no-stat">${regionRequest.error?'区划数据载入失败，请重试。':'正在载入当前区划数据…'}</p>`;
     return;
   }
-  if (panelMode === 'ranking') renderRanking();
+  if (panelMode === 'cityView') renderCityView();
+  else if (panelMode === 'ranking') renderRanking();
   else if (panelMode === 'rail') renderRailPanel();
   else if (panelMode === 'airRoutes') renderAirRoutesPanel();
   else if (panelMode === 'history') renderHazardPanel();
@@ -690,7 +942,7 @@ function renderPanel() {
 }
 
 function lookup() {
-  if (!atlas) return;
+  if (!atlas || document.activeElement!==search) return;
   const query = search.value.trim().toLowerCase().replace(/\s+/g,'');
   let pool;
   if (query) {
@@ -726,10 +978,10 @@ function closeResults() {
 }
 function chooseSearch(index) {
   const item = searchMatches[index];
-  if (!item) return;
-  search.value = '';
   closeResults();
   search.blur();
+  if (!item) return;
+  search.value = '';
   if (layer==='railLink' && focusRailCity(item.id,true)) return;
   if (layer==='cityIndustry' && openIndustryCity(cityIndustries.places.find(city=>city.region.id===Number(item.id)),true)) return;
   if (isPublicServiceLayer(layer) && openPublicServiceRegion(getRegion(item.id),true)) return;
@@ -740,11 +992,13 @@ function chooseSearch(index) {
 }
 
 const tooltip = byId('map-tip');
-function clearHover() {
+function clearHover(clearEcho=true) {
   if (hovered) { hovered = null; queueDraw(); }
+  setCivilHover(null);
   hoverHex(null);
   hoverMining(null);
   if (comparingActive()) setExplorerHover(null);
+  if (clearEcho) setAdvisorMapEcho(null);
   tooltip.hidden = true;
 }
 function pointFor(event) {
@@ -754,34 +1008,46 @@ function pointFor(event) {
 function targetIsControl(event) {
   return Boolean(event.target.closest('button,input,summary,form,a,.histogram-bars'));
 }
-function drawMapTip(text,point) {
+function drawMapTip(text,point,detail='') {
   tooltip.textContent=text;
+  if (detail) {
+    const line=document.createElement('small');
+    line.textContent=detail;
+    tooltip.append(line);
+  }
   tooltip.hidden=false;
   tooltip.style.left=`${Math.max(3,Math.min(view.width-tooltip.offsetWidth-4,point.x+13))}px`;
-  tooltip.style.top=`${Math.min(view.height-30,point.y+15)}px`;
+  tooltip.style.top=`${Math.min(view.height-tooltip.offsetHeight-4,point.y+15)}px`;
 }
 function updateHover(point) {
+  updateMapTooltip(point);
+  if (!advisorCouncilVisible()) return;
+  const {x,y}=worldAt(point.x,point.y);
+  setAdvisorMapEcho(hovered??findRegion(x,y));
+}
+
+function updateMapTooltip(point) {
   if (layer==='freightRoads') {
     const road=hitFreightRoad(point);
-    clearHover();
+    clearHover(false);
     if (road) drawMapTip(freightRoadName(road)+' · '+freightRoadValue(road),point);
     return;
   }
   if (layer==='surfaceWater') {
     const place=hitSurfaceWater(point);
-    clearHover();
+    clearHover(false);
     if (place) drawMapTip(place.name+' · '+place.value,point);
     return;
   }
   const urban=hitUrbanCenter(point);
   if (urban) {
-    clearHover();
+    clearHover(false);
     drawMapTip(urbanName(urban)+' · '+urbanValueText(urban),point);
     return;
   }
   const air=hitAirRoute(point);
   if (air) {
-    clearHover();
+    clearHover(false);
     drawMapTip(airRouteName(air)+' · '+airRouteValue(air),point);
     return;
   }
@@ -795,20 +1061,27 @@ function updateHover(point) {
   const footprint=hitMining(screen.x,screen.y);
   const transportPoint=hitTransportPoint(point);
   const object = railNode || footprint || historical || weather || affected || industry || facility || transportPoint ? null : hitCivil(point);
+  setCivilHover(object);
   const cell = object ? null : hexAt(screen.x,screen.y);
   const province = transportPoint ?? affected ?? (railNode || footprint || object || cell || historical || weather || industry || facility
     ? null : isTransportPointLayer()?null:findRegion(screen.x,screen.y));
-  if (!railNode && !footprint && !province && !object && !cell && !historical && !weather && !industry && !facility) { clearHover(); return; }
+  const terrainCell=layer==='terrain' && !object && terrainHexAt(screen.x,screen.y);
+  if (!railNode && !footprint && !province && !object && !cell && !terrainCell && !historical && !weather && !industry && !facility) { clearHover(false); return; }
   hoverHex(cell);
   hoverMining(footprint);
   if (province !== hovered) { hovered = province; queueDraw(); }
   if (comparingActive()) setExplorerHover(province?.id??null);
+  if (terrainCell) {
+    drawMapTip(province?.name??'六角地形',point,terrainHexReadout(terrainCell));
+    return;
+  }
   const spec = indicatorSpecs[layer];
   const more = spec && province ? ` · ${indicatorValue(province.metrics[spec.property],spec,true)}` : '';
   drawMapTip(industry?industryCityTip(industry):facility?(layer==='universityResearch'?researchSchoolTooltip(facility):civilTip(facility)):weather?climateTip(weather):affected?`${affected.name} · 典型灾害`:historical?hazardTooltip(historical):railNode?`${railNode.name} · 铁路班次`:footprint?`矿业用地 · ${miningText(footprint)}`:object ? civilTip(object) : cell ? hexTooltip(cell) : province.name+more,point);
 }
 const contacts = new Map();
 let gesture;
+let mapClickTimer=0;
 function resetGesture(moved = false) {
   const points = [...contacts.values()];
   if (points.length > 1) {
@@ -823,6 +1096,8 @@ function resetGesture(moved = false) {
 }
 map.addEventListener('pointerdown',event => {
   if (!atlas || targetIsControl(event) || event.button > 0) return;
+  cancelMapCamera();
+  stopKeyboardPan();
   map.setPointerCapture(event.pointerId);
   contacts.set(event.pointerId,pointFor(event));
   resetGesture();
@@ -833,7 +1108,15 @@ map.addEventListener('pointermove',event => {
   const point = pointFor(event);
   if (!contacts.has(event.pointerId)) {
     if (!contacts.size && event.pointerType === 'mouse' && !targetIsControl(event)) updateHover(point);
-    else clearHover();
+    else {
+      const city=event.target.closest('[data-city-code]');
+      if (city && event.pointerType==='mouse' && advisorCouncilVisible()) {
+        clearHover(false);
+        const {x,y}=worldAt(point.x,point.y);
+        const region=getRegion(city.dataset.cityCode);
+        setAdvisorMapEcho(region.level===geography.level?region:findRegion(x,y));
+      } else clearHover();
+    }
     return;
   }
   contacts.set(event.pointerId,point);
@@ -853,54 +1136,63 @@ map.addEventListener('pointermove',event => {
     view.y = gesture.y+dy;
     centerOnResize = true;
   }
+  clearTimeout(mapClickTimer);
   map.classList.add('dragging');
   constrain();
   queueDraw();
 });
+function pickMapAt(point) {
+  const air=hitAirRoute(point);
+  const urban=hitUrbanCenter(point);
+  const target = worldAt(point.x,point.y);
+  const railNode=hitRail(point);
+  const historical=hitHazard(target.x,target.y);
+  const industry=hitIndustryCity(point);
+  const facility=hitEnergyPlant(point)??hitKnowledgeSite(point);
+  const weather=hitClimate(point);
+  const affected=hitImpactArea(target.x,target.y);
+  const footprint=hitMining(target.x,target.y);
+  const transportPoint=hitTransportPoint(point);
+  const object = railNode || footprint || historical || weather || affected || industry || facility || transportPoint ? null : hitCivil(point);
+  const cell = object ? null : hexAt(target.x,target.y);
+  const region = transportPoint ?? (railNode || footprint || object || cell || historical || weather || affected || industry || facility
+    ? null : isTransportPointLayer()?null:findRegion(target.x,target.y));
+  if (layer==='freightRoads') openFreightRoad(hitFreightRoad(point));
+  else if (layer==='surfaceWater') openWaterPlace(hitSurfaceWater(point));
+  else if (air) selectAirRoute(air);
+  else if (urban) openUrbanCenter(urban);
+  else if (industry) openIndustryCity(industry);
+  else if (facility) {
+    if (layer==='powerPlants') openEnergyPlant(facility); else openKnowledgeSite(facility);
+  }
+  else if (weather) openClimateCity(weather);
+  else if (affected) focusImpactProvince(affected);
+  else if (historical) viewHazardDetail(layer,historical);
+  else if (railNode) focusRailCity(railNode.id);
+  else if (footprint) openMining(footprint);
+  else if (object) openCivilObject(object);
+  else if (cell) openHex(cell);
+  else if (region && comparingActive() && (!mobile.matches || sidebar.classList.contains('is-open'))) chooseExplorerRegion(region.id);
+  else if (region && isPublicServiceLayer(layer) && panelMode==='publicServices') {
+    if (!openPublicServiceRegion(region)) selectRegion(region.id);
+  }
+  else if (region && isKnowledgeLayer(layer) && layer!=='knowledgeSites' && panelMode==='knowledge') {
+    if (!openKnowledgeProvince(region)) selectRegion(region.id);
+  }
+  else if (region && isEnergyLayer(layer) && layer!=='powerPlants' && panelMode==='energy') {
+    if (!openEnergyProvince(region)) selectRegion(region.id);
+  } else if (region) selectRegion(region.id);
+}
+
 function release(event,click) {
   if (!contacts.has(event.pointerId)) return;
   if (click && contacts.size === 1 && !gesture.moved) {
-    const point = pointFor(event);
-    const air=hitAirRoute(point);
-    const urban=hitUrbanCenter(point);
-    const target = worldAt(point.x,point.y);
-    const railNode=hitRail(point);
-    const historical=hitHazard(target.x,target.y);
-    const industry=hitIndustryCity(point);
-    const facility=hitEnergyPlant(point)??hitKnowledgeSite(point);
-    const weather=hitClimate(point);
-    const affected=hitImpactArea(target.x,target.y);
-    const footprint=hitMining(target.x,target.y);
-    const transportPoint=hitTransportPoint(point);
-    const object = railNode || footprint || historical || weather || affected || industry || facility || transportPoint ? null : hitCivil(point);
-    const cell = object ? null : hexAt(target.x,target.y);
-    const region = transportPoint ?? (railNode || footprint || object || cell || historical || weather || affected || industry || facility
-      ? null : isTransportPointLayer()?null:findRegion(target.x,target.y));
-    if (layer==='freightRoads') openFreightRoad(hitFreightRoad(point));
-    else if (layer==='surfaceWater') openWaterPlace(hitSurfaceWater(point));
-    else if (air) selectAirRoute(air);
-    else if (urban) openUrbanCenter(urban);
-    else if (industry) openIndustryCity(industry);
-    else if (facility) {
-      if (layer==='powerPlants') openEnergyPlant(facility); else openKnowledgeSite(facility);
-    }
-    else if (weather) openClimateCity(weather);
-    else if (affected) focusImpactProvince(affected);
-    else if (historical) viewHazardDetail(layer,historical);
-    else if (railNode) focusRailCity(railNode.id);
-    else if (footprint) openMining(footprint);
-    else if (object) openCivilObject(object);
-    else if (cell) openHex(cell);
-    else if (region && comparingActive() && (!mobile.matches || sidebar.classList.contains('is-open'))) chooseExplorerRegion(region.id);
-    else if (region && isPublicServiceLayer(layer) && panelMode==='publicServices') {
-      if (!openPublicServiceRegion(region)) selectRegion(region.id);
-    }
-    else if (region && isKnowledgeLayer(layer) && layer!=='knowledgeSites' && panelMode==='knowledge') {
-      if (!openKnowledgeProvince(region)) selectRegion(region.id);
-    }
-    else if (region && isEnergyLayer(layer) && layer!=='powerPlants' && panelMode==='energy') {
-      if (!openEnergyProvince(region)) selectRegion(region.id);
-    } else if (region) selectRegion(region.id);
+    const point=pointFor(event);
+    if (event.pointerType==='mouse') {
+      // A second click cancels selection before it can resize the desktop canvas.
+      clearTimeout(mapClickTimer);
+      mapClickTimer=setTimeout(()=>pickMapAt(point),320);
+    } else pickMapAt(point);
   }
   contacts.delete(event.pointerId);
   resetGesture(true);
@@ -982,10 +1274,9 @@ map.addEventListener('wheel',event => {
 map.addEventListener('dblclick',event => {
   if (!atlas || targetIsControl(event)) return;
   const point = pointFor(event);
-  const world = worldAt(point.x,point.y);
-  const region = findRegion(world.x,world.y);
-  if (region && geography.children.get(region.id)?.length) drillRegion(region);
-  else zoom(1.55,point.x,point.y);
+  clearTimeout(mapClickTimer);
+  const world=worldAt(point.x,point.y);
+  animateMapCamera(world.x,world.y,view.scale*1.8,point.x,point.y,true);
 });
 
 search.addEventListener('focus',lookup);
@@ -993,6 +1284,7 @@ search.addEventListener('input',lookup);
 search.addEventListener('keydown',event => {
   if (event.isComposing) return;
   if (event.key === 'Escape') {
+    if (!results.hidden && !cityViewState.active) event.preventDefault();
     closeResults();
     search.blur();
   } else if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
@@ -1001,9 +1293,9 @@ search.addEventListener('keydown',event => {
     if (!searchMatches.length) return;
     searchIndex = (searchIndex+(event.key === 'ArrowDown' ? 1 : -1)+searchMatches.length)%searchMatches.length;
     updateSearchSelection();
-  } else if (event.key === 'Enter' && !results.hidden) {
+  } else if (event.key === 'Enter') {
     event.preventDefault();
-    chooseSearch(searchIndex);
+    chooseSearch(results.hidden?-1:searchIndex);
   }
 });
 results.addEventListener('pointerdown',event => event.preventDefault());
@@ -1013,14 +1305,122 @@ results.addEventListener('click',event => {
 });
 document.addEventListener('focusin',event => { if (!event.target.closest('.search')) closeResults(); });
 document.addEventListener('pointerdown',event => { if (!event.target.closest('.search')) closeResults(); });
+const panDirections={w:[0,1],ArrowUp:[0,1],a:[1,0],ArrowLeft:[1,0],
+  s:[0,-1],ArrowDown:[0,-1],d:[-1,0],ArrowRight:[-1,0]};
+const heldMapKeys=new Set();
+const coreMapLayers=['terrain','hex','population','economy','waters'];
+let panFrame=0, panTime=0, mapToastTimer=0;
+
+function stopKeyboardPan() {
+  heldMapKeys.clear();
+  cancelAnimationFrame(panFrame);
+  panFrame=panTime=0;
+}
+
+function panWithKeyboard(now) {
+  let x=0, y=0;
+  for (const key of heldMapKeys) {
+    x+=panDirections[key][0];
+    y+=panDirections[key][1];
+  }
+  const distance=.42*Math.min(now-panTime,35)/Math.max(1,Math.hypot(x,y));
+  view.x+=x*distance;
+  view.y+=y*distance;
+  panTime=now;
+  constrain();
+  centerOnResize=true;
+  queueDraw();
+  panFrame=requestAnimationFrame(panWithKeyboard);
+}
+
+function announceMapControl(message) {
+  const toast=byId('map-toast');
+  toast.textContent=message;
+  toast.classList.add('show');
+  clearTimeout(mapToastTimer);
+  mapToastTimer=setTimeout(()=>toast.classList.remove('show'),1800);
+}
+
+function mapKey(event) {
+  return event.key.length===1?event.key.toLowerCase():event.key;
+}
+
 document.addEventListener('keydown',event => {
-  if (!atlas || event.altKey || event.ctrlKey || event.metaKey || document.querySelector('dialog[open]') || event.target.closest('input, select, textarea')) return;
-  if (event.key === '/') { event.preventDefault(); search.focus(); }
-  if (event.key === '+' || event.key === '=') { event.preventDefault(); zoom(1.35); }
-  if (event.key === '-') { event.preventDefault(); zoom(1/1.35); }
-  if (event.key === '0') { event.preventDefault(); resetNational(); }
-  if (event.key === 'Escape') closeSheet();
+  if (!atlas || event.defaultPrevented || event.isComposing) return;
+  const key=mapKey(event);
+  const dialog=document.querySelector('dialog[open]:modal')??document.querySelector('dialog[open]');
+  if (key==='Escape' && dialog?.id==='objects-dialog') {
+    event.preventDefault();
+    dialog.close();
+    byId('objects-button').focus({preventScroll:true});
+    return;
+  }
+  if (key==='k' && (event.ctrlKey||event.metaKey) && !event.altKey && !dialog) {
+    event.preventDefault();
+    search.focus();
+    return;
+  }
+  if (key==='Escape' && !dialog) {
+    if (cityViewState.active) exitCityView();
+    else if (!event.target.closest('#search') || results.hidden) closeSheet();
+    return;
+  }
+  const typing=event.target.closest('input,textarea,select,[contenteditable]');
+  const about=byId('about');
+  if (key==='?' && !typing && !event.altKey && !event.ctrlKey && !event.metaKey && (!dialog||dialog===about)) {
+    event.preventDefault();
+    if (!event.repeat) {
+      if (about.open) about.close();
+      else openAlmanac();
+    }
+    return;
+  }
+  if (dialog || typing || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (key==='a' && !event.shiftKey) {
+    event.preventDefault();
+    if (!event.repeat) { stopKeyboardPan(); toggleAdvisors(); }
+    return;
+  }
+  if (Object.hasOwn(panDirections,key)) {
+    event.preventDefault();
+    heldMapKeys.add(key);
+    if (!panFrame) {
+      clearTimeout(mapClickTimer);
+      cancelMapCamera();
+      clearHover();
+      strategyCityHover=null;
+      panTime=performance.now();
+      panFrame=requestAnimationFrame(panWithKeyboard);
+    }
+    return;
+  }
+  if (key === '/') { event.preventDefault(); search.focus(); }
+  if (key === '+' || key === '=') { event.preventDefault(); zoom(1.35); }
+  if (key === '-') { event.preventDefault(); zoom(1/1.35); }
+  if (key === '0') { event.preventDefault(); resetNational(); }
+  if (key === 'l' && !event.repeat) {
+    event.preventDefault();
+    const index=coreMapLayers.indexOf(layer);
+    const next=index<0?(event.shiftKey?coreMapLayers.length-1:0):index+(event.shiftKey?-1:1);
+    setLayer(coreMapLayers[(next+coreMapLayers.length)%coreMapLayers.length]);
+  }
+  if (key === 'r' && !event.repeat) {
+    strategyObjectsHidden=!strategyObjectsHidden;
+    if (!strategyObjectsHidden && !civil.data && !civil.error) initializeCivil();
+    updateObjectButton();
+    clearHover();
+    announceMapControl(strategyObjectsHidden?'地图设施已隐藏':'地图设施已显示');
+    queueDraw();
+  }
 });
+document.addEventListener('keyup',event=>{
+  heldMapKeys.delete(mapKey(event));
+  if (!heldMapKeys.size) stopKeyboardPan();
+});
+document.addEventListener('focusin',event=>{
+  if (event.target.closest('input,textarea,select,[contenteditable],dialog')) stopKeyboardPan();
+});
+window.addEventListener('blur',stopKeyboardPan);
 byId('minimap').addEventListener('click',event => {
   if (!atlas || !mini.scale) return;
   if (event.detail === 0) { resetNational(); return; }
@@ -1038,7 +1438,8 @@ byId('legend').addEventListener('click',event=>{
 });
 byId('zoom-out').addEventListener('click',() => zoom(1/1.4));
 byId('close-sheet').addEventListener('click',closeSheet);
-for (const id of ['help','sources']) byId(id).addEventListener('click',() => byId('about').showModal());
+byId('help').addEventListener('click',()=>openAlmanac());
+byId('sources').addEventListener('click',()=>openAlmanac('sources'));
 document.querySelectorAll('[data-layer]').forEach(button => {
   button.addEventListener('click',() => { if (atlas) setLayer(button.dataset.layer); });
 });
@@ -1048,9 +1449,17 @@ document.querySelectorAll('[data-panel]').forEach(button => {
 byId('toggle-cities').addEventListener('click',event => {
   citiesOn = !citiesOn;
   event.currentTarget.setAttribute('aria-pressed',String(citiesOn));
+  updateObjectButton();
   queueDraw();
 });
-byId('region-overview').addEventListener('click',() => { if (atlas) { resetNational(); showPanel('ranking'); } });
+byId('region-overview').addEventListener('click',() => {
+  if (!atlas) return;
+  resetNational();
+  geography.rankingLayer='population';
+  reportState.scope='province';
+  reportState.mode='size';
+  showPanel('ranking');
+});
 byId('map-ranking').addEventListener('click',() => { if (atlas) showPanel('ranking'); });
 byId('mobile-ranking').addEventListener('click',() => { if (atlas) showPanel('ranking'); });
 document.querySelectorAll('[data-national]').forEach(button=>button.addEventListener('click',()=>{
@@ -1088,6 +1497,7 @@ async function loadGzipData(templateId,url,signal) {
   return new Response(decompressed).json();
 }
 const adminData = loadGzipData('offline-regions','assets/regions-index.bin?v=39');
+activateHex();
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';
   console.error(error);

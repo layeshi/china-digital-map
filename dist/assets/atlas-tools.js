@@ -257,11 +257,17 @@ function sharedViewURL() {
   if (sidebar.hidden) state.set('closed','1');
   if (selected?.type==='region') state.set('region',selected.index);
   if (selected?.type==='city') state.set('city',atlas.cities[selected.index].name);
-  if (!sidebar.hidden && panelMode==='details' && cityArchive.region===selectedRegion()?.id && cityArchive.focus) {
+  if (cityViewState.active) {
+    state.set('cityView','1');
+    if (cityViewState.tab!=='citizens') state.set('cityTab',cityViewState.tab);
+    if (cityViewState.tab==='compare' && cityViewState.peerId!==null) state.set('cityPeer',cityViewState.peerId);
+  }
+  if (!sidebar.hidden && ['details','cityView'].includes(panelMode) && cityArchive.region===selectedRegion()?.id && cityArchive.focus) {
     state.set('cityKind',cityArchive.focus.kind);
     state.set('cityPoint',cityArchive.focus.id);
   }
   if (!citiesOn) state.set('cities','0');
+  if (strategyObjectsHidden) state.set('objectsOff','1');
   if (civil.active.size) state.set('objects',[...civil.active].join(','));
   if (civil.disabled.size) state.set('hideObjects',[...civil.disabled].join(','));
   if (layer==='airRoutes') {
@@ -294,8 +300,12 @@ function sharedViewURL() {
     if (history.focus!=null) state.set('historyFocus',history.focus);
   }
   state.set('at',[center.x.toFixed(3),center.y.toFixed(3),(view.scale/view.min).toFixed(4)].join(','));
-  if (panelMode!=='details') state.set('panel',panelMode);
-  if (panelMode==='ranking') state.set('rank',geography.rankingLayer);
+  if (!['details','cityView'].includes(panelMode)) state.set('panel',panelMode);
+  if (panelMode==='ranking') {
+    state.set('rank',geography.rankingLayer);
+    if (reportState.scope) state.set('reportScope',reportState.scope);
+    if (geography.rankingLayer==='population' && reportState.mode==='growth') state.set('reportMode','growth');
+  }
   if (explorerActive()) {
     if (dashboardActive()) {
       state.set('analysis','dashboard');
@@ -317,8 +327,13 @@ function restoreSharedView() {
   clearTimeout(viewHistory.timer);
   const state=new URLSearchParams(location.hash.slice(1));
   if (state.get('map')!=='1') return;
+  cancelMapCamera();
+  if (cityViewState.active) setCityView(null);
   const sharedLevel=state.get('level');
   if (Object.hasOwn(levelLabels,sharedLevel)) geography.level=sharedLevel;
+  const reportScope=state.get('reportScope');
+  reportState.scope=['province','city'].includes(reportScope)?reportScope:null;
+  reportState.mode=state.get('reportMode')==='growth'?'growth':'size';
   const parent=getRegion(state.get('scope'));
   const order=Object.keys(levelLabels);
   geography.parent=parent && order.indexOf(parent.level)<order.indexOf(geography.level) ? parent : null;
@@ -338,6 +353,7 @@ function restoreSharedView() {
     cityArchive.open.add(cityKind);
   }
   citiesOn=state.get('cities')!=='0';
+  strategyObjectsHidden=state.get('objectsOff')==='1';
   civil.active = new Set((state.get('objects')??'').split(',').filter(key=>Object.hasOwn(civilLayers,key)));
   civil.disabled = new Set((state.get('hideObjects')??'').split(',').filter(key=>Object.hasOwn(civilLayers,key)));
   if (civil.active.size) initializeCivil();
@@ -540,7 +556,12 @@ function restoreSharedView() {
   updateLegend();
   const rank=state.get('rank');
   if (Object.hasOwn(indicatorSpecs,rank)) geography.rankingLayer=rank;
-  if (state.get('panel')==='explorer') {
+  const openCity=state.get('cityView')==='1' && state.get('closed')!=='1' && strategyCities.has(target?.id);
+  if (openCity) {
+    const peer=getRegion(state.get('cityPeer'));
+    setCityView(target,state.get('cityTab'),peer!==target&&strategyCities.has(peer?.id)?peer:null);
+    showPanel('cityView');
+  } else if (state.get('panel')==='explorer') {
     explorer.mode=state.get('analysis')==='dashboard'?'dashboard':'compare';
     const sharedTopic=state.get('topic');
     if (Object.hasOwn(dashboardTopics,sharedTopic)) dashboard.topic=sharedTopic;
@@ -596,7 +617,7 @@ function restoreSharedView() {
     view.y=view.height/2-at[1]*view.scale;
     constrain();
     centerOnResize=true;
-  }
+  } else if (openCity) fitRegion(target);
   viewHistory.key=viewRouteKey();
   queueDraw();
 }
@@ -611,9 +632,12 @@ function exportAtlasPNG() {
   out.height=Math.round((view.height+header+footer)*ratio);
   const ctx=out.getContext('2d');
   ctx.scale(ratio,ratio);
-  ctx.fillStyle='#152521';
+  ctx.fillStyle=atlasArt.gradient(ctx,0,view.height+header+footer,'#203247','#142233','#101b2a');
   ctx.fillRect(0,0,view.width,view.height+header+footer);
   ctx.drawImage(canvas,0,header,view.width,view.height);
+  ctx.fillStyle='#c9a45c';
+  ctx.fillRect(0,header-1,view.width,1);
+  ctx.fillRect(0,header+view.height,view.width,1);
 
   const south=byId('south');
   const width=view.width<600?80:135;
@@ -621,18 +645,18 @@ function exportAtlasPNG() {
   const right=view.width-width-10;
   const top=header+view.height-height-25;
   ctx.drawImage(south,right,top,width,height);
-  ctx.strokeStyle='#acb393';
+  ctx.strokeStyle='#c9a45c';
   ctx.strokeRect(right,top,width,height);
   ctx.font='11px "PingFang SC",sans-serif';
-  ctx.fillStyle='#d4daca';
+  ctx.fillStyle='#efe4c6';
   ctx.fillText('南海诸岛',right+8,top+height+13);
 
   ctx.textAlign='left';
   ctx.font='700 20px "Songti SC","SimSun",serif';
-  ctx.fillStyle='#efe4c2';
+  ctx.fillStyle='#ecd08e';
   ctx.fillText(`九域图志 · ${byId('map-title').textContent}`,14,25,view.width-28);
   ctx.font='12px "PingFang SC",sans-serif';
-  ctx.fillStyle='#b9c7b5';
+  ctx.fillStyle='#c7b695';
   ctx.fillText(`${byId('map-kicker').textContent} · ${levelLabels[geography.level]}`,14,46,view.width-28);
   const bottom=header+view.height;
   const legend=byId('legend');
@@ -644,7 +668,7 @@ function exportAtlasPNG() {
     if (dx+text+25>view.width) { dx=14;dy+=17; }
     ctx.fillStyle=swatch.querySelector('i').style.getPropertyValue('--swatch');
     ctx.fillRect(dx,dy-9,8,8);
-    ctx.fillStyle='#d4daca';
+    ctx.fillStyle='#efe4c6';
     ctx.fillText(value,dx+12,dy,view.width-28);
     dx+=text+25;
   }

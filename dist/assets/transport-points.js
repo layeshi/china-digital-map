@@ -23,7 +23,7 @@ function drawTransportPoints() {
     context.globalAlpha=hit||strong?1:.35;
     context.beginPath();
     context.arc(x,y,radius+(strong?2:0),0,Math.PI*2);
-    context.fillStyle=regionColor(row,spec);
+    context.fillStyle=indicatorColor(row,spec);
     context.fill();
     context.lineWidth=strong?2:1;
     context.strokeStyle=strong?'#fff1b4':'#b5cad5ce';

@@ -24,8 +24,8 @@ function profileSignature(region,industry) {
   return strongest;
 }
 
-function similarIndustryCities(region) {
-  if (region.level!=='city' || !region.profile.industrySample) return [];
+function similarIndustryCities(region,includeMunicipality=false) {
+  if ((region.level!=='city' && !(includeMunicipality&&municipalities.has(region.id))) || !region.profile?.industrySample) return [];
   const sample=region.profile.industrySample;
   const values=region.profile.industry.map(n=>Math.sqrt((n??0)/sample));
   return geography.byLevel.get('city').filter(other=>other!==region && other.profile?.industrySample)

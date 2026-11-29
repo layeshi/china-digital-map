@@ -59,7 +59,7 @@ function preparePowerPlants() {
 function filterPowerPlants() {
   const q=energy.query.trim().toLowerCase();
   energy.results=energy.plants.filter(item=>(energy.fuel==='all' || item.fuel===energy.fuel)
-    && item.weight>=energy.minimum && (!q || item.name.toLowerCase().includes(q)));
+    && item.weight>=energy.minimum && (!q || civilNameMatches(item,q)));
   if (!energy.results.some(item=>item.id===energy.focus)) energy.focus=null;
 }
 
@@ -138,7 +138,7 @@ function renderPowerPlants() {
        <span>匹配设施名义装机合计<strong>${formatCivil(capacity,'兆瓦')}</strong></span></div>
     <p class="profile-caption">世界资源研究所 2021 年发布的历史清单。缩小时每个屏幕格只绘一处代表设施，合计按全部符合条件的清单记录计算。</p>
     <ul class="topic-results">${energy.results.slice(start,start+powerPageSize).map(item=>`<li><button type="button" data-energy-plant="${textHTML(item.id)}" aria-pressed="${item.id===energy.focus}">
-      <i class="topic-dot" style="--topic-color:${powerFuels[item.fuel]?.[1]??'#dbcead'}"></i><span><strong>${textHTML(item.name)}</strong><small>${powerFuels[item.fuel]?.[0]??textHTML(item.fuel)}</small></span>
+      <i class="topic-dot" style="--topic-color:${powerFuels[item.fuel]?.[1]??'#dbcead'}"></i><span><strong>${textHTML(civilDisplayName(item))}</strong><small>${civilFacilityType(item)}</small></span>
       <b>${formatCivil(item.weight,'兆瓦')}</b></button></li>`).join('')}</ul>
     <div class="rank-pages"><button type="button" data-energy-page="-1"${energy.page===0?' disabled':''}>上一页</button>
       <span>${energy.page+1} / ${finish}</span><button type="button" data-energy-page="1"${energy.page+1>=finish?' disabled':''}>下一页</button></div>

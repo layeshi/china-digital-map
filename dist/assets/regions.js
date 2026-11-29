@@ -184,11 +184,18 @@ function resetNational() {
   closeSheet();
   fit();
 }
-function fitRegion(region,fill = .76,withDetails = true) {
+function fitRegion(region,fill = .76,withDetails = true,animate = false) {
   const [left,top,right,bottom] = region.bounds;
   const usableHeight = view.height*(mobile.matches && withDetails ? .29 : fill);
   const zoom = Math.min(view.max,view.width*fill/Math.max(2,right-left),usableHeight/Math.max(2,bottom-top));
-  centerAt((left+right)/2,(top+bottom)/2,zoom,withDetails);
+  const x=(left+right)/2, y=(top+bottom)/2;
+  if (animate) animateMapCamera(x,y,zoom,view.width*.5,detailAnchorY(withDetails));
+  else centerAt(x,y,zoom,withDetails);
+}
+function setRegionScope(region) {
+  geography.level = region.level;
+  geography.parent = getRegion(region.parent);
+  refreshActiveRegions();
 }
 function drillRegion(region) {
   const children = geography.children.get(region.id);
@@ -201,14 +208,10 @@ function drillRegion(region) {
   showPanel('details',false);
   fitRegion(region,.76,false);
 }
-function selectRegion(id,locate = false,returnView=null) {
+function selectRegion(id,locate = false,returnView=null,animate=false) {
   const region = getRegion(id);
   if (!region) return;
-  if (locate) {
-    geography.level = region.level;
-    geography.parent = getRegion(region.parent);
-    refreshActiveRegions();
-  }
+  if (locate) setRegionScope(region);
   selected = {type:'region',index:region.id};
   cityArchive.returnView=returnView;
   if (cityArchive.region!==region.id) {
@@ -218,7 +221,7 @@ function selectRegion(id,locate = false,returnView=null) {
   }
   clearHover();
   showPanel('details');
-  if (locate || strategyCities.has(region.id) && layer==='terrain') fitRegion(region);
+  if (locate || strategyCities.has(region.id) && layer==='terrain') fitRegion(region,.76,true,animate);
   else if (mobile.matches) centerAt(region.x,region.y,view.scale);
   queueDraw();
 }
@@ -235,7 +238,7 @@ function indicatorBin(region,spec) {
   const index = breaks.findIndex(limit => value < limit);
   return index === -1 ? breaks.length : index;
 }
-function regionColor(region,spec) {
+function indicatorColor(region,spec) {
   const index = indicatorBin(region,spec);
   if (isRosterLayer(spec.property)) return rosterLegend[index][0];
   const colors = indicatorGroups[spec.group].colors;
@@ -268,7 +271,7 @@ function renderAreaLayer() {
     context.globalAlpha = geography.level === 'province' ? .87 : .9;
     for (const region of current) {
       const inBand = matchesLegend(region,meta);
-      context.fillStyle = inBand ? regionColor(region,meta) : '#273330';
+      context.fillStyle = inBand ? indicatorColor(region,meta) : '#273330';
       context.fill(getRegionPath(region),'evenodd');
       if (legendFiltered() && inBand) {
         context.lineWidth=1.12/scale;
@@ -307,7 +310,9 @@ function renderRegionCaptions() {
   context.textBaseline = 'middle';
   context.font = `600 ${font}px "PingFang SC","Microsoft YaHei",sans-serif`;
   const occupied = [];
+  const bannerCities=new Set(strategyFlags.filter(flag=>flag.design&&flag.width>0).map(flag=>flag.city.region.id));
   for (const item of geography.visible) {
+    if (item.level==='city' && (geography.level==='city'||layer==='terrain'||cityViewState.active) && bannerCities.has(item.id)) continue;
     const [l,t,r,b] = item.bounds;
     const px = item.x*scale+x;
     const py = item.y*scale+y;
@@ -337,11 +342,13 @@ function findRegion(x,y) {
 }
 
 function renderThemePicker() {
+  const coreThemes=`<section class="theme-group theme-core" style="--theme-color:#dfbd85"><h3>${icon('chart')}常用指标</h3>
+    <div>${['population','economy','gdp2024'].map(id=>`<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${indicatorSpecs[id].name}</strong><small>${id==='gdp2024'?'县域统计 · ':''}${indicatorYear(indicatorSpecs[id],geography.level)}</small></button>`).join('')}</div></section>`;
   const railTheme=`<section class="theme-group" style="--theme-color:#d5b97f"><h3>${icon('map')}交通网络</h3>
-    <div><button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button>
+    <div><button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>省际贸易与货运</strong><small>国家铁路货物流向 · 2015—2024 年 · 万吨</small></button>
+    <button type="button" data-theme="railLink" aria-pressed="${layer==='railLink'}"><strong>铁路直达联系</strong><small>单日计划班次</small></button>
     ${Object.entries(transportTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}
     <button type="button" data-theme="airRoutes" aria-pressed="${layer==='airRoutes'&&['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)}"><strong>航空航段实绩</strong><small>松山历年 · 两岸机场对</small></button>
-    <button type="button" data-theme="railFreightRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='rail-freight'}"><strong>省际贸易与货运</strong><small>国家铁路货物流向 · 2015—2024 年 · 万吨</small></button>
     <button type="button" data-theme="ferryRoutes" aria-pressed="${layer==='airRoutes'&&airRouteState.scope.startsWith('ferry')}"><strong>小三通客运</strong><small>四条航线与两航区</small></button>
     <button type="button" data-theme="portTraffic" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='portTraffic'}"><strong>两岸直航分港吞吐</strong><small>港口货物与集装箱</small></button>
     <button type="button" data-theme="containerFlows" aria-pressed="${layer==='airRoutes'&&airRouteState.scope==='containerFlows'}"><strong>实箱统计港对</strong><small>2025 年 · iMarine 开放数据</small></button></div></section>`;
@@ -359,7 +366,7 @@ function renderThemePicker() {
     <button type="button" data-theme="surfaceWater" aria-pressed="${layer==='surfaceWater'}"><strong>地表水质</strong><small>年度断面、流域与重点湖库</small></button></div></section>`;
   const airQualityThemes=`<section class="theme-group" style="--theme-color:#a6c9af"><h3>${icon('map')}空气质量</h3>
     <div>${Object.entries({...airQualityTopics,...monitoringTopics}).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
-  const economyThemes=`<section class="theme-group" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
+  const economyThemes=`<section class="theme-group theme-core" style="--theme-color:#dfbd85"><h3>${icon('coins')}城市与能源</h3>
     <div><button type="button" data-theme="cityIndustry" aria-pressed="${layer==='cityIndustry'}"><strong>城市产业</strong><small>地市的代表行业与档案</small></button>
     <button type="button" data-theme="urbanCenters" aria-pressed="${layer==='urbanCenters'}"><strong>城市聚居区</strong><small>2025 年 · 范围、人口与海拔</small></button>
     <button type="button" data-theme="urbanEvolution" aria-pressed="${layer==='urbanEvolution'}"><strong>聚居区历年边界</strong><small>1975—2030 年 · 逐时点范围</small></button>
@@ -367,7 +374,7 @@ function renderThemePicker() {
     <button type="button" data-theme="powerPlants" aria-pressed="${layer==='powerPlants'}"><strong>历史电厂</strong><small>按能源类型和装机筛选</small></button>
     <button type="button" data-theme="pvTotal" aria-pressed="${energyLayers[layer]?.[0]==='pv'}"><strong>光伏装机</strong><small>2026 年前三季度</small></button>
     <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>2024 年国家能源局监测</small></button>
-    ${Object.entries(countyEconomyTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
+    ${Object.entries(countyEconomyTopics).filter(([,topic])=>topic.defaultKey!=='gdp2024').map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const knowledgeThemes=`<section class="theme-group" style="--theme-color:#bec9dd"><h3>${icon('book')}科教与文化</h3>
     <div><button type="button" data-theme="knowledgeSites" aria-pressed="${layer==='knowledgeSites'}"><strong>地标名录</strong><small>高校、世界遗产与国家公园</small></button>
     <button type="button" data-theme="parkPlanning" aria-pressed="${layer==='knowledgeSites'&&knowledge.group==='park'}"><strong>国家公园</strong><small>规划面积、分区与已公布客流</small></button>
@@ -383,12 +390,95 @@ function renderThemePicker() {
     <div>${Object.entries(localServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.heading)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
     <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
-  byId('theme-options').innerHTML = economyThemes + publicServiceThemes + localServiceThemes + knowledgeThemes + railTheme + resourceTheme + historyTheme + observedThemes + airQualityThemes + commutingThemes + freightCityThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy','commuting','freightRoad','localServices'].includes(key)).map(([key,group]) => {
-    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
+  const host=byId('theme-options');
+  host.innerHTML = coreThemes + economyThemes + resourceTheme + historyTheme + observedThemes + railTheme + publicServiceThemes + knowledgeThemes + airQualityThemes + commutingThemes + freightCityThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy','commuting','freightRoad','localServices'].includes(key)).map(([key,group]) => {
+    const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['population','economy','gdp2024','pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
+    if (!items.length) return '';
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
-  }).join('');
+  }).join('') + `<details class="theme-local-drawer"><summary>分省与地方专项统计 <small>· ${Object.keys(localServiceTopics).length} 项</small></summary>${localServiceThemes}</details>`;
+  const customPalettes={
+    crop:cropColors, powerPlants:Object.values(powerFuels).map(([,color])=>color),
+    surfaceWater:waterColors, freightRoads:freightRoadColors, climate:climateMode().colors,
+    cityIndustry:Object.values(cityIndustryGroups).map(({color})=>color),
+    knowledgeSites:Object.keys(knowledgePlaceGroups).map(key=>civilLayers[key].color),
+    parkPlanning:[civilLayers.park.color], universityResearch:[universityResearchColor,'#71837e'],
+    railFreightRoutes:['#8cd7e1','#f1d694'], ferryRoutes:['#8cd7e1','#f1d694'],
+    portTraffic:['#79c7d2','#f1d694'], containerFlows:['#8cd7e1','#f1d694']
+  };
+  for (const button of host.querySelectorAll('[data-theme]')) {
+    const key=button.dataset.theme;
+    const spec=indicatorSpecs[key];
+    const colors=spec
+      ? (isRosterLayer(key)?rosterLegend.map(([color])=>color):indicatorGroups[spec.group].colors)
+      : customPalettes[key]??layers[key].items.map(([color])=>color);
+    const palette=colors.length===1?[colors[0],colors[0]]:colors;
+    button.style.setProperty('--theme-ramp',`linear-gradient(90deg,${palette.join(',')})`);
+    const ramp=document.createElement('i');
+    ramp.className='theme-ramp';
+    ramp.setAttribute('aria-hidden','true');
+    button.append(ramp);
+  }
 }
+
+let localDrawerWasOpen=false;
+function filterThemePicker() {
+  const query=byId('theme-search').value.trim().toLowerCase();
+  const host=byId('theme-options');
+  const drawer=host.querySelector('.theme-local-drawer');
+  let count=0;
+  for (const group of host.querySelectorAll('.theme-group')) {
+    let visible=0;
+    const name=group.querySelector('h3').textContent;
+    for (const button of group.querySelectorAll('[data-theme]')) {
+      const key=button.dataset.theme;
+      const searchable=[name,button.textContent,key,indicatorSpecs[key]?.name].join(' ').toLowerCase();
+      button.hidden=!searchable.includes(query);
+      if (!button.hidden) visible++;
+    }
+    group.hidden=!visible;
+    count+=visible;
+  }
+  drawer.hidden=drawer.querySelector('.theme-group').hidden;
+  drawer.open=query?!drawer.hidden:localDrawerWasOpen;
+  byId('theme-search-status').textContent=query?(count?`${count} 项`:'没有匹配专题'):'';
+}
+
+const recentLenses=[];
+let recentLensRenderKey;
+const themeAliasNames={crop:'作物格网',parkPlanning:'国家公园',railFreightRoutes:'省际贸易与货运',ferryRoutes:'小三通客运',portTraffic:'两岸直航分港吞吐',containerFlows:'实箱统计港对'};
+function activeThemeKey() {
+  if (layer==='hex'&&hexView.metric==='crop') return 'crop';
+  if (layer==='airRoutes') {
+    const scope=airRouteState.scope;
+    if (scope.startsWith('ferry')) return 'ferryRoutes';
+    return ({'rail-freight':'railFreightRoutes',portTraffic:'portTraffic',containerFlows:'containerFlows'})[scope]??'airRoutes';
+  }
+  if (layer==='knowledgeSites'&&knowledge.group==='park') return 'parkPlanning';
+  return layer;
+}
+
+function updateRecentLenses(key=activeThemeKey(),label) {
+  if (!coreMapLayers.includes(key)) {
+    const existing=recentLenses.findIndex(item=>item.key===key);
+    const name=label??recentLenses[existing]?.label??indicatorSpecs[key]?.name??layers[key]?.title??themeAliasNames[key];
+    if (name) {
+      if (existing!==-1) recentLenses.splice(existing,1);
+      recentLenses.unshift({key,label:name});
+      recentLenses.length=Math.min(recentLenses.length,2);
+    }
+  }
+  const active=activeThemeKey();
+  const renderKey=JSON.stringify([active,recentLenses]);
+  if (renderKey===recentLensRenderKey) return;
+  recentLensRenderKey=renderKey;
+  const host=byId('recent-lenses');
+  const focused=host.contains(document.activeElement)?document.activeElement.dataset.recentTheme:null;
+  host.hidden=!recentLenses.length;
+  host.innerHTML=recentLenses.map(item=>`<button class="layer recent-lens" type="button" data-recent-theme="${item.key}" title="${textHTML(item.label)}" aria-pressed="${item.key===active}"><span>${textHTML(item.label)}</span></button>`).join('');
+  if (focused) host.querySelector(`[data-recent-theme="${focused}"]`)?.focus({preventScroll:true});
+}
+
 function renderRanking() {
   const key = geography.rankingLayer;
   const meta = indicatorSpecs[key];
@@ -448,6 +538,7 @@ function renderRegionProfile() {
     ${cityArchive.returnView?'<button type="button" class="utility-button" data-back-to-indicator>返回指标分析</button>':''}
     <div class="place-hero"><span class="kind">${level}</span><h2 class="${title.length>5?'long-name':''}">${title}</h2>
      <svg class="hero-icon" aria-hidden="true"><use href="#i-${title==='北京'?'building':'map'}"/></svg></div>
+    ${cityViewLaunch(region)}
     ${citySignatureMarkup(region)}
     ${marker ? `<p class="place-intro">${marker.note}</p>` : ''}
     ${children.length && region!==geography.parent ? `<button type="button" class="drill-button" data-drill="${region.id}">${icon('map')}查看下级区划<span>${children.length} 个</span></button>` : childLinks}
@@ -473,38 +564,59 @@ function renderRegionProfile() {
   }
 }
 
+function activateTheme(key,label) {
+  if (key==='railLink') withinRailLayer();
+  else if (key==='airRoutes') withinAirRoutes(['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)?airRouteState.scope:'songshan');
+  else if (key==='railFreightRoutes') withinAirRoutes('rail-freight');
+  else if (key==='ferryRoutes') withinAirRoutes('ferry');
+  else if (key==='portTraffic') withinAirRoutes('portTraffic');
+  else if (key==='containerFlows') withinAirRoutes('containerFlows');
+  else if (key==='crop') withinCropMap();
+  else if (key==='cityIndustry') withinIndustryCities();
+  else if (key==='urbanCenters') withinUrbanCenters();
+  else if (key==='urbanEvolution') withinUrbanCenters('urbanEvolution');
+  else if (key==='urbanWup') withinUrbanCenters('urbanWup');
+  else if (isPublicServiceLayer(key)) withinPublicServiceLayer(key);
+  else if (key==='parkPlanning') withinParkPlanning();
+  else if (isKnowledgeLayer(key)) withinKnowledgeLayer(key);
+  else if (isEnergyLayer(key)) withinEnergyLayer(key);
+  else if (key==='climate') withinClimateLayer();
+  else if (key==='surfaceWater') withinSurfaceWater();
+  else if (key==='freightRoads') withinFreightRoads();
+  else if (isImpactLayer(key)) withinImpactLayer(key);
+  else if (isHazardLayer(key)) withinHazardLayer(key);
+  else setLayer(key);
+  updateRecentLenses(key,label);
+}
+
 function bindRegionFeatures() {
   byId('region-load-retry').addEventListener('click',() => {
     regionBlocks.view = null;
     showRegionLoad(null);
     renderPanel();
   });
-  byId('themes').addEventListener('click',() => { if (atlas) { renderThemePicker(); byId('theme-picker').showModal(); } });
-  byId('theme-options').addEventListener('click',event => {
-    const button = event.target.closest('[data-theme]');
+  byId('themes').addEventListener('click',()=>{
+    if (!atlas) return;
+    localDrawerWasOpen=false;
+    byId('theme-search').value='';
+    renderThemePicker();
+    filterThemePicker();
+    byId('theme-picker').showModal();
+    if (!touchHelp.matches) byId('theme-search').focus({preventScroll:true});
+  });
+  byId('theme-search').addEventListener('input',filterThemePicker);
+  byId('theme-options').addEventListener('click',event=>{
+    if (event.target.closest('.theme-local-drawer > summary') && !byId('theme-search').value.trim()) {
+      localDrawerWasOpen=!event.target.closest('details').open;
+    }
+    const button=event.target.closest('[data-theme]');
     if (!button) return;
     byId('theme-picker').close();
-    if (button.dataset.theme==='railLink') withinRailLayer();
-    else if (button.dataset.theme==='airRoutes') withinAirRoutes(['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)?airRouteState.scope:'songshan');
-    else if (button.dataset.theme==='railFreightRoutes') withinAirRoutes('rail-freight');
-    else if (button.dataset.theme==='ferryRoutes') withinAirRoutes('ferry');
-    else if (button.dataset.theme==='portTraffic') withinAirRoutes('portTraffic');
-    else if (button.dataset.theme==='containerFlows') withinAirRoutes('containerFlows');
-    else if (button.dataset.theme==='crop') withinCropMap();
-    else if (button.dataset.theme==='cityIndustry') withinIndustryCities();
-    else if (button.dataset.theme==='urbanCenters') withinUrbanCenters();
-    else if (button.dataset.theme==='urbanEvolution') withinUrbanCenters('urbanEvolution');
-    else if (button.dataset.theme==='urbanWup') withinUrbanCenters('urbanWup');
-    else if (isPublicServiceLayer(button.dataset.theme)) withinPublicServiceLayer(button.dataset.theme);
-    else if (button.dataset.theme==='parkPlanning') withinParkPlanning();
-    else if (isKnowledgeLayer(button.dataset.theme)) withinKnowledgeLayer(button.dataset.theme);
-    else if (isEnergyLayer(button.dataset.theme)) withinEnergyLayer(button.dataset.theme);
-    else if (button.dataset.theme==='climate') withinClimateLayer();
-    else if (button.dataset.theme==='surfaceWater') withinSurfaceWater();
-    else if (button.dataset.theme==='freightRoads') withinFreightRoads();
-    else if (isImpactLayer(button.dataset.theme)) withinImpactLayer(button.dataset.theme);
-    else if (isHazardLayer(button.dataset.theme)) withinHazardLayer(button.dataset.theme);
-    else setLayer(button.dataset.theme);
+    activateTheme(button.dataset.theme,button.querySelector('strong').textContent);
+  });
+  byId('recent-lenses').addEventListener('click',event=>{
+    const button=event.target.closest('[data-recent-theme]');
+    if (button) activateTheme(button.dataset.recentTheme,button.textContent);
   });
   document.querySelectorAll('[data-level]').forEach(button =>
     button.addEventListener('click',() => { if (atlas) changeLevel(button.dataset.level); }));
