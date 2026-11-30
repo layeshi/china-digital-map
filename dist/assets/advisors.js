@@ -11,7 +11,10 @@ const advisors={
   explorer:{role:'制图师',name:'自由探索',icon:'compass',color:'#a5b4df',blurb:'选择两项指标，在散点图和筛选表之间联动。'}
 };
 const advisorHighlight={regionId:null,objectId:null};
-const advisorState={culture:'heritage',echo:null,ranks:new Map(),points:null};
+const advisorState={culture:'heritage',echo:null,ranks:new Map(),points:null,
+  economyBubbles:true,gdpBubbles:[],bubbleHover:null,powerFilter:{fuels:null,minMw:0}};
+const advisorMapSync={snapshot:null,userOverride:false};
+const advisorObjects={facilities:['air','port','rail'],resources:['power'],culture:['heritage','park','university']};
 const advisorRowSelector='[data-dashboard-region],[data-advisor-region],[data-dashboard-object],[data-advisor-object]';
 
 function advisorEmblem(meta) {
@@ -30,22 +33,73 @@ function advisorCouncilVisible() {
   return dashboardActive() && !sidebar.hidden;
 }
 
-function syncAdvisorPanel() {
-  const open=advisorCouncilVisible();
-  sidebar.classList.toggle('advisors-open',open);
-  sidebar.closest('.workspace').classList.toggle('with-advisors',open);
-  byId('open-advisors').setAttribute('aria-pressed',String(open));
-  if (!open) {
-    setAdvisorHighlight(null);
-    setAdvisorMapEcho(null);
-  }
+function advisorMetricKey(metric) {
+  return geography.level==='county'?({economy:'gdp2024',incomeAll:'incomeAll2024'})[metric]??metric:metric;
 }
 
-function openAdvisors(topic=dashboard.topic) {
-  dashboard.topic=topic;
+function markAdvisorMapOverride() {
+  if (advisorCouncilVisible()) advisorMapSync.userOverride=true;
+}
+
+function resetAdvisorMapSync(restore=true) {
+  const {snapshot,userOverride}=advisorMapSync;
+  advisorMapSync.snapshot=null;
+  advisorMapSync.userOverride=false;
+  advisorState.economyBubbles=true;
+  advisorState.powerFilter={fuels:null,minMw:0};
+  if (!restore || !snapshot || userOverride) return;
+  civil.active=snapshot.activeObjects;
+  civil.disabled=snapshot.disabledObjects;
+  strategyObjectsHidden=snapshot.strategyObjectsHidden;
+  if (layer!==snapshot.layer) setLayer(snapshot.layer,{render:false});
+  updateObjectButton();
+  if (byId('objects-dialog').open) renderObjectSettings();
+}
+
+function syncAdvisorTopic() {
+  const {topic}=dashboard;
+  const kinds=advisorObjects[topic];
+  const next=topic==='council'?advisorMapSync.snapshot.layer:kinds?'terrain':advisorMetricKey(advisors[topic]?.metric);
+  if (next && layer!==next) setLayer(next,{render:false});
+  if (kinds) {
+    for (const kind of kinds) {
+      civil.active.add(kind);
+      civil.disabled.delete(kind);
+    }
+    strategyObjectsHidden=false;
+    updateObjectButton();
+    if (byId('objects-dialog').open) renderObjectSettings();
+  }
+  clearHover();
+}
+
+function syncAdvisorPanel(syncTopic=false) {
+  const open=advisorCouncilVisible();
+  const workspace=sidebar.closest('.workspace');
+  const dockChanged=workspace.classList.contains('with-advisors')!==open;
+  sidebar.classList.toggle('advisors-open',open);
+  workspace.classList.toggle('with-advisors',open);
+  byId('open-advisors').setAttribute('aria-pressed',String(open));
+  if (open) {
+    advisorMapSync.snapshot??={layer,activeObjects:new Set(civil.active),disabledObjects:new Set(civil.disabled),strategyObjectsHidden};
+    if (dashboard.topic!=='economy') advisorState.economyBubbles=true;
+    if (dashboard.topic!=='resources') advisorState.powerFilter={fuels:null,minMw:0};
+    if (syncTopic) syncAdvisorTopic();
+  } else if (advisorMapSync.snapshot) {
+    resetAdvisorMapSync();
+    clearHover();
+    setAdvisorHighlight(null);
+  }
+  if (dockChanged) resize();
+  queueDraw();
+}
+
+function openAdvisors(topic) {
+  const syncTopic=topic!=null || !advisorCouncilVisible();
+  dashboard.topic=topic??dashboard.topic;
   explorer.mode='dashboard';
   explorer.hover=null;
-  showPanel('explorer');
+  showPanel('explorer',true,{syncAdvisor:syncTopic});
 }
 
 function toggleAdvisors() {
@@ -127,6 +181,17 @@ function advisorGDPValue(value,spec) {
   return value>=10000?`${formatTrillionYuan(value)} 万亿元`:indicatorValue(value,spec);
 }
 
+const advisorGDPColors=['#d69248','#e9bb62','#a9c78c','#68cba9'];
+
+function advisorGDPPerPerson({metrics},gdp) {
+  const county=geography.level==='county';
+  const reported=county?metrics.gdpPerCapita2024:geography.level==='city'?metrics.gdpPerCapita:null;
+  if (reported>0) return {value:reported,estimated:false};
+  const population=county?metrics.population2024*10000:geography.level==='city'?metrics.population2022:null;
+  const denominator=population>0?population:metrics.pop;
+  return {value:denominator>0?gdp*1e8/denominator:null,estimated:true};
+}
+
 function advisorEconomy() {
   const {nationalIndustry,sample}=geography.censusProfile;
   const groups=[
@@ -138,12 +203,87 @@ function advisorEconomy() {
   groups.push(['其余行业',nationalIndustry.map((_,index)=>index).filter(index=>!classified.has(index)),'#817da2']);
   const shares=groups.map(([name,indices,color])=>({name,color,value:employmentShare(nationalIndustry,sample,indices)}))
     .filter(part=>Number.isFinite(part.value));
-  const spec=indicatorSpecs[geography.level==='county'?'gdp2024':'economy'];
+  const spec=indicatorSpecs[advisorMetricKey('economy')];
   const gdp=advisorRegionRows(region=>region.metrics[spec.property]);
+  const maxGdp=gdp[0]?.value;
+  advisorState.gdpBubbles=gdp.filter(row=>row.value>0).map(({region:id,value})=>{
+    const region=getRegion(id);
+    const perPerson=advisorGDPPerPerson(region,value);
+    const tier=perPerson.value==null?-1:perPerson.value<50000?0:perPerson.value<100000?1:perPerson.value<150000?2:3;
+    return {region,gdp:value,perPerson,radius:Math.max(4,Math.min(26,26*Math.sqrt(value/maxGdp))),
+      color:advisorGDPColors[tier]??'#a9aaa3'};
+  });
+  const legend=`<div class="advisor-gdp-controls">
+    <label><input type="checkbox" data-advisor-gdp-bubbles${advisorState.economyBubbles?' checked':''}>在地图叠加地区 GDP 气泡</label>
+    <p class="dash-card-meta">圆面积表示 GDP · 填色表示人均 GDP（元）</p>
+    <div class="advisor-gdp-key">${['< 5 万','5–10 万','10–15 万','≥ 15 万','暂无'].map((label,i)=>
+      `<span><i style="--ink:${advisorGDPColors[i]??'#a9aaa3'}"></i>${textHTML(label)}</span>`).join('')}</div>
+  </div>`;
   return advisorBox('全国就业行业构成',`2020 年七普长表 · 有行业记录 ${profilePopulation.format(sample)} 人`,
     advisorStack(shares,value=>profilePercent.format(value/100)))
     +advisorBox('地区生产总值领先',`${indicatorYear(spec,geography.level)} · 有值 ${gdp.length} 个地区`,
-      advisorBars(gdp.slice(0,5),value=>advisorGDPValue(value,spec)));
+      legend+`<div class="advisor-gdp-list">${advisorBars(gdp,value=>advisorGDPValue(value,spec))}</div>`);
+}
+
+function advisorGDPBubblesVisible() {
+  return advisorCouncilVisible() && dashboard.topic==='economy' && advisorState.economyBubbles && regionScopeReady();
+}
+
+function hitAdvisorGDPBubble(point) {
+  if (!advisorGDPBubblesVisible()) return null;
+  const {x,y,scale}=view;
+  let nearest=null,distance=Infinity;
+  for (const bubble of advisorState.gdpBubbles) {
+    const d=(x+bubble.region.x*scale-point.x)**2+(y+bubble.region.y*scale-point.y)**2;
+    if (d<=bubble.radius**2 && d<=distance) { nearest=bubble;distance=d; }
+  }
+  return nearest;
+}
+
+function setAdvisorBubbleHover(bubble) {
+  const id=bubble?.region.id??null;
+  if (id===advisorState.bubbleHover) return;
+  advisorState.bubbleHover=id;
+  map.classList.toggle('advisor-bubble-hover',id!==null);
+  queueDraw();
+}
+
+function advisorGDPBubbleTip({region,gdp,perPerson}) {
+  const spec=indicatorSpecs[advisorMetricKey('economy')];
+  const perCapita=perPerson.value==null?'暂无数据':`${perPerson.estimated?'约 ':''}${profilePopulation.format(perPerson.value)} 元`;
+  return `${region.name} · GDP ${advisorGDPValue(gdp,spec)} · 人均 GDP ${perCapita}`;
+}
+
+function drawAdvisorGDPBubbles() {
+  if (!advisorGDPBubblesVisible()) return;
+  const {x,y,scale,width,height}=view;
+  const highlighted=advisorState.bubbleHover??Number(advisorHighlight.regionId);
+  let hot=null;
+  context.save();
+  for (const bubble of advisorState.gdpBubbles) {
+    const {region,radius}=bubble;
+    const px=x+region.x*scale,py=y+region.y*scale;
+    if (px+radius<0 || py+radius<0 || px-radius>width || py-radius>height) continue;
+    if (region.id===highlighted) hot=bubble;
+    else drawBubble(bubble,false);
+  }
+  if (hot) drawBubble(hot,true);
+  context.restore();
+
+  function drawBubble({region,radius,color},active) {
+    const px=x+region.x*scale,py=y+region.y*scale;
+    context.beginPath();
+    context.arc(px,py,radius,0,Math.PI*2);
+    context.fillStyle=color+(active?'de':'9e');
+    context.fill();
+    context.strokeStyle=active?'#fff3c5':'#f7ebbdcc';
+    context.lineWidth=active?2:1;
+    if (active) {
+      context.shadowColor='#ffda87b0';
+      context.shadowBlur=8*view.ratio;
+    }
+    context.stroke();
+  }
 }
 
 function advisorLiving() {
@@ -203,21 +343,69 @@ function advisorRailHubs() {
 
 function advisorEnergy() {
   if (!civil.data) return advisorCivilLoading();
-  const plants=advisorCivilPoints().filter(item=>item.kind==='power'&&Number.isFinite(item.weight)&&item.weight>0);
+  const filter=advisorState.powerFilter;
+  const plants=advisorCivilPoints().filter(item=>item.kind==='power');
+  const filtered=plants.filter(item=>civilPowerMatches(item,filter));
+  const totals=new Map();
   const capacities=new Map();
-  for (const plant of plants) capacities.set(plant.fuel,(capacities.get(plant.fuel)??0)+plant.weight);
-  const fuels=[...capacities].map(([fuel,value])=>{
-    const [name,color]=powerFuels[fuel]??[fuel||'未标注能源','#9b9b91'];
-    return {name,color,value};
-  }).sort((a,b)=>b.value-a.value);
-  const format=value=>formatCivil(value,'兆瓦');
-  const leaders=plants.sort((a,b)=>b.weight-a.weight).slice(0,5).map(item=>{
+  for (const {fuel,weight} of plants) {
+    const total=totals.get(fuel)??{count:0,mw:0};
+    total.count++;
+    if (Number.isFinite(weight) && weight>0) total.mw+=weight;
+    totals.set(fuel,total);
+  }
+  for (const {fuel,weight} of filtered) {
+    if (Number.isFinite(weight) && weight>0) capacities.set(fuel,(capacities.get(fuel)??0)+weight);
+  }
+  const format=value=>formatCivil(value,'MW');
+  const breakdown=[...totals].map(([fuel,{count,mw}])=>{
+    const [name,color]=advisorFuelLabel(fuel);
+    return {fuel,name,color,count,mw,value:capacities.get(fuel)??0};
+  }).sort((a,b)=>b.mw-a.mw);
+  const presets=Object.entries(advisorPowerPresets).map(([key,{label,fuels}])=>{
+    const active=filter.fuels===fuels||Boolean(filter.fuels&&fuels&&
+      filter.fuels.size===fuels.size&&[...fuels].every(fuel=>filter.fuels.has(fuel)));
+    return `<button type="button" data-advisor-power-preset="${key}" aria-pressed="${active}">${label}</button>`;
+  }).join('');
+  const chips=breakdown.map(({fuel,name,color,count,mw})=>`<button type="button" data-advisor-fuel="${textHTML(fuel)}"
+      aria-pressed="${filter.fuels===null||filter.fuels.has(fuel)}" style="--ink:${color}"><span><i></i>${textHTML(name)}</span>
+      <small>${profilePopulation.format(count)} 座 · ${format(mw)}</small></button>`).join('');
+  const controls=`<div class="advisor-power-presets" role="group" aria-label="能源筛选预设">${presets}</div>
+    <div class="advisor-power-chips" role="group" aria-label="按主要能源筛选">${chips}</div>
+    <label class="advisor-power-min">最低装机阈值
+      <select data-advisor-power-min>${[0,100,500,1000].map(value=>`<option value="${value}"${filter.minMw===value?' selected':''}>
+        ${value?'≥ '+format(value):'全部'}</option>`).join('')}</select></label>
+    <p class="dash-card-meta" role="status">显示 ${profilePopulation.format(filtered.length)} / ${profilePopulation.format(plants.length)} 座电厂</p>`;
+  const leaders=filtered.filter(item=>Number.isFinite(item.weight)&&item.weight>0)
+    .sort((a,b)=>b.weight-a.weight).slice(0,5).map(item=>{
     const name=civilDisplayName(item);
     return {name:/\p{Script=Han}/u.test(name)?name:`${name} · ${civilFacilityType(item)}`,value:item.weight,object:item.id};
   });
-  return advisorBox('历史电厂名义装机容量',`WRI 2021 年发布清单 · ${profilePopulation.format(plants.length)} 条有效装机记录 · 按主要能源归类`,
-    `<div data-advisor-fuel-stack>${advisorStack(fuels,format)}</div>`)
+  return advisorBox('历史电厂名义装机容量','WRI 2021 年发布清单 · 按主要能源归类',
+    controls+`<div data-advisor-fuel-stack>${advisorStack(breakdown.filter(fuel=>fuel.value>0),format)}</div>`)
     +advisorBox('历史电厂装机前五',geographyName(),advisorBars(leaders,format));
+}
+
+const advisorPowerPresets={
+  all:{label:'全部',fuels:null},
+  clean:{label:'清洁能源',fuels:new Set(['Hydro','Wind','Solar','Nuclear','Biomass','Geothermal','Wave','Tidal'])},
+  thermal:{label:'仅火电',fuels:new Set(['Coal','Gas','Oil','Petcoke'])}
+};
+
+function advisorFuelLabel(fuel) {
+  const labels={Solar:'光伏',Gas:'燃气',Nuclear:'核电',Oil:'燃油',Biomass:'生物质',Petcoke:'石油焦'};
+  return [labels[fuel]??powerFuels[fuel]?.[0]??(fuel||'未标注能源'),powerFuels[fuel]?.[1]??'#9b9b91'];
+}
+
+function activeAdvisorPowerFilter() {
+  return advisorCouncilVisible() && dashboard.topic==='resources'?advisorState.powerFilter:null;
+}
+
+function updateAdvisorPowerFilter(fuels,minMw) {
+  advisorState.powerFilter={fuels,minMw};
+  clearHover();
+  renderDashboard();
+  queueDraw();
 }
 
 function advisorCivilLoading() {
@@ -250,8 +438,7 @@ function advisorRankMetric() {
   const meta=advisors[dashboard.topic];
   if (!meta) return null;
   if (meta.metric) {
-    const key=geography.level==='county'?({economy:'gdp2024',incomeAll:'incomeAll2024'})[meta.metric]??meta.metric:meta.metric;
-    const spec=indicatorSpecs[key];
+    const spec=indicatorSpecs[advisorMetricKey(meta.metric)];
     return {name:spec.name,rows:advisorRegionRows(region=>region.metrics[spec.property]),
       format:value=>meta.metric==='economy'?advisorGDPValue(value,spec):indicatorValue(value,spec,true)};
   }
@@ -260,7 +447,8 @@ function advisorRankMetric() {
   const counts=new Map(regions.map(({id})=>[id,0]));
   for (const item of advisorCivilPoints()) {
     if (item.kind!==meta.site) continue;
-    if (meta.site==='power' && !(Number.isFinite(item.weight)&&item.weight>0)) continue;
+    if (meta.site==='power' && (!(Number.isFinite(item.weight)&&item.weight>0) ||
+        !civilPowerMatches(item,advisorState.powerFilter))) continue;
     const region=regions.find(region=>advisorContains(region,item.position));
     if (region) counts.set(region.id,counts.get(region.id)+(meta.site==='power'?item.weight:1));
   }
@@ -270,7 +458,6 @@ function advisorRankMetric() {
 }
 
 function prepareAdvisorEcho() {
-  advisorState.echo=null;
   const metric=advisorRankMetric();
   advisorState.metric=metric;
   let position=0,rank=0,previous;
@@ -280,22 +467,23 @@ function prepareAdvisorEcho() {
     previous=value;
     return [region,{value,rank}];
   }));
-  setAdvisorMapEcho(null,true);
+  setAdvisorMapEcho(geography.visible.find(region=>region.id===advisorState.echo),true);
 }
 
 function setAdvisorMapEcho(region,force=false) {
   const status=byId('advisor-map-echo');
   const id=region?.id??null;
   if (!status || (!force && advisorState.echo===id)) return;
+  const previous=advisorState.echo;
   advisorState.echo=id;
   const metric=advisorState.metric;
   const entry=advisorState.ranks.get(id);
   status.textContent=region
     ?`地图悬停 · ${region.name}${metric?` · ${metric.name} ${entry?`${metric.format(entry.value)} · #${entry.rank} / ${advisorState.ranks.size}`:'暂无数据'}`:''}`
     :'移到地图上的地区，查看指标与排名';
-  for (const row of panelBody.querySelectorAll('[data-advisor-region],[data-dashboard-region]')) {
-    row.classList.toggle('map-linked',String(id)===(row.dataset.advisorRegion??row.dataset.dashboardRegion));
-  }
+  const linkedRows=value=>panelBody.querySelectorAll(`[data-advisor-region="${value}"],[data-dashboard-region="${value}"]`);
+  if (previous!=null) for (const row of linkedRows(previous)) row.classList.remove('map-linked');
+  if (id!=null) for (const row of linkedRows(id)) row.classList.add('map-linked');
 }
 
 function setAdvisorHighlight(row) {
@@ -307,8 +495,8 @@ function setAdvisorHighlight(row) {
 }
 
 function drawAdvisorRegionHighlight() {
-  if (!advisorCouncilVisible() || !advisorHighlight.regionId) return;
-  const region=getRegion(advisorHighlight.regionId);
+  if (!advisorCouncilVisible()) return;
+  const region=getRegion(advisorState.bubbleHover??advisorHighlight.regionId);
   if (!region) return;
   const path=getRegionPath(region);
   context.save();

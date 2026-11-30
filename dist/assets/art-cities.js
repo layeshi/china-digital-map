@@ -75,7 +75,7 @@ const cityArt = (() => {
     g.closePath();
   }
 
-  function tile(g,size,variant,density,capital) {
+  function tile(g,size,variant,density,capital,metro=false) {
     const rand=rng(variant,41,size);
     ellipse(g,'#192d2458',.06,.36,.89,.36);
     hex(g,1);
@@ -127,8 +127,10 @@ const cityArt = (() => {
       }
       const tall=(size===4 && distance<=2) || (size===3 && distance<2);
       const group=tall?(rand()>.23?'glass':'ivory'):['ivory','clay','grey'][Math.floor(rand()*3)];
-      const h=tall?(size===4?.30+rand()*.48:.24+rand()*.28):.07+rand()*(size===4?.18:.12);
-      if (!tall && rand()<.62) {
+      const h=tall?(size===4?.30+rand()*.48:.24+rand()*.28):metro?.13+rand()*.22:.07+rand()*(size===4?.18:.12);
+      if (metro) {
+        building(g,u+w*.12,v+w*.08,w*.76,w*.77,h,group,density);
+      } else if (!tall && rand()<.62) {
         building(g,u,v,w*.48,w*.46,h,group,density,.035);
         building(g,u+w*.57,v+w*.49,w*.42,w*.48,h*.79,group,density,.035);
       } else {
@@ -138,38 +140,69 @@ const cityArt = (() => {
     }
   }
 
+  function metroSpill(scene,cities) {
+    const [ox,oy]=hexView.data.origin;
+    const {spacing}=scene.level;
+    const stride=spacing*Math.sqrt(3)/2;
+    const districts=new Set();
+    for (const city of cities) {
+      if (city.tier<3) continue;
+      const row=Math.round((city.y-oy)/stride);
+      let nearest=Infinity,q,r;
+      for (let j=row-1;j<=row+1;j++) {
+        const col=Math.round((city.x-ox)/spacing-j/2);
+        const distance=(ox+spacing*(col+j/2)-city.x)**2+(oy+stride*j-city.y)**2;
+        if (distance<nearest) { nearest=distance; q=col; r=j; }
+      }
+      for (const [dq,dr] of [[1,0],[0,1],[-1,1],[-1,0],[0,-1],[1,-1]]) districts.add((q+dq)+','+(r+dr));
+    }
+    return districts;
+  }
+
+  function skylineRadius(zoom,scale,scene) {
+    const radius=Math.min(104,9+zoom*4.4)/scale;
+    return scene.level.spacingKm===150?radius:Math.min(radius,scene.level.spacing*1.23);
+  }
+
   function draw(cities,activeId) {
     const {scale,ratio:dpr}=view;
     const zoom=scale/view.min;
     const scene=terrainArt.visible();
     if (layer!=='terrain' || !scene || zoom<1.5 || !citiesOn) return;
     const opacity=Math.min(1,(zoom-1.5)/.45);
-    const radius=Math.min(104,9+zoom*4.4)/scale;
+    const radius=skylineRadius(zoom,scale,scene);
     const centreRadius=Math.max(scene.level.spacing*.42,radius*.88);
+    const visibleCities=cities.filter(city=>{
+      const px=city.x*scale+view.x,py=city.y*scale+view.y;
+      return city.tier && px>=-104 && px<=view.width+104 && py>=-104 && py<=view.height+104;
+    });
     context.save();
     context.clip(countryPath,'evenodd');
     context.globalAlpha=opacity;
-    if (scene.level.spacingKm!==150 && scene.level.spacing*scale>=25) {
+    if (scene.level.spacingKm!==150) {
       const fringe=scene.level.spacing*.30;
-      const density=bucket(fringe*scale*dpr);
+      const districts=metroSpill(scene,visibleCities);
       for (const {q,r,x,y,built,water,clipPct} of scene.cells) {
         if (!(built>=12) || water>=45 || clipPct<24) continue;
-        if (cities.some(city=>Math.abs(city.x-x)<centreRadius && Math.abs(city.y-y)<centreRadius)) continue;
+        const metro=built>=22 && districts.has(q+','+r);
+        if (!metro && scene.level.spacing*scale<25) continue;
+        const setback=metro?scene.level.spacing*.48:centreRadius;
+        if (visibleCities.some(city=>Math.hypot(city.x-x,city.y-y)<setback)) continue;
         const variation=Math.floor(rng(q,r,19)()*6);
-        const sprite=getSprite('suburb:'+variation,density,[-1,-1,2,1.85],g=>tile(g,1,variation,density,false));
-        drawSprite(context,sprite,x,y,fringe*(built>=35?1.18:1));
+        const size=metro?Math.min(scene.level.spacing*.46,radius*.73):fringe*(built>=35?1.18:1);
+        const density=bucket(size*scale*dpr);
+        const rank=metro?2:1;
+        const sprite=getSprite('district:'+rank+':'+variation,density,[-1,-1,2,1.85],g=>tile(g,rank,variation,density,false,metro));
+        drawSprite(context,sprite,x,y,size);
       }
     }
     context.restore();
 
     context.save();
     context.globalAlpha=opacity;
-    const ordered=[...cities].sort((a,b)=>a.y-b.y);
+    const ordered=visibleCities.sort((a,b)=>a.y-b.y);
     for (const city of ordered) {
-      if (!city.tier) continue;
       const active=city.region.id===activeId;
-      const px=city.x*scale+view.x, py=city.y*scale+view.y;
-      if (px<-86 || px>view.width+86 || py<-84 || py>view.height+84) continue;
       const size=radius*(.52+.14*city.tier);
       const capital=city.region.id===110000;
       const variation=city.region.id%11;
@@ -195,8 +228,9 @@ const cityArt = (() => {
   function rise(city) {
     const {scale}=view;
     const zoom=scale/view.min;
-    if (!terrainArt.visible() || zoom<1.5 || !city.tier) return 0;
-    return Math.min(104,9+zoom*4.4)*(.52+.14*city.tier)*(city.tier>=3?.82:.63)*Math.min(1,(zoom-1.5)/.55);
+    const scene=terrainArt.visible();
+    if (!scene || zoom<1.5 || !city.tier) return 0;
+    return skylineRadius(zoom,scale,scene)*scale*(.52+.14*city.tier)*(city.tier>=3?.82:.63)*Math.min(1,(zoom-1.5)/.55);
   }
 
   return {tier,draw,rise};

@@ -16,13 +16,6 @@ const bannerArt = (() => {
     knowledge:['M6 2H10 M7 2V6L3 12Q2 14 5 14H11Q14 14 13 12L9 6V2 M5 10H11 M8 8h.1'],
     services:['M3 4Q8 1 13 4L12 10Q11 13 8 14Q5 13 4 10Z M5.5 6H6.5 M9.5 6H10.5 M6 9Q8 12 10 9'],
     gdp:['M3 5A5 2.5 0 1 0 13 5A5 2.5 0 1 0 3 5 M3 5V12C3 15 13 15 13 12V5 M3 8C3 11 13 11 13 8'],
-    air:['M8 1L9.4 6L14.5 10V12L9.4 9.5V12.4L11 14V15L8 14L5 15V14L6.6 12.4V9.5L1.5 12V10L6.6 6Z'],
-    port:['M8 5V13 M4.5 7.5H11.5 M3 9L2 11L4 13L8 14L12 13L14 11L13 9 M8 2A1.5 1.5 0 1 0 8 5A1.5 1.5 0 1 0 8 2Z'],
-    power:['M9 1L3 9H7L6 15L13 6H9Z'],
-    university:['M1 6L8 2L15 6L8 10Z M4 8V12Q8 15 12 12V8 M14 7V12'],
-    station:['M5 2H11Q13 2 13 4V10Q13 12 11 12H5Q3 12 3 10V4Q3 2 5 2Z M3 7H13 M6 12L4 15 M10 12L12 15 M6 9.5h.1 M10 9.5h.1'],
-    heritage:['M2 13H14V10H12V7H10L8 3L6 7H4V10H2Z M6 13V10H10V13 M8 3V1 M8 1H11'],
-    park:['M1 13L6 5L9 9L11 6L15 13Z M5 7L6 9L7 7 M10 3h.1'],
   };
   for (const kind of Object.keys(glyphs)) glyphs[kind]=glyphs[kind].map(path=>new Path2D(path));
 
@@ -32,34 +25,24 @@ const bannerArt = (() => {
     g.scale(size/16,size/16);
     g.strokeStyle=g.fillStyle=color;
     g.lineWidth=1.47;
-    for (const path of glyphs[kind]) {
-      if (kind==='air' || kind==='power') g.fill(path);
-      else g.stroke(path);
-    }
+    for (const path of glyphs[kind]) g.stroke(path);
     g.restore();
   }
 
-  function medallion(g,kind,x,y,r,color,wonder=false) {
+  function medallion(g,kind,x,y,r,color) {
     ellipse(g,'#040a13bd',x+.65,y+1.25,r+1,r+1);
     ellipse(g,gradient(g,y-r,y+r,'#fff1b3',color,'#6b4d28'),x,y,r,r);
     ellipse(g,gradient(g,y-r,y+r,'#324759','#142638','#0d1827'),x,y,r-1.25,r-1.25);
-    if (wonder) {
-      g.strokeStyle='#f4d88f';
-      g.lineWidth=.55;
-      g.beginPath();
-      g.arc(x,y,r-2.15,0,2*Math.PI);
-      g.stroke();
-      for (let i=0;i<8;i++) {
-        const a=i*Math.PI/4;
-        ellipse(g,'#ffe89c',x+Math.cos(a)*(r-.65),y+Math.sin(a)*(r-.65),.55,.55);
-      }
-    }
-    glyph(g,kind,x,y,r*(wonder?1.28:1.3),color);
+    glyph(g,kind,x,y,r*1.3,color);
   }
 
   function populationLabel(pop) {
-    if (!Number.isFinite(pop)) return '';
+    if (!Number.isFinite(pop) || pop<=0) return '';
     return pop>=10000?count.format(pop/10000)+'万':count.format(pop);
+  }
+
+  function provinceColor(id) {
+    return provinceColors[Math.floor(rng(id,17,4)()*provinceColors.length)];
   }
 
   function describe(city) {
@@ -82,9 +65,9 @@ const bannerArt = (() => {
     }
     const archetype=signature ? (signature.index===17?'文旅名城':names[group]) : '';
     return {
-      name:(region.id===110000?'★ ':'')+region.short,population,trend,
-      growth:growth===null?'':signs.format(growth),growthColor:growth>=.03?'#c7e399':growth<=-.03?'#ffa88a':'#d8c5a4',
-      yields,archetype,province:provinceColors[Math.floor(rng(region.parent||region.id,17,4)()*provinceColors.length)],
+      name:(region.id===110000?'★ ':'')+region.short.replace(/市$/,''),population,trend,
+      growth:!population||growth===null?'':signs.format(growth),growthColor:growth>=.03?'#c7e399':growth<=-.03?'#ffa88a':'#d8c5a4',
+      yields,archetype,province:provinceColor(region.parent||region.id),
       specialty:signature&&group!=='unclassified'?group:null,
     };
   }
@@ -169,7 +152,8 @@ const bannerArt = (() => {
     g.font=font.name;
     g.fillStyle='#fff2d0';
     g.textAlign='center';
-    g.fillText(info.name,(popW+w-rightW-growthW)/2,center+.15);
+    const nameLeft=popW?popW+3:5;
+    g.fillText(info.name,(nameLeft+w-rightW-growthW)/2,center+.15);
     if (full && info.growth) {
       g.font=font.data;
       g.fillStyle=info.growthColor;
@@ -201,5 +185,5 @@ const bannerArt = (() => {
     }
   }
 
-  return {describe,layout,draw,pip,medallion,rounded};
+  return {describe,provinceColor,layout,draw,pip,rounded,glyph};
 })();

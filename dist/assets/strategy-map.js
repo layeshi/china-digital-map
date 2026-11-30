@@ -66,6 +66,7 @@ function selectAtlasCity(index) {
 function strategyObjectVisible(kind,item) {
   if (strategyObjectsHidden) return false;
   if (civil.disabled.has(kind)) return false;
+  if (kind==='trade') return civil.active.has(kind);
   if (civil.active.has(kind)) return true;
   if (layer!=='terrain') return false;
   const ratio=view.scale/view.min;
@@ -90,6 +91,7 @@ function drawCityMarkers() {
     const {left,top,right,bottom}=node.getBoundingClientRect();
     return {left:left-origin.left,top:top-origin.top,right:right-origin.left,bottom:bottom-origin.top};
   });
+  if (visibleHeight<height) strategyObstacles.push({left:0,right:width,top:visibleHeight,bottom:height});
   const cityViewPill=byId('city-view-focus');
   if (!cityViewPill.hidden) {
     const {left,top,right,bottom}=cityViewPill.getBoundingClientRect();
@@ -102,7 +104,7 @@ function drawCityMarkers() {
   const airHubs=zoom>4 && strategyObjectVisible('air')?civil.airHubs.flatMap(({position:[wx,wy]})=>{
     const px=x+wx*scale,py=y+wy*scale;
     return px>=0 && px<=width && py>=0 && py<=visibleHeight
-      ? [{left:px-9,right:px+9,top:py-9,bottom:py+9}] : [];
+      ? [{left:px-12,right:px+12,top:py-12,bottom:py+12}] : [];
   }):[];
   const ordered=[active,strategyCityHover,...strategyCityOrder].filter((city,index)=>
     city && (index<2 ? index===0||city!==active : city!==active&&city!==strategyCityHover));
@@ -123,6 +125,11 @@ function drawCityMarkers() {
     }
     visible.push({city,px,py});
   }
+  if (zoom>=2.2) {
+    const priority=city=>city===active?2:city===strategyCityHover?1:0;
+    visible.sort((a,b)=>priority(b.city)-priority(a.city)
+      || (b.city.region.metrics.pop??0)-(a.city.region.metrics.pop??0));
+  }
   const withYields=new Set(zoom>=2.2?visible.filter(({city})=>city.banner.yields.length)
     .sort((a,b)=>(b.city.region.metrics.pop??0)-(a.city.region.metrics.pop??0)).slice(0,compact?5:7).map(({city})=>city):[]);
   const dots=[];
@@ -135,14 +142,19 @@ function drawCityMarkers() {
     if (flag) setCityBounds(city,flag,city===active);
     else dots.push(entry);
   }
+  const overview=layer==='terrain' && geography.level==='province' && !geography.parent && zoom<1.7;
+  const dotLimit=overview?(compact?42:86):Infinity;
+  let placedDots=0;
   for (const {city,px,py} of dots) {
     const r=city.region.id===110000?7:5;
-    const dot={city,px,py,left:px-r,top:py-r,right:px+r,bottom:py+r};
-    if (strategyObstacles.some(other=>mapBoxesOverlap(dot,other,1)) ||
+    const center=Math.max(r,Math.min(width-r,px));
+    const dot={city,px:center,py,left:center-r,top:py-r,right:center+r,bottom:py+r};
+    if (placedDots>=dotLimit || strategyObstacles.some(other=>mapBoxesOverlap(dot,other,1)) ||
         strategyFlags.some(other=>mapBoxesOverlap(dot,other,1))) {
       city.button.hidden=true;
       city.bounds=null;
     } else {
+      placedDots++;
       setCityBounds(city,dot,city===active);
     }
   }
@@ -150,21 +162,32 @@ function drawCityMarkers() {
 
 function placeCityFlag({city,px,py},focused,yieldTray,compact,visibleHeight,airHubs) {
   const zoom=view.scale/view.min;
-  const mode=focused||yieldTray?'yield':zoom>=1.7?'full':'compact';
+  const mode=compact&&focused&&cityViewState.active?'compact':focused||yieldTray?'yield':zoom>=1.7?'full':'compact';
   const rise=cityArt.rise(city);
   const anchor=py-Math.max(4,rise);
   const layouts=mode==='yield'?['yield','full','compact']:mode==='full'?['full','compact']:['compact'];
   for (const layout of layouts) {
     const design=bannerArt.layout(city,layout,focused,compact), {width:w,height:h}=design;
-    const clamp=left=>Math.max(3,Math.min(view.width-w-3,Math.round(left)));
+    if (w+12>view.width) continue;
+    const clamp=left=>Math.max(6,Math.min(view.width-w-6,Math.round(left)));
     const top=Math.round(anchor-h-6);
     const options=[[clamp(px-w/2),top]];
     if (focused && city===strategyCityHover && city.bounds?.design) {
       options.unshift([clamp((city.bounds.left+city.bounds.right-w)/2),city.bounds.top]);
     }
-    if (focused || city.region.id===110000) {
+    if (zoom>=2.2) {
+      const shift=Math.min(36,w*.34);
+      options.push([clamp(px-w/2-shift),top],[clamp(px-w/2+shift),top]);
+    }
+    if (focused || city.region.id===110000 || zoom>=2.2) {
       options.push([clamp(px-w/2),Math.round(py+Math.max(9,rise*.80))],
         [clamp(px+12),Math.round(py-h/2)],[clamp(px-w-12),Math.round(py-h/2)]);
+    }
+    if (zoom>=2.2 && layout==='compact' && (city.region.metrics.pop??0)>=4e6) {
+      // A second row gives dense metro neighbours room when their standard slots are taken.
+      for (const y of [top-h-8,Math.round(py+Math.max(9,rise*.80)+h+8)]) {
+        options.push([clamp(px-w/2),y],[clamp(px-w*.85),y],[clamp(px-w*.15),y]);
+      }
     }
     let fallback=null;
     for (const [left,y] of options) {
@@ -180,7 +203,7 @@ function placeCityFlag({city,px,py},focused,yieldTray,compact,visibleHeight,airH
       for (const pos of positions) {
         const box={city,px,py,anchor,design,width:w,left:pos,top:y,right:pos+w,bottom:y+h};
         if (strategyObstacles.some(other=>mapBoxesOverlap(box,other,4)) ||
-            strategyFlags.some(other=>mapBoxesOverlap(box,other,6,4))) continue;
+            strategyFlags.some(other=>mapBoxesOverlap(box,other,8,6))) continue;
         if (!airHubs.some(hub=>mapBoxesOverlap(box,hub,5))) return box;
         fallback??=box;
       }
@@ -202,11 +225,32 @@ function setCityBounds(city,box,active) {
   if (!bounds || bounds.bottom-bounds.top!==box.bottom-box.top) button.style.height=(box.bottom-box.top)+'px';
 }
 
+function drawCityFlagPointer({px,py,anchor,left,top,right,bottom},color) {
+  const targetY=bottom+2<=anchor?anchor:py;
+  const midX=(left+right)/2,midY=(top+bottom)/2;
+  const dx=px-midX,dy=targetY-midY;
+  const rx=Math.abs(dx)/(right-midX),ry=Math.abs(dy)/(bottom-midY);
+  if (Math.max(rx,ry)<=1) return;
+  if (ry>=rx) {
+    const edge=dy<0?top:bottom;
+    const x=Math.max(left+7,Math.min(right-7,midX+dx/ry));
+    const f=Math.min(1,5/Math.max(1,Math.hypot(px-x,targetY-edge)));
+    atlasArt.polygon(context,color,[x-4,edge-Math.sign(dy)],[x+4,edge-Math.sign(dy)],
+      [x+(px-x)*f,edge+(targetY-edge)*f]);
+  } else {
+    const edge=dx<0?left:right;
+    const y=Math.max(top+7,Math.min(bottom-7,midY+dy/rx));
+    const f=Math.min(1,5/Math.max(1,Math.hypot(px-edge,targetY-y)));
+    atlasArt.polygon(context,color,[edge-Math.sign(dx),y-4],[edge-Math.sign(dx),y+4],
+      [edge+(px-edge)*f,y+(targetY-y)*f]);
+  }
+}
+
 function drawStrategyFlags() {
   context.save();
   const zoom=view.scale/view.min;
   for (const flag of strategyFlags) {
-    const {city,px,py,anchor,design,left,top,right,bottom}=flag;
+    const {city,px,py,design,left,top}=flag;
     const capital=city.region.id===110000;
     const active=city.button.classList.contains('selected')||!cityViewState.active&&city===strategyCityHover;
     context.globalAlpha=cityViewState.active&&city.region.id!==cityViewState.regionId ? .35 : 1;
@@ -216,17 +260,7 @@ function drawStrategyFlags() {
       if (clear) bannerArt.pip(context,px,py,capital,active,Boolean(design));
     }
     if (!design) continue;
-    const edge=Math.min(right-7,Math.max(left+7,px));
-    const tone=active?'#ffe8a2':'#bd9857';
-    if (bottom+2<=anchor) {
-      atlasArt.polygon(context,tone,[edge-4,bottom-1],[edge+4,bottom-1],[edge,Math.min(anchor,bottom+5)]);
-    } else if (top>py) {
-      atlasArt.polygon(context,tone,[edge-4,top+2],[edge+4,top+2],[edge,top-4]);
-    } else if (px<left || px>right) {
-      const side=px<left?left:right;
-      const y=Math.min(bottom-7,Math.max(top+7,py));
-      atlasArt.polygon(context,tone,[side,y-4],[side,y+4],[side+(px<left?-5:5),y]);
-    }
+    drawCityFlagPointer(flag,active?'#ffe8a2':'#bd9857');
     bannerArt.draw(context,design,left,top);
   }
   context.restore();
@@ -272,14 +306,21 @@ function cityArchiveMarkup(region) {
     ${rows.length?`<ul class="city-map-list">${rows.join('')}</ul>`:failed?
       '<p>资料载入失败</p><button type="button" class="utility-button" data-city-retry>重试</button>':
       `<p>${available?'当前范围无收录记录。':'正在载入资料…'}</p>`}</details>`;
-  const button=(kind,id,label,info)=>`<li><button type="button" data-city-kind="${kind}" data-city-point="${textHTML(id)}"
-    aria-pressed="${cityArchive.focus?.kind===kind&&String(cityArchive.focus.id)===String(id)}">
-    <span>${textHTML(label)}</span><small>${textHTML(info)}</small></button></li>`;
   return `<div id="city-map-records" class="city-map-records">
     ${cityArchive.previous?`<button type="button" class="utility-button" data-city-back>返回 ${textHTML(getRegion(cityArchive.previous)?.name)}</button>`:''}
-    ${section('facility','地图设施',facilities.map(item=>button('facility',item.id,civilDisplayName(item),civilFacilityType(item))),civil.data,civil.error)}
-    ${section('settlement','模型聚居区',settlements.slice(0,12).map(item=>button('settlement',item.id,urbanName(item),'2025 年 · 模型范围')),urbanFixed.data,urbanFixed.error)}
+    ${section('facility','地图设施',facilities.map(item=>cityArchivePointButton('facility',item)),civil.data,civil.error)}
+    ${section('settlement','模型聚居区',settlements.slice(0,12).map(item=>cityArchivePointButton('settlement',item)),urbanFixed.data,urbanFixed.error)}
   </div>`;
+}
+
+function cityArchivePointButton(kind,item) {
+  const facility=kind==='facility';
+  const label=facility?civilDisplayName(item):urbanArchiveName(item);
+  const info=facility?' · '+civilFacilityType(item):'2025 年 · 模型范围';
+  const title=facility?'':` title="${textHTML(label)} · #${textHTML(item.sourceId??item.id)}"`;
+  return `<li><button type="button" data-city-kind="${kind}" data-city-point="${textHTML(item.id)}"${title}
+    aria-pressed="${cityArchive.focus?.kind===kind&&String(cityArchive.focus.id)===String(item.id)}">
+    <span>${textHTML(label)}</span><small>${textHTML(info)}</small></button></li>`;
 }
 
 function pointInCity(region,[x,y]) {
@@ -292,7 +333,7 @@ function cityFacilitiesIn(region) {
   context.resetTransform();
   const facilities=civil.points.filter(item=>pointInCity(region,item.position));
   context.restore();
-  return facilities;
+  return deduplicateCivilFacilities(facilities);
 }
 
 function citySettlementsIn(region) {

@@ -186,7 +186,7 @@ function resetNational() {
 }
 function fitRegion(region,fill = .76,withDetails = true,animate = false) {
   const [left,top,right,bottom] = region.bounds;
-  const usableHeight = view.height*(mobile.matches && withDetails ? .29 : fill);
+  const usableHeight = view.height*(mobile.matches && withDetails ? (cityViewState.active ? .33 : .29) : fill);
   const zoom = Math.min(view.max,view.width*fill/Math.max(2,right-left),usableHeight/Math.max(2,bottom-top));
   const x=(left+right)/2, y=(top+bottom)/2;
   if (animate) animateMapCamera(x,y,zoom,view.width*.5,detailAnchorY(withDetails));
@@ -282,8 +282,10 @@ function renderAreaLayer() {
     context.globalAlpha = 1;
   }
 }
+const provinceBorderSurface={image:null,key:null,bounds:null};
+
 function renderRegionBoundaries() {
-  const {width,height,scale} = view;
+  const {width,height,scale,ratio,min}=view;
   const start = worldAt(0,0);
   const end = worldAt(width,height);
   const viewport = [start.x,start.y,end.x,end.y];
@@ -295,21 +297,117 @@ function renderRegionBoundaries() {
       if (intersectsView(region,viewport)) context.stroke(getRegionPath(region));
     }
   }
-  context.strokeStyle = thematic || geography.level!=='province' ? '#292e28a6' : '#2639269c';
-  context.lineWidth = (geography.level==='province' ? .95 : 1.25)/scale;
-  for (const province of geography.byLevel.get('province')) {
-    if (intersectsView(province,viewport)) context.stroke(getRegionPath(province));
-  }
+  const step=2**(Math.round(Math.log2(scale)*12)/12);
+  const alpha=layer==='terrain'?.42:.24;
+  const key=[width,height,ratio,step,min,alpha].join(':');
+  drawMapRaster(provinceBorderSurface,key,step,start,end,(g,bounds,last)=>{
+    const coverage=[bounds.x,bounds.y,last.x,last.y];
+    const provinces=geography.byLevel.get('province').filter(province=>intersectsView(province,coverage));
+    const zoom=step/min;
+    g.lineWidth=(6+Math.min(9,zoom*2.3))/step;
+    for (const province of provinces) {
+      const path=getRegionPath(province);
+      g.save();
+      g.clip(path,'evenodd');
+      g.globalAlpha=alpha;
+      g.strokeStyle=bannerArt.provinceColor(province.id);
+      g.stroke(path);
+      g.restore();
+    }
+    g.strokeStyle='#19251ed4';
+    g.lineWidth=(1+Math.min(.7,zoom*.19))/step;
+    for (const province of provinces) g.stroke(getRegionPath(province));
+  });
 }
-function renderRegionCaptions() {
+
+function placeMapCaption(px,py,textWidth,textHeight,occupied,offsets=[0],angle=0,inside) {
+  const c=Math.abs(Math.cos(angle)),s=Math.abs(Math.sin(angle));
+  const halfWidth=(textWidth*c+textHeight*s)/2+3;
+  const halfHeight=(textWidth*s+textHeight*c)/2+3;
+  for (const offset of offsets) {
+    const y=py+offset;
+    const box={left:px-halfWidth,right:px+halfWidth,top:y-halfHeight,bottom:y+halfHeight};
+    if (box.left<2||box.right>view.width-2||box.top<2||box.bottom>view.height-2 ||
+        strategyFlags.some(flag=>mapBoxesOverlap(box,flag,flag.design?3:0,flag.design?4:0)) ||
+        strategyObstacles.some(obstacle=>mapBoxesOverlap(box,obstacle,3)) ||
+        occupied.some(other=>mapBoxesOverlap(box,other,2))) continue;
+    if (inside) {
+      const point=worldAt(px,y);
+      if (!context.isPointInPath(inside,point.x*view.ratio,point.y*view.ratio,'evenodd')) continue;
+    }
+    occupied.push(box);
+    return y;
+  }
+  return null;
+}
+
+const provinceCaptionSteps=Array.from({length:37},(_,index)=>index-18);
+const provinceCaptionOffsets=provinceCaptionSteps.flatMap(x=>provinceCaptionSteps.map(y=>[x,y]))
+  .sort(([ax,ay],[bx,by])=>ax*ax+ay*ay-bx*bx-by*by);
+
+function renderTerrainProvinceCaptions(occupied) {
+  const {scale,x,y,width,height}=view;
+  const fade=Math.max(0,Math.min(1,(3.2-scale/view.min)/1.35));
+  if (!fade) return;
+  const start=worldAt(0,0),end=worldAt(width,height);
+  const viewport=[start.x,start.y,end.x,end.y];
+  const provinces=geography.visible.filter(item=>intersectsView(item,viewport)).map(item=>{
+    const [l,t,r,b]=item.bounds;
+    const count=[...item.short].length;
+    const w=(r-l)*scale,h=(b-t)*scale;
+    const size=Math.min(width<600?24:36,w/(count*1.3),h*.37,Math.sqrt(w*h)*.20);
+    return {item,size,w,h};
+  }).sort((a,b)=>b.size-a.size);
+  context.save();
+  context.textAlign='center';
+  context.textBaseline='middle';
+  context.globalAlpha=fade*fade*(3-2*fade);
+  context.strokeStyle='#29291e99';
+  context.fillStyle='#fff1cead';
+  for (const {item,size,w,h} of provinces) {
+    const baseX=x+item.x*scale,baseY=y+item.y*scale;
+    const step=Math.max(4,Math.round(size*.16));
+    for (const font of [size,size*.78,size*.62]) {
+      if (font<9) break;
+      context.font=`600 ${font.toFixed(1)}px "Songti SC","Noto Serif CJK SC","SimSun",serif`;
+      const gap=font*.10;
+      const letters=[...item.short];
+      const widths=letters.map(letter=>context.measureText(letter).width);
+      const textWidth=widths.reduce((sum,width)=>sum+width,0)+gap*(letters.length-1);
+      const path=getRegionPath(item);
+      let px,at=null;
+      for (const [dx,dy] of provinceCaptionOffsets) {
+        if (Math.abs(dx*step)>w*.52 || Math.abs(dy*step)>h*.52) continue;
+        px=baseX+dx*step;
+        at=placeMapCaption(px,baseY+dy*step,textWidth,font,occupied,undefined,0,path);
+        if (at!==null) break;
+      }
+      if (at===null) continue;
+      context.lineWidth=Math.max(1.4,font*.072);
+      let left=px-textWidth/2;
+      for (const [i,letter] of letters.entries()) {
+        const center=left+widths[i]/2;
+        context.strokeText(letter,center,at);
+        context.fillText(letter,center,at);
+        left+=widths[i]+gap;
+      }
+      break;
+    }
+  }
+  context.restore();
+}
+
+function renderRegionCaptions(occupied) {
   if (isTransportPointLayer() || !regionScopeReady()) return false;
   const {scale,x,y,width,height} = view;
-  if (!indicatorSpecs[layer] && !geography.parent && geography.level==='province') return false;
+  if (!indicatorSpecs[layer] && !geography.parent && geography.level==='province') {
+    if (layer==='terrain') renderTerrainProvinceCaptions(occupied);
+    return false;
+  }
   const font = width<600 ? 10 : 12;
   context.textAlign = 'center';
   context.textBaseline = 'middle';
   context.font = `600 ${font}px "PingFang SC","Microsoft YaHei",sans-serif`;
-  const occupied = [];
   const bannerCities=new Set(strategyFlags.filter(flag=>flag.design&&flag.width>0).map(flag=>flag.city.region.id));
   for (const item of geography.visible) {
     if (item.level==='city' && (geography.level==='city'||layer==='terrain'||cityViewState.active) && bannerCities.has(item.id)) continue;
@@ -320,14 +418,13 @@ function renderRegionCaptions() {
     const words = geography.level==='province' ? item.short : item.name;
     const textWidth = context.measureText(words).width;
     if ((r-l)*scale<textWidth*.68) continue;
-    const box = {l:px-textWidth/2-4,r:px+textWidth/2+4,t:py-7,b:py+7};
-    if (occupied.some(a => box.l<a.r && box.r>a.l && box.t<a.b && box.b>a.t)) continue;
-    occupied.push(box);
+    const at=placeMapCaption(px,py,textWidth,font,occupied,[0,-12,12,-21,21]);
+    if (at===null) continue;
     context.strokeStyle = '#202824d9';
     context.fillStyle = '#f4ebceec';
     context.lineWidth = 2.4;
-    context.strokeText(words,px,py);
-    context.fillText(words,px,py);
+    context.strokeText(words,px,at);
+    context.fillText(words,px,at);
   }
   return true;
 }
@@ -565,6 +662,7 @@ function renderRegionProfile() {
 }
 
 function activateTheme(key,label) {
+  markAdvisorMapOverride();
   if (key==='railLink') withinRailLayer();
   else if (key==='airRoutes') withinAirRoutes(['songshan','cross-strait-year','cross-strait'].includes(airRouteState.scope)?airRouteState.scope:'songshan');
   else if (key==='railFreightRoutes') withinAirRoutes('rail-freight');

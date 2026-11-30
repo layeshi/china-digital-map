@@ -4,6 +4,9 @@ const airRouteState={data:null,loading:null,error:false,focus:null,metric:'passe
 const airRouteScopes={songshan:'松山历年','cross-strait-year':'两岸全年','cross-strait':'两岸 1 月','rail-freight':'铁路货运',
   ferry:'小三通航线','ferryCorridors':'小三通航区',portTraffic:'分港吞吐',containerFlows:'实箱港对'};
 
+const tradeRouteLimit=18;
+let tradeRouteCache;
+
 function activateAirRoutes() {
   if (airRouteState.data) { syncAirRouteSelection(); return; }
   if (airRouteState.loading) return;
@@ -18,7 +21,11 @@ function activateAirRoutes() {
       airRouteState.loading=null;
       const fit=airRouteState.fitOnLoad;
       airRouteState.fitOnLoad=false;
-      if (layer!=='airRoutes') return;
+      if (byId('objects-dialog').open) updateTradeRouteStatus();
+      if (layer!=='airRoutes') {
+        if (layer==='terrain' && strategyObjectVisible('trade')) queueDraw();
+        return;
+      }
       if (fit&&airRouteDataset()?.periods) fitAirRoutes(airRouteRows());
       updateLegend();
       if (panelMode==='airRoutes') renderAirRoutesPanel();
@@ -117,13 +124,100 @@ function visibleRouteSegments() {
 
 function airCurve(route) {
   const {airports}=airRouteDataset();
-  const [x0,y0]=airports[route.from].point, [x1,y1]=airports[route.to].point;
+  return routeCurve(airports[route.from].point,airports[route.to].point);
+}
+
+function routeCurve([x0,y0],[x1,y1],bend=.22) {
   const dx=x1-x0,dy=y1-y0;
-  return {x0,y0,x1,y1,cx:(x0+x1)/2-dy*.22,cy:(y0+y1)/2+dx*.22};
+  return {x0,y0,x1,y1,cx:(x0+x1)/2-dy*bend,cy:(y0+y1)/2+dx*bend};
 }
 
 function airScreen(x,y) {
   return [view.x+x*view.scale,view.y+y*view.scale];
+}
+
+function tradeRoutes() {
+  const data=airRouteState.data?.datasets?.['rail-freight'];
+  if (!data) return [];
+  if (tradeRouteCache) return tradeRouteCache;
+  const {regionIds,matrix,airports}=data;
+  const routes=[];
+  for (const [i,from] of regionIds.entries()) {
+    for (const [j,to] of regionIds.entries()) {
+      const value=matrix[i][j];
+      if (i===j || !(value>0) || !airports[from]?.point || !airports[to]?.point) continue;
+      routes.push({from:airports[from],to:airports[to],value,year:data.year});
+    }
+  }
+  tradeRouteCache=routes.sort((a,b)=>b.value-a.value).slice(0,tradeRouteLimit).map(route=>{
+    const {x0,y0,x1,y1,cx,cy}=routeCurve(route.from.point,route.to.point,.23);
+    const points=Array.from({length:25},(_,i)=>{
+      const t=i/24,k=1-t;
+      return [k*k*x0+2*k*t*cx+t*t*x1,k*k*y0+2*k*t*cy+t*t*y1];
+    });
+    const bounds=[Math.min(x0,cx,x1),Math.min(y0,cy,y1),Math.max(x0,cx,x1),Math.max(y0,cy,y1)];
+    return {...route,x0,y0,x1,y1,cx,cy,points,bounds};
+  });
+  return tradeRouteCache;
+}
+
+function drawTradeRoutes() {
+  if (layer!=='terrain' || !strategyObjectVisible('trade')) return;
+  if (!airRouteState.data && !airRouteState.error) activateAirRoutes();
+  const routes=tradeRoutes();
+  if (!routes.length) return;
+  const max=routes[0].value;
+  context.save();
+  context.lineCap='round';
+  for (let i=routes.length-1;i>=0;i--) {
+    const route=routes[i];
+    const [l,t,r,b]=route.bounds;
+    const [left,top]=airScreen(l,t),[right,bottom]=airScreen(r,b);
+    if (right<-6 || view.width+6<left || bottom<-6 || view.height+6<top) continue;
+    const [x0,y0]=airScreen(route.x0,route.y0),[x1,y1]=airScreen(route.x1,route.y1);
+    const [cx,cy]=airScreen(route.cx,route.cy);
+    const width=1.05+1.85*Math.sqrt(route.value/max);
+    const teal=i>=7;
+    context.beginPath();
+    context.moveTo(x0,y0);
+    context.quadraticCurveTo(cx,cy,x1,y1);
+    context.setLineDash([6,4]);
+    context.strokeStyle='#223234b3';
+    context.lineWidth=width+1.9;
+    context.stroke();
+    context.strokeStyle=teal?'#a6e4d2ed':'#ffda82f0';
+    context.lineWidth=width;
+    context.stroke();
+    context.setLineDash([]);
+    if (Math.hypot(x1-x0,y1-y0)<14) continue;
+    const [x,y]=airScreen(...route.points[12]);
+    context.save();
+    context.translate(x,y);
+    context.rotate(Math.atan2(y1-y0,x1-x0));
+    atlasArt.polygon(context,'#263738',[-6,-4.5],[7,0],[-6,4.5],[-3,0]);
+    atlasArt.polygon(context,teal?'#aee2d0':'#ffe09a',[-4,-2.6],[4.6,0],[-4,2.6],[-2.2,0]);
+    context.restore();
+  }
+  context.restore();
+}
+
+function hitTradeRoute(point) {
+  if (layer!=='terrain' || !strategyObjectVisible('trade')) return null;
+  const {x,y}=worldAt(point.x,point.y);
+  const pad=6/view.scale;
+  let closest=pad**2,hit=null;
+  for (const route of tradeRoutes()) {
+    const [left,top,right,bottom]=route.bounds;
+    if (x<left-pad || x>right+pad || y<top-pad || y>bottom+pad) continue;
+    for (let i=1;i<route.points.length;i++) {
+      const [ax,ay]=route.points[i-1],[bx,by]=route.points[i];
+      const dx=bx-ax,dy=by-ay;
+      const t=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy)));
+      const d=(x-ax-t*dx)**2+(y-ay-t*dy)**2;
+      if (d<closest) { closest=d; hit=route; }
+    }
+  }
+  return hit;
 }
 
 function drawPortTraffic(rows,ports) {

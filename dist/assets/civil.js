@@ -9,9 +9,10 @@ const civilLayers = {
   heritage:{name:'世界遗产',color:'#dfb9e3',origin:'联合国教科文组织 · 名录代表点'},
   park:{name:'国家公园',color:'#90c59a',origin:'国家林草局 · 首批国家公园总体规划'},
   university:{name:'“双一流”高校',color:'#e9ca97',origin:'第二轮名单 · 民用高校代表点'},
-  station:{name:'铁路站点名录',color:'#bdbadb',origin:'GeoNames · 含历史名称或站点'}
+  station:{name:'铁路站点名录',color:'#bdbadb',origin:'GeoNames · 含历史名称或站点'},
+  trade:{name:'省际货运走廊',color:'#e4c588',origin:'国家统计局 · 2024 年国家铁路分地区货物流向'}
 };
-const civil = {data:null, points:[], airHubs:[], path:{}, active:new Set(), disabled:new Set(), pixels:[], plaques:[],
+const civil = {data:null, points:[], airHubs:[], parks:[], path:{}, active:new Set(), disabled:new Set(), pixels:[], plaques:[],
   selected:null, hovered:null, loading:false, error:false};
 const civilNaturalEarth='https://www.naturalearthdata.com/downloads/10m-cultural-vectors/';
 const civilPowerSource='https://datasets.wri.org/dataset/globalpowerplantdatabase';
@@ -68,6 +69,10 @@ const civilDisplayNames={
     ["Xin'an Jiang",'新安江水电站'],
     ['Xiaoshan','萧山发电厂'],
     ['Zhejiang Tonglu Bipu','桐庐毕浦水电站'],
+    ['Hangzhou 2 Landfill Gas','杭州填埋气发电厂二期'],
+    ['Hangzhou A','杭州 A 光伏电站'],
+    ['Hangzhou Station','杭州站光伏电站'],
+    ['Zhejiang Tangcun','浙江唐村水电站'],
     ['Beijing - Northeast Gas','北京东北燃气热电中心'],
     ['Beijing - Northwest','北京西北热电中心'],
     ['Beijing - Southeast Gas','北京东南燃气发电设施'],
@@ -77,43 +82,156 @@ const civilDisplayNames={
     ['Beijing Taiyanggong Trigeneration','北京太阳宫热电厂'],
     ['Beijing Yanqing Low Windspeed Pilot','北京延庆低风速风电试验项目'],
     ['Bejing Southwest','北京西南燃气发电设施'],
+    ['Huadian Beijing Miyunp','华电北京密云发电设施'],
+    ['Huadian Bejing','华电北京燃气电厂'],
+    ['Jingneng Bejing Badaling','京能北京八达岭发电设施'],
+    ['Beijing No 3','北京第三热电厂'],
+    ['CEFR','中国实验快堆'],
+    ['Nankou','南口光伏电站'],
     ['Shisanling','十三陵抽水蓄能电站'],
     ['Caojing Gas','漕泾燃气电厂'],
     ['Shanghai Caojing power station','上海漕泾发电厂'],
     ['Shanghai Gaoqiao power station','上海高桥发电厂'],
     ['Shanghai Lingang','上海临港电厂'],
-    ['Shidongkou','石洞口电厂'],
+    ['Lingang','临港电厂'],
+    ['Shanghai - Huaneng Gas','上海华能燃气电厂'],
+    ['Laogang Landfill','老港填埋气发电厂'],
+    ['Hongqiao Railway Station','上海虹桥站光伏电站'],
+    ['Chongming Gas','崇明燃气电厂'],
+    ['Shanghai Chongming Beiyan Wind','上海崇明北沿风电场'],
+    ['Shanghai Fengxian Bay Capacity Expansion','上海奉贤海湾风电扩建项目'],
+    ['Shanghai Caojing Jinshan','上海漕泾金山燃气电厂'],
+    ['Shanghai Jinshan-1 power station','上海金山第一发电厂'],
+    ['Zhabei Gas','闸北燃气电厂'],
+    ['Shidongkou','石洞口燃气电厂'],
     ['Shidongkou power station','石洞口发电厂'],
     ['Wujing power station','吴泾发电厂'],
     ['Baoshan Works power station','宝山钢铁厂电厂'],
     ['Fengxian Gas','奉贤燃气电厂'],
     ['Huaneng Shanghai Baoshan','华能上海宝山燃气发电设施'],
     ['Donghai Bridge','东海大桥海上风电场'],
-    ['Qingcaosha Wind','青草沙风电场']
+    ['Qingcaosha Wind','青草沙风电场'],
+    ['Guangzhou Lixin power station','广州立新发电厂'],
+    ['Guangzhou Nansha','广州南沙燃气电厂'],
+    ['Guangzhou Nansha power station','广州南沙发电厂'],
+    ['Guangzhou Pump Storage','广州抽水蓄能电站'],
+    ['Guangzhou Xingfeng Landfill','广州兴丰填埋气发电厂'],
+    ['Guangzhou Zhujiang','广州珠江燃气电厂'],
+    ['Guangzhou Zhujiang power station','广州珠江发电厂'],
+    ['Guangzhou power station','广州发电厂'],
+    ['Guangzhou Refinery power station','广州石化发电厂'],
+    ['Liuxihe','流溪河水电站'],
+    ['Huanglongdai','黄龙带水电站'],
+    ['Hengyun A Coal','恒运 A 厂'],
+    ['Hengyun B Coal','恒运 B 厂'],
+    ['Yuehua Huangpu power station','粤华黄埔发电厂'],
+    ['Ruiming power station','瑞明发电厂'],
+    ['Nissan Dongfeng','东风日产光伏电站'],
+    ['Mawan power station','深圳妈湾发电厂'],
+    ['Guangdong Shenzhen Laohukeng Landfill','深圳老虎坑填埋气发电厂'],
+    ['Shenzhen Baoan Laohukeng Stage 2','深圳宝安老虎坑发电厂二期'],
+    ['Guangdong Shenzhen Qianwan','深圳前湾燃气电厂'],
+    ['Shenzhen Qianwan','深圳前湾燃气电厂'],
+    ['Qianwan Gas','深圳前湾燃气电厂'],
+    ['Shenzhen Dongbu','深圳东部电厂'],
+    ['Shenzhen East','深圳东部电厂'],
+    ['Daya Bay','大亚湾核电站'],
+    ['Ling Ao','岭澳核电站']
   ]),
   station:new Map([
     ['Beijing Railway Station','北京站'],
+    ['Beijing Zhan','北京站'],
     ['Beijing Beizhan','北京北站'],
     ['Beijing Nanzhan','北京南站'],
     ['Beijing West Station','北京西站'],
+    ['Beijing Xizhan','北京西站'],
     ['Wulu Zhan','五路站'],
     ['Huangtupo Zhan','黄土坡站'],
     ['Xiaoshan West Railway Station','萧山西站'],
     ['Huzhou Railway Station','湖州站'],
     ['Jinhua Railway Station','金华站'],
     ['Langfang Railway Station','廊坊站'],
+    ['Hangzhou Zhan','杭州站'],
+    ['Hangzhou Railway Station','杭州站'],
+    ['Hangzhou Dongzhan','杭州东站'],
+    ['Hangzhou East Railway Station','杭州东站'],
+    ['Shanghai Zhan','上海站'],
+    ['Shanghai Railway Station','上海站'],
+    ['Shanghai Xizhan','上海西站'],
+    ['Shanghai Xi Zhan','上海西站'],
+    ['Shanghai West Railway Station','上海西站'],
+    ['Xuhui Zhan','徐汇站'],
+    ['Anting Zhan','安亭站'],
+    ['Xinbang Zhan','新浜站'],
+    ['Xinlonghua Zhan','新龙华站'],
+    ['Waikuatang Zhan','外跨塘站'],
+    ['Changning Zhan','长宁站'],
+    ['Shihutang Zhan','石湖荡站'],
     ['Shanghai Hongqiao Railway Station','上海虹桥站'],
-    ['Shanghai Songjiang Railway Station','上海松江站']
+    ['Shanghai Songjiang Railway Station','上海松江站'],
+    ['Songjiang University Town Station','松江大学城站'],
+    ['Waihuanlu station','外环路站'],
+    ['Guangzhou Railway Station','广州站'],
+    ['Guangzhou Dong','广州东站'],
+    ['Guangzhou East Railway Station','广州东站'],
+    ['Guangzhou South Railway Station','广州南站'],
+    ['Yunlu','云麓站'],
+    ['Xintang','新塘站'],
+    ['Xiancun','仙村站'],
+    ['Shitan','石滩站'],
+    ['Shilong','石龙站'],
+    ['Shenzhen Railway Station','深圳站'],
+    ['Shenzhen North Railway Station','深圳北站'],
+    ['Pinghu','平湖站'],
+    ['Shekou West Railway Station','蛇口西站']
   ])
 };
 
+const civilCleanName=name=>name.normalize('NFKC').replace(/\s+/g,' ').trim();
+const civilNameKey=name=>civilCleanName(name).replace(/[‐‑–—−]/g,'-').replace(/\s*-\s*/g,'-')
+  .replace(/[‘’]/g,"'").toLowerCase();
+for (const names of Object.values(civilDisplayNames)) {
+  for (const [name,label] of [...names]) {
+    const key=civilNameKey(name);
+    if (key!==name) names.delete(name);
+    names.set(key,label);
+  }
+}
+
 function civilDisplayName(item) {
-  const {kind,name}=item;
-  const mapped=civilDisplayNames[kind]?.get(name);
+  const {kind}=item;
+  const name=civilCleanName(item.name);
+  const mapped=civilDisplayNames[kind]?.get(civilNameKey(name));
   if (mapped) return mapped;
   if (kind==='power') return name.replace(/\s+power (?:station|plant)$/i,'');
-  if (kind==='station' && /^[\x20-\x7e]+ Railway Station$/i.test(name)) return name.replace(/ Railway Station$/i,' 站');
+  if (kind==='station' && /^[\x20-\x7e]+$/i.test(name)) return name.replace(/\s+(?:(?:railway )?station|zhan)$/i,' 站');
   return name;
+}
+
+function deduplicateCivilFacilities(items) {
+  const groups=new Map(), kept=[];
+  const richness=item=>Object.values(item).filter(value=>value!=null&&value!=='').length+
+    Object.keys(item.metrics??{}).length;
+  for (const item of items) {
+    const key=`${item.kind}|${civilNameKey(civilDisplayName(item))}`;
+    if (!groups.has(key)) groups.set(key,[]);
+    const group=groups.get(key);
+    const [x,y]=item.position;
+    // Power campus coordinates can describe different points on the same site.
+    const tolerance=item.kind==='power'?.75:.15;
+    const duplicate=group.find(index=>{
+      const [ox,oy]=kept[index].position;
+      return Math.hypot(x-ox,y-oy)<=tolerance;
+    });
+    if (duplicate===undefined) {
+      group.push(kept.push(item)-1);
+    } else {
+      const previous=kept[duplicate];
+      const weight=item.weight??0,oldWeight=previous.weight??0;
+      if (weight>oldWeight || weight===oldWeight&&richness(item)>richness(previous)) kept[duplicate]=item;
+    }
+  }
+  return kept;
 }
 
 function civilNameMatches(item,query) {
@@ -141,6 +259,7 @@ async function initializeCivil() {
       return priority[b.kind]-priority[a.kind] || b.weight-a.weight;
     });
     civil.airHubs=civil.points.filter(item=>item.kind==='air' && item.weight>=1e7);
+    civil.parks=civil.points.filter(item=>item.kind==='park' && item.area>0);
     for (const [type,group] of Object.entries(civil.data.lines)) {
       civil.path[type]={main:new Path2D(group.main),extra:new Path2D(group.extra)};
     }
@@ -211,6 +330,38 @@ function setCivilHover(item) {
   queueDraw();
 }
 
+function drawParkHalos() {
+  if (layer!=='terrain' || !civil.parks.length || !strategyObjectVisible('park')) return;
+  const {scale,width,height}=view;
+  const start=worldAt(0,0),end=worldAt(width,height);
+  const unitsPerKm=hexView.data?.unitsPerKm??1/5.8;
+  context.save();
+  context.clip(countryPath,'evenodd');
+  const dryLand=new Path2D(lakes);
+  dryLand.rect(start.x,start.y,end.x-start.x,end.y-start.y);
+  context.clip(dryLand,'evenodd');
+  context.fillStyle='#2a986233';
+  context.strokeStyle='#83dab0b3';
+  context.lineWidth=1.1/scale;
+  context.setLineDash([3.5/scale,3/scale]);
+  for (const {position:[x,y],area} of civil.parks) {
+    // Area-based representative halo around the planning point.
+    const radius=Math.max(15/scale,Math.min(84/scale,Math.sqrt(area/Math.PI)*unitsPerKm*.64));
+    if (x+radius<start.x || x-radius>end.x || y+radius<start.y || y-radius>end.y) continue;
+    context.beginPath();
+    context.arc(x,y,radius,0,2*Math.PI);
+    context.fill();
+    context.stroke();
+  }
+  context.restore();
+}
+
+const civilPowerArt={Hydro:'hydro',Wind:'wind',Solar:'solar',Nuclear:'nuclear'};
+
+function civilPowerMatches({fuel,weight},{fuels,minMw}) {
+  return (fuels===null || fuels.has(fuel)) && (!minMw || weight>=minMw);
+}
+
 function drawCivilPoints() {
   const {scale,width,height,x,y}=view;
   const zoom=scale/view.min;
@@ -228,19 +379,22 @@ function drawCivilPoints() {
   const featured=civil.selected??archiveFocus;
   const priority=new Set([featured,civil.hovered].filter(Boolean));
   const candidates=priority.size?[...priority,...civil.points.filter(item=>!priority.has(item))]:civil.points;
+  const powerFilter=activeAdvisorPowerFilter();
   const visibleHeight=mobile.matches&&!sidebar.hidden?sidebar.getBoundingClientRect().top-map.getBoundingClientRect().top:height;
   context.save();
   for (const item of candidates) {
     const selected=item===featured;
     const emphasized=priority.has(item);
-    if ((!selected && !strategyObjectVisible(item.kind,item)) || (layer==='powerPlants' && item.kind==='power') ||
+    if ((!selected && !strategyObjectVisible(item.kind,item)) ||
+        (item.kind==='power' && (layer==='powerPlants' || powerFilter && !civilPowerMatches(item,powerFilter))) ||
         (layer==='knowledgeSites' && Object.hasOwn(knowledgePlaceGroups,item.kind)) ||
         (layer==='universityResearch' && item.kind==='university')) continue;
     const px=x+item.position[0]*scale,py=y+item.position[1]*scale;
     if (px<0 || py<0 || px>width || py>visibleHeight) continue;
     const wonder=item.kind==='heritage'||item.kind==='park';
-    const size=wonder?(zoom>=2.2?9.2:7.8):item.kind==='air'&&item.weight>=1e7?7.5:6.35;
-    const pad=size+1;
+    const size=wonder?(zoom>=2.2?12.5:10.5):item.kind==='air'&&item.weight>=1e7?10:
+      item.kind==='power'?7+Math.min(2.4,Math.max(0,Math.log10(item.weight||1)-1)) : 8;
+    const pad=size*1.22;
     const box={left:px-pad,right:px+pad,top:py-pad,bottom:py+pad};
     const key=Math.floor(px/cell)+','+Math.floor(py/cell);
     if (strategyObstacles.some(obstacle=>mapBoxesOverlap(box,obstacle,2))) continue;
@@ -259,7 +413,7 @@ function drawCivilPoints() {
     }
     occupied.add(key);
     civil.pixels.push({item,px,py,size});
-    drawCivilIcon(item.kind,px,py,size);
+    drawCivilIcon(item.kind,px,py,size,item.fuel);
     if (wonder && zoom>=2.2 && plaques.length<14) plaques.push({item,px,py,size});
     if (selected) {
       context.beginPath();
@@ -293,13 +447,104 @@ function drawCivilPoints() {
   context.restore();
 }
 
-function drawCivilIcon(kind,x,y,r) {
-  const wonder=kind==='heritage'||kind==='park';
-  const color=wonder?'#ffdf8c':civilLayers[kind].color;
-  const sprite=atlasArt.getSprite('facility:'+kind+':'+r,view.ratio,[-r-2,-r-2,2*r+5,2*r+6],g=>{
-    bannerArt.medallion(g,kind,0,0,r,color,wonder);
+// The pictorial silhouettes are authored on a shared 24-pixel grid. Their
+// coloured layers and badge outlines are baked into the sprite cache.
+const civilSiteArt = Object.fromEntries(Object.entries({
+  heritage:[
+    ['#834c37','M-7-4H7V5H-7Z M-8 3H8V7H-8Z'],
+    ['#f2ce8b','M-6-5H-4V5H-6Z M-1-5H1V5H-1Z M4-5H6V5H4Z M-9 5H9V7H-9Z'],
+    ['#db8645','M-10 0Q-5-1-4-4H4Q5-1 10 0L7 2H-7Z M-8-4Q-3-6 0-11Q3-6 8-4L6-2H-6Z'],
+    ['#ffe39d','M-8-4Q-3-6 0-11Q3-6 8-4Q3-5 0-8Q-3-5-8-4Z M-1-12H1V-10H-1Z'],
+  ],
+  park:[
+    ['#407e69','M-12 6L-5-9L2 1L6-7L12 6Z'],
+    ['#8cb996','M-12 6L-5-9L-4-1L0 6Z M0 6L6-7L6 0L9 6Z'],
+    ['#f0eed5','M-8-3L-5-9L-1-3L-4-4L-5-2Z M4-3L6-7L8-3L6-4Z'],
+    ['#163d33','M-1 6V3H-5L-2 0H-4L0-4L4 0H2L5 3H1V6Z'],
+  ],
+  air:[
+    ['#637b88','M-8 5L3-8L7-5L-4 8Z'],
+    ['#c3e5ea','M-6 4L-4 2L-3 3L-5 5Z M-2-1L0-3L1-2L-1 0Z M2-6L3-7L4-6L3-5Z'],
+    ['#d4f4eb','M6-3L6 0L10 3V4L6 3V5L7 6V7L5 6L3 7V6L4 5V3L0 4V3L4 0L5-3Z'],
+    ['#74bacb','M-8-1L-5-5L-2-3L-5 1Z'],
+  ],
+  port:[
+    ['#5593b4','M-10 4Q-7 1-4 4T2 4T8 4L7 8H-8Z'],
+    ['#b8d5dc','M-9 4H0V6H-9Z M-7 3V-6H2V-5H-3L-6-1V3Z M1-4H2V0H1Z'],
+    ['#e4eff0','M5-5A2 2 0 1 1 5-1A2 2 0 1 1 5-5 M4 0H6V1H8V2H6V5Q8 5 9 2L10 3Q9 7 5 8Q1 7 0 3L1 2Q2 5 4 5V2H2V1H4Z'],
+  ],
+  university:[
+    ['#ad7247','M-9 5H9V8H-9Z M-7-1H7V5H-7Z'],
+    ['#f1d9a3','M-9-1Q-7-4-4-4Q-4-8 0-9Q4-8 4-4Q7-4 9-1Z M-7 0H-5V5H-7Z M-3 0H-1V5H-3Z M1 0H3V5H1Z M5 0H7V5H5Z'],
+    ['#f8e9bf','M-9-1L0-4L9-1V.5H-9Z M-9 6H9V7H-9Z'],
+  ],
+  plant:[
+    ['#dda76d','M-8 6V0L-3-3V0L2-3V0H5L6-8H8L9 6Z'],
+    ['#fff0c9','M-6 2H-4V4H-6Z M-2 2H0V4H-2Z M2 2H4V4H2Z M6-5H8V-4H6Z'],
+  ],
+  hydro:[
+    ['#d9c8a5','M-9-3H8L6 3L3 5H-7Z M-7-5H8V-3H-7Z'],
+    ['#5798ab','M-10 6Q-7 3-4 5T2 5T8 5V8H-9Z M-5-1H-3L-4 4H-6Z M0-1H2L1 4H-1Z M5-1H7L5 4H3Z'],
+  ],
+  wind:[
+    ['#e8e9d1','M-5 5L-2-3H0L1 5Z M-2-3L-5-8L-7-8L-4-3Z M-2-3L5-7L5-5L0-2Z M-2-3L1 3L3 3L0-3Z'],
+    ['#93c7b3','M3 5L5-1H6L7 5Z M4-1L3-5H4L6-1L9-3L10-2L6 0L8 3H7L5 0Z'],
+  ],
+  solar:[
+    ['#d7bb79','M-5 4H-2L-3 7H-7Z M4 4H7L9 7H5Z M4-8A2 2 0 1 1 4-4A2 2 0 1 1 4-8'],
+    ['#85c6d7','M-7-3H8L6 4H-10Z'],
+    ['#3e6e8e','M-6-2H-2L-3 0H-7Z M-1-2H3L2 0H-2Z M4-2H7L6 0H3Z M-7 1H-4L-5 3H-8Z M-3 1H1L0 3H-4Z M2 1H6L5 3H1Z'],
+  ],
+  nuclear:[
+    ['#ccb890','M-9 6Q-5-1-7-6H-2Q-4-1 0 6Z M0 6Q4 0 3-3H7Q6 1 9 6Z'],
+    ['#f4e3b9','M-7-7H-2V-5H-7Z M3-4H7V-2H3Z M-9 6H9V7H-9Z'],
+  ],
+  station:[
+    ['#a08aa5','M-9 4V-3L-2-7L4-3V4Z'],
+    ['#d3c5de','M-9-3L-2-8L4-3H-1V3H-6V-3Z M-6 7L-3 4H-1L-4 7Z M8 7L6 4H4L6 7Z'],
+    ['#e4cfb9','M-2 2V-1Q-2-4 1-4H6Q9-4 9-1V2Q9 5 6 5H1Q-2 5-2 2Z'],
+    ['#3b4051','M0-2H7V1H0Z M0 2H2V4H0Z M5 2H7V4H5Z'],
+  ],
+}).map(([kind,shapes])=>[kind,shapes.map(([color,path])=>[color,new Path2D(path)])]));
+
+const civilBadgeArt={
+  air:['#a1d4db','#304b5e','#1a2938','M0-11L12 0L0 10L-12 0Z'],
+  port:['#8bb8d6','#254d70','#122b4a','M-10-7H10V2Q9 7 0 10Q-9 7-10 2Z'],
+  university:['#e4c083','#775139','#43352c','M-8-9H8L11-5V6L7 9H-7L-11 6V-5Z'],
+  power:['#dbb17c','#665741','#353a3b','M-7-9H7L11-4V5L7 9H-7L-11 5V-4Z'],
+  station:['#c4b0ca','#544761','#302d46','M-8-8H8Q11-8 11-5V5Q11 8 8 8H-8Q-11 8-11 5V-5Q-11-8-8-8Z'],
+};
+for (const badge of Object.values(civilBadgeArt)) badge[3]=new Path2D(badge[3]);
+
+function drawCivilIcon(kind,x,y,r,fuel) {
+  const motif=kind==='power'?(civilPowerArt[fuel]??'plant'):kind;
+  const density=atlasArt.bucket(r*view.ratio)/12;
+  const sprite=atlasArt.getSprite('facility:'+motif,density,[-15,-14,30,28],g=>{
+    const {ellipse,gradient,polygon}=atlasArt;
+    ellipse(g,'#07111bc7',0,7.2,12.1,4.4);
+    const badge=civilBadgeArt[kind];
+    if (badge) {
+      const [trim,light,dark,path]=badge;
+      g.fillStyle=gradient(g,-10,9,light,dark);
+      g.fill(path);
+      g.strokeStyle='#172126'; g.lineWidth=2.5; g.stroke(path);
+      g.strokeStyle=trim; g.lineWidth=1; g.stroke(path);
+    } else {
+      const park=kind==='park';
+      const glow=g.createRadialGradient(0,3,1,0,3,14);
+      glow.addColorStop(0,park?'#90df8fa0':'#f8c565a0');
+      glow.addColorStop(1,'#e9cd7100');
+      ellipse(g,glow,0,3,14,10);
+      ellipse(g,park?'#a6d899':'#f6d38b',0,5.5,12.4,4.65);
+      polygon(g,park?'#467951':'#a77133',[-11,5],[-7,2],[7,2],[11,5],[8,9],[-8,9]);
+      polygon(g,park?'#d2d391':'#f8dc99',[-11,5],[11,5],[8,7],[-8,7]);
+    }
+    for (const [color,path] of civilSiteArt[motif]) {
+      g.fillStyle=color;
+      g.fill(path,'evenodd');
+    }
   });
-  atlasArt.drawSprite(context,sprite,x,y);
+  atlasArt.drawSprite(context,sprite,x,y,r/12);
 }
 
 function hitCivil(point) {
@@ -430,7 +675,8 @@ function civilLayerIcon(kind) {
     heritage:'<path d="m3 9 9-6 9 6zM6 11v7m6-7v7m6-7v7M3 21h18"/>',
     park:'<path d="m12 3-6 7h3l-5 6h16l-5-6h3zM12 16v5"/>',
     university:'<path d="m2 8 10-5 10 5-10 5zM6 11v6c3 3 9 3 12 0v-6m4-3v7"/>',
-    station:'<rect x="6" y="3" width="12" height="15" rx="3"/><path d="M6 11h12m-9 7-3 3m9-3 3 3m-9-6h.01m6 0h.01"/>'
+    station:'<rect x="6" y="3" width="12" height="15" rx="3"/><path d="M6 11h12m-9 7-3 3m9-3 3 3m-9-6h.01m6 0h.01"/>',
+    trade:'<path d="M3 8h17m-5-5 5 5-5 5M21 16H4m5-5-5 5 5 5"/>'
   };
   return `<svg aria-hidden="true" viewBox="0 0 24 24">${strokes[kind]}</svg>`;
 }
@@ -443,19 +689,27 @@ function formatCivilLayerCount(kind,count) {
 function renderObjectSettings() {
   const form=byId('object-layers');
   byId('city-object-count').textContent=formatCivilLayerCount('city',strategyCities.size);
-  if (!civil.data) {
-    form.querySelector('#civil-layers').innerHTML=civil.error
-      ? '<p role="status">地图对象载入失败。</p><button type="button" class="utility-button" data-civil-retry>重试</button>'
-      : '<p role="status">正在载入地图对象。</p>';
-    return;
-  }
-  form.querySelector('#civil-layers').innerHTML=Object.entries(civilLayers).map(([key,meta])=>
+  const status=civil.data?'':civil.error
+    ? '<p role="status">地图对象载入失败。</p><button type="button" class="utility-button" data-civil-retry>重试</button>'
+    : '<p role="status">正在载入地图对象。</p>';
+  const entries=Object.entries(civilLayers).filter(([key])=>civil.data||key==='trade');
+  form.querySelector('#civil-layers').innerHTML=status+entries.map(([key,meta])=>
     `<button type="button" data-civil="${key}" aria-pressed="${strategyObjectVisible(key)}" title="${meta.origin}" style="--object-color:${meta.color}">
     ${civilLayerIcon(key)}<strong>${meta.name}</strong>
-    <span class="object-count">${formatCivilLayerCount(key,civil.data.counts[key])}</span>
+    <span class="object-count">${key==='trade'?'':formatCivilLayerCount(key,civil.data.counts[key])}</span>
     <i class="object-switch" aria-hidden="true"></i></button>`).join('');
+  updateTradeRouteStatus();
   refreshObjectSearch();
 }
+
+function updateTradeRouteStatus() {
+  const count=byId('civil-layers').querySelector('[data-civil="trade"] .object-count');
+  if (!count) return;
+  const enabled=strategyObjectVisible('trade');
+  count.textContent=enabled && airRouteState.loading?'载入中':enabled && airRouteState.error?'载入失败':
+    (airRouteState.data?tradeRoutes().length:tradeRouteLimit)+' 条';
+}
+
 function refreshObjectSearch() {
   const input=byId('object-search');
   const query=input.value.trim().toLowerCase();
@@ -526,6 +780,7 @@ function bindCivil() {
     }
     const button=event.target.closest('[data-civil]');
     if (!button) return;
+    markAdvisorMapOverride();
     const key=button.dataset.civil;
     const wasHidden=strategyObjectsHidden;
     if (strategyObjectVisible(key)) {
@@ -535,11 +790,16 @@ function bindCivil() {
       civil.active.add(key);
       civil.disabled.delete(key);
       strategyObjectsHidden=false;
+      if (key==='trade') activateAirRoutes();
     }
     if (wasHidden) {
       renderObjectSettings();
       byId('civil-layers').querySelector(`[data-civil="${key}"]`)?.focus({preventScroll:true});
     } else button.setAttribute('aria-pressed',String(strategyObjectVisible(key)));
+    if (key==='trade') {
+      updateTradeRouteStatus();
+      clearHover();
+    }
     updateObjectButton();
     queueDraw();
   });
@@ -548,6 +808,7 @@ function bindCivil() {
     if (!button) return;
     const item=civil.points.find(point=>point.id===button.dataset.civilItem);
     if (!item) return;
+    markAdvisorMapOverride();
     civil.active.add(item.kind);
     civil.disabled.delete(item.kind);
     strategyObjectsHidden=false;

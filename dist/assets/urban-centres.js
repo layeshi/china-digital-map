@@ -61,6 +61,11 @@ function urbanName(entry) {
   return (region?region.name+'附近 · ':'')+'聚居区 '+(entry.sourceId??entry.id);
 }
 
+function urbanArchiveName(entry) {
+  const name=urbanName(entry);
+  return name.replace(/(?:\s*[·・]\s*)?聚居区\s*#?\d+$/,'聚居区');
+}
+
 function refreshUrbanCenters() {
   if (!urbanState.data) return;
   const query=urbanState.query.trim().toLowerCase();

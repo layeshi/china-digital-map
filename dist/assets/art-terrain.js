@@ -171,11 +171,39 @@ const terrainArt = (() => {
     tree(g,.57,.26,.44);
   }
 
+  function fieldPlots(g,rand) {
+    g.rotate((rand()-.5)*1.65);
+    const warm=['#dbc173','#be9958','#cfb76e','#b7a76a'];
+    const cool=['#88a45b','#aabd6b','#819c55','#a2b46a'];
+    const split=(rand()-.5)*.46;
+    const parcels=[[-.62,-.37,split+.60,.30],[split+.018,-.37,.60-split,.30],
+      [-.59,-.045,.33,.37],[-.235,-.045,.84,.37]];
+    for (const [x,y,w,h] of parcels) {
+      const colors=rand()<.5?warm:cool;
+      g.fillStyle=colors[Math.floor(rand()*colors.length)];
+      g.fillRect(x,y,w,h);
+      g.strokeStyle='#46563255';
+      g.lineWidth=.018;
+      g.strokeRect(x,y,w,h);
+      g.beginPath();
+      if (rand()<.5) {
+        for (let v=y+.07;v<y+h;v+=.07) { g.moveTo(x,v); g.lineTo(x+w,v); }
+      } else {
+        for (let u=x+.07;u<x+w;u+=.07) { g.moveTo(u,y); g.lineTo(u,y+h); }
+      }
+      g.stroke();
+    }
+  }
+
   function stamp(g,type,style,variant) {
     const rand=rng(variant,23,type.length);
-    if (type==='peak') return mountain(g,rand,Number(style[0]),style.slice(1));
+    if (type==='peak'||type==='ridge') {
+      if (type==='ridge') g.scale(1,.66);
+      return mountain(g,rand,Number(style[0]),style.slice(1));
+    }
     if (type==='hill') return hill(g,style);
     if (type==='farm') return farm(g,rand);
+    if (type==='plots') return fieldPlots(g,rand);
     if (type==='trees') {
       const [,count]=style.split(':');
       const points=Array.from({length:Number(count)},()=>[rand()*1.32-.66,rand()*.57-.15,.35+rand()*.36]);
@@ -239,6 +267,17 @@ const terrainArt = (() => {
         const dx=(rand()-.5)*.27, dy=(rand()-.5)*.23;
         if (samples && height>=1800 && (water??0)<25) {
           const snow=height>=4500?2:height>=4000?1:0;
+          const ridgeRand=rng(q,r,71);
+          // The first three axial directions visit each shared edge once.
+          for (let i=0;i<3;i++) {
+            const [dq,dr]=mountainNeighbors[i];
+            const neighbor=level.rows.get(r+dr)?.get(q+dq);
+            if (!neighbor?.[3] || neighbor[2]<1800 || neighbor[7]>=25 || neighbor[10]<18) continue;
+            const elevation=Math.min(height,neighbor[2]);
+            const ridgeSnow=elevation>=4500?2:elevation>=4000?1:0;
+            stamps.push({type:'ridge',style:ridgeSnow+kind,x:x+spacing*(dq+dr/2)/2,
+              y:y+stride*dr/2,size:(level.spacingKm===150?.22:.29)+ridgeRand()*.07,variant:Math.floor(ridgeRand()*6)});
+          }
           if (level.spacingKm!==150) put('peak',snow+kind,dx,dy,height>=3200?.64:.45);
           else {
             const {relief,density,ridge}=farMountainStyle(level,q,r,x,y,height);
@@ -259,11 +298,16 @@ const terrainArt = (() => {
           put('trees',(pine?'pine':'leaf')+':'+(forest>=57?5:3),dx-.13,dy+.21,.37+forest/520);
         }
         if (level.spacingKm<150 && crops>=40 && (built??0)<12 && rand()<.17) put('farm','',dx,dy,.39);
+        if (level.spacingKm<=50 && kind==='fields') {
+          const fieldsRand=rng(q,r,93);
+          stamps.push({type:'plots',style:'',x:x+spacing*(fieldsRand()-.5)*.18,y:y+spacing*(fieldsRand()-.5)*.20,
+            size:.61+fieldsRand()*.15,variant:Math.floor(fieldsRand()*18)});
+        }
         if (kind==='sand' && rand()<.42) put('dune','',dx,dy,.44);
         if (kind==='marsh') put('marsh','',dx,dy,.42);
       }
     }
-    stamps.sort((a,b)=>a.y-b.y);
+    stamps.sort((a,b)=>Number(b.type==='plots')-Number(a.type==='plots') || a.y-b.y);
     return {level,cells,fills,patterns,edges,stamps};
   }
 
@@ -312,7 +356,7 @@ const terrainArt = (() => {
     fillBiomes(g,scene,1/scale);
     for (const [kind,path] of scene.patterns) {
       const size=kind==='fields'?spacing*(level.spacingKm===150?5.4:2.55):spacing*3.25;
-      g.globalAlpha=kind==='fields'?(scale*spacing<15?.48:.9):.65;
+      g.globalAlpha=kind==='fields'?(level.spacingKm<=50?.39:scale*spacing<15?.48:.9):.65;
       g.fillStyle=makePattern(g,kind,size,dpr,brush=>paintTexture(brush,kind,192));
       g.fill(path);
     }

@@ -11,7 +11,7 @@
 <link data-online-preload rel="preload" as="fetch" href="assets/atlas.json" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/hex-terrain.bin" crossorigin>
 <link data-online-preload rel="preload" as="image" href="assets/relief.webp">
-<link rel="stylesheet" href="assets/style.css?v=44">
+<link rel="stylesheet" href="assets/style.css?v=47">
 <script defer src="assets/knowledge-indicators.js?v=39"></script>
 <script defer src="assets/public-service-indicators.js?v=39"></script>
 <script defer src="assets/transport-indicators.js?v=39"></script>
@@ -21,13 +21,13 @@
 <script defer src="assets/freight-city-indicators.js?v=39"></script>
 <script defer src="assets/local-service-indicators.js?v=39"></script>
 <script defer src="assets/county-economy-indicators.js?v=39"></script>
-<script defer src="assets/indicators.js?v=44"></script>
-<script defer src="assets/regions.js?v=43"></script>
+<script defer src="assets/indicators.js?v=47"></script>
+<script defer src="assets/regions.js?v=47"></script>
 <script defer src="assets/explorer.js?v=40"></script>
-<script defer src="assets/atlas-tools.js?v=42"></script>
-<script defer src="assets/civil.js?v=44"></script>
+<script defer src="assets/atlas-tools.js?v=47"></script>
+<script defer src="assets/civil.js?v=47"></script>
 <script defer src="assets/profiles.js?v=42"></script>
-<script defer src="assets/dashboard.js?v=44"></script>
+<script defer src="assets/dashboard.js?v=47"></script>
 <script defer src="assets/rail.js?v=43"></script>
 <script defer src="assets/resources.js?v=38"></script>
 <script defer src="assets/catalog.js?v=39"></script>
@@ -40,11 +40,11 @@
 <script defer src="assets/university-research.js?v=40"></script>
 <script defer src="assets/public-services.js?v=40"></script>
 <script defer src="assets/transport-points.js?v=43"></script>
-<script defer src="assets/air-routes.js?v=40"></script>
+<script defer src="assets/air-routes.js?v=45"></script>
 <script defer src="assets/urban-epochs.js?v=38"></script>
 <script defer src="assets/urban-wup-index.js?v=38"></script>
-<script defer src="assets/urban-centres.js?v=41"></script>
-<script defer src="assets/hex.js?v=43"></script>
+<script defer src="assets/urban-centres.js?v=45"></script>
+<script defer src="assets/hex.js?v=45"></script>
 <script defer src="assets/surface-water.js?v=40"></script>
 <script defer src="assets/water-stations.js?v=40"></script>
 <script defer src="assets/water-poyang.js?v=40"></script>
@@ -54,14 +54,14 @@
 <script defer src="assets/freight-roads.js?v=40"></script>
 <script defer src="assets/map-filters.js?v=43"></script>
 <script defer src="assets/art-sprites.js?v=41"></script>
-<script defer src="assets/art-terrain.js?v=43"></script>
-<script defer src="assets/art-cities.js?v=41"></script>
-<script defer src="assets/art-banners.js?v=44"></script>
-<script defer src="assets/strategy-map.js?v=44"></script>
-<script defer src="assets/city-view.js?v=44"></script>
-<script defer src="assets/advisors.js?v=44"></script>
+<script defer src="assets/art-terrain.js?v=45"></script>
+<script defer src="assets/art-cities.js?v=45"></script>
+<script defer src="assets/art-banners.js?v=46"></script>
+<script defer src="assets/strategy-map.js?v=47"></script>
+<script defer src="assets/city-view.js?v=45"></script>
+<script defer src="assets/advisors.js?v=47"></script>
 <script defer src="assets/almanac.js?v=43"></script>
-<script defer src="assets/app.js?v=44"></script>
+<script defer src="assets/app.js?v=47"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -139,7 +139,10 @@
       <nav id="scope-trail" class="scope-trail" aria-label="当前地图范围" hidden></nav>
     </div>
     <div class="compass" aria-hidden="true"><span>北</span><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="M26 2v7m0 34v7M2 26h7m34 0h7"/><path d="m26 9-8 25 8-5 8 5z" class="needle"/><path d="M26 9v20l8 5z" class="needle-shade"/></svg></div>
-    <div class="city-view-focus" id="city-view-focus" hidden><span>城市视角 · <b id="city-view-focus-name"></b></span><button type="button">退出</button></div>
+    <div class="city-view-focus" id="city-view-focus" hidden>
+      <div><span>城市视角 · <b id="city-view-focus-name"></b></span><small id="city-view-map-key"></small></div>
+      <button type="button">退出</button>
+    </div>
     <div class="map-toast" id="map-toast" role="status" aria-live="polite"></div>
     <div id="map-tip" class="map-tip" aria-hidden="true" hidden></div>
     <div id="load-status" class="load-status" role="status">正在绘制地图</div>

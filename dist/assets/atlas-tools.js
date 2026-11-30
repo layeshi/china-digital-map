@@ -144,7 +144,7 @@ function sharedViewURL() {
   state.set('map','1');
   state.set('level',geography.level);
   if (geography.parent) state.set('scope',geography.parent.id);
-  if (layer!=='terrain') state.set('layer',layer);
+  if (layer!=='terrain' || advisorCouncilVisible()) state.set('layer',layer);
   if (layer==='hex' && hexView.metric==='population') state.set('hexMetric','population');
   if (layer==='hex' && hexView.metric==='crop') {
     state.set('hexMetric','crop');
@@ -327,6 +327,7 @@ function restoreSharedView() {
   clearTimeout(viewHistory.timer);
   const state=new URLSearchParams(location.hash.slice(1));
   if (state.get('map')!=='1') return;
+  resetAdvisorMapSync(false);
   cancelMapCamera();
   if (cityViewState.active) setCityView(null);
   const sharedLevel=state.get('level');
@@ -574,7 +575,8 @@ function restoreSharedView() {
     explorer.query=(state.get('q')??'').slice(0,36);
     explorer.focus=getRegion(state.get('focus'))?.id??null;
     restoreExplorerSettings(state);
-    showPanel('explorer',true);
+    showPanel('explorer',true,{syncAdvisor:dashboard.topic!=='council' && explorer.mode==='dashboard' &&
+      !sharedLayer && state.get('closed')!=='1'});
   } else if (isPublicServiceLayer(sharedLayer) && state.get('panel')==='publicServices') {
     showPanel('publicServices',true);
   } else if (isKnowledgeLayer(sharedLayer) && state.get('panel')==='knowledge') {

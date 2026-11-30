@@ -11,8 +11,8 @@ const hexPopulationPalette=[
   ['#abb06d','200–1,000'],['#e0cd8b','1,000 及以上'],['#535e60','无人口样本']
 ];
 
-function activateHexPopulation() {
-  if (hexView.populationLoading) return;
+function activateHexPopulation({quiet=false}={}) {
+  if (hexView.population || hexView.populationLoading) return;
   hexView.populationError=false;
   hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=38').then(data=>{
     if (data.version!==1 || data.year!==2020) throw new Error('未知人口格网格式');
@@ -31,7 +31,7 @@ function activateHexPopulation() {
     hexView.populationError=true;
     hexView.populationLoading=null;
     if (layer==='hex') updateLegend();
-    console.error(error);
+    if (!quiet) console.error(error);
   });
 }
 
