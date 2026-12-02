@@ -1,0 +1,363 @@
+{
+  "sources": {
+    "sanming-sanyuan-2024-final": {
+      "title": "三明市三元区2024年度政府决算及财政收支附表",
+      "publisher": "三明市三元区财政局",
+      "url": "http://www.smsy.gov.cn/zwgk/czzj/bjzfczyjssgjf/czjs/202509/t20250929_2159216.htm"
+    },
+    "sanming-mingxi-2024-final": {
+      "title": "明溪县2024年度政府决算及财政收支附表",
+      "publisher": "明溪县财政局",
+      "url": "http://www.fjmx.gov.cn/zwgk/czzj/zfyjsgk/zfjsgk/202508/t20250819_2147551.htm"
+    },
+    "sanming-qingliu-2024-final": {
+      "title": "清流县2024年度政府决算及财政收支附表",
+      "publisher": "清流县财政局",
+      "url": "http://www.fjql.gov.cn/zwgk/czzj/zfyjsgk/zfjsgk/202510/t20251024_2163639.htm"
+    },
+    "sanming-ninghua-2024-final": {
+      "title": "宁化县2024年度政府决算及财政收支附表",
+      "publisher": "宁化县财政局",
+      "url": "http://www.fjnh.gov.cn/xxgk/czjs/zfyjsgk/zfjsgk/202508/t20250818_2147063.htm"
+    },
+    "sanming-datian-2024-final": {
+      "title": "大田县2024年度政府决算及财政收支附表",
+      "publisher": "大田县财政局",
+      "url": "http://www.datian.gov.cn/xxgk/czzj/bjzfczyjssgjf/zfjsgk/202511/t20251120_2170832.htm"
+    },
+    "sanming-youxi-2024-final": {
+      "title": "尤溪县2024年度政府决算及财政收支附表",
+      "publisher": "尤溪县财政局",
+      "url": "https://www.fjyx.gov.cn/zwgk/czzj/bjzfczyjs/202506/t20250619_2132207.htm"
+    },
+    "sanming-shaxian-2024-final": {
+      "title": "三明市沙县区2024年度政府决算及财政收支附表",
+      "publisher": "三明市沙县区财政局",
+      "url": "https://www.fjsx.gov.cn/zwgk/czzj/bjzfczyjssgjf/bjjs/202508/t20250819_2147690.htm"
+    },
+    "sanming-jiangle-2024-final": {
+      "title": "将乐县2024年度政府决算及财政收支附表",
+      "publisher": "将乐县财政局",
+      "url": "http://www.jiangle.gov.cn/zwgk/czzj/bjzfczyjssgjf/zfjs/202509/t20250908_2153121.htm"
+    },
+    "sanming-taining-2024-final": {
+      "title": "泰宁县2024年度政府决算及财政收支附表",
+      "publisher": "泰宁县财政局",
+      "url": "http://www.fjtn.gov.cn/zwgk/zdxxgk/czzj/zfyjsgk/zfjsgk/202508/t20250813_2146193.htm"
+    },
+    "sanming-jianning-2024-final": {
+      "title": "建宁县2024年度政府决算及财政收支附表",
+      "publisher": "建宁县财政局",
+      "url": "https://www.fjjn.gov.cn/zwgk/zdlyxxgk/czzj_1/yjsgk/zfyjsgk/zfjsgk/202508/t20250819_2147659.htm"
+    },
+    "sanming-yongan-2024-final": {
+      "title": "永安市2024年度政府决算及财政收支附表",
+      "publisher": "永安市财政局",
+      "url": "https://www.ya.gov.cn/zwgk/czzj/bjzfczyjssgjf/jsgk/202508/t20250819_2147536.htm"
+    },
+    "sanming-jiangle-2025-final": {
+      "title": "将乐县2025年度政府决算公开",
+      "publisher": "将乐县财政局",
+      "url": "http://www.jiangle.gov.cn/zwgk/czzj/bjzfczyjssgjf/zfjs/202611/t20261109_2334779.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 350403,
+      "year": 2024,
+      "source": "sanming-sanyuan-2024-final",
+      "locator": "附件1决算收支表第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 108416,
+      "taxRevenueWan": 76914,
+      "nonTaxRevenueWan": 31502,
+      "budgetExpenditureWan": 260176,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350421,
+      "year": 2024,
+      "source": "sanming-mingxi-2024-final",
+      "locator": "决算收支公开表格第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 46157,
+      "taxRevenueWan": 30422,
+      "nonTaxRevenueWan": 15735,
+      "budgetExpenditureWan": 185930,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350423,
+      "year": 2024,
+      "source": "sanming-qingliu-2024-final",
+      "locator": "附件2收支工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56964,
+      "taxRevenueWan": 34240,
+      "nonTaxRevenueWan": 22724,
+      "budgetExpenditureWan": 209168,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350424,
+      "year": 2024,
+      "source": "sanming-ninghua-2024-final",
+      "locator": "附件1财政决算工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 79962,
+      "taxRevenueWan": 48785,
+      "nonTaxRevenueWan": 31177,
+      "budgetExpenditureWan": 328167,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350425,
+      "year": 2024,
+      "source": "sanming-datian-2024-final",
+      "locator": "决算收支工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 81678,
+      "taxRevenueWan": 52618,
+      "nonTaxRevenueWan": 29060,
+      "budgetExpenditureWan": 355940,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350426,
+      "year": 2024,
+      "source": "sanming-youxi-2024-final",
+      "locator": "附件1决算收支工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 95738,
+      "taxRevenueWan": 53430,
+      "nonTaxRevenueWan": 42308,
+      "budgetExpenditureWan": 381827,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350427,
+      "year": 2024,
+      "source": "sanming-shaxian-2024-final",
+      "locator": "附件1财政决算工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 111607,
+      "taxRevenueWan": 57524,
+      "nonTaxRevenueWan": 54083,
+      "budgetExpenditureWan": 303585,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350428,
+      "year": 2024,
+      "source": "sanming-jiangle-2024-final",
+      "locator": "《2024年度政府决算公开》附表4-1、4-2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74593,
+      "taxRevenueWan": 41811,
+      "nonTaxRevenueWan": 32782,
+      "budgetExpenditureWan": 267114,
+      "note": "决算附表4-1收入小计76881万元与分项不符。完整税种、非税项目各自加总为41811、32782万元，二者相加74593万元与省、市统计年鉴的地方预算收入相符。"
+    },
+    {
+      "code": 350429,
+      "year": 2024,
+      "source": "sanming-taining-2024-final",
+      "locator": "附件1《2024年度预决算公开》附表4-1、4-2，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40917,
+      "taxRevenueWan": 26448,
+      "nonTaxRevenueWan": 14469,
+      "budgetExpenditureWan": 213983,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350430,
+      "year": 2024,
+      "source": "sanming-jianning-2024-final",
+      "locator": "决算工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35052,
+      "taxRevenueWan": 18285,
+      "nonTaxRevenueWan": 16767,
+      "budgetExpenditureWan": 220193,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350481,
+      "year": 2024,
+      "source": "sanming-yongan-2024-final",
+      "locator": "决算工作簿第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 202423,
+      "taxRevenueWan": 98119,
+      "nonTaxRevenueWan": 104304,
+      "budgetExpenditureWan": 472742,
+      "note": "全辖收支与福建省统计年鉴及三明市统计年鉴（2025）分区县表对应行一致。"
+    },
+    {
+      "code": 350421,
+      "year": 2024,
+      "source": "sanming-mingxi-2024-final",
+      "locator": "本级一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 35644,
+      "taxRevenueWan": 20021,
+      "nonTaxRevenueWan": 15623,
+      "budgetExpenditureWan": 155485,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350423,
+      "year": 2024,
+      "source": "sanming-qingliu-2024-final",
+      "locator": "本级一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 56964,
+      "taxRevenueWan": 34240,
+      "nonTaxRevenueWan": 22724,
+      "budgetExpenditureWan": 185887,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350424,
+      "year": 2024,
+      "source": "sanming-ninghua-2024-final",
+      "locator": "本级一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 79962,
+      "taxRevenueWan": 48785,
+      "nonTaxRevenueWan": 31177,
+      "budgetExpenditureWan": 300138,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350425,
+      "year": 2024,
+      "source": "sanming-datian-2024-final",
+      "locator": "本级一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 80411,
+      "taxRevenueWan": 51351,
+      "nonTaxRevenueWan": 29060,
+      "budgetExpenditureWan": 328571,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350426,
+      "year": 2024,
+      "source": "sanming-youxi-2024-final",
+      "locator": "本级一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 95738,
+      "taxRevenueWan": 53430,
+      "nonTaxRevenueWan": 42308,
+      "budgetExpenditureWan": 349334,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350429,
+      "year": 2024,
+      "source": "sanming-taining-2024-final",
+      "locator": "《关于2024年县本级财政决算的报告》第3页第二部分县本级收支决算",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 40564,
+      "taxRevenueWan": 26448,
+      "nonTaxRevenueWan": 14116,
+      "budgetExpenditureWan": 187354,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350430,
+      "year": 2024,
+      "source": "sanming-jianning-2024-final",
+      "locator": "本级一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 35052,
+      "taxRevenueWan": 18285,
+      "nonTaxRevenueWan": 16767,
+      "budgetExpenditureWan": 208055,
+      "note": "附表或决算报告另列县本级财政范围。"
+    },
+    {
+      "code": 350426,
+      "year": 2023,
+      "source": "sanming-youxi-2024-final",
+      "locator": "附件1决算收支工作簿第1、2表，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 94360,
+      "taxRevenueWan": 55403,
+      "nonTaxRevenueWan": 38957,
+      "budgetExpenditureWan": 362905
+    },
+    {
+      "code": 350426,
+      "year": 2023,
+      "source": "sanming-youxi-2024-final",
+      "locator": "附件1决算收支工作簿第3、4表，上年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 94360,
+      "taxRevenueWan": 55403,
+      "nonTaxRevenueWan": 38957,
+      "budgetExpenditureWan": 334181
+    },
+    {
+      "code": 350429,
+      "year": 2023,
+      "source": "sanming-taining-2024-final",
+      "locator": "县本级财政决算报告第3页同口径上年增减额",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 37137,
+      "taxRevenueWan": 25056,
+      "nonTaxRevenueWan": 12081,
+      "budgetExpenditureWan": 148859,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_amount_difference",
+      "note": "由原报告的四项精确增额还原此前一年本级金额。"
+    },
+    {
+      "code": 350430,
+      "year": 2023,
+      "source": "sanming-jianning-2024-final",
+      "locator": "决算工作簿第1、2表，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 34648,
+      "taxRevenueWan": 20285,
+      "nonTaxRevenueWan": 14363,
+      "budgetExpenditureWan": 194444
+    },
+    {
+      "code": 350428,
+      "year": 2025,
+      "source": "sanming-jiangle-2025-final",
+      "locator": "附件《2025年度政府决算公开》附表4-1、4-2，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 77177,
+      "taxRevenueWan": 37692,
+      "nonTaxRevenueWan": 39485,
+      "budgetExpenditureWan": 262087,
+      "note": "采用表头标明2025年的收入、支出表，目录年份为2023，说明文件支出数与附表不一致。两表收支与福建统计年鉴2026完全一致。"
+    }
+  ]
+}

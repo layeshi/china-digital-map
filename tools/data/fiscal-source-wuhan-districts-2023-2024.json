@@ -1,0 +1,267 @@
+{
+  "sources": {
+    "wuhan-2024-final": {
+      "title": "武汉市财政决算",
+      "publisher": "武汉市财政局",
+      "url": "https://czj.wuhan.gov.cn/FBJD/XXGKML/CZGK/CZYJS/202509/t20250915_2647501.html"
+    },
+    "wuhan-jiangan-2024-final": {
+      "title": "武汉市江岸区财政决算",
+      "publisher": "武汉市江岸区财政局",
+      "url": "https://www.jiangan.gov.cn/jaxxw/zfxxgk/fdzdgk/czzjxx_41391/qbjyjsjsgjfyjsxxgk_41392/czjs/202509/t20250930_2655768.shtml"
+    },
+    "wuhan-jianghan-2024-final": {
+      "title": "武汉市江汉区财政决算",
+      "publisher": "武汉市江汉区财政局",
+      "url": "https://www.jianghan.gov.cn/yjs/2025/qjzfyjsgk/sndjs_87452/202510/t20251016_2660780.shtml"
+    },
+    "wuhan-qiaokou-2024-final": {
+      "title": "武汉市硚口区财政决算",
+      "publisher": "武汉市硚口区财政局",
+      "url": "https://www.qiaokou.gov.cn/xxgk/czysjs/czyjs/2025/202510/t20251011_2658407.shtml"
+    },
+    "wuhan-hanyang-2024-final": {
+      "title": "武汉市汉阳区财政决算",
+      "publisher": "武汉市汉阳区财政局",
+      "url": "https://www.hanyang.gov.cn/zwgk_38/xxgkml/czzj/czyjs/qjczyjs/202510/t20251013_2659578.shtml"
+    },
+    "wuhan-wuchang-2023-final": {
+      "title": "武汉市武昌区财政决算",
+      "publisher": "武汉市武昌区财政局",
+      "url": "https://www.wuchang.gov.cn/ydd/sy_30000/xxgk_30003/czxx_30862/202410/t20241014_2468516.html"
+    },
+    "wuhan-hongshan-2024-final": {
+      "title": "武汉市洪山区财政决算",
+      "publisher": "武汉市洪山区财政局",
+      "url": "https://www.hongshan.gov.cn/xxgk/jbxxgk/czxx/czbg/202509/P020250908409689426097.pdf"
+    },
+    "wuhan-dongxihu-2024-final": {
+      "title": "武汉市东西湖区财政决算",
+      "publisher": "武汉市东西湖区财政局",
+      "url": "https://www.dxh.gov.cn/ZWGK/QZFXXGKML/CZGK/CZYJS_devsavepath/cz_jusuan/202510/t20251016_2660866.shtml"
+    },
+    "wuhan-caidian-2024-final": {
+      "title": "武汉市蔡甸区财政决算",
+      "publisher": "武汉市蔡甸区财政局",
+      "url": "https://www.caidian.gov.cn/qgdwxxgk/qjbm/czj_21859/czzw_21861/czyjs/202511/t20251111_2675137.shtml"
+    },
+    "wuhan-jiangxia-2024-final": {
+      "title": "武汉市江夏区财政决算",
+      "publisher": "武汉市江夏区财政局",
+      "url": "https://www.jiangxia.gov.cn/xxgk_22343/xxgkml_22349/cwgk_22359/zfysjsxxgk_22428/202508/P020250829558238366350.pdf"
+    },
+    "wuhan-huangpi-2024-final": {
+      "title": "武汉市黄陂区财政决算",
+      "publisher": "武汉市黄陂区财政局",
+      "url": "https://www.huangpi.gov.cn/fbjd_33/xxgkml/czzj/czyjs_mh/czyjs/202510/t20251021_2663256.html"
+    },
+    "wuhan-xinzhou-2024-final": {
+      "title": "武汉市新洲区财政决算",
+      "publisher": "武汉市新洲区财政局",
+      "url": "https://www.whxinzhou.gov.cn/xxgk_29/xxgkml/czzj/czyjs/202510/t20251014_2659761.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 420100,
+      "year": 2024,
+      "source": "wuhan-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表 1、2，全市",
+      "budgetRevenueWan": 16673101,
+      "taxRevenueWan": 12235595,
+      "nonTaxRevenueWan": 4437506,
+      "budgetExpenditureWan": 24808962,
+      "taxGrowthPct": -5.8
+    },
+    {
+      "code": 420100,
+      "year": 2024,
+      "source": "wuhan-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表 3、4，市本级",
+      "budgetRevenueWan": 4258069,
+      "taxRevenueWan": 2637872,
+      "nonTaxRevenueWan": 1620197,
+      "budgetExpenditureWan": 11403009,
+      "taxGrowthPct": -1.0
+    },
+    {
+      "code": 420102,
+      "year": 2024,
+      "source": "wuhan-jiangan-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收支决算公开表格，表一、表二",
+      "budgetRevenueWan": 1219599,
+      "taxRevenueWan": 1148460,
+      "nonTaxRevenueWan": 71139,
+      "budgetExpenditureWan": 834224,
+      "note": "按 2024 年决算的财政管理范围收录，长江新区收入划转影响跨年可比性。"
+    },
+    {
+      "code": 420103,
+      "year": 2024,
+      "source": "wuhan-jianghan-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件 1、2，一般公共预算收支决算表",
+      "budgetRevenueWan": 1110871,
+      "taxRevenueWan": 963548,
+      "nonTaxRevenueWan": 147323,
+      "budgetExpenditureWan": 802045,
+      "note": "收入表合计单元格空白，按原表所列税收、非税两项加总。",
+      "taxGrowthPct": -3.4
+    },
+    {
+      "code": 420104,
+      "year": 2023,
+      "source": "wuhan-qiaokou-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表 1 的 2023 年决算数列",
+      "budgetRevenueWan": 587117,
+      "taxRevenueWan": 501450,
+      "nonTaxRevenueWan": 85667
+    },
+    {
+      "code": 420104,
+      "year": 2024,
+      "source": "wuhan-qiaokou-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表 1、3，全区",
+      "budgetRevenueWan": 595082,
+      "taxRevenueWan": 444014,
+      "nonTaxRevenueWan": 151068,
+      "budgetExpenditureWan": 550920
+    },
+    {
+      "code": 420105,
+      "year": 2024,
+      "source": "wuhan-hanyang-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "区级财政总决算报表，表一、表二",
+      "budgetRevenueWan": 1143869,
+      "taxRevenueWan": 781932,
+      "nonTaxRevenueWan": 361937,
+      "budgetExpenditureWan": 1002365
+    },
+    {
+      "code": 420106,
+      "year": 2023,
+      "source": "wuhan-wuchang-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表一 一般公共预算收入决算表、表三 一般公共预算支出决算表",
+      "budgetRevenueWan": 1371160,
+      "taxRevenueWan": 1239501,
+      "nonTaxRevenueWan": 131659,
+      "budgetExpenditureWan": 1152398,
+      "taxGrowthPct": -2.1
+    },
+    {
+      "code": 420111,
+      "year": 2024,
+      "source": "wuhan-hongshan-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政收支决算报告，第 1–2 页，表 1、表 2",
+      "budgetRevenueWan": 1080677,
+      "taxRevenueWan": 875342,
+      "budgetExpenditureWan": 935476,
+      "taxGrowthPct": -10.4
+    },
+    {
+      "code": 420112,
+      "year": 2024,
+      "source": "wuhan-dongxihu-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表 1、2，一般公共预算收支",
+      "budgetRevenueWan": 1277179,
+      "taxRevenueWan": 1044707,
+      "nonTaxRevenueWan": 232472,
+      "budgetExpenditureWan": 1210386
+    },
+    {
+      "code": 420114,
+      "year": 2023,
+      "source": "wuhan-caidian-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附表一、二，上年决算数",
+      "budgetRevenueWan": 380970,
+      "taxRevenueWan": 305786,
+      "nonTaxRevenueWan": 75184,
+      "budgetExpenditureWan": 686394,
+      "note": "税收收入按区分享部分计，与地方一般公共预算收入同一范围。"
+    },
+    {
+      "code": 420114,
+      "year": 2024,
+      "source": "wuhan-caidian-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附表一、二，2024 年决算数",
+      "budgetRevenueWan": 471774,
+      "taxRevenueWan": 271537,
+      "nonTaxRevenueWan": 200237,
+      "budgetExpenditureWan": 782809,
+      "note": "税收收入按区分享部分计，与地方一般公共预算收入同一范围。"
+    },
+    {
+      "code": 420115,
+      "year": 2023,
+      "source": "wuhan-jiangxia-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表 1、2，上年决算数",
+      "budgetRevenueWan": 821247,
+      "taxRevenueWan": 620697,
+      "nonTaxRevenueWan": 200550,
+      "budgetExpenditureWan": 1367092
+    },
+    {
+      "code": 420115,
+      "year": 2024,
+      "source": "wuhan-jiangxia-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表 1、2，2024 年决算数",
+      "budgetRevenueWan": 858088,
+      "taxRevenueWan": 548798,
+      "nonTaxRevenueWan": 309290,
+      "budgetExpenditureWan": 1379960
+    },
+    {
+      "code": 420116,
+      "year": 2024,
+      "source": "wuhan-huangpi-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算表 1、2，一般公共预算收支",
+      "budgetRevenueWan": 687787,
+      "taxRevenueWan": 401719,
+      "nonTaxRevenueWan": 286068,
+      "budgetExpenditureWan": 1284066,
+      "note": "按 2024 年决算的财政管理范围收录，长江新区收入划转影响跨年可比性。"
+    },
+    {
+      "code": 420117,
+      "year": 2024,
+      "source": "wuhan-xinzhou-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件 6、7，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 264150,
+      "taxRevenueWan": 163751,
+      "nonTaxRevenueWan": 100399,
+      "budgetExpenditureWan": 1046704,
+      "note": "按 2024 年决算的财政管理范围收录，长江新区收入划转影响跨年可比性。"
+    }
+  ]
+}

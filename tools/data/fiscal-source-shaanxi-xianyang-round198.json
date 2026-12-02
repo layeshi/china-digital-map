@@ -1,0 +1,624 @@
+{
+  "sources": {
+    "shaanxi-round198-qindu-2023": {
+      "title": "秦都区2023年国民经济和社会发展统计公报",
+      "publisher": "秦都区统计局",
+      "url": "https://www.snqindu.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202404/t20240423_1759094.html"
+    },
+    "shaanxi-round198-qindu-2024": {
+      "title": "秦都区2024年国民经济和社会发展统计公报",
+      "publisher": "秦都区统计局",
+      "url": "https://www.snqindu.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202504/t20250422_1950105.html"
+    },
+    "shaanxi-round198-weicheng-2023": {
+      "title": "渭城区2023年财政决算公开",
+      "publisher": "渭城区财政局",
+      "url": "https://www.weic.gov.cn/zfxxgk/fdzdgknr/zdly/czxx/czyjsjsgjf/qjczyjs/202408/t20240812_1798911.html"
+    },
+    "shaanxi-round198-weicheng-2024": {
+      "title": "渭城区2024年财政决算公开",
+      "publisher": "渭城区财政局",
+      "url": "https://www.weic.gov.cn/zfxxgk/fdzdgknr/zdly/czxx/czyjsjsgjf/qjczyjs/202506/t20250623_1979362.html"
+    },
+    "shaanxi-round198-weicheng-2025": {
+      "title": "渭城区2025年财政决算公开",
+      "publisher": "渭城区财政局",
+      "url": "https://www.weic.gov.cn/zfxxgk/fdzdgknr/zdly/czxx/czyjsjsgjf/qjczyjs/202607/t20260709_2099892.html"
+    },
+    "shaanxi-round198-sanyuan-2023": {
+      "title": "三原县2023年国民经济和社会发展统计公报",
+      "publisher": "三原县统计局",
+      "url": "https://www.snsanyuan.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202605/t20260521_2087251.html"
+    },
+    "shaanxi-round198-sanyuan-2024": {
+      "title": "三原县2024年国民经济和社会发展统计公报",
+      "publisher": "三原县统计局",
+      "url": "https://www.snsanyuan.gov.cn/zfxxgk/fdzdgknr/tjxx/202507/t20250725_1994778.html"
+    },
+    "shaanxi-round198-sanyuan-2025": {
+      "title": "三原县2025年国民经济和社会发展统计公报",
+      "publisher": "三原县统计局",
+      "url": "https://www.snsanyuan.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202605/t20260521_2087260.html"
+    },
+    "shaanxi-round198-jingyang-2024": {
+      "title": "泾阳县2024年财政决算公开",
+      "publisher": "泾阳县财政局",
+      "url": "https://www.snjingyang.gov.cn/zfxxgk/fdzdgknr/czxx/xzfyjsgk/xzfjs/202511/t20251104_2030252.html"
+    },
+    "shaanxi-round198-jingyang-2025": {
+      "title": "泾阳县2025年财政决算公开",
+      "publisher": "泾阳县财政局",
+      "url": "https://www.snjingyang.gov.cn/zfxxgk/fdzdgknr/czxx/xzfyjsgk/xzfjs/202610/t20261021_2131206.html"
+    },
+    "shaanxi-round198-qianxian-2023": {
+      "title": "乾县2023年财政决算公开",
+      "publisher": "乾县财政局",
+      "url": "https://www.snqianxian.gov.cn/zfxxgk/fdzdgknr/czgk/czjs/zfjs/202411/t20241129_1882912.html"
+    },
+    "shaanxi-round198-qianxian-2024": {
+      "title": "乾县2024年财政决算公开",
+      "publisher": "乾县财政局",
+      "url": "https://www.snqianxian.gov.cn/zfxxgk/fdzdgknr/czgk/czjs/zfjs/202511/t20251117_2033660.html"
+    },
+    "shaanxi-round198-qianxian-2025": {
+      "title": "乾县2025年财政决算公开",
+      "publisher": "乾县财政局",
+      "url": "https://www.snqianxian.gov.cn/zfxxgk/fdzdgknr/czgk/czjs/zfjs/202610/t20261020_2130894.html"
+    },
+    "shaanxi-round198-liquan-2023": {
+      "title": "礼泉县2023年国民经济和社会发展统计公报",
+      "publisher": "礼泉县统计局",
+      "url": "https://www.liquan.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202408/t20240802_1795658.html"
+    },
+    "shaanxi-round198-liquan-2024": {
+      "title": "礼泉县2024年国民经济和社会发展统计公报",
+      "publisher": "礼泉县统计局",
+      "url": "https://www.liquan.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202504/t20250407_1942467.html"
+    },
+    "shaanxi-round198-liquan-2025": {
+      "title": "礼泉县2025年国民经济和社会发展统计公报",
+      "publisher": "礼泉县统计局",
+      "url": "https://www.liquan.gov.cn/zfxxgk/fdzdgknr/tjxx/tjgb/202605/t20260507_2083260.html"
+    },
+    "shaanxi-round198-yongshou-2024": {
+      "title": "永寿县2024年财政决算公开",
+      "publisher": "永寿县财政局",
+      "url": "https://www.yongshou.gov.cn/zfxxgk/fdzdgknr/czxx/czxx_18121/202510/t20251028_2028040.html"
+    },
+    "shaanxi-round198-yongshou-2025": {
+      "title": "永寿县2025年全年预算执行",
+      "publisher": "永寿县财政局",
+      "url": "https://www.yongshou.gov.cn/zfxxgk/fdzdgknr/czxx/czxx_18121/202604/t20260417_2078817.html"
+    },
+    "shaanxi-round198-changwu-2023": {
+      "title": "长武县2023年财政决算公开",
+      "publisher": "长武县财政局",
+      "url": "https://www.changwu.gov.cn/zfxxgk/fdzdgk/zdly/czxx/zfyjsjsgjf/jsjsgjf/2023n/202502/t20250211_1913022.html"
+    },
+    "shaanxi-round198-changwu-2024": {
+      "title": "长武县2024年全年预算执行",
+      "publisher": "长武县财政局",
+      "url": "https://www.changwu.gov.cn/zfxxgk/fdzdgk/zdly/czxx/zfyjsjsgjf/ysjsgjf/2025n/202504/t20250429_1954786.html"
+    },
+    "shaanxi-round198-changwu-2025": {
+      "title": "长武县2025年全年预算执行",
+      "publisher": "长武县财政局",
+      "url": "https://www.changwu.gov.cn/zfxxgk/fdzdgk/zdly/czxx/zfyjsjsgjf/ysjsgjf/2026n/202604/t20260427_2080978.html"
+    },
+    "shaanxi-round198-xunyi-2023": {
+      "title": "旬邑县2023年财政决算公开",
+      "publisher": "旬邑县财政局",
+      "url": "https://www.snxunyi.gov.cn/zfxxgk/czzj_21562/xjyjsjsgjf_21563/202412/t20241209_1886502.html"
+    },
+    "shaanxi-round198-xunyi-2024": {
+      "title": "旬邑县2024年财政决算公开",
+      "publisher": "旬邑县财政局",
+      "url": "https://www.snxunyi.gov.cn/zfxxgk/czzj_21562/xjyjsjsgjf_21563/202512/t20251215_2042244.html"
+    },
+    "shaanxi-round198-chunhua-2024": {
+      "title": "淳化县2024年全年预算执行",
+      "publisher": "淳化县财政局",
+      "url": "https://www.snchunhua.gov.cn/zfxxgk/fdzdgknr/czgk/xjyjsjsgjf/202504/t20250425_1951950.html"
+    },
+    "shaanxi-round198-chunhua-2025": {
+      "title": "淳化县2025年财政决算公开",
+      "publisher": "淳化县财政局",
+      "url": "https://www.snchunhua.gov.cn/zfxxgk/fdzdgknr/czgk/xjyjsjsgjf/202611/t20261118_2140225.html"
+    },
+    "shaanxi-round198-wugong-2023": {
+      "title": "武功县2023年财政决算公开",
+      "publisher": "武功县财政局",
+      "url": "https://www.wugong.gov.cn/gk/fdzdgknr/czxx/zfjsgk/202410/t20241008_1817438.html"
+    },
+    "shaanxi-round198-wugong-2024": {
+      "title": "武功县2024年财政决算公开",
+      "publisher": "武功县财政局",
+      "url": "https://www.wugong.gov.cn/gk/fdzdgknr/czxx/zfjsgk/202510/t20251016_2024186.html"
+    },
+    "shaanxi-round198-wugong-2025": {
+      "title": "武功县2025年财政决算公开",
+      "publisher": "武功县财政局",
+      "url": "https://www.wugong.gov.cn/gk/fdzdgknr/czxx/zfjsgk/202611/t20261103_2135767.html"
+    },
+    "shaanxi-round198-xingping-2023": {
+      "title": "兴平市2023年财政决算公开",
+      "publisher": "兴平市财政局",
+      "url": "https://www.snxingping.gov.cn/zwgk/fdzdgknr/zzjg/szfzcbm_16644/czj_16650/zdly_16658/czysjs/202412/t20241218_1890382.html"
+    },
+    "shaanxi-round198-xingping-2024": {
+      "title": "兴平市2024年财政决算公开",
+      "publisher": "兴平市财政局",
+      "url": "https://www.snxingping.gov.cn/zwgk/fdzdgknr/zzjg/szfzcbm_16644/czj_16650/zdly_16658/czysjs/202512/t20251231_2048501.html"
+    },
+    "shaanxi-round198-xingping-2025": {
+      "title": "兴平市2025年全年预算执行",
+      "publisher": "兴平市财政局",
+      "url": "https://www.snxingping.gov.cn/zwgk/fdzdgknr/zzjg/szfzcbm_16644/czj_16650/zdly_16658/czysjs/202604/t20260427_2080765.html"
+    },
+    "shaanxi-round198-binzhou-2023": {
+      "title": "彬州市2023年财政决算公开",
+      "publisher": "彬州市财政局",
+      "url": "https://www.snbinzhou.gov.cn/zwgk/fdzdgknr/czxx/ysjs/202411/t20241112_1834784.html"
+    },
+    "shaanxi-round198-binzhou-2024": {
+      "title": "彬州市2024年财政决算公开",
+      "publisher": "彬州市财政局",
+      "url": "https://www.snbinzhou.gov.cn/zwgk/fdzdgknr/czxx/ysjs/202510/t20251024_2026945.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 610402,
+      "year": 2023,
+      "source": "shaanxi-round198-qindu-2023",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第五节财政税收",
+      "note": "区财政范围。高新区及西咸新区单列，支出在该公报中概称财政支出。",
+      "budgetRevenueWan": 118600,
+      "taxRevenueWan": 82300,
+      "nonTaxRevenueWan": 36300,
+      "roundingWan": 100
+    },
+    {
+      "code": 610402,
+      "year": 2024,
+      "source": "shaanxi-round198-qindu-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第五节财政税收",
+      "note": "区财政范围。三个收入金额均按0.1亿元披露，分项与总额有舍入差。高新区及西咸新区单列。",
+      "budgetRevenueWan": 106000,
+      "taxRevenueWan": 73000,
+      "nonTaxRevenueWan": 32000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 610404,
+      "year": 2023,
+      "source": "shaanxi-round198-weicheng-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算正文收入分类一般公共预算收支及工作簿表1、2",
+      "note": "采用区财政收支，西咸新区托管片区单列。",
+      "budgetRevenueWan": 60291,
+      "taxRevenueWan": 34057,
+      "nonTaxRevenueWan": 26234,
+      "budgetExpenditureWan": 188958
+    },
+    {
+      "code": 610404,
+      "year": 2024,
+      "source": "shaanxi-round198-weicheng-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算正文收入分类一般公共预算收支及工作簿表1、2",
+      "note": "采用区财政收支，西咸新区托管片区单列。",
+      "budgetRevenueWan": 63967,
+      "taxRevenueWan": 37771,
+      "nonTaxRevenueWan": 26196,
+      "budgetExpenditureWan": 183270
+    },
+    {
+      "code": 610404,
+      "year": 2025,
+      "source": "shaanxi-round198-weicheng-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算正文收入分类一般公共预算收支及工作簿表1、2",
+      "note": "采用区财政收支，西咸新区托管片区单列。",
+      "budgetRevenueWan": 53114,
+      "taxRevenueWan": 34219,
+      "nonTaxRevenueWan": 18895,
+      "budgetExpenditureWan": 179668
+    },
+    {
+      "code": 610422,
+      "year": 2023,
+      "source": "shaanxi-round198-sanyuan-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政金融部分一般预算收入段",
+      "note": "全县一般公共预算收入、税收和非税按亿元发布；支出概称财政支出，留原有出处。",
+      "budgetRevenueWan": 57700,
+      "taxRevenueWan": 43900,
+      "nonTaxRevenueWan": 13800,
+      "roundingWan": 100
+    },
+    {
+      "code": 610422,
+      "year": 2024,
+      "source": "shaanxi-round198-sanyuan-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政金融部分一般预算收入段",
+      "note": "全县一般公共预算收入、税收和非税按亿元发布；支出概称财政支出，留原有出处。",
+      "budgetRevenueWan": 60800,
+      "taxRevenueWan": 44600,
+      "nonTaxRevenueWan": 16200,
+      "roundingWan": 100
+    },
+    {
+      "code": 610422,
+      "year": 2025,
+      "source": "shaanxi-round198-sanyuan-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政金融部分一般预算收入段",
+      "note": "全县一般公共预算收入、税收和非税按亿元发布；支出概称财政支出，留原有出处。",
+      "budgetRevenueWan": 55000,
+      "taxRevenueWan": 39400,
+      "nonTaxRevenueWan": 15600,
+      "roundingWan": 100
+    },
+    {
+      "code": 610423,
+      "year": 2023,
+      "source": "shaanxi-round198-jingyang-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表表一、表二上年决算列",
+      "note": "取泾阳县财政范围。西咸新区托管崇文镇等范围另列。",
+      "budgetRevenueWan": 76564,
+      "taxRevenueWan": 22425,
+      "nonTaxRevenueWan": 54139,
+      "budgetExpenditureWan": 328309
+    },
+    {
+      "code": 610423,
+      "year": 2024,
+      "source": "shaanxi-round198-jingyang-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表表一、表二当年决算列",
+      "note": "取泾阳县财政范围。西咸新区托管崇文镇等范围另列。",
+      "budgetRevenueWan": 33341,
+      "taxRevenueWan": 23386,
+      "nonTaxRevenueWan": 9955,
+      "budgetExpenditureWan": 303739
+    },
+    {
+      "code": 610423,
+      "year": 2025,
+      "source": "shaanxi-round198-jingyang-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表表一、表二当年决算列",
+      "note": "取泾阳县财政范围。西咸新区托管崇文镇等范围另列。",
+      "budgetRevenueWan": 35761,
+      "taxRevenueWan": 21280,
+      "nonTaxRevenueWan": 14481,
+      "budgetExpenditureWan": 311201
+    },
+    {
+      "code": 610424,
+      "year": 2023,
+      "source": "shaanxi-round198-qianxian-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报表一般公共预算收入、支出决算总表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 24328,
+      "taxRevenueWan": 17967,
+      "nonTaxRevenueWan": 6361,
+      "budgetExpenditureWan": 392001
+    },
+    {
+      "code": 610424,
+      "year": 2024,
+      "source": "shaanxi-round198-qianxian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报表一般公共预算收入、支出决算总表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 24449,
+      "taxRevenueWan": 18997,
+      "nonTaxRevenueWan": 5452,
+      "budgetExpenditureWan": 410716
+    },
+    {
+      "code": 610424,
+      "year": 2025,
+      "source": "shaanxi-round198-qianxian-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报表一般公共预算收入、支出决算总表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 22224,
+      "taxRevenueWan": 14701,
+      "nonTaxRevenueWan": 7523,
+      "budgetExpenditureWan": 416519
+    },
+    {
+      "code": 610425,
+      "year": 2023,
+      "source": "shaanxi-round198-liquan-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "官方公报财政和金融段",
+      "note": "全县财政数据，公报明确支出为一般公共预算。政府决算原表待核。",
+      "budgetRevenueWan": 31545,
+      "taxRevenueWan": 22661,
+      "nonTaxRevenueWan": 8884,
+      "budgetExpenditureWan": 377126
+    },
+    {
+      "code": 610425,
+      "year": 2024,
+      "source": "shaanxi-round198-liquan-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "官方公报财政和金融段",
+      "note": "全县财政数据，公报明确支出为一般公共预算。政府决算原表待核。",
+      "budgetRevenueWan": 32139,
+      "taxRevenueWan": 21812,
+      "nonTaxRevenueWan": 10327,
+      "budgetExpenditureWan": 369079
+    },
+    {
+      "code": 610425,
+      "year": 2025,
+      "source": "shaanxi-round198-liquan-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "官方公报财政和金融段",
+      "note": "全县财政数据，公报明确支出为一般公共预算。政府决算原表待核。",
+      "budgetRevenueWan": 29910,
+      "taxRevenueWan": 17997,
+      "nonTaxRevenueWan": 11913,
+      "budgetExpenditureWan": 383288
+    },
+    {
+      "code": 610426,
+      "year": 2023,
+      "source": "shaanxi-round198-yongshou-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年财政决算工作簿一般公共预算收、支决算表2023年决算列",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 7125,
+      "taxRevenueWan": 4556,
+      "nonTaxRevenueWan": 2569,
+      "budgetExpenditureWan": 210100
+    },
+    {
+      "code": 610426,
+      "year": 2024,
+      "source": "shaanxi-round198-yongshou-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年财政决算工作簿一般公共预算收、支决算表2024年决算列",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 11341,
+      "taxRevenueWan": 7934,
+      "nonTaxRevenueWan": 3407,
+      "budgetExpenditureWan": 223229
+    },
+    {
+      "code": 610426,
+      "year": 2025,
+      "source": "shaanxi-round198-yongshou-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "年度执行报告一般公共预算及第一项财政工作",
+      "note": "全年执行收入和支出；收入总额与报告所列地方税收之差为非税。",
+      "budgetRevenueWan": 10974,
+      "taxRevenueWan": 6529,
+      "budgetExpenditureWan": 224375
+    },
+    {
+      "code": 610428,
+      "year": 2023,
+      "source": "shaanxi-round198-changwu-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表工作簿表1、2",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 76557,
+      "taxRevenueWan": 60919,
+      "nonTaxRevenueWan": 15638,
+      "budgetExpenditureWan": 265309
+    },
+    {
+      "code": 610428,
+      "year": 2024,
+      "source": "shaanxi-round198-changwu-2024",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年执行附表工作簿表1第4、18、25行及报告第一部分",
+      "note": "收入附表执行实数，收入合计和支出与后发政府决算正文一致。",
+      "budgetRevenueWan": 79227,
+      "taxRevenueWan": 67057,
+      "nonTaxRevenueWan": 12170,
+      "budgetExpenditureWan": 270412
+    },
+    {
+      "code": 610428,
+      "year": 2025,
+      "source": "shaanxi-round198-changwu-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年执行附件PDF一般公共预算收入执行情况表及报告第一部分",
+      "note": "按全县全年执行值。",
+      "budgetRevenueWan": 82428,
+      "taxRevenueWan": 66099,
+      "nonTaxRevenueWan": 16329,
+      "budgetExpenditureWan": 273881
+    },
+    {
+      "code": 610429,
+      "year": 2023,
+      "source": "shaanxi-round198-xunyi-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表工作簿表1一般公共预算收支总表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 25931,
+      "taxRevenueWan": 21471,
+      "nonTaxRevenueWan": 4460,
+      "budgetExpenditureWan": 301485
+    },
+    {
+      "code": 610429,
+      "year": 2024,
+      "source": "shaanxi-round198-xunyi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表工作簿表1一般公共预算收支总表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 25144,
+      "taxRevenueWan": 18769,
+      "nonTaxRevenueWan": 6375,
+      "budgetExpenditureWan": 303603
+    },
+    {
+      "code": 610430,
+      "year": 2024,
+      "source": "shaanxi-round198-chunhua-2024",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算执行报告第一部分（一）",
+      "note": "取报告正文全县执行数。附表收入总额、非税各少1万元。报告的支出预计执行数由2025年报告的实际支出与增支额复核。",
+      "budgetRevenueWan": 15156,
+      "taxRevenueWan": 5436,
+      "nonTaxRevenueWan": 9720,
+      "budgetExpenditureWan": 252272
+    },
+    {
+      "code": 610430,
+      "year": 2025,
+      "source": "shaanxi-round198-chunhua-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2025年政府决算公开附件工作簿一般公共预算收支表",
+      "note": "公开页正文含全年执行情况，取同页所附决算工作簿实际列。",
+      "budgetRevenueWan": 12440,
+      "taxRevenueWan": 6325,
+      "nonTaxRevenueWan": 6115,
+      "budgetExpenditureWan": 262257
+    },
+    {
+      "code": 610431,
+      "year": 2023,
+      "source": "shaanxi-round198-wugong-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿表1、2及全县预算平衡表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 16962,
+      "taxRevenueWan": 12211,
+      "nonTaxRevenueWan": 4751,
+      "budgetExpenditureWan": 282144
+    },
+    {
+      "code": 610431,
+      "year": 2024,
+      "source": "shaanxi-round198-wugong-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿表1、2及全县预算平衡表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 18930,
+      "taxRevenueWan": 13880,
+      "nonTaxRevenueWan": 5050,
+      "budgetExpenditureWan": 298593
+    },
+    {
+      "code": 610431,
+      "year": 2025,
+      "source": "shaanxi-round198-wugong-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿表1、2及全县预算平衡表",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 22602,
+      "taxRevenueWan": 17157,
+      "nonTaxRevenueWan": 5445,
+      "budgetExpenditureWan": 317753
+    },
+    {
+      "code": 610481,
+      "year": 2023,
+      "source": "shaanxi-round198-xingping-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政报告正文地方公共财政预算收入、支出及平衡",
+      "note": "采用财政决算正文所列全市收支。",
+      "budgetRevenueWan": 48355,
+      "taxRevenueWan": 37450,
+      "nonTaxRevenueWan": 10905,
+      "budgetExpenditureWan": 384000
+    },
+    {
+      "code": 610481,
+      "year": 2024,
+      "source": "shaanxi-round198-xingping-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政报告正文地方公共财政预算收入、支出及平衡",
+      "note": "采用财政决算正文所列全市收支。",
+      "budgetRevenueWan": 50081,
+      "taxRevenueWan": 31256,
+      "nonTaxRevenueWan": 18825,
+      "budgetExpenditureWan": 380001
+    },
+    {
+      "code": 610481,
+      "year": 2025,
+      "source": "shaanxi-round198-xingping-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "财政报告正文地方公共财政预算收入、支出及平衡",
+      "note": "采用全年执行实际金额，收入总额与地方税收之差为非税。",
+      "budgetRevenueWan": 46899,
+      "taxRevenueWan": 32000,
+      "budgetExpenditureWan": 400913
+    },
+    {
+      "code": 610482,
+      "year": 2023,
+      "source": "shaanxi-round198-binzhou-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算工作簿录入01、02表及正文",
+      "note": "采用当年原表；2024年度预算安排列作比较的金额不替换2023年决算。",
+      "budgetRevenueWan": 172869,
+      "taxRevenueWan": 109549,
+      "nonTaxRevenueWan": 63320,
+      "budgetExpenditureWan": 430716
+    },
+    {
+      "code": 610482,
+      "year": 2024,
+      "source": "shaanxi-round198-binzhou-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿一般公共预算收支决算总表1第4、20、39行",
+      "note": "取全辖年度一般公共预算决算。",
+      "budgetRevenueWan": 130714,
+      "taxRevenueWan": 91766,
+      "nonTaxRevenueWan": 38948,
+      "budgetExpenditureWan": 349584
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "gd-foshan-stat-2024": {
+      "title": "2024年佛山市国民经济和社会发展统计公报",
+      "publisher": "佛山市统计局、国家统计局佛山调查队",
+      "url": "https://www.foshan.gov.cn/attachment/0/537/537176/6564843.pdf"
+    },
+    "gd-foshan-city-final-2024": {
+      "title": "2024年度佛山市本级政府决算公开",
+      "publisher": "佛山市财政局",
+      "url": "https://www.foshan.gov.cn/zwgk/zdly/czxx/czyjs/content/post_6786754.html"
+    },
+    "gd-zhuhai-prefecture-final-2024": {
+      "title": "关于珠海市2024年市本级决算草案的报告",
+      "publisher": "珠海市财政局",
+      "url": "https://caizheng.zhuhai.gov.cn/ztjj/yjsxxgk/zfjs/content/post_3832945.html"
+    },
+    "gd-zhaoqing-2025-yearbook-8-2": {
+      "title": "肇庆统计年鉴-2025，表8-2 地方一般公共预算收支基本情况",
+      "publisher": "肇庆市统计局",
+      "url": "https://www.zhaoqing.gov.cn/zqtjj/gkmlpt/content/3/3207/post_3207813.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440400,
+      "year": 2024,
+      "source": "gd-zhuhai-prefecture-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告第25页，全市财政总决算汇编",
+      "budgetRevenueWan": 4751600,
+      "taxRevenueWan": 2928700,
+      "budgetExpenditureWan": 6499800,
+      "nonTaxRevenueWan": 1822900,
+      "note": "报告正文以 0.01 亿元发布。",
+      "roundingWan": 100
+    },
+    {
+      "code": 440600,
+      "year": 2024,
+      "source": "gd-foshan-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报综合部分，全市地方一般公共预算收入及税收",
+      "budgetRevenueWan": 7670800,
+      "taxRevenueWan": 4390500,
+      "budgetExpenditureWan": 9199900,
+      "note": "收入和税收取公报，支出取同年度市级决算报告所载的全市数 919.99 亿元 https://www.foshan.gov.cn/attachment/0/565/565690/6786754.pdf 。",
+      "roundingWan": 100
+    },
+    {
+      "code": 440600,
+      "year": 2024,
+      "source": "gd-foshan-city-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件第14—15页，本级一般公共预算收入和支出",
+      "budgetRevenueWan": 1497090,
+      "taxRevenueWan": 1114856,
+      "budgetExpenditureWan": 1645678,
+      "nonTaxRevenueWan": 382234
+    },
+    {
+      "code": 441200,
+      "year": 2023,
+      "source": "gd-zhaoqing-2025-yearbook-8-2",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2 工作簿，2023年列",
+      "budgetRevenueWan": 1765644,
+      "taxRevenueWan": 779030,
+      "budgetExpenditureWan": 4169099,
+      "nonTaxRevenueWan": 986614
+    },
+    {
+      "code": 441200,
+      "year": 2024,
+      "source": "gd-zhaoqing-2025-yearbook-8-2",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2 工作簿，2024年列",
+      "budgetRevenueWan": 1889585,
+      "taxRevenueWan": 798095,
+      "budgetExpenditureWan": 4173434,
+      "nonTaxRevenueWan": 1091490
+    }
+  ]
+}

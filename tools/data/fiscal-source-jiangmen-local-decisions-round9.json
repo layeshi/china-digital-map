@@ -1,0 +1,264 @@
+{
+  "sources": {
+    "gd-440703-final-2024": {
+      "title": "2024年度江门市蓬江区政府决算",
+      "publisher": "江门市蓬江区财政局",
+      "url": "https://www.pjq.gov.cn/attachment/0/387/387133/3365836.pdf"
+    },
+    "gd-440704-final-2024": {
+      "title": "2024年度江门市江海区政府决算",
+      "publisher": "江门市江海区财政局",
+      "url": "http://www.jianghai.gov.cn/attachment/0/351/351764/3363764.pdf"
+    },
+    "gd-440705-final-2024": {
+      "title": "2024年度江门市新会区政府决算",
+      "publisher": "江门市新会区财政局",
+      "url": "https://www.xinhui.gov.cn/jmxhqczj/attachment/0/359/359795/3359019.pdf"
+    },
+    "gd-440781-final-2024": {
+      "title": "2024年度台山市政府决算",
+      "publisher": "台山市财政局",
+      "url": "https://www.cnts.gov.cn/attachment/0/351/351874/3362272.pdf"
+    },
+    "gd-440783-final-2024": {
+      "title": "2024年度开平市政府决算",
+      "publisher": "开平市财政局",
+      "url": "https://www.kaiping.gov.cn/kpszfw/zwgk/czgk/kpszfjsgk/content/post_3381386.html"
+    },
+    "gd-440784-final-2023": {
+      "title": "2023年度鹤山市政府决算",
+      "publisher": "鹤山市财政局",
+      "url": "https://www.heshan.gov.cn/jmhsczj/gkmlpt/content/3/3184/post_3184175.html"
+    },
+    "gd-440784-final-2024": {
+      "title": "2024年度鹤山市政府决算",
+      "publisher": "鹤山市财政局",
+      "url": "https://www.heshan.gov.cn/jmhsczj/gkmlpt/content/3/3379/post_3379213.html"
+    },
+    "gd-440784-final-2025": {
+      "title": "2025年度鹤山市政府决算",
+      "publisher": "鹤山市财政局",
+      "url": "https://www.heshan.gov.cn/jmhsczj/gkmlpt/content/3/3569/post_3569680.html"
+    },
+    "gd-440785-final-2023": {
+      "title": "2023年度恩平市政府决算",
+      "publisher": "恩平市财政局",
+      "url": "http://www.enping.gov.cn/epsczyjsgk/zfjs/content/post_3180889.html"
+    },
+    "gd-440785-final-2024": {
+      "title": "2024年度恩平市政府决算",
+      "publisher": "恩平市财政局",
+      "url": "http://www.enping.gov.cn/epsczyjsgk/zfjs/content/post_3379256.html"
+    },
+    "gd-440785-final-2025": {
+      "title": "2025年度恩平市政府决算",
+      "publisher": "恩平市财政局",
+      "url": "http://www.enping.gov.cn/epsczyjsgk/zfjs/content/post_3567568.html"
+    },
+    "jiangmen-2025-yearbook-13-2": {
+      "title": "江门统计年鉴2025，表13-2 全市地方一般公共预算收支情况",
+      "publisher": "江门市统计局、国家统计局江门调查队",
+      "url": "https://www.jiangmen.gov.cn/attachment/0/366/366753/3445439.pdf#page=4"
+    }
+  },
+  "rows": [
+    {
+      "code": 440700,
+      "year": 2023,
+      "source": "jiangmen-2025-yearbook-13-2",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表13-2，印刷页210，2023年列",
+      "budgetRevenueWan": 2771716,
+      "taxRevenueWan": 1693532,
+      "nonTaxRevenueWan": 1078184,
+      "taxRevenueMethod": "budget_revenue_minus_non_tax",
+      "budgetExpenditureWan": 4552353
+    },
+    {
+      "code": 440700,
+      "year": 2024,
+      "source": "jiangmen-2025-yearbook-13-2",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表13-2，印刷页210，2024年列",
+      "budgetRevenueWan": 2775992,
+      "taxRevenueWan": 1770778,
+      "nonTaxRevenueWan": 1005214,
+      "taxRevenueMethod": "budget_revenue_minus_non_tax",
+      "budgetExpenditureWan": 4563754
+    },
+    {
+      "code": 440703,
+      "year": 2024,
+      "source": "gd-440703-final-2024",
+      "locator": "决算附件 PDF 第22、24页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 312853,
+      "taxRevenueWan": 181166,
+      "nonTaxRevenueWan": 131687,
+      "budgetExpenditureWan": 396542
+    },
+    {
+      "code": 440704,
+      "year": 2024,
+      "source": "gd-440704-final-2024",
+      "locator": "决算附件 PDF 第18、19页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 150688,
+      "taxRevenueWan": 114682,
+      "nonTaxRevenueWan": 36006,
+      "budgetExpenditureWan": 211169,
+      "note": "报表原名《2024年江门高新区（江海区）政府决算公开》，保留其合署统计范围。"
+    },
+    {
+      "code": 440705,
+      "year": 2024,
+      "source": "gd-440705-final-2024",
+      "locator": "决算附件 PDF 第36、38页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 582148,
+      "taxRevenueWan": 289783,
+      "nonTaxRevenueWan": 292365,
+      "budgetExpenditureWan": 843451
+    },
+    {
+      "code": 440781,
+      "year": 2024,
+      "source": "gd-440781-final-2024",
+      "locator": "决算附件 PDF 第16、17页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 338291,
+      "taxRevenueWan": 167630,
+      "nonTaxRevenueWan": 170661,
+      "budgetExpenditureWan": 849929
+    },
+    {
+      "code": 440783,
+      "year": 2024,
+      "source": "gd-440783-final-2024",
+      "locator": "决算附件 PDF 第19、20页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 320386,
+      "taxRevenueWan": 156964,
+      "nonTaxRevenueWan": 163422,
+      "budgetExpenditureWan": 578443
+    },
+    {
+      "code": 440784,
+      "year": 2023,
+      "source": "gd-440784-final-2023",
+      "locator": "决算附件 PDF 第20、21页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 376968,
+      "taxRevenueWan": 211690,
+      "nonTaxRevenueWan": 165278,
+      "budgetExpenditureWan": 481153
+    },
+    {
+      "code": 440784,
+      "year": 2023,
+      "source": "gd-440784-final-2023",
+      "locator": "决算附件 PDF 第6—7页，市本级预算收支执行情况",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 262205,
+      "taxRevenueWan": 113349,
+      "nonTaxRevenueWan": 148856,
+      "budgetExpenditureWan": 351669
+    },
+    {
+      "code": 440784,
+      "year": 2024,
+      "source": "gd-440784-final-2024",
+      "locator": "决算附件 PDF 第21、22页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 389818,
+      "taxRevenueWan": 212045,
+      "nonTaxRevenueWan": 177773,
+      "budgetExpenditureWan": 497581
+    },
+    {
+      "code": 440784,
+      "year": 2024,
+      "source": "gd-440784-final-2024",
+      "locator": "决算附件 PDF 第6—7页，市本级预算收支执行情况",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 266236,
+      "taxRevenueWan": 109219,
+      "nonTaxRevenueWan": 157017,
+      "budgetExpenditureWan": 351616
+    },
+    {
+      "code": 440784,
+      "year": 2025,
+      "source": "gd-440784-final-2025",
+      "locator": "决算附件 PDF 第22、23页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 501438,
+      "taxRevenueWan": 307428,
+      "nonTaxRevenueWan": 194010,
+      "budgetExpenditureWan": 558708,
+      "note": "2025 年财政体制发生调整，可比增幅与自然同比有差异。"
+    },
+    {
+      "code": 440784,
+      "year": 2025,
+      "source": "gd-440784-final-2025",
+      "locator": "决算附件 PDF 第6—7页，市本级预算收支执行情况",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 313562,
+      "taxRevenueWan": 143908,
+      "nonTaxRevenueWan": 169654,
+      "budgetExpenditureWan": 397176,
+      "note": "2025 年财政体制发生调整，可比增幅与自然同比有差异。"
+    },
+    {
+      "code": 440785,
+      "year": 2023,
+      "source": "gd-440785-final-2023",
+      "locator": "决算附件 PDF 第18、19页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 139726,
+      "taxRevenueWan": 76226,
+      "nonTaxRevenueWan": 63500,
+      "budgetExpenditureWan": 411161
+    },
+    {
+      "code": 440785,
+      "year": 2024,
+      "source": "gd-440785-final-2024",
+      "locator": "决算附件 PDF 第19、20页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 144115,
+      "taxRevenueWan": 69019,
+      "nonTaxRevenueWan": 75096,
+      "budgetExpenditureWan": 443612
+    },
+    {
+      "code": 440785,
+      "year": 2025,
+      "source": "gd-440785-final-2025",
+      "locator": "决算附件 PDF 第17、18页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 179590,
+      "taxRevenueWan": 105264,
+      "nonTaxRevenueWan": 74326,
+      "budgetExpenditureWan": 436611,
+      "note": "2025 年税收与非税采用收支决算表值；决算报告正文的税收金额比表列多 1 万元。"
+    }
+  ]
+}

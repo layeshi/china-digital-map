@@ -1,6 +1,6 @@
 # 九域图志
 
-六角策略地图、地区档案、城市视角、顾问内阁、全国报告、专题和搜索均在端侧离线运行。主包包含页面、底图和索引，14 个原生分包按需加载，读取包内 `.bin` 数据并在本地解码。包体合计约 18.7 MB，上限为 19.0 MB。单个分包的 `.bin` 数据不超过 1.75 MB（十进制 MB）。导出图片、复制 CSV 和分享视角使用微信原生能力。
+六角策略地图、地区档案、城市视角、顾问内阁、全国报告、专题和搜索均在端侧离线运行。主包包含页面、底图和索引，14 个原生分包按需加载，读取包内 `.bin` 数据并在本地解码。包体合计约 18.94 MB，上限为 19.0 MB。单个分包的 `.bin` 数据不超过 1.75 MB（十进制 MB）。导出图片、复制 CSV 和分享视角使用微信原生能力。
 
 ## 微信开发者工具
 
@@ -8,10 +8,10 @@
 
 ## 重建与验证
 
-在仓库根目录执行下列命令。构建需要 Python 3、Node.js 和 `libdeflate-gzip`，从 `dist/assets/` 读取离线源文件，输出到 `miniprogram/`。
+在仓库根目录执行下列命令。构建需要 Python 3、Node.js 和 `libdeflate-gzip`，按 `datasets/registry.json` 接入地区指标，及 `datasets/resources.json` 同步生成网页资源和小程序数据包。
 
 ```sh
-python3 tools/build_miniprogram_data.py
+python3 tools/build_registered_data.py
 node tools/verify_miniprogram_m1.mjs
 node tools/verify_miniprogram_m2.mjs
 node tools/verify_miniprogram_m3.mjs

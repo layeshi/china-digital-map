@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "zhejiang-round119-fenghua": {
+      "title": "关于奉化区2024年财政决算草案的报告及附件",
+      "publisher": "奉化区财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000184025&XZQH=330213"
+    },
+    "zhejiang-round119-xiangshan": {
+      "title": "关于象山县2024年财政决算草案的报告及附件",
+      "publisher": "象山县财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000185258&XZQH=330225"
+    },
+    "zhejiang-round119-ninghai": {
+      "title": "关于宁海县2024年财政决算草案的报告及附件",
+      "publisher": "宁海县财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000186464&XZQH=330226"
+    },
+    "zhejiang-round119-yuyao": {
+      "title": "关于余姚市2024年财政决算草案的报告及附件",
+      "publisher": "余姚市财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000173568&XZQH=330281"
+    },
+    "zhejiang-round119-cixi": {
+      "title": "关于慈溪市2024年财政决算草案的报告及附件",
+      "publisher": "慈溪市财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000173722&XZQH=330282"
+    }
+  },
+  "rows": [
+    {
+      "code": 330213,
+      "year": 2024,
+      "source": "zhejiang-round119-fenghua",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《奉化区2024年一般公共预算收支决算表》PDF第1–2页，决算数列",
+      "budgetRevenueWan": 871597,
+      "taxRevenueWan": 594265,
+      "nonTaxRevenueWan": 277332,
+      "budgetExpenditureWan": 1312034,
+      "note": "全区口径；支出采用全区合计，不采用区本级1135719万元。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330225,
+      "year": 2024,
+      "source": "zhejiang-round119-xiangshan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1《2024年财政决算情况表》PDF第1–2页，2024年决算列",
+      "budgetRevenueWan": 679290,
+      "taxRevenueWan": 556840,
+      "nonTaxRevenueWan": 122450,
+      "budgetExpenditureWan": 1372507,
+      "note": "全县口径；支出包含县本级和镇乡街道。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330226,
+      "year": 2024,
+      "source": "zhejiang-round119-ninghai",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《关于宁海县2024年财政决算草案的报告》附表1、附表2，PDF第11、13页，2024年执行数列",
+      "budgetRevenueWan": 702441,
+      "taxRevenueWan": 552325,
+      "nonTaxRevenueWan": 150116,
+      "budgetExpenditureWan": 1164251,
+      "note": "报告和附表均为全县口径。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330281,
+      "year": 2024,
+      "source": "zhejiang-round119-yuyao",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2024年决算报告表》PDF第1–2页，决算数列",
+      "budgetRevenueWan": 1377258,
+      "taxRevenueWan": 1136818,
+      "nonTaxRevenueWan": 240440,
+      "budgetExpenditureWan": 1624571,
+      "note": "报告为全市口径。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330282,
+      "year": 2024,
+      "source": "zhejiang-round119-cixi",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《2024年慈溪市财政决算情况表》PDF第1–2页，决算数列",
+      "budgetRevenueWan": 1350662,
+      "taxRevenueWan": 1140134,
+      "nonTaxRevenueWan": 210528,
+      "budgetExpenditureWan": 1611301,
+      "note": "市级财政口径包含市本级及下属乡镇；报告将宁波前湾新区财政单列，未将其数字叠加，也不视为行政区全辖。 政府公开决算草案数，最终批准状态待核。"
+    }
+  ]
+}

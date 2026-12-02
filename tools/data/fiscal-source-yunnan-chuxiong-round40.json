@@ -1,0 +1,203 @@
+{
+  "sources": {
+    "yunnan-round40-chuxiong": {
+      "title": "楚雄市2024年12月份财政收支情况表",
+      "publisher": "楚雄市财政局",
+      "url": "https://www.cxs.gov.cn/info/5925/194418.htm"
+    },
+    "yunnan-round40-shuangbai": {
+      "title": "双柏县2024年地方财政预算执行情况和2025年地方财政预算草案的报告",
+      "publisher": "双柏县财政局",
+      "url": "https://www.cxshb.gov.cn/info/33207/68621.htm"
+    },
+    "yunnan-round40-mouding": {
+      "title": "牟定县人民政府关于2024年财政决算情况的报告",
+      "publisher": "牟定县财政局",
+      "url": "https://mdx.gov.cn/info/3923/293825.htm"
+    },
+    "yunnan-round40-nanhua": {
+      "title": "南华县2024年国民经济和社会发展统计公报",
+      "publisher": "南华县统计局",
+      "url": "https://ynnh.gov.cn/info/13013/55746.htm"
+    },
+    "yunnan-round40-yaoan": {
+      "title": "姚安县2024年国民经济运行情况分析",
+      "publisher": "姚安县统计局",
+      "url": "https://yaoan.gov.cn/info/3073/204964.htm"
+    },
+    "yunnan-round40-dayao": {
+      "title": "大姚县2024年1-12月财政收支情况",
+      "publisher": "大姚县财政局",
+      "url": "http://dayao.gov.cn/info/52734/217028.htm"
+    },
+    "yunnan-round40-yongren": {
+      "title": "永仁县2024年国民经济和社会发展统计公报",
+      "publisher": "永仁县统计局",
+      "url": "https://yr.gov.cn/info/5015/93755.htm"
+    },
+    "yunnan-round40-yuanmou": {
+      "title": "元谋县2024年1-12月财政收支情况",
+      "publisher": "元谋县财政局",
+      "url": "https://yncxym.gov.cn/info/1877/61930.htm"
+    },
+    "yunnan-round40-wuding": {
+      "title": "武定县2024年1-12月国民经济主要指标快报",
+      "publisher": "武定县统计局",
+      "url": "https://www.ynwd.gov.cn/info/4964/110250.htm"
+    },
+    "yunnan-round40-lufeng": {
+      "title": "禄丰市2024年12月财政预算执行情况",
+      "publisher": "禄丰市财政局",
+      "url": "https://ynlf.gov.cn/info/3747/95886.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 532301,
+      "year": 2024,
+      "source": "yunnan-round40-chuxiong",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "12月财政收入及支出分级情况表，全市合计",
+      "budgetRevenueWan": 344506,
+      "taxRevenueWan": 169682,
+      "budgetExpenditureWan": 555947,
+      "nonTaxRevenueWan": 174824,
+      "note": "财政局全市合计列包含市级和高新区（含东瓜镇）；园区税收不再另行重复加总。"
+    },
+    {
+      "code": 532322,
+      "year": 2024,
+      "source": "yunnan-round40-shuangbai",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "一般公共预算执行情况，全年数",
+      "budgetRevenueWan": 42487,
+      "taxRevenueWan": 21228,
+      "budgetExpenditureWan": 185880,
+      "nonTaxRevenueWan": 21259
+    },
+    {
+      "code": 532323,
+      "year": 2024,
+      "source": "yunnan-round40-mouding",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算情况及预算执行主要成效",
+      "budgetRevenueWan": 51866,
+      "taxRevenueWan": 29843,
+      "budgetExpenditureWan": 203968,
+      "nonTaxRevenueWan": 22023
+    },
+    {
+      "code": 532324,
+      "year": 2024,
+      "source": "yunnan-round40-nanhua",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报七、财政金融",
+      "budgetRevenueWan": 51382,
+      "taxRevenueWan": 33402,
+      "budgetExpenditureWan": 224091,
+      "nonTaxRevenueWan": 17980
+    },
+    {
+      "code": 532325,
+      "year": 2024,
+      "source": "yunnan-round40-yaoan",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "国民经济运行情况分析（一）财政收支",
+      "budgetRevenueWan": 41400,
+      "taxRevenueWan": 17400,
+      "budgetExpenditureWan": 184900,
+      "nonTaxRevenueWan": 24000,
+      "roundingWan": 100,
+      "note": "公报预算收入及税收以0.01亿元公布，非税收入以0.1亿元公布，支出以0.01亿元公布。"
+    },
+    {
+      "code": 532326,
+      "year": 2024,
+      "source": "yunnan-round40-dayao",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "一般公共预算收支完成情况，1–12月累计数",
+      "budgetRevenueWan": 63206,
+      "taxRevenueWan": 30489,
+      "budgetExpenditureWan": 259366,
+      "nonTaxRevenueWan": 32717
+    },
+    {
+      "code": 532327,
+      "year": 2024,
+      "source": "yunnan-round40-yongren",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报七、财政和金融",
+      "budgetRevenueWan": 42350,
+      "taxRevenueWan": 25643,
+      "budgetExpenditureWan": 162836,
+      "note": "公报未直接列非税收入，由构建器以一般公共预算收入减税收计算。"
+    },
+    {
+      "code": 532328,
+      "year": 2024,
+      "source": "yunnan-round40-yuanmou",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "一般公共预算收支情况，1–12月累计数",
+      "budgetRevenueWan": 64596,
+      "taxRevenueWan": 40994,
+      "budgetExpenditureWan": 216864,
+      "nonTaxRevenueWan": 23602
+    },
+    {
+      "code": 532329,
+      "year": 2024,
+      "source": "yunnan-round40-wuding",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "主要指标快报七、财政收支，1–12月数",
+      "budgetRevenueWan": 46921,
+      "taxRevenueWan": 33581,
+      "budgetExpenditureWan": 276750,
+      "nonTaxRevenueWan": 13340
+    },
+    {
+      "code": 532331,
+      "year": 2024,
+      "source": "yunnan-round40-lufeng",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "12月财政预算执行情况，一般公共预算收入和支出",
+      "budgetRevenueWan": 96688,
+      "taxRevenueWan": 51322,
+      "budgetExpenditureWan": 311620,
+      "nonTaxRevenueWan": 45366
+    },
+    {
+      "code": 532301,
+      "year": 2023,
+      "source": "yunnan-round40-chuxiong",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2024年12月财政收入、支出分级表的上年同期全市合计",
+      "budgetRevenueWan": 334145,
+      "taxRevenueWan": 155774,
+      "nonTaxRevenueWan": 178371,
+      "budgetExpenditureWan": 561397
+    },
+    {
+      "code": 532322,
+      "year": 2023,
+      "source": "yunnan-round40-shuangbai",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2024年全年一般公共预算执行情况的上年对照数",
+      "budgetRevenueWan": 40167,
+      "taxRevenueWan": 15870,
+      "nonTaxRevenueWan": 24297,
+      "budgetExpenditureWan": 174168
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "id": "fiscal",
+      "kind": "regional-observations",
+      "title": "区县财政",
+      "adapter": "fiscal",
+      "input": "tools/data",
+      "level": "county",
+      "scopes": {
+        "jurisdiction": "全辖",
+        "government_level": "财政本级或单列范围"
+      },
+      "statusPriority": [
+        "final",
+        "published_actual",
+        "execution"
+      ],
+      "statusLabels": {
+        "final": "决算",
+        "published_actual": "公布实际数",
+        "execution": "执行数"
+      },
+      "indicators": [
+        {
+          "field": "taxRevenueWan",
+          "name": "税收收入",
+          "unit": "万元",
+          "breaks": [
+            10000,
+            50000,
+            100000,
+            500000
+          ]
+        }
+      ]
+    },
+    {
+      "id": "countyEconomy",
+      "kind": "regional-observations",
+      "adapter": "regional-table",
+      "input": "datasets/county-economy.json.gz",
+      "level": "county",
+      "title": "2024 年县域统计",
+      "year": 2024,
+      "theme": {
+        "icon": "coins",
+        "colors": [
+          "#493d50",
+          "#71516c",
+          "#916c82",
+          "#bc9197",
+          "#e7c3a5"
+        ]
+      },
+      "topicId": "county2024",
+      "asset": "county-economy.bin",
+      "defaultIndicator": "gdp2024",
+      "defaultScope": 410000,
+      "topicLabel": "县域统计",
+      "note": "使用这 {count} 个省级地区的同年县级值。原表统计范围、指标空项和逐记录出处均保留。",
+      "indicators": [
+        {
+          "field": "gdp2024",
+          "publicId": "gdp2024",
+          "breaks": "quintiles"
+        },
+        {
+          "field": "gdpPrimary2024",
+          "publicId": "gdpPrimary2024",
+          "breaks": [
+            9.62,
+            21.2001,
+            33.0439,
+            53.7155
+          ]
+        },
+        {
+          "field": "gdpSecondary2024",
+          "publicId": "gdpSecondary2024",
+          "breaks": [
+            24.57,
+            52.9846,
+            95.07,
+            177.9641
+          ]
+        },
+        {
+          "field": "gdpTertiary2024",
+          "publicId": "gdpTertiary2024",
+          "breaks": [
+            49.1358,
+            79.13,
+            137.7078,
+            256.64
+          ]
+        },
+        {
+          "field": "gdpPerCapita2024",
+          "publicId": "gdpPerCapita2024",
+          "breaks": [
+            40903,
+            51770,
+            68039,
+            94752
+          ]
+        },
+        {
+          "field": "gdpGrowth2024",
+          "publicId": "gdpGrowth2024",
+          "breaks": [
+            3.9,
+            5,
+            5.7,
+            6.5
+          ]
+        },
+        {
+          "field": "retail2024",
+          "publicId": "retail2024",
+          "breaks": [
+            27.37,
+            56.9008,
+            114.56,
+            229.48
+          ]
+        },
+        {
+          "field": "incomeAll2024",
+          "publicId": "incomeAll2024",
+          "breaks": [
+            26143,
+            31559,
+            37558,
+            47462
+          ]
+        },
+        {
+          "field": "incomeUrban2024",
+          "publicId": "incomeUrban2024",
+          "breaks": "quintiles"
+        },
+        {
+          "field": "incomeRural2024",
+          "publicId": "incomeRural2024",
+          "breaks": [
+            16602,
+            19824,
+            23876,
+            27702.3
+          ]
+        },
+        {
+          "field": "population2024",
+          "publicId": "population2024",
+          "breaks": [
+            20.2344,
+            31.82,
+            47.21,
+            73.55
+          ]
+        },
+        {
+          "field": "urbanization2024",
+          "publicId": "urbanization2024",
+          "breaks": [
+            45.03,
+            51.9,
+            59.61,
+            76.14
+          ]
+        },
+        {
+          "field": "budgetRevenue2024",
+          "publicId": "budgetRevenue2024",
+          "breaks": [
+            4.277,
+            7.6861,
+            13.52,
+            26.5192
+          ]
+        },
+        {
+          "field": "budgetExpenditure2024",
+          "publicId": "budgetExpenditure2024",
+          "breaks": [
+            24.7074,
+            32.9751,
+            43.1507,
+            60.5614
+          ]
+        }
+      ],
+      "catalogScope": "{period}、{count:,} 条区县记录，其中 {covered:,} 个有 GDP。"
+    },
+    {
+      "id": "baseIndicators",
+      "kind": "regional-observations",
+      "adapter": "region-metrics",
+      "schema": "datasets/base-indicators.json",
+      "input": "datasets/base-values.json.gz"
+    },
+    {
+      "id": "energy",
+      "kind": "regional-observations",
+      "adapter": "province-series",
+      "layout": "nested-rows",
+      "schema": "datasets/energy-indicators.json",
+      "input": "datasets/energy.json.gz",
+      "asset": "energy.bin",
+      "sourceIds": {
+        "pv": "nea-pv",
+        "monitoring": "nea-monitoring"
+      }
+    },
+    {
+      "id": "impact",
+      "kind": "regional-observations",
+      "adapter": "province-series",
+      "layout": "column-values",
+      "schema": "datasets/disaster-loss-indicators.json",
+      "input": "datasets/disaster-loss.json.gz",
+      "asset": "disaster-loss.bin",
+      "sourceIds": {
+        "regions": "nbs2024disaster"
+      }
+    },
+    {
+      "id": "topicIndicators",
+      "kind": "regional-observations",
+      "adapter": "topic-tables",
+      "provenance": "datasets/topic-sources.json",
+      "tables": {
+        "air-monitoring": {
+          "nonRegionalRows": []
+        },
+        "air-quality": {
+          "nonRegionalRows": [
+            "100000"
+          ]
+        },
+        "commuting": {
+          "nonRegionalRows": []
+        },
+        "freight-city": {
+          "nonRegionalRows": []
+        },
+        "local-services": {
+          "nonRegionalRows": []
+        },
+        "transport": {
+          "nonRegionalRows": [
+            "100000"
+          ]
+        },
+        "public-services": {
+          "nonRegionalRows": [
+            "100000"
+          ],
+          "detailOnlyRows": {
+            "yunnan": [
+              "530000"
+            ]
+          }
+        },
+        "knowledge": {
+          "nonRegionalRows": [
+            "100000"
+          ]
+        }
+      }
+    }
+  ],
+  "resources": "datasets/resources.json"
+}

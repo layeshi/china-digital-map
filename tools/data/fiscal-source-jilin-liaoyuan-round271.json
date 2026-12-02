@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "jilin-round271-ls23": {
+      "url": "https://www.jllyls.gov.cn/xxgk/zdlyxxgk/czxx/czjs/202410/t20241014_696409.html",
+      "publisher": "辽源市龙山区人民政府",
+      "title": "2023年辽源市龙山区政府财政决算"
+    },
+    "jilin-round271-ls24": {
+      "url": "https://www.jllyls.gov.cn/xxgk/zdlyxxgk/czxx/czjs/202510/t20251009_721876.html",
+      "publisher": "辽源市龙山区人民政府",
+      "title": "2024年辽源市龙山区政府财政决算"
+    },
+    "jilin-round271-ls25": {
+      "url": "https://www.jllyls.gov.cn/xxgk/zdlyxxgk/czxx/czjs/202611/t20261127_769590.html",
+      "publisher": "辽源市龙山区人民政府",
+      "title": "2025年辽源市龙山区政府财政决算"
+    },
+    "jilin-round271-xa23": {
+      "url": "https://www.lyxa.gov.cn/xxgk/zwgkzdlyxx/czxx/jsgk/202412/t20241202_700115.html",
+      "publisher": "辽源市西安区人民政府",
+      "title": "2023年辽源市西安区政府财政决算"
+    },
+    "jilin-round271-xa24": {
+      "url": "https://www.lyxa.gov.cn/xxgk/zwgkzdlyxx/czxx/jsgk/202510/t20251016_723422.html",
+      "publisher": "辽源市西安区人民政府",
+      "title": "2024年辽源市西安区政府财政决算"
+    },
+    "jilin-round271-xa25": {
+      "url": "https://www.lyxa.gov.cn/xxgk/zwgkzdlyxx/czxx/jsgk/202609/t20260929_748755.html",
+      "publisher": "辽源市西安区人民政府",
+      "title": "2025年辽源市西安区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220402,
+      "year": 2023,
+      "source": "jilin-round271-ls23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算公开第一、二项一般公共预算财政收入和支出决算表，决算数",
+      "note": "区政府财政。收入合计及分项与2024年收入决算表上年列吻合。",
+      "budgetRevenueWan": 15967,
+      "taxRevenueWan": 15217,
+      "nonTaxRevenueWan": 750,
+      "budgetExpenditureWan": 94441
+    },
+    {
+      "code": 220402,
+      "year": 2024,
+      "source": "jilin-round271-ls24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报告第一部分、收入决算表、财政支出明细表和经济分类明细表",
+      "note": "区政府财政。报告和两张支出明细表列120379万元，2025年决算原表上年列与公报同额。汇总支出表列102379万元。采用可交叉核对的金额。",
+      "budgetRevenueWan": 19926,
+      "taxRevenueWan": 14937,
+      "nonTaxRevenueWan": 4989,
+      "budgetExpenditureWan": 120379
+    },
+    {
+      "code": 220402,
+      "year": 2025,
+      "source": "jilin-round271-ls25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算公开第一、二项一般公共预算财政收入和支出决算表，决算数",
+      "note": "区政府财政。原表分别列收入两分项及本年支出，2024年对照列支持上年所采用金额。",
+      "budgetRevenueWan": 23424,
+      "taxRevenueWan": 10517,
+      "nonTaxRevenueWan": 12907,
+      "budgetExpenditureWan": 138491
+    },
+    {
+      "code": 220403,
+      "year": 2023,
+      "source": "jilin-round271-xa23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开附件第1、2表，决算数和说明",
+      "note": "区政府财政，四项值与2024年原表明确的上年决算数一致。",
+      "budgetRevenueWan": 6637,
+      "taxRevenueWan": 4208,
+      "nonTaxRevenueWan": 2429,
+      "budgetExpenditureWan": 79377
+    },
+    {
+      "code": 220403,
+      "year": 2024,
+      "source": "jilin-round271-xa24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开附件第1、2表，决算数和说明",
+      "note": "区政府财政，采用地方级财政，税收及非税分项与收入总额一致，2025年决算对照同额。",
+      "budgetRevenueWan": 9730,
+      "taxRevenueWan": 4883,
+      "nonTaxRevenueWan": 4847,
+      "budgetExpenditureWan": 104227
+    },
+    {
+      "code": 220403,
+      "year": 2025,
+      "source": "jilin-round271-xa25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开附件第1、2表，决算数和说明",
+      "note": "区政府财政。收支原表及说明明确当年决算数。",
+      "budgetRevenueWan": 5550,
+      "taxRevenueWan": 4188,
+      "nonTaxRevenueWan": 1362,
+      "budgetExpenditureWan": 115505
+    }
+  ]
+}

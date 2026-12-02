@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round79-tonghe": {
+      "title": "通河县2024年总决算公开",
+      "publisher": "通河县财政局",
+      "url": "https://www.hrbtonghe.gov.cn/hebthxx/c109585/202509/c01_1081038.shtml"
+    },
+    "heilongjiang-round79-yanshou": {
+      "title": "2024年延寿县财政决算",
+      "publisher": "延寿县财政局",
+      "url": "https://www.hrbyanshou.gov.cn/hebysx/xzfjs/202509/c01_1081768.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230128,
+      "year": 2024,
+      "source": "heilongjiang-round79-tonghe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3收入PDF第18–19页、2.4支出第20页，决算数列",
+      "budgetRevenueWan": 28052,
+      "taxRevenueWan": 14090,
+      "nonTaxRevenueWan": 13962,
+      "budgetExpenditureWan": 310518,
+      "note": "政府决算报告及同年财政决算表一致，保留县政府财政范围。"
+    },
+    {
+      "code": 230129,
+      "year": 2024,
+      "source": "heilongjiang-round79-yanshou",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3收入PDF第14–15页、2.4支出第16页，决算数列",
+      "budgetRevenueWan": 22275,
+      "taxRevenueWan": 15687,
+      "nonTaxRevenueWan": 6588,
+      "budgetExpenditureWan": 307355,
+      "note": "采用地方一般公共预算收入决算表，不使用报告中包含上级分享的全口径财政收入。"
+    }
+  ]
+}

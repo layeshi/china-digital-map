@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round91-qinggang": {
+      "title": "2024年青冈县政府财政决算公开",
+      "publisher": "青冈县财政局",
+      "url": "https://www.qgnet.gov.cn/qg/2024czjsgk/202510/c12_219731.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231223,
+      "year": 2024,
+      "source": "heilongjiang-round91-qinggang",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "政府决算附件表2.3、2.4，决算数列，PDF第13、14页",
+      "budgetRevenueWan": 26570,
+      "taxRevenueWan": 16365,
+      "nonTaxRevenueWan": 10205,
+      "budgetExpenditureWan": 426788,
+      "note": "决算表和同附件草案报告中全县完成数一致；报告标注草案，待核最终批复。"
+    }
+  ]
+}

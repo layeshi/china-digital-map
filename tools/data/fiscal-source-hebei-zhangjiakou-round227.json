@@ -1,0 +1,743 @@
+{
+  "sources": {
+    "hebei-round227-qd23": {
+      "url": "http://www.zjkqd.gov.cn/content/content_xxgk.jsp?contentId=95528",
+      "publisher": "桥东区财政局",
+      "title": "桥东区2023年政府财政决算"
+    },
+    "hebei-round227-qd24": {
+      "url": "http://www.zjkqd.gov.cn/content/content_xxgk.jsp?contentId=103944",
+      "publisher": "桥东区财政局",
+      "title": "桥东区2024年政府财政决算"
+    },
+    "hebei-round227-qd25b": {
+      "url": "http://www.zjkqd.gov.cn/content/content_xxgk.jsp?contentId=106268",
+      "publisher": "桥东区财政局",
+      "title": "桥东区2025年预算执行情况和2026年预算草案"
+    },
+    "hebei-round227-qx23": {
+      "url": "http://www.zjkqxq.gov.cn/content/content_xxgk.jsp?contentId=88990",
+      "publisher": "桥西区财政局",
+      "title": "桥西区2023年政府财政决算"
+    },
+    "hebei-round227-qx24": {
+      "url": "http://www.zjkqxq.gov.cn/content/content_xxgk.jsp?contentId=93358",
+      "publisher": "桥西区财政局",
+      "title": "桥西区2024年政府财政决算"
+    },
+    "hebei-round227-qx25b": {
+      "url": "http://www.zjkqxq.gov.cn/content/content_xxgk.jsp?contentId=95062",
+      "publisher": "桥西区财政局",
+      "title": "桥西区2025年预算执行情况和2026年预算草案"
+    },
+    "hebei-round227-xh23": {
+      "url": "http://www.zjkxuanhua.gov.cn/content.jsp?id=33376",
+      "publisher": "宣化区财政局",
+      "title": "宣化区2023年政府财政决算"
+    },
+    "hebei-round227-xh24": {
+      "url": "http://www.zjkxuanhua.gov.cn/content.jsp?id=37541",
+      "publisher": "宣化区财政局",
+      "title": "宣化区2024年政府财政决算"
+    },
+    "hebei-round227-xh25": {
+      "url": "http://www.zjkxuanhua.gov.cn/content.jsp?id=41598",
+      "publisher": "宣化区财政局",
+      "title": "宣化区2025年政府财政决算"
+    },
+    "hebei-round227-wq23": {
+      "url": "http://www.zjkwq.gov.cn/xxgk/content/content_xxgk.jsp?contentId=95172",
+      "publisher": "万全区财政局",
+      "title": "万全区2023年政府财政决算"
+    },
+    "hebei-round227-wq24": {
+      "url": "http://www.zjkwq.gov.cn/xxgk/content/content_xxgk.jsp?contentId=95570",
+      "publisher": "万全区财政局",
+      "title": "万全区2024年政府财政决算"
+    },
+    "hebei-round227-wq25": {
+      "url": "http://www.zjkwq.gov.cn/xxgk/content/content_xxgk.jsp?contentId=103329",
+      "publisher": "万全区财政局",
+      "title": "万全区2025年政府财政决算"
+    },
+    "hebei-round227-cl23": {
+      "url": "http://www.zjkcl.gov.cn/single/110/72436.html",
+      "publisher": "崇礼区财政局",
+      "title": "崇礼区2023年政府财政决算"
+    },
+    "hebei-round227-cl24": {
+      "url": "http://www.zjkcl.gov.cn/single/110/74470.html",
+      "publisher": "崇礼区财政局",
+      "title": "崇礼区2024年政府财政决算"
+    },
+    "hebei-round227-cl25": {
+      "url": "http://www.zjkcl.gov.cn/single/110/76527.html",
+      "publisher": "崇礼区财政局",
+      "title": "崇礼区2025年政府财政决算"
+    },
+    "hebei-round227-zb23": {
+      "url": "http://www.zjkzb.gov.cn/single/36/16891.html",
+      "publisher": "张北县财政局",
+      "title": "张北县2023年政府财政决算"
+    },
+    "hebei-round227-zb24": {
+      "url": "http://www.zjkzb.gov.cn/single/36/20917.html",
+      "publisher": "张北县财政局",
+      "title": "张北县2024年政府财政决算"
+    },
+    "hebei-round227-zb25": {
+      "url": "http://www.zjkzb.gov.cn/single/36/24788.html",
+      "publisher": "张北县财政局",
+      "title": "张北县2025年政府财政决算"
+    },
+    "hebei-round227-kb23": {
+      "url": "http://www.zjkkb.gov.cn/single/36/85656.html",
+      "publisher": "康保县财政局",
+      "title": "康保县2023年政府财政决算"
+    },
+    "hebei-round227-kb24": {
+      "url": "http://www.zjkkb.gov.cn/single/36/88640.html",
+      "publisher": "康保县财政局",
+      "title": "康保县2024年政府财政决算"
+    },
+    "hebei-round227-kb25b": {
+      "url": "http://www.zjkkb.gov.cn/single/35/89985.html",
+      "publisher": "康保县财政局",
+      "title": "康保县2025年预算执行情况和2026年预算草案"
+    },
+    "hebei-round227-gy23": {
+      "url": "http://www.zjkgy.gov.cn/xxgk/content/content_xxgk.jsp?contentId=64082",
+      "publisher": "沽源县财政局",
+      "title": "沽源县2023年政府财政决算"
+    },
+    "hebei-round227-gy24": {
+      "url": "http://www.zjkgy.gov.cn/xxgk/content/content_xxgk.jsp?contentId=72879",
+      "publisher": "沽源县财政局",
+      "title": "沽源县2024年政府财政决算"
+    },
+    "hebei-round227-sy24": {
+      "url": "http://www.zjksy.gov.cn/single/138/49040.html",
+      "publisher": "尚义县财政局",
+      "title": "尚义县2024年政府财政决算"
+    },
+    "hebei-round227-sy25": {
+      "url": "http://www.zjksy.gov.cn/single/138/49852.html",
+      "publisher": "尚义县财政局",
+      "title": "尚义县2025年政府财政决算"
+    },
+    "hebei-round227-yx23": {
+      "url": "http://www.zjkyx.gov.cn/single/36/91455.html",
+      "publisher": "蔚县财政局",
+      "title": "蔚县2023年政府财政决算"
+    },
+    "hebei-round227-yx24": {
+      "url": "http://www.zjkyx.gov.cn/single/36/94258.html",
+      "publisher": "蔚县财政局",
+      "title": "蔚县2024年政府财政决算"
+    },
+    "hebei-round227-yx25": {
+      "url": "http://www.zjkyx.gov.cn/single/36/94484.html",
+      "publisher": "蔚县财政局",
+      "title": "蔚县2025年政府财政决算"
+    },
+    "hebei-round227-yy23": {
+      "url": "http://www.zjkyy.gov.cn/content/content_xxgk.jsp?contentId=82406",
+      "publisher": "阳原县财政局",
+      "title": "阳原县2023年政府财政决算"
+    },
+    "hebei-round227-yy24": {
+      "url": "http://www.zjkyy.gov.cn/content/content_xxgk.jsp?contentId=87607",
+      "publisher": "阳原县财政局",
+      "title": "阳原县2024年政府财政决算"
+    },
+    "hebei-round227-yy25": {
+      "url": "http://www.zjkyy.gov.cn/content/content_xxgk.jsp?contentId=92862",
+      "publisher": "阳原县财政局",
+      "title": "阳原县2025年政府财政决算"
+    },
+    "hebei-round227-ha24": {
+      "url": "http://www.zjkha.gov.cn/info/content/58375.html",
+      "publisher": "怀安县财政局",
+      "title": "怀安县2024年政府财政决算"
+    },
+    "hebei-round227-ha25": {
+      "url": "http://www.zjkha.gov.cn/info/content/60944.html",
+      "publisher": "怀安县财政局",
+      "title": "怀安县2025年政府财政决算"
+    },
+    "hebei-round227-hl23": {
+      "url": "http://www.huailai.gov.cn/content/content_xxgk.jsp?contentId=60132",
+      "publisher": "怀来县财政局",
+      "title": "怀来县2023年政府财政决算"
+    },
+    "hebei-round227-hl24": {
+      "url": "http://www.huailai.gov.cn/content/content_xxgk.jsp?contentId=66676",
+      "publisher": "怀来县财政局",
+      "title": "怀来县2024年政府财政决算"
+    },
+    "hebei-round227-hl25": {
+      "url": "http://www.huailai.gov.cn/content/content_xxgk.jsp?contentId=74065",
+      "publisher": "怀来县财政局",
+      "title": "怀来县2025年政府财政决算"
+    },
+    "hebei-round227-zl23": {
+      "url": "http://www.zjkzl.gov.cn/single/42/48862.html",
+      "publisher": "涿鹿县财政局",
+      "title": "涿鹿县2023年政府财政决算"
+    },
+    "hebei-round227-zl24": {
+      "url": "http://www.zjkzl.gov.cn/single/42/46705.html",
+      "publisher": "涿鹿县财政局",
+      "title": "涿鹿县2024年政府财政决算"
+    },
+    "hebei-round227-zl25": {
+      "url": "http://www.zjkzl.gov.cn/single/42/48843.html",
+      "publisher": "涿鹿县财政局",
+      "title": "涿鹿县2025年政府财政决算"
+    },
+    "hebei-round227-cc24": {
+      "url": "http://www.ccx.gov.cn/content/content_xxgk.jsp?contentId=80801",
+      "publisher": "赤城县财政局",
+      "title": "赤城县2024年政府财政决算"
+    },
+    "hebei-round227-cc25": {
+      "url": "http://www.ccx.gov.cn/content/content_xxgk.jsp?contentId=82136",
+      "publisher": "赤城县财政局",
+      "title": "赤城县2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130702,
+      "year": 2023,
+      "source": "hebei-round227-qd23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "桥东区政府财政范围，市级经开区另行统计。",
+      "budgetRevenueWan": 66867,
+      "taxRevenueWan": 26558,
+      "nonTaxRevenueWan": 40309,
+      "budgetExpenditureWan": 227789
+    },
+    {
+      "code": 130702,
+      "year": 2024,
+      "source": "hebei-round227-qd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "桥东区政府财政范围，市级经开区另行统计。",
+      "budgetRevenueWan": 80509,
+      "taxRevenueWan": 24682,
+      "nonTaxRevenueWan": 55827,
+      "budgetExpenditureWan": 257031
+    },
+    {
+      "code": 130702,
+      "year": 2025,
+      "source": "hebei-round227-qd25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府预算所附《2025年预算执行情况及2026年预算草案的报告》PDF第14、15页，附表1、2",
+      "note": "桥东区政府财政范围，市级经开区另行统计。取2025年全年执行数。",
+      "budgetRevenueWan": 99348,
+      "taxRevenueWan": 40572,
+      "nonTaxRevenueWan": 58776,
+      "budgetExpenditureWan": 338984
+    },
+    {
+      "code": 130703,
+      "year": 2023,
+      "source": "hebei-round227-qx23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "桥西区政府财政范围，市级经开区另行统计。",
+      "budgetRevenueWan": 54267,
+      "taxRevenueWan": 12475,
+      "nonTaxRevenueWan": 41792,
+      "budgetExpenditureWan": 244439
+    },
+    {
+      "code": 130703,
+      "year": 2024,
+      "source": "hebei-round227-qx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "桥西区政府财政范围，市级经开区另行统计。",
+      "budgetRevenueWan": 56947,
+      "taxRevenueWan": 14152,
+      "nonTaxRevenueWan": 42795,
+      "budgetExpenditureWan": 241314
+    },
+    {
+      "code": 130703,
+      "year": 2025,
+      "source": "hebei-round227-qx25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《2025年预算执行情况和2026年预算草案的报告》PDF第14、15页，表一、二",
+      "note": "桥西区政府财政范围，市级经开区另行统计。取2025年全年实际完成列。",
+      "budgetRevenueWan": 41204,
+      "taxRevenueWan": 14111,
+      "nonTaxRevenueWan": 27093,
+      "budgetExpenditureWan": 347233
+    },
+    {
+      "code": 130705,
+      "year": 2023,
+      "source": "hebei-round227-xh23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第15、16页，一般公共预算收入和支出表",
+      "note": "宣化区区级财政，市级经开区另行统计。",
+      "budgetRevenueWan": 126424,
+      "taxRevenueWan": 73441,
+      "nonTaxRevenueWan": 52983,
+      "budgetExpenditureWan": 500559
+    },
+    {
+      "code": 130705,
+      "year": 2024,
+      "source": "hebei-round227-xh24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第17、18页，一般公共预算收入和支出表",
+      "note": "宣化区区级财政，市级经开区另行统计。",
+      "budgetRevenueWan": 121849,
+      "taxRevenueWan": 74434,
+      "nonTaxRevenueWan": 47415,
+      "budgetExpenditureWan": 424680
+    },
+    {
+      "code": 130705,
+      "year": 2025,
+      "source": "hebei-round227-xh25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第22、23页，一般公共预算收入和支出表",
+      "note": "宣化区区级财政，市级经开区另行统计。",
+      "budgetRevenueWan": 124233,
+      "taxRevenueWan": 83462,
+      "nonTaxRevenueWan": 40771,
+      "budgetExpenditureWan": 556091
+    },
+    {
+      "code": 130708,
+      "year": 2023,
+      "source": "hebei-round227-wq23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "万全区政府财政范围，区级财政及市属功能区分列。",
+      "budgetRevenueWan": 68223,
+      "taxRevenueWan": 34574,
+      "nonTaxRevenueWan": 33649,
+      "budgetExpenditureWan": 350545
+    },
+    {
+      "code": 130708,
+      "year": 2024,
+      "source": "hebei-round227-wq24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "万全区政府财政范围，区级财政及市属功能区分列。",
+      "budgetRevenueWan": 41305,
+      "taxRevenueWan": 25663,
+      "nonTaxRevenueWan": 15642,
+      "budgetExpenditureWan": 211093
+    },
+    {
+      "code": 130708,
+      "year": 2025,
+      "source": "hebei-round227-wq25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "万全区政府财政范围，区级财政及市属功能区分列。",
+      "budgetRevenueWan": 40482,
+      "taxRevenueWan": 32526,
+      "nonTaxRevenueWan": 7956,
+      "budgetExpenditureWan": 212305
+    },
+    {
+      "code": 130709,
+      "year": 2023,
+      "source": "hebei-round227-cl23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第3、5页，一般公共预算收入和支出表",
+      "note": "崇礼区政府财政范围，市属功能区的具体边界待核。",
+      "budgetRevenueWan": 98892,
+      "taxRevenueWan": 17501,
+      "nonTaxRevenueWan": 81391,
+      "budgetExpenditureWan": 275527
+    },
+    {
+      "code": 130709,
+      "year": 2024,
+      "source": "hebei-round227-cl24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第3、5页，一般公共预算收入和支出表",
+      "note": "崇礼区政府财政范围，市属功能区的具体边界待核。",
+      "budgetRevenueWan": 50163,
+      "taxRevenueWan": 27663,
+      "nonTaxRevenueWan": 22500,
+      "budgetExpenditureWan": 220425
+    },
+    {
+      "code": 130709,
+      "year": 2025,
+      "source": "hebei-round227-cl25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第3、5页，一般公共预算收入和支出表",
+      "note": "崇礼区政府财政范围，市属功能区的具体边界待核。",
+      "budgetRevenueWan": 52326,
+      "taxRevenueWan": 39648,
+      "nonTaxRevenueWan": 12678,
+      "budgetExpenditureWan": 271468
+    },
+    {
+      "code": 130722,
+      "year": 2023,
+      "source": "hebei-round227-zb23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县级财政，市本级决算另列察北、塞北等管理区，具体归属待核。",
+      "budgetRevenueWan": 105079,
+      "taxRevenueWan": 68714,
+      "nonTaxRevenueWan": 36365,
+      "budgetExpenditureWan": 455687
+    },
+    {
+      "code": 130722,
+      "year": 2024,
+      "source": "hebei-round227-zb24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、6页，一般公共预算收入和支出表",
+      "note": "县级财政，市本级决算另列察北、塞北等管理区，具体归属待核。§2支出合计跨行，采用决算列，与决算报告一致。",
+      "budgetRevenueWan": 115730,
+      "taxRevenueWan": 83829,
+      "nonTaxRevenueWan": 31901,
+      "budgetExpenditureWan": 447805
+    },
+    {
+      "code": 130722,
+      "year": 2025,
+      "source": "hebei-round227-zb25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县级财政，市本级决算另列察北、塞北等管理区，具体归属待核。",
+      "budgetRevenueWan": 120999,
+      "taxRevenueWan": 96173,
+      "nonTaxRevenueWan": 24826,
+      "budgetExpenditureWan": 429289
+    },
+    {
+      "code": 130723,
+      "year": 2023,
+      "source": "hebei-round227-kb23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 50204,
+      "taxRevenueWan": 21855,
+      "nonTaxRevenueWan": 28349,
+      "budgetExpenditureWan": 339838
+    },
+    {
+      "code": 130723,
+      "year": 2024,
+      "source": "hebei-round227-kb24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 52759,
+      "taxRevenueWan": 26085,
+      "nonTaxRevenueWan": 26674,
+      "budgetExpenditureWan": 331621
+    },
+    {
+      "code": 130723,
+      "year": 2025,
+      "source": "hebei-round227-kb25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2026年康保县十七届人大六次会议预算报告》第（一）部分全县预算执行情况",
+      "note": "县域财政决算范围。取2025年全年执行数。",
+      "budgetRevenueWan": 55592,
+      "taxRevenueWan": 31201,
+      "nonTaxRevenueWan": 24391,
+      "budgetExpenditureWan": 336429
+    },
+    {
+      "code": 130724,
+      "year": 2023,
+      "source": "hebei-round227-gy23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "县级财政，市本级决算另列察北、塞北等管理区，具体归属待核。",
+      "budgetRevenueWan": 53668,
+      "taxRevenueWan": 16067,
+      "nonTaxRevenueWan": 37601,
+      "budgetExpenditureWan": 324397
+    },
+    {
+      "code": 130724,
+      "year": 2024,
+      "source": "hebei-round227-gy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "县级财政，市本级决算另列察北、塞北等管理区，具体归属待核。",
+      "budgetRevenueWan": 57838,
+      "taxRevenueWan": 26223,
+      "nonTaxRevenueWan": 31615,
+      "budgetExpenditureWan": 331260
+    },
+    {
+      "code": 130725,
+      "year": 2024,
+      "source": "hebei-round227-sy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第6、7页，一般公共预算收入和支出表",
+      "note": "尚义县本级一般公共预算决算。",
+      "budgetRevenueWan": 53444,
+      "taxRevenueWan": 42277,
+      "nonTaxRevenueWan": 11167,
+      "budgetExpenditureWan": 289662
+    },
+    {
+      "code": 130725,
+      "year": 2025,
+      "source": "hebei-round227-sy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第6、7页，一般公共预算收入和支出表",
+      "note": "尚义县本级一般公共预算决算。",
+      "budgetRevenueWan": 42526,
+      "taxRevenueWan": 28086,
+      "nonTaxRevenueWan": 14440,
+      "budgetExpenditureWan": 269665
+    },
+    {
+      "code": 130726,
+      "year": 2023,
+      "source": "hebei-round227-yx23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "蔚县县级财政。",
+      "budgetRevenueWan": 83551,
+      "taxRevenueWan": 32506,
+      "nonTaxRevenueWan": 51045,
+      "budgetExpenditureWan": 423619
+    },
+    {
+      "code": 130726,
+      "year": 2024,
+      "source": "hebei-round227-yx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "蔚县县级财政。",
+      "budgetRevenueWan": 83920,
+      "taxRevenueWan": 38507,
+      "nonTaxRevenueWan": 45413,
+      "budgetExpenditureWan": 468698
+    },
+    {
+      "code": 130726,
+      "year": 2025,
+      "source": "hebei-round227-yx25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《关于蔚县2025年财政决算的报告》PDF第1、2页及《财政总决算公开文本》§1、§2",
+      "note": "蔚县县级财政。",
+      "budgetRevenueWan": 88127,
+      "taxRevenueWan": 48551,
+      "nonTaxRevenueWan": 39576,
+      "budgetExpenditureWan": 445800
+    },
+    {
+      "code": 130727,
+      "year": 2023,
+      "source": "hebei-round227-yy23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第6、7页，一般公共预算收入和支出表",
+      "note": "阳原县一般公共预算本级收入和相应支出。地方决算报告确认当年收支；次年表中同比栏与本数不一致。",
+      "budgetRevenueWan": 57833,
+      "taxRevenueWan": 14748,
+      "nonTaxRevenueWan": 43085,
+      "budgetExpenditureWan": 316561
+    },
+    {
+      "code": 130727,
+      "year": 2024,
+      "source": "hebei-round227-yy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第6、7页，一般公共预算收入和支出表",
+      "note": "阳原县一般公共预算本级收入和相应支出。决算报告确认收支；主表同比栏与相邻年度原数存在差异。",
+      "budgetRevenueWan": 58518,
+      "taxRevenueWan": 16623,
+      "nonTaxRevenueWan": 41895,
+      "budgetExpenditureWan": 265808
+    },
+    {
+      "code": 130727,
+      "year": 2025,
+      "source": "hebei-round227-yy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第6、7页，一般公共预算收入和支出表",
+      "note": "阳原县一般公共预算本级收入和相应支出。",
+      "budgetRevenueWan": 58704,
+      "taxRevenueWan": 23171,
+      "nonTaxRevenueWan": 35533,
+      "budgetExpenditureWan": 282408
+    },
+    {
+      "code": 130728,
+      "year": 2024,
+      "source": "hebei-round227-ha24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 58380,
+      "taxRevenueWan": 33654,
+      "nonTaxRevenueWan": 24726,
+      "budgetExpenditureWan": 232270
+    },
+    {
+      "code": 130728,
+      "year": 2025,
+      "source": "hebei-round227-ha25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《关于2025年财政决算情况的报告》PDF第1、2、5页",
+      "note": "县域财政决算范围。政府决算报告明列收入、税收和支出，未列非税总额。",
+      "budgetRevenueWan": 53060,
+      "taxRevenueWan": 32959,
+      "budgetExpenditureWan": 239535
+    },
+    {
+      "code": 130730,
+      "year": 2023,
+      "source": "hebei-round227-hl23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 182431,
+      "taxRevenueWan": 70559,
+      "nonTaxRevenueWan": 111872,
+      "budgetExpenditureWan": 447513
+    },
+    {
+      "code": 130730,
+      "year": 2024,
+      "source": "hebei-round227-hl24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 194078,
+      "taxRevenueWan": 74876,
+      "nonTaxRevenueWan": 119202,
+      "budgetExpenditureWan": 370478
+    },
+    {
+      "code": 130730,
+      "year": 2025,
+      "source": "hebei-round227-hl25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 180241,
+      "taxRevenueWan": 88366,
+      "nonTaxRevenueWan": 91875,
+      "budgetExpenditureWan": 398692
+    },
+    {
+      "code": 130731,
+      "year": 2023,
+      "source": "hebei-round227-zl23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 89187,
+      "taxRevenueWan": 34100,
+      "nonTaxRevenueWan": 55087,
+      "budgetExpenditureWan": 374926
+    },
+    {
+      "code": 130731,
+      "year": 2024,
+      "source": "hebei-round227-zl24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 96402,
+      "taxRevenueWan": 37033,
+      "nonTaxRevenueWan": 59369,
+      "budgetExpenditureWan": 464771
+    },
+    {
+      "code": 130731,
+      "year": 2025,
+      "source": "hebei-round227-zl25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第4、5页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 93513,
+      "taxRevenueWan": 29834,
+      "nonTaxRevenueWan": 63679,
+      "budgetExpenditureWan": 380675
+    },
+    {
+      "code": 130732,
+      "year": 2024,
+      "source": "hebei-round227-cc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表 PDF 第5、6页，一般公共预算收入和支出表",
+      "note": "县域财政决算范围。",
+      "budgetRevenueWan": 60485,
+      "taxRevenueWan": 17052,
+      "nonTaxRevenueWan": 43433,
+      "budgetExpenditureWan": 279221
+    },
+    {
+      "code": 130732,
+      "year": 2025,
+      "source": "hebei-round227-cc25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《赤城县2025年财政决算（草案）》PDF第20、21页，附表一、二",
+      "note": "县域财政决算范围。两表取实际决算金额。",
+      "budgetRevenueWan": 25056,
+      "taxRevenueWan": 20753,
+      "nonTaxRevenueWan": 4303,
+      "budgetExpenditureWan": 281010
+    }
+  ]
+}

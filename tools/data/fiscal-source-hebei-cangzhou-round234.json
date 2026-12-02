@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "hebei-round234-dg23b": {
+      "url": "http://dongguang.gov.cn/dongguang/ys001/202406/a6660c7d4a9144cb84c09aae76dd4bba.shtml",
+      "publisher": "东光县财政局",
+      "title": "东光县2023年预算执行情况及次年预算草案"
+    },
+    "hebei-round234-dg24b": {
+      "url": "http://dongguang.gov.cn/dongguang/ys001/202501/adeed10c180141139e7213823e0da1b9.shtml",
+      "publisher": "东光县财政局",
+      "title": "东光县2024年预算执行情况及次年预算草案"
+    },
+    "hebei-round234-dg25b": {
+      "url": "http://dongguang.gov.cn/dongguang/ys001/202603/85f9f83199794e179c86bcaac6dd576e.shtml",
+      "publisher": "东光县财政局",
+      "title": "东光县2025年预算执行情况及次年预算草案"
+    },
+    "hebei-round234-mc23": {
+      "url": "https://www.mengcun.gov.cn/mengcun/c116978/202409/0a4a1ff4dbf04a2d85b6aa5318547454.shtml",
+      "publisher": "孟村回族自治县财政局",
+      "title": "孟村回族自治县2023年政府财政决算"
+    },
+    "hebei-round234-mc24": {
+      "url": "https://www.mengcun.gov.cn/mengcun/c116978/202509/d904c337b3fc4b76bdde5f9f12f71cbe.shtml",
+      "publisher": "孟村回族自治县财政局",
+      "title": "孟村回族自治县2024年政府财政决算"
+    },
+    "hebei-round234-mc25": {
+      "url": "https://www.mengcun.gov.cn/mengcun/c116978/202609/a55f213d6bf742538c898de7e3f7aec8.shtml",
+      "publisher": "孟村回族自治县财政局",
+      "title": "孟村回族自治县2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130923,
+      "year": 2023,
+      "source": "hebei-round234-dg23b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县政府次年预算公开附件《预算执行情况和预算草案的报告》第一部分（一）全县预算执行情况",
+      "note": "全县一般公共预算收支。取全年完成数。",
+      "budgetRevenueWan": 94141,
+      "taxRevenueWan": 57989,
+      "nonTaxRevenueWan": 36152,
+      "budgetExpenditureWan": 297936
+    },
+    {
+      "code": 130923,
+      "year": 2024,
+      "source": "hebei-round234-dg24b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县政府次年预算公开附件《预算执行情况和预算草案的报告》PDF第1、2页，第一部分一般公共预算执行",
+      "note": "全县一般公共预算收支。取全年完成数。",
+      "budgetRevenueWan": 100832,
+      "taxRevenueWan": 58029,
+      "nonTaxRevenueWan": 42803,
+      "budgetExpenditureWan": 294860
+    },
+    {
+      "code": 130923,
+      "year": 2025,
+      "source": "hebei-round234-dg25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县政府次年预算公开附件《预算执行情况和预算草案的报告》PDF第1、2页，第一部分一般公共预算执行",
+      "note": "全县一般公共预算收支。取全年完成数。",
+      "budgetRevenueWan": 103971,
+      "taxRevenueWan": 58964,
+      "nonTaxRevenueWan": 45007,
+      "budgetExpenditureWan": 288987
+    },
+    {
+      "code": 130930,
+      "year": 2023,
+      "source": "hebei-round234-mc23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《孟村回族自治县人民政府政府决算》PDF第5、6页，§1、§2",
+      "note": "全县一般公共预算收支。",
+      "budgetRevenueWan": 59199,
+      "taxRevenueWan": 36748,
+      "nonTaxRevenueWan": 22451,
+      "budgetExpenditureWan": 187593
+    },
+    {
+      "code": 130930,
+      "year": 2024,
+      "source": "hebei-round234-mc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《孟村回族自治县人民政府政府决算》PDF第5、6页，§1、§2",
+      "note": "全县一般公共预算收支。",
+      "budgetRevenueWan": 63092,
+      "taxRevenueWan": 36817,
+      "nonTaxRevenueWan": 26275,
+      "budgetExpenditureWan": 192773
+    },
+    {
+      "code": 130930,
+      "year": 2025,
+      "source": "hebei-round234-mc25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《孟村回族自治县人民政府政府决算》PDF第5、6页，§1、§2",
+      "note": "全县一般公共预算收支。",
+      "budgetRevenueWan": 65009,
+      "taxRevenueWan": 39560,
+      "nonTaxRevenueWan": 25449,
+      "budgetExpenditureWan": 208188
+    }
+  ]
+}

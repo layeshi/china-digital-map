@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "pingliang-jingchuan24-round28": {
+      "title": "2024年度泾川县政府决算公开",
+      "publisher": "泾川县财政局",
+      "url": "https://www.jingchuan.gov.cn/zfxxgk/fdzdgknr/ysjs/czyjssgjf/xzfcwyjshsgjf/art/2025/art_fcbdd33a36c5474f8f336bdeaf0ffc41.html"
+    },
+    "pingliang-lingtai-round28": {
+      "title": "灵台年鉴2025",
+      "publisher": "甘肃省地方史志办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/pls_298/ltnj/202602/P020260205433574876831.pdf"
+    },
+    "pingliang-chongxin24-round28": {
+      "title": "崇信县2024年财政决算",
+      "publisher": "崇信县财政局",
+      "url": "https://www.chongxin.gov.cn/zfxxgk/fdzdgknr/ysjs/xczjsbg/art/2025/art_aa840984fb7347e3a5b310222451f6b8.html"
+    },
+    "pingliang-zhuanglang-round28": {
+      "title": "庄浪年鉴2025",
+      "publisher": "甘肃省地方史志办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/pls_298/zlnj/202511/P020251113385297567479.pdf"
+    },
+    "pingliang-jingning-round28": {
+      "title": "静宁年鉴2025",
+      "publisher": "甘肃省地方史志办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/pls_298/jnnj/202511/P020251113388637479945.pdf"
+    },
+    "pingliang-huating24-round28": {
+      "title": "华亭市2024年财政决算公开",
+      "publisher": "华亭市财政局",
+      "url": "http://www.gsht.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/htsczj/fdzdgknr/CZYJS/sjczjshsgjf/art/2025/art_8764c789e77249259ad80e1e30985d7e.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620821,
+      "year": 2024,
+      "source": "pingliang-jingchuan24-round28",
+      "locator": "附件2一般公共预算收入决算表、附件5一般公共预算支出决算表，本年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 14870,
+      "taxRevenueWan": 9333,
+      "nonTaxRevenueWan": 5537,
+      "budgetExpenditureWan": 247725
+    },
+    {
+      "code": 620821,
+      "year": 2023,
+      "source": "pingliang-jingchuan24-round28",
+      "locator": "附件2一般公共预算收入决算表，上年数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 15311,
+      "taxRevenueWan": 9649,
+      "nonTaxRevenueWan": 5662
+    },
+    {
+      "code": 620822,
+      "year": 2024,
+      "source": "pingliang-lingtai-round28",
+      "locator": "附录所载2024年县统计公报财政章节，及财政局财政收支供稿",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 16568,
+      "taxRevenueWan": 13870,
+      "nonTaxRevenueWan": 2698,
+      "budgetExpenditureWan": 238943,
+      "taxGrowthPct": 17.5
+    },
+    {
+      "code": 620823,
+      "year": 2024,
+      "source": "pingliang-chongxin24-round28",
+      "locator": "附件2一般公共预算收入决算表、附件4收入决算说明及附件7支出决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 60196,
+      "taxRevenueWan": 30444,
+      "nonTaxRevenueWan": 29752,
+      "budgetExpenditureWan": 191822,
+      "note": "按县财政决算的完整预算收入。县年鉴财政篇另披露扣除矿业权出让收益的可比数。"
+    },
+    {
+      "code": 620825,
+      "year": 2024,
+      "source": "pingliang-zhuanglang-round28",
+      "locator": "附录所载2024年县统计公报财政章节及财政局收支表，预算收入及支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 13381,
+      "taxRevenueWan": 9905,
+      "nonTaxRevenueWan": 3476,
+      "budgetExpenditureWan": 433908,
+      "taxGrowthPct": -22.6
+    },
+    {
+      "code": 620826,
+      "year": 2024,
+      "source": "pingliang-jingning-round28",
+      "locator": "所载2024年静宁县国民经济和社会发展统计公报财政章节",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 31658,
+      "taxRevenueWan": 20927,
+      "nonTaxRevenueWan": 10731,
+      "budgetExpenditureWan": 503154,
+      "taxGrowthPct": -6.2
+    },
+    {
+      "code": 620881,
+      "year": 2024,
+      "source": "pingliang-huating24-round28",
+      "locator": "附件2一般公共预算收入决算表、附件4收入决算说明及附件7支出决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 83416,
+      "taxRevenueWan": 70299,
+      "nonTaxRevenueWan": 13117,
+      "budgetExpenditureWan": 231919,
+      "taxGrowthPct": -2.3,
+      "note": "决算收入、税收、非税和支出四项均与2024年1—12月财政收支预算执行情况一致。"
+    }
+  ]
+}

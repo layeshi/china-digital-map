@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round83-gannan": {
+      "title": "2024年甘南县政府决算草案及全辖收支表",
+      "publisher": "甘南县财政局",
+      "url": "https://www.gannan.gov.cn/gannan/c100394/202512/c02_592311.shtml"
+    },
+    "heilongjiang-round83-longsha": {
+      "title": "2024年齐齐哈尔市龙沙区财政决算公开",
+      "publisher": "龙沙区财政局",
+      "url": "https://www.qqhrlsq.gov.cn/lsq/c100396/202511/c02_591224.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230225,
+      "year": 2024,
+      "source": "heilongjiang-round83-gannan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件甘南县全辖和本级政府决算草案工作表全辖收入、全辖支出，本期完成列",
+      "budgetRevenueWan": 49516,
+      "taxRevenueWan": 34118,
+      "nonTaxRevenueWan": 15398,
+      "budgetExpenditureWan": 414254,
+      "note": "政府公开决算草案中全辖本期完成数，税种及非税明细加总一致；收入、支出与县2024年统计公报一致，待核是否有经批准最终决算。"
+    },
+    {
+      "code": 230202,
+      "year": 2024,
+      "source": "heilongjiang-round83-longsha",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3 PDF第13–14页、表2.4第15–16页，决算数列",
+      "budgetRevenueWan": 20661,
+      "taxRevenueWan": 17157,
+      "nonTaxRevenueWan": 3504,
+      "budgetExpenditureWan": 223153,
+      "note": "按区政府公布财政范围保守收录；支出与本级支出表一致。"
+    }
+  ]
+}

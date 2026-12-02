@@ -1,0 +1,54 @@
+{
+  "sources": {
+    "zhejiang-round130-wucheng": {
+      "title": "金华市婺城区2024年预算执行情况和2025年预算草案附表",
+      "publisher": "金华市婺城区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3613/site/attach/0/7829260bdb5845ebb360bf744923ced7.pdf"
+    },
+    "zhejiang-round130-jindong": {
+      "title": "金东区2024年一般公共预算执行情况及2025年预算草案",
+      "publisher": "金华市金东区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3556/site/attach/0/1e31d7602f5f40dfa7734228284bd84a.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330702,
+      "year": 2024,
+      "source": "zhejiang-round130-wucheng",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表1-1、1-2，PDF第2–3页，2024年执行数列",
+      "budgetRevenueWan": 148822,
+      "taxRevenueWan": 97585,
+      "nonTaxRevenueWan": 51237,
+      "budgetExpenditureWan": 464883,
+      "note": "婺城区财政执行表；涉及开发区与行政辖区的财政归属仍待核，保守按财政范围收录。"
+    },
+    {
+      "code": 330703,
+      "year": 2024,
+      "source": "zhejiang-round130-jindong",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "表1，PDF第5页；表2合计第17页及表3第18页，执行数列",
+      "budgetRevenueWan": 155269,
+      "taxRevenueWan": 122454,
+      "nonTaxRevenueWan": 32815,
+      "budgetExpenditureWan": 550883,
+      "note": "区级财政收入与本级预算安排支出相配；多湖、东孝街道另有表，避免重复加计。"
+    },
+    {
+      "code": 330703,
+      "year": 2023,
+      "source": "zhejiang-round130-jindong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表1，PDF第5页，2023年决算数列",
+      "budgetRevenueWan": 145076,
+      "taxRevenueWan": 121311,
+      "nonTaxRevenueWan": 23765,
+      "note": "区级2023年决算对照；原表无对应上年完整支出，未录支出。"
+    }
+  ]
+}

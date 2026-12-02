@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "xinjiang-round184-aheqi-2024": {
+      "title": "阿合奇县2024年政府决算公开",
+      "publisher": "阿合奇县财政局",
+      "url": "https://www.xjahq.gov.cn/xjahq/c124231/202509/32ca7819f6b6437db0cd40648d9700cd.shtml"
+    },
+    "xinjiang-round184-aheqi-2025": {
+      "title": "阿合奇县2025年政府决算公开",
+      "publisher": "阿合奇县财政局",
+      "url": "https://www.xjahq.gov.cn/xjahq/c128664/202609/a73afbe4b3a94b33ba148d01ea1b20a2.shtml"
+    },
+    "xinjiang-round184-wuqia-2024": {
+      "title": "乌恰县2024年政府决算公开",
+      "publisher": "乌恰县财政局",
+      "url": "https://www.xjwqx.gov.cn/xjwqx/c125520/202508/634e4e28e1824920ac40f3528cff224f.shtml"
+    },
+    "xinjiang-round184-wuqia-2025": {
+      "title": "乌恰县2025年政府决算公开",
+      "publisher": "乌恰县财政局",
+      "url": "https://www.xjwqx.gov.cn/xjwqx/c132723/202608/20b6827383084bc8a583f06657e51a79.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 653023,
+      "year": 2023,
+      "source": "xinjiang-round184-aheqi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年决算PDF第4页，决算报告一（一）第1项",
+      "note": "以2024年报告列明的本年完成额和同比增收、增支金额还原上年决算。",
+      "budgetRevenueWan": 12482,
+      "taxRevenueWan": 5634,
+      "nonTaxRevenueWan": 6848,
+      "budgetExpenditureWan": 179385
+    },
+    {
+      "code": 653023,
+      "year": 2024,
+      "source": "xinjiang-round184-aheqi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第4、19–22、32页",
+      "note": "采用决算报告全县口径及一般公共预算收支决算表。2025年报告的同比基数与2024年决算收入原表不同。",
+      "budgetRevenueWan": 14101,
+      "taxRevenueWan": 5803,
+      "nonTaxRevenueWan": 8298,
+      "budgetExpenditureWan": 194207
+    },
+    {
+      "code": 653023,
+      "year": 2025,
+      "source": "xinjiang-round184-aheqi-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第4–5、21–25页",
+      "note": "取本年全县决算原值。原报告同比增量对应的2024年收入、税收分别为9660和3075万元，与2024年决算原表不同，比较基数的调整原因待核。",
+      "budgetRevenueWan": 12044,
+      "taxRevenueWan": 4656,
+      "nonTaxRevenueWan": 7388,
+      "budgetExpenditureWan": 210455
+    },
+    {
+      "code": 653024,
+      "year": 2023,
+      "source": "xinjiang-round184-wuqia-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年决算PDF第4–5页，决算报告一（一）",
+      "note": "以2024年报告列明的本年完成额和较上年决算同比增减金额还原。",
+      "budgetRevenueWan": 62500,
+      "taxRevenueWan": 45429,
+      "nonTaxRevenueWan": 17071,
+      "budgetExpenditureWan": 293162
+    },
+    {
+      "code": 653024,
+      "year": 2024,
+      "source": "xinjiang-round184-wuqia-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第24–28、42页",
+      "note": "采用县一般公共预算收支决算表。另列本级支出表，未与县表混用。",
+      "budgetRevenueWan": 75330,
+      "taxRevenueWan": 54648,
+      "nonTaxRevenueWan": 20682,
+      "budgetExpenditureWan": 285124
+    },
+    {
+      "code": 653024,
+      "year": 2025,
+      "source": "xinjiang-round184-wuqia-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第5、25–28、41页",
+      "note": "采用财政体制改革后实际缴入县级口径及县级支出表。报告按上年划分口径另列收入87883万元、税收63416万元，含州级和自治区级分享。",
+      "budgetRevenueWan": 56018,
+      "taxRevenueWan": 35789,
+      "nonTaxRevenueWan": 20229,
+      "budgetExpenditureWan": 283606
+    }
+  ]
+}

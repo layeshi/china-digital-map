@@ -1,0 +1,357 @@
+{
+  "sources": {
+    "sichuan-round205-neijiang-yearbook-2024": {
+      "title": "内江统计年鉴（2025年）",
+      "publisher": "内江市统计局",
+      "url": "https://www.neijiang.gov.cn/njs/tjfx/202604/67c8244050c54c338e067f1cd973e9b8.shtml"
+    },
+    "sichuan-round205-shizhong-2023": {
+      "title": "市中区2023年财政决算公开",
+      "publisher": "市中区财政局",
+      "url": "https://www.neijiangshizhongqu.gov.cn/szq/2022lm5ss/202409/ef55f7f6acf84af4a447254c14c33936.shtml"
+    },
+    "sichuan-round205-shizhong-2025": {
+      "title": "市中区2025年财政决算公开",
+      "publisher": "市中区财政局",
+      "url": "https://www.neijiangshizhongqu.gov.cn/szq/2025lm5ssr/202609/b102c77ec1424c5baa2a442f479081c1.shtml"
+    },
+    "sichuan-round205-dongxing-2023": {
+      "title": "东兴区2023年财政决算公开",
+      "publisher": "东兴区财政局",
+      "url": "https://www.scnjdx.gov.cn/dxq/jsqksm/202410/4aa9c28546624df1840c3ff8d6423a7c.shtml"
+    },
+    "sichuan-round205-dongxing-2024": {
+      "title": "东兴区2024年财政决算公开",
+      "publisher": "东兴区财政局",
+      "url": "https://www.scnjdx.gov.cn/dxq/jsqksm/202511/80c2be3b75664a5db5bd84cb325579a6.shtml"
+    },
+    "sichuan-round205-dongxing-2025": {
+      "title": "东兴区2025年财政决算公开",
+      "publisher": "东兴区财政局",
+      "url": "https://www.scnjdx.gov.cn/dxq/jsqksm/202611/2c472452a5574440a3e6846f18fd4b0d.shtml"
+    },
+    "sichuan-round205-weiyuan-2023": {
+      "title": "威远县2023年财政决算公开",
+      "publisher": "威远县财政局",
+      "url": "https://www.weiyuan.gov.cn/wyx/czjs/202409/d7173ae3d5bb4e19b31f368596b57483.shtml"
+    },
+    "sichuan-round205-weiyuan-2024": {
+      "title": "威远县2024年财政决算公开",
+      "publisher": "威远县财政局",
+      "url": "https://www.weiyuan.gov.cn/wyx/czjs/202509/b1185ae57a98412980d68befa57c74f7.shtml"
+    },
+    "sichuan-round205-weiyuan-2025": {
+      "title": "威远县2025年财政决算公开",
+      "publisher": "威远县财政局",
+      "url": "https://www.weiyuan.gov.cn/wyx/czjs/202609/8d4b00eac1f542e18404f41e8bb7db50.shtml"
+    },
+    "sichuan-round205-zizhong-2023": {
+      "title": "资中县2023年财政决算公开",
+      "publisher": "资中县财政局",
+      "url": "https://www.zizhong.gov.cn/zzx/c134988/202410/b3b4a510b4794c5ea6af1547e022ebb1.shtml"
+    },
+    "sichuan-round205-zizhong-2024": {
+      "title": "资中县2024年财政决算公开",
+      "publisher": "资中县财政局",
+      "url": "https://www.zizhong.gov.cn/zzx/c134988r/202510/98f66a6a4512483bba89a156606893ca.shtml"
+    },
+    "sichuan-round205-longchang-2024": {
+      "title": "隆昌市2024年财政决算公开",
+      "publisher": "隆昌市财政局",
+      "url": "https://www.longchang.gov.cn/lcs/sbjyjs/202509/5096d4bd4bd540db8b9111fc3b46fee8.shtml"
+    },
+    "sichuan-round205-longchang-2025": {
+      "title": "隆昌市2025年财政决算公开",
+      "publisher": "隆昌市财政局",
+      "url": "https://www.longchang.gov.cn/lcs/sbjyjs/202609/38c7ed53ba9245268d0de9b9e8d14576.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 511002,
+      "year": 2024,
+      "source": "sichuan-round205-neijiang-yearbook-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "年鉴表7-2、7-3印刷页92、94（PDF第110、112页）市中区合计",
+      "note": "凡例明确市中区含小中区、经开区，采用同口径全辖财政收入和支出合计。",
+      "budgetRevenueWan": 124933,
+      "taxRevenueWan": 57119,
+      "nonTaxRevenueWan": 67814,
+      "budgetExpenditureWan": 403535
+    },
+    {
+      "code": 511002,
+      "year": 2024,
+      "source": "sichuan-round205-neijiang-yearbook-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "年鉴表7-2、7-3印刷页92、94（PDF第110、112页）小中区列",
+      "note": "小中区为区财政合并乡镇范围，经开区单列，金额与政府决算正文的亿元值相符。",
+      "budgetRevenueWan": 65955,
+      "taxRevenueWan": 28425,
+      "nonTaxRevenueWan": 37530,
+      "budgetExpenditureWan": 299345
+    },
+    {
+      "code": 511011,
+      "year": 2024,
+      "source": "sichuan-round205-neijiang-yearbook-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "年鉴表7-2、7-3印刷页93、95（PDF第111、113页）东兴区合计",
+      "note": "凡例明确东兴区含小东兴、高新区，采用同口径全辖财政收入和支出合计。",
+      "budgetRevenueWan": 174429,
+      "taxRevenueWan": 68103,
+      "nonTaxRevenueWan": 106326,
+      "budgetExpenditureWan": 589494
+    },
+    {
+      "code": 511002,
+      "year": 2023,
+      "source": "sichuan-round205-shizhong-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表全区地方一般公共预算收入、支出表",
+      "note": "按区政府财政合并乡镇的范围，经开区财政另列。",
+      "budgetRevenueWan": 61832,
+      "taxRevenueWan": 26872,
+      "nonTaxRevenueWan": 34960,
+      "budgetExpenditureWan": 269809
+    },
+    {
+      "code": 511002,
+      "year": 2025,
+      "source": "sichuan-round205-shizhong-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表全区地方一般公共预算收入、支出表",
+      "note": "按区政府财政合并乡镇的范围，经开区财政另列。",
+      "budgetRevenueWan": 67085,
+      "taxRevenueWan": 29191,
+      "nonTaxRevenueWan": 37894,
+      "budgetExpenditureWan": 313007
+    },
+    {
+      "code": 511011,
+      "year": 2023,
+      "source": "sichuan-round205-dongxing-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "东兴区政府决算公开表一般公共预算收入、支出表",
+      "note": "取区财政合并镇级收支，排除单列高新区；同年另有行政全辖统计。",
+      "budgetRevenueWan": 111735,
+      "taxRevenueWan": 49918,
+      "nonTaxRevenueWan": 61817,
+      "budgetExpenditureWan": 382217
+    },
+    {
+      "code": 511011,
+      "year": 2024,
+      "source": "sichuan-round205-dongxing-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "东兴区政府决算公开表一般公共预算收入、支出表",
+      "note": "取区财政合并镇级收支，排除单列高新区；同年另有行政全辖统计。",
+      "budgetRevenueWan": 120362,
+      "taxRevenueWan": 53596,
+      "nonTaxRevenueWan": 66766,
+      "budgetExpenditureWan": 480839
+    },
+    {
+      "code": 511011,
+      "year": 2025,
+      "source": "sichuan-round205-dongxing-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "东兴区政府决算公开表一般公共预算收入、支出表",
+      "note": "取区财政合并镇级收支，排除单列高新区；同年另有行政全辖统计。",
+      "budgetRevenueWan": 124110,
+      "taxRevenueWan": 56006,
+      "nonTaxRevenueWan": 68104,
+      "budgetExpenditureWan": 501273
+    },
+    {
+      "code": 511024,
+      "year": 2023,
+      "source": "sichuan-round205-weiyuan-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算相关工作簿表1、3",
+      "note": "取得全县一般公共预算收支，含镇级。",
+      "budgetRevenueWan": 150815,
+      "taxRevenueWan": 92881,
+      "nonTaxRevenueWan": 57934,
+      "budgetExpenditureWan": 441903
+    },
+    {
+      "code": 511024,
+      "year": 2023,
+      "source": "sichuan-round205-weiyuan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算相关工作簿表4、6",
+      "note": "采用县本级一般公共预算收支。",
+      "budgetRevenueWan": 150815,
+      "taxRevenueWan": 92881,
+      "nonTaxRevenueWan": 57934,
+      "budgetExpenditureWan": 400667
+    },
+    {
+      "code": 511024,
+      "year": 2024,
+      "source": "sichuan-round205-weiyuan-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算相关工作簿表1、3",
+      "note": "取得全县一般公共预算收支，含镇级。",
+      "budgetRevenueWan": 161375,
+      "taxRevenueWan": 73227,
+      "nonTaxRevenueWan": 88148,
+      "budgetExpenditureWan": 492231
+    },
+    {
+      "code": 511024,
+      "year": 2024,
+      "source": "sichuan-round205-weiyuan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算相关工作簿表4、6",
+      "note": "采用县本级一般公共预算收支。",
+      "budgetRevenueWan": 161375,
+      "taxRevenueWan": 73227,
+      "nonTaxRevenueWan": 88148,
+      "budgetExpenditureWan": 449063
+    },
+    {
+      "code": 511024,
+      "year": 2025,
+      "source": "sichuan-round205-weiyuan-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算相关工作簿表1、3",
+      "note": "取得全县一般公共预算收支，含镇级。",
+      "budgetRevenueWan": 163012,
+      "taxRevenueWan": 75050,
+      "nonTaxRevenueWan": 87962,
+      "budgetExpenditureWan": 499147
+    },
+    {
+      "code": 511024,
+      "year": 2025,
+      "source": "sichuan-round205-weiyuan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算相关工作簿表4、6",
+      "note": "采用县本级一般公共预算收支。",
+      "budgetRevenueWan": 163012,
+      "taxRevenueWan": 75050,
+      "nonTaxRevenueWan": 87962,
+      "budgetExpenditureWan": 455182
+    },
+    {
+      "code": 511025,
+      "year": 2023,
+      "source": "sichuan-round205-zizhong-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "压缩包附件1财政决算报告第1至3页全县收支及收入分项",
+      "note": "采用报告明确的全县收支，县本级分项收入合计与全县相符。",
+      "budgetRevenueWan": 120698,
+      "taxRevenueWan": 52960,
+      "nonTaxRevenueWan": 67738,
+      "budgetExpenditureWan": 539818
+    },
+    {
+      "code": 511025,
+      "year": 2023,
+      "source": "sichuan-round205-zizhong-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "压缩包附件1财政决算报告第2、3页县级收支及收入分项",
+      "note": "采用报告明确的县级一般公共预算支出。",
+      "budgetRevenueWan": 120698,
+      "taxRevenueWan": 52960,
+      "nonTaxRevenueWan": 67738,
+      "budgetExpenditureWan": 464669
+    },
+    {
+      "code": 511025,
+      "year": 2024,
+      "source": "sichuan-round205-zizhong-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "压缩包附件1财政决算报告第1至3页全县收支及收入分项",
+      "note": "采用报告明确的全县收支，县本级分项收入合计与全县相符。",
+      "budgetRevenueWan": 126718,
+      "taxRevenueWan": 45825,
+      "nonTaxRevenueWan": 80893,
+      "budgetExpenditureWan": 657688
+    },
+    {
+      "code": 511025,
+      "year": 2024,
+      "source": "sichuan-round205-zizhong-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "压缩包附件1财政决算报告第2、3页县级收支及收入分项",
+      "note": "采用报告明确的县级一般公共预算支出。",
+      "budgetRevenueWan": 126718,
+      "taxRevenueWan": 45825,
+      "nonTaxRevenueWan": 80893,
+      "budgetExpenditureWan": 580895
+    },
+    {
+      "code": 511083,
+      "year": 2024,
+      "source": "sichuan-round205-longchang-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024或2025年财政决算附表02、04",
+      "note": "采用全市一般公共预算收支。",
+      "budgetRevenueWan": 126322,
+      "taxRevenueWan": 56889,
+      "nonTaxRevenueWan": 69433,
+      "budgetExpenditureWan": 478496
+    },
+    {
+      "code": 511083,
+      "year": 2024,
+      "source": "sichuan-round205-longchang-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024或2025年财政决算附表05及报告市级收支段",
+      "note": "采用市级一般公共预算收支。",
+      "budgetRevenueWan": 118828,
+      "taxRevenueWan": 49718,
+      "nonTaxRevenueWan": 69110,
+      "budgetExpenditureWan": 439953
+    },
+    {
+      "code": 511083,
+      "year": 2025,
+      "source": "sichuan-round205-longchang-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024或2025年财政决算附表02、04",
+      "note": "采用全市一般公共预算收支。",
+      "budgetRevenueWan": 131408,
+      "taxRevenueWan": 60077,
+      "nonTaxRevenueWan": 71331,
+      "budgetExpenditureWan": 496840
+    },
+    {
+      "code": 511083,
+      "year": 2025,
+      "source": "sichuan-round205-longchang-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024或2025年财政决算附表05及报告市级收支段",
+      "note": "采用市级一般公共预算收支。",
+      "budgetRevenueWan": 124043,
+      "taxRevenueWan": 53000,
+      "nonTaxRevenueWan": 71043,
+      "budgetExpenditureWan": 457169
+    }
+  ]
+}

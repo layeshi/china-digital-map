@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round109-wucui": {
+      "title": "2024年乌翠区政府财政决算公开",
+      "publisher": "乌翠区财政局",
+      "url": "https://www.ycwc.gov.cn/wcqrmzf/c100384/202511/414719.shtml"
+    },
+    "heilongjiang-round109-jinlin": {
+      "title": "2024年金林区政府财政决算公开",
+      "publisher": "金林区财政局",
+      "url": "https://www.ycjl.gov.cn/jlqrmzf/2025/202511/414437.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230718,
+      "year": 2024,
+      "source": "heilongjiang-round109-wucui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第15、16页，决算数列",
+      "budgetRevenueWan": 11172,
+      "taxRevenueWan": 9120,
+      "nonTaxRevenueWan": 2052,
+      "budgetExpenditureWan": 110898,
+      "note": "报告列全区财政收入、支出；网站证书验证失败，附件通过关闭本次连接证书验证取得，搜索收录的官方附件摘要可交叉确认收入及税收。"
+    },
+    {
+      "code": 230751,
+      "year": 2024,
+      "source": "heilongjiang-round109-jinlin",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府公开页第14、15张原表图，表2.3、2.4，决算数列，逐项视核",
+      "budgetRevenueWan": 10106,
+      "taxRevenueWan": 8759,
+      "nonTaxRevenueWan": 1347,
+      "budgetExpenditureWan": 129470,
+      "note": "报告称本级支出129470，与2.4及2.5一致；表2.1列一般公共预算支出129740，与之相差270万元，未采用2.1该值。"
+    }
+  ]
+}

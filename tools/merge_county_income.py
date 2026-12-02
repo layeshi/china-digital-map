@@ -3,11 +3,12 @@
 from collections import Counter, defaultdict
 import csv
 import gzip
-from hashlib import sha256
 import json
 from pathlib import Path
 
-from build_region_blocks import ASSETS, main as build_region_blocks, write_gzip
+from data_resources import ROOT, resource_source
+from build_registered_data import build_lock, publish
+from regional_table import read_table, save_table, table_path
 
 FIELDS = {"all": "incomeAll2024", "urban": "incomeUrban2024", "rural": "incomeRural2024"}
 SOURCES = {
@@ -35,13 +36,14 @@ SOURCES = {
 
 
 def read_data(name):
-    return json.loads(gzip.decompress((ASSETS / name).read_bytes()))
+    return json.loads(gzip.decompress(resource_source(name).read_bytes()))
 
 
 def main():
-    regional = read_data("regions.bin")
-    economy = read_data("county-economy.bin")
-    dataset = economy["county2024"]
+    regional = read_data("regions")
+    path = table_path(ROOT, "countyEconomy")
+    source_table = read_table(path)
+    dataset = source_table["table"]
     regions = {row["id"]: row for row in regional["regions"]}
     total = Counter()
     scope = defaultdict(Counter)
@@ -59,20 +61,18 @@ def main():
             raise ValueError(f"County mismatch in batch: {record['code']} {record['name']}")
         source_key = "county-income-2024-" + record["source"]
         name, url, owner = SOURCES[record["source"]]
-        regional["economySources"][source_key] = dict(name=name, url=url, owner=owner)
+        source_table["sources"][source_key] = dict(name=name, url=url, owner=owner)
         row = dataset["rows"].setdefault(str(code), {col["key"]: None for col in dataset["columns"]})
         for field, key in FIELDS.items():
             if not record[field]:
                 continue
             value = int(record[field])
-            old = region["metrics"].get(key)
-            if row[key] != old:
-                raise ValueError(f"County assets differ on {code} {key}")
+            old = row.get(key)
             if old == value:
                 continue
             changes.append((code, region["name"], key, old, value, url))
-            region["metrics"][key] = row[key] = value
-            region.setdefault("localSources", {})[key] = source_key
+            row[key] = value
+            source_table["sourceRefs"].setdefault(str(code), {})[key] = source_key
     dataset["scopeSources"]["330000"] = {
         "title": "浙江 2024 年县级居民收入 · 本批收录杭州、湖州和嵊泗县",
         "publisher": "地方统计部门",
@@ -86,27 +86,18 @@ def main():
             province = regions[province["parent"]]
         count = scope[province["name"]]
         count["counties"] += 1
-        absent = [field for field in FIELDS.values() if region["metrics"].get(field) is None]
+        row = dataset["rows"].get(str(region["id"]), {})
+        absent = [field for field in FIELDS.values() if row.get(field) is None]
         if absent:
             missing.append((province["name"], region["id"], region["name"], " ".join(absent)))
         for field in FIELDS.values():
             count[field] += field not in absent
             total[field] += field not in absent
     if changes:
-        write_gzip(ASSETS / "regions.bin", regional)
-        write_gzip(ASSETS / "county-economy.bin", economy)
-        build_region_blocks()
-        catalog_path = ASSETS / "catalog.json"
-        catalog = json.loads(catalog_path.read_text())
-        for item in catalog["items"]:
-            if item["asset"] in {"regions.bin", "county-economy.bin"}:
-                content = (ASSETS / item["asset"]).read_bytes()
-                item.update(bytes=len(content), sha256=sha256(content).hexdigest())
-                if item["asset"] == "county-economy.bin":
-                    item["scope"] = item["scope"].replace("23 个", "24 个")
-        catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + "\n")
+        save_table(path, source_table)
+    publish()
 
-    reports = ASSETS.parent.parent / "outputs"
+    reports = ROOT / "outputs"
     reports.mkdir(exist_ok=True)
     exports = {
         "县级收入覆盖率.csv": [("省级地区", "区县数", *FIELDS.values()), *(
@@ -126,4 +117,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    with build_lock():
+        main()

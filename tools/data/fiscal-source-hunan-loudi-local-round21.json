@@ -1,0 +1,224 @@
+{
+  "sources": {
+    "loudi-431302-statistics-2023": {
+      "title": "娄星区2023年国民经济和社会发展统计公报",
+      "publisher": "娄星区统计局",
+      "url": "https://www.louxing.gov.cn/louxing/xxgk/zfxxgk/fdzdgknr/sjfb/ndsj/202404/e79c11574f70442ab8557d6c2d8b517a.shtml"
+    },
+    "loudi-431302-statistics-2024": {
+      "title": "娄星区2024年国民经济和社会发展统计公报",
+      "publisher": "娄星区统计局",
+      "url": "https://www.louxing.gov.cn/louxing/xxgk/zfxxgk/fdzdgknr/sjfb/ndsj/202504/3f09ec0bb8cd4e638512bc17cba8b5a9.shtml"
+    },
+    "loudi-431302-statistics-2025": {
+      "title": "娄星区2025年国民经济和社会发展统计公报",
+      "publisher": "娄星区统计局",
+      "url": "https://www.louxing.gov.cn/louxing/xxgk/zfxxgk/fdzdgknr/sjfb/ndsj/202604/83f718e2ea16484fa139ee9d89d5156d.shtml"
+    },
+    "loudi-431321-statistics-2023": {
+      "title": "双峰县2023年国民经济和社会发展统计公报",
+      "publisher": "双峰县统计局",
+      "url": "https://www.hnsf.gov.cn/hnsf/tjgb/202404/04f86b148a1a42e18f66f6db9929cbd3.shtml"
+    },
+    "loudi-431321-statistics-2024": {
+      "title": "双峰县2024年国民经济和社会发展统计公报",
+      "publisher": "双峰县统计局",
+      "url": "https://www.hnsf.gov.cn/hnsf/tjgb/202504/8e21aa138f424c8ea930ebc2820ef4b0.shtml"
+    },
+    "loudi-431321-statistics-2025": {
+      "title": "双峰县2025年国民经济和社会发展统计公报",
+      "publisher": "双峰县统计局",
+      "url": "https://www.hnsf.gov.cn/hnsf/tjgb/202605/3fc480868cca4c4bbc59720fe598fbaf.shtml"
+    },
+    "loudi-431322-statistics-2024": {
+      "title": "新化县2024年国民经济和社会发展统计公报",
+      "publisher": "新化县统计局",
+      "url": "https://www.xinhua.gov.cn/xinhua/xxgk/zfxxgk/fdzdgknr/zfsj/tjgb/202504/700da32b84bf421298536575e9f55a5b.shtml"
+    },
+    "loudi-431322-statistics-2025": {
+      "title": "新化县2025年国民经济和社会发展统计公报",
+      "publisher": "新化县统计局",
+      "url": "https://www.xinhua.gov.cn/xinhua/xxgk/zfxxgk/fdzdgknr/zfsj/tjgb/202605/2464869ab9b04502ac64f00ff74ca380.shtml"
+    },
+    "loudi-431382-statistics-2023": {
+      "title": "涟源市2023年国民经济和社会发展统计公报",
+      "publisher": "涟源市统计局",
+      "url": "https://www.lianyuan.gov.cn/lianyuan/zwgk/xxgk_zfxxgkml/007/0701/202406/fa261801eeff47c7863c90a6cd9cc0e2.shtml"
+    },
+    "loudi-431382-statistics-2025": {
+      "title": "涟源市2025年国民经济和社会发展统计公报",
+      "publisher": "涟源市统计局",
+      "url": "https://www.lianyuan.gov.cn/lianyuan/zwgk/xxgk_zfxxgkml/007/0701/202605/1cdfc2bedaca4feeaca2139afcf12afc.shtml"
+    },
+    "loudi-lianyuan-final2024": {
+      "title": "涟源市2024年财政决算公开",
+      "publisher": "涟源市财政局",
+      "url": "https://www.lianyuan.gov.cn/lianyuan/zwgk/xxgk_zfxxgkml/010/1001/202509/f676a640ca3c44d5a87c2ef0633ac86b.shtml"
+    },
+    "loudi-lengshuijiang-final2024": {
+      "title": "冷水江市2024年度政府决算公开",
+      "publisher": "冷水江市财政局",
+      "url": "https://www.lsj.gov.cn/lsj/zwgk/zfxxgk/szfxxgkml/czzj/sjczyjs/202509/89e05a37c4764da2891d7153fb317a1d.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 431302,
+      "year": 2023,
+      "source": "loudi-431302-statistics-2023",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 100947,
+      "taxRevenueWan": 52871,
+      "taxGrowthPct": -10.0,
+      "nonTaxRevenueWan": 48076,
+      "budgetExpenditureWan": 359197
+    },
+    {
+      "code": 431302,
+      "year": 2024,
+      "source": "loudi-431302-statistics-2024",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 87856,
+      "taxRevenueWan": 51930,
+      "taxGrowthPct": -1.8,
+      "nonTaxRevenueWan": 35926,
+      "budgetExpenditureWan": 358787
+    },
+    {
+      "code": 431302,
+      "year": 2025,
+      "source": "loudi-431302-statistics-2025",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 93190,
+      "taxRevenueWan": 51951,
+      "taxGrowthPct": 0.04,
+      "nonTaxRevenueWan": 41239,
+      "budgetExpenditureWan": 314239
+    },
+    {
+      "code": 431321,
+      "year": 2023,
+      "source": "loudi-431321-statistics-2023",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 70473,
+      "taxRevenueWan": 49316,
+      "taxGrowthPct": -8.34,
+      "nonTaxRevenueWan": 21157,
+      "budgetExpenditureWan": 520018
+    },
+    {
+      "code": 431321,
+      "year": 2024,
+      "source": "loudi-431321-statistics-2024",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 75592,
+      "taxRevenueWan": 44503,
+      "taxGrowthPct": -9.76,
+      "nonTaxRevenueWan": 31089,
+      "budgetExpenditureWan": 552909
+    },
+    {
+      "code": 431321,
+      "year": 2025,
+      "source": "loudi-431321-statistics-2025",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 78019,
+      "taxRevenueWan": 34933,
+      "taxGrowthPct": -21.5,
+      "nonTaxRevenueWan": 43086,
+      "budgetExpenditureWan": 569016
+    },
+    {
+      "code": 431322,
+      "year": 2024,
+      "source": "loudi-431322-statistics-2024",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 135900,
+      "taxRevenueWan": 70400,
+      "taxGrowthPct": -10.6,
+      "roundingWan": 100,
+      "nonTaxRevenueWan": 65600,
+      "budgetExpenditureWan": 789700
+    },
+    {
+      "code": 431322,
+      "year": 2025,
+      "source": "loudi-431322-statistics-2025",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 114200,
+      "taxRevenueWan": 65100,
+      "taxGrowthPct": -7.5,
+      "roundingWan": 100,
+      "nonTaxRevenueWan": 49100,
+      "budgetExpenditureWan": 800300
+    },
+    {
+      "code": 431382,
+      "year": 2023,
+      "source": "loudi-431382-statistics-2023",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 89871,
+      "taxRevenueWan": 59729,
+      "taxGrowthPct": -10.58,
+      "nonTaxRevenueWan": 30142
+    },
+    {
+      "code": 431382,
+      "year": 2025,
+      "source": "loudi-431382-statistics-2025",
+      "locator": "公报财政段，地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 85500,
+      "taxRevenueWan": 49400,
+      "taxGrowthPct": -12.6,
+      "roundingWan": 100,
+      "nonTaxRevenueWan": 36100
+    },
+    {
+      "code": 431382,
+      "year": 2024,
+      "source": "loudi-lianyuan-final2024",
+      "locator": "报告第一部分（一）第1、2项，区县级地方一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 91400,
+      "taxRevenueWan": 56556,
+      "taxGrowthPct": -5.31,
+      "note": "2024年公报与财政决算的税额存在差异，采用财政决算。",
+      "nonTaxRevenueWan": 34844,
+      "budgetExpenditureWan": 660791
+    },
+    {
+      "code": 431381,
+      "year": 2024,
+      "source": "loudi-lengshuijiang-final2024",
+      "locator": "报告一般公共预算收支，附件3公开表格第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 82898,
+      "taxRevenueWan": 58498,
+      "taxGrowthPct": -7.83,
+      "nonTaxRevenueWan": 24400,
+      "budgetExpenditureWan": 333503
+    }
+  ]
+}

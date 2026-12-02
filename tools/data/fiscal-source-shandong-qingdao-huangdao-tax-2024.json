@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "shandong-qingdao-huangdao-fiscal-2024-execution": {
+      "title": "2024年12月全区财政收支完成情况分析及趋势预判",
+      "publisher": "青岛市黄岛区财政局",
+      "url": "https://www.xihaian.gov.cn/zwgk/bmgk/qczj/gkml/zdgz/czsz/202501/t20250115_8831476.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 370211,
+      "year": 2024,
+      "source": "shandong-qingdao-huangdao-fiscal-2024-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "正文2024年全年一般公共预算收入和支出",
+      "note": "来源为黄岛区（青岛西海岸新区）财政局全年执行分析。收入和税收原数精确至0.1亿元，支出精确至0.01亿元。",
+      "budgetRevenueWan": 2724000,
+      "taxRevenueWan": 2072000,
+      "budgetExpenditureWan": 2198700,
+      "roundingWan": 1000
+    }
+  ]
+}

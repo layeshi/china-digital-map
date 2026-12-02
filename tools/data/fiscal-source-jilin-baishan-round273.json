@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "jilin-round273-hj23": {
+      "url": "http://www.hunjiang.gov.cn/zw/czyjs/202408/t20240821_820193.html",
+      "publisher": "白山市浑江区人民政府",
+      "title": "2023年白山市浑江区政府财政决算"
+    },
+    "jilin-round273-hj24": {
+      "url": "http://www.hunjiang.gov.cn/zw/czyjs/202510/t20251015_857779.html",
+      "publisher": "白山市浑江区人民政府",
+      "title": "2024年白山市浑江区政府财政决算"
+    },
+    "jilin-round273-hj25": {
+      "url": "http://www.hunjiang.gov.cn/zw/czyjs/202608/t20260820_881096.html",
+      "publisher": "白山市浑江区人民政府",
+      "title": "2025年白山市浑江区政府财政决算"
+    },
+    "jilin-round273-jy23": {
+      "url": "https://jy.cbs.gov.cn/zwgk/czyjs/202411/t20241111_827738.html",
+      "publisher": "白山市江源区人民政府",
+      "title": "2023年白山市江源区政府财政决算"
+    },
+    "jilin-round273-jy24": {
+      "url": "https://jy.cbs.gov.cn/zwgk/czyjs/202511/t20251118_860505.html",
+      "publisher": "白山市江源区人民政府",
+      "title": "2024年白山市江源区政府财政决算"
+    },
+    "jilin-round273-jy25": {
+      "url": "https://jy.cbs.gov.cn/zwgk/czyjs/202609/t20260921_882958.html",
+      "publisher": "白山市江源区人民政府",
+      "title": "2025年白山市江源区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220602,
+      "year": 2023,
+      "source": "jilin-round273-hj23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件一般公共预算收入和支出决算表，决算数及报告第一部分",
+      "note": "区政府地方级财政收支。政府决算报告及次年决算对照吻合。",
+      "budgetRevenueWan": 25981,
+      "taxRevenueWan": 19867,
+      "nonTaxRevenueWan": 6114,
+      "budgetExpenditureWan": 163259
+    },
+    {
+      "code": 220602,
+      "year": 2024,
+      "source": "jilin-round273-hj24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件一般公共预算收入和支出决算表，决算数及报告第一部分",
+      "note": "区政府地方级财政收支。决算报表和人大报告第一部分一致，区对乡级转移支付另列说明。",
+      "budgetRevenueWan": 27670,
+      "taxRevenueWan": 22312,
+      "nonTaxRevenueWan": 5358,
+      "budgetExpenditureWan": 228634
+    },
+    {
+      "code": 220602,
+      "year": 2025,
+      "source": "jilin-round273-hj25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件一般公共预算收入和支出决算表，决算数及报告第一部分",
+      "note": "区政府地方级财政，收入分项、收入合计及本年支出与政府报告相符。",
+      "budgetRevenueWan": 30574,
+      "taxRevenueWan": 20378,
+      "nonTaxRevenueWan": 10196,
+      "budgetExpenditureWan": 208229
+    },
+    {
+      "code": 220605,
+      "year": 2023,
+      "source": "jilin-round273-jy23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算扫描附件PDF第5至6页，一般公共预算收支决算表",
+      "note": "区政府地方级财政。扫描原表实际数，并以次年决算原表上年列复核。",
+      "budgetRevenueWan": 35874,
+      "taxRevenueWan": 12355,
+      "nonTaxRevenueWan": 23519,
+      "budgetExpenditureWan": 211819
+    },
+    {
+      "code": 220605,
+      "year": 2024,
+      "source": "jilin-round273-jy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算扫描附件PDF第5至6页，一般公共预算收支决算表",
+      "note": "区政府地方级财政。收入、税收、非税及支出与次年对照一致。部分同比列不对应两年金额，采用决算数。",
+      "budgetRevenueWan": 27481,
+      "taxRevenueWan": 14798,
+      "nonTaxRevenueWan": 12683,
+      "budgetExpenditureWan": 256134
+    },
+    {
+      "code": 220605,
+      "year": 2025,
+      "source": "jilin-round273-jy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算扫描附件PDF第5至6页，一般公共预算收支决算表",
+      "note": "区政府地方级财政。扫描原表列决算数，按收入分项和总额交叉核对，支出同比列未采纳。",
+      "budgetRevenueWan": 54210,
+      "taxRevenueWan": 13870,
+      "nonTaxRevenueWan": 40340,
+      "budgetExpenditureWan": 301576
+    }
+  ]
+}

@@ -24,7 +24,7 @@ function activateKnowledge() {
   knowledge.last[knowledgeMode()]=layer;
   if (knowledge.data || knowledge.loading) return;
   knowledge.error=false;
-  knowledge.loading=loadGzipData('offline-knowledge','assets/knowledge.bin?v=38').then(data=>{
+  knowledge.loading=loadWebData('knowledge').then(data=>{
     knowledge.data=data;
   }).catch(()=>{
     knowledge.error=true;
@@ -207,7 +207,7 @@ function openKnowledgeProvince(region,locate=false) {
   byId('knowledge-detail-content').innerHTML=`<p class="profile-caption">${data.year} 年 · ${textHTML(data.source.publisher)}</p>
     <dl class="detail-lines">${columns.map(column=>`<div><dt>${textHTML(column.name)}</dt><dd>${knowledgeNumber(row[column.key],column)}</dd></div>`).join('')}</dl>
     <ul>${(data.notes??[]).map(line=>`<li>${textHTML(line)}</li>`).join('')}</ul><ul>
-      ${sources.map(source=>sourceMarkup({name:textHTML(source.title),owner:textHTML(source.publisher??data.source.publisher),url:textHTML(source.url)})).join('')}</ul>`;
+      ${sources.map(source=>sourceMarkup({name:source.title,owner:source.publisher??data.source.publisher,url:source.url})).join('')}</ul>`;
   if (!byId('knowledge-detail').open) byId('knowledge-detail').showModal();
   return true;
 }

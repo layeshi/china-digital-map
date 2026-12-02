@@ -1,0 +1,132 @@
+{
+  "sources": {
+    "xinjiang-round178-sayibak-2023": {
+      "title": "沙依巴克区2023年政府决算公开",
+      "publisher": "沙依巴克区财政局",
+      "url": "https://www.sayibak.gov.cn/sybkq/c123520/202508/8bf9081d6e594bd99998f957b3773981.shtml"
+    },
+    "xinjiang-round178-sayibak-2024": {
+      "title": "沙依巴克区2024年政府决算公开",
+      "publisher": "沙依巴克区财政局",
+      "url": "https://www.sayibak.gov.cn/sybkq/c123520/202510/274ac2b837b745d4a9a94deadc5d517a.shtml"
+    },
+    "xinjiang-round178-sayibak-2025": {
+      "title": "沙依巴克区2025年政府决算公开",
+      "publisher": "沙依巴克区财政局",
+      "url": "https://www.sayibak.gov.cn/sybkq/c123520/202610/15358e8d5fac4e8dbc6b35947a773819.shtml"
+    },
+    "xinjiang-round178-toutunhe": {
+      "title": "头屯河区（乌鲁木齐经开区）2024年政府决算公开",
+      "publisher": "头屯河区（乌鲁木齐经开区）财政局",
+      "url": "https://www.uetd.gov.cn/jjjskfq/c119858/202509/7c0918482e06445db5cdc7d725f7ac7e.shtml"
+    },
+    "xinjiang-round178-urumqicounty-2023": {
+      "title": "乌鲁木齐县2023年政府决算公开",
+      "publisher": "乌鲁木齐县财政局",
+      "url": "https://www.wlmqx.gov.cn/wlmqx/c128517/202411/41642414336f4be7963bd227f4896770.shtml"
+    },
+    "xinjiang-round178-urumqicounty-2024": {
+      "title": "乌鲁木齐县2024年政府决算公开",
+      "publisher": "乌鲁木齐县财政局",
+      "url": "https://www.wlmqx.gov.cn/wlmqx/c128517/202511/b144d8d8791a4fa6a898bc881d9fdb01.shtml"
+    },
+    "xinjiang-round178-dabancheng": {
+      "title": "达坂城区2024年政府决算公开",
+      "publisher": "达坂城区财政局",
+      "url": "https://www.dabancheng.gov.cn/dbcq/c127174/202507/5b61a78cffa14e26ba51d35b087e8564.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 650103,
+      "year": 2023,
+      "source": "xinjiang-round178-sayibak-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第13、24页及区级支出决算表",
+      "note": "取区级一般公共预算收支决算表，不计转移性收支。",
+      "budgetRevenueWan": 339251,
+      "taxRevenueWan": 317841,
+      "nonTaxRevenueWan": 21410,
+      "budgetExpenditureWan": 338319
+    },
+    {
+      "code": 650103,
+      "year": 2024,
+      "source": "xinjiang-round178-sayibak-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第11、22、33、34页",
+      "note": "取区级一般公共预算收支决算表，不计转移性收支。",
+      "budgetRevenueWan": 363706,
+      "taxRevenueWan": 335361,
+      "nonTaxRevenueWan": 28345,
+      "budgetExpenditureWan": 404394
+    },
+    {
+      "code": 650103,
+      "year": 2025,
+      "source": "xinjiang-round178-sayibak-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第13、24、36、78页",
+      "note": "取区级一般公共预算收支决算表，不计转移性收支。",
+      "budgetRevenueWan": 263374,
+      "taxRevenueWan": 224265,
+      "nonTaxRevenueWan": 39109,
+      "budgetExpenditureWan": 428506
+    },
+    {
+      "code": 650106,
+      "year": 2024,
+      "source": "xinjiang-round178-toutunhe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第12、23、35、80页",
+      "note": "经开区和头屯河区合署财政范围，地理全辖边界待核。",
+      "budgetRevenueWan": 708193,
+      "taxRevenueWan": 595687,
+      "nonTaxRevenueWan": 112506,
+      "budgetExpenditureWan": 327305
+    },
+    {
+      "code": 650121,
+      "year": 2023,
+      "source": "xinjiang-round178-urumqicounty-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第11、21、30页及一般公共预算支出决算表末页",
+      "note": "取县级决算表。",
+      "budgetRevenueWan": 38349,
+      "taxRevenueWan": 28384,
+      "nonTaxRevenueWan": 9965,
+      "budgetExpenditureWan": 126939
+    },
+    {
+      "code": 650121,
+      "year": 2024,
+      "source": "xinjiang-round178-urumqicounty-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第13、22、31、65页",
+      "note": "取县级决算表。",
+      "budgetRevenueWan": 53131,
+      "taxRevenueWan": 30054,
+      "nonTaxRevenueWan": 23077,
+      "budgetExpenditureWan": 134004
+    },
+    {
+      "code": 650107,
+      "year": 2024,
+      "source": "xinjiang-round178-dabancheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版第19页税收；报告第4、5页区级一般公共预算收支",
+      "note": "非税由同口径收入减税收。审计报告里的收支总计包含转移性科目。",
+      "budgetRevenueWan": 53689,
+      "taxRevenueWan": 41412,
+      "nonTaxRevenueWan": 12277,
+      "budgetExpenditureWan": 97290
+    }
+  ]
+}

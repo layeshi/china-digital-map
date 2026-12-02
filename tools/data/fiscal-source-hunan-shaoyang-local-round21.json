@@ -1,0 +1,217 @@
+{
+  "sources": {
+    "shaoyang-xinshao-statistics-2024": {
+      "title": "新邵县2024年国民经济和社会发展统计公报",
+      "publisher": "新邵县统计局",
+      "url": "https://www.xinshao.gov.cn/xinshao/xtjgb/202503/57b8f09e166a4a978a2c49201ea97a05.shtml"
+    },
+    "shaoyang-shaoyangx-statistics-2024": {
+      "title": "邵阳县2024年国民经济和社会发展统计公报",
+      "publisher": "邵阳县统计局",
+      "url": "https://www.syx.gov.cn/syx/tjxxnn/202505/fb989e3c17c644b0a9e8a2e2da920a2b.shtml"
+    },
+    "shaoyang-longhui-statistics-2024": {
+      "title": "隆回县2024年国民经济和社会发展统计公报",
+      "publisher": "隆回县统计局",
+      "url": "https://www.longhui.gov.cn/lhxtjj/gmjjhshfztj/202504/e5a03a0807414ab98c9b3885f655546b.shtml"
+    },
+    "shaoyang-suining-statistics-2024": {
+      "title": "绥宁县2024年国民经济和社会发展统计公报",
+      "publisher": "绥宁县统计局",
+      "url": "https://www.hnsn.gov.cn/hnsn/tjgb/202504/cfe5203ea8e14fc7a84a12fa851b144b.shtml"
+    },
+    "shaoyang-chengbu-statistics-2024": {
+      "title": "城步苗族自治县2024年国民经济和社会发展统计公报",
+      "publisher": "城步苗族自治县统计局",
+      "url": "https://chengbu.gov.cn/chengbu/tjsj/202505/f7594e2974ff4b4c9a3d3f8f8bbd5998.shtml"
+    },
+    "shaoyang-beita-fiscal2024": {
+      "title": "关于北塔区2024年财政决算草案和2025年上半年财政预算执行及零基预算改革推进情况的报告",
+      "publisher": "北塔区财政局",
+      "url": "https://www.beita.gov.cn/beita/nqjcz/202512/bf2da722b3f040e6b8129a1ea2919639.shtml"
+    },
+    "shaoyang-beita-fiscal2025": {
+      "title": "关于北塔区2025年财政决算草案和2026年上半年财政预算执行情况的报告",
+      "publisher": "北塔区财政局",
+      "url": "https://www.beita.gov.cn/beita/nqjcz/202611/d02f239ad9a64933a0782041852bbc41.shtml"
+    },
+    "shaoyang-shuangqing-fiscal2024": {
+      "title": "双清区2024年财政总决算公开",
+      "publisher": "双清区财政局",
+      "url": "https://www.shuangqing.gov.cn/shuangqing/qjczyjs/202509/7ec8165a493840c6820b7935d1663770.shtml"
+    },
+    "shaoyang-daxiang-fiscal2024": {
+      "title": "大祥区2024年决算公开",
+      "publisher": "大祥区财政局",
+      "url": "https://www.dxzc.gov.cn/dxqczj/qczyjs/202511/cbbf9505d7aa4d6fafb18660b8e3f3eb.shtml"
+    },
+    "shaoyang-shaodong-fiscal2024": {
+      "title": "关于2024年度财政决算和2025年上半年预算执行情况报告",
+      "publisher": "邵东市财政局",
+      "url": "https://www.shaodong.gov.cn/shaodong/xjczyjs/202511/51608fac517741758073bd6ec57f022b.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 430522,
+      "year": 2024,
+      "source": "shaoyang-xinshao-statistics-2024",
+      "locator": "财政段，全县地方一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 72495,
+      "taxRevenueWan": 42937,
+      "taxGrowthPct": -8.3,
+      "nonTaxRevenueWan": 29558,
+      "budgetExpenditureWan": 510146
+    },
+    {
+      "code": 430523,
+      "year": 2024,
+      "source": "shaoyang-shaoyangx-statistics-2024",
+      "locator": "第七节财政、金融、保险，全县预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 80052,
+      "taxRevenueWan": 45533,
+      "taxGrowthPct": -1.76,
+      "nonTaxRevenueWan": 34519,
+      "budgetExpenditureWan": 623914
+    },
+    {
+      "code": 430524,
+      "year": 2024,
+      "source": "shaoyang-longhui-statistics-2024",
+      "locator": "财政收支段，地方一般预算收入和一般公共预算支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 113500,
+      "taxRevenueWan": 65300,
+      "taxGrowthPct": -25.5,
+      "roundingWan": 100,
+      "nonTaxRevenueWan": 48200,
+      "budgetExpenditureWan": 701000
+    },
+    {
+      "code": 430527,
+      "year": 2024,
+      "source": "shaoyang-suining-statistics-2024",
+      "locator": "全县财政收支段，税收明确排除上划中央和省级收入",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 29544,
+      "taxRevenueWan": 19894,
+      "taxGrowthPct": 0.59,
+      "budgetExpenditureWan": 324465
+    },
+    {
+      "code": 430529,
+      "year": 2024,
+      "source": "shaoyang-chengbu-statistics-2024",
+      "locator": "财政段，预算收入及税收分项",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 34071,
+      "taxRevenueWan": 21259,
+      "taxGrowthPct": 2.7,
+      "budgetExpenditureWan": 305486
+    },
+    {
+      "code": 430511,
+      "year": 2023,
+      "source": "shaoyang-beita-fiscal2024",
+      "locator": "附件《2024年北塔区决算公开表及相关说明》表2上年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 17953,
+      "taxRevenueWan": 13730,
+      "nonTaxRevenueWan": 4223
+    },
+    {
+      "code": 430511,
+      "year": 2024,
+      "source": "shaoyang-beita-fiscal2024",
+      "locator": "附件《2024年北塔区决算公开表及相关说明》表2和报告第一部分（一）",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 18397,
+      "taxRevenueWan": 13224,
+      "nonTaxRevenueWan": 5173,
+      "budgetExpenditureWan": 96601
+    },
+    {
+      "code": 430511,
+      "year": 2025,
+      "source": "shaoyang-beita-fiscal2025",
+      "locator": "报告全年一般公共预算收支和财政收入结构",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 19634,
+      "taxRevenueWan": 16510,
+      "nonTaxRevenueWan": 3124,
+      "budgetExpenditureWan": 85191
+    },
+    {
+      "code": 430502,
+      "year": 2024,
+      "source": "shaoyang-shuangqing-fiscal2024",
+      "locator": "表一至表三，一般公共预算收入、明细与支出决算",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 31453,
+      "taxRevenueWan": 23678,
+      "note": "总额与区统计公报不含经开区口径一致。",
+      "nonTaxRevenueWan": 7775,
+      "budgetExpenditureWan": 149725
+    },
+    {
+      "code": 430503,
+      "year": 2023,
+      "source": "shaoyang-daxiang-fiscal2024",
+      "locator": "政府决算公开表格，表2和表5的决算数、上年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 32011,
+      "taxRevenueWan": 22355,
+      "nonTaxRevenueWan": 9656,
+      "budgetExpenditureWan": 163387
+    },
+    {
+      "code": 430503,
+      "year": 2024,
+      "source": "shaoyang-daxiang-fiscal2024",
+      "locator": "政府决算公开表格，表2和表5的决算数、上年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 34472,
+      "taxRevenueWan": 28947,
+      "note": "一般公共预算支出采用决算表，区统计公报列175595万元。",
+      "nonTaxRevenueWan": 5525,
+      "budgetExpenditureWan": 175596
+    },
+    {
+      "code": 430582,
+      "year": 2023,
+      "source": "shaoyang-shaodong-fiscal2024",
+      "locator": "财政决算收入明细附表1的地方列、决算草案支出表及支出明细的上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 251471,
+      "taxRevenueWan": 154044,
+      "nonTaxRevenueWan": 97427,
+      "budgetExpenditureWan": 816915
+    },
+    {
+      "code": 430582,
+      "year": 2024,
+      "source": "shaoyang-shaodong-fiscal2024",
+      "locator": "财政决算收入明细附表1的地方列、决算草案支出表及支出明细的上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 224995,
+      "taxRevenueWan": 112568,
+      "nonTaxRevenueWan": 112427,
+      "budgetExpenditureWan": 812005
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "sources": {
+    "guangxi-liucheng-final-fiscal-final": {
+      "title": "柳城县财政决算",
+      "publisher": "柳城县财政局",
+      "url": "http://www.liucheng.gov.cn/xxgk/fdzdgknr/yjsgkpt/zfjs/zfjs2024/202508/P020250825380943314119.xlsx"
+    },
+    "guangxi-liucheng-final25-fiscal-final": {
+      "title": "柳城县财政决算",
+      "publisher": "柳城县财政局",
+      "url": "http://www.liucheng.gov.cn/xxgk/fdzdgknr/yjsgkpt/zfjs/zfjs2025/202609/P020260910380900063911.xlsx"
+    },
+    "guangxi-longan-final-fiscal-final": {
+      "title": "隆安县财政决算",
+      "publisher": "隆安县财政局",
+      "url": "https://www.lax.gov.cn/lagk/xxgkml/czyjs/zfjs/zfjs2024/P020260911400667444976.xls"
+    },
+    "guangxi-qingxiu-final-fiscal-final": {
+      "title": "青秀区财政决算",
+      "publisher": "青秀区财政局",
+      "url": "http://www.qingxiu.gov.cn/gongkai/fdzdgk/zdlyxxgk/yjsgkzl/qxqzfjs/2024n/t6448305.html"
+    },
+    "guangxi-binyang-fiscal-final": {
+      "title": "宾阳县财政决算",
+      "publisher": "宾阳县财政局",
+      "url": "http://binyang.gov.cn/gk/xxgkml/zdlyxxgk/czyjs/zfjs/zfjs2024/P020251204610370860599.xlsx"
+    },
+    "guangxi-liujiang-fiscal-final": {
+      "title": "柳江区财政决算",
+      "publisher": "柳江区财政局",
+      "url": "http://www.liujiang.gov.cn/xxgk/fdzdgknr/czyjs/zfjs/zfjs2024/202509/P020250916619078751715.pdf"
+    },
+    "guangxi-luzhai-fiscal-final": {
+      "title": "鹿寨县财政决算",
+      "publisher": "鹿寨县财政局",
+      "url": "http://www.luzhai.gov.cn/xxgk/fdzdgknr/yjsgkpt/zfjs/zfjs/202509/P020250909572996655680.xlsx"
+    },
+    "guangxi-rongan-fiscal-final": {
+      "title": "融安县财政决算",
+      "publisher": "融安县财政局",
+      "url": "http://www.rongan.gov.cn/xxgk/fdzdgknr/czyjs/zfjs/zfjs_2024/202508/P020260702556765482840.xlsx"
+    },
+    "guangxi-sanjiang-fiscal-final": {
+      "title": "三江侗族自治县财政决算",
+      "publisher": "三江侗族自治县财政局",
+      "url": "http://www.sjx.gov.cn/xxgk/fdzdgknr/yjsgkpt/zfjs/2024zfjs1/202508/P020250827584082777458.xlsx"
+    },
+    "guangxi-liangqing-fiscal-final": {
+      "title": "良庆区财政决算",
+      "publisher": "良庆区财政局",
+      "url": "http://www.liangqing.gov.cn/xxgk/fdzdgk/zdxxgk_1/czzj/zfjs/2024/P020251208342799850529.pdf"
+    },
+    "guangxi-xingning-execution-fiscal-final": {
+      "title": "兴宁区财政决算",
+      "publisher": "兴宁区财政局",
+      "url": "http://nnxn.gov.cn/xxgk/fdzdgknr/czxx/zfys/P020250626639124765249.xlsx"
+    },
+    "guangxi-jiangnan-fiscal-final": {
+      "title": "江南区财政决算",
+      "publisher": "江南区财政局",
+      "url": "http://www.nnjn.gov.cn/xxgk/xxgkml/qtzdxx/czyjs/zfjs/P020251017633586525946.pdf"
+    },
+    "guangxi-wuming-fiscal-final": {
+      "title": "武鸣区财政决算",
+      "publisher": "武鸣区财政局",
+      "url": "https://www.wuming.gov.cn/gk/fdzdgknr/zdlyxxgk/czyjs/zfjs/P020251010361732138533.xlsx"
+    },
+    "guangxi-chengzhong-fiscal-final": {
+      "title": "城中区财政决算",
+      "publisher": "城中区财政局",
+      "url": "http://www.czq.gov.cn/xxgk/fdzdgknr/czyjs/zfjsgk/zfjs/P020250908324352180449.pdf"
+    },
+    "guangxi-yufeng-fiscal-final": {
+      "title": "鱼峰区财政决算",
+      "publisher": "鱼峰区财政局",
+      "url": "http://www.yfq.gov.cn/zwgk/fdzdgknr/czxx/zfjsgk/bjjs2024/202508/P020260630646301899143.xlsx"
+    },
+    "guangxi-hengzhou-fiscal-final": {
+      "title": "横州市财政决算",
+      "publisher": "横州市财政局",
+      "url": "https://www.gxhx.gov.cn/xxgk/xxgkml/zdlyxxgk/czyjs/zfjs/t6439729.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 450222,
+      "year": 2023,
+      "source": "guangxi-liucheng-final-fiscal-final",
+      "locator": "表一、表二及表三，县一般公共预算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62207,
+      "taxRevenueWan": 35849,
+      "nonTaxRevenueWan": 26358,
+      "budgetExpenditureWan": 282383
+    },
+    {
+      "code": 450222,
+      "year": 2024,
+      "source": "guangxi-liucheng-final-fiscal-final",
+      "locator": "表一、表二及表三，县一般公共预算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 53420,
+      "taxRevenueWan": 38453,
+      "nonTaxRevenueWan": 14967,
+      "budgetExpenditureWan": 258134
+    },
+    {
+      "code": 450222,
+      "year": 2025,
+      "source": "guangxi-liucheng-final25-fiscal-final",
+      "locator": "表一、表二及表三，2025 年决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 49475,
+      "taxRevenueWan": 35431,
+      "nonTaxRevenueWan": 14044,
+      "budgetExpenditureWan": 315298
+    },
+    {
+      "code": 450123,
+      "year": 2023,
+      "source": "guangxi-longan-final-fiscal-final",
+      "locator": "表一，县本级一般公共预算收支决算总表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 46952,
+      "taxRevenueWan": 22760,
+      "nonTaxRevenueWan": 24192,
+      "budgetExpenditureWan": 285124
+    },
+    {
+      "code": 450123,
+      "year": 2024,
+      "source": "guangxi-longan-final-fiscal-final",
+      "locator": "表一，县本级一般公共预算收支决算总表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 41087,
+      "taxRevenueWan": 20939,
+      "nonTaxRevenueWan": 20148,
+      "budgetExpenditureWan": 256206
+    },
+    {
+      "code": 450103,
+      "year": 2024,
+      "source": "guangxi-qingxiu-final-fiscal-final",
+      "locator": "区本级决算报告，2024 年一般公共预算收支及上年增减金额",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 323016,
+      "taxRevenueWan": 245886,
+      "nonTaxRevenueWan": 77130,
+      "budgetExpenditureWan": 457383
+    },
+    {
+      "code": 450126,
+      "year": 2023,
+      "source": "guangxi-binyang-fiscal-final",
+      "locator": "全县一般公共预算收支决算总表，表一",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 86187,
+      "taxRevenueWan": 40377,
+      "nonTaxRevenueWan": 45810,
+      "budgetExpenditureWan": 458578
+    },
+    {
+      "code": 450126,
+      "year": 2024,
+      "source": "guangxi-binyang-fiscal-final",
+      "locator": "全县一般公共预算收支决算总表，表一",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74077,
+      "taxRevenueWan": 42113,
+      "nonTaxRevenueWan": 31964,
+      "budgetExpenditureWan": 453459
+    },
+    {
+      "code": 450126,
+      "year": 2024,
+      "source": "guangxi-binyang-fiscal-final",
+      "locator": "县本级一般公共预算收支决算表，表四",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 62867,
+      "taxRevenueWan": 32673,
+      "nonTaxRevenueWan": 30194,
+      "budgetExpenditureWan": 366166
+    },
+    {
+      "code": 450206,
+      "year": 2024,
+      "source": "guangxi-liujiang-fiscal-final",
+      "locator": "全区一般公共预算收入及支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 73468,
+      "taxRevenueWan": 46703,
+      "nonTaxRevenueWan": 26765,
+      "budgetExpenditureWan": 281038
+    },
+    {
+      "code": 450223,
+      "year": 2023,
+      "source": "guangxi-luzhai-fiscal-final",
+      "locator": "表一至表三，一般公共预算收支决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 71666,
+      "taxRevenueWan": 38948,
+      "nonTaxRevenueWan": 32718,
+      "budgetExpenditureWan": 291801
+    },
+    {
+      "code": 450223,
+      "year": 2024,
+      "source": "guangxi-luzhai-fiscal-final",
+      "locator": "表一至表三，一般公共预算收支决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 58841,
+      "taxRevenueWan": 43720,
+      "nonTaxRevenueWan": 15121,
+      "budgetExpenditureWan": 277282
+    },
+    {
+      "code": 450224,
+      "year": 2024,
+      "source": "guangxi-rongan-fiscal-final",
+      "locator": "表一、表三，依据决算报告全县数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 38570,
+      "taxRevenueWan": 16657,
+      "nonTaxRevenueWan": 21913,
+      "budgetExpenditureWan": 258323
+    },
+    {
+      "code": 450226,
+      "year": 2024,
+      "source": "guangxi-sanjiang-fiscal-final",
+      "locator": "表一、表三，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21946,
+      "taxRevenueWan": 15766,
+      "nonTaxRevenueWan": 6180,
+      "budgetExpenditureWan": 327347
+    },
+    {
+      "code": 450108,
+      "year": 2024,
+      "source": "guangxi-liangqing-fiscal-final",
+      "locator": "表1，良庆区一般公共预算收支决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 183586,
+      "taxRevenueWan": 152574,
+      "nonTaxRevenueWan": 31012,
+      "budgetExpenditureWan": 348202
+    },
+    {
+      "code": 450108,
+      "year": 2024,
+      "source": "guangxi-liangqing-fiscal-final",
+      "locator": "表2，良庆区本级一般公共预算收支决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 183586,
+      "taxRevenueWan": 152574,
+      "nonTaxRevenueWan": 31012,
+      "budgetExpenditureWan": 319441
+    },
+    {
+      "code": 450102,
+      "year": 2023,
+      "source": "guangxi-xingning-execution-fiscal-final",
+      "locator": "全公收、全公支，2024 年执行数及 2023 年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 94183,
+      "taxRevenueWan": 59906,
+      "nonTaxRevenueWan": 34277,
+      "budgetExpenditureWan": 183255
+    },
+    {
+      "code": 450102,
+      "year": 2024,
+      "source": "guangxi-xingning-execution-fiscal-final",
+      "locator": "全公收、全公支，2024 年执行数及 2023 年决算数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 164590,
+      "taxRevenueWan": 67583,
+      "nonTaxRevenueWan": 97007,
+      "budgetExpenditureWan": 284638
+    },
+    {
+      "code": 450105,
+      "year": 2024,
+      "source": "guangxi-jiangnan-fiscal-final",
+      "locator": "全区一般公共预算收支决算总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 158232,
+      "taxRevenueWan": 42445,
+      "nonTaxRevenueWan": 115787,
+      "budgetExpenditureWan": 379550
+    },
+    {
+      "code": 450110,
+      "year": 2024,
+      "source": "guangxi-wuming-fiscal-final",
+      "locator": "决算01表，一般公共预算收支决算总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 107627,
+      "taxRevenueWan": 50299,
+      "nonTaxRevenueWan": 57328,
+      "budgetExpenditureWan": 381557
+    },
+    {
+      "code": 450202,
+      "year": 2024,
+      "source": "guangxi-chengzhong-fiscal-final",
+      "locator": "区本级财政决算表，地方一般公共预算部分",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 75935,
+      "taxRevenueWan": 69054,
+      "nonTaxRevenueWan": 6881,
+      "budgetExpenditureWan": 123130
+    },
+    {
+      "code": 450203,
+      "year": 2024,
+      "source": "guangxi-yufeng-fiscal-final",
+      "locator": "区本级决算表一至表三，地方一般公共预算部分",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 52451,
+      "taxRevenueWan": 42748,
+      "nonTaxRevenueWan": 9703,
+      "budgetExpenditureWan": 167544
+    },
+    {
+      "code": 450127,
+      "year": 2024,
+      "source": "guangxi-hengzhou-fiscal-final",
+      "locator": "全市一般公共预算收支，决算报告主要工作措施部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 108302,
+      "budgetExpenditureWan": 583036
+    },
+    {
+      "code": 450127,
+      "year": 2023,
+      "source": "guangxi-hengzhou-fiscal-final",
+      "locator": "市本级决算收入、支出情况，2023 年由报告列明的增减额核对",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 85527,
+      "taxRevenueWan": 49494,
+      "nonTaxRevenueWan": 36033
+    },
+    {
+      "code": 450127,
+      "year": 2024,
+      "source": "guangxi-hengzhou-fiscal-final",
+      "locator": "市本级决算收入、支出情况，2023 年由报告列明的增减额核对",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 90183,
+      "taxRevenueWan": 47997,
+      "nonTaxRevenueWan": 42186,
+      "budgetExpenditureWan": 546796
+    }
+  ]
+}

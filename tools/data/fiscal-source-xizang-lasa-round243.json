@@ -1,0 +1,151 @@
+{
+  "sources": {
+    "xizang-round243-cg23": {
+      "url": "https://www.cgq.gov.cn/cgqrmzf/czjs/202411/98a0f6f9c25347258d23357e91c4371b.shtml",
+      "publisher": "城关区财政局",
+      "title": "城关区2023年政府财政总决算"
+    },
+    "xizang-round243-cg24": {
+      "url": "https://www.cgq.gov.cn/cgqrmzf/czjs/202606/9f3eb88a7e3d4253885861cfc64376d7.shtml",
+      "publisher": "城关区财政局",
+      "title": "城关区2024年政府财政总决算"
+    },
+    "xizang-round243-lz24": {
+      "url": "https://www.linzhouxian.gov.cn/lzxrmzf/18czys1/202509/dc7c80c18946470b8d0279b9155fd948.shtml",
+      "publisher": "林周县财政局",
+      "title": "林周县2024年政府财政总决算"
+    },
+    "xizang-round243-nm23": {
+      "url": "https://www.nmx.gov.cn/nmx/czjs/202410/0debb8ce79b94a948f7112884a82d1f2.shtml",
+      "publisher": "尼木县财政局",
+      "title": "尼木县2023年政府财政总决算"
+    },
+    "xizang-round243-nm23-county": {
+      "url": "https://www.nmx.gov.cn/nmx/czjs/202410/0debb8ce79b94a948f7112884a82d1f2.shtml",
+      "publisher": "尼木县财政局",
+      "title": "尼木县2023年政府财政总决算"
+    },
+    "xizang-round243-nm24": {
+      "url": "https://www.nmx.gov.cn/nmx/czjs/202509/bbdba998927c4a7a937835626c7c5fea.shtml",
+      "publisher": "尼木县财政局",
+      "title": "尼木县2024年政府财政总决算"
+    },
+    "xizang-round243-nm24-county": {
+      "url": "https://www.nmx.gov.cn/nmx/czjs/202509/bbdba998927c4a7a937835626c7c5fea.shtml",
+      "publisher": "尼木县财政局",
+      "title": "尼木县2024年政府财政总决算"
+    },
+    "xizang-round243-mz23": {
+      "url": "https://www.xzmzgk.gov.cn/mzfkxzf/czjs/202408/48bba580e23c4bcaa0482cbf8a277e3b.shtml",
+      "publisher": "墨竹工卡县财政局",
+      "title": "墨竹工卡县2023年政府财政总决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 540102,
+      "year": 2023,
+      "source": "xizang-round243-cg23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算工作簿决算01表、08表，决算数列",
+      "note": "按城关区财政决算范围。拉萨文创园区财政单列，托管街道的园区收入边界需按分列资料核对。",
+      "budgetRevenueWan": 104883,
+      "taxRevenueWan": 86827,
+      "nonTaxRevenueWan": 18056,
+      "budgetExpenditureWan": 548379
+    },
+    {
+      "code": 540102,
+      "year": 2024,
+      "source": "xizang-round243-cg24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《2024年城关区总决算》PDF简表01，印刷页2、3",
+      "note": "按城关区财政决算范围。拉萨文创园区财政单列，托管街道的园区收入边界需按分列资料核对。",
+      "budgetRevenueWan": 115580,
+      "taxRevenueWan": 93848,
+      "nonTaxRevenueWan": 21732,
+      "budgetExpenditureWan": 702288
+    },
+    {
+      "code": 540121,
+      "year": 2024,
+      "source": "xizang-round243-lz24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开第一附件财政收支决算报告印刷页2、3，另核决算报表万元值",
+      "note": "取本级财政收入与县政府年度一般公共预算支出。报告金额以0.01万元列出，四舍五入后收入总额比分项和多0.01万元。",
+      "budgetRevenueWan": 17698.97,
+      "taxRevenueWan": 13249.49,
+      "nonTaxRevenueWan": 4449.47,
+      "budgetExpenditureWan": 212164.99,
+      "roundingWan": 0.01
+    },
+    {
+      "code": 540123,
+      "year": 2023,
+      "source": "xizang-round243-nm23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算PDF决算01表与决算08表，决算数合计列",
+      "note": "政府决算08表县级与合计收入相同，支出按对应范围取值。",
+      "budgetRevenueWan": 10144,
+      "taxRevenueWan": 8249,
+      "nonTaxRevenueWan": 1895,
+      "budgetExpenditureWan": 171836
+    },
+    {
+      "code": 540123,
+      "year": 2023,
+      "source": "xizang-round243-nm23-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算PDF决算08表，决算数县级列",
+      "note": "政府决算08表县级与合计收入相同，支出按对应范围取值。",
+      "budgetRevenueWan": 10144,
+      "taxRevenueWan": 8249,
+      "nonTaxRevenueWan": 1895,
+      "budgetExpenditureWan": 155604
+    },
+    {
+      "code": 540123,
+      "year": 2024,
+      "source": "xizang-round243-nm24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算PDF决算01表与决算08表，决算数合计列",
+      "note": "政府决算08表县级与合计收入相同，支出按对应范围取值。",
+      "budgetRevenueWan": 10120,
+      "taxRevenueWan": 7824,
+      "nonTaxRevenueWan": 2296,
+      "budgetExpenditureWan": 173819
+    },
+    {
+      "code": 540123,
+      "year": 2024,
+      "source": "xizang-round243-nm24-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算PDF决算08表，决算数县级列",
+      "note": "政府决算08表县级与合计收入相同，支出按对应范围取值。",
+      "budgetRevenueWan": 10120,
+      "taxRevenueWan": 7824,
+      "nonTaxRevenueWan": 2296,
+      "budgetExpenditureWan": 157726
+    },
+    {
+      "code": 540127,
+      "year": 2023,
+      "source": "xizang-round243-mz23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "采用全县决算。2024年公开的全年预算报告为预计数，决算原表待核。",
+      "budgetRevenueWan": 60795,
+      "taxRevenueWan": 52435,
+      "nonTaxRevenueWan": 8360,
+      "budgetExpenditureWan": 262765
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "sources": {
+    "guangxi-xixiangtang-decisions-2024-round31": {
+      "title": "关于2024年西乡塘区本级决算的报告",
+      "publisher": "南宁市西乡塘区财政局",
+      "url": "http://www.xxtq.gov.cn/xxtqczj/zfxxgk/fdzdgknr/qtzysx/czgl/czyjs_14781/t6457483.html"
+    },
+    "guangxi-yongning-decisions-2024-round31": {
+      "title": "关于邕宁区2024年城区本级决算的报告",
+      "publisher": "南宁市邕宁区财政局",
+      "url": "http://www.yongning.gov.cn/xxgk/fdzdgk/zdlyxxgk/czyjs/zfjs/t6438820.html"
+    },
+    "guangxi-mashan-decisions-2024-round31": {
+      "title": "2024年马山县本级决算",
+      "publisher": "马山县财政局",
+      "url": "http://www.nnms.gov.cn/xxgk/xxgkml/zdlyxxgk/czyjs/zfjs/js2024/t6443121.html"
+    },
+    "guangxi-shanglin-decisions-2024-round31": {
+      "title": "上林县人民政府关于2024年上林县本级决算的报告",
+      "publisher": "上林县财政局",
+      "url": "http://www.shanglin.gov.cn/gk/xxgkml/zdlyxxgk/czyjs/zfjs/t6512189.html"
+    },
+    "guangxi-liunan-decisions-2024-round31": {
+      "title": "柳州市柳南区人民政府关于2024年区本级决算的报告",
+      "publisher": "柳州市柳南区财政局",
+      "url": "http://www.liunan.gov.cn/xxgk/fdzdgknr/czxx/zfjsgk/2024_250828/202508/t20250828_3662048.shtml"
+    },
+    "guangxi-liubei-decisions-2024-round31": {
+      "title": "柳州市柳北区人民政府关于2024年柳州市柳北区本级决算草案的报告",
+      "publisher": "柳州市柳北区财政局",
+      "url": "http://www.lbq.gov.cn/xxgk/fdzdgknr/czyjs/zfjs/eles_86950/202511/t20251119_3692629.shtml"
+    },
+    "guangxi-rongshui-decisions-2024-round31": {
+      "title": "融水苗族自治县人民政府关于2024年县本级财政决算报告",
+      "publisher": "融水苗族自治县财政局",
+      "url": "http://www.rongshui.gov.cn/xxgk/fdzdgknr/czxx/zfjsgk/zfjs2024/202508/t20250814_3657226.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 450107,
+      "year": 2024,
+      "source": "guangxi-xixiangtang-decisions-2024-round31",
+      "locator": "报告一、二（一）1及附表本级一般公共预算收支决算总表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 125937,
+      "taxRevenueWan": 54066,
+      "nonTaxRevenueWan": 71871,
+      "budgetExpenditureWan": 357622,
+      "taxGrowthPct": -10.23,
+      "note": "区本级财政决算。广西统计年鉴所列该区收支使用另一统计范围。"
+    },
+    {
+      "code": 450109,
+      "year": 2024,
+      "source": "guangxi-yongning-decisions-2024-round31",
+      "locator": "报告一（一）、二（一）1及决算报表一、二、五",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 46166,
+      "taxRevenueWan": 23956,
+      "nonTaxRevenueWan": 22210,
+      "budgetExpenditureWan": 244291,
+      "taxGrowthPct": 6.55,
+      "note": "报告全城区和城区本级所列当年预算收入相等，支出采用全城区当年一般公共预算支出。"
+    },
+    {
+      "code": 450124,
+      "year": 2024,
+      "source": "guangxi-mashan-decisions-2024-round31",
+      "locator": "附件1报告一（一）、二（一）1及附件2报表一、三",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 25828,
+      "taxRevenueWan": 13638,
+      "nonTaxRevenueWan": 12190,
+      "budgetExpenditureWan": 402878,
+      "taxGrowthPct": 11.82,
+      "note": "全县和县本级当年一般公共预算收入相等，支出采用报告中的全县合计。"
+    },
+    {
+      "code": 450125,
+      "year": 2024,
+      "source": "guangxi-shanglin-decisions-2024-round31",
+      "locator": "报告二（一）1及附件1表一、三，2024年决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36077,
+      "taxRevenueWan": 15473,
+      "nonTaxRevenueWan": 20604,
+      "budgetExpenditureWan": 295318,
+      "taxGrowthPct": -8.41,
+      "note": "税收同比为自然口径。全县组织收入与正式决算总表相同。"
+    },
+    {
+      "code": 450204,
+      "year": 2024,
+      "source": "guangxi-liunan-decisions-2024-round31",
+      "locator": "决算附表一、二，2024年完成数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 64635.588579,
+      "taxRevenueWan": 48825.738497,
+      "nonTaxRevenueWan": 15809.850082,
+      "budgetExpenditureWan": 242688.502831,
+      "taxGrowthPct": -2.01,
+      "note": "决算工作簿金额单位为元，按原精度换算。区支出决算总额与附表三区本级支出数一致。"
+    },
+    {
+      "code": 450205,
+      "year": 2024,
+      "source": "guangxi-liubei-decisions-2024-round31",
+      "locator": "附件柳北区政府决算表工作表一第4、20、27行、工作表二第29行",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 57713,
+      "taxRevenueWan": 50623,
+      "nonTaxRevenueWan": 7090,
+      "budgetExpenditureWan": 174449,
+      "note": "区财政工作簿区级支出表与区本级支出表金额一致，收支与统计年鉴相符。"
+    },
+    {
+      "code": 450225,
+      "year": 2024,
+      "source": "guangxi-rongshui-decisions-2024-round31",
+      "locator": "附件政府决算表第2、5页及决算材料附件1，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 55395,
+      "taxRevenueWan": 22638,
+      "nonTaxRevenueWan": 32757,
+      "budgetExpenditureWan": 408099,
+      "taxGrowthPct": -5.22
+    }
+  ]
+}

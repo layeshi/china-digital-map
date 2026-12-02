@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "henan-round145-boai": {
+      "title": "博爱县2024年财政决算公开说明",
+      "publisher": "博爱县财政局",
+      "url": "https://oss.jiaozuo.gov.cn/4108220001/upload-file/files/20251015/a08acb35872944449d0fc05589f0a9ee.pdf"
+    },
+    "henan-round142-yuwangtai": {
+      "title": "2024年开封市禹王台区财政决算公开报表",
+      "publisher": "开封市禹王台区财政局",
+      "url": "https://www.yuwangtai.gov.cn/kfsywtqwz/c00474/1992781123830923264/f6ZQwnEm.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 410822,
+      "year": 2024,
+      "source": "henan-round145-boai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开说明PDF第1、4、6页",
+      "budgetRevenueWan": 90812,
+      "taxRevenueWan": 68951,
+      "nonTaxRevenueWan": 21861,
+      "budgetExpenditureWan": 231678,
+      "note": "全县财政决算；说明明确县级、本级与全县一般公共预算支出相同。"
+    },
+    {
+      "code": 410205,
+      "year": 2023,
+      "source": "henan-round142-yuwangtai",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "工作簿表二F5、F6、F19，表四F5，上年同期列",
+      "budgetRevenueWan": 28975,
+      "taxRevenueWan": 23322,
+      "nonTaxRevenueWan": 5653,
+      "budgetExpenditureWan": 61041,
+      "note": "2024年全区决算表中上年同期对照，编报说明称同比为同口径；历史财政体制调整影响需注意。"
+    },
+    {
+      "code": 410205,
+      "year": 2023,
+      "source": "henan-round142-yuwangtai",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿表七E5、E21及上年收入，表八F5",
+      "budgetRevenueWan": 27569,
+      "taxRevenueWan": 21916,
+      "nonTaxRevenueWan": 5653,
+      "budgetExpenditureWan": 56287,
+      "note": "2024年区本级表中的2023年收入决算和上年支出对照；财政体制调整的可比性需注意。"
+    }
+  ]
+}

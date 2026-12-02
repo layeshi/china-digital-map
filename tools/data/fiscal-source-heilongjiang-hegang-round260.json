@@ -1,0 +1,330 @@
+{
+  "sources": {
+    "heilongjiang-round260-ns23": {
+      "url": "https://www.hgns.gov.cn/nanshanqurenminzhengfu/9d3b9def0857408ab5df3aabbff2e1c6/202409/60556.shtml",
+      "publisher": "鹤岗市南山区人民政府",
+      "title": "2023年南山区政府财政决算"
+    },
+    "heilongjiang-round260-ns24": {
+      "url": "https://www.hgns.gov.cn/nanshanqurenminzhengfu/9d3b9def0857408ab5df3aabbff2e1c6/202509/80423.shtml",
+      "publisher": "鹤岗市南山区人民政府",
+      "title": "2024年南山区政府财政决算"
+    },
+    "heilongjiang-round260-ns25": {
+      "url": "https://www.hgns.gov.cn/nanshanqurenminzhengfu/9d3b9def0857408ab5df3aabbff2e1c6/202609/93659.shtml",
+      "publisher": "鹤岗市南山区人民政府",
+      "title": "2025年南山区政府财政决算"
+    },
+    "heilongjiang-round260-ds23": {
+      "url": "https://www.hgds.gov.cn/dongshanqurenminzhengfu/9e60336c8845471ba7636d3b689908cf/202411/63017.shtml",
+      "publisher": "鹤岗市东山区人民政府",
+      "title": "2023年东山区政府财政决算"
+    },
+    "heilongjiang-round260-ds24": {
+      "url": "https://www.hgds.gov.cn/dongshanqurenminzhengfu/9e60336c8845471ba7636d3b689908cf/202510/81335.shtml",
+      "publisher": "鹤岗市东山区人民政府",
+      "title": "2024年东山区政府财政决算"
+    },
+    "heilongjiang-round260-ds25": {
+      "url": "https://www.hgds.gov.cn/dongshanqurenminzhengfu/9e60336c8845471ba7636d3b689908cf/202610/95228.shtml",
+      "publisher": "鹤岗市东山区人民政府",
+      "title": "2025年东山区政府财政决算"
+    },
+    "heilongjiang-round260-lb23": {
+      "url": "https://www.luobei.gov.cn/luobeixianrenminzhengfu/b57d17d762cc4074b2f4d7a27c441269/202412/65116.shtml",
+      "publisher": "萝北县人民政府",
+      "title": "2023年萝北县政府财政决算"
+    },
+    "heilongjiang-round260-lb24": {
+      "url": "https://www.luobei.gov.cn/luobeixianrenminzhengfu/b57d17d762cc4074b2f4d7a27c441269/202512/83401.shtml",
+      "publisher": "萝北县人民政府",
+      "title": "2024年萝北县政府财政决算"
+    },
+    "heilongjiang-round260-lb25": {
+      "url": "https://www.luobei.gov.cn/luobeixianrenminzhengfu/b57d17d762cc4074b2f4d7a27c441269/202609/94507.shtml",
+      "publisher": "萝北县人民政府",
+      "title": "2025年萝北县政府财政决算"
+    },
+    "heilongjiang-round260-xy23": {
+      "url": "https://www.hgxyq.gov.cn/xiangyangqurenminzhengfu/98c5ad3102724a06aa6ebade5173da96/202409/60583.shtml",
+      "publisher": "鹤岗市向阳区人民政府",
+      "title": "2023年向阳区政府财政决算"
+    },
+    "heilongjiang-round260-xy24": {
+      "url": "https://www.hgxyq.gov.cn/xiangyangqurenminzhengfu/98c5ad3102724a06aa6ebade5173da96/202509/80604.shtml",
+      "publisher": "鹤岗市向阳区人民政府",
+      "title": "2024年向阳区政府财政决算"
+    },
+    "heilongjiang-round260-xy25": {
+      "url": "https://www.hgxyq.gov.cn/xiangyangqurenminzhengfu/98c5ad3102724a06aa6ebade5173da96/202610/95154.shtml",
+      "publisher": "鹤岗市向阳区人民政府",
+      "title": "2025年向阳区政府财政决算"
+    },
+    "heilongjiang-round260-gn23": {
+      "url": "https://www.hggn.gov.cn/gongnongqurenminzhengfu/d127d0780ccd4b2cba0042bb4ebb3de9/202411/63704.shtml",
+      "publisher": "鹤岗市工农区人民政府",
+      "title": "2023年工农区政府财政决算"
+    },
+    "heilongjiang-round260-gn24": {
+      "url": "https://www.hggn.gov.cn/gongnongqurenminzhengfu/d127d0780ccd4b2cba0042bb4ebb3de9/202511/82341.shtml",
+      "publisher": "鹤岗市工农区人民政府",
+      "title": "2024年工农区政府财政决算"
+    },
+    "heilongjiang-round260-gn25": {
+      "url": "https://www.hggn.gov.cn/gongnongqurenminzhengfu/d127d0780ccd4b2cba0042bb4ebb3de9/202610/95939.shtml",
+      "publisher": "鹤岗市工农区人民政府",
+      "title": "2025年工农区政府财政决算"
+    },
+    "heilongjiang-round260-xa23": {
+      "url": "https://www.hgxa.gov.cn/xinganqurenminzhengfu/6fe0ca2e57584d52a2b6f9cec2518989/202410/61624.shtml",
+      "publisher": "鹤岗市兴安区人民政府",
+      "title": "2023年兴安区政府财政决算"
+    },
+    "heilongjiang-round260-xa24": {
+      "url": "https://www.hgxa.gov.cn/xinganqurenminzhengfu/6fe0ca2e57584d52a2b6f9cec2518989/202510/80967.shtml",
+      "publisher": "鹤岗市兴安区人民政府",
+      "title": "2024年兴安区政府财政决算"
+    },
+    "heilongjiang-round260-xa25": {
+      "url": "https://www.hgxa.gov.cn/xinganqurenminzhengfu/6fe0ca2e57584d52a2b6f9cec2518989/202609/93969.shtml",
+      "publisher": "鹤岗市兴安区人民政府",
+      "title": "2025年兴安区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 230404,
+      "year": 2023,
+      "source": "heilongjiang-round260-ns23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "全区一般公共预算决算。表2.1的一般公共预算收支行填零，表2.2至2.4的金额与政府报告一致。",
+      "budgetRevenueWan": 21822,
+      "taxRevenueWan": 20916,
+      "nonTaxRevenueWan": 906,
+      "budgetExpenditureWan": 35682
+    },
+    {
+      "code": 230404,
+      "year": 2024,
+      "source": "heilongjiang-round260-ns24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "全区一般公共预算决算。决算报告与附表及财政决算原表一致。",
+      "budgetRevenueWan": 16292,
+      "taxRevenueWan": 15425,
+      "nonTaxRevenueWan": 867,
+      "budgetExpenditureWan": 36859
+    },
+    {
+      "code": 230404,
+      "year": 2025,
+      "source": "heilongjiang-round260-ns25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "全区一般公共预算决算。预算收入和支出同决算总表及报告。",
+      "budgetRevenueWan": 10385,
+      "taxRevenueWan": 7994,
+      "nonTaxRevenueWan": 2391,
+      "budgetExpenditureWan": 32611
+    },
+    {
+      "code": 230406,
+      "year": 2023,
+      "source": "heilongjiang-round260-ds23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "报告明确为全区。区本级支出表同额。",
+      "budgetRevenueWan": 10194,
+      "taxRevenueWan": 9579,
+      "nonTaxRevenueWan": 615,
+      "budgetExpenditureWan": 56508
+    },
+    {
+      "code": 230406,
+      "year": 2024,
+      "source": "heilongjiang-round260-ds24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告第4至5页",
+      "note": "报告第4页称区本级收入，第5页列相同的全区收入、支出。区本级支出表同额。",
+      "budgetRevenueWan": 9683,
+      "taxRevenueWan": 7102,
+      "nonTaxRevenueWan": 2581,
+      "budgetExpenditureWan": 66643
+    },
+    {
+      "code": 230406,
+      "year": 2025,
+      "source": "heilongjiang-round260-ds25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件PDF第4至5、14至16页，表2.3和2.4",
+      "note": "扫描原件。正文第4页称区本级，第5页列相同全区金额，收入分项与一般公共预算收入总额相符。",
+      "budgetRevenueWan": 9935,
+      "taxRevenueWan": 5942,
+      "nonTaxRevenueWan": 3993,
+      "budgetExpenditureWan": 63056
+    },
+    {
+      "code": 230421,
+      "year": 2023,
+      "source": "heilongjiang-round260-lb23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告第4至5页、附件表2.1、2.2及2.4",
+      "note": "全县收支平衡。表2.3税收行误用收入总额54718，采用报告实际税额37955，与非税16763合计吻合，且与次年原表同比一致。",
+      "budgetRevenueWan": 54718,
+      "taxRevenueWan": 37955,
+      "nonTaxRevenueWan": 16763,
+      "budgetExpenditureWan": 275126
+    },
+    {
+      "code": 230421,
+      "year": 2024,
+      "source": "heilongjiang-round260-lb24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告第4至5页",
+      "note": "全县一般公共预算决算收支。报告及表2.5的本级支出值与全县平衡表支出相同。",
+      "budgetRevenueWan": 74331,
+      "taxRevenueWan": 35219,
+      "nonTaxRevenueWan": 39112,
+      "budgetExpenditureWan": 313292
+    },
+    {
+      "code": 230421,
+      "year": 2025,
+      "source": "heilongjiang-round260-lb25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告第5页",
+      "note": "全县一般公共预算决算收支。",
+      "budgetRevenueWan": 56095,
+      "taxRevenueWan": 40068,
+      "nonTaxRevenueWan": 16027,
+      "budgetExpenditureWan": 289937
+    },
+    {
+      "code": 230402,
+      "year": 2023,
+      "source": "heilongjiang-round260-xy23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "全区一般公共预算决算。收入结构与次年决算同比吻合。",
+      "budgetRevenueWan": 7899,
+      "taxRevenueWan": 4443,
+      "nonTaxRevenueWan": 3456,
+      "budgetExpenditureWan": 23100
+    },
+    {
+      "code": 230402,
+      "year": 2024,
+      "source": "heilongjiang-round260-xy24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "全区一般公共预算决算。政府报告明确称全区，表2.5区本级支出同额。",
+      "budgetRevenueWan": 5684,
+      "taxRevenueWan": 4877,
+      "nonTaxRevenueWan": 807,
+      "budgetExpenditureWan": 24863
+    },
+    {
+      "code": 230402,
+      "year": 2025,
+      "source": "heilongjiang-round260-xy25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "全区一般公共预算决算。表2.3、2.4的实际金额与总表相符。",
+      "budgetRevenueWan": 4688,
+      "taxRevenueWan": 3228,
+      "nonTaxRevenueWan": 1460,
+      "budgetExpenditureWan": 24370
+    },
+    {
+      "code": 230403,
+      "year": 2023,
+      "source": "heilongjiang-round260-gn23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件表1.1至1.4，决算数",
+      "note": "全区一般公共预算决算。收入原表使用101及103科目，区本级支出表与全区支出同额。",
+      "budgetRevenueWan": 9491,
+      "taxRevenueWan": 8476,
+      "nonTaxRevenueWan": 1015,
+      "budgetExpenditureWan": 31722
+    },
+    {
+      "code": 230403,
+      "year": 2024,
+      "source": "heilongjiang-round260-gn24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件表1.1至1.4，决算数",
+      "note": "全区一般公共预算决算。收入原表使用101及103科目，区本级支出表与全区支出同额。",
+      "budgetRevenueWan": 8302,
+      "taxRevenueWan": 8180,
+      "nonTaxRevenueWan": 122,
+      "budgetExpenditureWan": 38860
+    },
+    {
+      "code": 230403,
+      "year": 2025,
+      "source": "heilongjiang-round260-gn25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件表1.1至1.4，决算数",
+      "note": "全区一般公共预算决算。收入原表使用101及103科目，区本级支出表与全区支出同额。",
+      "budgetRevenueWan": 9748,
+      "taxRevenueWan": 8100,
+      "nonTaxRevenueWan": 1648,
+      "budgetExpenditureWan": 38766
+    },
+    {
+      "code": 230405,
+      "year": 2023,
+      "source": "heilongjiang-round260-xa23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "区政府决算一般公共预算收支。区本级支出表同额。",
+      "budgetRevenueWan": 13876,
+      "taxRevenueWan": 11826,
+      "nonTaxRevenueWan": 2050,
+      "budgetExpenditureWan": 36807
+    },
+    {
+      "code": 230405,
+      "year": 2024,
+      "source": "heilongjiang-round260-xa24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数，及政府财政决算报告",
+      "note": "区政府决算一般公共预算收支。政府报告与表2.1至2.4一致，区本级支出表同额。",
+      "budgetRevenueWan": 10758,
+      "taxRevenueWan": 9752,
+      "nonTaxRevenueWan": 1006,
+      "budgetExpenditureWan": 58968
+    },
+    {
+      "code": 230405,
+      "year": 2025,
+      "source": "heilongjiang-round260-xa25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件PDF第5至6、16至18页，表2.3和2.4",
+      "note": "扫描原件。税额与非税收入合计等于报告列本年收入，支出表同报告。",
+      "budgetRevenueWan": 6774,
+      "taxRevenueWan": 5527,
+      "nonTaxRevenueWan": 1247,
+      "budgetExpenditureWan": 39841
+    }
+  ]
+}

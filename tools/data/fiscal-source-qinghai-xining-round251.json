@@ -1,0 +1,320 @@
+{
+  "sources": {
+    "qinghai-round251-cd23": {
+      "url": "https://www.xncd.gov.cn/html/jsgk/104878.html",
+      "publisher": "城东区人民政府",
+      "title": "2023年度城东区政府财政决算公开"
+    },
+    "qinghai-round251-cd24": {
+      "url": "https://www.xncd.gov.cn/html/jsgk/106682.html",
+      "publisher": "城东区人民政府",
+      "title": "2024年度城东区政府财政决算公开"
+    },
+    "qinghai-round251-cd25": {
+      "url": "https://www.xncd.gov.cn/html/jsgk/108212.html",
+      "publisher": "城东区人民政府",
+      "title": "2025年度城东区政府财政决算公开"
+    },
+    "qinghai-round251-cz23": {
+      "url": "https://xncz.gov.cn/info/3942/194619.htm",
+      "publisher": "城中区人民政府",
+      "title": "2023年度城中区政府财政决算公开"
+    },
+    "qinghai-round251-cz24": {
+      "url": "https://xncz.gov.cn/info/3942/206640.htm",
+      "publisher": "城中区人民政府",
+      "title": "2024年度城中区政府财政决算公开"
+    },
+    "qinghai-round251-cz25b": {
+      "url": "https://xncz.gov.cn/info/3942/219657.htm",
+      "publisher": "城中区人民政府",
+      "title": "城中区2025年执行及2026年预算"
+    },
+    "qinghai-round251-cx23": {
+      "url": "https://www.xncx.gov.cn/zwkxqj/7c197d79-9e35-4488-b25b-08dcfdfe3957/%E8%B4%A2%E6%94%BF%E4%BF%A1%E6%81%AF",
+      "publisher": "城西区人民政府",
+      "title": "2023年度城西区政府财政决算公开"
+    },
+    "qinghai-round251-cx24": {
+      "url": "https://www.xncx.gov.cn/zwkxqj/16fdd020-4ba4-410a-d416-08de1dcebe48/%E8%B4%A2%E6%94%BF%E4%BF%A1%E6%81%AF",
+      "publisher": "城西区人民政府",
+      "title": "2024年度城西区政府财政决算公开"
+    },
+    "qinghai-round251-cx25": {
+      "url": "https://www.xncx.gov.cn/zwkxqj/152489db-ca46-4da7-53e7-08df0cc39968/%E8%B4%A2%E6%94%BF%E4%BF%A1%E6%81%AF",
+      "publisher": "城西区人民政府",
+      "title": "2025年度城西区政府财政决算公开"
+    },
+    "qinghai-round251-cb23": {
+      "url": "http://www.xncb.gov.cn/html/zfjsgk/35731.html",
+      "publisher": "城北区人民政府",
+      "title": "2023年度城北区政府财政决算公开"
+    },
+    "qinghai-round251-cb24": {
+      "url": "http://www.xncb.gov.cn/html/zfjsgk/36855.html",
+      "publisher": "城北区人民政府",
+      "title": "2024年度城北区政府财政决算公开"
+    },
+    "qinghai-round251-cb25": {
+      "url": "http://www.xncb.gov.cn/html/zfjsgk/38007.html",
+      "publisher": "城北区人民政府",
+      "title": "2025年度城北区政府财政决算公开"
+    },
+    "qinghai-round251-dt23": {
+      "url": "https://www.datong.gov.cn/zfxxgk/fdzdgknr/yjsgk/zfyjs/2023n_4829/202411/t20241111_263986.html",
+      "publisher": "大通回族土族自治县人民政府",
+      "title": "2023年度大通回族土族自治县政府财政决算公开"
+    },
+    "qinghai-round251-dt24": {
+      "url": "https://www.datong.gov.cn/zfxxgk/fdzdgknr/yjsgk/zfyjs/2024n_4830/202511/t20251113_263982.html",
+      "publisher": "大通回族土族自治县人民政府",
+      "title": "2024年度大通回族土族自治县政府财政决算公开"
+    },
+    "qinghai-round251-dt25": {
+      "url": "https://www.datong.gov.cn/zfxxgk/fdzdgknr/yjsgk/zfyjs/2025n/202611/t20261103_265532.html",
+      "publisher": "大通回族土族自治县人民政府",
+      "title": "2025年度大通回族土族自治县政府财政决算公开"
+    },
+    "qinghai-round251-hy24x": {
+      "url": "https://www.huangyuan.gov.cn/uploadfile/ueditor/file/20250324/1742800462310032.pdf",
+      "publisher": "湟源县人民政府",
+      "title": "湟源县2024年财政预算执行情况和2025年财政预算（草案）的报告"
+    },
+    "qinghai-round251-hy24": {
+      "url": "https://www.huangyuan.gov.cn/uploadfile/ueditor/file/20251121/1763711175985493.pdf#page=1",
+      "publisher": "湟源县人民政府",
+      "title": "2024年度湟源县本级政府决算情况说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 630102,
+      "year": 2023,
+      "source": "qinghai-round251-cd23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级财政决算公开表，PDF第3页表1-1的决算数列",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。扫描表页核对。",
+      "budgetRevenueWan": 46024,
+      "taxRevenueWan": 40235,
+      "nonTaxRevenueWan": 5789,
+      "budgetExpenditureWan": 206186
+    },
+    {
+      "code": 630102,
+      "year": 2024,
+      "source": "qinghai-round251-cd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件5区本级财政决算公开报表，表1-1",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。东川工业园财政单列。",
+      "budgetRevenueWan": 52445,
+      "taxRevenueWan": 46101,
+      "nonTaxRevenueWan": 6344,
+      "budgetExpenditureWan": 225857
+    },
+    {
+      "code": 630102,
+      "year": 2025,
+      "source": "qinghai-round251-cd25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件5区本级财政决算公开目录及报表，表1-1",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。",
+      "budgetRevenueWan": 59362,
+      "taxRevenueWan": 48340,
+      "nonTaxRevenueWan": 11022,
+      "budgetExpenditureWan": 250984
+    },
+    {
+      "code": 630103,
+      "year": 2023,
+      "source": "qinghai-round251-cz23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。",
+      "budgetRevenueWan": 60465,
+      "taxRevenueWan": 55094,
+      "nonTaxRevenueWan": 5371,
+      "budgetExpenditureWan": 208423
+    },
+    {
+      "code": 630103,
+      "year": 2024,
+      "source": "qinghai-round251-cz24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。南川工业园财政单列。",
+      "budgetRevenueWan": 54676,
+      "taxRevenueWan": 48629,
+      "nonTaxRevenueWan": 6047,
+      "budgetExpenditureWan": 216809
+    },
+    {
+      "code": 630103,
+      "year": 2025,
+      "source": "qinghai-round251-cz25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2025年全年预算执行表一收入和表二、三支出，执行数列",
+      "note": "采用区财政范围的全年执行。",
+      "budgetRevenueWan": 53707,
+      "taxRevenueWan": 46452,
+      "nonTaxRevenueWan": 7255,
+      "budgetExpenditureWan": 220804
+    },
+    {
+      "code": 630104,
+      "year": 2023,
+      "source": "qinghai-round251-cx23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "区本级报表与同页区财政总决算公开报表的四项合计一致。",
+      "budgetRevenueWan": 106551,
+      "taxRevenueWan": 97412,
+      "nonTaxRevenueWan": 9139,
+      "budgetExpenditureWan": 246008
+    },
+    {
+      "code": 630104,
+      "year": 2024,
+      "source": "qinghai-round251-cx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "区政府公开的区本级财政总决算，各项取同年度表1-1及表1-2。",
+      "budgetRevenueWan": 113791,
+      "taxRevenueWan": 105161,
+      "nonTaxRevenueWan": 8630,
+      "budgetExpenditureWan": 231403
+    },
+    {
+      "code": 630104,
+      "year": 2025,
+      "source": "qinghai-round251-cx25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "同页财政总决算公开附件中的区本级报表。",
+      "budgetRevenueWan": 118516,
+      "taxRevenueWan": 108547,
+      "nonTaxRevenueWan": 9969,
+      "budgetExpenditureWan": 238858
+    },
+    {
+      "code": 630105,
+      "year": 2023,
+      "source": "qinghai-round251-cb23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。",
+      "budgetRevenueWan": 85104,
+      "taxRevenueWan": 80369,
+      "nonTaxRevenueWan": 4735,
+      "budgetExpenditureWan": 219783
+    },
+    {
+      "code": 630105,
+      "year": 2024,
+      "source": "qinghai-round251-cb24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级财政总决算报表表2收入明细及表1-1本年支出",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。生物产业园单列。表1-1非税小计为4067，表2非税4273与税收64853相加等于同表收入69126，亦与决算正文一致。表1-2收入63126有出入。",
+      "budgetRevenueWan": 69126,
+      "taxRevenueWan": 64853,
+      "nonTaxRevenueWan": 4273,
+      "budgetExpenditureWan": 229984
+    },
+    {
+      "code": 630105,
+      "year": 2025,
+      "source": "qinghai-round251-cb25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "采用区财政决算范围，市财政报表将区县和工业园区财政分列。",
+      "budgetRevenueWan": 71182,
+      "taxRevenueWan": 64150,
+      "nonTaxRevenueWan": 7032,
+      "budgetExpenditureWan": 225586
+    },
+    {
+      "code": 630121,
+      "year": 2023,
+      "source": "qinghai-round251-dt23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算RAR附件内县本级政府决算表1-1、1-2",
+      "note": "政府报告列全县地方收支，同页财政总决算原表的决算数。",
+      "budgetRevenueWan": 69657,
+      "taxRevenueWan": 58570,
+      "nonTaxRevenueWan": 11087,
+      "budgetExpenditureWan": 596052
+    },
+    {
+      "code": 630121,
+      "year": 2024,
+      "source": "qinghai-round251-dt24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "政府报告列全县地方收支，同页财政总决算原表的决算数。",
+      "budgetRevenueWan": 71272,
+      "taxRevenueWan": 52174,
+      "nonTaxRevenueWan": 19098,
+      "budgetExpenditureWan": 589940
+    },
+    {
+      "code": 630121,
+      "year": 2025,
+      "source": "qinghai-round251-dt25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "政府报告列全县地方收支，同页财政总决算原表的决算数。",
+      "budgetRevenueWan": 79761,
+      "taxRevenueWan": 68579,
+      "nonTaxRevenueWan": 11182,
+      "budgetExpenditureWan": 562964
+    },
+    {
+      "code": 630123,
+      "year": 2023,
+      "source": "qinghai-round251-hy24x",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年执行及2025年预算报告附表第4页，2023年决算列",
+      "note": "官方PDF公开索引列示上年决算收入分项，原链接本批下载失败。",
+      "budgetRevenueWan": 16180,
+      "taxRevenueWan": 9508,
+      "nonTaxRevenueWan": 6672
+    },
+    {
+      "code": 630123,
+      "year": 2024,
+      "source": "qinghai-round251-hy24x",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2024年执行及2025年预算报告附表第4页和第37页，2024年执行列",
+      "note": "官方PDF公开索引两表收入分项一致，2024年本级决算说明公开索引的预算收入总额为16834。原附件下载待复核。",
+      "budgetRevenueWan": 16834,
+      "taxRevenueWan": 10392,
+      "nonTaxRevenueWan": 6442
+    },
+    {
+      "code": 630123,
+      "year": 2024,
+      "source": "qinghai-round251-hy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年本级政府决算情况说明第1页第一项",
+      "note": "官方PDF公开索引明确列本级支出255078及相同范围的收入16834，县政府决算报告相符。",
+      "budgetExpenditureWan": 255078
+    }
+  ]
+}

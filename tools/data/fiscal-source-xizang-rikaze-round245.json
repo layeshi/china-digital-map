@@ -1,0 +1,360 @@
+{
+  "sources": {
+    "xizang-round245-sz24": {
+      "url": "http://www.sangzhuzi.gov.cn/news-detail.thtml?cid=581380",
+      "publisher": "桑珠孜区人民政府",
+      "title": "桑珠孜区2024年政府财政决算公开"
+    },
+    "xizang-round245-sz25": {
+      "url": "http://www.sangzhuzi.gov.cn/info-public-article.thtml?cid=729663",
+      "publisher": "桑珠孜区人民政府",
+      "title": "桑珠孜区2025年政府财政决算公开"
+    },
+    "xizang-round245-jz23b": {
+      "url": "http://www.jiangzi.gov.cn/info-public-article.thtml?cid=404968",
+      "publisher": "江孜县人民政府",
+      "title": "江孜县2023年预算执行情况"
+    },
+    "xizang-round245-jz24": {
+      "url": "http://www.jiangzi.gov.cn/news-detail.thtml?cid=605711",
+      "publisher": "江孜县人民政府",
+      "title": "江孜县2024年政府财政决算公开"
+    },
+    "xizang-round245-jz25": {
+      "url": "http://www.jiangzi.gov.cn/info-public-article.thtml?cid=733155",
+      "publisher": "江孜县人民政府",
+      "title": "江孜县2025年政府财政决算公开"
+    },
+    "xizang-round245-dr23": {
+      "url": "http://www.drx.gov.cn/info-public-article.thtml?cid=475091",
+      "publisher": "定日县人民政府",
+      "title": "定日县2023年政府财政决算公开"
+    },
+    "xizang-round245-dr24": {
+      "url": "http://www.drx.gov.cn/info-public-article.thtml?cid=598493",
+      "publisher": "定日县人民政府",
+      "title": "定日县2024年政府财政决算公开"
+    },
+    "xizang-round245-sj25": {
+      "url": "http://www.sj.gov.cn/news-detail.thtml?cid=728422",
+      "publisher": "萨迦县人民政府",
+      "title": "萨迦县2025年政府财政决算公开"
+    },
+    "xizang-round245-lz23": {
+      "url": "http://www.lazi.gov.cn/info-public-article.thtml?cid=492580",
+      "publisher": "拉孜县人民政府",
+      "title": "拉孜县2023年政府财政决算公开"
+    },
+    "xizang-round245-lz24": {
+      "url": "http://www.lazi.gov.cn/info-public-article.thtml?cid=596144",
+      "publisher": "拉孜县人民政府",
+      "title": "拉孜县2024年政府财政决算公开"
+    },
+    "xizang-round245-ar23": {
+      "url": "http://www.arx.gov.cn/info-public-article.thtml?cid=474706",
+      "publisher": "昂仁县人民政府",
+      "title": "昂仁县2023年政府财政决算公开"
+    },
+    "xizang-round245-ar24": {
+      "url": "http://www.arx.gov.cn/info-public-article.thtml?cid=583614",
+      "publisher": "昂仁县人民政府",
+      "title": "昂仁县2024年政府财政决算公开"
+    },
+    "xizang-round245-ar25": {
+      "url": "http://www.arx.gov.cn/info-public-article.thtml?cid=704002",
+      "publisher": "昂仁县人民政府",
+      "title": "昂仁县2025年政府财政决算公开"
+    },
+    "xizang-round245-xt23": {
+      "url": "http://www.xietongmen.gov.cn/news-detail.thtml?cid=487781",
+      "publisher": "谢通门县人民政府",
+      "title": "谢通门县2023年政府财政决算公开"
+    },
+    "xizang-round245-xt25": {
+      "url": "http://www.xietongmen.gov.cn/news-detail.thtml?cid=698585",
+      "publisher": "谢通门县人民政府",
+      "title": "谢通门县2025年本级财政收支预算调整及财政决算报告"
+    },
+    "xizang-round245-bl25": {
+      "url": "http://www.blx.gov.cn/info-public-article.thtml?cid=721373",
+      "publisher": "白朗县人民政府",
+      "title": "白朗县2025年决算公开（附白财发〔2026〕37号关于审议决算报告的请示）"
+    },
+    "xizang-round245-xa24": {
+      "url": "http://www.xietongmen.gov.cn/news-detail.thtml?cid=602512",
+      "publisher": "谢通门县审计局",
+      "title": "谢通门县2024年度本级预算执行、决算草案以及其他财政收支情况的审计结果"
+    }
+  },
+  "rows": [
+    {
+      "code": 540202,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round245-sz24",
+      "locator": "附件2《一般公共预算收支决算总表（草案）》第5、21、30行",
+      "note": "区财政范围，报告财政工作段明确称本级收入；驻区市属财政管理范围待核。",
+      "budgetRevenueWan": 31018,
+      "taxRevenueWan": 25937,
+      "nonTaxRevenueWan": 5081,
+      "budgetExpenditureWan": 294183
+    },
+    {
+      "code": 540202,
+      "year": 2025,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round245-sz25",
+      "locator": "附件1《一般公共预算收支决算总表》第5、21、30行",
+      "note": "区财政范围，收入总额与市对区县年终结算表相符。",
+      "budgetRevenueWan": 31739,
+      "taxRevenueWan": 26664,
+      "nonTaxRevenueWan": 5075,
+      "budgetExpenditureWan": 303273
+    },
+    {
+      "code": 540222,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "xizang-round245-jz23b",
+      "locator": "县政府《江孜县2023年预算执行情况》第一部分一般公共预算收支",
+      "note": "县政府公布的2023年全年实际执行，收支取同节全县数。",
+      "budgetRevenueWan": 7261.46,
+      "taxRevenueWan": 5430.97,
+      "nonTaxRevenueWan": 1830.49,
+      "budgetExpenditureWan": 231224.75
+    },
+    {
+      "code": 540222,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-jz24",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县政府财政总决算收入及支出与同页决算报告一致。",
+      "budgetRevenueWan": 7239,
+      "taxRevenueWan": 4495,
+      "nonTaxRevenueWan": 2744,
+      "budgetExpenditureWan": 213402
+    },
+    {
+      "code": 540222,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-jz25",
+      "locator": "工作簿决算01、08表，决算数合计列",
+      "note": "县表合计支出含乡级30222万元。地方一般公共预算收入比市级年终结算表高1万元，保留县决算原数。",
+      "budgetRevenueWan": 6387,
+      "taxRevenueWan": 4154,
+      "nonTaxRevenueWan": 2233,
+      "budgetExpenditureWan": 216297
+    },
+    {
+      "code": 540223,
+      "year": 2023,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round245-dr23",
+      "locator": "工作簿决算08表，县级列",
+      "note": "县本级财政决算，乡级支出单列。",
+      "budgetRevenueWan": 12332,
+      "taxRevenueWan": 3993,
+      "nonTaxRevenueWan": 8339,
+      "budgetExpenditureWan": 217351
+    },
+    {
+      "code": 540223,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-dr23",
+      "locator": "工作簿决算01、08表，决算数合计列",
+      "note": "全县决算，含乡级支出31492万元。",
+      "budgetRevenueWan": 12332,
+      "taxRevenueWan": 3993,
+      "nonTaxRevenueWan": 8339,
+      "budgetExpenditureWan": 248843
+    },
+    {
+      "code": 540223,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round245-dr24",
+      "locator": "工作簿决算08表，县级列",
+      "note": "县本级财政决算，乡级支出单列。",
+      "budgetRevenueWan": 13759,
+      "taxRevenueWan": 4333,
+      "nonTaxRevenueWan": 9426,
+      "budgetExpenditureWan": 220319
+    },
+    {
+      "code": 540223,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-dr24",
+      "locator": "工作簿决算01、08表，决算数合计列",
+      "note": "全县决算，含乡级支出31999万元。",
+      "budgetRevenueWan": 13759,
+      "taxRevenueWan": 4333,
+      "nonTaxRevenueWan": 9426,
+      "budgetExpenditureWan": 252318
+    },
+    {
+      "code": 540224,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-sj25",
+      "locator": "附件1政府决算报告第一部分一般公共预算收支，按上年绝对增减额",
+      "note": "次年决算正文给出收入、税收、非税和同口径支出的同比绝对变化，按各项相减或相加复原，上年收入分项与合计吻合。税收与非税同比百分比口径有疑点，采用原文明确的万元变动额，待补2024年原表。",
+      "budgetRevenueWan": 10141,
+      "taxRevenueWan": 5823,
+      "nonTaxRevenueWan": 4318,
+      "budgetExpenditureWan": 201441
+    },
+    {
+      "code": 540224,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-sj25",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县财政总决算，采用同一工作簿的地方一般公共预算收支。",
+      "budgetRevenueWan": 10232,
+      "taxRevenueWan": 7441,
+      "nonTaxRevenueWan": 2791,
+      "budgetExpenditureWan": 292040
+    },
+    {
+      "code": 540225,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-lz23",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县财政总决算，采用同一工作簿的地方一般公共预算收支。",
+      "budgetRevenueWan": 5207,
+      "taxRevenueWan": 2870,
+      "nonTaxRevenueWan": 2337,
+      "budgetExpenditureWan": 200111
+    },
+    {
+      "code": 540225,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-lz24",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县财政总决算与政府报告一致。次年预算执行草案仍列预计数。",
+      "budgetRevenueWan": 5919,
+      "taxRevenueWan": 3219,
+      "nonTaxRevenueWan": 2700,
+      "budgetExpenditureWan": 174540
+    },
+    {
+      "code": 540226,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-ar23",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县财政总决算，采用同一工作簿的地方一般公共预算收支。",
+      "budgetRevenueWan": 6483,
+      "taxRevenueWan": 1867,
+      "nonTaxRevenueWan": 4616,
+      "budgetExpenditureWan": 186320
+    },
+    {
+      "code": 540226,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-ar24",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "政府报告同节列本级地方收入与全县财政支出，工作簿按同一县级总决算核对。",
+      "budgetRevenueWan": 17447,
+      "taxRevenueWan": 3739,
+      "nonTaxRevenueWan": 13708,
+      "budgetExpenditureWan": 225106
+    },
+    {
+      "code": 540226,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-ar25",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县财政总决算，采用同一工作簿的地方一般公共预算收支。",
+      "budgetRevenueWan": 23553,
+      "taxRevenueWan": 16190,
+      "nonTaxRevenueWan": 7363,
+      "budgetExpenditureWan": 324773
+    },
+    {
+      "code": 540227,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-xt23",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "县财政总决算，采用同一工作簿的地方一般公共预算收支。",
+      "budgetRevenueWan": 9948,
+      "taxRevenueWan": 8430,
+      "nonTaxRevenueWan": 1518,
+      "budgetExpenditureWan": 179995
+    },
+    {
+      "code": 540227,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-xa24",
+      "locator": "审计结果正文第一部分基本情况",
+      "note": "全县一般公共预算支出176840万元；同段明确总财力204017万元，与次年上年决算对照一致。",
+      "budgetExpenditureWan": 176840
+    },
+    {
+      "code": 540227,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-xt25",
+      "locator": "2025年政府决算报告第三部分一般公共预算收入，明列上年决算金额",
+      "note": "全县地方一般公共预算收入、税收和非税逐项采用上年决算金额；当年同范围支出另用县级审计公告。",
+      "budgetRevenueWan": 20507,
+      "taxRevenueWan": 18436,
+      "nonTaxRevenueWan": 2071
+    },
+    {
+      "code": 540227,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-xt25",
+      "locator": "政府财政总决算工作簿录入01表、02表，决算数列",
+      "note": "政府财政总决算工作簿与报告第三部分全县实际收支一致。",
+      "budgetRevenueWan": 53576,
+      "taxRevenueWan": 22458,
+      "nonTaxRevenueWan": 31118,
+      "budgetExpenditureWan": 217712
+    },
+    {
+      "code": 540228,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round245-bl25",
+      "locator": "白财发〔2026〕37号，2025年决算报告一般公共预算收支第一节",
+      "note": "全县财政决算正文实际数，收入总额与市级结算表一致。2024年只有同比百分比。",
+      "budgetRevenueWan": 4137,
+      "taxRevenueWan": 2115,
+      "nonTaxRevenueWan": 2022,
+      "budgetExpenditureWan": 148617
+    }
+  ]
+}

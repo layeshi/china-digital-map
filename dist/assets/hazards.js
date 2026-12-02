@@ -1,8 +1,8 @@
 'use strict';
 
 const hazardSpecs={
-  quake:{title:'历史地震',asset:'earthquakes.bin',template:'offline-earthquakes',first:1990,last:2025,defaultFrom:1990},
-  cyclone:{title:'历史热带气旋',asset:'cyclones.bin',template:'offline-cyclones',first:1980,last:2025,defaultFrom:2016}
+  quake:{title:'历史地震',asset:'earthquakes',first:1990,last:2025,defaultFrom:1990},
+  cyclone:{title:'历史热带气旋',asset:'cyclones',first:1980,last:2025,defaultFrom:2016}
 };
 const quakeLegend=[['#c79675','4.5–5.9'],['#efb272','6.0–6.9'],['#ffde9d','7.0 及以上']];
 const cycloneLegend=[['#8fa9c5','轨迹记录'],['#f1d499','已选轨迹']];
@@ -47,7 +47,7 @@ function activateHazard(kind) {
   if (state.loading) return;
   state.error=false;
   const spec=hazardSpecs[kind];
-  state.loading=loadGzipData(spec.template,'assets/'+spec.asset+'?v=38').then(data=>{
+  state.loading=loadWebData(spec.asset).then(data=>{
     if (data.version!==1) throw new Error('历史记录的格式无法识别');
     state.items=kind==='quake'?quakeRows(data):cycloneRows(data);
     if (kind==='cyclone' && state.items.length) {

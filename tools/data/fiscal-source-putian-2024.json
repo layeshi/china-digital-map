@@ -1,0 +1,93 @@
+{
+  "sources": {
+    "putian-yearbook-2025": {
+      "title": "《莆田统计年鉴2025》各县（区、管委会）财政收支",
+      "publisher": "莆田市统计局",
+      "url": "https://www.putian.gov.cn/tjnj/pttjnj2025/htms/97.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 350300,
+      "year": 2024,
+      "source": "putian-yearbook-2025",
+      "locator": "表11-3、11-4，莆田市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "支出见表11-4：https://www.putian.gov.cn/tjnj/pttjnj2025/htms/98.xls",
+      "budgetRevenueWan": 1575948,
+      "taxRevenueWan": 900700,
+      "nonTaxRevenueWan": 675248,
+      "budgetExpenditureWan": 3053269
+    },
+    {
+      "code": 350302,
+      "year": 2024,
+      "source": "putian-yearbook-2025",
+      "locator": "表11-3、11-4，城厢区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "支出见表11-4：https://www.putian.gov.cn/tjnj/pttjnj2025/htms/98.xls",
+      "budgetRevenueWan": 215895,
+      "taxRevenueWan": 117928,
+      "nonTaxRevenueWan": 97967,
+      "budgetExpenditureWan": 438059
+    },
+    {
+      "code": 350303,
+      "year": 2024,
+      "source": "putian-yearbook-2025",
+      "locator": "表11-3、11-4，涵江区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "支出见表11-4：https://www.putian.gov.cn/tjnj/pttjnj2025/htms/98.xls",
+      "budgetRevenueWan": 286520,
+      "taxRevenueWan": 151814,
+      "nonTaxRevenueWan": 134706,
+      "budgetExpenditureWan": 345208
+    },
+    {
+      "code": 350304,
+      "year": 2024,
+      "source": "putian-yearbook-2025",
+      "locator": "表11-3、11-4，荔城区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "支出见表11-4：https://www.putian.gov.cn/tjnj/pttjnj2025/htms/98.xls",
+      "budgetRevenueWan": 316239,
+      "taxRevenueWan": 211974,
+      "nonTaxRevenueWan": 104265,
+      "budgetExpenditureWan": 419624
+    },
+    {
+      "code": 350305,
+      "year": 2024,
+      "source": "putian-yearbook-2025",
+      "locator": "表11-3、11-4，秀屿区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "支出见表11-4：https://www.putian.gov.cn/tjnj/pttjnj2025/htms/98.xls。按行政区划，合计原表单列的秀屿区、湄洲岛和北岸三列。福建省民政厅区划：https://mzt.fujian.gov.cn/gk/tzgg/202601/t20260105_7071220.htm",
+      "budgetRevenueWan": 264866,
+      "taxRevenueWan": 180556,
+      "nonTaxRevenueWan": 84310,
+      "budgetExpenditureWan": 489357,
+      "taxRevenueMethod": "sum_of_territorial_components",
+      "nonTaxRevenueMethod": "sum_of_territorial_components",
+      "budgetRevenueMethod": "sum_of_territorial_components",
+      "budgetExpenditureMethod": "sum_of_territorial_components"
+    },
+    {
+      "code": 350322,
+      "year": 2024,
+      "source": "putian-yearbook-2025",
+      "locator": "表11-3、11-4，仙游县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "支出见表11-4：https://www.putian.gov.cn/tjnj/pttjnj2025/htms/98.xls",
+      "budgetRevenueWan": 321176,
+      "taxRevenueWan": 182814,
+      "nonTaxRevenueWan": 138362,
+      "budgetExpenditureWan": 647188
+    }
+  ]
+}

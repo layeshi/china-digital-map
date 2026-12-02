@@ -1,51 +1,60 @@
 """Package the checked-out web atlas as a standalone HTML file."""
 
 import argparse
+import gzip
+import json
 from base64 import b64encode
 from pathlib import Path
 import re
 from tempfile import NamedTemporaryFile
 
+from data_resources import manifest
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 ASSETS = DIST / "assets"
-RENAMED_DATA = {
-    "hex": "hex-terrain",
-    "crops": "hex-crops",
-    "crops-2010": "hex-crops-2010",
-    "rail": "rail-links",
-    "mining": "mining-footprints",
-    "climate": "city-climate",
-}
-
-
 def encoded(name):
     return b64encode((ASSETS / name).read_bytes()).decode("ascii")
 
 
-def json_script(name, attributes=""):
+def json_script(name):
     data = (ASSETS / name).read_text(encoding="utf-8").replace("<", "\\u003c")
-    return f'<script type="application/json"{attributes}>{data}</script>'
+    return f'<script type="application/json">{data}</script>'
 
 
-def embed_data(match):
-    key = match[1]
-    if key == "data":
-        image = f' data-image="data:image/webp;base64,{encoded("relief.webp")}"'
-        script = json_script("atlas.json", image)
-    elif key in {"catalog", "civil"}:
-        script = json_script(f"{key}.json")
+def offline_regions():
+    # Reassemble the published blocks so the standalone edition contains the
+    # same registered measurements and source references as the online atlas.
+    data = json.loads(gzip.decompress((ASSETS / "regions-index.bin").read_bytes()))
+    data.pop("blockRevision")
+    regions = {row["id"]: row for row in data["regions"]}
+    for block in sorted({row["block"] for row in regions.values() if "block" in row}):
+        for detail in json.loads(gzip.decompress((ASSETS / "region-data" / (block + ".bin")).read_bytes())):
+            region = regions[detail["id"]]
+            region.update(detail)
+            del region["block"]
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+    return b64encode(gzip.compress(payload, mtime=0)).decode("ascii")
+
+
+def embed_data(key, entry):
+    file = entry["file"]
+    if key == "regions-index":
+        value = offline_regions()
+    elif entry["format"] == "json":
+        value = None
     else:
-        asset = RENAMED_DATA.get(key, key)
-        script = f'<script type="application/octet-stream">{encoded(asset + ".bin")}</script>'
-    return f'<template id="offline-{key}">{script}</template>'
+        value = encoded(file)
+    script = json_script(file) if value is None else f'<script type="application/octet-stream">{value}</script>'
+    return f'<template id="offline-{entry["offline"]}">{script}</template>'
 
 
 def package(target):
+    registry = manifest()["assets"]
     html = (DIST / "index.html").read_text(encoding="utf-8")
     html = re.sub(r"^<link data-online-preload [^\n]+>\n", "", html, flags=re.MULTILINE)
-    html = html.replace('"assets/brand.svg"', f'"data:image/svg+xml;base64,{encoded("brand.svg")}"')
+    html = html.replace('"assets/brand.svg"', f'"data:image/svg+xml;base64,{encoded(registry["brand"]["file"])}"')
     style = (ASSETS / "style.css").read_text(encoding="utf-8")
     html = re.sub(r'<link rel="stylesheet" href="assets/style\.css\?v=[\d.]+">', lambda _: f"<style>\n{style}</style>", html)
     script_tag = r'<script defer src="assets/([a-z-]+\.js)\?v=[\d.]+"></script>'
@@ -54,7 +63,8 @@ def package(target):
         raise ValueError("Unable to find ordered web scripts")
     html = re.sub(script_tag, "", html)
     source = "\n".join((ASSETS / name).read_text(encoding="utf-8") for name in scripts)
-    html = re.sub(r'<template id="offline-([\w-]+)"></template>', embed_data, html)
+    templates = "\n".join(embed_data(key, entry) for key, entry in registry.items() if entry.get("offline"))
+    html = html.replace("</body>", templates + "\n</body>")
     html = html.replace("</body>", f"<script>\n{source}</script>\n</body>")
     target.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(mode="w", encoding="utf-8", dir=target.parent, delete=False) as output:

@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "hainan-wanning-2024-official-communique": {
+      "title": "2024年万宁市国民经济和社会发展统计公报",
+      "publisher": "万宁市统计局",
+      "url": "https://wanning.hainan.gov.cn/wanning/zfxxgk/sgbmgk/tjj/gkml/202504/t20250427_3856468.html"
+    },
+    "hainan-dingan-2024-official-communique": {
+      "title": "2024年定安县国民经济和社会发展统计公报",
+      "publisher": "定安县统计局",
+      "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202504/t20250428_3856580.html"
+    },
+    "hainan-qiongzhong-2024-official-communique": {
+      "title": "2024年琼中黎族苗族自治县国民经济和社会发展统计公报",
+      "publisher": "琼中黎族苗族自治县统计局",
+      "url": "http://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202504/t20250430_3858457.html"
+    },
+    "hainan-haitang-2024-official-communique": {
+      "title": "2024年三亚市海棠区国民经济和社会发展统计公报",
+      "publisher": "三亚市海棠区统计局",
+      "url": "https://ht.sanya.gov.cn/htqtjjsite/bmwjxx/202503/9c12f4a7ff114bafb98fab278270f40e/files/5bedba299e804a2fabca81b6a0bfb30a.pdf"
+    },
+    "hainan-wenchang-2025-official-communique": {
+      "title": "2025年文昌市国民经济和社会发展统计公报",
+      "publisher": "文昌市统计局",
+      "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml"
+    },
+    "hainan-changjiang-2025-official-communique": {
+      "title": "2025年昌江黎族自治县国民经济和社会发展统计公报",
+      "publisher": "昌江黎族自治县统计局",
+      "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 469006,
+      "year": 2024,
+      "source": "hainan-wanning-2024-official-communique",
+      "locator": "财政段全年地方一般公共预算收入、地方税收、非税及支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 205300,
+      "taxRevenueWan": 166500,
+      "budgetExpenditureWan": 718300,
+      "taxGrowthPct": 11.7,
+      "nonTaxRevenueWan": 38800,
+      "roundingWan": 100,
+      "note": "保留当地统计公报金额精度。收支与海南省统计月报同区县全年数按可比精度相符。"
+    },
+    {
+      "code": 469021,
+      "year": 2024,
+      "source": "hainan-dingan-2024-official-communique",
+      "locator": "第十节“财政”，全年地方预算收入、税收、非税及支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 73600,
+      "taxRevenueWan": 30700,
+      "budgetExpenditureWan": 431500,
+      "taxGrowthPct": 15.1,
+      "nonTaxRevenueWan": 42900,
+      "roundingWan": 100,
+      "note": "保留当地统计公报金额精度。收支与海南省统计月报同区县全年数按可比精度相符。"
+    },
+    {
+      "code": 469030,
+      "year": 2024,
+      "source": "hainan-qiongzhong-2024-official-communique",
+      "locator": "第八节“财政金融”，全年地方预算收入、税收、非税及支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 37400,
+      "taxRevenueWan": 27727,
+      "budgetExpenditureWan": 388822,
+      "taxGrowthPct": 3.6,
+      "nonTaxRevenueWan": 9673,
+      "note": "保留当地统计公报金额精度。收支与海南省统计月报同区县全年数按可比精度相符。"
+    },
+    {
+      "code": 460202,
+      "year": 2024,
+      "source": "hainan-haitang-2024-official-communique",
+      "locator": "统计局PDF中的财政收支段，全年全区地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 103600,
+      "taxRevenueWan": 100200,
+      "budgetExpenditureWan": 99100,
+      "taxGrowthPct": 11.4,
+      "roundingWan": 100,
+      "note": "保留当地统计公报金额精度。"
+    },
+    {
+      "code": 469005,
+      "year": 2025,
+      "source": "hainan-wenchang-2025-official-communique",
+      "locator": "公报财政金融段，全年全市地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 171400,
+      "taxRevenueWan": 106300,
+      "budgetExpenditureWan": 824400,
+      "taxGrowthPct": 8.2,
+      "nonTaxRevenueWan": 65100,
+      "roundingWan": 100,
+      "note": "保留当地统计公报金额精度。"
+    },
+    {
+      "code": 469026,
+      "year": 2025,
+      "source": "hainan-changjiang-2025-official-communique",
+      "locator": "公报财政金融段，全年全县地方一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 111300,
+      "taxRevenueWan": 73400,
+      "budgetExpenditureWan": 368600,
+      "taxGrowthPct": 4.5,
+      "nonTaxRevenueWan": 37900,
+      "roundingWan": 100,
+      "note": "保留当地统计公报金额精度。"
+    }
+  ]
+}

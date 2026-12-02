@@ -1,0 +1,86 @@
+{
+  "sources": {
+    "liaoning-round156-xinbin-all": {
+      "title": "2024年新宾县政府一般公共预算决算公开表",
+      "publisher": "新宾满族自治县财政局",
+      "url": "http://www.xinbin.gov.cn/uf/Attachments/20251227/17668235028384703.xlsx"
+    },
+    "liaoning-round156-xinbin-local": {
+      "title": "2024年新宾县本级政府一般公共预算决算公开表",
+      "publisher": "新宾满族自治县财政局",
+      "url": "http://www.xinbin.gov.cn/uf/Attachments/20251227/17668234102808729.xlsx"
+    },
+    "liaoning-round156-dongzhou": {
+      "title": "2024年东洲区决算报表及说明",
+      "publisher": "抚顺市东洲区财政局",
+      "url": "http://fsdz.gov.cn/uf/Attachments/20250912/17576419577082411.PDF"
+    }
+  },
+  "rows": [
+    {
+      "code": 210422,
+      "year": 2024,
+      "source": "liaoning-round156-xinbin-all",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全县收入决算表D5、D6、D21；支出决算表C5",
+      "budgetRevenueWan": 55011,
+      "taxRevenueWan": 35339,
+      "nonTaxRevenueWan": 19672,
+      "budgetExpenditureWan": 248486,
+      "note": "全县决算，县财政报告与表中决算一致。"
+    },
+    {
+      "code": 210422,
+      "year": 2023,
+      "source": "liaoning-round156-xinbin-all",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全县收入决算表B5、B6、B21；支出决算表E5",
+      "budgetRevenueWan": 54759,
+      "taxRevenueWan": 42726,
+      "nonTaxRevenueWan": 12033,
+      "budgetExpenditureWan": 248928,
+      "note": "2024年决算表明确的2023年决算列；财政体制跨年可比性待核。"
+    },
+    {
+      "code": 210422,
+      "year": 2024,
+      "source": "liaoning-round156-xinbin-local",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "本级收入决算表D5、D6、D21；支出功能分类决算表C5",
+      "budgetRevenueWan": 34006,
+      "taxRevenueWan": 15942,
+      "nonTaxRevenueWan": 18064,
+      "budgetExpenditureWan": 220575.55,
+      "note": "本级收入表与本级公开说明中各项同比增减一致；同工作簿收支平衡表收入26784万元与收入表34006不一致，差异待核。支出经济分类表相差0.01万元。"
+    },
+    {
+      "code": 210422,
+      "year": 2023,
+      "source": "liaoning-round156-xinbin-local",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "本级收入决算表B5、B6、B21；支出功能分类决算表E5",
+      "budgetRevenueWan": 26680,
+      "taxRevenueWan": 15269,
+      "nonTaxRevenueWan": 11411,
+      "budgetExpenditureWan": 219102.01,
+      "note": "2024年本级决算表中的2023年决算对照，财政体制跨年可比性待核。"
+    },
+    {
+      "code": 210403,
+      "year": 2024,
+      "source": "liaoning-round156-dongzhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1-1、1-3，PDF第2、4页的决算数列",
+      "budgetRevenueWan": 246123,
+      "taxRevenueWan": 204454,
+      "nonTaxRevenueWan": 41669,
+      "budgetExpenditureWan": 161103,
+      "note": "报告说明2024年全区一般公共预算收入246123万元；收入表其他列标题2023及同比与说明不完全一致，本条仅使用明确的2024年决算数。"
+    }
+  ]
+}

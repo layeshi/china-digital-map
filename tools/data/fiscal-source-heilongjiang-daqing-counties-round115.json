@@ -1,0 +1,59 @@
+{
+  "sources": {
+    "heilongjiang-round115-zhaoyuan": {
+      "title": "2024年肇源县财政总决算公开",
+      "publisher": "肇源县财政局",
+      "url": "https://www.zgzy.gov.cn/zhaoyuan/zfxxgk8/202508/c05_387910.shtml"
+    },
+    "heilongjiang-round115-duerbote": {
+      "title": "2024年杜尔伯特蒙古族自治县财政总决算公开",
+      "publisher": "杜尔伯特蒙古族自治县财政局",
+      "url": "https://www.drbt.gov.cn/duerbote/zfxxgk4101/202509/c05_390802.shtml"
+    },
+    "heilongjiang-round115-lindian": {
+      "title": "2024年林甸县政府决算公开",
+      "publisher": "林甸县财政局",
+      "url": "https://www.lindian.gov.cn/lindian/zfxxgk5142/202509/c05_391253.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230622,
+      "year": 2024,
+      "source": "heilongjiang-round115-zhaoyuan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第15、16页，决算数列",
+      "budgetRevenueWan": 63077,
+      "taxRevenueWan": 27498,
+      "nonTaxRevenueWan": 35579,
+      "budgetExpenditureWan": 485578,
+      "note": "收入和支出与同份政府财政报告一致，按政府财政范围保守收录。"
+    },
+    {
+      "code": 230624,
+      "year": 2024,
+      "source": "heilongjiang-round115-duerbote",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府财政决算表2.3第19–20页、表2.4第21–22页，决算数列",
+      "budgetRevenueWan": 47320,
+      "taxRevenueWan": 31249,
+      "nonTaxRevenueWan": 16071,
+      "budgetExpenditureWan": 346252,
+      "note": "报告称省市财政尚未正式批复但已核对一致，按草案实际数及政府财政范围收录。"
+    },
+    {
+      "code": 230623,
+      "year": 2024,
+      "source": "heilongjiang-round115-lindian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第22、23页及执行情况说明第103–104页",
+      "budgetRevenueWan": 34823,
+      "taxRevenueWan": 20047,
+      "budgetExpenditureWan": 329086,
+      "note": "税收合计及税种明细加总均为20047，执行说明重复该值；表内非税合计14766与明细加总14776差10万元，且税与非税合计少于收入合计10万元，故暂不收录非税并保留差异。"
+    }
+  ]
+}

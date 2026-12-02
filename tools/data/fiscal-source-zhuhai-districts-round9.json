@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "gd-440402-final-2024": {
+      "title": "2024年香洲区政府决算公开",
+      "publisher": "珠海市香洲区财政局",
+      "url": "https://www.zhxz.gov.cn/zdlyxxgk2016/czyjssgjf/czyjs/content/post_3831801.html"
+    },
+    "gd-440402-final-2025": {
+      "title": "2025年香洲区政府决算公开",
+      "publisher": "珠海市香洲区财政局",
+      "url": "https://www.zhxz.gov.cn/zdlyxxgk2016/czyjssgjf/czyjs/content/post_3939026.html"
+    },
+    "gd-440404-final-2023": {
+      "title": "2023年金湾区政府决算公开",
+      "publisher": "珠海市金湾区财政局",
+      "url": "https://www.jinwan.gov.cn/jinwan/zwgk/zdlyxxgk/yjshsgjfgk/czyjs/content/post_3710010.html"
+    },
+    "gd-440404-final-2024": {
+      "title": "2024年金湾区政府决算公开",
+      "publisher": "珠海市金湾区财政局",
+      "url": "https://www.jinwan.gov.cn/jinwan/zwgk/zdlyxxgk/yjshsgjfgk/czyjs/content/post_3834377.html"
+    },
+    "gd-440404-final-2025": {
+      "title": "2025年金湾区政府决算公开",
+      "publisher": "珠海市金湾区财政局",
+      "url": "https://www.jinwan.gov.cn/jinwan/zwgk/zdlyxxgk/yjshsgjfgk/czyjs/content/post_3938769.html"
+    },
+    "gd-doumen-final-2025": {
+      "title": "斗门区2025年区本级决算草案",
+      "publisher": "珠海市斗门区财政局",
+      "url": "http://www.doumen.gov.cn/zhsdmqrmzfmhwz/zwgk/czxx/czyjs/content/post_3951523.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440402,
+      "year": 2024,
+      "source": "gd-440402-final-2024",
+      "locator": "决算附件 PDF 第21、22页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 455665,
+      "taxRevenueWan": 293106,
+      "nonTaxRevenueWan": 162559,
+      "budgetExpenditureWan": 710290
+    },
+    {
+      "code": 440402,
+      "year": 2025,
+      "source": "gd-440402-final-2025",
+      "locator": "决算附件 PDF 第20、21页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 453886,
+      "taxRevenueWan": 285750,
+      "nonTaxRevenueWan": 168136,
+      "budgetExpenditureWan": 731493
+    },
+    {
+      "code": 440403,
+      "year": 2024,
+      "source": "gd-doumen-final-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级决算附件3、4，第24、26页，区直2024年决算数（可比口径）列",
+      "budgetRevenueWan": 332037,
+      "taxRevenueWan": 219881,
+      "nonTaxRevenueWan": 112156,
+      "budgetExpenditureWan": 507145,
+      "note": "收入与支出均取区直范围，和区本级收支总表的支出范围有差异。"
+    },
+    {
+      "code": 440403,
+      "year": 2025,
+      "source": "gd-doumen-final-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级决算附件3、4，第24、26页，区直2025年决算数列",
+      "budgetRevenueWan": 353313,
+      "taxRevenueWan": 209109,
+      "nonTaxRevenueWan": 144204,
+      "budgetExpenditureWan": 530407,
+      "note": "收入与支出均取区直范围，和区本级收支总表的支出范围有差异。"
+    },
+    {
+      "code": 440404,
+      "year": 2023,
+      "source": "gd-440404-final-2023",
+      "locator": "决算附件 PDF 第20、21页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 545215,
+      "taxRevenueWan": 413362,
+      "nonTaxRevenueWan": 131853,
+      "budgetExpenditureWan": 830443,
+      "note": "采用决算报告列示的金湾区合计，报告另列不含经开区部分。"
+    },
+    {
+      "code": 440404,
+      "year": 2024,
+      "source": "gd-440404-final-2024",
+      "locator": "决算附件 PDF 第14、15页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 571956,
+      "taxRevenueWan": 384592,
+      "nonTaxRevenueWan": 187364,
+      "budgetExpenditureWan": 737446,
+      "note": "采用决算报告列示的金湾区合计，报告另列不含经开区部分。"
+    },
+    {
+      "code": 440404,
+      "year": 2025,
+      "source": "gd-440404-final-2025",
+      "locator": "决算附件 PDF 第14、15页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 483176,
+      "taxRevenueWan": 341806,
+      "nonTaxRevenueWan": 141370,
+      "budgetExpenditureWan": 657853,
+      "note": "采用决算报告列示的金湾区合计，报告另列不含经开区部分。"
+    }
+  ]
+}

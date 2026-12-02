@@ -149,7 +149,8 @@ function createHazard(engine,kind) {
   };
 }
 
-const impactMetric = key => 'impact'+key[0].toUpperCase()+key.slice(1);
+const impactFields = require('../regional-core').series.impact.fields;
+const impactMetric = key => impactFields[key];
 
 function createImpact(engine,mode) {
   const cases = mode === 'disasterCases', archive = mode === 'disasterArchive';
@@ -201,7 +202,7 @@ function createImpact(engine,mode) {
       const annual = archive ? t.history.find(item => String(item.year) === s.year) : t.national;
       const max = all.reduce((v,item) => Math.max(v,item.values[i] ?? 0),1);
       return { controls,exportable:true,detail:detail('全国 · '+(archive ? s.year : data.year)+' 年',[[column.name,formatted(annual?.values[i])]]),
-        note:archive ? t.notes[0] : '31 个省级地区。空白沿用原表，印刷 0 保留。',
+        note:archive ? t.notes[0] : t.regions.length+' 个省级地区。空白沿用原表，印刷 0 保留。',
         ...listed(all,s,item => row(item.id,item.name,formatted(item.values[i]),'',(item.values[i] ?? 0)/max*100)) };
     },
     drawOverBorders(ctx,c) {

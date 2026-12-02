@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "deyang-jingyang-2024-local-final": {
+      "title": "旌阳区2024年财政决算及相关附表",
+      "publisher": "旌阳区财政局",
+      "url": "https://www.tfjy.gov.cn/gk/zfxxgk/czyjs/zfjs/2024nzfjs/jyg2024xgbg/2064059.htm"
+    },
+    "deyang-zhongjiang-2024-local-final": {
+      "title": "中江县2024年财政决算及相关附表",
+      "publisher": "中江县财政局",
+      "url": "https://www.zhongjiang.gov.cn/zdzl/czyjsgq/zfjs/1635682.htm"
+    },
+    "deyang-guanghan-2024-local-final": {
+      "title": "广汉市2024年财政决算及相关附表",
+      "publisher": "广汉市财政局",
+      "url": "https://www.guanghan.gov.cn/gk/czysjsgk/zfjs/2024nfjzfjs/1685704.htm"
+    },
+    "deyang-shifang-2024-local-final": {
+      "title": "什邡市2024年财政决算及相关附表",
+      "publisher": "什邡市财政局",
+      "url": "https://www.shifang.gov.cn/gk/cdxx/czsj/zfyjs/2025n/3002449.htm"
+    },
+    "deyang-mianzhu-2024-local-final": {
+      "title": "绵竹市2024年财政决算及相关附表",
+      "publisher": "绵竹市财政局",
+      "url": "https://www.mz.gov.cn/gk/zfxxgk/zhgkml/jczwgkbzml/lybl/czyjs/czyjs/zfjs/1632695.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 510603,
+      "year": 2024,
+      "source": "deyang-jingyang-2024-local-final",
+      "locator": "附件2-41《德阳市旌阳区2024年财政决算报表》全区一般公共预算收入、支出决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 233104,
+      "taxRevenueWan": 112358,
+      "nonTaxRevenueWan": 120746,
+      "budgetExpenditureWan": 449336,
+      "note": "地方一般公共预算收支决算值与四川统计年鉴对应区县行一致。"
+    },
+    {
+      "code": 510623,
+      "year": 2024,
+      "source": "deyang-zhongjiang-2024-local-final",
+      "locator": "附件2《中江县2024年政府决算公开表》一般公共预算收支决算表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 149006,
+      "taxRevenueWan": 77618,
+      "nonTaxRevenueWan": 71388,
+      "budgetExpenditureWan": 733082,
+      "note": "地方一般公共预算收支决算值与四川统计年鉴对应区县行一致。"
+    },
+    {
+      "code": 510681,
+      "year": 2024,
+      "source": "deyang-guanghan-2024-local-final",
+      "locator": "附件压缩包内报告第一节与所附两张一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 360119,
+      "taxRevenueWan": 173975,
+      "nonTaxRevenueWan": 186144,
+      "budgetExpenditureWan": 547704,
+      "note": "地方一般公共预算收支决算值与四川统计年鉴对应区县行一致。"
+    },
+    {
+      "code": 510682,
+      "year": 2024,
+      "source": "deyang-shifang-2024-local-final",
+      "locator": "报告“一、2024年决算情况”以及决算公开表的全市财政收支附表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 311120,
+      "taxRevenueWan": 185700,
+      "nonTaxRevenueWan": 125420,
+      "budgetExpenditureWan": 462199,
+      "note": "地方一般公共预算收支决算值与四川统计年鉴对应区县行一致。"
+    },
+    {
+      "code": 510683,
+      "year": 2024,
+      "source": "deyang-mianzhu-2024-local-final",
+      "locator": "附件5《绵竹市2024年财政总决算公开表》全市一般公共预算收入及支出决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 367008,
+      "taxRevenueWan": 248012,
+      "nonTaxRevenueWan": 118996,
+      "budgetExpenditureWan": 564529,
+      "note": "地方一般公共预算收支决算值与四川统计年鉴对应区县行一致。"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "sources": {
+    "guangxi-round32-guigang-t19699183": {
+      "title": "2024年预算执行情况和2025年预算草案",
+      "publisher": "贵港市财政局",
+      "url": "http://czj.gxgg.gov.cn/ggsbjyjsgkpt/ggzfys/ggzfys2025/t19699183.shtml"
+    },
+    "guangxi-round32-guigang-t26061991": {
+      "title": "2024年贵港市本级决算表",
+      "publisher": "贵港市财政局",
+      "url": "http://czj.gxgg.gov.cn/ggsbjyjsgkpt/ggzfjs/2024_zfjs/t26061991.shtml"
+    },
+    "guangxi-round32-gangbei-t26099569": {
+      "title": "2024年港北区财政决算报告",
+      "publisher": "港北区财政局",
+      "url": "http://www.gbq.gov.cn/gbqyjsgkpt/gbqzfjs/2024zfjs/t26099569.shtml"
+    },
+    "guangxi-round32-gangnan-t25952947": {
+      "title": "2024年港南区决算草案",
+      "publisher": "港南区财政局",
+      "url": "http://www.gggn.gov.cn/gnqyjsgkpt/gnzfjs/gnzfjs2024/t25952947.shtml"
+    },
+    "guangxi-round32-qintang-t26094679": {
+      "title": "关于覃塘区2024年财政决算（草案）的报告——2025年10月14日在覃塘区第五届人大常委会第39次会议上",
+      "publisher": "覃塘区财政局",
+      "url": "http://www.ggqt.gov.cn/zdlyxxgk/ttqyjsgkpt/ttzfjs/2025/t26094679.shtml"
+    },
+    "guangxi-round32-pingnan-t26074615": {
+      "title": "2024年平南县政府决算（草案）",
+      "publisher": "平南县财政局",
+      "url": "http://www.pnxzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/pnyjsgkpt/pnzfjs/2025n/t26074615.shtml"
+    },
+    "guangxi-round32-guiping-t26106951": {
+      "title": "3.桂平市2024年一般公共预算收支决算总表",
+      "publisher": "桂平市财政局",
+      "url": "http://www.guiping.gov.cn/xxgk/gpsczyjsgkpt/gpzfjs/zfjs2024/t26106951.shtml"
+    },
+    "guangxi-round32-yulin-t19707441": {
+      "title": "关于玉林市全市与市级2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "玉林市财政局",
+      "url": "http://czj.yulin.gov.cn/xxgk/xxgkml/czxx/zfys/t19707441.shtml"
+    },
+    "guangxi-round32-yulin-t25971591": {
+      "title": "玉林市人民政府关于2024年玉林市市级决算报告",
+      "publisher": "玉林市财政局",
+      "url": "http://czj.yulin.gov.cn/xxgk/xxgkml/czxx/zfjs/t25971591.shtml"
+    },
+    "guangxi-round32-yuzhou-t26143741": {
+      "title": "关于2024年玉州区决算的报告",
+      "publisher": "玉州区财政局",
+      "url": "http://www.ylyz.gov.cn/zfxxgkzl/fdzdgknr/yzqyjsgkpt/zfjs/2025n_zfjs/t26143741.shtml"
+    },
+    "guangxi-round32-fumian-t26010551": {
+      "title": "福绵区人民政府关于2024年度财政决算的报告",
+      "publisher": "福绵区财政局",
+      "url": "http://www.ylfm.gov.cn/xxgk/fdzdgknr/fmqyjsgkpt_1/zfjs/zfjs2025/t26010551.shtml"
+    },
+    "guangxi-round32-rongxian-t25956353": {
+      "title": "关于2024年容县决算的报告",
+      "publisher": "容县财政局",
+      "url": "http://www.rxzf.gov.cn/xxgk/zfxxgkzl/xxgkml_1/rxbjyjsgkpt/zfjs/2025n/t25956353.shtml"
+    },
+    "guangxi-round32-luchuan-t26097811": {
+      "title": "陆川县2024年财政决算（草案）报告",
+      "publisher": "陆川县财政局",
+      "url": "http://www.luchuan.gov.cn/xxgk/fdgk/lcxbjyjsgkpt/zfjs/t26097811.shtml"
+    },
+    "guangxi-round32-bobai-t26140860": {
+      "title": "关于博白县2024年财政决算情况的报告",
+      "publisher": "博白县财政局",
+      "url": "http://www.bobai.gov.cn/xxgk/zwgk/bbxyjsgkpt/zfjs/2025n/t26140860.shtml"
+    },
+    "guangxi-round32-xingye-t26048012": {
+      "title": "兴业县2024年财政决算的报告",
+      "publisher": "兴业县财政局",
+      "url": "http://www.xingye.gov.cn/zfxxgk/xxgkml/xyxbjyjsgkpt/dfzfjs/dfzfjs2024/t26048012.shtml"
+    },
+    "guangxi-round32-beiliu-t27082240": {
+      "title": "关于2024年北流市财政决算（草案）的报告",
+      "publisher": "北流市财政局",
+      "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/blsyjsgkpt/zfjs/2025n_31948/t27082240.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 450800,
+      "year": 2024,
+      "source": "guangxi-round32-guigang-t19699183",
+      "locator": "政府预算附件的全市一般公共预算收入、支出表，2024年执行数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 607097,
+      "taxRevenueWan": 350883,
+      "nonTaxRevenueWan": 256214,
+      "budgetExpenditureWan": 3237545,
+      "taxGrowthPct": -7.7
+    },
+    {
+      "code": 450800,
+      "year": 2024,
+      "source": "guangxi-round32-guigang-t26061991",
+      "locator": "市本级决算表一、表二，本年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 192038,
+      "taxRevenueWan": 112557,
+      "nonTaxRevenueWan": 79481,
+      "budgetExpenditureWan": 855604
+    },
+    {
+      "code": 450800,
+      "year": 2023,
+      "source": "guangxi-round32-guigang-t26061991",
+      "locator": "市本级决算表一、表二，2023年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 221938,
+      "taxRevenueWan": 97118,
+      "nonTaxRevenueWan": 124820,
+      "budgetExpenditureWan": 882621
+    },
+    {
+      "code": 450802,
+      "year": 2024,
+      "source": "guangxi-round32-gangbei-t26099569",
+      "locator": "财政决算附件表一、表二，本年决算数列及报告第一部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 64794,
+      "taxRevenueWan": 50326,
+      "nonTaxRevenueWan": 14468,
+      "budgetExpenditureWan": 269308
+    },
+    {
+      "code": 450802,
+      "year": 2023,
+      "source": "guangxi-round32-gangbei-t26099569",
+      "locator": "财政决算附件表一、表二，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 75056,
+      "taxRevenueWan": 56703,
+      "nonTaxRevenueWan": 18353,
+      "budgetExpenditureWan": 272782
+    },
+    {
+      "code": 450803,
+      "year": 2024,
+      "source": "guangxi-round32-gangnan-t25952947",
+      "locator": "决算表一、表二，港南区收入和支出决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 43339,
+      "taxRevenueWan": 32319,
+      "nonTaxRevenueWan": 11020,
+      "budgetExpenditureWan": 265327
+    },
+    {
+      "code": 450804,
+      "year": 2024,
+      "source": "guangxi-round32-qintang-t26094679",
+      "locator": "决算公开表表一、表二及报告的全区一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 59136,
+      "taxRevenueWan": 37177,
+      "nonTaxRevenueWan": 21959,
+      "budgetExpenditureWan": 281305
+    },
+    {
+      "code": 450821,
+      "year": 2024,
+      "source": "guangxi-round32-pingnan-t26074615",
+      "locator": "政府决算附件表一、表二，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 96684,
+      "taxRevenueWan": 59640,
+      "nonTaxRevenueWan": 37044,
+      "budgetExpenditureWan": 656591
+    },
+    {
+      "code": 450821,
+      "year": 2023,
+      "source": "guangxi-round32-pingnan-t26074615",
+      "locator": "政府决算附件表一、表二，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 157339,
+      "taxRevenueWan": 69539,
+      "nonTaxRevenueWan": 87800,
+      "budgetExpenditureWan": 667016
+    },
+    {
+      "code": 450881,
+      "year": 2024,
+      "source": "guangxi-round32-guiping-t26106951",
+      "locator": "2024年一般公共预算收支决算总表，收入与支出本年合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 151107,
+      "taxRevenueWan": 58864,
+      "nonTaxRevenueWan": 92243,
+      "budgetExpenditureWan": 910089,
+      "note": "广西统计年鉴的桂平市一般公共预算收入比市决算少1万元，采用市决算原表。"
+    },
+    {
+      "code": 450900,
+      "year": 2024,
+      "source": "guangxi-round32-yulin-t19707441",
+      "locator": "预算附件全市一般公共预算收入及支出表，2024年执行数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 940393,
+      "taxRevenueWan": 408300,
+      "nonTaxRevenueWan": 532093,
+      "budgetExpenditureWan": 4425374
+    },
+    {
+      "code": 450900,
+      "year": 2024,
+      "source": "guangxi-round32-yulin-t25971591",
+      "locator": "市级决算报告的市级收支和附件表一、表二，含玉林高新区",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 334360,
+      "taxRevenueWan": 132004,
+      "nonTaxRevenueWan": 202356,
+      "budgetExpenditureWan": 1241885
+    },
+    {
+      "code": 450902,
+      "year": 2024,
+      "source": "guangxi-round32-yuzhou-t26143741",
+      "locator": "政府决算公开表一般公共预算收入、支出两表的决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 78249,
+      "taxRevenueWan": 53838,
+      "nonTaxRevenueWan": 24411,
+      "budgetExpenditureWan": 298136,
+      "note": "玉林市决算另列高新区税收37018万元。两套财政数据之和的预算收入和支出与省统计年鉴玉州区一致，尚缺可核实的高新区2024年分行政区归属依据。"
+    },
+    {
+      "code": 450903,
+      "year": 2024,
+      "source": "guangxi-round32-fumian-t26010551",
+      "locator": "财政决算附件表一、表二及全区财政决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48606,
+      "taxRevenueWan": 15894,
+      "nonTaxRevenueWan": 32712,
+      "budgetExpenditureWan": 173269
+    },
+    {
+      "code": 450903,
+      "year": 2023,
+      "source": "guangxi-round32-fumian-t26010551",
+      "locator": "财政决算附件表一、表二，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33988,
+      "taxRevenueWan": 15680,
+      "nonTaxRevenueWan": 18308,
+      "budgetExpenditureWan": 172664
+    },
+    {
+      "code": 450921,
+      "year": 2024,
+      "source": "guangxi-round32-rongxian-t25956353",
+      "locator": "决算情况表表一、表二，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62693,
+      "taxRevenueWan": 33249,
+      "nonTaxRevenueWan": 29444,
+      "budgetExpenditureWan": 413793
+    },
+    {
+      "code": 450921,
+      "year": 2023,
+      "source": "guangxi-round32-rongxian-t25956353",
+      "locator": "决算情况表表一、表二，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 51826,
+      "taxRevenueWan": 24273,
+      "nonTaxRevenueWan": 27553,
+      "budgetExpenditureWan": 402012
+    },
+    {
+      "code": 450922,
+      "year": 2024,
+      "source": "guangxi-round32-luchuan-t26097811",
+      "locator": "决算报告第一部分全县收支及附件表一、表二",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56368,
+      "taxRevenueWan": 30171,
+      "nonTaxRevenueWan": 26197,
+      "budgetExpenditureWan": 481677,
+      "note": "广西统计年鉴列预算支出481075万元，采用陆川县决算报告列481677万元。"
+    },
+    {
+      "code": 450923,
+      "year": 2024,
+      "source": "guangxi-round32-bobai-t26140860",
+      "locator": "决算附件表一、表三，本年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 89636,
+      "taxRevenueWan": 45198,
+      "nonTaxRevenueWan": 44438,
+      "budgetExpenditureWan": 768101
+    },
+    {
+      "code": 450923,
+      "year": 2023,
+      "source": "guangxi-round32-bobai-t26140860",
+      "locator": "决算附件表一、表三，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 85777,
+      "taxRevenueWan": 49515,
+      "nonTaxRevenueWan": 36262,
+      "budgetExpenditureWan": 756637
+    },
+    {
+      "code": 450924,
+      "year": 2024,
+      "source": "guangxi-round32-xingye-t26048012",
+      "locator": "附件一般公共预算收入、支出决算表及报告第一部分全县数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 47186,
+      "taxRevenueWan": 24560,
+      "nonTaxRevenueWan": 22626,
+      "budgetExpenditureWan": 312216
+    },
+    {
+      "code": 450981,
+      "year": 2024,
+      "source": "guangxi-round32-beiliu-t27082240",
+      "locator": "决算报告第一部分全市一般公共预算收入与支出，配套决算公开套表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 223295,
+      "taxRevenueWan": 73386,
+      "nonTaxRevenueWan": 149909,
+      "budgetExpenditureWan": 707317,
+      "note": "广西统计年鉴列22.33亿元收入、70.72亿元支出，采用决算原表的万元值。"
+    },
+    {
+      "code": 450981,
+      "year": 2023,
+      "source": "guangxi-round32-beiliu-t27082240",
+      "locator": "决算公开套表表1一般公共预算收支决算总表的2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 198872,
+      "taxRevenueWan": 74241,
+      "nonTaxRevenueWan": 124631,
+      "budgetExpenditureWan": 641193
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "liaoning-round155-benxixian": {
+      "title": "2024年本溪满族自治县政府决算公开",
+      "publisher": "本溪满族自治县财政局",
+      "url": "https://bx.benxi.gov.cn/publicity/xzfxx/czyjs/zfjs/133502"
+    },
+    "liaoning-round155-nanfen": {
+      "title": "2024年南芬区财政总决算公开报表",
+      "publisher": "本溪市南芬区财政局",
+      "url": "https://nf.benxi.gov.cn/Upload/nf/InfoPublicity/PublicInformation/File/2026/11/18/2024年财政总决算公开报表.xls"
+    },
+    "liaoning-round155-wanghua": {
+      "title": "2024年望花区一般公共预算决算公开",
+      "publisher": "抚顺市望花区财政局",
+      "url": "https://fswh.gov.cn/uf/Attachments/20251226/17667304584178724.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 210521,
+      "year": 2024,
+      "source": "liaoning-round155-benxixian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1一般公共预算收入决算表L01 C4、C5、C352；附件2支出表L02 C4",
+      "budgetRevenueWan": 87134,
+      "taxRevenueWan": 61432,
+      "nonTaxRevenueWan": 25702,
+      "budgetExpenditureWan": 283270,
+      "note": "两个工作簿基础信息均为本溪县，取全县财政决算。"
+    },
+    {
+      "code": 210505,
+      "year": 2024,
+      "source": "liaoning-round155-nanfen",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "工作簿“一般公共预算收入”C5、C6、C353，“一般公共预算支出”C5",
+      "budgetRevenueWan": 27796,
+      "taxRevenueWan": 23851,
+      "nonTaxRevenueWan": 3945,
+      "budgetExpenditureWan": 73214,
+      "note": "工作簿单位全称为南芬区，政府2024年财政决算报告数值一致。"
+    },
+    {
+      "code": 210404,
+      "year": 2024,
+      "source": "liaoning-round155-wanghua",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1-1、1-2，PDF第1—2页2024年决算列",
+      "budgetRevenueWan": 51550,
+      "taxRevenueWan": 48871,
+      "nonTaxRevenueWan": 2679,
+      "budgetExpenditureWan": 117873,
+      "note": "公开表明确全区一般公共预算；2023年上年决算对照同表分列。"
+    },
+    {
+      "code": 210404,
+      "year": 2023,
+      "source": "liaoning-round155-wanghua",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1-1、1-2，PDF第1—2页2023年决算列",
+      "budgetRevenueWan": 61966,
+      "taxRevenueWan": 55653,
+      "nonTaxRevenueWan": 6313,
+      "budgetExpenditureWan": 105699,
+      "note": "2024年全区决算表中的2023年决算对照，跨年度体制可比性待核。"
+    }
+  ]
+}

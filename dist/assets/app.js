@@ -32,7 +32,7 @@ const layers = {
   powerPlants: {title:'历史电厂名录',legend:'世界资源研究所 · 2021 年发布',items:[]},
   climate: {title:'城市气象',legend:'2024 年 · 主要城市',items:[]},
   disasterArchive: {title:'历年灾害统计',legend:'2024 年 · 最新地区范围',items:[['#a4c984','该指标有已公布地区数值']]},
-  disasterCases: {title:'典型灾害',legend:'2024 年 · 应急管理部发布',items:impactLegend},
+  disasterCases: {title:'典型灾害',items:impactLegend},
   mining: {title:'矿业用地',legend:'2019 年影像标绘',items:miningLegend},
   quake: {title:'历史地震',legend:'目录震级',items:quakeLegend},
   cyclone: {title:'历史热带气旋',legend:'轨迹记录',items:cycloneLegend},
@@ -766,6 +766,7 @@ function updateLegend() {
   let items = basic?.items;
   let title = basic?.title;
   let description = basic?.legend;
+  if (layer==='disasterCases') description=`${impact.caseYear} 年 · 应急管理部发布`;
   const counts = [];
   if (spec) {
     const breaks = indicatorBreaks(spec,geography.level);
@@ -1601,30 +1602,12 @@ function showTouchHint() {
 showTouchHint();
 touchHelp.addEventListener('change',showTouchHint);
 
-const embedded = byId('offline-data').content.querySelector('script');
 const terrainImage = new Image();
-terrainImage.src = embedded ? embedded.dataset.image : 'assets/relief.webp';
-const atlasData = embedded ? Promise.resolve().then(() => JSON.parse(embedded.textContent)) :
-  fetch('assets/atlas.json').then(response => {
-    if (!response.ok) throw new Error(`地图数据载入失败 ${response.status}`);
-    return response.json();
-  });
-
-async function loadGzipData(templateId,url,signal) {
-  const embeddedData = templateId && byId(templateId).content.querySelector('script');
-  let compressed;
-  if (embeddedData) {
-    const bytes = Uint8Array.from(atob(embeddedData.textContent),char => char.charCodeAt(0));
-    compressed = new Blob([bytes]).stream();
-  } else {
-    const response = await fetch(url,{signal});
-    if (!response.ok) throw new Error(`数据载入失败 ${response.status}`);
-    compressed = response.body;
-  }
-  const decompressed = compressed.pipeThrough(new DecompressionStream('gzip'));
-  return new Response(decompressed).json();
-}
-const adminData = loadGzipData('offline-regions','assets/regions-index.bin?v=39');
+const reliefEntry = webAsset('relief');
+const reliefData = embeddedAsset(reliefEntry);
+terrainImage.src = reliefData ? 'data:image/webp;base64,'+reliefData.textContent : webAssetURL(reliefEntry);
+const atlasData = loadWebData('atlas');
+const adminData = loadWebData('regions-index');
 activateHex();
 Promise.all([atlasData,terrainImage.decode(),adminData]).then(([data,,regions]) => setup(data,terrainImage,regions)).catch(error => {
   byId('load-status').textContent = '地图载入失败，请刷新页面重试。';

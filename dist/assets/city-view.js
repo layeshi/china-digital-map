@@ -490,7 +490,8 @@ function cityEconomy(region) {
       ${population.slice(0,2).map((count,index)=>`<div><span>${2010+index*10} 年</span><b>${profilePopulation.format(count)} 人</b>
         <div class="cv-meter"><i style="width:${count/Math.max(...population)*100}%"></i></div></div>`).join('')}</section>`}
     ${metrics?`<h3 class="cv-section-title">生活与通勤</h3><div class="cv-kpis">${metrics}</div>`:''}
-    ${cards||growth!==null||metrics?'':'<p class="no-stat">该城市暂无可展示的经济与生活统计。</p>'}`;
+    ${cards||growth!==null||metrics?'':'<p class="no-stat">该城市暂无可展示的经济与生活统计。</p>'}
+    ${cityStatisticsSection('housing',region)}`;
 }
 
 function cacheCityViewSites(region) {
@@ -510,7 +511,7 @@ function refreshCityViewSites() {
   queueDraw();
 }
 
-function cityViewSites() {
+function cityViewSites(region) {
   const {facilities,settlements}=cityViewState.sites;
   const groups=[
     ['文化与自然遗产',['heritage','park']],
@@ -520,7 +521,8 @@ function cityViewSites() {
   ];
   const section=(name,items,kind)=>items.length?`<section class="cv-sites"><h3 class="cv-section-title">${name}<small>${items.length} 项</small></h3>
     <ul class="city-map-list">${items.map(item=>cityArchivePointButton(kind,item)).join('')}</ul></section>`:'';
-  return `${groups.map(([name,kinds])=>section(name,facilities.filter(item=>kinds.includes(item.kind)),'facility')).join('')}
+  return `${cityStatisticsSection('municipal',region)}
+    ${groups.map(([name,kinds])=>section(name,facilities.filter(item=>kinds.includes(item.kind)),'facility')).join('')}
     ${section('模型聚居区',settlements,'settlement')}
     ${civil.error||urbanFixed.error?'<button type="button" class="utility-button" data-city-retry>重试载入设施资料</button>':
       !civil.data||!urbanFixed.data?'<p class="cv-note" role="status">正在载入设施与聚居区…</p>':
@@ -578,6 +580,7 @@ function cityCompareTable(region,peer) {
     <th scope="col">${textHTML(region.name)}</th><th scope="col">${textHTML(peer.name)}</th></tr></thead><tbody>${rows}
     ${specialties.some(Boolean)?`<tr><th scope="row">特色行业</th>${specialties.map(signature=>`<td>${signature?
       `${textHTML(signature.short)} <small>×${profileRatio.format(signature.quotient)}</small>`:'—'}</td>`).join('')}</tr>`:''}</tbody></table>
+    ${cityStatisticsSection('municipal',region,peer)}
     <button type="button" class="city-view-launch" data-city-view-switch="${peer.id}"><span>查看 ${textHTML(peer.name)}</span><span aria-hidden="true">›</span></button></div>`;
 }
 
@@ -596,6 +599,7 @@ function showCityViewTab(tab) {
 }
 
 function bindCityView() {
+  bindCityStatistics();
   byId('city-view-focus').querySelector('button').addEventListener('click',exitCityView);
   panelBody.addEventListener('click',event=>{
     const button=event.target.closest('button');

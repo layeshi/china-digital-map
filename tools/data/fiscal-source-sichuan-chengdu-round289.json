@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "sichuan-round289-qy23": {
+      "url": "https://www.cdqingyang.gov.cn/qyq/qjzyjs/2024-11/18/content_1299302628454a8e84de4b07b6d418c6.shtml",
+      "publisher": "成都市青羊区财政局",
+      "title": "关于成都市青羊区2023年财政决算情况的报告"
+    },
+    "sichuan-round289-qy24": {
+      "url": "https://www.cdqingyang.gov.cn/qyq/qjzyjs/2025-11/20/content_b2fc82a3f528473096f41a385084d7fd.shtml",
+      "publisher": "成都市青羊区财政局",
+      "title": "关于成都市青羊区2024年财政决算情况的报告"
+    },
+    "sichuan-round289-qy25": {
+      "url": "https://www.cdqingyang.gov.cn/qyq/qjzyjs/2026-11/27/content_54498411c52942318d3bba9d8a91b92c.shtml",
+      "publisher": "成都市青羊区财政局",
+      "title": "关于成都市青羊区2025年财政决算情况的报告"
+    },
+    "sichuan-round289-pj24": {
+      "url": "https://www.pujiang.gov.cn/pjxrmzf/c126945/2025-09/08/9c4a93eef04b4bc299bf277786b7d7ce/files/fac39cb160c04bcb8e66d25d09478d02.pdf",
+      "publisher": "蒲江县人民政府",
+      "title": "蒲江县2024年县级财政决算（草案）和2025年上半年财政预算执行情况的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 510105,
+      "year": 2023,
+      "source": "sichuan-round289-qy23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表1、2，区级一般公共预算收入和支出决算表",
+      "note": "青羊区区级财政，两表分别列同年收入、支出。2024年附表的上年决算数一致。公开的青羊区汇总表和区级表为同一财政范围。",
+      "taxRevenueWan": 1020151,
+      "nonTaxRevenueWan": 124064,
+      "budgetRevenueWan": 1144215,
+      "budgetExpenditureWan": 755370
+    },
+    {
+      "code": 510105,
+      "year": 2024,
+      "source": "sichuan-round289-qy24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算报告套表PDF第7、8页附件7、8及决算报告第2—3页",
+      "note": "青羊区区级财政。套表区级与对应预算合计同额。公开的青羊区汇总表和区级表为同一财政范围。",
+      "taxRevenueWan": 1040370,
+      "nonTaxRevenueWan": 124602,
+      "budgetRevenueWan": 1164972,
+      "budgetExpenditureWan": 834657
+    },
+    {
+      "code": 510105,
+      "year": 2025,
+      "source": "sichuan-round289-qy25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第2—3页，一般公共预算收支决算",
+      "note": "青羊区区级财政，取政府决算报告万元数据。公开的青羊区汇总表和区级表为同一财政范围。",
+      "taxRevenueWan": 1027128,
+      "nonTaxRevenueWan": 155082,
+      "budgetRevenueWan": 1182210,
+      "budgetExpenditureWan": 803538
+    },
+    {
+      "code": 510131,
+      "year": 2024,
+      "source": "sichuan-round289-pj24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第1—3、9页，一般公共预算收支决算、审核批复及全县口径说明",
+      "note": "报告明确经市财政局审核批复，并说明实行镇财县管，2024年全县与县级财政决算完全一致。",
+      "taxRevenueWan": 70138,
+      "nonTaxRevenueWan": 94849,
+      "budgetRevenueWan": 164987,
+      "budgetExpenditureWan": 307246
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "yunnan-round43-shizong2024": {
+      "title": "师宗县人民政府关于师宗县2024年地方财政决算的报告",
+      "publisher": "师宗县财政局",
+      "url": "https://ynsz.gov.cn/public/description/58731.html"
+    },
+    "yunnan-round43-shizong2025": {
+      "title": "师宗县人民政府关于师宗县2025年地方财政决算的报告",
+      "publisher": "师宗县财政局",
+      "url": "https://ynsz.gov.cn/public/description/66765.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 530323,
+      "year": 2023,
+      "source": "yunnan-round43-shizong2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算公开表，表1一般公共预算收入、表2一般公共预算支出的上年决算数列",
+      "budgetRevenueWan": 94085,
+      "taxRevenueWan": 55498,
+      "nonTaxRevenueWan": 38587,
+      "budgetExpenditureWan": 303302
+    },
+    {
+      "code": 530323,
+      "year": 2024,
+      "source": "yunnan-round43-shizong2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算公开表，表1一般公共预算收入、表2一般公共预算支出的决算数列",
+      "budgetRevenueWan": 95471,
+      "taxRevenueWan": 52046,
+      "nonTaxRevenueWan": 43425,
+      "budgetExpenditureWan": 296999
+    },
+    {
+      "code": 530323,
+      "year": 2025,
+      "source": "yunnan-round43-shizong2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算公开表，表1一般公共预算收入、表2一般公共预算支出的决算数列",
+      "budgetRevenueWan": 70653,
+      "taxRevenueWan": 45753,
+      "nonTaxRevenueWan": 24900,
+      "budgetExpenditureWan": 289546
+    }
+  ]
+}

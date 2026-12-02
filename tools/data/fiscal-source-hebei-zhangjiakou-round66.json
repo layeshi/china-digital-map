@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round66-xiahuayuan2024": {
+      "title": "张家口市下花园区人民政府关于2024年财政决算（草案）的报告",
+      "publisher": "张家口市下花园区财政局",
+      "url": "http://www.zjkxhy.gov.cn:91/main/file/2025-10-27/17615505723732c95819e99757444313019a24989b5564f7.pdf"
+    },
+    "hebei-round66-xiahuayuan2023": {
+      "title": "张家口市下花园区人民政府关于2023年财政决算（草案）的报告",
+      "publisher": "张家口市下花园区财政局",
+      "url": "http://www.zjkxhy.gov.cn:91/main/file/2026-01-07/17677522117832c95819e99757444961019b963e1d476496.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 130706,
+      "year": 2024,
+      "source": "hebei-round66-xiahuayuan2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级一般公共预算收支决算情况及报告附件收支表",
+      "budgetRevenueWan": 48919,
+      "taxRevenueWan": 15212,
+      "nonTaxRevenueWan": 33707,
+      "budgetExpenditureWan": 106561,
+      "note": "报告明确区本级；政府站点本次直接访问无响应，采用搜索引擎收录的官方决算报告和政府决算公开文本摘录交叉核对，收入支出与省年鉴区行一致。"
+    },
+    {
+      "code": 130706,
+      "year": 2023,
+      "source": "hebei-round66-xiahuayuan2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级一般公共预算收支决算情况及收入决算具体情况",
+      "budgetRevenueWan": 45067,
+      "taxRevenueWan": 11132,
+      "nonTaxRevenueWan": 33935,
+      "budgetExpenditureWan": 117193,
+      "note": "报告明确区本级；政府站点本次直接访问无响应，采用搜索引擎收录的官方报告摘录逐项核验。"
+    }
+  ]
+}

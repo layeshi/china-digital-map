@@ -1,0 +1,82 @@
+{
+  "sources": {
+    "gd-440204-local-finance-2024": {
+      "title": "12月地域经济运行简况",
+      "publisher": "浈江区统计局",
+      "url": "https://www.sgzj.gov.cn/zw/tjxx/tjfx/content/post_2717567.html"
+    },
+    "gd-440204-local-finance-2025": {
+      "title": "12月地域经济运行简况",
+      "publisher": "浈江区统计局",
+      "url": "https://www.sgzj.gov.cn/zw/tjxx/tjfx/content/post_2818864.html"
+    },
+    "gd-440205-local-finance-2025": {
+      "title": "2025年曲江区国民经济和社会发展统计公报",
+      "publisher": "曲江区统计局",
+      "url": "https://www.qujiang.gov.cn/zwgk/tjxx/content/post_2838970.html"
+    },
+    "gd-440281-local-finance-2024": {
+      "title": "2024年全市经济运行简况",
+      "publisher": "乐昌市统计局",
+      "url": "https://www.lechang.gov.cn/attachment/0/274/274711/2740766.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 440204,
+      "year": 2024,
+      "source": "gd-440204-local-finance-2024",
+      "locator": "第四节财政收入，2024年全区实际完成",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 45000,
+      "taxRevenueWan": 31000,
+      "budgetExpenditureWan": 211300,
+      "taxGrowthPct": -1.2,
+      "roundingWan": 100,
+      "note": "金额按原文 0.01 亿元精度记录。"
+    },
+    {
+      "code": 440204,
+      "year": 2025,
+      "source": "gd-440204-local-finance-2025",
+      "locator": "正文1—12月地方一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 67600,
+      "taxRevenueWan": 50900,
+      "budgetExpenditureWan": 229400,
+      "taxGrowthPct": 64,
+      "roundingWan": 100,
+      "note": "金额按原文 0.01 亿元精度记录。"
+    },
+    {
+      "code": 440205,
+      "year": 2025,
+      "source": "gd-440205-local-finance-2025",
+      "locator": "第七节财政、金融",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 90900,
+      "taxRevenueWan": 60000,
+      "budgetExpenditureWan": 280000,
+      "taxGrowthPct": 47.4,
+      "roundingWan": 100,
+      "note": "金额按原文 0.01 亿元精度记录。"
+    },
+    {
+      "code": 440281,
+      "year": 2024,
+      "source": "gd-440281-local-finance-2024",
+      "locator": "第五节财政收支，全年财政收入和支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 86900,
+      "taxRevenueWan": 35900,
+      "budgetExpenditureWan": 409000,
+      "taxGrowthPct": 9.2,
+      "roundingWan": 100,
+      "note": "金额按原文 0.01 亿元精度记录。"
+    }
+  ]
+}

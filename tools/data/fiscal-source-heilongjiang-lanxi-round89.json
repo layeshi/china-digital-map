@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round89-lanxi": {
+      "title": "2024年兰西县政府财政决算公开",
+      "publisher": "兰西县财政局",
+      "url": "https://www.hljlanxi.gov.cn/lx/c100409/202511/c12_220653.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231222,
+      "year": 2024,
+      "source": "heilongjiang-round89-lanxi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "扫描版政府财政决算 PDF 表2.3、2.4，第13、14页，决算数列，逐项视核",
+      "budgetRevenueWan": 50562,
+      "taxRevenueWan": 11582,
+      "nonTaxRevenueWan": 38980,
+      "budgetExpenditureWan": 405813,
+      "note": "扫描表经逐项视核，收入和支出与同一决算报告一致；按县政府财政范围保守收录。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "liaoning-round150-gaizhou": {
+      "title": "2024年度财政决算公开目录及决算图表",
+      "publisher": "盖州市人民政府",
+      "url": "http://www.gaizhou.gov.cn/govxxgk/gzs/2025-08-26/b411b0d4-510d-4eac-b664-c5eb2236a021.html"
+    },
+    "liaoning-round150-dashiqiao": {
+      "title": "2024年度财政决算公开",
+      "publisher": "大石桥市人民政府",
+      "url": "http://www.dsq.gov.cn/govxxgk/dsqs/2025-08-14/d6b0c91a-2374-4bbd-8bdd-f5c35c4ccc6e.html"
+    },
+    "liaoning-round150-laobian": {
+      "title": "2024年老边区本级财政总决算报表",
+      "publisher": "营口市老边区财政局",
+      "url": "http://www.laobian.gov.cn/lbq/64451df4-cea3-4257-8c81-2bc590118d1d/ce0f6c84-e843-4a0d-b755-cbdb6b6cf545/2024年财政总决算报表.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 210881,
+      "year": 2024,
+      "source": "liaoning-round150-gaizhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年盖州市全市一般公共预算收支决算表，页面第一、二张原表图片",
+      "budgetRevenueWan": 131762,
+      "taxRevenueWan": 96231,
+      "nonTaxRevenueWan": 35531,
+      "budgetExpenditureWan": 489987,
+      "note": "决算表标注全市；预算报告将市本级、仙人岛和北海经开区单列且合计为全市。决算数与年末预计数不同，采用决算。"
+    },
+    {
+      "code": 210882,
+      "year": 2024,
+      "source": "liaoning-round150-dashiqiao",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "页面第2张“2024年度大石桥市一般公共预算收入决算表”和第3张支出决算表",
+      "budgetRevenueWan": 203351,
+      "taxRevenueWan": 137414,
+      "nonTaxRevenueWan": 65937,
+      "budgetExpenditureWan": 443352,
+      "note": "市级政府公开决算；预算执行报告表述为全市一般公共预算，与年末预计数有差异，采用决算。南楼开发区财政归并范围仍可查原编报说明。"
+    },
+    {
+      "code": 210811,
+      "year": 2024,
+      "source": "liaoning-round150-laobian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿 L01 录入01表C5、C6、C353；L02 录入02表C5；IB单位信息",
+      "budgetRevenueWan": 113816,
+      "taxRevenueWan": 91532,
+      "nonTaxRevenueWan": 22284,
+      "budgetExpenditureWan": 165932,
+      "note": "工作簿基础信息与表头均为老边区本级；辽河开发区决算另公开，不将其未经核实归并到本级。"
+    }
+  ]
+}

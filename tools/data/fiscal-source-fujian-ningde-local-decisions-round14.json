@@ -1,0 +1,271 @@
+{
+  "sources": {
+    "ningde-jiaocheng-report-2024-final": {
+      "title": "宁德市蕉城区2024年财政决算公开及附表",
+      "publisher": "宁德市蕉城区财政局",
+      "url": "http://www.jiaocheng.gov.cn/zwgk/czzj/zfyjsgk/zfjsgk/202510/t20251016_2404539.htm"
+    },
+    "ningde-xiapu-final-2024-final": {
+      "title": "霞浦县2024年财政决算公开及附表",
+      "publisher": "霞浦县财政局",
+      "url": "https://www.xiapu.gov.cn/zwgk/zfxxgkzdgz/czyjs/bmyjsgk/xpxrmzf/202509/t20250904_2188361.htm"
+    },
+    "ningde-gutian-final-2024-final": {
+      "title": "古田县2024年财政决算公开及附表",
+      "publisher": "古田县财政局",
+      "url": "http://www.gutian.gov.cn/zwgk/zfxxgkzdgz/czzj/zfyjsgk/zfjsgk/202510/t20251015_2351865.htm"
+    },
+    "ningde-pingnan-final-2024-final": {
+      "title": "屏南县2024年财政决算公开及附表",
+      "publisher": "屏南县财政局",
+      "url": "http://www.pingnan.gov.cn/zwgk/zdlyxxgk/czzj/zfyjsgk/zfjsgk/202509/t20250904_2188275.htm"
+    },
+    "ningde-shouning-final-2024-final": {
+      "title": "寿宁县2024年财政决算公开及附表",
+      "publisher": "寿宁县财政局",
+      "url": "http://www.fjsn.gov.cn/zwgk/zfxxgk/xzfbmjxzxxgk/bmxxgk/czj/czjxxgkml/czyjs/xjzfjs/202510/t20251024_2406536.htm"
+    },
+    "ningde-zhouning-final-2024-final": {
+      "title": "周宁县2024年财政决算公开及附表",
+      "publisher": "周宁县财政局",
+      "url": "http://www.zhouning.gov.cn/zwgk/zdxxgk/czzj/bjczyjsjsgjf/202509/t20250919_2192577.htm"
+    },
+    "ningde-zherong-final-2024-final": {
+      "title": "柘荣县2024年财政决算公开及附表",
+      "publisher": "柘荣县财政局",
+      "url": "http://www.zherong.gov.cn/zwgk/zfxxgkzl/zcwj/xjzfbmxxgkml/czj/xxgkml/czyjs/xjzfjs/202510/t20251014_2351760.htm"
+    },
+    "ningde-fuan-final-2024-final": {
+      "title": "福安市2024年财政决算公开及附表",
+      "publisher": "福安市财政局",
+      "url": "http://www.fjfa.gov.cn/bm/czj/zfxxgkml/sjzfyjs/202509/t20250909_2189211.htm"
+    },
+    "ningde-fuding-final-2024-final": {
+      "title": "福鼎市2024年财政决算公开及附表",
+      "publisher": "福鼎市财政局",
+      "url": "http://www.fuding.gov.cn/bmzfxxgk/czj/zfxxgkml/czyjs/202511/t20251118_2412744.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 350902,
+      "year": 2024,
+      "source": "ningde-jiaocheng-report-2024-final",
+      "locator": "决算提审议案工作簿“公共财政收入1”“公共财政支出明细3”，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 556198,
+      "taxRevenueWan": 513182,
+      "nonTaxRevenueWan": 43016,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 606611
+    },
+    {
+      "code": 350921,
+      "year": 2024,
+      "source": "ningde-xiapu-final-2024-final",
+      "locator": "附件3政府决算公开表第1、2表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 247741,
+      "taxRevenueWan": 98373,
+      "nonTaxRevenueWan": 149368,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 544135
+    },
+    {
+      "code": 350922,
+      "year": 2024,
+      "source": "ningde-gutian-final-2024-final",
+      "locator": "附件3政府决算公开表格第1、2表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 102690,
+      "taxRevenueWan": 40649,
+      "nonTaxRevenueWan": 62041,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 314173
+    },
+    {
+      "code": 350923,
+      "year": 2024,
+      "source": "ningde-pingnan-final-2024-final",
+      "locator": "附件决算收支工作簿第1、2表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39963,
+      "taxRevenueWan": 14836,
+      "nonTaxRevenueWan": 25127,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 245232
+    },
+    {
+      "code": 350924,
+      "year": 2024,
+      "source": "ningde-shouning-final-2024-final",
+      "locator": "附件2决算收支表第1、2表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 32660,
+      "taxRevenueWan": 18749,
+      "nonTaxRevenueWan": 13911,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 223755
+    },
+    {
+      "code": 350925,
+      "year": 2024,
+      "source": "ningde-zhouning-final-2024-final",
+      "locator": "附件1决算公开数据表附表2-1、2-2的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 41771,
+      "taxRevenueWan": 23112,
+      "nonTaxRevenueWan": 18659,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 202761
+    },
+    {
+      "code": 350926,
+      "year": 2024,
+      "source": "ningde-zherong-final-2024-final",
+      "locator": "附件1决算工作簿附表2-1、2-2的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39106,
+      "taxRevenueWan": 16276,
+      "nonTaxRevenueWan": 22830,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 170055
+    },
+    {
+      "code": 350981,
+      "year": 2024,
+      "source": "ningde-fuan-final-2024-final",
+      "locator": "2024年度福安市决算收支表第1、2表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 490724,
+      "taxRevenueWan": 413583,
+      "nonTaxRevenueWan": 77141,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 701857
+    },
+    {
+      "code": 350982,
+      "year": 2024,
+      "source": "ningde-fuding-final-2024-final",
+      "locator": "附件1决算公开数据表第1、2表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 271382,
+      "taxRevenueWan": 216099,
+      "nonTaxRevenueWan": 55283,
+      "note": "一般公共预算收支与福建统计年鉴同区县原表逐项相符。",
+      "budgetExpenditureWan": 627390
+    },
+    {
+      "code": 350922,
+      "year": 2024,
+      "source": "ningde-gutian-final-2024-final",
+      "locator": "决算公开表格第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 102690,
+      "taxRevenueWan": 40649,
+      "nonTaxRevenueWan": 62041,
+      "note": "原表明列政府本级口径。",
+      "budgetExpenditureWan": 279787
+    },
+    {
+      "code": 350923,
+      "year": 2024,
+      "source": "ningde-pingnan-final-2024-final",
+      "locator": "决算工作簿第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 30053,
+      "taxRevenueWan": 4926,
+      "nonTaxRevenueWan": 25127,
+      "note": "原表明列政府本级口径。",
+      "budgetExpenditureWan": 209928
+    },
+    {
+      "code": 350926,
+      "year": 2024,
+      "source": "ningde-zherong-final-2024-final",
+      "locator": "决算工作簿附表2-3、2-4，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 39106,
+      "taxRevenueWan": 16276,
+      "nonTaxRevenueWan": 22830,
+      "note": "原表明列政府本级口径。",
+      "budgetExpenditureWan": 152231
+    },
+    {
+      "code": 350926,
+      "year": 2023,
+      "source": "ningde-zherong-final-2024-final",
+      "locator": "决算工作簿附表2-3、2-4，上年数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 36610,
+      "taxRevenueWan": 23507,
+      "nonTaxRevenueWan": 13103,
+      "note": "原表明列政府本级口径。",
+      "budgetExpenditureWan": 130326
+    },
+    {
+      "code": 350982,
+      "year": 2024,
+      "source": "ningde-fuding-final-2024-final",
+      "locator": "决算公开数据表第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 223886,
+      "taxRevenueWan": 169017,
+      "nonTaxRevenueWan": 54869,
+      "note": "原表明列政府本级口径。",
+      "budgetExpenditureWan": 550102
+    },
+    {
+      "code": 350902,
+      "year": 2023,
+      "source": "ningde-jiaocheng-report-2024-final",
+      "locator": "决算提审议案工作簿“公共财政收入1”2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 384935,
+      "taxRevenueWan": 332194,
+      "nonTaxRevenueWan": 52741,
+      "note": "同一份财政原表的上年决算对照。"
+    },
+    {
+      "code": 350924,
+      "year": 2023,
+      "source": "ningde-shouning-final-2024-final",
+      "locator": "附件2决算收支表第1、2表，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40688,
+      "taxRevenueWan": 20966,
+      "nonTaxRevenueWan": 19722,
+      "note": "同一份财政原表的上年决算对照。",
+      "budgetExpenditureWan": 232680
+    },
+    {
+      "code": 350926,
+      "year": 2023,
+      "source": "ningde-zherong-final-2024-final",
+      "locator": "附件1决算公开工作簿附表2-1、2-2，上年数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36610,
+      "taxRevenueWan": 23507,
+      "nonTaxRevenueWan": 13103,
+      "note": "同一份财政原表的上年决算对照。",
+      "budgetExpenditureWan": 143088
+    }
+  ]
+}

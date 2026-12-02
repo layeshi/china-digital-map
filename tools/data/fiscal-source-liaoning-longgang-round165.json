@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "liaoning-round165-longgang": {
+      "title": "龙港区2024年度财政总决算公开",
+      "publisher": "龙港区财政局",
+      "url": "https://www.lgq.gov.cn/zwgk/zfxxgk/fdzdgknr/ysjs/czjs/zfjs/202508/t20250808_1214323.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 211403,
+      "year": 2024,
+      "source": "liaoning-round165-longgang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1决算01表D40、D5、D21、H40；附件9决算08表B40、B5、B21、I40",
+      "budgetRevenueWan": 110655,
+      "taxRevenueWan": 104662,
+      "nonTaxRevenueWan": 5993,
+      "budgetExpenditureWan": 122057,
+      "note": "全区决算合计，包含乡级税收及支出。"
+    },
+    {
+      "code": 211403,
+      "year": 2024,
+      "source": "liaoning-round165-longgang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件9决算08表F40、F5、F21、M40",
+      "budgetRevenueWan": 110628,
+      "taxRevenueWan": 104635,
+      "nonTaxRevenueWan": 5993,
+      "budgetExpenditureWan": 120353,
+      "note": "区本级取分级表县级列；乡级税收27万元、支出1704万元。"
+    }
+  ]
+}

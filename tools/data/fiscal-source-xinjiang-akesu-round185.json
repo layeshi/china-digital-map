@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "xinjiang-round185-akesu-2023": {
+      "title": "阿克苏市2023年一般公共预算决算情况",
+      "publisher": "阿克苏市财政局",
+      "url": "https://www.akss.gov.cn/zfsj/czzj/zfyjs/20261105/i29989.html"
+    },
+    "xinjiang-round185-akesu-2024": {
+      "title": "阿克苏市2024年一般公共预算决算情况",
+      "publisher": "阿克苏市财政局",
+      "url": "https://www.akss.gov.cn/zfsj/czzj/zfyjs/20261105/i29999.html"
+    },
+    "xinjiang-round185-akesu-2025": {
+      "title": "阿克苏市2025年政府决算报告及转移支付情况",
+      "publisher": "阿克苏市财政局",
+      "url": "https://www.akss.gov.cn/zfsj/czzj/zfyjs/20261105/i30012.html"
+    },
+    "xinjiang-round185-wushi-2024": {
+      "title": "乌什县2024年政府决算报告及转移支付情况",
+      "publisher": "乌什县财政局",
+      "url": "https://www.ws.gov.cn/zwgk/czzj/czyjs/20261101/i46318.html"
+    },
+    "xinjiang-round185-keping-2024": {
+      "title": "柯坪县2024年一般公共预算决算情况",
+      "publisher": "柯坪县财政局",
+      "url": "https://www.xjkpx.gov.cn/zwgk/czyjs/20261031/i17527.html"
+    },
+    "xinjiang-round185-awati-2025": {
+      "title": "阿瓦提县2025年政府决算报告及转移支付情况",
+      "publisher": "阿瓦提县财政局",
+      "url": "https://www.xjawt.gov.cn/zwgk/czzj/czyjs/20261102/i16003.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 652901,
+      "year": 2023,
+      "source": "xinjiang-round185-akesu-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一收入决算表PDF第2、9页",
+      "note": "税收和非税取收入原表，收入为当年同表两项之和。附件支出表未见总计行。",
+      "budgetRevenueWan": 310203,
+      "taxRevenueWan": 179980,
+      "nonTaxRevenueWan": 130223
+    },
+    {
+      "code": 652901,
+      "year": 2024,
+      "source": "xinjiang-round185-akesu-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一收入决算表PDF第2、7、12页；附件二支出决算表PDF第26页",
+      "note": "采用市本级决算公开配套收支表，开发区财政边界待核。",
+      "budgetRevenueWan": 343555,
+      "taxRevenueWan": 196835,
+      "nonTaxRevenueWan": 146720,
+      "budgetExpenditureWan": 782089
+    },
+    {
+      "code": 652901,
+      "year": 2025,
+      "source": "xinjiang-round185-akesu-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一市本级决算报告印刷第2–3页",
+      "note": "采用改革后市级编列收入预算口径的当年实际完成额。报告另外提供按改革前口径计算的收入378473万元及税收213877万元。",
+      "budgetRevenueWan": 273917,
+      "taxRevenueWan": 139301,
+      "nonTaxRevenueWan": 134616,
+      "budgetExpenditureWan": 817732
+    },
+    {
+      "code": 652927,
+      "year": 2023,
+      "source": "xinjiang-round185-wushi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一决算报告印刷第2页",
+      "note": "以2024年同比增减金额还原2023年同口径收入、税收及非税。支出同比金额单位有误，待补上年原表。",
+      "budgetRevenueWan": 38170,
+      "taxRevenueWan": 21109,
+      "nonTaxRevenueWan": 17061
+    },
+    {
+      "code": 652927,
+      "year": 2024,
+      "source": "xinjiang-round185-wushi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一决算报告印刷第2–4页",
+      "note": "采用县级决算报告。报告说明将62041万元无预算来源的刚性支出列为暂付款。网页第二部分附件为三公经费说明。",
+      "budgetRevenueWan": 36539,
+      "taxRevenueWan": 17607,
+      "nonTaxRevenueWan": 18932,
+      "budgetExpenditureWan": 311935
+    },
+    {
+      "code": 652929,
+      "year": 2024,
+      "source": "xinjiang-round185-keping-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一收入决算表PDF第2、10、19页；附件二支出决算表PDF第37页",
+      "note": "取县级决算原表，收支总额与政府决算报告一致。",
+      "budgetRevenueWan": 23031,
+      "taxRevenueWan": 15364,
+      "nonTaxRevenueWan": 7667,
+      "budgetExpenditureWan": 239335
+    },
+    {
+      "code": 652928,
+      "year": 2025,
+      "source": "xinjiang-round185-awati-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一政府决算报告第2–3页",
+      "note": "采用扣除自治区和地区分成后的县级当年完成额。报告的2024年同口径基数与旧财政体制下的2024年决算不同。",
+      "budgetRevenueWan": 41261,
+      "taxRevenueWan": 18121,
+      "nonTaxRevenueWan": 23140,
+      "budgetExpenditureWan": 551174
+    }
+  ]
+}

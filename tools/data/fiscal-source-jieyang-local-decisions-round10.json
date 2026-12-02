@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "gd-445203-final-2024": {
+      "title": "2024年度揭阳市揭东区政府决算",
+      "publisher": "揭阳市揭东区财政局",
+      "url": "http://www.jiedong.gov.cn/zwgk/czxx/czyjs/bjczjs/content/post_973778.html"
+    },
+    "gd-445222-final-2024": {
+      "title": "2024年度揭西县政府决算",
+      "publisher": "揭西县财政局",
+      "url": "http://www.jiexi.gov.cn/attachment/0/155/155573/970070.pdf"
+    },
+    "gd-445224-final-2024": {
+      "title": "2024年度惠来县政府决算",
+      "publisher": "惠来县财政局",
+      "url": "http://www.huilai.gov.cn/zwgk/czyjs/bjczyjs/bjczjs/content/post_979700.html"
+    },
+    "gd-445281-final-2024": {
+      "title": "2024年度普宁市政府决算",
+      "publisher": "普宁市财政局",
+      "url": "http://www.puning.gov.cn/zfxxgkmlfg/jyspnsczj/czyjs/content/post_972992.html"
+    },
+    "gd-445202-final-2023": {
+      "title": "2023年度揭阳市榕城区政府决算",
+      "publisher": "揭阳市榕城区财政局",
+      "url": "http://www.jyrongcheng.gov.cn/sy/zdly/czyjs/content/post_888566.html"
+    },
+    "gd-445202-execution-2024": {
+      "title": "2025年揭阳市榕城区政府预算公开",
+      "publisher": "揭阳市榕城区财政局",
+      "url": "http://www.jyrongcheng.gov.cn/sy/zdly/czyjs/content/post_942050.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 445202,
+      "year": 2023,
+      "source": "gd-445202-final-2023",
+      "locator": "决算附件 PDF 第11、12页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 89734,
+      "taxRevenueWan": 60904,
+      "nonTaxRevenueWan": 28830,
+      "budgetExpenditureWan": 318607
+    },
+    {
+      "code": 445202,
+      "year": 2024,
+      "source": "gd-445202-execution-2024",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件《政府预算》印刷页9，区级一般公共预算收入说明与2024年执行数的比较",
+      "budgetRevenueWan": 102290,
+      "taxRevenueWan": 60235,
+      "nonTaxRevenueWan": 42055,
+      "budgetExpenditureWan": 312062,
+      "taxRevenueMethod": "next_budget_minus_reported_increase",
+      "nonTaxRevenueMethod": "next_budget_minus_reported_increase",
+      "note": "以原文所列2025年各项预算额减比2024年执行数增加的明确金额。两项加总及收入总额与广东年鉴对应行核对，支出取该对应行 https://www.heyuan.gov.cn/attachment/0/110/110730/683873.xls 。"
+    },
+    {
+      "code": 445203,
+      "year": 2024,
+      "source": "gd-445203-final-2024",
+      "locator": "决算附件 PDF 第13、14页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 72972,
+      "taxRevenueWan": 35736,
+      "nonTaxRevenueWan": 37236,
+      "budgetExpenditureWan": 414848
+    },
+    {
+      "code": 445222,
+      "year": 2024,
+      "source": "gd-445222-final-2024",
+      "locator": "决算附件 PDF 第16、17页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 53198,
+      "taxRevenueWan": 29949,
+      "nonTaxRevenueWan": 23249,
+      "budgetExpenditureWan": 522511
+    },
+    {
+      "code": 445224,
+      "year": 2024,
+      "source": "gd-445224-final-2024",
+      "locator": "财政决算报告印刷页1，惠来县全域一般公共预算收入完成情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 217800,
+      "taxRevenueWan": 130600,
+      "nonTaxRevenueWan": 87300,
+      "roundingWan": 100,
+      "note": "全域收入及税收包含大南海石化工业区、粤东新城。保留原文 0.01 亿元精度，税非合计与预算收入相差 0.01 亿元。"
+    },
+    {
+      "code": 445224,
+      "year": 2024,
+      "source": "gd-445224-final-2024",
+      "locator": "决算附件 PDF 第16、17页，一般公共预算收入、支出决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 161076,
+      "taxRevenueWan": 76222,
+      "nonTaxRevenueWan": 84854,
+      "budgetExpenditureWan": 696374,
+      "note": "采用惠来本级原表口径。财政决算正文另列包含大南海石化工业区、粤东新城的全域汇总。"
+    },
+    {
+      "code": 445281,
+      "year": 2024,
+      "source": "gd-445281-final-2024",
+      "locator": "决算附件 PDF 第12、14页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 241851,
+      "taxRevenueWan": 142147,
+      "nonTaxRevenueWan": 99704,
+      "budgetExpenditureWan": 977605
+    }
+  ]
+}

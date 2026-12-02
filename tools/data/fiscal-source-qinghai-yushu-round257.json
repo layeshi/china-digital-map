@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "qinghai-round257-nq24": {
+      "url": "https://www.nangqian.gov.cn/index.php?c=show&id=10616",
+      "publisher": "囊谦县人民政府",
+      "title": "囊谦县2024年度政府决算公开"
+    },
+    "qinghai-round257-nq23": {
+      "url": "https://www.nangqian.gov.cn/index.php?c=show&id=9277",
+      "publisher": "囊谦县人民政府",
+      "title": "囊谦县2023年度政府决算公开"
+    },
+    "qinghai-round257-qml24": {
+      "url": "https://www.qumalai.gov.cn/detail.html?id=17843",
+      "publisher": "曲麻莱县人民政府",
+      "title": "曲麻莱县2024年国民经济和社会发展统计公报"
+    },
+    "qinghai-round257-qml23": {
+      "url": "https://www.qumalai.gov.cn/detail.html?id=17844",
+      "publisher": "曲麻莱县人民政府",
+      "title": "曲麻莱县2023年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 632725,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "qinghai-round257-nq23",
+      "locator": "政府决算公开目录及报表表1-1，决算数列，财政决算报告第一部分",
+      "note": "全县数据，政府决算报告的地方一般公共预算收入与支出和报表决算数一致。",
+      "budgetRevenueWan": 4275,
+      "taxRevenueWan": 1880,
+      "nonTaxRevenueWan": 2395,
+      "budgetExpenditureWan": 234466
+    },
+    {
+      "code": 632725,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "qinghai-round257-nq24",
+      "locator": "政府决算公开目录及报表表1-1，决算数列，财政决算报告第一部分",
+      "note": "全县数据，政府决算报告的地方一般公共预算收入与支出和报表决算数一致。",
+      "budgetRevenueWan": 3847,
+      "taxRevenueWan": 1736,
+      "nonTaxRevenueWan": 2111,
+      "budgetExpenditureWan": 224175
+    },
+    {
+      "code": 632726,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "qinghai-round257-qml23",
+      "locator": "国民经济和社会发展统计公报第六部分财政",
+      "note": "取公报明确标为地方一般预算收入的金额。其他财政及税收数范围未确认。",
+      "budgetRevenueWan": 2058
+    },
+    {
+      "code": 632726,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "qinghai-round257-qml24",
+      "locator": "国民经济和社会发展统计公报第六部分财政",
+      "note": "取公报明确标为地方一般预算收入的金额。其他财政及税收数范围未确认。",
+      "budgetRevenueWan": 2566
+    }
+  ]
+}

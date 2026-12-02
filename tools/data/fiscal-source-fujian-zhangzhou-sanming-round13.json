@@ -1,0 +1,323 @@
+{
+  "sources": {
+    "zhangzhou-350603-2024-final": {
+      "title": "漳州市龙文区2024年政府财政决算及附表",
+      "publisher": "漳州市龙文区财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/lwqrmzf/2025-07-01/1135540735.html"
+    },
+    "zhangzhou-350625-2024-final": {
+      "title": "漳州市长泰区2024年政府财政决算及附表",
+      "publisher": "漳州市长泰区财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/ctxrmzf/2025-08-29/694993624.html"
+    },
+    "zhangzhou-350627-2024-final": {
+      "title": "南靖县2024年政府财政决算及附表",
+      "publisher": "南靖县财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/njxrmzf/2025-09-10/847466335.html"
+    },
+    "zhangzhou-350629-2024-final": {
+      "title": "华安县2024年政府财政决算及附表",
+      "publisher": "华安县财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/haxrmzf/2025-06-18/1817780367.html"
+    },
+    "zhangzhou-350681-2024-final": {
+      "title": "漳州市龙海区2024年政府财政决算及附表",
+      "publisher": "漳州市龙海区财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/lhqrmzf/2025-08-29/917724461.html"
+    },
+    "zhangzhou-350602-2024-final": {
+      "title": "漳州市芗城区2024年政府财政决算及附表",
+      "publisher": "漳州市芗城区财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/xcqrmzf/2025-07-15/185098104.html"
+    },
+    "zhangzhou-350628-2024-final": {
+      "title": "平和县2024年政府财政决算及附表",
+      "publisher": "平和县财政局",
+      "url": "http://www.pinghe.gov.cn/cms/infopublic/publicInfo.shtml?id=830664749439100004&siteId=60426987551000000"
+    },
+    "zhangzhou-350624-2024-final": {
+      "title": "诏安县2024年政府财政决算及附表",
+      "publisher": "诏安县财政局",
+      "url": "http://www.zhaoan.gov.cn/cms/html/zaxrmzf/2025-07-24/1725171392.html"
+    },
+    "zhangzhou-350626-2024-final": {
+      "title": "东山县2024年政府财政决算及附表",
+      "publisher": "东山县财政局",
+      "url": "http://www.dongshandao.gov.cn/cms/infopublic/publicInfo.shtml?id=830665983373190004&siteId=60426749828030000"
+    },
+    "zhangzhou-350623-2024-final": {
+      "title": "漳浦县2024年政府财政决算及附表",
+      "publisher": "漳浦县财政局",
+      "url": "http://www.zhangpu.gov.cn/cms/siteresource/article.shtml?id=830663398567790000&siteId=60423208258790000"
+    },
+    "yunxiao-2024-actual": {
+      "title": "云霄县2025年预算执行情况及2026年预算草案（附表的2024年完成数）",
+      "publisher": "云霄县财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/yxxrmzf/2026-01-12/667073249.html"
+    },
+    "yunxiao-2025-final": {
+      "title": "2025年度云霄县政府决算公开收支表",
+      "publisher": "云霄县财政局",
+      "url": "https://www.zhangzhou.gov.cn/cms/html/yxxrmzf/2026-08-30/1369445714.html"
+    },
+    "sanming-statistical-yearbook-2025-7-2": {
+      "title": "三明统计年鉴2025，预算内财政收入和支出",
+      "publisher": "三明市统计局",
+      "url": "http://tjj.sm.gov.cn/xxgk/tjnj/202601/P020260126588782693189.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 350603,
+      "year": 2024,
+      "source": "zhangzhou-350603-2024-final",
+      "locator": "区决算报告附表一、二，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 138525,
+      "taxRevenueWan": 108267,
+      "nonTaxRevenueWan": 30258,
+      "budgetExpenditureWan": 278055,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350603,
+      "year": 2023,
+      "source": "zhangzhou-350603-2024-final",
+      "locator": "附表一、二同年决算数逆加减明列的上年增收、减收及增支万元额",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 142886,
+      "taxRevenueWan": 112720,
+      "nonTaxRevenueWan": 30166,
+      "budgetExpenditureWan": 213771,
+      "note": "从附表精确增减额还原，收入加4361，税收加4453，非税减92，支出减64284万元。",
+      "taxRevenueMethod": "same_scope_reported_year_on_year_amount_difference"
+    },
+    {
+      "code": 350625,
+      "year": 2024,
+      "source": "zhangzhou-350625-2024-final",
+      "locator": "附件4一般公共预算收支表1、2，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 173032,
+      "taxRevenueWan": 118838,
+      "nonTaxRevenueWan": 54194,
+      "budgetExpenditureWan": 315304,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350625,
+      "year": 2023,
+      "source": "zhangzhou-350625-2024-final",
+      "locator": "附件1财政决算报告附表2、3的上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 186003,
+      "taxRevenueWan": 123745,
+      "nonTaxRevenueWan": 62258,
+      "budgetExpenditureWan": 290062,
+      "note": "同份财政决算所附上年同口径决算值。"
+    },
+    {
+      "code": 350627,
+      "year": 2024,
+      "source": "zhangzhou-350627-2024-final",
+      "locator": "附表4-1一般公共预算收入决算表、附表4-2一般公共预算支出决算表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 96527,
+      "taxRevenueWan": 49675,
+      "nonTaxRevenueWan": 46852,
+      "budgetExpenditureWan": 319358,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350629,
+      "year": 2024,
+      "source": "zhangzhou-350629-2024-final",
+      "locator": "2024年度政府决算公开附表1、2，财政一般公共预算当期收入和支出小计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 80247,
+      "taxRevenueWan": 44219,
+      "nonTaxRevenueWan": 36028,
+      "budgetExpenditureWan": 249323,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350681,
+      "year": 2024,
+      "source": "zhangzhou-350681-2024-final",
+      "locator": "附件1的第1、2表，决算数列的收入和支出小计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 224835,
+      "taxRevenueWan": 132201,
+      "nonTaxRevenueWan": 92634,
+      "budgetExpenditureWan": 463842,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350602,
+      "year": 2024,
+      "source": "zhangzhou-350602-2024-final",
+      "locator": "附件5芗城区政府决算公开报表第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 204085,
+      "taxRevenueWan": 124813,
+      "nonTaxRevenueWan": 79272,
+      "budgetExpenditureWan": 324563,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350628,
+      "year": 2024,
+      "source": "zhangzhou-350628-2024-final",
+      "locator": "附件5平和县政府决算收支表第1、2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 96186,
+      "taxRevenueWan": 44467,
+      "nonTaxRevenueWan": 51719,
+      "budgetExpenditureWan": 413749,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350624,
+      "year": 2024,
+      "source": "zhangzhou-350624-2024-final",
+      "locator": "同日县级政府决算公开栏目附表1和2，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 77686,
+      "taxRevenueWan": 42221,
+      "nonTaxRevenueWan": 35465,
+      "budgetExpenditureWan": 365691,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350626,
+      "year": 2024,
+      "source": "zhangzhou-350626-2024-final",
+      "locator": "有税、非税合计的全县一般公共预算收支表1、2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 171787,
+      "taxRevenueWan": 73084,
+      "nonTaxRevenueWan": 98703,
+      "budgetExpenditureWan": 294381,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350626,
+      "year": 2023,
+      "source": "zhangzhou-350626-2024-final",
+      "locator": "全县一般公共预算收入及支出表的上年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 157775,
+      "taxRevenueWan": 79090,
+      "nonTaxRevenueWan": 78685,
+      "budgetExpenditureWan": 231451,
+      "note": "同份财政决算所附上年同口径决算值。"
+    },
+    {
+      "code": 350626,
+      "year": 2023,
+      "source": "zhangzhou-350626-2024-final",
+      "locator": "县本级一般公共预算收支表3、4，2023年决算列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 134268,
+      "taxRevenueWan": 57381,
+      "nonTaxRevenueWan": 76887,
+      "budgetExpenditureWan": 223936,
+      "note": "原表明列的县本级金额。"
+    },
+    {
+      "code": 350626,
+      "year": 2024,
+      "source": "zhangzhou-350626-2024-final",
+      "locator": "县本级一般公共预算收支表3、4，2024年决算列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 171787,
+      "taxRevenueWan": 73084,
+      "nonTaxRevenueWan": 98703,
+      "budgetExpenditureWan": 227089,
+      "note": "原表明列的县本级金额。"
+    },
+    {
+      "code": 350623,
+      "year": 2024,
+      "source": "zhangzhou-350623-2024-final",
+      "locator": "附表1、2的图像原表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 220030,
+      "taxRevenueWan": 122024,
+      "nonTaxRevenueWan": 98006,
+      "budgetExpenditureWan": 548921,
+      "note": "地方一般公共预算收支与福建省统计年鉴所列区县金额逐项一致。"
+    },
+    {
+      "code": 350622,
+      "year": 2024,
+      "source": "yunxiao-2024-actual",
+      "locator": "附表1、2的“2024年完成数”列",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 120723,
+      "taxRevenueWan": 64891,
+      "nonTaxRevenueWan": 55832,
+      "budgetExpenditureWan": 380656,
+      "note": "次年报告附表列出2024年县本级完成数，2024年收入和支出与福建省年鉴该县对应数完全相同。"
+    },
+    {
+      "code": 350622,
+      "year": 2025,
+      "source": "yunxiao-2025-final",
+      "locator": "一般公共预算收入及支出决算表1、2，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 133578,
+      "taxRevenueWan": 74382,
+      "nonTaxRevenueWan": 59196,
+      "budgetExpenditureWan": 392417,
+      "note": "一般公共预算收支同福建省统计年鉴2026对应金额。"
+    },
+    {
+      "code": 350400,
+      "year": 2023,
+      "source": "sanming-statistical-yearbook-2025-7-2",
+      "locator": "表7-2（印刷第126–127页）和7-1一般预算支出列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1179747,
+      "taxRevenueWan": 685520,
+      "nonTaxRevenueWan": 494227,
+      "budgetExpenditureWan": 3614366,
+      "taxRevenueMethod": "sum_of_published_tax_items",
+      "nonTaxRevenueMethod": "sum_of_published_non_tax_items",
+      "note": "三明全市。分项税收合计与地方收入总额减全套六项非税一致。"
+    },
+    {
+      "code": 350400,
+      "year": 2024,
+      "source": "sanming-statistical-yearbook-2025-7-2",
+      "locator": "表7-2（印刷第126–127页）和7-1一般预算支出列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1171278,
+      "taxRevenueWan": 677135,
+      "nonTaxRevenueWan": 494143,
+      "budgetExpenditureWan": 3982010,
+      "taxRevenueMethod": "sum_of_published_tax_items",
+      "nonTaxRevenueMethod": "sum_of_published_non_tax_items",
+      "note": "三明全市。分项税收合计与地方收入总额减全套六项非税一致。"
+    }
+  ]
+}

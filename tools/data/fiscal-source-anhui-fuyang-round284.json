@@ -1,0 +1,194 @@
+{
+  "sources": {
+    "anhui-round284-yz2023": {
+      "url": "https://www.yingzhou.gov.cn/OpennessContent/show/2516100.html",
+      "publisher": "阜阳市颍州区财政局",
+      "title": "颍州区2023年度政府决算执行情况"
+    },
+    "anhui-round284-yz2024": {
+      "url": "https://www.yingzhou.gov.cn/OpennessContent/show/2681121.html",
+      "publisher": "阜阳市颍州区财政局",
+      "title": "颍州区2024年度政府决算执行情况"
+    },
+    "anhui-round284-yz2025": {
+      "url": "https://www.yingzhou.gov.cn/OpennessContent/show/2824974.html",
+      "publisher": "阜阳市颍州区财政局",
+      "title": "颍州区2025年政府决算公开表"
+    },
+    "anhui-round284-yd2023": {
+      "url": "https://www.yd.gov.cn/OpennessContent/show/2455851.html",
+      "publisher": "阜阳市颍东区财政局",
+      "title": "颍东区政府2023年决算公开"
+    },
+    "anhui-round284-yd2024": {
+      "url": "https://www.yd.gov.cn/OpennessContent/show/2642154.html",
+      "publisher": "阜阳市颍东区财政局",
+      "title": "颍东区政府2024年决算公开"
+    },
+    "anhui-round284-yd2025": {
+      "url": "https://www.yd.gov.cn/OpennessContent/show/2806227.html",
+      "publisher": "阜阳市颍东区财政局",
+      "title": "关于颍东区2025年财政决算草案的报告"
+    },
+    "anhui-round284-yq2023": {
+      "url": "https://www.yingquan.gov.cn/OpennessContent/show/2469920.html",
+      "publisher": "阜阳市颍泉区财政局",
+      "title": "颍泉区2023年财政决算说明"
+    },
+    "anhui-round284-yq2024": {
+      "url": "https://www.yingquan.gov.cn/OpennessContent/show/2644884.html",
+      "publisher": "阜阳市颍泉区财政局",
+      "title": "颍泉区2024年财政决算说明"
+    },
+    "anhui-round284-yq2025": {
+      "url": "https://www.yingquan.gov.cn/OpennessContent/show/2815099.html",
+      "publisher": "阜阳市颍泉区财政局",
+      "title": "颍泉区2025年财政决算说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 341202,
+      "year": 2023,
+      "source": "anhui-round284-yz2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算工作簿表1、表2及表3—1",
+      "note": "颍州区财政决算范围。市年鉴另列开发区和阜合产业园，园区与行政辖区边界待核。",
+      "taxRevenueWan": 149798,
+      "nonTaxRevenueWan": 39848,
+      "budgetRevenueWan": 189646,
+      "budgetExpenditureWan": 450127
+    },
+    {
+      "code": 341202,
+      "year": 2024,
+      "source": "anhui-round284-yz2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "页面表1、表2和表3—1",
+      "note": "颍州区财政决算范围。市年鉴另列开发区和阜合产业园，园区与行政辖区边界待核。正文支出450127万元为2023年同一项目金额。2024年表2、表3—1及市年鉴表7—11均为435432万元，表3—2区本级支出另为413064万元。",
+      "taxRevenueWan": 122875,
+      "nonTaxRevenueWan": 55520,
+      "budgetRevenueWan": 178395,
+      "budgetExpenditureWan": 435432
+    },
+    {
+      "code": 341202,
+      "year": 2025,
+      "source": "anhui-round284-yz2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第2、3页，表1、表2",
+      "note": "颍州区财政决算范围。市年鉴另列开发区和阜合产业园，园区与行政辖区边界待核。",
+      "taxRevenueWan": 67495,
+      "nonTaxRevenueWan": 64875,
+      "budgetRevenueWan": 132370,
+      "budgetExpenditureWan": 437097
+    },
+    {
+      "code": 341203,
+      "year": 2023,
+      "source": "anhui-round284-yd2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "区总决算公开表PDF第4页01表决算数",
+      "note": "全区政府财政决算。2024年市年鉴分区支出和收入合计与区级原表一致。",
+      "taxRevenueWan": 74967,
+      "nonTaxRevenueWan": 36366,
+      "budgetRevenueWan": 111333,
+      "budgetExpenditureWan": 330010
+    },
+    {
+      "code": 341203,
+      "year": 2024,
+      "source": "anhui-round284-yd2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "区总决算公开表PDF第4、16页，01表、07分级表合计",
+      "note": "全区政府财政决算。2024年市年鉴分区支出和收入合计与区级原表一致。",
+      "taxRevenueWan": 64059,
+      "nonTaxRevenueWan": 67331,
+      "budgetRevenueWan": 131390,
+      "budgetExpenditureWan": 423415
+    },
+    {
+      "code": 341203,
+      "year": 2025,
+      "source": "anhui-round284-yd2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附财政决算报表工作簿J01和J08，决算数合计",
+      "note": "全区政府财政决算。2024年市年鉴分区支出和收入合计与区级原表一致。决算同比采用可比基数，保留当年原表金额。",
+      "taxRevenueWan": 43904,
+      "nonTaxRevenueWan": 71119,
+      "budgetRevenueWan": 115023,
+      "budgetExpenditureWan": 425707
+    },
+    {
+      "code": 341204,
+      "year": 2023,
+      "source": "anhui-round284-yq2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿表一、表二、表三",
+      "note": "决算报告按全区列报，表二、表三区级和区本级功能支出合计同额。",
+      "taxRevenueWan": 69381,
+      "nonTaxRevenueWan": 57277,
+      "budgetRevenueWan": 126658,
+      "budgetExpenditureWan": 311011
+    },
+    {
+      "code": 341204,
+      "year": 2024,
+      "source": "anhui-round284-yq2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿表一、表二、表三",
+      "note": "决算报告按全区列报，表二、表三区级和区本级功能支出合计同额。",
+      "taxRevenueWan": 53260,
+      "nonTaxRevenueWan": 67046,
+      "budgetRevenueWan": 120306,
+      "budgetExpenditureWan": 310464
+    },
+    {
+      "code": 341204,
+      "year": 2025,
+      "source": "anhui-round284-yq2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿表一、表二、表三",
+      "note": "决算报告按全区列报，表二、表三区级和区本级功能支出合计同额。报告采用可比增幅，同名上年原表的自然口径金额仍独立保留。2024年决算报告在2025年预算执行部分注明契税等四税种上划市级。",
+      "taxRevenueWan": 46149,
+      "nonTaxRevenueWan": 58497,
+      "budgetRevenueWan": 104646,
+      "budgetExpenditureWan": 453096
+    },
+    {
+      "code": 341203,
+      "year": 2024,
+      "source": "anhui-round284-yd2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区总决算公开表PDF第16页07表，县级列",
+      "note": "县级决算，原表另列乡级收入与支出。",
+      "taxRevenueWan": 54917,
+      "nonTaxRevenueWan": 67331,
+      "budgetRevenueWan": 122248,
+      "budgetExpenditureWan": 411981
+    },
+    {
+      "code": 341203,
+      "year": 2025,
+      "source": "anhui-round284-yd2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附财政决算工作簿J08，决算08表县级列",
+      "note": "县级决算，原表另列乡级收入与支出。",
+      "taxRevenueWan": 40450,
+      "nonTaxRevenueWan": 70628,
+      "budgetRevenueWan": 111078,
+      "budgetExpenditureWan": 412169
+    }
+  ]
+}

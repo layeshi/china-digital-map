@@ -1,0 +1,161 @@
+{
+  "sources": {
+    "gd-441802-final-2024": {
+      "title": "2024年度清城区政府决算",
+      "publisher": "清城区财政局",
+      "url": "http://www.qingcheng.gov.cn/qyqcczj/attachment/0/196/196179/2063691.pdf"
+    },
+    "gd-441803-final-2024": {
+      "title": "2024年度清新区政府决算",
+      "publisher": "清新区财政局",
+      "url": "https://www.qingxin.gov.cn/qyqxczj/gkmlpt/content/2/2059/post_2059527.html"
+    },
+    "gd-441821-final-2024": {
+      "title": "2024年度佛冈县政府决算",
+      "publisher": "佛冈县财政局",
+      "url": "http://www.fogang.gov.cn/zwgk/zdlyxx/czxx/czyjs/content/post_2072873.html"
+    },
+    "gd-441823-final-2024": {
+      "title": "2024年度阳山县政府决算",
+      "publisher": "阳山县财政局",
+      "url": "http://www.yangshan.gov.cn/xxgk/czxx1/xjjs/content/post_2058823.html"
+    },
+    "gd-441825-final-2024": {
+      "title": "2024年度连山壮族瑶族自治县政府决算",
+      "publisher": "连山壮族瑶族自治县财政局",
+      "url": "http://www.gdls.gov.cn/zwgk/zdlygk/czysjs/xjczjs/content/post_2059642.html"
+    },
+    "gd-441826-final-2024": {
+      "title": "2024年度连南瑶族自治县政府决算",
+      "publisher": "连南瑶族自治县财政局",
+      "url": "http://www.liannan.gov.cn/qylnczj/gkmlpt/content/2/2057/post_2057848.html"
+    },
+    "gd-441881-final-2024": {
+      "title": "2024年度英德市政府决算",
+      "publisher": "英德市财政局",
+      "url": "http://www.yingde.gov.cn/attachment/0/198/198554/2094389.pdf"
+    },
+    "gd-441882-final-2024": {
+      "title": "2024年度连州市政府决算",
+      "publisher": "连州市财政局",
+      "url": "http://www.lianzhou.gov.cn/lzszdlyxxgkzl/czxx/czyjs/content/post_2065068.html"
+    },
+    "gd-qingcheng-stat-2024": {
+      "title": "2024年清城区国民经济和社会发展统计公报",
+      "publisher": "清远市清城区统计局",
+      "url": "http://www.qingcheng.gov.cn/qyqctjj/gkmlpt/content/2/2026/mpost_2026309.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 441802,
+      "year": 2024,
+      "source": "gd-qingcheng-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八节《2024年清城区财政数据情况表》，清城区合计行",
+      "budgetRevenueWan": 286700,
+      "taxRevenueWan": 173000,
+      "budgetExpenditureWan": 619100,
+      "roundingWan": 100,
+      "note": "按公报全区合计范围，含区辖、清远高新区、广清园。原表单位为亿元，保留 0.01 亿元精度。"
+    },
+    {
+      "code": 441802,
+      "year": 2024,
+      "source": "gd-441802-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算 PDF 第19、20页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 225117,
+      "taxRevenueWan": 116617,
+      "nonTaxRevenueWan": 108500,
+      "budgetExpenditureWan": 548257,
+      "note": "区本级决算范围与统计公报表的区辖数据一致；全区公报另含高新区及广清园。"
+    },
+    {
+      "code": 441803,
+      "year": 2024,
+      "source": "gd-441803-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第21、22页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 178862,
+      "taxRevenueWan": 116332,
+      "nonTaxRevenueWan": 62530,
+      "budgetExpenditureWan": 528497
+    },
+    {
+      "code": 441821,
+      "year": 2024,
+      "source": "gd-441821-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第19、20页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 146463,
+      "taxRevenueWan": 72064,
+      "nonTaxRevenueWan": 74399,
+      "budgetExpenditureWan": 344189
+    },
+    {
+      "code": 441823,
+      "year": 2024,
+      "source": "gd-441823-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第28、30页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 75387,
+      "taxRevenueWan": 20822,
+      "nonTaxRevenueWan": 54565,
+      "budgetExpenditureWan": 393806
+    },
+    {
+      "code": 441825,
+      "year": 2024,
+      "source": "gd-441825-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第16、18页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 26148,
+      "taxRevenueWan": 9279,
+      "nonTaxRevenueWan": 16869,
+      "budgetExpenditureWan": 190579
+    },
+    {
+      "code": 441826,
+      "year": 2024,
+      "source": "gd-441826-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第18、19页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 30549,
+      "taxRevenueWan": 8051,
+      "nonTaxRevenueWan": 22498,
+      "budgetExpenditureWan": 226895
+    },
+    {
+      "code": 441881,
+      "year": 2024,
+      "source": "gd-441881-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第17、18页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 315598,
+      "taxRevenueWan": 116544,
+      "nonTaxRevenueWan": 199054,
+      "budgetExpenditureWan": 850065
+    },
+    {
+      "code": 441882,
+      "year": 2024,
+      "source": "gd-441882-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第17、18页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 85783,
+      "taxRevenueWan": 36096,
+      "nonTaxRevenueWan": 49687,
+      "budgetExpenditureWan": 417168
+    }
+  ]
+}

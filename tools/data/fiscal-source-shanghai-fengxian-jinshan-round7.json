@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "shanghai-fengxian-local-final-2024": {
+      "title": "奉贤区2024年全区及区本级财政决算（草案）",
+      "publisher": "上海市奉贤区财政局",
+      "url": "https://www.fengxian.gov.cn/zwgk/xxgk/zdgk/cz/qzf/2026/164/i20251009-48wsof4s011wee6tp7.html"
+    },
+    "shanghai-jinshan-stat-2023": {
+      "title": "2023年金山区国民经济和社会发展统计公报",
+      "publisher": "上海市金山区统计局、国家统计局金山调查队",
+      "url": "https://www.jinshan.gov.cn/zhengwu/tjj-tjgb/2024/332/1026fb4353a324df9545123b5c02b0ad.html"
+    },
+    "shanghai-jinshan-stat-2024": {
+      "title": "2024年金山区国民经济和社会发展统计公报",
+      "publisher": "上海市金山区统计局、国家统计局金山调查队",
+      "url": "https://www.jinshan.gov.cn/zhengwu/tjj-tjgb/2025/92/1159.html"
+    },
+    "shanghai-jinshan-stat-2025": {
+      "title": "2025年金山区国民经济和社会发展统计公报",
+      "publisher": "上海市金山区统计局、国家统计局金山调查队",
+      "url": "https://www.jinshan.gov.cn/zhengwu/tjj-tjgb/2026/97/8075.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 310120,
+      "year": 2024,
+      "source": "shanghai-fengxian-local-final-2024",
+      "locator": "PDF 第7、28页，全区一般公共预算收入、全口径支出决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2168393.71,
+      "taxRevenueWan": 1923322.28,
+      "nonTaxRevenueWan": 245071.43,
+      "budgetExpenditureWan": 3327311.4
+    },
+    {
+      "code": 310120,
+      "year": 2024,
+      "source": "shanghai-fengxian-local-final-2024",
+      "locator": "PDF 第30、32页，区本级收入及（一）区本级支出决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 2168393.71,
+      "taxRevenueWan": 1923322.28,
+      "nonTaxRevenueWan": 245071.43,
+      "budgetExpenditureWan": 2574301.12
+    },
+    {
+      "code": 310116,
+      "year": 2023,
+      "source": "shanghai-jinshan-stat-2023",
+      "locator": "公报附件第一节综合，主要经济指标完成情况表，区级财政收入及税收收入",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 1109200,
+      "taxRevenueWan": 1104800,
+      "taxGrowthPct": 8.6,
+      "roundingWan": 100,
+      "note": "以公报区级地方财政分项为准，原表金额以 0.01 亿元发布。"
+    },
+    {
+      "code": 310116,
+      "year": 2024,
+      "source": "shanghai-jinshan-stat-2024",
+      "locator": "公报附件第一节综合，主要经济指标完成情况表，区级财政收入及税收收入",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 1061300,
+      "taxRevenueWan": 1051800,
+      "taxGrowthPct": -4.8,
+      "roundingWan": 100,
+      "note": "以公报区级地方财政分项为准，原表金额以 0.01 亿元发布。"
+    },
+    {
+      "code": 310116,
+      "year": 2025,
+      "source": "shanghai-jinshan-stat-2025",
+      "locator": "公报附件第一节综合，主要经济指标完成情况表，区级财政收入及税收收入",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 1130000,
+      "taxRevenueWan": 1071900,
+      "taxGrowthPct": 1.9,
+      "roundingWan": 100,
+      "note": "以公报区级地方财政分项为准，原表金额以 0.01 亿元发布。"
+    }
+  ]
+}

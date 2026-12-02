@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "hebei-local-fiscal-final-130434-2024": {
+      "title": "魏县2024年财政决算",
+      "publisher": "魏县财政局",
+      "url": "https://www.wei.gov.cn/ueditor/php/upload/file/20251009/1759978778772857.pdf"
+    },
+    "hebei-local-fiscal-final-130581-2024": {
+      "title": "南宫市2024年财政决算",
+      "publisher": "南宫市财政局",
+      "url": "https://img.nangong.gov.cn/public/2026/08/27/9908750575681382-2024%E5%B9%B4%E5%8D%97%E5%AE%AB%E5%B8%82%E5%86%B3%E7%AE%97%E9%99%84%E8%A1%A8%E5%8F%8A%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E.pdf"
+    },
+    "hebei-local-fiscal-final-130827-2024": {
+      "title": "宽城满族自治县2024年财政决算",
+      "publisher": "宽城满族自治县财政局",
+      "url": "https://www.hbkc.gov.cn/attach/0/6445131abb5843c8805a4378cea0972e.pdf"
+    },
+    "hebei-local-fiscal-final-130828-2024": {
+      "title": "围场满族蒙古族自治县2024年财政决算",
+      "publisher": "围场满族蒙古族自治县财政局",
+      "url": "https://www.weichang.gov.cn/attach/0/f101bc4a52c84a9f8c3d834a77d292b5.pdf"
+    },
+    "hebei-local-fiscal-final-130528-2024": {
+      "title": "宁晋县2024年财政决算",
+      "publisher": "宁晋县财政局",
+      "url": "https://www.ningjin.gov.cn/main/file/2026-08-27/17877991615922c9283819f591eed41901a041224af86b14.pdf"
+    },
+    "hebei-local-fiscal-final-130529-2024": {
+      "title": "巨鹿县2024年财政决算",
+      "publisher": "巨鹿县财政局",
+      "url": "https://www.julu.gov.cn/main/file/2026-08-27/17878029527022c90e581a03eca1c18801a0415c23fe1301.pdf"
+    },
+    "hebei-local-fiscal-final-130525-2024": {
+      "title": "隆尧县2024年财政决算",
+      "publisher": "隆尧县财政局",
+      "url": "https://www.longyao.gov.cn/main/file/2026-08-27/17877910070582c9287819fd1372315701a040a5dd52256e.pdf"
+    },
+    "hebei-local-fiscal-final-130533-2024": {
+      "title": "威县2024年财政决算",
+      "publisher": "威县财政局",
+      "url": "https://www.weixian.gov.cn/main/file/2025-12-09/17652441624754028b3bb99f1a70d637019b00c051ab6d55.pdf"
+    },
+    "hebei-local-fiscal-final-130628-2024": {
+      "title": "高阳县2024年财政决算",
+      "publisher": "高阳县财政局",
+      "url": "https://www.gaoyang.gov.cn/gk/atm/7/20251014162529840.pdf"
+    },
+    "hebei-local-fiscal-final-130826-2024": {
+      "title": "丰宁满族自治县2024年财政决算",
+      "publisher": "丰宁满族自治县财政局",
+      "url": "https://www.fengning.gov.cn/attach/0/7e3f065ea1c148fa9495e74110b4e8c5.pdf"
+    },
+    "hebei-local-fiscal-final-130881-2024": {
+      "title": "平泉市2024年财政决算",
+      "publisher": "平泉市财政局",
+      "url": "https://www.pingquan.gov.cn/attach/0/42497340fb2348838e1287ad70557edb.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 130434,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130434-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入、支出决算表，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 200340,
+      "taxRevenueWan": 129205,
+      "nonTaxRevenueWan": 71135,
+      "budgetExpenditureWan": 564556
+    },
+    {
+      "code": 130581,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130581-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，PDF第5、6页，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 66845,
+      "taxRevenueWan": 36991,
+      "nonTaxRevenueWan": 29854,
+      "budgetExpenditureWan": 251162
+    },
+    {
+      "code": 130827,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130827-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，2024年财政总决算表，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 142125,
+      "taxRevenueWan": 100698,
+      "nonTaxRevenueWan": 41427,
+      "budgetExpenditureWan": 288287
+    },
+    {
+      "code": 130828,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130828-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，2024年县级财政决算表，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 83645,
+      "taxRevenueWan": 50439,
+      "nonTaxRevenueWan": 33206,
+      "budgetExpenditureWan": 516916
+    },
+    {
+      "code": 130528,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130528-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表1-1、1-2，2024年本级决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 206977,
+      "taxRevenueWan": 130183,
+      "nonTaxRevenueWan": 76794,
+      "budgetExpenditureWan": 595079
+    },
+    {
+      "code": 130529,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130529-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 69946,
+      "taxRevenueWan": 40791,
+      "nonTaxRevenueWan": 29155,
+      "budgetExpenditureWan": 285455
+    },
+    {
+      "code": 130525,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130525-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "§1、§2，PDF第5、6页，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 96852,
+      "taxRevenueWan": 57983,
+      "nonTaxRevenueWan": 38869,
+      "budgetExpenditureWan": 308603
+    },
+    {
+      "code": 130533,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130533-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 92374,
+      "taxRevenueWan": 51271,
+      "nonTaxRevenueWan": 41103,
+      "budgetExpenditureWan": 365643
+    },
+    {
+      "code": 130628,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130628-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 101698,
+      "taxRevenueWan": 40975,
+      "nonTaxRevenueWan": 60723,
+      "budgetExpenditureWan": 343321
+    },
+    {
+      "code": 130826,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130826-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "县级一般公共预算决算表及2024年公共财政决算报告",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。",
+      "budgetRevenueWan": 123825,
+      "taxRevenueWan": 95973,
+      "nonTaxRevenueWan": 27852,
+      "budgetExpenditureWan": 544201
+    },
+    {
+      "code": 130881,
+      "year": 2024,
+      "source": "hebei-local-fiscal-final-130881-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1及一般公共预算支出决算表，决算数",
+      "note": "采用财政局原表当年决算数。一般公共预算收支金额与河北省统计年鉴原表一致。收入表以税收、非税两项小计核对总额。",
+      "budgetRevenueWan": 82844,
+      "taxRevenueWan": 56701,
+      "nonTaxRevenueWan": 26143,
+      "budgetExpenditureWan": 370440
+    }
+  ]
+}

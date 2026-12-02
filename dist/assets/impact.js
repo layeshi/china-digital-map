@@ -1,27 +1,25 @@
 'use strict';
 
-const impactAssets = {
-  losses:{template:'offline-disaster-loss',file:'disaster-loss.bin'},
-  cases:{template:'offline-disaster-cases',file:'disaster-cases.bin'},
-  archive:{template:'offline-disaster-archive',file:'disaster-archive.bin'}
-};
-const impact = {archiveTable:null,archiveMetric:null,archiveYear:2024,annualLayer:'impactDirectLoss',focus:null,province:null,data:{},loading:new Set(),errors:new Set()};
+const impactAssets = {losses:'disaster-loss',cases:'disaster-cases',archive:'disaster-archive',cases2025:'disaster-cases-2025'};
+const impact = {archiveTable:null,archiveMetric:null,archiveYear:2024,caseYear:2025,annualLayer:'impactDirectLoss',focus:null,province:null,data:{},loading:new Set(),errors:new Set()};
 const isImpactLayer = id => id==='disasterCases' || id==='disasterArchive' || indicatorSpecs[id]?.group==='impact';
 const impactLegend=[['#e7b4a0','通报明确列出的省份']];
 const impactView = () => layer==='disasterCases'?'cases':layer==='disasterArchive'?'archive':'losses';
-const impactMetric = key => 'impact'+key[0].toUpperCase()+key.slice(1);
+const impactFields = regionalCore.series.impact.fields;
+const impactMetric = key => impactFields[key];
+const impactDataKey = mode => mode==='cases'&&impact.caseYear===2025?'cases2025':mode;
+const currentImpactCaseData = () => impact.data[impactDataKey('cases')];
 
 function activateImpact() {
-  const mode=impactView(), asset=impactAssets[mode];
-  if (impact.data[mode] || impact.loading.has(mode)) return;
-  impact.errors.delete(mode);
-  impact.loading.add(mode);
-  loadGzipData(asset.template,`assets/${asset.file}?v=38`).then(data => {
-    impact.data[mode]=data;
-    if (mode==='cases' && !data.cases.some(item=>item.id===impact.focus)) impact.focus=null;
-  }).catch(() => impact.errors.add(mode)).finally(() => {
-    impact.loading.delete(mode);
-    if (!isImpactLayer(layer) || mode!==impactView()) return;
+  const mode=impactView(), key=impactDataKey(mode);
+  if (impact.data[key] || impact.loading.has(key)) return;
+  impact.errors.delete(key);
+  impact.loading.add(key);
+  loadWebData(impactAssets[key]).then(data => {
+    impact.data[key]=data;
+  }).catch(() => impact.errors.add(key)).finally(() => {
+    impact.loading.delete(key);
+    if (!isImpactLayer(layer) || key!==impactDataKey(impactView())) return;
     updateLegend();
     if (panelMode==='impact') renderImpactPanel();
     queueDraw();
@@ -35,7 +33,7 @@ function withinImpactLayer(next) {
 }
 
 function currentImpactCases() {
-  const cases=impact.data.cases?.cases??[];
+  const cases=currentImpactCaseData()?.cases??[];
   return impact.province==null?cases:cases.filter(item=>item.places.some(place=>place.id===impact.province));
 }
 
@@ -72,8 +70,10 @@ function hitImpactArea(x,y) {
 }
 
 function focusImpactProvince(region) {
+  if (impact.province!==region.id) impact.focus=null;
   impact.province=region.id;
   showPanel('impact');
+  queueDraw();
 }
 
 function impactCaseDescription(item) {
@@ -84,13 +84,14 @@ function openImpactCase(item) {
   if (!item) return;
   impact.focus=item.id;
   queueDraw();
-  const {sources}=impact.data.cases;
+  const {year,sources}=currentImpactCaseData();
   byId('impact-detail-title').textContent=item.title;
-  byId('impact-detail-content').innerHTML=`<p class="profile-caption">2024 年 · ${textHTML(impactCaseDescription(item))} · ${textHTML(item.type)}</p>
+  byId('impact-detail-content').innerHTML=`<p class="profile-caption">${year} 年 · ${textHTML(impactCaseDescription(item))} · ${textHTML(item.type)}</p>
     <p>${textHTML(item.affectedScope)}</p>
     <table class="profile-table observed-table"><thead><tr><th scope="col">通报项目</th><th scope="col">通报数值</th></tr></thead><tbody>
     ${[...item.impacts,...item.conditions].map(row=>`<tr><th scope="row">${textHTML(row.metric)}</th>
-      <td>${detailFormat.format(row.value)}${textHTML(row.qualifier??'')} ${textHTML(row.unit)}<small>${textHTML(row.scope)}</small></td></tr>`).join('')}
+      <td>${row.qualifier==='近'?'近':''}${detailFormat.format(row.value)}${textHTML(row.qualifier==='近'?'':row.qualifier??'')}
+        ${textHTML(row.unit)}<small>${textHTML(row.scope)}</small></td></tr>`).join('')}
     </tbody></table>
     ${item.note?`<p>${textHTML(item.note)}</p>`:''}
     <p>地图标示通报明确点名的省级地区。多地合计损失沿用通报范围。</p>
@@ -107,7 +108,7 @@ function renderImpactLosses(data) {
   return `<label class="observed-picker">统计指标<select id="impact-indicator">
     ${data.columns.map(item=>`<option value="${impactMetric(item.key)}"${item===column?' selected':''}>${textHTML(item.name)}</option>`).join('')}</select></label>
     <div class="observed-totals"><span>全国 · ${metric.name}<strong>${number(data.national.values[index])}</strong></span></div>
-    <p class="profile-caption">31 个省级地区。空白沿用原表，印刷 0 保留。</p>
+    <p class="profile-caption">${data.regions.length} 个省级地区。空白沿用原表，印刷 0 保留。</p>
     <ul class="rail-connections">${rows.map(row=>`<li><button type="button" data-impact-province="${row.id}"><span>${textHTML(row.name)}</span><b>${number(row.values[index])}</b></button></li>`).join('')}</ul>`;
 }
 
@@ -121,13 +122,16 @@ function renderImpactCases(data) {
 }
 
 function renderImpactPanel() {
-  const mode=impactView(), data=impact.data[mode];
+  const mode=impactView(), key=impactDataKey(mode), data=impact.data[key];
   panelBody.innerHTML=`<section class="explorer-panel history-panel"><div class="explorer-heading"><div>
-    <h2>自然灾害影响</h2><p>2024 年 · 官方统计与案例</p></div></div>
+    <h2>自然灾害影响</h2><p>${mode==='cases'?impact.caseYear+' 年 · 官方通报':mode==='losses'?(data?data.year+' 年 · 官方统计':indicatorYear(indicatorSpecs[layer],'province')):'官方历年统计'}</p></div></div>
     <nav class="analysis-switch" aria-label="灾害资料"><button type="button" data-impact-mode="losses" aria-pressed="${mode==='losses'}">年度灾损</button>
     <button type="button" data-impact-mode="cases" aria-pressed="${mode==='cases'}">典型灾害</button>
     <button type="button" data-impact-mode="archive" aria-pressed="${mode==='archive'}">历年统计</button></nav>
-    ${impact.errors.has(mode)?'<p>灾害资料暂不可用。</p><button type="button" class="utility-button" data-impact-retry>重试</button>':
+    ${mode==='cases'?`<label class="observed-picker">案例年份<select id="impact-case-year">
+      ${[2025,2024].map(year=>`<option value="${year}"${year===impact.caseYear?' selected':''}>${year} 年</option>`).join('')}
+      </select></label>`:''}
+    ${impact.errors.has(key)?'<p>灾害资料暂不可用。</p><button type="button" class="utility-button" data-impact-retry>重试</button>':
       !data?'<p role="status">正在载入灾害资料。</p>':mode==='losses'?renderImpactLosses(data):mode==='cases'?renderImpactCases(data):renderImpactArchive(data)}
     </section>`;
 }
@@ -137,6 +141,16 @@ function bindImpact() {
     if (event.target.closest('#impact-show-panel')) showPanel('impact');
   });
   panelBody.addEventListener('change',event => {
+    if (event.target.id==='impact-case-year') {
+      impact.caseYear=Number(event.target.value);
+      impact.focus=null;
+      impact.province=null;
+      activateImpact();
+      renderImpactPanel();
+      byId('impact-case-year')?.focus({preventScroll:true});
+      updateLegend();
+      queueDraw();
+    }
     if (event.target.id==='archive-table') {
       impact.archiveTable=event.target.value;
       impact.archiveMetric=null;
@@ -177,7 +191,7 @@ function bindImpact() {
       showPanel('impact');
       panelBody.querySelector(`[data-impact-province="${id}"]`)?.focus({preventScroll:true});
     }
-    const item=impact.data.cases?.cases.find(row=>String(row.id)===button.dataset.impactCase);
+    const item=currentImpactCases().find(row=>String(row.id)===button.dataset.impactCase);
     if (item) {
       openImpactCase(item);
       for (const row of panelBody.querySelectorAll('[data-impact-case]')) row.setAttribute('aria-pressed',String(row===button));

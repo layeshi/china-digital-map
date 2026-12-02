@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "heilongjiang-round266-ba23": {
+      "url": "https://www.hljba.gov.cn/bas/c100783/202412/c11_315171.shtml",
+      "publisher": "北安市人民政府",
+      "title": "2023年北安市政府财政决算"
+    },
+    "heilongjiang-round266-ba24": {
+      "url": "https://www.hljba.gov.cn/bas/c100783/202511/c11_342295.shtml",
+      "publisher": "北安市人民政府",
+      "title": "2024年北安市政府财政决算"
+    },
+    "heilongjiang-round266-ba25": {
+      "url": "https://www.hljba.gov.cn/bas/c100783/202611/c11_363040.shtml",
+      "publisher": "北安市人民政府",
+      "title": "2025年北安市政府财政决算"
+    },
+    "heilongjiang-round266-wd23": {
+      "url": "https://www.wdlc.gov.cn/wdlc/c100783/202409/c11_303883.shtml",
+      "publisher": "五大连池市人民政府",
+      "title": "2023年五大连池市政府财政决算"
+    },
+    "heilongjiang-round266-wd24": {
+      "url": "https://www.wdlc.gov.cn/wdlc/c100783/202507/c11_334574.shtml",
+      "publisher": "五大连池市人民政府",
+      "title": "2024年五大连池市政府财政决算"
+    },
+    "heilongjiang-round266-wd25": {
+      "url": "https://www.wdlc.gov.cn/wdlc/c100783/202608/c11_358676.shtml",
+      "publisher": "五大连池市人民政府",
+      "title": "2025年五大连池市政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 231181,
+      "year": 2023,
+      "source": "heilongjiang-round266-ba23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "上级已批复。决算报告称全市，决算表与正文一致。",
+      "budgetRevenueWan": 69380,
+      "taxRevenueWan": 27029,
+      "nonTaxRevenueWan": 42351,
+      "budgetExpenditureWan": 491226
+    },
+    {
+      "code": 231181,
+      "year": 2024,
+      "source": "heilongjiang-round266-ba24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "全市决算。原件断点续传至完整大小后提取。表2.3部分同比与2023年决算金额不符，按原表当年决算数。",
+      "budgetRevenueWan": 60120,
+      "taxRevenueWan": 25527,
+      "nonTaxRevenueWan": 34593,
+      "budgetExpenditureWan": 570826
+    },
+    {
+      "code": 231181,
+      "year": 2025,
+      "source": "heilongjiang-round266-ba25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "上级已批复。全市收支决算总表和政府报告同额，税收及非税相加吻合。",
+      "budgetRevenueWan": 72453,
+      "taxRevenueWan": 29832,
+      "nonTaxRevenueWan": 42621,
+      "budgetExpenditureWan": 586199
+    },
+    {
+      "code": 231182,
+      "year": 2023,
+      "source": "heilongjiang-round266-wd23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "五大连池市政府财政范围，表2.1至2.4与次年收支对照一致，市本级支出表同额。",
+      "budgetRevenueWan": 39715,
+      "taxRevenueWan": 13479,
+      "nonTaxRevenueWan": 26236,
+      "budgetExpenditureWan": 389125
+    },
+    {
+      "code": 231182,
+      "year": 2024,
+      "source": "heilongjiang-round266-wd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "五大连池市政府财政范围。四项金额与市统计公报一致。黑河市政府决算表2.6单列五大连池风景名胜区。原表部分同比列异常，以金额为准。",
+      "budgetRevenueWan": 43918,
+      "taxRevenueWan": 14885,
+      "nonTaxRevenueWan": 29033,
+      "budgetExpenditureWan": 431417
+    },
+    {
+      "code": 231182,
+      "year": 2025,
+      "source": "heilongjiang-round266-wd25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "五大连池市政府财政范围，风景名胜区另设管理委员会并独立列入黑河市转移支付。",
+      "budgetRevenueWan": 47778,
+      "taxRevenueWan": 18140,
+      "nonTaxRevenueWan": 29638,
+      "budgetExpenditureWan": 455396
+    }
+  ]
+}

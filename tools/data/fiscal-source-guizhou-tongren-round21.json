@@ -1,0 +1,203 @@
+{
+  "sources": {
+    "tongren-bijiang-fiscal-final-2024": {
+      "title": "碧江区2024年政府决算公开信息",
+      "publisher": "铜仁市碧江区财政局",
+      "url": "https://www.bjq.gov.cn/zwgk/zdlyxx/czzj/czysjsgjf/202508/t20250815_88472056.html"
+    },
+    "tongren-wanshan-fiscal-execution-2025": {
+      "title": "铜仁市万山区2025年预算执行情况和2026年预算(草案)的报告",
+      "publisher": "铜仁市万山区财政局",
+      "url": "https://www.trws.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202604/t20260417_90017737.html"
+    },
+    "tongren-jiangkou-fiscal-execution-2024": {
+      "title": "江口县2024年财政预算执行情况和2025年财政预算草案的报告",
+      "publisher": "江口县财政局",
+      "url": "https://www.jiangkou.gov.cn/xxgk/xxgkml/zdlygk/czzj/czys/202504/t20250421_87552210.html"
+    },
+    "tongren-yuping-fiscal-final-2024": {
+      "title": "玉屏侗族自治县2024年度财政决算(草案)的报告",
+      "publisher": "玉屏侗族自治县财政局",
+      "url": "https://www.yuping.gov.cn/zwgk/xxgkml/jcgk/czzj/sgjf/202507/t20250724_88328006.html"
+    },
+    "tongren-shiqian-statistical-bulletin-2024": {
+      "title": "石阡县2024年国民经济和社会发展统计公报",
+      "publisher": "石阡县统计局",
+      "url": "https://www.shiqian.gov.cn/zfsj/tjgb/202506/t20250610_88119669.html"
+    },
+    "tongren-sinan-fiscal-execution-2024": {
+      "title": "思南县2024年预算执行情况及2025年预算草案的报告",
+      "publisher": "思南县财政局",
+      "url": "https://www.sinan.gov.cn/zwgk/zdlygk/czzj/czyjs/202503/t20250310_87140294.html"
+    },
+    "tongren-yinjiang-fiscal-final-2024": {
+      "title": "印江土家族苗族自治县2024年财政决算情况",
+      "publisher": "印江土家族苗族自治县财政局",
+      "url": "https://www.yinjiang.gov.cn/xxgk/zxgk/zjxx/czyjsjsgjf/202511/t20251107_88922132.html"
+    },
+    "tongren-dejiang-statistical-bulletin-2024": {
+      "title": "德江县2024年国民经济和社会发展统计公报",
+      "publisher": "德江县统计局",
+      "url": "https://www.dejiang.gov.cn/zwgk/xxgkml/zdlyxxgk/tjxx/tjgb/202508/t20250814_88462930.html"
+    },
+    "tongren-yanhe-fiscal-final-2024": {
+      "title": "沿河土家族自治县2024年度财政收支决算公开情况",
+      "publisher": "沿河土家族自治县财政局",
+      "url": "https://www.yanhe.gov.cn/zwgk/xxgkml/zdlygk/czxx_76329/czjs/202510/t20251028_88842936.html"
+    },
+    "tongren-songtao-fiscal-execution-2024": {
+      "title": "松桃苗族自治县2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "松桃苗族自治县财政局",
+      "url": "https://www.songtao.gov.cn/zwgk/xxgkml/jcxxgk/czyjs/xjjgdwczyjs/202503/t20250303_86977563.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520602,
+      "year": 2024,
+      "source": "tongren-bijiang-fiscal-final-2024",
+      "locator": "正文附报告第一部分第（一）项，附表1和附表2的2024年决算列，全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 149012,
+      "taxRevenueWan": 75235,
+      "nonTaxRevenueWan": 73777,
+      "budgetExpenditureWan": 399690,
+      "taxGrowthPct": -10.17
+    },
+    {
+      "code": 520603,
+      "year": 2024,
+      "source": "tongren-wanshan-fiscal-execution-2025",
+      "locator": "附件1表1和表3的2024年完成数列，PDF第10、15页",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 49701,
+      "taxRevenueWan": 28847,
+      "nonTaxRevenueWan": 20854,
+      "budgetExpenditureWan": 238814,
+      "note": "采用区财政局后续公布的2024年比较完成数。2024年原执行附件列收入49700万元、税收28846万元，各相差1万元。"
+    },
+    {
+      "code": 520621,
+      "year": 2024,
+      "source": "tongren-jiangkou-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项第1、2小项，县级一般公共预算全年执行完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 30935,
+      "taxRevenueWan": 17004,
+      "nonTaxRevenueWan": 13931,
+      "budgetExpenditureWan": 270309
+    },
+    {
+      "code": 520622,
+      "year": 2024,
+      "source": "tongren-yuping-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，决算公开信息表附件1、附件2决算数列，玉屏和大龙合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 52449,
+      "taxRevenueWan": 35585,
+      "nonTaxRevenueWan": 16864,
+      "budgetExpenditureWan": 263821,
+      "taxGrowthPct": 0.24,
+      "note": "含大龙经济开发区，与县统计公报的全县口径一致。"
+    },
+    {
+      "code": 520622,
+      "year": 2024,
+      "source": "tongren-yuping-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，决算公开信息表附件1、附件2决算数的其中玉屏列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 20270,
+      "taxRevenueWan": 10723,
+      "nonTaxRevenueWan": 9547,
+      "budgetExpenditureWan": 207339,
+      "taxGrowthPct": 5.97,
+      "note": "县本级决算列，未并入大龙经济开发区。"
+    },
+    {
+      "code": 520623,
+      "year": 2024,
+      "source": "tongren-shiqian-statistical-bulletin-2024",
+      "locator": "第七节财政税收和金融及表8《2024年财政收支情况》，全县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 34718,
+      "taxRevenueWan": 21341,
+      "budgetExpenditureWan": 330811,
+      "taxGrowthPct": 8.8
+    },
+    {
+      "code": 520624,
+      "year": 2024,
+      "source": "tongren-sinan-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项，一般公共预算实际执行，全县",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 36390,
+      "taxRevenueWan": 24836,
+      "nonTaxRevenueWan": 11554,
+      "budgetExpenditureWan": 457364,
+      "taxGrowthPct": 15.97
+    },
+    {
+      "code": 520625,
+      "year": 2024,
+      "source": "tongren-yinjiang-fiscal-final-2024",
+      "locator": "正文第一部分第1、2项，全县一般公共预算决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 34297,
+      "taxRevenueWan": 18346,
+      "nonTaxRevenueWan": 15951,
+      "budgetExpenditureWan": 367385,
+      "taxGrowthPct": 6.05
+    },
+    {
+      "code": 520626,
+      "year": 2024,
+      "source": "tongren-dejiang-statistical-bulletin-2024",
+      "locator": "财政部分正文及表5《2024年财政收支情况》，一般公共预算分项",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 54600,
+      "taxRevenueWan": 29600,
+      "nonTaxRevenueWan": 25000,
+      "taxSharePct": 54.19,
+      "budgetExpenditureWan": 456300,
+      "taxGrowthPct": -6.05,
+      "roundingWan": 100,
+      "note": "原表金额以0.01亿元列示，税收占比采用正文披露值。"
+    },
+    {
+      "code": 520627,
+      "year": 2024,
+      "source": "tongren-yanhe-fiscal-final-2024",
+      "locator": "2024年财政收支决算情况第（一）项第1、2小项，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40695,
+      "taxRevenueWan": 25212,
+      "nonTaxRevenueWan": 15483,
+      "budgetExpenditureWan": 508816,
+      "taxGrowthPct": 8.87,
+      "note": "决算公开报告的全县同口径税收额优先于县统计公报的2.85亿元。"
+    },
+    {
+      "code": 520628,
+      "year": 2024,
+      "source": "tongren-songtao-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项，一般公共预算本级收入及对应支出完成数",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 60959,
+      "taxRevenueWan": 33676,
+      "nonTaxRevenueWan": 27283,
+      "budgetExpenditureWan": 616616,
+      "note": "市级决算另列铜仁高新区，含其托管的大兴街道财政口径。"
+    }
+  ]
+}

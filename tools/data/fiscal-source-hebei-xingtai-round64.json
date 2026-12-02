@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "hebei-round64-xiangdu": {
+      "title": "邢台市襄都区人民政府关于2024年财政决算（草案）情况的报告",
+      "publisher": "邢台市襄都区财政局",
+      "url": "https://www.xiangdu.gov.cn/single/42/139368.html"
+    },
+    "hebei-round64-renze": {
+      "title": "2024年区本级决算和全区财政总决算",
+      "publisher": "邢台市任泽区财政局",
+      "url": "https://www.renze.gov.cn/single/42/150137.html"
+    },
+    "hebei-round64-neiqiu": {
+      "title": "内丘县2024年度财政总决算公开",
+      "publisher": "内丘县财政局",
+      "url": "https://www.hbnq.gov.cn/content/clientDf.do?id=61910"
+    },
+    "hebei-round64-baixiang": {
+      "title": "柏乡县2024年政府决算公开",
+      "publisher": "柏乡县财政局",
+      "url": "https://www.baixiangxian.gov.cn/single/42/100049.html"
+    },
+    "hebei-round64-guangzong": {
+      "title": "广宗县2024年政府决算公开",
+      "publisher": "广宗县财政局",
+      "url": "https://www.gzx.gov.cn/xxgk/content.jsp?contentId=48042"
+    }
+  },
+  "rows": [
+    {
+      "code": 130502,
+      "year": 2024,
+      "source": "hebei-round64-xiangdu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年邢台市襄都区财政决算公开报表及有关情况的说明》§1、§2，图像PDF第4–5页，决算数列",
+      "budgetRevenueWan": 153372,
+      "taxRevenueWan": 93454,
+      "nonTaxRevenueWan": 59918,
+      "budgetExpenditureWan": 226205,
+      "note": "图像表目视核对；支出合计标注本级；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130505,
+      "year": 2024,
+      "source": "hebei-round64-renze",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年区本级决算和全区财政总决算》第一部分§1、§2，PDF第5–6页",
+      "budgetRevenueWan": 65708,
+      "taxRevenueWan": 46053,
+      "nonTaxRevenueWan": 19655,
+      "budgetExpenditureWan": 280479,
+      "note": "采用公开表区本级收支，不将区本级与全区数据重复叠加；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130523,
+      "year": 2024,
+      "source": "hebei-round64-neiqiu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《2024年度财政总决算公开》§1、§2，PDF第5–6页",
+      "budgetRevenueWan": 74264,
+      "taxRevenueWan": 42886,
+      "nonTaxRevenueWan": 31378,
+      "budgetExpenditureWan": 239228,
+      "note": "收入与支出合计明确标注本级；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130524,
+      "year": 2024,
+      "source": "hebei-round64-baixiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开报表§1、§2，PDF第5–6页",
+      "budgetRevenueWan": 31327,
+      "taxRevenueWan": 17218,
+      "nonTaxRevenueWan": 14109,
+      "budgetExpenditureWan": 143408,
+      "note": "按县政府财政决算公布范围；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130531,
+      "year": 2024,
+      "source": "hebei-round64-guangzong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开报表§1、§2，PDF第5–6页",
+      "budgetRevenueWan": 54070,
+      "taxRevenueWan": 32302,
+      "nonTaxRevenueWan": 21768,
+      "budgetExpenditureWan": 210491,
+      "note": "支出合计标注本级；收入和支出与河北统计年鉴对应地区行一致。"
+    }
+  ]
+}

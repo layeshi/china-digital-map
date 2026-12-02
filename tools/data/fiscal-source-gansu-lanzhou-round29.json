@@ -1,0 +1,174 @@
+{
+  "sources": {
+    "gansu-chengguan-fiscal-final-2024": {
+      "title": "关于2024年城关区财政决算和2025年上半年区级财政预算执行情况",
+      "publisher": "兰州市城关区人民政府",
+      "url": "https://www.lzcgq.gov.cn/art/2025/9/25/art_11461_34006.html"
+    },
+    "gansu-qilihe-yearbook-fiscal-2024": {
+      "title": "《七里河年鉴2025》财政篇",
+      "publisher": "兰州市七里河区地方志编纂委员会办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lzs_297/2016/202602/P020260204672748219011.pdf#page=297"
+    },
+    "gansu-xigu-fiscal-final-2024": {
+      "title": "西固区2024年财政总决算",
+      "publisher": "兰州市西固区人民政府",
+      "url": "https://www.xigu.gov.cn/art/2025/9/9/art_13269_1554311.html"
+    },
+    "gansu-anning-fiscal-final-2024": {
+      "title": "兰州市安宁区人民政府关于2024年全区财政决算草案和2025年上半年财政预算执行情况的报告",
+      "publisher": "兰州市安宁区人民政府",
+      "url": "https://www.lzanning.gov.cn/art/2025/10/16/art_12024_1565000.html"
+    },
+    "gansu-honggu-yearbook-fiscal-2024": {
+      "title": "《红古年鉴2025》财政篇",
+      "publisher": "兰州市红古区地方志编纂委员会办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lzs_297/hgnj/202511/P020251126391830677868.pdf#page=215"
+    },
+    "gansu-yongdeng-fiscal-final-2024": {
+      "title": "2024年永登县财政总决算",
+      "publisher": "永登县人民政府",
+      "url": "https://www.yongdeng.gov.cn/art/2025/9/9/art_23505_1553996.html"
+    },
+    "gansu-gaolan-fiscal-final-2024": {
+      "title": "2024年全县财政收支决算（草案）报告",
+      "publisher": "皋兰县人民政府",
+      "url": "https://www.gaolan.gov.cn/art/2025/10/11/art_1992_1563471.html"
+    },
+    "gansu-gaolan-geographic-reconciliation-2024": {
+      "title": "皋兰县财政决算与兰州新区财政决算，按2024年行政区范围加总",
+      "publisher": "皋兰县人民政府、兰州新区财政金融和国有资产监督管理局",
+      "url": "https://www.gaolan.gov.cn/art/2025/10/11/art_1992_1563471.html"
+    },
+    "gansu-yuzhong-fiscal-final-2024": {
+      "title": "榆中县2024年财政总决算公开",
+      "publisher": "榆中县人民政府",
+      "url": "https://www.lzyuzhong.gov.cn/art/2025/9/8/art_21502_1553555.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620102,
+      "year": 2024,
+      "source": "gansu-chengguan-fiscal-final-2024",
+      "locator": "附件01收入决算附表1-1 C5、C18、C26、E5，附件03支出决算附表1-2 D390",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 361351,
+      "taxRevenueWan": 305607,
+      "nonTaxRevenueWan": 55744,
+      "budgetExpenditureWan": 581854,
+      "taxGrowthPct": -7.76,
+      "note": "城关区政府公布的区级决算。兰州高新区另有财政口径并覆盖城关与榆中部分地区，未获得高新区分区留成表。"
+    },
+    {
+      "code": 620103,
+      "year": 2024,
+      "source": "gansu-qilihe-yearbook-fiscal-2024",
+      "locator": "印刷第250页，财政·税务篇区财政局2024年全区收支概况",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 118361,
+      "taxRevenueWan": 99039,
+      "nonTaxRevenueWan": 19322,
+      "budgetExpenditureWan": 307136,
+      "taxGrowthPct": -6.24
+    },
+    {
+      "code": 620104,
+      "year": 2024,
+      "source": "gansu-xigu-fiscal-final-2024",
+      "locator": "附件3收入决算表、附件4支出决算表末行及附件5全区收入决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 127667,
+      "taxRevenueWan": 82102,
+      "nonTaxRevenueWan": 45565,
+      "budgetExpenditureWan": 263063,
+      "taxGrowthPct": 5.05
+    },
+    {
+      "code": 620105,
+      "year": 2024,
+      "source": "gansu-anning-fiscal-final-2024",
+      "locator": "收入决算表一 C8、C24、C33、E8、附件21收入说明；支出决算表二 C1120",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 134145,
+      "taxRevenueWan": 105830,
+      "nonTaxRevenueWan": 28315,
+      "budgetExpenditureWan": 204307,
+      "taxGrowthPct": -4.42,
+      "note": "采用区政府全区决算及同口径附表。区年鉴的另一年内数据与财政决算金额不同。"
+    },
+    {
+      "code": 620111,
+      "year": 2024,
+      "source": "gansu-honggu-yearbook-fiscal-2024",
+      "locator": "印刷第172至173页，红古区2024年财政收入执行表、支出执行表及附录红古区统计公报",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 45756,
+      "taxRevenueWan": 39611,
+      "nonTaxRevenueWan": 6145,
+      "budgetExpenditureWan": 189065,
+      "taxGrowthPct": -10.09,
+      "note": "采用区财政局年度执行表中的地方预算科目，财政数与全区统计公报公布的四舍五入金额一致。"
+    },
+    {
+      "code": 620121,
+      "year": 2024,
+      "source": "gansu-yongdeng-fiscal-final-2024",
+      "locator": "表一一般公共预算收入决算 C6、C22、C31、E6，表二一般公共预算支出决算 D1332",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 77959,
+      "taxRevenueWan": 45196,
+      "nonTaxRevenueWan": 32763,
+      "budgetExpenditureWan": 347854,
+      "taxGrowthPct": 0.5,
+      "note": "永登县全县财政口径。原属永登的秦川、中川、上川在2023年已划入皋兰县，继续委托兰州新区管理。"
+    },
+    {
+      "code": 620122,
+      "year": 2024,
+      "source": "gansu-gaolan-fiscal-final-2024",
+      "locator": "皋兰县决算收入附表1 C6、C21、C30、F6，支出决算表和报告第一部分",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 34275,
+      "taxRevenueWan": 25347,
+      "nonTaxRevenueWan": 8928,
+      "budgetExpenditureWan": 193123,
+      "taxGrowthPct": -20.62,
+      "note": "皋兰县政府财政决算原值。中川、秦川、上川和西岔四镇由兰州新区托管，对应另行公开的新区政府决算。"
+    },
+    {
+      "code": 620122,
+      "year": 2024,
+      "source": "gansu-gaolan-geographic-reconciliation-2024",
+      "locator": "皋兰县财政决算附件1、3及兰州新区2024年财政决算报告附件01、03，按行政区加总",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 356919,
+      "taxRevenueWan": 230987,
+      "nonTaxRevenueWan": 125932,
+      "budgetExpenditureWan": 782799,
+      "note": "合计县决算与单列的兰州新区决算。新区2024年公开年报所列中川、秦川、上川、西岔四镇均在皋兰县法定行政区内。新区规划涉及范围较托管区更大。"
+    },
+    {
+      "code": 620123,
+      "year": 2024,
+      "source": "gansu-yuzhong-fiscal-final-2024",
+      "locator": "附件2决算公开表，表一2024年决算数列，附件1财政报告第一部分",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 60247,
+      "taxRevenueWan": 49263,
+      "nonTaxRevenueWan": 10984,
+      "budgetExpenditureWan": 340277,
+      "taxGrowthPct": 8.56,
+      "note": "采用县政府独立财政决算。兰州高新区另列财税数据，并跨城关区与榆中县，托管榆中县定远镇和连搭镇，尚无可核实的高新区分区留成税收。"
+    }
+  ]
+}

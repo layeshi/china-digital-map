@@ -1,0 +1,246 @@
+{
+  "sources": {
+    "yunnan-round37-lincang-linxiang": {
+      "title": "临翔区2024年地方财政决算报告及公开表",
+      "publisher": "临翔区财政局",
+      "url": "https://ynlx.gov.cn/zfxxgk_lxq_czj/artview/347/334286.html"
+    },
+    "yunnan-round37-lincang-fengqing": {
+      "title": "凤庆县2024年地方财政决算报告及公开表",
+      "publisher": "凤庆县财政局",
+      "url": "https://www.ynfq.gov.cn/zfxxgk_fqx/artview/347/332267.html"
+    },
+    "yunnan-round37-lincang-yun": {
+      "title": "云县2024年地方财政决算报告及公开表",
+      "publisher": "云县财政局",
+      "url": "https://ynyx.gov.cn/zfxxgk_yx_czj/artview/347/335084.html"
+    },
+    "yunnan-round37-lincang-yongde": {
+      "title": "永德县2024年地方财政决算报告及公开表",
+      "publisher": "永德县财政局",
+      "url": "https://www.yongde.gov.cn/zfxxgk_ydx/artview/347/331794.html"
+    },
+    "yunnan-round37-lincang-zhenkang": {
+      "title": "镇康县2024年地方财政决算报告及公开表",
+      "publisher": "镇康县财政局",
+      "url": "https://www.ynzk.gov.cn/zfxxgk_zkx/artview/347/334844.html"
+    },
+    "yunnan-round37-lincang-shuangjiang": {
+      "title": "双江县2024年地方财政决算报告及公开表",
+      "publisher": "双江县财政局",
+      "url": "https://shuangjiang.gov.cn/zfxxgk_sjx_czj/artview/347/340874.html"
+    },
+    "yunnan-round37-lincang-gengma": {
+      "title": "耿马县2024年地方财政决算报告及公开表",
+      "publisher": "耿马县财政局",
+      "url": "https://www.yngm.gov.cn/zfxxgk_gmx/artview/347/337784.html"
+    },
+    "yunnan-round37-lincang-cangyuan": {
+      "title": "沧源县2024年地方财政决算报告及公开表",
+      "publisher": "沧源县财政局",
+      "url": "https://cangyuan.gov.cn/zfxxgk_cyx/artview/347/334833.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 530902,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-linxiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 89445,
+      "taxRevenueWan": 48155,
+      "nonTaxRevenueWan": 41290,
+      "budgetExpenditureWan": 294115,
+      "note": "临翔区财政范围；临沧高新区单列，尚未证明可按行政区划合并。"
+    },
+    {
+      "code": 530902,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-linxiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 95423,
+      "taxRevenueWan": 49865,
+      "nonTaxRevenueWan": 45558,
+      "budgetExpenditureWan": 319178,
+      "note": "临翔区财政范围；临沧高新区单列，尚未证明可按行政区划合并。"
+    },
+    {
+      "code": 530921,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-fengqing",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 67448,
+      "taxRevenueWan": 30764,
+      "nonTaxRevenueWan": 36684,
+      "budgetExpenditureWan": 337016
+    },
+    {
+      "code": 530921,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-fengqing",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 65721,
+      "taxRevenueWan": 30379,
+      "nonTaxRevenueWan": 35342,
+      "budgetExpenditureWan": 312077
+    },
+    {
+      "code": 530922,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-yun",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 64365,
+      "taxRevenueWan": 30801,
+      "nonTaxRevenueWan": 33564,
+      "budgetExpenditureWan": 260068
+    },
+    {
+      "code": 530922,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-yun",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 59193,
+      "taxRevenueWan": 27170,
+      "nonTaxRevenueWan": 32023,
+      "budgetExpenditureWan": 276258
+    },
+    {
+      "code": 530923,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-yongde",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 32434,
+      "taxRevenueWan": 16670,
+      "nonTaxRevenueWan": 15764,
+      "budgetExpenditureWan": 268093
+    },
+    {
+      "code": 530923,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-yongde",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 34153,
+      "taxRevenueWan": 17937,
+      "nonTaxRevenueWan": 16216,
+      "budgetExpenditureWan": 269603
+    },
+    {
+      "code": 530924,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-zhenkang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 37314,
+      "taxRevenueWan": 18721,
+      "nonTaxRevenueWan": 18593,
+      "budgetExpenditureWan": 244068,
+      "note": "县财政范围；临沧边合区南伞园区单列财政，行政区归属及是否重复仍需核实。"
+    },
+    {
+      "code": 530924,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-zhenkang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 35299,
+      "taxRevenueWan": 18061,
+      "nonTaxRevenueWan": 17238,
+      "budgetExpenditureWan": 245888,
+      "note": "县财政范围；临沧边合区南伞园区单列财政，行政区归属及是否重复仍需核实。"
+    },
+    {
+      "code": 530925,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-shuangjiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 32033,
+      "taxRevenueWan": 14987,
+      "nonTaxRevenueWan": 17046,
+      "budgetExpenditureWan": 198305,
+      "note": "县财政范围；决算报告说明与临沧高新区分享南华糖业地方税收，园区归属尚需核实。"
+    },
+    {
+      "code": 530925,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-shuangjiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 31507,
+      "taxRevenueWan": 14536,
+      "nonTaxRevenueWan": 16971,
+      "budgetExpenditureWan": 193008,
+      "note": "县财政范围；决算报告说明与临沧高新区分享南华糖业地方税收，园区归属尚需核实。"
+    },
+    {
+      "code": 530926,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-gengma",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 38237,
+      "taxRevenueWan": 22091,
+      "nonTaxRevenueWan": 16146,
+      "budgetExpenditureWan": 291374,
+      "note": "县财政范围；临沧边合区孟定核心园区单列财政，是否可以按行政边界合并尚未核实。"
+    },
+    {
+      "code": 530926,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-gengma",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 32035,
+      "taxRevenueWan": 21361,
+      "nonTaxRevenueWan": 10674,
+      "budgetExpenditureWan": 282528,
+      "note": "县财政范围；临沧边合区孟定核心园区单列财政，是否可以按行政边界合并尚未核实。"
+    },
+    {
+      "code": 530927,
+      "year": 2024,
+      "source": "yunnan-round37-lincang-cangyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；决算数列",
+      "budgetRevenueWan": 33520,
+      "taxRevenueWan": 17554,
+      "nonTaxRevenueWan": 15966,
+      "budgetExpenditureWan": 229105
+    },
+    {
+      "code": 530927,
+      "year": 2023,
+      "source": "yunnan-round37-lincang-cangyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表1、2；上年决算数列",
+      "budgetRevenueWan": 32582,
+      "taxRevenueWan": 18077,
+      "nonTaxRevenueWan": 14505,
+      "budgetExpenditureWan": 254055
+    }
+  ]
+}

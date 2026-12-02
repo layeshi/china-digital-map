@@ -1,0 +1,91 @@
+{
+  "sources": {
+    "heilongjiang-round82-tailai": {
+      "title": "2024年泰来县政府财政决算公开",
+      "publisher": "泰来县财政局",
+      "url": "https://www.tailai.gov.cn/tailai/c100395/202511/c02_591100.shtml"
+    },
+    "heilongjiang-round82-fuyu": {
+      "title": "2024年富裕县政府财政决算公开",
+      "publisher": "富裕县财政局",
+      "url": "https://www.fuyu.gov.cn/fuyu/c101301/202509/c02_581050.shtml"
+    },
+    "heilongjiang-round82-meilisi": {
+      "title": "2024年梅里斯达斡尔族区政府财政决算公开",
+      "publisher": "梅里斯达斡尔族区财政局",
+      "url": "https://www.mls.gov.cn/mls/c102602/202511/c02_591164.shtml"
+    },
+    "heilongjiang-round82-baiquan": {
+      "title": "2024年拜泉县政府财政决算公开",
+      "publisher": "拜泉县财政局",
+      "url": "https://www.baiquan.gov.cn/baiquan/2024p/202509/c02_581135.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230224,
+      "year": 2024,
+      "source": "heilongjiang-round82-tailai",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开表格工作表2.3、2.4，决算数列",
+      "budgetRevenueWan": 42630,
+      "taxRevenueWan": 23821,
+      "nonTaxRevenueWan": 18809,
+      "budgetExpenditureWan": 324693,
+      "note": "按县政府公布财政范围保守收录。"
+    },
+    {
+      "code": 230224,
+      "year": 2023,
+      "source": "heilongjiang-round82-tailai",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开表格工作表2.3、2.4，同期列",
+      "budgetRevenueWan": 42073,
+      "taxRevenueWan": 22656,
+      "nonTaxRevenueWan": 19417,
+      "budgetExpenditureWan": 321484,
+      "note": "同一2024决算表同期列。"
+    },
+    {
+      "code": 230227,
+      "year": 2024,
+      "source": "heilongjiang-round82-fuyu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3、2.4，决算数列，PDF第18、19页",
+      "budgetRevenueWan": 47892,
+      "taxRevenueWan": 15034,
+      "nonTaxRevenueWan": 32858,
+      "budgetExpenditureWan": 361652,
+      "note": "按县政府公布财政范围保守收录；报告与表格一致。"
+    },
+    {
+      "code": 230208,
+      "year": 2024,
+      "source": "heilongjiang-round82-meilisi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3、2.4，决算数列，PDF第13、14页",
+      "budgetRevenueWan": 14643,
+      "taxRevenueWan": 9568,
+      "nonTaxRevenueWan": 5075,
+      "budgetExpenditureWan": 197215,
+      "note": "按区政府公布财政范围保守收录。"
+    },
+    {
+      "code": 230231,
+      "year": 2024,
+      "source": "heilongjiang-round82-baiquan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3 PDF第24–25页、表2.4 PDF第26–27页，决算数列",
+      "budgetRevenueWan": 34237,
+      "taxRevenueWan": 10127,
+      "nonTaxRevenueWan": 24110,
+      "budgetExpenditureWan": 484586,
+      "note": "收入与支出均为县本级，支出不采用含下级支出的524859万元。"
+    }
+  ]
+}

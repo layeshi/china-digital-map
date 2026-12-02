@@ -1,0 +1,135 @@
+{
+  "sources": {
+    "ningxia-xingqing-decisions-2024-round30": {
+      "title": "2024年度兴庆区人民政府决算公开",
+      "publisher": "银川市兴庆区财政局",
+      "url": "http://www.xqq.gov.cn/zwgk/gkmn/czyjsjsgjf/zfjs_49123/2024_75858/202509/t20250910_5016772.html"
+    },
+    "ningxia-xixia-decisions-2024-round30": {
+      "title": "2024年西夏区人民政府决算公开",
+      "publisher": "银川市西夏区财政局",
+      "url": "http://www.ycxixia.gov.cn/zwgk/bmxxgkmn/xxqczj/fdzdgknr_48521/yjsgk_48863/zfjs_52140/202510/t20251013_5051761.html"
+    },
+    "ningxia-litong-decisions-2024-round30": {
+      "title": "2024年利通区政府决算公开",
+      "publisher": "吴忠市利通区财政局",
+      "url": "https://www.ltq.gov.cn/zwgk/zfxxgkml/czyjs/zfjs/2024/202509/t20250915_5022140.html"
+    },
+    "ningxia-yanchi-decisions-2024-round30": {
+      "title": "盐池县2024年度财政总决算公开",
+      "publisher": "盐池县财政局",
+      "url": "https://www.yanchi.gov.cn/xxgk/zfxxgkml/czgk/zfjs/2024n_75097/202509/t20250912_5019359.html"
+    },
+    "ningxia-qingtongxia-decisions-2024-round30": {
+      "title": "青铜峡市2024年财政决算公开",
+      "publisher": "青铜峡市财政局",
+      "url": "https://www.qtx.gov.cn/xxgk/zfxxgkml/czzj/zfjs/2024/202509/t20250923_5034275.html"
+    },
+    "ningxia-longde-decisions-2025-round30": {
+      "title": "隆德县2025年度财政决算公开",
+      "publisher": "隆德县财政局",
+      "url": "https://www.nxld.gov.cn/xxgk/zfxxgkml/czyjsjsgjf/czjs/2025/202609/t20260907_5335099.html"
+    },
+    "ningxia-pengyang-decisions-2024-round30": {
+      "title": "彭阳县本级2024年度政府总决算公示",
+      "publisher": "彭阳县财政局",
+      "url": "https://www.pengyang.gov.cn/xxgk_13872/zfxxgkml/czyjsjsgjf_1/zfyjs_68272/2024/202509/t20250908_5013200.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 640104,
+      "year": 2024,
+      "source": "ningxia-xingqing-decisions-2024-round30",
+      "locator": "表一第1页、表二末页，决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 115402,
+      "taxRevenueWan": 91609,
+      "nonTaxRevenueWan": 23793,
+      "budgetExpenditureWan": 393161,
+      "taxGrowthPct": 6.46,
+      "note": "兴庆区本级财政决算。"
+    },
+    {
+      "code": 640105,
+      "year": 2024,
+      "source": "ningxia-xixia-decisions-2024-round30",
+      "locator": "区本级财政决算报告第一部分、表一第1至2页、表二末页，决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 56794,
+      "taxRevenueWan": 38563,
+      "nonTaxRevenueWan": 18231,
+      "budgetExpenditureWan": 273899,
+      "taxGrowthPct": -6.18,
+      "note": "西夏区本级财政决算。2024年数含中关村创新创业科技园、公铁物流园移交企业在当年完成的县级税收3168万元。"
+    },
+    {
+      "code": 640302,
+      "year": 2024,
+      "source": "ningxia-litong-decisions-2024-round30",
+      "locator": "决算报告第2页及附件2报表01，2024年全区决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39042,
+      "taxRevenueWan": 29837,
+      "nonTaxRevenueWan": 9205,
+      "budgetExpenditureWan": 314222,
+      "taxGrowthPct": 7.9
+    },
+    {
+      "code": 640323,
+      "year": 2024,
+      "source": "ningxia-yanchi-decisions-2024-round30",
+      "locator": "报表01、02第1页，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 90918,
+      "taxRevenueWan": 66055,
+      "nonTaxRevenueWan": 24863,
+      "budgetExpenditureWan": 427170,
+      "taxGrowthPct": 0.6
+    },
+    {
+      "code": 640381,
+      "year": 2024,
+      "source": "ningxia-qingtongxia-decisions-2024-round30",
+      "locator": "财政总决算决算01、08、10表，青铜峡市合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 86221,
+      "taxRevenueWan": 59420,
+      "nonTaxRevenueWan": 26801,
+      "budgetExpenditureWan": 439375,
+      "note": "分级表的县级收入与全市收入合计一致，支出为包含乡级支出的全市合计。"
+    },
+    {
+      "code": 640423,
+      "year": 2024,
+      "source": "ningxia-longde-decisions-2025-round30",
+      "locator": "附件2报表01、附件3报表02，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 12150,
+      "taxRevenueWan": 7256,
+      "nonTaxRevenueWan": 4894,
+      "budgetExpenditureWan": 330349,
+      "note": "2025年决算所列2024年决算数。2024年经济运行简析的收入三项相同，早于决算披露的支出比决算少1万元。"
+    },
+    {
+      "code": 640425,
+      "year": 2024,
+      "source": "ningxia-pengyang-decisions-2024-round30",
+      "locator": "附件2财政总决算J01表、附件1-2表1和表2，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36320,
+      "taxRevenueWan": 28129,
+      "nonTaxRevenueWan": 8191,
+      "budgetExpenditureWan": 460031,
+      "taxGrowthPct": -0.78,
+      "note": "附表3将全县财政收支列为本级，下级补助为空。"
+    }
+  ]
+}

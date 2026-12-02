@@ -1,0 +1,130 @@
+{
+  "sources": {
+    "gongshu-fiscal-decisions-2024": {
+      "title": "拱墅区2024年决算和2025年上半年预算执行情况的报告",
+      "publisher": "杭州市拱墅区财政局",
+      "url": "https://www.gongshu.gov.cn/art/2025/9/10/art_1229462011_4403464.html"
+    },
+    "gongshu-fiscal-decisions-2023": {
+      "title": "拱墅区2023年决算和2024年上半年预算执行情况的报告",
+      "publisher": "杭州市拱墅区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2096/site/attach/0/7f46ed7994244e6f908bae74bd219007.pdf"
+    },
+    "xiaoshan-fiscal-decisions-2024": {
+      "title": "2024年萧山区政府决算公开",
+      "publisher": "杭州市萧山区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2243/site/attach/0/e268225fd49f484a9dead550e7b36368.pdf"
+    },
+    "yuhang-fiscal-decisions-2024": {
+      "title": "余杭区2024年全区一般公共预算决算表",
+      "publisher": "杭州市余杭区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/e0f3363cfd9242b0b42c6b25bef84635.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330105,
+      "year": 2023,
+      "source": "gongshu-fiscal-decisions-2023",
+      "locator": "2023年决算第一节第（四）项、表1和表5",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1991753,
+      "note": "按原表万元决算数。",
+      "budgetExpenditureWan": 1322296,
+      "taxRevenueWan": 1876141,
+      "nonTaxRevenueWan": 115612
+    },
+    {
+      "code": 330109,
+      "year": 2023,
+      "source": "xiaoshan-fiscal-decisions-2024",
+      "locator": "全区收入决算表2023年决算数（PDF第16页）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 3320021,
+      "note": "按原表万元决算数。",
+      "taxRevenueWan": 2804776,
+      "nonTaxRevenueWan": 515245
+    },
+    {
+      "code": 330109,
+      "year": 2023,
+      "source": "xiaoshan-fiscal-decisions-2024",
+      "locator": "区级一般公共预算收入决算表2023年决算数（PDF第32页）",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 2853466,
+      "note": "按原表万元决算数。",
+      "taxRevenueWan": 2338221,
+      "nonTaxRevenueWan": 515245
+    },
+    {
+      "code": 330110,
+      "year": 2023,
+      "source": "yuhang-fiscal-decisions-2024",
+      "locator": "表一、二，2023年决算数（PDF第1、2页）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 4166800,
+      "note": "按原表万元决算数。",
+      "budgetExpenditureWan": 3513830,
+      "taxRevenueWan": 3987717,
+      "nonTaxRevenueWan": 179083
+    },
+    {
+      "code": 330105,
+      "year": 2024,
+      "source": "gongshu-fiscal-decisions-2024",
+      "locator": "2024年决算第一节第（四）、（五）项；同值明细表见预算执行附件表一至三",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1790632,
+      "note": "采用全区一般公共预算总支出决算（含转移支付补助实际支出）。区财政局公开的预算执行附表与决算同值：https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2096/site/attach/0/4463dcb5fd7747b688529f9c1509883e.pdf",
+      "budgetExpenditureWan": 1414737,
+      "taxRevenueWan": 1649105,
+      "nonTaxRevenueWan": 141527,
+      "taxGrowthPct": -12.1
+    },
+    {
+      "code": 330109,
+      "year": 2024,
+      "source": "xiaoshan-fiscal-decisions-2024",
+      "locator": "全区一般公共预算收入、支出决算表（PDF第16、17页）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 3226093,
+      "note": "按原表万元决算数。",
+      "budgetExpenditureWan": 3343582,
+      "taxRevenueWan": 2800163,
+      "nonTaxRevenueWan": 425930
+    },
+    {
+      "code": 330109,
+      "year": 2024,
+      "source": "xiaoshan-fiscal-decisions-2024",
+      "locator": "区级一般公共预算收入、支出决算表（PDF第32、33页）",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 2823666,
+      "note": "按原表万元决算数。",
+      "budgetExpenditureWan": 3035808,
+      "taxRevenueWan": 2397736,
+      "nonTaxRevenueWan": 425930
+    },
+    {
+      "code": 330110,
+      "year": 2024,
+      "source": "yuhang-fiscal-decisions-2024",
+      "locator": "表一、二，2024年决算数（PDF第1、2页）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 4292800,
+      "note": "按原表万元决算数。",
+      "budgetExpenditureWan": 3675595,
+      "taxRevenueWan": 3905649,
+      "nonTaxRevenueWan": 387151,
+      "taxGrowthPct": -2.06
+    }
+  ]
+}

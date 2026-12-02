@@ -1,0 +1,246 @@
+{
+  "sources": {
+    "zhangye-ganzhou24-round26": {
+      "title": "甘州区2024年财政决算草案",
+      "publisher": "甘州区财政局",
+      "url": "http://www.gsgz.gov.cn/jjgz/tzgg/202509/t20250924_1457672.html"
+    },
+    "zhangye-sunan24-round26": {
+      "title": "肃南县2024年政府决算公开说明",
+      "publisher": "肃南县财政局",
+      "url": "http://www.gssn.gov.cn/zfxgk/fdzdgknr/jczwgkbzml/czyjs_6942/zfczyjsjsgjf/202508/t20250829_1445945.html"
+    },
+    "zhangye-sunan25-round26": {
+      "title": "肃南县2025年政府决算公开说明",
+      "publisher": "肃南县财政局",
+      "url": "http://www.gssn.gov.cn/zfxgk/fdzdgknr/jczwgkbzml/czyjs_6942/zfczyjsjsgjf/202608/t20260827_1579445.html"
+    },
+    "zhangye-minle24-round26": {
+      "title": "民乐县2024年财政决算草案",
+      "publisher": "民乐县财政局",
+      "url": "http://www.gsml.gov.cn/zfxxgk/fdzdgknr/jczwgkbzml/czyjs/2025ys/202508/t20250828_1445142.html"
+    },
+    "zhangye-minle25-round26": {
+      "title": "民乐县2025年财政决算草案",
+      "publisher": "民乐县财政局",
+      "url": "http://www.gsml.gov.cn/zfxxgk/fdzdgknr/jczwgkbzml/czyjs/2026ys/202608/t20260819_1576261.html"
+    },
+    "zhangye-linze24-round26": {
+      "title": "临泽县2024年财政总决算",
+      "publisher": "临泽县财政局",
+      "url": "http://www.gslz.gov.cn/zfxxgk/fdzdgknr/jczwgkly/czyjs/xjczjs/202509/t20250909_1449909.html"
+    },
+    "zhangye-gaotai24-round26": {
+      "title": "高台县2024年政府决算公开",
+      "publisher": "高台县财政局",
+      "url": "http://www.gaotai.gov.cn/zfxxgk/fdzdgknr/sgjfjyjs/xjczjjs/202511/t20251114_1476942.html"
+    },
+    "zhangye-gaotai25-round26": {
+      "title": "高台县2025年政府决算公开",
+      "publisher": "高台县财政局",
+      "url": "http://www.gaotai.gov.cn/zfxxgk/fdzdgknr/sgjfjyjs/xjczjjs/202608/t20260820_1576885.html"
+    },
+    "zhangye-shandan24-round26": {
+      "title": "关于山丹县2024年财政决算（草案）和2025年上半年财政预算执行情况的报告",
+      "publisher": "山丹县财政局",
+      "url": "https://www.shandan.gov.cn/zfxxgk/fdzdgknr/jczwgkbzml/czyjs/czyjsjsgjf/202509/t20250915_1452974.html"
+    },
+    "zhangye-shandan25-round26": {
+      "title": "关于山丹县2025年财政决算（草案）和2026年上半年财政预算执行的报告",
+      "publisher": "山丹县财政局",
+      "url": "https://www.shandan.gov.cn/zfxxgk/fdzdgknr/jczwgkbzml/czyjs/czyjsjsgjf/202607/t20260731_1569621.html"
+    },
+    "zhangye-linze-run25-round26": {
+      "title": "2025全县财政运行情况",
+      "publisher": "临泽县财政局",
+      "url": "http://www.gslz.gov.cn/zfxxgk/fdzdgknr/qtfdzdgknr/sgjfjysxx/czszxx/202601/t20260129_1504334.html"
+    },
+    "zhangye-zhangye24-round26": {
+      "title": "关于2024年市级财政决算草案和2025年以来全市财政预算执行情况的报告",
+      "publisher": "张掖市财政局",
+      "url": "https://www.zhangye.gov.cn/zyszfxxgk/fdzdgknr_5657/sgjfjysxx/sjczyjsjsgjf/202509/t20250905_1449207.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620702,
+      "year": 2024,
+      "source": "zhangye-ganzhou24-round26",
+      "locator": "人大报告附表《甘州区2024年一般公共财政决算收支总表》，公共决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 127298,
+      "taxRevenueWan": 53446,
+      "nonTaxRevenueWan": 73852,
+      "budgetExpenditureWan": 455705
+    },
+    {
+      "code": 620721,
+      "year": 2024,
+      "source": "zhangye-sunan24-round26",
+      "locator": "附件1财政决算报告第一部分与附件6一般公共预算收支决算总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 34011,
+      "taxRevenueWan": 17222,
+      "nonTaxRevenueWan": 16789,
+      "budgetExpenditureWan": 191559,
+      "taxGrowthPct": 23.08
+    },
+    {
+      "code": 620721,
+      "year": 2023,
+      "source": "zhangye-sunan24-round26",
+      "locator": "附件6一般公共预算收支和支出决算表的上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 31866,
+      "taxRevenueWan": 13992,
+      "nonTaxRevenueWan": 17874,
+      "budgetExpenditureWan": 186376
+    },
+    {
+      "code": 620721,
+      "year": 2025,
+      "source": "zhangye-sunan25-round26",
+      "locator": "附件6一般公共预算收支决算总表及支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36341,
+      "taxRevenueWan": 20896,
+      "nonTaxRevenueWan": 15445,
+      "budgetExpenditureWan": 201593
+    },
+    {
+      "code": 620722,
+      "year": 2024,
+      "source": "zhangye-minle24-round26",
+      "locator": "人大主任会附表1-1和表1-2的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 37774,
+      "taxRevenueWan": 18910,
+      "nonTaxRevenueWan": 18864,
+      "budgetExpenditureWan": 313996,
+      "taxGrowthPct": 28.74
+    },
+    {
+      "code": 620722,
+      "year": 2023,
+      "source": "zhangye-minle24-round26",
+      "locator": "人大主任会附表1-1和表1-2上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35116,
+      "taxRevenueWan": 14688,
+      "nonTaxRevenueWan": 20428,
+      "budgetExpenditureWan": 296160
+    },
+    {
+      "code": 620722,
+      "year": 2025,
+      "source": "zhangye-minle25-round26",
+      "locator": "人大主任会附表1-1和表1-2的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 41723,
+      "taxRevenueWan": 18363,
+      "nonTaxRevenueWan": 23360,
+      "budgetExpenditureWan": 276168,
+      "taxGrowthPct": -2.89
+    },
+    {
+      "code": 620723,
+      "year": 2024,
+      "source": "zhangye-linze24-round26",
+      "locator": "财政总决算工作簿L01、L02全县录入表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 30052,
+      "taxRevenueWan": 16117,
+      "nonTaxRevenueWan": 13935,
+      "budgetExpenditureWan": 247907,
+      "note": "与全年执行报告的收入及分项一致，支出取决算数247907万元。执行报告中的支出为248936万元。",
+      "taxGrowthPct": 9.6
+    },
+    {
+      "code": 620724,
+      "year": 2024,
+      "source": "zhangye-gaotai24-round26",
+      "locator": "压缩包第3、5件一般公共预算收入及支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 30225,
+      "taxRevenueWan": 15550,
+      "nonTaxRevenueWan": 14675,
+      "budgetExpenditureWan": 250757,
+      "taxGrowthPct": 8.76
+    },
+    {
+      "code": 620724,
+      "year": 2025,
+      "source": "zhangye-gaotai25-round26",
+      "locator": "压缩包第3、5件一般公共预算收入及支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 32227,
+      "taxRevenueWan": 14268,
+      "nonTaxRevenueWan": 17959,
+      "budgetExpenditureWan": 236357,
+      "taxGrowthPct": -8.24
+    },
+    {
+      "code": 620725,
+      "year": 2024,
+      "source": "zhangye-shandan24-round26",
+      "locator": "决算报告第一部分一般公共预算收支决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39765,
+      "taxRevenueWan": 20193,
+      "nonTaxRevenueWan": 19572,
+      "budgetExpenditureWan": 294714,
+      "taxGrowthPct": -9.26
+    },
+    {
+      "code": 620725,
+      "year": 2025,
+      "source": "zhangye-shandan25-round26",
+      "locator": "决算报告第一部分一般公共预算收支决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 42923,
+      "taxRevenueWan": 20380,
+      "nonTaxRevenueWan": 22543,
+      "budgetExpenditureWan": 264452,
+      "taxGrowthPct": 0.93
+    },
+    {
+      "code": 620723,
+      "year": 2025,
+      "source": "zhangye-linze-run25-round26",
+      "locator": "全年财政运行第一部分一般公共预算收支情况",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 32319,
+      "taxRevenueWan": 18103,
+      "nonTaxRevenueWan": 14216,
+      "budgetExpenditureWan": 228745,
+      "note": "税额来自全年执行报告，支出保留同一来源的执行数。",
+      "taxGrowthPct": 12.32
+    },
+    {
+      "code": 620700,
+      "year": 2024,
+      "source": "zhangye-zhangye24-round26",
+      "locator": "决算报告第一部分，市级一般公共预算收支",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 63770,
+      "taxRevenueWan": 29734,
+      "nonTaxRevenueWan": 34036,
+      "budgetExpenditureWan": 305584,
+      "taxGrowthPct": 11.9
+    }
+  ]
+}

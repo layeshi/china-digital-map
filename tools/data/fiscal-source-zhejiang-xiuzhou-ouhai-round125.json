@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "zhejiang-round125-xiuzhou": {
+      "title": "关于嘉兴市秀洲区2024年财政总决算和区级财政决算情况的报告",
+      "publisher": "嘉兴市秀洲区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3241/site/attach/0/4bbf016cdd2c4ad5a8a14041835998a5.pdf"
+    },
+    "zhejiang-round125-ouhai": {
+      "title": "关于温州市瓯海区2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "温州市瓯海区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1827/site/attach/0/c2d97fe097af4024b2a18d59c86c5963.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330411,
+      "year": 2024,
+      "source": "zhejiang-round125-xiuzhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、附件2，PDF第14、16页，2024年决算数列",
+      "budgetRevenueWan": 453289,
+      "taxRevenueWan": 409977,
+      "nonTaxRevenueWan": 43312,
+      "budgetExpenditureWan": 546666,
+      "note": "报告明确全区口径；附件1、2的本级收入、支出合计与报告全区合计一致，不混用附件4区本级支出。"
+    },
+    {
+      "code": 330411,
+      "year": 2023,
+      "source": "zhejiang-round125-xiuzhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、附件2，PDF第14、16页，2023年决算数列",
+      "budgetRevenueWan": 423242,
+      "taxRevenueWan": 370107,
+      "nonTaxRevenueWan": 53135,
+      "budgetExpenditureWan": 502232,
+      "note": "同一全区财政决算表的2023年决算对照列。"
+    },
+    {
+      "code": 330304,
+      "year": 2024,
+      "source": "zhejiang-round125-ouhai",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表1、附表2，PDF第25、27页，2024年执行数列",
+      "budgetRevenueWan": 429015,
+      "taxRevenueWan": 311244,
+      "nonTaxRevenueWan": 117771,
+      "budgetExpenditureWan": 734873,
+      "note": "报告明确为全区财政；支出取区级合计而非其中本级640484万元。"
+    }
+  ]
+}

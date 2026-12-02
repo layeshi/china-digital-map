@@ -1,0 +1,110 @@
+{
+  "sources": {
+    "zhejiang-round126-yongjia": {
+      "title": "永嘉县2024年一般公共预算收支执行情况表",
+      "publisher": "永嘉县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1829/site/attach/0/ff11e11b7eb54e72ba1eccdd39331ee0.pdf"
+    },
+    "zhejiang-round126-cangnan": {
+      "title": "关于苍南县2024年全县和县级预算执行情况和2025年预算草案的报告",
+      "publisher": "苍南县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1831/site/attach/0/aad4bc5eb8fa4457bd20aefeb97663df.pdf"
+    },
+    "zhejiang-round126-wencheng": {
+      "title": "关于文成县2024年预算执行情况及2025年预算草案的报告",
+      "publisher": "文成县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2647/site/attach/0/82536bd4f8f743a0b89136f13ac8f0cd.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330324,
+      "year": 2024,
+      "source": "zhejiang-round126-yongjia",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2024年一般公共预算收入执行情况》，PDF第1页，执行数列",
+      "budgetRevenueWan": 409505,
+      "taxRevenueWan": 341966,
+      "nonTaxRevenueWan": 67539,
+      "note": "全县财政收入全年执行数；同附件支出955739万元剔除了4500万元一般债券安排的支出，暂不录入支出，待查完整支出原表。"
+    },
+    {
+      "code": 330324,
+      "year": 2023,
+      "source": "zhejiang-round126-yongjia",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2024年一般公共预算收入执行情况》，PDF第1页，上年执行数列",
+      "budgetRevenueWan": 408747,
+      "taxRevenueWan": 346076,
+      "nonTaxRevenueWan": 62671,
+      "note": "全县财政上一年全年执行数；同附件支出剔除了21366万元一般债券安排的支出，暂不录入支出。"
+    },
+    {
+      "code": 330327,
+      "year": 2024,
+      "source": "zhejiang-round126-cangnan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "报告第一部分第1–2页，全县一般公共预算收支执行情况",
+      "budgetRevenueWan": 338021,
+      "taxRevenueWan": 248011,
+      "nonTaxRevenueWan": 90010,
+      "budgetExpenditureWan": 1066188,
+      "note": "2024年全县预算执行数；后续政府决算草案报告确认收入及税收与执行数一致，但只按亿元披露。"
+    },
+    {
+      "code": 330328,
+      "year": 2024,
+      "source": "zhejiang-round126-wencheng",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全县一般公共预算收入、支出执行表，PDF第17、19页，1–12月执行数列",
+      "budgetRevenueWan": 107498,
+      "taxRevenueWan": 69001,
+      "nonTaxRevenueWan": 38497,
+      "budgetExpenditureWan": 533697,
+      "note": "全县财政执行数；县级财政另列，不能把全县收入与县级支出混配。"
+    },
+    {
+      "code": 330328,
+      "year": 2024,
+      "source": "zhejiang-round126-wencheng",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "县级一般公共预算收入、支出执行表，PDF第18、20页，1–12月执行数列",
+      "budgetRevenueWan": 107075,
+      "taxRevenueWan": 69001,
+      "nonTaxRevenueWan": 38074,
+      "budgetExpenditureWan": 452775,
+      "note": "县级财政执行数，收入和支出同为县级，税收与全县相同、非税和支出不同。"
+    },
+    {
+      "code": 330328,
+      "year": 2023,
+      "source": "zhejiang-round126-wencheng",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全县一般公共预算收入、支出执行表，PDF第17、19页，上年同期数列",
+      "budgetRevenueWan": 114704,
+      "taxRevenueWan": 73617,
+      "nonTaxRevenueWan": 41087,
+      "budgetExpenditureWan": 539833,
+      "note": "全县财政上年同期全年执行对照，2024年收入增长说明提及同口径调整，跨年比较须关注。"
+    },
+    {
+      "code": 330328,
+      "year": 2023,
+      "source": "zhejiang-round126-wencheng",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "县级一般公共预算收入、支出执行表，PDF第18、20页，上年同期数列",
+      "budgetRevenueWan": 113990,
+      "taxRevenueWan": 73617,
+      "nonTaxRevenueWan": 40373,
+      "budgetExpenditureWan": 450566,
+      "note": "县级财政上年同期全年执行对照；与全县分开保存。"
+    }
+  ]
+}

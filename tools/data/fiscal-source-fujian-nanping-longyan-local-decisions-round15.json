@@ -1,0 +1,424 @@
+{
+  "sources": {
+    "fujian-local-yanping-final": {
+      "title": "延平区2024年政府决算及附表",
+      "publisher": "延平区财政局",
+      "url": "https://www.ypzf.gov.cn/cms/html/npsypqrmzf/2025-09-22/427832538.html"
+    },
+    "fujian-local-jianyang-final": {
+      "title": "建阳区2024年政府决算及附表",
+      "publisher": "建阳区财政局",
+      "url": "https://www.fjjy.gov.cn/cms/html/jyqrmzf/2025-09-02/235126371.html"
+    },
+    "fujian-local-shunchang-final": {
+      "title": "顺昌县2024年政府决算及附表",
+      "publisher": "顺昌县财政局",
+      "url": "http://www.fjsc.gov.cn/cms/html/scxrmzf/2025-08-18/210017525.html"
+    },
+    "fujian-local-pucheng-final": {
+      "title": "浦城县2024年政府决算及附表",
+      "publisher": "浦城县财政局",
+      "url": "https://www.pc.gov.cn/cms/html/pcxrmzf/2025-09-11/2038753.html"
+    },
+    "fujian-local-guangze-final": {
+      "title": "光泽县2024年政府决算及附表",
+      "publisher": "光泽县财政局",
+      "url": "https://www.guangze.gov.cn/cms/html/gzxrmzf/2025-09-10/2088616987.html"
+    },
+    "fujian-local-songxi-final": {
+      "title": "松溪县2024年政府决算及附表",
+      "publisher": "松溪县财政局",
+      "url": "https://www.songxi.gov.cn/cms/html/sxxrmzf/2025-09-05/2106979740.html"
+    },
+    "fujian-local-zhenghe-final": {
+      "title": "政和县2024年政府决算及附表",
+      "publisher": "政和县财政局",
+      "url": "https://zhenghe.gov.cn/cms/html/zhxrmzf/2025-09-10/1779592321.html"
+    },
+    "fujian-local-shaowu-final": {
+      "title": "邵武市2024年政府决算及附表",
+      "publisher": "邵武市财政局",
+      "url": "https://www.shaowu.gov.cn/cms/html/swsrmzf/2025-08-21/967601753.html"
+    },
+    "fujian-local-wuyishan-final": {
+      "title": "武夷山市2024年政府决算及附表",
+      "publisher": "武夷山市财政局",
+      "url": "https://www.wys.gov.cn/cms/html/wyssrmzf/2025-09-12/2136195352.html"
+    },
+    "fujian-local-jianou-final": {
+      "title": "建瓯市2024年政府决算及附表",
+      "publisher": "建瓯市财政局",
+      "url": "http://www.jo.gov.cn/cms/html/joszfwz/2025-09-17/615528326.html"
+    },
+    "fujian-local-xinluo-report-final": {
+      "title": "新罗区2024年政府决算及附表",
+      "publisher": "新罗区财政局",
+      "url": "http://www.fjxinluo.gov.cn/xxgk/zdxxgk/czzj/qjyjs/zfjsg/202509/t20250918_2245137.htm"
+    },
+    "fujian-local-changting-report-final": {
+      "title": "长汀县2024年政府决算及附表",
+      "publisher": "长汀县财政局",
+      "url": "http://www.changting.gov.cn/xxgk/zjxx/czjs/zfjsgk/2024/202509/t20250915_2244453.htm"
+    },
+    "fujian-local-wuping-report-final": {
+      "title": "武平县2024年政府决算及附表",
+      "publisher": "武平县财政局",
+      "url": "https://www.wp.gov.cn/zwgk/ztzl/yjsgkzl/zfyjs/zfjsgk/202509/t20250901_2241420.htm"
+    },
+    "fujian-local-liancheng-report-final": {
+      "title": "连城县2024年政府决算及附表",
+      "publisher": "连城县财政局",
+      "url": "http://www.fjlylc.gov.cn/xxgk/zdxxgk/czzj/zfyjs/zfjs/202509/t20250919_2245449.htm"
+    },
+    "fujian-local-zhangping-final": {
+      "title": "漳平市2024年政府决算及附表",
+      "publisher": "漳平市财政局",
+      "url": "http://www.zp.gov.cn/zwgk/zdxxgk/czzj/bsyjs/zfjsgk/202508/t20250814_2235828.htm"
+    },
+    "fujian-local-pucheng-report-final": {
+      "title": "关于浦城县2024年财政决算（草案）和2025年上半年预算执行情况的报告",
+      "publisher": "浦城县财政局",
+      "url": "https://www.pc.gov.cn/cms/html/pcxrmzf/2025-09-11/416940770.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 350702,
+      "year": 2024,
+      "source": "fujian-local-yanping-final",
+      "locator": "财政决算报告附表一、三，全区一般公共预算收入及含专款支出",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 89022,
+      "taxRevenueWan": 47063,
+      "nonTaxRevenueWan": 41959,
+      "budgetExpenditureWan": 317452,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350703,
+      "year": 2024,
+      "source": "fujian-local-jianyang-final",
+      "locator": "财政决算收支附件压缩包内《财政决算公开数据表》附表1、2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 148065,
+      "taxRevenueWan": 64720,
+      "nonTaxRevenueWan": 83345,
+      "budgetExpenditureWan": 362049,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350721,
+      "year": 2024,
+      "source": "fujian-local-shunchang-final",
+      "locator": "政府决算公开表附表1、2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 68696,
+      "taxRevenueWan": 35109,
+      "nonTaxRevenueWan": 33587,
+      "budgetExpenditureWan": 246026,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350722,
+      "year": 2024,
+      "source": "fujian-local-pucheng-final",
+      "locator": "财政决算收支情况附件内一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 82954,
+      "taxRevenueWan": 51242,
+      "nonTaxRevenueWan": 31712,
+      "budgetExpenditureWan": 391426,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350723,
+      "year": 2024,
+      "source": "fujian-local-guangze-final",
+      "locator": "政府决算公开附件第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 57221,
+      "taxRevenueWan": 28827,
+      "nonTaxRevenueWan": 28394,
+      "budgetExpenditureWan": 246656,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350724,
+      "year": 2024,
+      "source": "fujian-local-songxi-final",
+      "locator": "政府决算附件第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35805,
+      "taxRevenueWan": 22190,
+      "nonTaxRevenueWan": 13615,
+      "budgetExpenditureWan": 209317,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350725,
+      "year": 2024,
+      "source": "fujian-local-zhenghe-final",
+      "locator": "附件1财政决算收支表第1、2表的本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48723,
+      "taxRevenueWan": 27636,
+      "nonTaxRevenueWan": 21087,
+      "budgetExpenditureWan": 252854,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350781,
+      "year": 2024,
+      "source": "fujian-local-shaowu-final",
+      "locator": "附件1内《2024年决算公开表》附表1、2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 144366,
+      "taxRevenueWan": 77982,
+      "nonTaxRevenueWan": 66384,
+      "budgetExpenditureWan": 425523,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350782,
+      "year": 2024,
+      "source": "fujian-local-wuyishan-final",
+      "locator": "附件1财政决算有关报表附表1、2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 111124,
+      "taxRevenueWan": 60245,
+      "nonTaxRevenueWan": 50879,
+      "budgetExpenditureWan": 389316,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350783,
+      "year": 2024,
+      "source": "fujian-local-jianou-final",
+      "locator": "财政决算公开原件附表1、2，PDF第6、7页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 124498,
+      "taxRevenueWan": 63467,
+      "nonTaxRevenueWan": 61031,
+      "budgetExpenditureWan": 380473,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350802,
+      "year": 2024,
+      "source": "fujian-local-xinluo-report-final",
+      "locator": "附件5决算收支表第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 216757,
+      "taxRevenueWan": 140242,
+      "nonTaxRevenueWan": 76515,
+      "budgetExpenditureWan": 454922,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350821,
+      "year": 2024,
+      "source": "fujian-local-changting-report-final",
+      "locator": "政府决算工作簿一般公共预算收入、支出附表第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 123620,
+      "taxRevenueWan": 93946,
+      "nonTaxRevenueWan": 29674,
+      "budgetExpenditureWan": 417610,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350824,
+      "year": 2024,
+      "source": "fujian-local-wuping-report-final",
+      "locator": "附件2决算收支表第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 80041,
+      "taxRevenueWan": 45887,
+      "nonTaxRevenueWan": 34154,
+      "budgetExpenditureWan": 355888,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350825,
+      "year": 2024,
+      "source": "fujian-local-liancheng-report-final",
+      "locator": "政府决算工作簿附表4-1、4-2，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 75599,
+      "taxRevenueWan": 35950,
+      "nonTaxRevenueWan": 39649,
+      "budgetExpenditureWan": 341170,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350881,
+      "year": 2024,
+      "source": "fujian-local-zhangping-final",
+      "locator": "附件1政府决算工作簿第1、2表的收支小计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 92807,
+      "taxRevenueWan": 54810,
+      "nonTaxRevenueWan": 37997,
+      "budgetExpenditureWan": 313146,
+      "note": "全辖决算数，地方一般公共预算收入与支出均和福建统计年鉴2025对应行一致。"
+    },
+    {
+      "code": 350723,
+      "year": 2024,
+      "source": "fujian-local-guangze-final",
+      "locator": "政府决算公开附件第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 57221,
+      "taxRevenueWan": 28827,
+      "nonTaxRevenueWan": 28394,
+      "budgetExpenditureWan": 190876,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350781,
+      "year": 2024,
+      "source": "fujian-local-shaowu-final",
+      "locator": "附件1决算公开表第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 130519,
+      "taxRevenueWan": 64135,
+      "nonTaxRevenueWan": 66384,
+      "budgetExpenditureWan": 387425,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350783,
+      "year": 2024,
+      "source": "fujian-local-jianou-final",
+      "locator": "财政决算公开原件附表3、4，PDF第8、9页",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 97946,
+      "taxRevenueWan": 36915,
+      "nonTaxRevenueWan": 61031,
+      "budgetExpenditureWan": 339820,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350802,
+      "year": 2024,
+      "source": "fujian-local-xinluo-report-final",
+      "locator": "附件5本级一般公共预算收支表第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 124794,
+      "taxRevenueWan": 48279,
+      "nonTaxRevenueWan": 76515,
+      "budgetExpenditureWan": 421336,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350821,
+      "year": 2024,
+      "source": "fujian-local-changting-report-final",
+      "locator": "政府决算工作簿本级一般公共预算收支附表第3、4表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 123620,
+      "taxRevenueWan": 93946,
+      "nonTaxRevenueWan": 29674,
+      "budgetExpenditureWan": 391123,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350825,
+      "year": 2024,
+      "source": "fujian-local-liancheng-report-final",
+      "locator": "政府决算工作簿附表4-3、4-4，2024年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 63253,
+      "taxRevenueWan": 23604,
+      "nonTaxRevenueWan": 39649,
+      "budgetExpenditureWan": 308274,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350881,
+      "year": 2024,
+      "source": "fujian-local-zhangping-final",
+      "locator": "附件1政府决算工作簿第3、4表的本级收支小计",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 74603,
+      "taxRevenueWan": 36606,
+      "nonTaxRevenueWan": 37997,
+      "budgetExpenditureWan": 292320,
+      "note": "原决算表列示的政府本级范围。"
+    },
+    {
+      "code": 350702,
+      "year": 2023,
+      "source": "fujian-local-yanping-final",
+      "locator": "财政决算报告附表一、三，上年同期完成数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 88469,
+      "taxRevenueWan": 43628,
+      "nonTaxRevenueWan": 44841,
+      "budgetExpenditureWan": 322426,
+      "note": "正式财政报告或附表列示的上年同口径对照。"
+    },
+    {
+      "code": 350722,
+      "year": 2023,
+      "source": "fujian-local-pucheng-report-final",
+      "locator": "决算报告附表内2024年一般公共预算收支表的2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 81865,
+      "taxRevenueWan": 46058,
+      "nonTaxRevenueWan": 35807,
+      "budgetExpenditureWan": 355386,
+      "note": "正式财政报告或附表列示的上年同口径对照。"
+    },
+    {
+      "code": 350825,
+      "year": 2023,
+      "source": "fujian-local-liancheng-report-final",
+      "locator": "决算工作簿附表4-1、4-2右侧2023年决算对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 96625,
+      "taxRevenueWan": 44618,
+      "nonTaxRevenueWan": 52007,
+      "budgetExpenditureWan": 307483,
+      "note": "正式财政报告或附表列示的上年同口径对照。"
+    },
+    {
+      "code": 350825,
+      "year": 2023,
+      "source": "fujian-local-liancheng-report-final",
+      "locator": "决算工作簿附表4-3、4-4右侧2023年本级决算对照列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 81139,
+      "taxRevenueWan": 29132,
+      "nonTaxRevenueWan": 52007,
+      "budgetExpenditureWan": 275289,
+      "note": "正式财政报告或附表列示的上年同口径对照。"
+    }
+  ]
+}

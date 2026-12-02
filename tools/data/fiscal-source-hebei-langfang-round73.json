@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "hebei-round73-guan": {
+      "title": "固安县2024年总决算公开",
+      "publisher": "固安县财政局",
+      "url": "http://xxgk.guan.gov.cn:88/index.do?templet=content_new&id=%7B0A2D995B-FFFF-FFFF-EC49-197000000010%7D"
+    },
+    "hebei-round73-yongqing": {
+      "title": "永清县2024年总决算",
+      "publisher": "永清县财政局",
+      "url": "https://www.yongqing.gov.cn/yusuan/ys81/33404.html"
+    },
+    "hebei-round73-dacheng": {
+      "title": "大城县2024年政府决算公开",
+      "publisher": "大城县财政局",
+      "url": "https://www.dacheng.gov.cn/doc/003/000/713/00300071358_f498641e.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 131022,
+      "year": 2024,
+      "source": "hebei-round73-guan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第4–5页",
+      "budgetRevenueWan": 360189,
+      "taxRevenueWan": 222476,
+      "nonTaxRevenueWan": 137713,
+      "budgetExpenditureWan": 539578,
+      "note": "按政府公布的县财政范围保守收录。收入及支出与省统计年鉴对应县行一致。"
+    },
+    {
+      "code": 131022,
+      "year": 2023,
+      "source": "hebei-round73-guan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年政府决算公开报表§1、§2，去年同期列，PDF第4–5页",
+      "budgetRevenueWan": 369747,
+      "taxRevenueWan": 182381,
+      "nonTaxRevenueWan": 187366,
+      "budgetExpenditureWan": 520018,
+      "note": "按政府公布的县财政范围保守收录。"
+    },
+    {
+      "code": 131023,
+      "year": 2024,
+      "source": "hebei-round73-yongqing",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 152204,
+      "taxRevenueWan": 66012,
+      "nonTaxRevenueWan": 86192,
+      "budgetExpenditureWan": 482539,
+      "note": "按政府公布的县财政范围保守收录。收入及支出与省统计年鉴对应县行一致。同公开页决算报告明确所列152204万元为县级一般公共预算收入。"
+    },
+    {
+      "code": 131025,
+      "year": 2024,
+      "source": "hebei-round73-dacheng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开表§1收入PDF第5页、§2支出第6–7页，决算数列",
+      "budgetRevenueWan": 110292,
+      "taxRevenueWan": 59304,
+      "nonTaxRevenueWan": 50988,
+      "budgetExpenditureWan": 295499,
+      "note": "按政府公布的县财政范围保守收录。收入及支出与省统计年鉴对应县行一致。"
+    }
+  ]
+}

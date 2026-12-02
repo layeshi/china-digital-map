@@ -1,0 +1,100 @@
+{
+  "sources": {
+    "anhui-round287-gc2023": {
+      "url": "https://www.ahgc.gov.cn/file_cz/2/202411/20241125c227ce4aff974a7688903c683af44178.pdf",
+      "publisher": "池州市贵池区财政局",
+      "title": "池州市贵池区2023年政府决算公开"
+    },
+    "anhui-round287-gc2024": {
+      "url": "https://www.ahgc.gov.cn/file_cz/2/202512/202512169697604f177b43b4990cf3983fd427fb.pdf",
+      "publisher": "池州市贵池区财政局",
+      "title": "池州市贵池区2024年政府决算公开"
+    },
+    "anhui-round287-gc2025": {
+      "url": "https://www.ahgc.gov.cn/OpennessContent/show/1763982.html",
+      "publisher": "池州市贵池区财政局",
+      "title": "池州市贵池区2025年政府决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 341702,
+      "year": 2023,
+      "source": "anhui-round287-gc2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第22、29页，全区收支决算数",
+      "note": "区财政报告所称全区，含区本级及分税制街道等下级财政。市级园区和风景区的财政边界待核。",
+      "taxRevenueWan": 217206,
+      "nonTaxRevenueWan": 65052,
+      "budgetRevenueWan": 282258,
+      "budgetExpenditureWan": 534039
+    },
+    {
+      "code": 341702,
+      "year": 2023,
+      "source": "anhui-round287-gc2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第72、73页，区本级收支决算数",
+      "note": "区本级财政决算，表中镇街上解等单列，未计入本地一般公共预算收入。",
+      "taxRevenueWan": 168309,
+      "nonTaxRevenueWan": 64022,
+      "budgetRevenueWan": 232331,
+      "budgetExpenditureWan": 461764
+    },
+    {
+      "code": 341702,
+      "year": 2024,
+      "source": "anhui-round287-gc2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第20、26页，全区收支决算数",
+      "note": "区财政报告所称全区，含区本级及分税制街道等下级财政。市级园区和风景区的财政边界待核。",
+      "taxRevenueWan": 218611,
+      "nonTaxRevenueWan": 75035,
+      "budgetRevenueWan": 293646,
+      "budgetExpenditureWan": 535669
+    },
+    {
+      "code": 341702,
+      "year": 2024,
+      "source": "anhui-round287-gc2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第49、50页，区本级收支决算数",
+      "note": "区本级财政决算，表中镇街上解等单列，未计入本地一般公共预算收入。",
+      "taxRevenueWan": 174914,
+      "nonTaxRevenueWan": 74029,
+      "budgetRevenueWan": 248943,
+      "budgetExpenditureWan": 443962
+    },
+    {
+      "code": 341702,
+      "year": 2025,
+      "source": "anhui-round287-gc2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第22、28页，全区收支决算数",
+      "note": "区财政报告所称全区，含区本级及分税制街道等下级财政。市级园区和风景区的财政边界待核。",
+      "taxRevenueWan": 195967,
+      "nonTaxRevenueWan": 104383,
+      "budgetRevenueWan": 300350,
+      "budgetExpenditureWan": 580281
+    },
+    {
+      "code": 341702,
+      "year": 2025,
+      "source": "anhui-round287-gc2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第49、50页，区本级收支决算数",
+      "note": "区本级财政决算，表中镇街上解等单列，未计入本地一般公共预算收入。原表税收与非税加总较收入合计少1万元，保持各原值。",
+      "taxRevenueWan": 152787,
+      "nonTaxRevenueWan": 103355,
+      "budgetRevenueWan": 256143,
+      "budgetExpenditureWan": 522651,
+      "roundingWan": 1
+    }
+  ]
+}

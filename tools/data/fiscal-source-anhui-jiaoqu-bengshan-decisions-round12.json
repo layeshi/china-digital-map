@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "tongling-jiaoqu-2024-government-final-accounts": {
+      "title": "2024年郊区本级政府决算信息公开目录及附件1、2、5",
+      "publisher": "铜陵市郊区财政局",
+      "url": "https://tljq.gov.cn/openness/OpennessContent/show/1122880.html"
+    },
+    "bengshan-2024-government-final-accounts": {
+      "title": "蚌山区2024年政府决算公开",
+      "publisher": "蚌埠市蚌山区财政局",
+      "url": "https://www.bengshan.gov.cn/zfxxgk/public/29591/52654204.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 340711,
+      "year": 2024,
+      "source": "tongling-jiaoqu-2024-government-final-accounts",
+      "locator": "附件2全区一般公共预算收入表及附件5全区一般公共预算支出表，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 98563,
+      "taxRevenueWan": 75641,
+      "nonTaxRevenueWan": 22922,
+      "budgetExpenditureWan": 147477,
+      "taxGrowthPct": 9.8,
+      "note": "全区含区直、经开区和乡镇办。两表收支与财政决算报告合计一致。"
+    },
+    {
+      "code": 340711,
+      "year": 2024,
+      "source": "tongling-jiaoqu-2024-government-final-accounts",
+      "locator": "附件1《铜陵市郊区2024年度区本级财政决算报告》第一部分第二节区本级一般公共预算决算情况",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 83479,
+      "taxRevenueWan": 60796,
+      "nonTaxRevenueWan": 22683,
+      "budgetExpenditureWan": 129495,
+      "taxRevenueMethod": "sum_of_published_tax_items",
+      "note": "区本级含区直和经开区。区直列举的税种合计36985万元，经开区三项税合计23811万元，两数加非税22683万元等于本级收入83479万元。"
+    },
+    {
+      "code": 340303,
+      "year": 2024,
+      "source": "bengshan-2024-government-final-accounts",
+      "locator": "表一、表三，一般公共预算收支决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "roundingWan": 1,
+      "budgetRevenueWan": 105287,
+      "taxRevenueWan": 83826,
+      "nonTaxRevenueWan": 21462,
+      "budgetExpenditureWan": 146620,
+      "taxRevenueMethod": "sum_of_published_tax_items",
+      "nonTaxRevenueMethod": "sum_of_published_non_tax_items",
+      "note": "表一税收分项和非税分项加总比表列总收入高1万元，保留各分项合计及表列总额。"
+    },
+    {
+      "code": 340303,
+      "year": 2024,
+      "source": "bengshan-2024-government-final-accounts",
+      "locator": "表四、表五，一般公共预算收支决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "roundingWan": 0,
+      "budgetRevenueWan": 102843,
+      "taxRevenueWan": 81381,
+      "nonTaxRevenueWan": 21462,
+      "budgetExpenditureWan": 140379,
+      "taxRevenueMethod": "sum_of_published_tax_items",
+      "nonTaxRevenueMethod": "sum_of_published_non_tax_items",
+      "note": "区本级口径，税收和非税各分项合计等于表列收入合计。"
+    }
+  ]
+}

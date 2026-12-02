@@ -1,0 +1,2522 @@
+{
+  "sources": {
+    "nmg-fiscal-final-150102": {
+      "title": "新城区政府2024年度决算",
+      "publisher": "新城区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7daf71cafe4f5e8ddd0043bf7037b80a"
+    },
+    "nmg-fiscal-final-150103": {
+      "title": "回民区政府2024年度决算",
+      "publisher": "回民区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=f0b703927b7b34d5f5cba4398ac9d65f"
+    },
+    "nmg-fiscal-final-150104": {
+      "title": "玉泉区政府2024年度决算",
+      "publisher": "玉泉区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=a76a2b737376769934beddc183ab1e99"
+    },
+    "nmg-fiscal-final-150105": {
+      "title": "赛罕区政府2024年度决算",
+      "publisher": "赛罕区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=180322d1f02618353107322448ebb084"
+    },
+    "nmg-fiscal-final-150121": {
+      "title": "土默特左旗政府2024年度决算",
+      "publisher": "土默特左旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=97044512aa05b110c0bdd8a45b7f6019"
+    },
+    "nmg-fiscal-final-150122": {
+      "title": "托克托县政府2024年度决算",
+      "publisher": "托克托县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=31eccedcfa5d8f22ea82bce3bb782cbc"
+    },
+    "nmg-fiscal-final-150123": {
+      "title": "和林格尔县政府2024年度决算",
+      "publisher": "和林格尔县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=8d9f31b883de03911f9c5ee03d742a2d"
+    },
+    "nmg-fiscal-final-150124": {
+      "title": "清水河县政府2024年度决算",
+      "publisher": "清水河县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=cd7612e011de1458106425f779edbcc2"
+    },
+    "nmg-fiscal-final-150125": {
+      "title": "武川县政府2024年度决算",
+      "publisher": "武川县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=fb2687ff68ae0efe90797d1d14b94066"
+    },
+    "nmg-fiscal-final-150202": {
+      "title": "东河区政府2024年度决算",
+      "publisher": "东河区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=0d5405495118cf441af02dbac643548d"
+    },
+    "nmg-fiscal-final-150203": {
+      "title": "昆都仑区政府2024年度决算",
+      "publisher": "昆都仑区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=f9b1245381bd378ac0c08c249075608e"
+    },
+    "nmg-fiscal-final-150204": {
+      "title": "青山区政府2024年度决算",
+      "publisher": "青山区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=094b935e9bed8a8259b5fcecad93059e"
+    },
+    "nmg-fiscal-final-150205": {
+      "title": "石拐区政府2024年度决算",
+      "publisher": "石拐区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=e0f3fce2d0a3f2c0dc73bab8fb4f4951"
+    },
+    "nmg-fiscal-final-150206": {
+      "title": "白云鄂博矿区政府2024年度决算",
+      "publisher": "白云鄂博矿区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=dbcccdbc09314ce8ed637e262617950b"
+    },
+    "nmg-fiscal-final-150207": {
+      "title": "九原区政府2024年度决算",
+      "publisher": "九原区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=11759d31457021665938f7080cc75a0c"
+    },
+    "nmg-fiscal-final-150221": {
+      "title": "土默特右旗政府2024年度决算",
+      "publisher": "土默特右旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=02f4749c1431e07441794e8a26995a85"
+    },
+    "nmg-fiscal-final-150222": {
+      "title": "固阳县政府2024年度决算",
+      "publisher": "固阳县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=b06f4a872e05adc735c6cc15e4f1a595"
+    },
+    "nmg-fiscal-final-150223": {
+      "title": "达尔罕茂明安联合旗政府2024年度决算",
+      "publisher": "达尔罕茂明安联合旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=8e53a7db35453ded4ff0d05b1455d841"
+    },
+    "nmg-fiscal-final-150302": {
+      "title": "海勃湾区政府2024年度决算",
+      "publisher": "海勃湾区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=aefc174a1b464d2eb74580d6c37be7ff"
+    },
+    "nmg-fiscal-final-150303": {
+      "title": "海南区政府2024年度决算",
+      "publisher": "海南区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=5994a1e3cab0f9b4a98ebcff293339bb"
+    },
+    "nmg-fiscal-final-150304": {
+      "title": "乌达区政府2024年度决算",
+      "publisher": "乌达区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=b7f914adfb53f176b982393df3a6d9c2"
+    },
+    "nmg-fiscal-final-150402": {
+      "title": "红山区政府2024年度决算",
+      "publisher": "红山区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=eac73dcc43713e40e4f4d3f35e56bf92"
+    },
+    "nmg-fiscal-final-150403": {
+      "title": "元宝山区政府2024年度决算",
+      "publisher": "元宝山区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=b75570b294f823dcfa761cd5a9335a32"
+    },
+    "nmg-fiscal-final-150404": {
+      "title": "松山区政府2024年度决算",
+      "publisher": "松山区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=38d6584215b2a3c52fcf78d4437ebe38"
+    },
+    "nmg-fiscal-final-150421": {
+      "title": "阿鲁科尔沁旗政府2024年度决算",
+      "publisher": "阿鲁科尔沁旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=3067bd794d575a894b97a8417936ec87"
+    },
+    "nmg-fiscal-final-150422": {
+      "title": "巴林左旗政府2024年度决算",
+      "publisher": "巴林左旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=a615519c87fdeed7eddfb0094288e2e8"
+    },
+    "nmg-fiscal-final-150423": {
+      "title": "巴林右旗政府2024年度决算",
+      "publisher": "巴林右旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=f0f77157f7db6fb521c8c810c60bde27"
+    },
+    "nmg-fiscal-final-150424": {
+      "title": "林西县政府2024年度决算",
+      "publisher": "林西县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=e900fb34e54498a502fe690379536f80"
+    },
+    "nmg-fiscal-final-150425": {
+      "title": "克什克腾旗政府2024年度决算",
+      "publisher": "克什克腾旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=0e3c88758dc6272418b1bd19f85d8f28"
+    },
+    "nmg-fiscal-final-150426": {
+      "title": "翁牛特旗政府2024年度决算",
+      "publisher": "翁牛特旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=3d4a0f7985f86e42f8fb53f2af104520"
+    },
+    "nmg-fiscal-final-150428": {
+      "title": "喀喇沁旗政府2024年度决算",
+      "publisher": "喀喇沁旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=2d774d47384af4d93ca4e5d95ebabf35"
+    },
+    "nmg-fiscal-final-150429": {
+      "title": "宁城县政府2024年度决算",
+      "publisher": "宁城县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=56c93e8f49cd100366772cf2b2de12c3"
+    },
+    "nmg-fiscal-final-150430": {
+      "title": "敖汉旗政府2024年度决算",
+      "publisher": "敖汉旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=952cf0e258922a2b87a3f934b19a96cd"
+    },
+    "nmg-fiscal-final-150502": {
+      "title": "科尔沁区政府2024年度决算",
+      "publisher": "科尔沁区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=98ac543a7145b3177098fb493cbe365a"
+    },
+    "nmg-fiscal-final-150521": {
+      "title": "科尔沁左翼中旗政府2024年度决算",
+      "publisher": "科尔沁左翼中旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=d3888cfb753cf7066ba2941d90f85a4a"
+    },
+    "nmg-fiscal-final-150522": {
+      "title": "科尔沁左翼后旗政府2024年度决算",
+      "publisher": "科尔沁左翼后旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=9cbe5d9dd1155ec29879bacc6b116195"
+    },
+    "nmg-fiscal-final-150523": {
+      "title": "开鲁县政府2024年度决算",
+      "publisher": "开鲁县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=37a5f08727c3eb6864fb42c9e79337e6"
+    },
+    "nmg-fiscal-final-150524": {
+      "title": "库伦旗政府2024年度决算",
+      "publisher": "库伦旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=c62cc1e324b2f82b8f1b8e56f881c6f8"
+    },
+    "nmg-fiscal-final-150525": {
+      "title": "奈曼旗政府2024年度决算",
+      "publisher": "奈曼旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=0f5d4f9010ea5eab5d58f544594f576a"
+    },
+    "nmg-fiscal-final-150526": {
+      "title": "扎鲁特旗政府2024年度决算",
+      "publisher": "扎鲁特旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=06619b186d8019ee6686743208590640"
+    },
+    "nmg-fiscal-final-150581": {
+      "title": "霍林郭勒市政府2024年度决算",
+      "publisher": "霍林郭勒市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=e6682b618aaec44a21c8acc349e63d5d"
+    },
+    "nmg-fiscal-final-150602": {
+      "title": "东胜区政府2024年度决算",
+      "publisher": "东胜区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=d15c669805b22f78c7ca9dd410956412"
+    },
+    "nmg-fiscal-final-150603": {
+      "title": "康巴什区政府2024年度决算",
+      "publisher": "康巴什区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=16ca32838e4414d01ec2823539698a1b"
+    },
+    "nmg-fiscal-final-150621": {
+      "title": "达拉特旗政府2024年度决算",
+      "publisher": "达拉特旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=02b3d6c79461fd840121686e37cd7f06"
+    },
+    "nmg-fiscal-final-150622": {
+      "title": "准格尔旗政府2024年度决算",
+      "publisher": "准格尔旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7d82c41cb81fc787907a32a0d6b55501"
+    },
+    "nmg-fiscal-final-150623": {
+      "title": "鄂托克前旗政府2024年度决算",
+      "publisher": "鄂托克前旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=f81605ba37ff0ef87973cedf7a58087a"
+    },
+    "nmg-fiscal-final-150624": {
+      "title": "鄂托克旗政府2024年度决算",
+      "publisher": "鄂托克旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=d7bce5abd18a83fbfeb519fdc2e195d1"
+    },
+    "nmg-fiscal-final-150625": {
+      "title": "杭锦旗政府2024年度决算",
+      "publisher": "杭锦旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=c4801a4f00801a74e7c54223cce03a2f"
+    },
+    "nmg-fiscal-final-150626": {
+      "title": "乌审旗政府2024年度决算",
+      "publisher": "乌审旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=bbcddbe542156a7a4e5463034e97b1cb"
+    },
+    "nmg-fiscal-final-150627": {
+      "title": "伊金霍洛旗政府2024年度决算",
+      "publisher": "伊金霍洛旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=095625ee015e001b566c7531c6124dac"
+    },
+    "nmg-fiscal-final-150702": {
+      "title": "海拉尔区政府2024年度决算",
+      "publisher": "海拉尔区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7555f5691a302eea2725855b16a29396"
+    },
+    "nmg-fiscal-final-150703": {
+      "title": "扎赉诺尔区政府2024年度决算",
+      "publisher": "扎赉诺尔区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=273f943be4d35be0c4fc7cca16cc56da"
+    },
+    "nmg-fiscal-final-150721": {
+      "title": "阿荣旗政府2024年度决算",
+      "publisher": "阿荣旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=baf32127d88aded6ccb7f675cab4a976"
+    },
+    "nmg-fiscal-final-150722": {
+      "title": "莫力达瓦达斡尔族自治旗政府2024年度决算",
+      "publisher": "莫力达瓦达斡尔族自治旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=461ce0fc74959c4cd4024ac9ec1fbc3f"
+    },
+    "nmg-fiscal-final-150723": {
+      "title": "鄂伦春自治旗政府2024年度决算",
+      "publisher": "鄂伦春自治旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=9da34fa8bee61e41309ba266ea524a06"
+    },
+    "nmg-fiscal-final-150724": {
+      "title": "鄂温克族自治旗政府2024年度决算",
+      "publisher": "鄂温克族自治旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=47609da7b824b599ebce017305247bde"
+    },
+    "nmg-fiscal-final-150725": {
+      "title": "陈巴尔虎旗政府2024年度决算",
+      "publisher": "陈巴尔虎旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=73a09bebd02f5e83fd3c53051f01c411"
+    },
+    "nmg-fiscal-final-150726": {
+      "title": "新巴尔虎左旗政府2024年度决算",
+      "publisher": "新巴尔虎左旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=bd14d46751cb011fbd9edfe81b7acfc7"
+    },
+    "nmg-fiscal-final-150727": {
+      "title": "新巴尔虎右旗政府2024年度决算",
+      "publisher": "新巴尔虎右旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=4263ebd46430bf15d8ddb81a9e809f8c"
+    },
+    "nmg-fiscal-final-150781": {
+      "title": "满洲里市政府2024年度决算",
+      "publisher": "满洲里市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7687acc65daa983df2c6510e788bda7f"
+    },
+    "nmg-fiscal-final-150782": {
+      "title": "牙克石市政府2024年度决算",
+      "publisher": "牙克石市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=e5bf9f20f5b0c60c4ebcf9da91747b7f"
+    },
+    "nmg-fiscal-final-150783": {
+      "title": "扎兰屯市政府2024年度决算",
+      "publisher": "扎兰屯市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7aefe120e278206a119a18572ee1bbfb"
+    },
+    "nmg-fiscal-final-150784": {
+      "title": "额尔古纳市政府2024年度决算",
+      "publisher": "额尔古纳市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=8af7ca2143089931fe3b5271a2d70eb9"
+    },
+    "nmg-fiscal-final-150785": {
+      "title": "根河市政府2024年度决算",
+      "publisher": "根河市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=ec8bdaf902254e18b49bd797bd4cf3a7"
+    },
+    "nmg-fiscal-final-150802": {
+      "title": "临河区政府2024年度决算",
+      "publisher": "临河区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=36195ea987c7e20d18a7c31d7f3fd3cf"
+    },
+    "nmg-fiscal-final-150821": {
+      "title": "五原县政府2024年度决算",
+      "publisher": "五原县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=afb13adbb97fa21db3ed84e7591cd9bd"
+    },
+    "nmg-fiscal-final-150822": {
+      "title": "磴口县政府2024年度决算",
+      "publisher": "磴口县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=6bc66687a426e414406d6475332237c7"
+    },
+    "nmg-fiscal-final-150823": {
+      "title": "乌拉特前旗政府2024年度决算",
+      "publisher": "乌拉特前旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=532898fd89f376857cdff433e9377c6c"
+    },
+    "nmg-fiscal-final-150824": {
+      "title": "乌拉特中旗政府2024年度决算",
+      "publisher": "乌拉特中旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=b4cb0aa67c810bfd0ded833b3113c3e0"
+    },
+    "nmg-fiscal-final-150825": {
+      "title": "乌拉特后旗政府2024年度决算",
+      "publisher": "乌拉特后旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=2b8efe4063955bf19af57ae2b3a36648"
+    },
+    "nmg-fiscal-final-150826": {
+      "title": "杭锦后旗政府2024年度决算",
+      "publisher": "杭锦后旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=ca83023f78b8ff6f2466480789db739a"
+    },
+    "nmg-fiscal-final-150902": {
+      "title": "集宁区政府2024年度决算",
+      "publisher": "集宁区财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=4e36cdf84d44e4d6f7a7a78efd9539b7"
+    },
+    "nmg-fiscal-final-150921": {
+      "title": "卓资县政府2024年度决算",
+      "publisher": "卓资县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=54b52631ce6a3e71443c6aeb556231b2"
+    },
+    "nmg-fiscal-final-150922": {
+      "title": "化德县政府2024年度决算",
+      "publisher": "化德县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7a717ca594521205ce4ebe7ab5d4b7a8"
+    },
+    "nmg-fiscal-final-150923": {
+      "title": "商都县政府2024年度决算",
+      "publisher": "商都县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=86622d163c0e46014c453baccd7cc433"
+    },
+    "nmg-fiscal-final-150924": {
+      "title": "兴和县政府2024年度决算",
+      "publisher": "兴和县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=9a6d58b27a152ee8920fd8c4ee42c3c8"
+    },
+    "nmg-fiscal-final-150925": {
+      "title": "凉城县政府2024年度决算",
+      "publisher": "凉城县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=a9b118eab53370606ec66624494afeaf"
+    },
+    "nmg-fiscal-final-150926": {
+      "title": "察哈尔右翼前旗政府2024年度决算",
+      "publisher": "察哈尔右翼前旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=989caadbeaab47d47a31c9828789c853"
+    },
+    "nmg-fiscal-final-150927": {
+      "title": "察哈尔右翼中旗政府2024年度决算",
+      "publisher": "察哈尔右翼中旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=2893c42ca57a397ed29bc48d4807e7b1"
+    },
+    "nmg-fiscal-final-150928": {
+      "title": "察哈尔右翼后旗政府2024年度决算",
+      "publisher": "察哈尔右翼后旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=7bb0220a702e6dcaa95161eb8f3c53d4"
+    },
+    "nmg-fiscal-final-150929": {
+      "title": "四子王旗政府2024年度决算",
+      "publisher": "四子王旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=241669f912275ffcf501d6506e37ae44"
+    },
+    "nmg-fiscal-final-150981": {
+      "title": "丰镇市政府2024年度决算",
+      "publisher": "丰镇市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=9cbe1ed181c40fa7323c9c47d6d70e61"
+    },
+    "nmg-fiscal-final-152201": {
+      "title": "乌兰浩特市政府2024年度决算",
+      "publisher": "乌兰浩特市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=874bc7c10dc0c481f99d9e3f3c0c3ac5"
+    },
+    "nmg-fiscal-final-152202": {
+      "title": "阿尔山市政府2024年度决算",
+      "publisher": "阿尔山市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=440f9e35f6136aceff6de1ad99acb96b"
+    },
+    "nmg-fiscal-final-152221": {
+      "title": "科尔沁右翼前旗政府2024年度决算",
+      "publisher": "科尔沁右翼前旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=8637b0756b147976c64ca5de48ee07ae"
+    },
+    "nmg-fiscal-final-152222": {
+      "title": "科尔沁右翼中旗政府2024年度决算",
+      "publisher": "科尔沁右翼中旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=c098d9db4799ac388b60173c448948a0"
+    },
+    "nmg-fiscal-final-152223": {
+      "title": "扎赉特旗政府2024年度决算",
+      "publisher": "扎赉特旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=656e8e4ea4404306f324b168a49e191d"
+    },
+    "nmg-fiscal-final-152224": {
+      "title": "突泉县政府2024年度决算",
+      "publisher": "突泉县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=a367f3e795c66bd1def327ae1e2bf1c2"
+    },
+    "nmg-fiscal-final-152501": {
+      "title": "二连浩特市政府2024年度决算",
+      "publisher": "二连浩特市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=970c5ad52613b3d721955b0c4b52ed51"
+    },
+    "nmg-fiscal-final-152502": {
+      "title": "锡林浩特市政府2024年度决算",
+      "publisher": "锡林浩特市财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=99cc8515e63b6a75cf1db4f41c64faf0"
+    },
+    "nmg-fiscal-final-152522": {
+      "title": "阿巴嘎旗政府2024年度决算",
+      "publisher": "阿巴嘎旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=303fedaa6aa7aedeadefd67e127d92cd"
+    },
+    "nmg-fiscal-final-152523": {
+      "title": "苏尼特左旗政府2024年度决算",
+      "publisher": "苏尼特左旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=121a10845eacea6451b111b3f0c931cd"
+    },
+    "nmg-fiscal-final-152524": {
+      "title": "苏尼特右旗政府2024年度决算",
+      "publisher": "苏尼特右旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=53e131a1b156ec112ddd1ad7f5472ef4"
+    },
+    "nmg-fiscal-final-152525": {
+      "title": "东乌珠穆沁旗政府2024年度决算",
+      "publisher": "东乌珠穆沁旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=f2568b92b9ecf73fa46b97bfbda88f4a"
+    },
+    "nmg-fiscal-final-152526": {
+      "title": "西乌珠穆沁旗政府2024年度决算",
+      "publisher": "西乌珠穆沁旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=462756bb9b529a1cf64311be8f8bcc1f"
+    },
+    "nmg-fiscal-final-152527": {
+      "title": "太仆寺旗政府2024年度决算",
+      "publisher": "太仆寺旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=cd9450a21245280b2130ecff0fe56c2c"
+    },
+    "nmg-fiscal-final-152528": {
+      "title": "镶黄旗政府2024年度决算",
+      "publisher": "镶黄旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=528240606d08f34e89c7647a9892394f"
+    },
+    "nmg-fiscal-final-152529": {
+      "title": "正镶白旗政府2024年度决算",
+      "publisher": "正镶白旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=40e4b640c6e951d6361b8294910c329f"
+    },
+    "nmg-fiscal-final-152530": {
+      "title": "正蓝旗政府2024年度决算",
+      "publisher": "正蓝旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=a4bcce31fb9b35d6470ec19304895968"
+    },
+    "nmg-fiscal-final-152531": {
+      "title": "多伦县政府2024年度决算",
+      "publisher": "多伦县财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=653266b42069a0388ee7c9a3ee8b5c82"
+    },
+    "nmg-fiscal-final-152921": {
+      "title": "阿拉善左旗政府2024年度决算",
+      "publisher": "阿拉善左旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=bacfb212f53e07ad497f6744665bdb88"
+    },
+    "nmg-fiscal-final-152922": {
+      "title": "阿拉善右旗政府2024年度决算",
+      "publisher": "阿拉善右旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=218f61778a493c83dd904644c7bc4a9d"
+    },
+    "nmg-fiscal-final-152923": {
+      "title": "额济纳旗政府2024年度决算",
+      "publisher": "额济纳旗财政局",
+      "url": "https://czt.nmg.gov.cn/yjs/business/page/content?contentId=2136307eb88385f53701de9a3d5dca82"
+    }
+  },
+  "rows": [
+    {
+      "code": 150104,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150104",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H20；一般公共预算支出表 · Sheet1 · H28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 212156,
+      "taxRevenueWan": 162425,
+      "nonTaxRevenueWan": 49731,
+      "budgetExpenditureWan": 284833
+    },
+    {
+      "code": 150105,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150105",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H27、H4、H20；一般公共预算支出表 · Sheet1 · H34",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 462990,
+      "taxRevenueWan": 424126,
+      "nonTaxRevenueWan": 38864,
+      "budgetExpenditureWan": 566611
+    },
+    {
+      "code": 150121,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150121",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H20；一般公共预算支出表 · Sheet1 · H28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 215692,
+      "taxRevenueWan": 188289,
+      "nonTaxRevenueWan": 27403,
+      "budgetExpenditureWan": 582907
+    },
+    {
+      "code": 150123,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150123",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 157668,
+      "taxRevenueWan": 138954,
+      "nonTaxRevenueWan": 18714
+    },
+    {
+      "code": 150125,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150125",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 31254,
+      "taxRevenueWan": 24756,
+      "nonTaxRevenueWan": 6498,
+      "budgetExpenditureWan": 288714
+    },
+    {
+      "code": 150204,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150204",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1135",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 270716,
+      "taxRevenueWan": 249465,
+      "nonTaxRevenueWan": 21251,
+      "budgetExpenditureWan": 403549
+    },
+    {
+      "code": 150205,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150205",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · L02 · I4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 44476,
+      "taxRevenueWan": 35883,
+      "nonTaxRevenueWan": 8593,
+      "budgetExpenditureWan": 129885
+    },
+    {
+      "code": 150206,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150206",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H27、H4、H20；一般公共预算支出表 · Sheet1 · H30",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 92627,
+      "taxRevenueWan": 88673,
+      "nonTaxRevenueWan": 3954,
+      "budgetExpenditureWan": 88094
+    },
+    {
+      "code": 150221,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150221",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H27、H4、H20；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 123782,
+      "taxRevenueWan": 97173,
+      "nonTaxRevenueWan": 26609,
+      "budgetExpenditureWan": 352486
+    },
+    {
+      "code": 150222,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150222",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · J1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 95037,
+      "taxRevenueWan": 67476,
+      "nonTaxRevenueWan": 27561,
+      "budgetExpenditureWan": 333468
+    },
+    {
+      "code": 150223,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150223",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H441",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 85334,
+      "taxRevenueWan": 74434,
+      "nonTaxRevenueWan": 10900,
+      "budgetExpenditureWan": 278322
+    },
+    {
+      "code": 150302,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150302",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H30、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 403262,
+      "taxRevenueWan": 321991,
+      "nonTaxRevenueWan": 81271,
+      "budgetExpenditureWan": 469179
+    },
+    {
+      "code": 150304,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150304",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1214",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 171123,
+      "taxRevenueWan": 151137,
+      "nonTaxRevenueWan": 19986,
+      "budgetExpenditureWan": 206025
+    },
+    {
+      "code": 150404,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150404",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · F5、F6、F22；一般公共预算支出表 · Sheet1 · F5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 147667,
+      "taxRevenueWan": 131626,
+      "nonTaxRevenueWan": 16041,
+      "budgetExpenditureWan": 469383
+    },
+    {
+      "code": 150428,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150428",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · G5、G6、G23；一般公共预算支出表 · Sheet1 · G5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 58018,
+      "taxRevenueWan": 45439,
+      "nonTaxRevenueWan": 12579,
+      "budgetExpenditureWan": 355718
+    },
+    {
+      "code": 150429,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150429",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H29、H4、H21；一般公共预算支出表 · Sheet1 · H1084",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 73735,
+      "taxRevenueWan": 45642,
+      "nonTaxRevenueWan": 28093,
+      "budgetExpenditureWan": 582970
+    },
+    {
+      "code": 150502,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150502",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 109197,
+      "taxRevenueWan": 96360,
+      "nonTaxRevenueWan": 12837,
+      "budgetExpenditureWan": 635971
+    },
+    {
+      "code": 150521,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150521",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H30、H4、H21；一般公共预算支出表 · Sheet1 · H225",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 34013,
+      "taxRevenueWan": 14464,
+      "nonTaxRevenueWan": 19549,
+      "budgetExpenditureWan": 526415
+    },
+    {
+      "code": 150522,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150522",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H29、H4、H21；一般公共预算支出表 · Sheet1 · H1111",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 34984,
+      "taxRevenueWan": 20971,
+      "nonTaxRevenueWan": 14013,
+      "budgetExpenditureWan": 467571
+    },
+    {
+      "code": 150523,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150523",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H20；一般公共预算支出表 · Sheet1 · H31",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 75698,
+      "taxRevenueWan": 28632,
+      "nonTaxRevenueWan": 47066,
+      "budgetExpenditureWan": 456397
+    },
+    {
+      "code": 150525,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150525",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H34、H4、H25；一般公共预算支出表 · Sheet1 · H4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 36589,
+      "taxRevenueWan": 24515,
+      "nonTaxRevenueWan": 12074,
+      "budgetExpenditureWan": 555000
+    },
+    {
+      "code": 150621,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150621",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H30、H4、H21；一般公共预算支出表 · Sheet1 · H1051",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 370953,
+      "taxRevenueWan": 317235,
+      "nonTaxRevenueWan": 53718,
+      "budgetExpenditureWan": 837981
+    },
+    {
+      "code": 150623,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150623",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 205356,
+      "taxRevenueWan": 143106,
+      "nonTaxRevenueWan": 62250,
+      "budgetExpenditureWan": 538357
+    },
+    {
+      "code": 150624,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150624",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 460508,
+      "taxRevenueWan": 413440,
+      "nonTaxRevenueWan": 47068,
+      "budgetExpenditureWan": 677533
+    },
+    {
+      "code": 150625,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150625",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1016",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 135755,
+      "taxRevenueWan": 55416,
+      "nonTaxRevenueWan": 80339,
+      "budgetExpenditureWan": 550375
+    },
+    {
+      "code": 150626,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150626",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 509185,
+      "taxRevenueWan": 342236,
+      "nonTaxRevenueWan": 166949,
+      "budgetExpenditureWan": 779113
+    },
+    {
+      "code": 150703,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150703",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 63564,
+      "taxRevenueWan": 54713,
+      "nonTaxRevenueWan": 8851,
+      "budgetExpenditureWan": 108715
+    },
+    {
+      "code": 150721,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150721",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2024年阿荣旗一般公共预算收入表 · H28、H4、H21；一般公共预算支出表 · 2024年度内蒙古自治区一般公共预算支出决算表 · H1320",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 27908,
+      "taxRevenueWan": 18582,
+      "nonTaxRevenueWan": 9326,
+      "budgetExpenditureWan": 541049
+    },
+    {
+      "code": 150722,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150722",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H29、H4、H21；一般公共预算支出表 · Sheet1 · H1175",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 23890,
+      "taxRevenueWan": 10502,
+      "nonTaxRevenueWan": 13388,
+      "budgetExpenditureWan": 692986
+    },
+    {
+      "code": 150724,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150724",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 145991,
+      "taxRevenueWan": 106737,
+      "nonTaxRevenueWan": 39254,
+      "budgetExpenditureWan": 283249
+    },
+    {
+      "code": 150727,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150727",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 55899,
+      "taxRevenueWan": 47191,
+      "nonTaxRevenueWan": 8708,
+      "budgetExpenditureWan": 157974
+    },
+    {
+      "code": 150781,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150781",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H29、H4、H21；一般公共预算支出表 · Sheet1 · H1045",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 70753,
+      "taxRevenueWan": 49982,
+      "nonTaxRevenueWan": 20771,
+      "budgetExpenditureWan": 407031
+    },
+    {
+      "code": 150782,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150782",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 38177,
+      "taxRevenueWan": 21407,
+      "nonTaxRevenueWan": 16770
+    },
+    {
+      "code": 150802,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150802",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H32",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 200008,
+      "taxRevenueWan": 179220,
+      "nonTaxRevenueWan": 20788,
+      "budgetExpenditureWan": 527284
+    },
+    {
+      "code": 150822,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150822",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 37124,
+      "taxRevenueWan": 23949,
+      "nonTaxRevenueWan": 13175
+    },
+    {
+      "code": 150824,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150824",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H27、H4、H20",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 120003,
+      "taxRevenueWan": 97574,
+      "nonTaxRevenueWan": 22429
+    },
+    {
+      "code": 150826,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150826",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 40015,
+      "taxRevenueWan": 28076,
+      "nonTaxRevenueWan": 11939,
+      "budgetExpenditureWan": 438949
+    },
+    {
+      "code": 150921,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150921",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1156",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 29413,
+      "taxRevenueWan": 24615,
+      "nonTaxRevenueWan": 4798,
+      "budgetExpenditureWan": 313824
+    },
+    {
+      "code": 150922,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150922",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H27、H4、H20；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 20418,
+      "taxRevenueWan": 15431,
+      "nonTaxRevenueWan": 4987,
+      "budgetExpenditureWan": 221815
+    },
+    {
+      "code": 150923,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150923",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 28060,
+      "taxRevenueWan": 19487,
+      "nonTaxRevenueWan": 8573,
+      "budgetExpenditureWan": 347293
+    },
+    {
+      "code": 150929,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150929",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2024年四子王旗一般公共预算收入表 · I28、I4、I20；一般公共预算支出表 · 2024年四子王旗一般公共预算支出功能分类表 · K4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 33402,
+      "taxRevenueWan": 24985,
+      "nonTaxRevenueWan": 8417,
+      "budgetExpenditureWan": 306030
+    },
+    {
+      "code": 150981,
+      "year": 2023,
+      "source": "nmg-fiscal-final-150981",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 61093,
+      "taxRevenueWan": 48534,
+      "nonTaxRevenueWan": 12559
+    },
+    {
+      "code": 152201,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152201",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 110714,
+      "taxRevenueWan": 86998,
+      "nonTaxRevenueWan": 23716,
+      "budgetExpenditureWan": 390390
+    },
+    {
+      "code": 152202,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152202",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H27、H4、H20；一般公共预算支出表 · Sheet1 · H1316",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 9296,
+      "taxRevenueWan": 5770,
+      "nonTaxRevenueWan": 3526,
+      "budgetExpenditureWan": 219535
+    },
+    {
+      "code": 152221,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152221",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 51970,
+      "taxRevenueWan": 38084,
+      "nonTaxRevenueWan": 13886,
+      "budgetExpenditureWan": 559887
+    },
+    {
+      "code": 152222,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152222",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 32665,
+      "taxRevenueWan": 17303,
+      "nonTaxRevenueWan": 15362,
+      "budgetExpenditureWan": 454744
+    },
+    {
+      "code": 152502,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152502",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H34、H4、H25；一般公共预算支出表 · Sheet1 · H225",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 370937,
+      "taxRevenueWan": 308770,
+      "nonTaxRevenueWan": 62167,
+      "budgetExpenditureWan": 508414
+    },
+    {
+      "code": 152527,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152527",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · 一般公共预算支出表 · H503",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 35252,
+      "taxRevenueWan": 13169,
+      "nonTaxRevenueWan": 22083,
+      "budgetExpenditureWan": 294350
+    },
+    {
+      "code": 152528,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152528",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 17224,
+      "taxRevenueWan": 12924,
+      "nonTaxRevenueWan": 4300
+    },
+    {
+      "code": 152530,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152530",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H26、H4、H19；一般公共预算支出表 · Sheet1 · I226",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 27333,
+      "taxRevenueWan": 24145,
+      "nonTaxRevenueWan": 3188,
+      "budgetExpenditureWan": 182752
+    },
+    {
+      "code": 152921,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152921",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21；一般公共预算支出表 · Sheet1 · H1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 75125,
+      "taxRevenueWan": 55808,
+      "nonTaxRevenueWan": 19317,
+      "budgetExpenditureWan": 365827
+    },
+    {
+      "code": 152923,
+      "year": 2023,
+      "source": "nmg-fiscal-final-152923",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H28、H4、H21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 20561,
+      "taxRevenueWan": 11621,
+      "nonTaxRevenueWan": 8940
+    },
+    {
+      "code": 150102,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150102",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C5、C6、C353；一般公共预算支出表 · Sheet1 · C5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 380218,
+      "taxRevenueWan": 351308,
+      "nonTaxRevenueWan": 28910,
+      "budgetExpenditureWan": 339478
+    },
+    {
+      "code": 150103,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150103",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D40、D5、D21；一般公共预算支出表 · Sheet1 · H40",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 117051,
+      "taxRevenueWan": 97545,
+      "nonTaxRevenueWan": 19506,
+      "budgetExpenditureWan": 222911
+    },
+    {
+      "code": 150104,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150104",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D20；一般公共预算支出表 · Sheet1 · D28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 225020,
+      "taxRevenueWan": 167105,
+      "nonTaxRevenueWan": 57915,
+      "budgetExpenditureWan": 232538
+    },
+    {
+      "code": 150105,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150105",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D34",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 463859,
+      "taxRevenueWan": 401241,
+      "nonTaxRevenueWan": 62618,
+      "budgetExpenditureWan": 429641
+    },
+    {
+      "code": 150121,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150121",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D20；一般公共预算支出表 · Sheet1 · D28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 229989,
+      "taxRevenueWan": 201714,
+      "nonTaxRevenueWan": 28275,
+      "budgetExpenditureWan": 529640
+    },
+    {
+      "code": 150122,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150122",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2024年度托县一般公共预算收入决算表 · D41、D6、D22；一般公共预算支出表 · 2024年度托县一般公共预算支出决算表 · D41",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 99271,
+      "taxRevenueWan": 85465,
+      "nonTaxRevenueWan": 13806,
+      "budgetExpenditureWan": 241888
+    },
+    {
+      "code": 150123,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150123",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1016",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 168569,
+      "taxRevenueWan": 146758,
+      "nonTaxRevenueWan": 21811,
+      "budgetExpenditureWan": 395619
+    },
+    {
+      "code": 150124,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150124",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D31",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 62800,
+      "taxRevenueWan": 46491,
+      "nonTaxRevenueWan": 16309,
+      "budgetExpenditureWan": 235919
+    },
+    {
+      "code": 150125,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150125",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 35176,
+      "taxRevenueWan": 28071,
+      "nonTaxRevenueWan": 7105,
+      "budgetExpenditureWan": 284129
+    },
+    {
+      "code": 150202,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150202",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 123876,
+      "taxRevenueWan": 113330,
+      "nonTaxRevenueWan": 10546,
+      "budgetExpenditureWan": 355711
+    },
+    {
+      "code": 150203,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150203",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 一般公共预算收入决算表 · D27、D4、D20；一般公共预算支出表 · J01 · D31",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 342745,
+      "taxRevenueWan": 293587,
+      "nonTaxRevenueWan": 49158,
+      "budgetExpenditureWan": 557668
+    },
+    {
+      "code": 150204,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150204",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1135",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 291946,
+      "taxRevenueWan": 235174,
+      "nonTaxRevenueWan": 56772,
+      "budgetExpenditureWan": 443048
+    },
+    {
+      "code": 150205,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150205",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · L02 · E4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 50726,
+      "taxRevenueWan": 38774,
+      "nonTaxRevenueWan": 11952,
+      "budgetExpenditureWan": 176818
+    },
+    {
+      "code": 150206,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150206",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D30",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 80777,
+      "taxRevenueWan": 74712,
+      "nonTaxRevenueWan": 6065,
+      "budgetExpenditureWan": 77028
+    },
+    {
+      "code": 150207,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150207",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D30",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 169143,
+      "taxRevenueWan": 117937,
+      "nonTaxRevenueWan": 51206,
+      "budgetExpenditureWan": 255896
+    },
+    {
+      "code": 150221,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150221",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 146447,
+      "taxRevenueWan": 94186,
+      "nonTaxRevenueWan": 52261,
+      "budgetExpenditureWan": 424937
+    },
+    {
+      "code": 150222,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150222",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · F1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 107448,
+      "taxRevenueWan": 80210,
+      "nonTaxRevenueWan": 27238,
+      "budgetExpenditureWan": 301543
+    },
+    {
+      "code": 150223,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150223",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D441",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 104574,
+      "taxRevenueWan": 87966,
+      "nonTaxRevenueWan": 16608,
+      "budgetExpenditureWan": 265823
+    },
+    {
+      "code": 150302,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150302",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D30、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 393324,
+      "taxRevenueWan": 286270,
+      "nonTaxRevenueWan": 107054,
+      "budgetExpenditureWan": 419146
+    },
+    {
+      "code": 150303,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150303",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 186455,
+      "taxRevenueWan": 142380,
+      "nonTaxRevenueWan": 44075
+    },
+    {
+      "code": 150304,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150304",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1214",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 172154,
+      "taxRevenueWan": 149023,
+      "nonTaxRevenueWan": 23131,
+      "budgetExpenditureWan": 243581
+    },
+    {
+      "code": 150402,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150402",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 一般公共预算收入表 · C4、C5、C352；一般公共预算支出表 · 一般公共预算本级支出表 · C4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 211460,
+      "taxRevenueWan": 172500,
+      "nonTaxRevenueWan": 38960,
+      "budgetExpenditureWan": 376493
+    },
+    {
+      "code": 150403,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150403",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · F188、B5、F63",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 180931,
+      "taxRevenueWan": 137566,
+      "nonTaxRevenueWan": 43365
+    },
+    {
+      "code": 150404,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150404",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D5、D6、D22；一般公共预算支出表 · Sheet1 · D5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 147324,
+      "taxRevenueWan": 119935,
+      "nonTaxRevenueWan": 27389,
+      "budgetExpenditureWan": 546324
+    },
+    {
+      "code": 150421,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150421",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 一般公共预算收入表 · E703、E5、E352；一般公共预算支出表 · 一般公共预算支出表 · E1332",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 57836,
+      "taxRevenueWan": 28192,
+      "nonTaxRevenueWan": 29644,
+      "budgetExpenditureWan": 440573
+    },
+    {
+      "code": 150422,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150422",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C5、C6、C119；一般公共预算支出表 · Sheet1 · C5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 54880,
+      "taxRevenueWan": 34164,
+      "nonTaxRevenueWan": 20716,
+      "budgetExpenditureWan": 483520
+    },
+    {
+      "code": 150423,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150423",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C5、C6、C87；一般公共预算支出表 · Sheet2 · C5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 46914,
+      "taxRevenueWan": 20039,
+      "nonTaxRevenueWan": 26875,
+      "budgetExpenditureWan": 349058
+    },
+    {
+      "code": 150424,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150424",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · L01 · C5、C6、C353；一般公共预算支出表 · L02 · C5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 34558,
+      "taxRevenueWan": 18557,
+      "nonTaxRevenueWan": 16001,
+      "budgetExpenditureWan": 315003
+    },
+    {
+      "code": 150425,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150425",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C4、C5、C352；一般公共预算支出表 · Sheet1 · C4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 110926,
+      "taxRevenueWan": 61828,
+      "nonTaxRevenueWan": 49098,
+      "budgetExpenditureWan": 381604
+    },
+    {
+      "code": 150426,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150426",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C4、C5、C352；一般公共预算支出表 · Sheet1 · C4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 122673,
+      "taxRevenueWan": 36124,
+      "nonTaxRevenueWan": 86549,
+      "budgetExpenditureWan": 578555
+    },
+    {
+      "code": 150428,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150428",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D5、D6、D23；一般公共预算支出表 · Sheet1 · D5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 47364,
+      "taxRevenueWan": 33584,
+      "nonTaxRevenueWan": 13780,
+      "budgetExpenditureWan": 341279
+    },
+    {
+      "code": 150429,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150429",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D21；一般公共预算支出表 · Sheet1 · D1084",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 74561,
+      "taxRevenueWan": 41523,
+      "nonTaxRevenueWan": 33038,
+      "budgetExpenditureWan": 482940
+    },
+    {
+      "code": 150430,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150430",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 59213,
+      "taxRevenueWan": 26780,
+      "nonTaxRevenueWan": 32433,
+      "budgetExpenditureWan": 477236
+    },
+    {
+      "code": 150502,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150502",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 113691,
+      "taxRevenueWan": 101883,
+      "nonTaxRevenueWan": 11808,
+      "budgetExpenditureWan": 583117
+    },
+    {
+      "code": 150521,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150521",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D30、D4、D21；一般公共预算支出表 · Sheet1 · D225",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 37921,
+      "taxRevenueWan": 16637,
+      "nonTaxRevenueWan": 21284,
+      "budgetExpenditureWan": 562407
+    },
+    {
+      "code": 150522,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150522",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D21；一般公共预算支出表 · Sheet1 · D1111",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 35949,
+      "taxRevenueWan": 23774,
+      "nonTaxRevenueWan": 12175,
+      "budgetExpenditureWan": 445395
+    },
+    {
+      "code": 150523,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150523",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D20；一般公共预算支出表 · Sheet1 · D31",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 40168,
+      "taxRevenueWan": 30588,
+      "nonTaxRevenueWan": 9580,
+      "budgetExpenditureWan": 466558
+    },
+    {
+      "code": 150524,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150524",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 23749,
+      "taxRevenueWan": 11577,
+      "nonTaxRevenueWan": 12172
+    },
+    {
+      "code": 150525,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150525",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D34、D4、D25；一般公共预算支出表 · Sheet1 · D4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 39381,
+      "taxRevenueWan": 26948,
+      "nonTaxRevenueWan": 12433,
+      "budgetExpenditureWan": 583804
+    },
+    {
+      "code": 150526,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150526",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D20；一般公共预算支出表 · Sheet1 · D28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 107684,
+      "taxRevenueWan": 76546,
+      "nonTaxRevenueWan": 31138,
+      "budgetExpenditureWan": 416018
+    },
+    {
+      "code": 150581,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150581",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · J04#P · F188、B5、F63；一般公共预算支出表 · J05#P · B484",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 200990,
+      "taxRevenueWan": 163381,
+      "nonTaxRevenueWan": 37609,
+      "budgetExpenditureWan": 351721
+    },
+    {
+      "code": 150602,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150602",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 886795,
+      "taxRevenueWan": 706373,
+      "nonTaxRevenueWan": 180422,
+      "budgetExpenditureWan": 1524021
+    },
+    {
+      "code": 150603,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150603",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 135227,
+      "taxRevenueWan": 121527,
+      "nonTaxRevenueWan": 13700,
+      "budgetExpenditureWan": 368832
+    },
+    {
+      "code": 150621,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150621",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D30、D4、D21；一般公共预算支出表 · Sheet1 · D1051",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 348880,
+      "taxRevenueWan": 281069,
+      "nonTaxRevenueWan": 67811,
+      "budgetExpenditureWan": 959457
+    },
+    {
+      "code": 150622,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150622",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D28",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 1556844,
+      "taxRevenueWan": 1400959,
+      "nonTaxRevenueWan": 155885,
+      "budgetExpenditureWan": 1589595
+    },
+    {
+      "code": 150623,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150623",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 315478,
+      "taxRevenueWan": 159019,
+      "nonTaxRevenueWan": 156459,
+      "budgetExpenditureWan": 504935
+    },
+    {
+      "code": 150624,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150624",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 341178,
+      "taxRevenueWan": 306283,
+      "nonTaxRevenueWan": 34895,
+      "budgetExpenditureWan": 595140
+    },
+    {
+      "code": 150625,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150625",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1016",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 159837,
+      "taxRevenueWan": 59305,
+      "nonTaxRevenueWan": 100532,
+      "budgetExpenditureWan": 653282
+    },
+    {
+      "code": 150626,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150626",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 1277932,
+      "taxRevenueWan": 318504,
+      "nonTaxRevenueWan": 959428,
+      "budgetExpenditureWan": 1365663
+    },
+    {
+      "code": 150627,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150627",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 1083525,
+      "taxRevenueWan": 971894,
+      "nonTaxRevenueWan": 111631,
+      "budgetExpenditureWan": 1471722
+    },
+    {
+      "code": 150702,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150702",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 94982,
+      "taxRevenueWan": 76330,
+      "nonTaxRevenueWan": 18652,
+      "budgetExpenditureWan": 385493
+    },
+    {
+      "code": 150703,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150703",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 32504,
+      "taxRevenueWan": 28839,
+      "nonTaxRevenueWan": 3665,
+      "budgetExpenditureWan": 132911
+    },
+    {
+      "code": 150721,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150721",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2024年阿荣旗一般公共预算收入表 · D28、D4、D21；一般公共预算支出表 · 2024年度内蒙古自治区一般公共预算支出决算表 · D1320",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 47801,
+      "taxRevenueWan": 22798,
+      "nonTaxRevenueWan": 25003,
+      "budgetExpenditureWan": 574642
+    },
+    {
+      "code": 150722,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150722",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D21；一般公共预算支出表 · Sheet1 · D1175",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 32750,
+      "taxRevenueWan": 12547,
+      "nonTaxRevenueWan": 20203,
+      "budgetExpenditureWan": 673344
+    },
+    {
+      "code": 150723,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150723",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D21；一般公共预算支出表 · Sheet1 · D137",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 27439,
+      "taxRevenueWan": 13713,
+      "nonTaxRevenueWan": 13726,
+      "budgetExpenditureWan": 542962
+    },
+    {
+      "code": 150724,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150724",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 124062,
+      "taxRevenueWan": 111948,
+      "nonTaxRevenueWan": 12114,
+      "budgetExpenditureWan": 291045
+    },
+    {
+      "code": 150725,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150725",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 105633,
+      "taxRevenueWan": 94577,
+      "nonTaxRevenueWan": 11056,
+      "budgetExpenditureWan": 218669
+    },
+    {
+      "code": 150726,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150726",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2024年度新巴尔虎左旗一般公共预算收入表 · D28、D5、D21；一般公共预算支出表 · 2024年度新巴尔虎左旗一般公共预算支出表 · D31",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 14089,
+      "taxRevenueWan": 6190,
+      "nonTaxRevenueWan": 7899,
+      "budgetExpenditureWan": 145146
+    },
+    {
+      "code": 150727,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150727",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 78876,
+      "taxRevenueWan": 42866,
+      "nonTaxRevenueWan": 36010,
+      "budgetExpenditureWan": 190832
+    },
+    {
+      "code": 150781,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150781",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D21；一般公共预算支出表 · Sheet1 · D1045",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 90593,
+      "taxRevenueWan": 56213,
+      "nonTaxRevenueWan": 34380,
+      "budgetExpenditureWan": 352401
+    },
+    {
+      "code": 150782,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150782",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1331",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 53494,
+      "taxRevenueWan": 21899,
+      "nonTaxRevenueWan": 31595,
+      "budgetExpenditureWan": 396737
+    },
+    {
+      "code": 150783,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150783",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D30",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 65353,
+      "taxRevenueWan": 42344,
+      "nonTaxRevenueWan": 23009,
+      "budgetExpenditureWan": 563752
+    },
+    {
+      "code": 150784,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150784",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告印刷第1、2页；一般公共预算收入表Sheet1 B5、B6、B353",
+      "note": "政府决算报告原表金额及同比经扫描件核对。报告明确单位为万元。",
+      "budgetRevenueWan": 25766,
+      "taxRevenueWan": 13084,
+      "nonTaxRevenueWan": 12682,
+      "budgetExpenditureWan": 245579,
+      "taxGrowthPct": 18.49
+    },
+    {
+      "code": 150785,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150785",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D20；一般公共预算支出表 · Sheet1 · D433",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 13896,
+      "taxRevenueWan": 4612,
+      "nonTaxRevenueWan": 9284,
+      "budgetExpenditureWan": 177777
+    },
+    {
+      "code": 150802,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150802",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D32",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 212199,
+      "taxRevenueWan": 174692,
+      "nonTaxRevenueWan": 37507,
+      "budgetExpenditureWan": 591652
+    },
+    {
+      "code": 150821,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150821",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · H31、H7、H22；一般公共预算支出表 · Sheet1 · D1331",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 37119,
+      "taxRevenueWan": 29331,
+      "nonTaxRevenueWan": 7788,
+      "budgetExpenditureWan": 345262
+    },
+    {
+      "code": 150822,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150822",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 45019,
+      "taxRevenueWan": 30886,
+      "nonTaxRevenueWan": 14133
+    },
+    {
+      "code": 150823,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150823",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 100917,
+      "taxRevenueWan": 73019,
+      "nonTaxRevenueWan": 27898,
+      "budgetExpenditureWan": 378397
+    },
+    {
+      "code": 150824,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150824",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 146750,
+      "taxRevenueWan": 111693,
+      "nonTaxRevenueWan": 35057
+    },
+    {
+      "code": 150825,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150825",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · L01 · C4、C5、C352；一般公共预算支出表 · L02 · C4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 134084,
+      "taxRevenueWan": 95105,
+      "nonTaxRevenueWan": 38979,
+      "budgetExpenditureWan": 319295
+    },
+    {
+      "code": 150826,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150826",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 42392,
+      "taxRevenueWan": 32294,
+      "nonTaxRevenueWan": 10098,
+      "budgetExpenditureWan": 348033
+    },
+    {
+      "code": 150902,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150902",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 137571,
+      "taxRevenueWan": 95058,
+      "nonTaxRevenueWan": 42513,
+      "budgetExpenditureWan": 421324
+    },
+    {
+      "code": 150921,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150921",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1156",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 31886,
+      "taxRevenueWan": 24612,
+      "nonTaxRevenueWan": 7274,
+      "budgetExpenditureWan": 239163
+    },
+    {
+      "code": 150922,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150922",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 46667,
+      "taxRevenueWan": 37580,
+      "nonTaxRevenueWan": 9087,
+      "budgetExpenditureWan": 218828
+    },
+    {
+      "code": 150923,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150923",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 43213,
+      "taxRevenueWan": 36419,
+      "nonTaxRevenueWan": 6794,
+      "budgetExpenditureWan": 340304
+    },
+    {
+      "code": 150924,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150924",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 22936,
+      "taxRevenueWan": 17411,
+      "nonTaxRevenueWan": 5525,
+      "budgetExpenditureWan": 331637
+    },
+    {
+      "code": 150925,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150925",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D34",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 32623,
+      "taxRevenueWan": 22165,
+      "nonTaxRevenueWan": 10458,
+      "budgetExpenditureWan": 260424
+    },
+    {
+      "code": 150926,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150926",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D27",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 64961,
+      "taxRevenueWan": 45503,
+      "nonTaxRevenueWan": 19458,
+      "budgetExpenditureWan": 263971
+    },
+    {
+      "code": 150927,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150927",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D31",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 18199,
+      "taxRevenueWan": 11550,
+      "nonTaxRevenueWan": 6649,
+      "budgetExpenditureWan": 217362
+    },
+    {
+      "code": 150928,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150928",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D30、D4、D21；一般公共预算支出表 · Sheet1 · D4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 34590,
+      "taxRevenueWan": 21885,
+      "nonTaxRevenueWan": 12705,
+      "budgetExpenditureWan": 229875
+    },
+    {
+      "code": 150929,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150929",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2024年四子王旗一般公共预算收入表 · D28、D4、D20；一般公共预算支出表 · 2024年四子王旗一般公共预算支出表 · D32",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 36123,
+      "taxRevenueWan": 21596,
+      "nonTaxRevenueWan": 14527,
+      "budgetExpenditureWan": 342323
+    },
+    {
+      "code": 150981,
+      "year": 2024,
+      "source": "nmg-fiscal-final-150981",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 58758,
+      "taxRevenueWan": 45531,
+      "nonTaxRevenueWan": 13227
+    },
+    {
+      "code": 152201,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152201",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 155369,
+      "taxRevenueWan": 79202,
+      "nonTaxRevenueWan": 76167,
+      "budgetExpenditureWan": 464256
+    },
+    {
+      "code": 152202,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152202",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D1316",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 10957,
+      "taxRevenueWan": 4326,
+      "nonTaxRevenueWan": 6631,
+      "budgetExpenditureWan": 209188
+    },
+    {
+      "code": 152221,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152221",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 32849,
+      "taxRevenueWan": 21368,
+      "nonTaxRevenueWan": 11481,
+      "budgetExpenditureWan": 609762
+    },
+    {
+      "code": 152222,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152222",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet1 · D1015",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 32060,
+      "taxRevenueWan": 18415,
+      "nonTaxRevenueWan": 13645,
+      "budgetExpenditureWan": 439481
+    },
+    {
+      "code": 152223,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152223",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 37476,
+      "taxRevenueWan": 15281,
+      "nonTaxRevenueWan": 22195
+    },
+    {
+      "code": 152224,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152224",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C4、C5、C352；一般公共预算支出表 · Sheet1 · C4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 35925,
+      "taxRevenueWan": 21557,
+      "nonTaxRevenueWan": 14368,
+      "budgetExpenditureWan": 407139
+    },
+    {
+      "code": 152501,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152501",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D32",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 45207,
+      "taxRevenueWan": 39508,
+      "nonTaxRevenueWan": 5699,
+      "budgetExpenditureWan": 205892
+    },
+    {
+      "code": 152502,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152502",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D34、D4、D25；一般公共预算支出表 · Sheet1 · D225",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 408051,
+      "taxRevenueWan": 343296,
+      "nonTaxRevenueWan": 64755,
+      "budgetExpenditureWan": 544045
+    },
+    {
+      "code": 152522,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152522",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D29、D4、D20；一般公共预算支出表 · Sheet1 · B26",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 53205,
+      "taxRevenueWan": 36144,
+      "nonTaxRevenueWan": 17061,
+      "budgetExpenditureWan": 165629
+    },
+    {
+      "code": 152523,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152523",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 一般公共预算收入决算表1 · B5、B6、B22；一般公共预算支出表 · 一般公共预算支出决算表2 · C5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 72425,
+      "taxRevenueWan": 61181,
+      "nonTaxRevenueWan": 11244,
+      "budgetExpenditureWan": 161972
+    },
+    {
+      "code": 152524,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152524",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · B40、B5、B21；一般公共预算支出表 · Sheet1 · B40",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 31665,
+      "taxRevenueWan": 23427,
+      "nonTaxRevenueWan": 8238,
+      "budgetExpenditureWan": 187708
+    },
+    {
+      "code": 152525,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152525",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D30、D4、D21；一般公共预算支出表 · Sheet2 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。同年自治区统计年鉴值与当地政府决算值有差异，保留原发布口径。",
+      "budgetRevenueWan": 60408,
+      "taxRevenueWan": 52789,
+      "nonTaxRevenueWan": 7619,
+      "budgetExpenditureWan": 196480
+    },
+    {
+      "code": 152526,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152526",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · 2023年一般公共预算收入表 · D29、D5、D21；一般公共预算支出表 · 一般公共预算支出表 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 341066,
+      "taxRevenueWan": 315295,
+      "nonTaxRevenueWan": 25771,
+      "budgetExpenditureWan": 325910
+    },
+    {
+      "code": 152527,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152527",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · 一般公共预算支出表 · D503",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 35769,
+      "taxRevenueWan": 21284,
+      "nonTaxRevenueWan": 14485,
+      "budgetExpenditureWan": 307278
+    },
+    {
+      "code": 152528,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152528",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21；一般公共预算支出表 · Sheet2 · C4",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 20526,
+      "taxRevenueWan": 18132,
+      "nonTaxRevenueWan": 2394,
+      "budgetExpenditureWan": 108553
+    },
+    {
+      "code": 152529,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152529",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · C5、C6、C353；一般公共预算支出表 · Sheet1 · C5",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 17955,
+      "taxRevenueWan": 13610,
+      "nonTaxRevenueWan": 4345,
+      "budgetExpenditureWan": 148975
+    },
+    {
+      "code": 152530,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152530",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D26、D4、D19；一般公共预算支出表 · Sheet1 · E226",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 29802,
+      "taxRevenueWan": 26175,
+      "nonTaxRevenueWan": 3627,
+      "budgetExpenditureWan": 184352
+    },
+    {
+      "code": 152531,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152531",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 30675,
+      "taxRevenueWan": 25691,
+      "nonTaxRevenueWan": 4984,
+      "budgetExpenditureWan": 246713
+    },
+    {
+      "code": 152921,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152921",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "旗本级财政决算（草案）报告附件1，一、（一），PDF第3及4页",
+      "note": "旗人大已批准。原收入表非税一项与报告相差84万元，采用批准口径报告列示的金额，收支与税收、非税同口径。",
+      "budgetRevenueWan": 82033,
+      "taxRevenueWan": 52445,
+      "nonTaxRevenueWan": 29588,
+      "budgetExpenditureWan": 416149
+    },
+    {
+      "code": 152922,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152922",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D27、D4、D20；一般公共预算支出表 · Sheet1 · D29",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。",
+      "budgetRevenueWan": 27455,
+      "taxRevenueWan": 11433,
+      "nonTaxRevenueWan": 16022,
+      "budgetExpenditureWan": 165546
+    },
+    {
+      "code": 152923,
+      "year": 2024,
+      "source": "nmg-fiscal-final-152923",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表 · Sheet1 · D28、D4、D21",
+      "note": "以政府决算表当年收入合计、税收收入、非税收入及当年支出合计为准。同年自治区统计年鉴值与当地政府决算值有差异，保留原发布口径。",
+      "budgetRevenueWan": 20797,
+      "taxRevenueWan": 13556,
+      "nonTaxRevenueWan": 7241
+    }
+  ]
+}

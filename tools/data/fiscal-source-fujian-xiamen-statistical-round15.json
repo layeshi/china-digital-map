@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "xiamen-jimei-2024-statistical-communique": {
+      "title": "集美区2024年国民经济和社会发展统计公报（统计局原版PDF的镜像）",
+      "publisher": "厦门市集美区统计局",
+      "url": "https://maptable.com/tjgb/rundata/xjtjgb/xj2020/63791/1749091956-P020250324389267194990.pdf"
+    },
+    "xiamen-2024-statistical-communique": {
+      "title": "厦门市2024年国民经济和社会发展统计公报",
+      "publisher": "厦门市统计局、国家统计局厦门调查队",
+      "url": "https://www.investxiamen.org.cn/detail/10810.html"
+    },
+    "xiamen-2024-official-final-report": {
+      "title": "厦门市人民政府关于2024年市本级财政决算的报告",
+      "publisher": "厦门市人民代表大会常务委员会办公厅",
+      "url": "https://www.xmrd.gov.cn/rdlz/rdgb/2025/202507/P020250808651636942077.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 350211,
+      "year": 2024,
+      "source": "xiamen-jimei-2024-statistical-communique",
+      "locator": "第1、2页“一、综合”财政收支段，地方级一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 100,
+      "budgetRevenueWan": 385400,
+      "taxRevenueWan": 221100,
+      "budgetExpenditureWan": 781900,
+      "taxGrowthPct": -16.0,
+      "note": "统计局公报原版PDF取自镜像，保留0.01亿元精度。公报收支与福建省年鉴取同精度后的金额一致，收入也与厦门统计公报分区行一致。"
+    },
+    {
+      "code": 350200,
+      "year": 2024,
+      "source": "xiamen-2024-statistical-communique",
+      "locator": "第一节“综合”财政收支段，全市地方级一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 100,
+      "budgetRevenueWan": 9331900,
+      "taxRevenueWan": 6537300,
+      "budgetExpenditureWan": 10592000,
+      "taxGrowthPct": -1.7,
+      "note": "由厦门市招商办网站转载署名厦门市统计局和国家统计局厦门调查队的统计公报，保留公报精度。"
+    },
+    {
+      "code": 350200,
+      "year": 2024,
+      "source": "xiamen-2024-official-final-report",
+      "locator": "公报印刷第32–34页，报告第一节（一）全市决算情况的一般公共预算收支决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 9333000,
+      "budgetExpenditureWan": 10592000,
+      "note": "财政决算报告保留0.1亿元精度。报告将市本级收入与快报差异归因于中央分配的总分机构企业所得税增加。"
+    },
+    {
+      "code": 350200,
+      "year": 2024,
+      "source": "xiamen-2024-official-final-report",
+      "locator": "公报印刷第32–34页，报告第一节（二）市本级决算情况的一般公共预算收支决算",
+      "scope": "government_level",
+      "status": "final",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 6612000,
+      "budgetExpenditureWan": 5744000,
+      "note": "财政决算报告保留0.1亿元精度。报告将市本级收入与快报差异归因于中央分配的总分机构企业所得税增加。"
+    }
+  ]
+}

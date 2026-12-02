@@ -1,0 +1,210 @@
+{
+  "sources": {
+    "yunnan-round235-wh24": {
+      "url": "http://www.kmwh.gov.cn/upload/resources/file/2025/10/10/3597938.pdf",
+      "publisher": "昆明市五华区财政局",
+      "title": "2024年五华区一般公共预算收入决算表"
+    },
+    "yunnan-round235-pl24": {
+      "url": "http://www.kmpl.gov.cn/zfxxgk/fdzdgknr/jjhshfztjxx/tjgb",
+      "publisher": "昆明市盘龙区统计局",
+      "title": "昆明市盘龙区2024年国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-gd24": {
+      "url": "http://www.kmgd.gov.cn/zfxxgk/fdzdgknr/jjhshfztjxx/tjgb",
+      "publisher": "昆明市官渡区统计局",
+      "title": "2024年官渡区国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-xs24": {
+      "url": "http://www.kmxs.gov.cn/c/2025-01-09/6953245.shtml",
+      "publisher": "昆明市西山区财政局",
+      "title": "西山区2024年1-12月财政收支情况"
+    },
+    "yunnan-round235-cg24": {
+      "url": "http://www.kmcg.gov.cn/c/2025-08-05/7038707.shtml",
+      "publisher": "昆明市呈贡区统计局",
+      "title": "2024年昆明市呈贡区国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-jn24": {
+      "url": "http://www.kmjn.gov.cn/c/2025-07-24/7033813.shtml",
+      "publisher": "昆明市晋宁区统计局",
+      "title": "昆明市晋宁区2024年国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-fm24": {
+      "url": "http://www.kmfm.gov.cn/c/2025-02-08/6963783.shtml",
+      "publisher": "富民县财政局",
+      "title": "富民县2024年地方财政预算执行情况和2025年地方财政预算（草案）的报告"
+    },
+    "yunnan-round235-sm24": {
+      "url": "http://www.kmsm.gov.cn/zfxxgk/fdzdgknr/jjhshfztjxx/tjgb",
+      "publisher": "嵩明县统计局",
+      "title": "嵩明县二〇二四年国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-lq24": {
+      "url": "http://www.kmlq.gov.cn/c/2025-04-29/7002769.shtml",
+      "publisher": "禄劝彝族苗族自治县统计局",
+      "title": "禄劝彝族苗族自治县2024年国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-an24": {
+      "url": "http://www.kman.gov.cn/zfxxgk/fdzdgknr/jjhshfztjxx/tjgb",
+      "publisher": "安宁市统计局",
+      "title": "安宁市2024年国民经济和社会发展统计公报"
+    },
+    "yunnan-round235-an25": {
+      "url": "http://www.kman.gov.cn/c/2026-06-08/7151272.shtml",
+      "publisher": "安宁市统计局",
+      "title": "安宁市2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 530102,
+      "year": 2024,
+      "source": "yunnan-round235-wh24",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "《2024年五华区一般公共预算收入决算表》税收收入行、决算数列；配套支出决算表同列",
+      "note": "取五华区财政决算范围。收入表和配套支出表（3597939.pdf）的官方索引可核，附件下载超时；收入总额与非税万元数留待附表复核。",
+      "taxRevenueWan": 309879,
+      "budgetExpenditureWan": 484586
+    },
+    {
+      "code": 530103,
+      "year": 2024,
+      "source": "yunnan-round235-pl24",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "盘龙区政府统计公报目录2025-06-30条目，财政及表2",
+      "note": "全区年度预算收支，政府目录与公报全文转载核对；原报分项取整后合计差100万元。",
+      "taxRevenueWan": 241800,
+      "budgetRevenueWan": 283400,
+      "nonTaxRevenueWan": 41700,
+      "budgetExpenditureWan": 502800,
+      "roundingWan": 100
+    },
+    {
+      "code": 530111,
+      "year": 2024,
+      "source": "yunnan-round235-gd24",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "官渡区政府统计公报目录2025-05-12条目，第七节及公报数据来源[1]",
+      "note": "公报说明财政不含经开区和空港区。政府目录与原文转载核对，财政决算附件仍待下载。",
+      "taxRevenueWan": 324800,
+      "budgetRevenueWan": 361400,
+      "budgetExpenditureWan": 573600,
+      "roundingWan": 100
+    },
+    {
+      "code": 530112,
+      "year": 2024,
+      "source": "yunnan-round235-xs24",
+      "status": "execution",
+      "scope": "government_level",
+      "locator": "财政局全年情况正文，一般公共预算收入及支出完成段",
+      "note": "取全区财政实际完成，按区财政范围，滇池度假区在昆明市决算另行列示。",
+      "taxRevenueWan": 287289,
+      "budgetRevenueWan": 334843,
+      "nonTaxRevenueWan": 47554,
+      "budgetExpenditureWan": 488609
+    },
+    {
+      "code": 530114,
+      "year": 2024,
+      "source": "yunnan-round235-cg24",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "第八节财政，注[2]及资料来源",
+      "note": "公报称一般公共预算为全区，注明财政数据来自呈贡区财政局；市级决算单列覆盖部分呈贡街道的开发区。四街道财政并表待查，暂取区财政范围。",
+      "taxRevenueWan": 198200,
+      "budgetRevenueWan": 235700,
+      "budgetExpenditureWan": 317500,
+      "roundingWan": 100
+    },
+    {
+      "code": 530115,
+      "year": 2024,
+      "source": "yunnan-round235-jn24",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "公报财政节，一般公共预算收入及税收与非税分项",
+      "note": "年度公报按0.01亿元精度公布，2025年政府决算的2024年分项表待复核。",
+      "taxRevenueWan": 141300,
+      "budgetRevenueWan": 160100,
+      "nonTaxRevenueWan": 18800,
+      "roundingWan": 100
+    },
+    {
+      "code": 530124,
+      "year": 2023,
+      "source": "yunnan-round235-fm24",
+      "status": "execution",
+      "scope": "jurisdiction",
+      "locator": "2024年全年执行报告，一般公共预算收入构成情况上年同期数",
+      "note": "报告直接明列2023年同期税额，其他2023年金额待同范围原表。",
+      "taxRevenueWan": 38816
+    },
+    {
+      "code": 530124,
+      "year": 2024,
+      "source": "yunnan-round235-fm24",
+      "status": "execution",
+      "scope": "jurisdiction",
+      "locator": "全县一般公共预算收入执行、收入构成情况与一般公共预算支出段",
+      "note": "全县全年执行实际数。2024年政府决算公开目录已核，收入明细表原件待补。",
+      "taxRevenueWan": 40111,
+      "budgetRevenueWan": 56015,
+      "budgetExpenditureWan": 123324
+    },
+    {
+      "code": 530127,
+      "year": 2024,
+      "source": "yunnan-round235-sm24",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "嵩明县政府统计公报目录对应条目，公报财政和金融段",
+      "note": "按县财政实际公开范围。县政府目录与公报全文转载核对，杨林经开区与滇中新区共管事项的财政并表范围待查。",
+      "taxRevenueWan": 59800,
+      "budgetRevenueWan": 76400,
+      "budgetExpenditureWan": 238200,
+      "roundingWan": 100
+    },
+    {
+      "code": 530128,
+      "year": 2024,
+      "source": "yunnan-round235-lq24",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "财政节，全年一般公共预算收入、税收和支出",
+      "note": "全县统计公报采用万元，2025年财政总决算公开页已定位，附件仍待下载。",
+      "taxRevenueWan": 44876,
+      "budgetRevenueWan": 83570,
+      "budgetExpenditureWan": 341343
+    },
+    {
+      "code": 530181,
+      "year": 2024,
+      "source": "yunnan-round235-an24",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "安宁市政府统计公报目录2025-08-14条目，正文年度财政段",
+      "note": "全市一般公共预算，市政府目录与公报全文转载核对，原决算附件待补。",
+      "taxRevenueWan": 364800,
+      "budgetRevenueWan": 482700,
+      "budgetExpenditureWan": 553600,
+      "roundingWan": 100
+    },
+    {
+      "code": 530181,
+      "year": 2025,
+      "source": "yunnan-round235-an25",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "年度财政段，一般公共预算收入及税收",
+      "note": "全市一般公共预算实际收入，公报按0.01亿元公布；支出待决算原表。",
+      "taxRevenueWan": 388500,
+      "budgetRevenueWan": 475900,
+      "roundingWan": 100
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{"sources": {
+  "huangpu-2024": {"title": "黄浦区 2025 年预算草案附表", "publisher": "上海市黄浦区财政局", "url": "https://www.shhuangpu.gov.cn/uploadfile/696f37e9-291a-46cf-b132-7b4bab949a66/2025%E5%B9%B4%E8%B4%A2%E6%94%BF%E4%BF%A1%E6%81%AF%E5%85%AC%E5%BC%80%E8%A1%A8%E6%A0%BC.pdf"},
+  "changning-2024": {"title": "关于 2024 年财政决算及 2025 年上半年预算执行情况报告", "publisher": "上海市长宁区财政局", "url": "https://zwgk.shcn.gov.cn/xxgk/qzfyjs-czyjs/2025/248/78394.html"},
+  "jingan-2024": {"title": "2024 年上海市静安区国民经济和社会发展统计公报", "publisher": "上海市静安区统计局", "url": "https://www.jingan.gov.cn/main/9bfd101f-4ee5-46cb-b763-c8975c9b479f/0aca5f23-f32a-4256-a610-acd38efe6062/2024%E5%B9%B4%E9%9D%99%E5%AE%89%E5%8C%BA%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf"},
+  "yangpu-2024": {"title": "杨浦区 2024 年一般公共预算收入执行情况表", "publisher": "上海市杨浦区财政局", "url": "https://www.shyp.gov.cn/zhengwu/zwgk-zfyjs/2025/219/d7e1a146fab67d2fd73d6324416604f3/ddbe9890c17545718af43e0d1290170a.pdf"},
+  "baoshan-2024": {"title": "宝山区 2024 年全区及区本级财政决算表", "publisher": "上海市宝山区财政局", "url": "https://xxgk.shbsq.gov.cn/BigFileUpLoadStorage/temp/2025-08-11/fe2ddfe1-0583-4251-b005-272e34c8085f/%E5%AE%9D%E5%B1%B1%E5%8C%BA2024%E5%B9%B4%E5%85%A8%E5%8C%BA%E5%8F%8A%E5%8C%BA%E6%9C%AC%E7%BA%A7%E8%B4%A2%E6%94%BF%E5%86%B3%E7%AE%97%E8%A1%A8.pdf"},
+  "jiading-2024": {"title": "嘉定区 2024 年一般公共预算收入执行情况表", "publisher": "上海市嘉定区财政局", "url": "https://www.jiading.gov.cn/upload/caizheng/infopublicity/publicinformation/file/bb803c144a67488c8c68933c146f93f1.pdf"},
+  "pudong-2024": {"title": "浦东新区 2024 年度财政决算附表", "publisher": "上海市浦东新区财政局", "url": "https://www.pudong.gov.cn/zwgk/14527.gkml_ywl_czxx_czyjs_qzfzmqgwh_qzf/2025/226/344023/14b581b086c144e983ed301cc1e748fd.pdf"},
+  "songjiang-2024": {"title": "松江区 2024 年财政决算公开套表", "publisher": "上海市松江区财政局", "url": "https://www.songjiang.gov.cn/shsj_main/8133d381-e385-40be-a8f6-5640af35e188/d4aa08c8-db92-4e11-abb4-8fecf3027106/2024%E5%B9%B4%E6%9D%BE%E6%B1%9F%E5%8C%BA%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80%E5%A5%97%E8%A1%A8.pdf"},
+  "haimen-2024": {"title": "海门区 2025 年预算草案附表", "publisher": "南通市海门区财政局", "url": "https://www.haimen.gov.cn/hmsrmzf/upload/a73fbf1d-af92-4783-907a-9341d4accf47.pdf"},
+  "chongchuan-2025": {"title": "崇川区财政局 2025 年法治政府建设情况报告", "publisher": "南通市崇川区财政局", "url": "https://www.chongchuan.gov.cn/ntsccqsczj/gzgh/content/e0c3f5e8-89a3-4076-8db3-a9ad4148b179.html"}
+ },
+ "rows": [
+  {"code": 310101, "year": 2024, "source": "huangpu-2024", "locator": "2024 年一般公共预算收入执行情况表", "scope": "government_level", "status": "execution", "budgetRevenueWan": 2994010, "taxRevenueWan": 2591436, "nonTaxRevenueWan": 402574},
+  {"code": 310105, "year": 2024, "source": "changning-2024", "locator": "区级税收收入和非税收入", "scope": "government_level", "status": "final", "budgetRevenueWan": 1809700, "taxRevenueWan": 1679000, "roundingWan": 100, "taxSharePct": 92.78, "nonTaxRevenueWan": 130700},
+  {"code": 310106, "year": 2024, "source": "jingan-2024", "locator": "财政收支段及表 3", "scope": "government_level", "status": "published_actual", "budgetRevenueWan": 3022200, "taxRevenueWan": 2569900, "roundingWan": 100, "taxGrowthPct": 0.2, "budgetExpenditureWan": 3502500},
+  {"code": 310110, "year": 2024, "source": "yangpu-2024", "locator": "2024 年一般公共预算收入执行情况表", "scope": "government_level", "status": "execution", "budgetRevenueWan": 1682910, "taxRevenueWan": 1360440, "nonTaxRevenueWan": 322470},
+  {"code": 310113, "year": 2024, "source": "baoshan-2024", "locator": "全区一般公共预算收入决算情况表", "scope": "jurisdiction", "status": "final", "budgetRevenueWan": 1827028.64, "taxRevenueWan": 1480978.4, "taxGrowthPct": 1.89, "nonTaxRevenueWan": 346050.24},
+  {"code": 310114, "year": 2024, "source": "jiading-2024", "locator": "执行数", "scope": "jurisdiction", "status": "execution", "budgetRevenueWan": 2434181, "taxRevenueWan": 2204879, "nonTaxRevenueWan": 229302},
+  {"code": 310115, "year": 2024, "source": "pudong-2024", "locator": "全区一般公共预算收入决算表", "scope": "jurisdiction", "status": "final", "budgetRevenueWan": 13086600, "taxRevenueWan": 12052100, "roundingWan": 100, "taxGrowthPct": -3.2, "nonTaxRevenueWan": 1034500},
+  {"code": 310117, "year": 2024, "source": "songjiang-2024", "locator": "一般公共预算收入决算情况表", "scope": "jurisdiction", "status": "final", "budgetRevenueWan": 2045507, "taxRevenueWan": 1620083, "taxGrowthPct": -12.1, "nonTaxRevenueWan": 425424},
+  {"code": 320684, "year": 2024, "source": "haimen-2024", "locator": "表 2，2024 年执行数", "scope": "jurisdiction", "status": "execution", "budgetRevenueWan": 770288, "taxRevenueWan": 580080, "taxGrowthPct": -3.3, "budgetExpenditureWan": 1256849, "nonTaxRevenueWan": 190208},
+  {"code": 320684, "year": 2023, "source": "haimen-2024", "locator": "表 2，2023 年决算数", "scope": "jurisdiction", "status": "final", "budgetRevenueWan": 750095, "taxRevenueWan": 600012, "nonTaxRevenueWan": 150083},
+  {"code": 320602, "year": 2025, "source": "chongchuan-2025", "locator": "财政保障段", "scope": "jurisdiction", "status": "published_actual", "budgetRevenueWan": 1100000, "taxRevenueWan": 786000, "roundingWan": 10000, "note": "原文预算收入按亿元整数、税收按 0.1 亿元发布。"}
+ ]
+}

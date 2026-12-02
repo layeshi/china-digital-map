@@ -1,0 +1,258 @@
+{
+  "sources": {
+    "sichuan-round208-bazhou-2023": {
+      "url": "https://www.bzqzf.gov.cn/public/6596611/11832431.html",
+      "title": "巴中市巴州区2023年度财政决算情况",
+      "publisher": "巴州区财政局"
+    },
+    "sichuan-round208-bazhou-2024": {
+      "url": "https://www.bzqzf.gov.cn/public/6596611/11832434.html",
+      "title": "巴中市巴州区2024年度财政决算情况",
+      "publisher": "巴州区财政局"
+    },
+    "sichuan-round208-enyang-2024": {
+      "url": "https://www.scey.gov.cn/public/6598771/11787200.html",
+      "title": "恩阳区2024年财政决算公开",
+      "publisher": "恩阳区财政局"
+    },
+    "sichuan-round208-enyang-2023": {
+      "url": "https://www.scey.gov.cn/zwgk/zdlyxxgk/czzj/eyqczyjsxxgkzl/2024nysgk/11614899.html",
+      "title": "关于巴中市恩阳区2023年预算执行情况和2024年预算草案的报告",
+      "publisher": "恩阳区财政局"
+    },
+    "sichuan-round208-tongjiang-2023": {
+      "url": "https://www.tjxzf.gov.cn/ztzl/tjxyjsjzgk/2023njsgk/2023nxczjsgk/13975778.html",
+      "title": "通江县2023年财政决算公开",
+      "publisher": "通江县财政局"
+    },
+    "sichuan-round208-tongjiang-2024": {
+      "url": "https://www.tjxzf.gov.cn/ztzl/tjxyjsjzgk/2024njsgk/2024nxczjsgk/14036190.html",
+      "title": "通江县2024年财政决算公开",
+      "publisher": "通江县财政局"
+    },
+    "sichuan-round208-tongjiang-2025": {
+      "url": "https://www.tjxzf.gov.cn/ztzl/tjxyjsjzgk/2026nysgk/2026nzfys/14062278.html",
+      "title": "通江县2025年预算执行情况和2026年预算草案的报告",
+      "publisher": "通江县财政局"
+    },
+    "sichuan-round208-nanjiang-county-2023": {
+      "url": "https://www.scnj.gov.cn/public/content/13959177",
+      "title": "南江县2023年财政决算公开",
+      "publisher": "南江县财政局"
+    },
+    "sichuan-round208-nanjiang-direct-2023": {
+      "url": "https://www.scnj.gov.cn/public/content/13959177",
+      "title": "南江县2023年县本级财政决算附表",
+      "publisher": "南江县财政局"
+    },
+    "sichuan-round208-nanjiang-county-2024": {
+      "url": "https://www.scnj.gov.cn/public/6598531/14025865.html",
+      "title": "南江县2024年财政决算公开",
+      "publisher": "南江县财政局"
+    },
+    "sichuan-round208-nanjiang-direct-2024": {
+      "url": "https://www.scnj.gov.cn/public/6598531/14025865.html",
+      "title": "南江县2024年县本级财政决算附表",
+      "publisher": "南江县财政局"
+    },
+    "sichuan-round208-pingchang-2023": {
+      "url": "http://www.scpc.gov.cn/public/6601841/14007461.html",
+      "title": "平昌县2023年财政决算公开",
+      "publisher": "平昌县财政局"
+    },
+    "sichuan-round208-pingchang-2024": {
+      "url": "http://www.scpc.gov.cn/public/6601841/14034710.html",
+      "title": "平昌县2024年财政决算公开",
+      "publisher": "平昌县财政局"
+    },
+    "sichuan-round208-pingchang-2025": {
+      "url": "http://www.scpc.gov.cn/public/6601841/14088091.html",
+      "title": "平昌县2025年财政决算公开",
+      "publisher": "平昌县财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 511902,
+      "year": 2023,
+      "source": "sichuan-round208-bazhou-2023",
+      "locator": "附件一收执、一支执工作表实际执行数列",
+      "note": "采用区财政合并乡镇范围。巴中经开区承担兴文等区域管理且另列财政；附件表头注明实际执行数。",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 92656,
+      "taxRevenueWan": 40176,
+      "nonTaxRevenueWan": 52480,
+      "budgetExpenditureWan": 524948
+    },
+    {
+      "code": 511902,
+      "year": 2024,
+      "source": "sichuan-round208-bazhou-2024",
+      "locator": "附件一收执、一支执工作表实际执行数列",
+      "note": "采用区财政合并乡镇范围。巴中经开区承担兴文等区域管理且另列财政；附件表头注明实际执行数。",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 106921,
+      "taxRevenueWan": 43100,
+      "nonTaxRevenueWan": 63821,
+      "budgetExpenditureWan": 555463
+    },
+    {
+      "code": 511903,
+      "year": 2024,
+      "source": "sichuan-round208-enyang-2024",
+      "locator": "2024年决算（草案）表PDF第3至4页一般公共预算收入和支出表",
+      "note": "采用报告明确的全区财政汇总，收入分项和支出同用决算列。",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 76618,
+      "taxRevenueWan": 19105,
+      "nonTaxRevenueWan": 57513,
+      "budgetExpenditureWan": 459948
+    },
+    {
+      "code": 511903,
+      "year": 2023,
+      "source": "sichuan-round208-enyang-2023",
+      "locator": "全文第一部分（一）一般公共预算",
+      "note": "采用同一报告的全区执行数，后续决算支出增加116万元。",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 66326,
+      "taxRevenueWan": 19101,
+      "nonTaxRevenueWan": 47225,
+      "budgetExpenditureWan": 405587
+    },
+    {
+      "code": 511921,
+      "year": 2023,
+      "source": "sichuan-round208-tongjiang-2023",
+      "locator": "报告第一部分（一）一般公共预算",
+      "note": "采用县财政合计；文旅新区含通江片区，报告所列对文旅新区财力划转为上解项。",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 55928,
+      "taxRevenueWan": 26594,
+      "nonTaxRevenueWan": 29334,
+      "budgetExpenditureWan": 590203
+    },
+    {
+      "code": 511921,
+      "year": 2024,
+      "source": "sichuan-round208-tongjiang-2024",
+      "locator": "报告第一部分（一）一般公共预算",
+      "note": "采用县财政合计；文旅新区含通江片区，报告所列对文旅新区财力划转为上解项。",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 70106,
+      "taxRevenueWan": 29388,
+      "nonTaxRevenueWan": 40718,
+      "budgetExpenditureWan": 683324
+    },
+    {
+      "code": 511921,
+      "year": 2025,
+      "source": "sichuan-round208-tongjiang-2025",
+      "locator": "报告第一部分（一）一般公共预算",
+      "note": "采用县财政合计；文旅新区含通江片区，报告所列对文旅新区财力划转为上解项。",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 79613,
+      "taxRevenueWan": 32415,
+      "nonTaxRevenueWan": 47198,
+      "budgetExpenditureWan": 668550
+    },
+    {
+      "code": 511922,
+      "year": 2023,
+      "source": "sichuan-round208-nanjiang-county-2023",
+      "locator": "决算工作簿表1、2决算数列",
+      "note": "采用县财政汇总，含扩权镇；文旅新区有南江片区，待核独立财政与县财政的行政全辖合并范围。",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 86222,
+      "taxRevenueWan": 33990,
+      "nonTaxRevenueWan": 52232,
+      "budgetExpenditureWan": 523931
+    },
+    {
+      "code": 511922,
+      "year": 2023,
+      "source": "sichuan-round208-nanjiang-direct-2023",
+      "locator": "决算工作簿表4和报告县本级一般公共预算支出段",
+      "note": "采用县本级收入和支出，剔除扩权镇；县财政合计另存。",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 78139,
+      "taxRevenueWan": 29050,
+      "nonTaxRevenueWan": 49089,
+      "budgetExpenditureWan": 489773
+    },
+    {
+      "code": 511922,
+      "year": 2024,
+      "source": "sichuan-round208-nanjiang-county-2024",
+      "locator": "决算工作簿表1、2决算数列",
+      "note": "采用县财政汇总，含扩权镇；文旅新区有南江片区，待核独立财政与县财政的行政全辖合并范围。",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 100091,
+      "taxRevenueWan": 39545,
+      "nonTaxRevenueWan": 60546,
+      "budgetExpenditureWan": 563859
+    },
+    {
+      "code": 511922,
+      "year": 2024,
+      "source": "sichuan-round208-nanjiang-direct-2024",
+      "locator": "决算工作簿表4和报告县本级一般公共预算支出段",
+      "note": "采用县本级收入和支出，剔除扩权镇；县财政合计另存。",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 92797,
+      "taxRevenueWan": 34061,
+      "nonTaxRevenueWan": 58736,
+      "budgetExpenditureWan": 531348
+    },
+    {
+      "code": 511923,
+      "year": 2023,
+      "source": "sichuan-round208-pingchang-2023",
+      "locator": "政府决算公开表PDF第4至5页表1、2决算数",
+      "note": "采用全县一般公共预算收支，2024年县本级表列金额与全县相同。",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 92432,
+      "taxRevenueWan": 32463,
+      "nonTaxRevenueWan": 59969,
+      "budgetExpenditureWan": 593391
+    },
+    {
+      "code": 511923,
+      "year": 2024,
+      "source": "sichuan-round208-pingchang-2024",
+      "locator": "政府决算公开表PDF第4至5页表1、2决算数",
+      "note": "采用全县一般公共预算收支，2024年县本级表列金额与全县相同。",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 106646,
+      "taxRevenueWan": 37617,
+      "nonTaxRevenueWan": 69029,
+      "budgetExpenditureWan": 612174
+    },
+    {
+      "code": 511923,
+      "year": 2025,
+      "source": "sichuan-round208-pingchang-2025",
+      "locator": "政府决算公开表PDF第4至5页表1、2决算数",
+      "note": "采用全县一般公共预算收支，2024年县本级表列金额与全县相同。",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 123526,
+      "taxRevenueWan": 41732,
+      "nonTaxRevenueWan": 81794,
+      "budgetExpenditureWan": 637365
+    }
+  ]
+}

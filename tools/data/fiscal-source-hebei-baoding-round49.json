@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "hebei-round49-laiyuan": {
+      "title": "涞源县2024年度财政决算公开",
+      "publisher": "涞源县财政局",
+      "url": "http://www.laiyuan.gov.cn/shows/392/17467.html"
+    },
+    "hebei-round49-xiongxian": {
+      "title": "雄县2024年度县本级总决算公开",
+      "publisher": "雄县财政局",
+      "url": "http://www.xiongxian.gov.cn/czyscon-2142-73223.html"
+    },
+    "hebei-round49-xiongxian2023": {
+      "title": "雄县2023年度县本级总决算公开",
+      "publisher": "雄县财政局",
+      "url": "http://www.xiongxian.gov.cn/czyscon-2142-70271.html"
+    },
+    "hebei-round49-xiongxian2025": {
+      "title": "雄县2025年度县本级总决算公开",
+      "publisher": "雄县财政局",
+      "url": "http://www.xiongxian.gov.cn/czyscon-2142-76144.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130630,
+      "year": 2024,
+      "source": "hebei-round49-laiyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年涞源县财政决算公开报表及说明》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 83956,
+      "taxRevenueWan": 29076,
+      "nonTaxRevenueWan": 54880,
+      "budgetExpenditureWan": 454501,
+      "note": "政府财政决算收入和支出均与河北统计年鉴涞源县独立行一致；税额直接取一般公共预算收入决算表。"
+    },
+    {
+      "code": 130638,
+      "year": 2024,
+      "source": "hebei-round49-xiongxian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《雄县2024年度总决算公开报表及情况说明》§1、§2，决算数列，PDF第6–7页；第42页县本级决算情况说明",
+      "budgetRevenueWan": 50707,
+      "taxRevenueWan": 39538,
+      "nonTaxRevenueWan": 11169,
+      "budgetExpenditureWan": 480518,
+      "note": "公开页及决算说明明确标为县本级；雄安新区另有独立财政，不叠加新区收入，县行政区完整覆盖情况待核。"
+    },
+    {
+      "code": 130638,
+      "year": 2023,
+      "source": "hebei-round49-xiongxian2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《雄县2023年度总决算报表及情况说明》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 50291,
+      "taxRevenueWan": 36019,
+      "nonTaxRevenueWan": 14272,
+      "budgetExpenditureWan": 517602,
+      "note": "政府公开页明确县本级；雄安新区另有独立财政，未将新区收入叠加。"
+    },
+    {
+      "code": 130638,
+      "year": 2025,
+      "source": "hebei-round49-xiongxian2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《雄县2025年度总决算报表及情况说明》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 67571,
+      "taxRevenueWan": 50599,
+      "nonTaxRevenueWan": 16972,
+      "budgetExpenditureWan": 457180,
+      "note": "政府公开页明确县本级；雄安新区另有独立财政，未将新区收入叠加。"
+    }
+  ]
+}

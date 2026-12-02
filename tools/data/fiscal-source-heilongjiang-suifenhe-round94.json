@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round94-suifenhe": {
+      "title": "绥芬河市2024年度政府决算公开",
+      "publisher": "绥芬河市财政局",
+      "url": "https://suifenhe.gov.cn/sfh/c101087/202508/c03_1017445.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231081,
+      "year": 2024,
+      "source": "heilongjiang-round94-suifenhe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，决算数列，PDF第14、15页",
+      "budgetRevenueWan": 61443,
+      "taxRevenueWan": 25401,
+      "nonTaxRevenueWan": 36042,
+      "budgetExpenditureWan": 218323,
+      "note": "按政府公布财政范围保守收录；收入、支出与政府决算草案报告一致。"
+    }
+  ]
+}

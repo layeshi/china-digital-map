@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "zhejiang-round118-haishu": {
+      "title": "关于海曙区2024年财政决算草案的报告及附件",
+      "publisher": "宁波市海曙区财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000181090&XZQH=330203"
+    },
+    "zhejiang-round118-jiangbei": {
+      "title": "关于江北区2024年财政决算草案的报告及附件",
+      "publisher": "宁波市江北区财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000190851&XZQH=330205"
+    },
+    "zhejiang-round118-zhenhai": {
+      "title": "关于镇海区2024年财政决算草案的报告及附件",
+      "publisher": "宁波市镇海区财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000173715&XZQH=330211"
+    },
+    "zhejiang-round118-yinzhou": {
+      "title": "关于鄞州区2024年财政决算草案的报告及附件",
+      "publisher": "宁波市鄞州区财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000173562&XZQH=330212"
+    }
+  },
+  "rows": [
+    {
+      "code": 330203,
+      "year": 2024,
+      "source": "zhejiang-round118-haishu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件2《海曙区2024年一般公共预算决算表》表1、表2，PDF第1–3页，决算数列",
+      "budgetRevenueWan": 1253360,
+      "taxRevenueWan": 1012336,
+      "nonTaxRevenueWan": 241024,
+      "budgetExpenditureWan": 1336552,
+      "note": "全区口径；另单列区本级。收入采用决算数而非执行数。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330203,
+      "year": 2024,
+      "source": "zhejiang-round118-haishu",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件2《海曙区2024年一般公共预算决算表》表3、表4，PDF第5–8页，决算数列",
+      "budgetRevenueWan": 979317,
+      "taxRevenueWan": 752999,
+      "nonTaxRevenueWan": 226318,
+      "budgetExpenditureWan": 1099507,
+      "note": "区本级口径，与全区分别记录；收入采用决算数而非执行数。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330205,
+      "year": 2024,
+      "source": "zhejiang-round118-jiangbei",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2024年一般公共预算决算公开表》PDF第1–2页，决算数列",
+      "budgetRevenueWan": 1095042,
+      "taxRevenueWan": 919491,
+      "nonTaxRevenueWan": 175551,
+      "budgetExpenditureWan": 1014170,
+      "note": "报告明确为全区口径。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330211,
+      "year": 2024,
+      "source": "zhejiang-round118-zhenhai",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件2《财政决算情况表》PDF第2–3页，2024年决算数合计列",
+      "budgetRevenueWan": 910808,
+      "taxRevenueWan": 651877,
+      "nonTaxRevenueWan": 258931,
+      "budgetExpenditureWan": 1042061,
+      "note": "全区收入与全区支出合计配对，不将区本级支出865728万元误配。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330212,
+      "year": 2024,
+      "source": "zhejiang-round118-yinzhou",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、附件2，PDF第3–4页，2024年决算鄞州区列",
+      "budgetRevenueWan": 2535517,
+      "taxRevenueWan": 2114804,
+      "nonTaxRevenueWan": 420713,
+      "budgetExpenditureWan": 2186796,
+      "note": "全区口径，含区本级及镇街；另单列区本级。 政府公开决算草案数，最终批准状态待核。"
+    },
+    {
+      "code": 330212,
+      "year": 2024,
+      "source": "zhejiang-round118-yinzhou",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件1、附件2，PDF第3–4页，2024年决算区本级列",
+      "budgetRevenueWan": 2118101,
+      "taxRevenueWan": 1713377,
+      "nonTaxRevenueWan": 404724,
+      "budgetExpenditureWan": 1956969,
+      "note": "区本级口径，与全区分别记录。 政府公开决算草案数，最终批准状态待核。"
+    }
+  ]
+}

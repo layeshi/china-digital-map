@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round112-longjiang": {
+      "title": "2024年龙江县政府财政决算公开",
+      "publisher": "龙江县财政局",
+      "url": "https://www.ljxrmzfw.gov.cn/ljx/c103470/202508/c02_566912.shtml"
+    },
+    "heilongjiang-round112-jiagedaqi": {
+      "title": "2024年加格达奇区政府财政决算公开",
+      "publisher": "加格达奇区财政局",
+      "url": "https://www.jgdq.gov.cn/jgdq/c100797/202512/c13_324555.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230221,
+      "year": 2024,
+      "source": "heilongjiang-round112-longjiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算表2.3、2.4，PDF第14、15页，决算数列；收入表标签已视核",
+      "budgetRevenueWan": 47636,
+      "taxRevenueWan": 27224,
+      "nonTaxRevenueWan": 20412,
+      "budgetExpenditureWan": 436481,
+      "note": "收入及支出与政府决算总表一致；税收包含负数土地增值税，按原表收录。"
+    },
+    {
+      "code": 232718,
+      "year": 2024,
+      "source": "heilongjiang-round112-jiagedaqi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算表2.3、2.4，PDF第15、16页，决算数列；表2.2、2.5交叉核对",
+      "budgetRevenueWan": 42770,
+      "taxRevenueWan": 28659,
+      "nonTaxRevenueWan": 14111,
+      "budgetExpenditureWan": 151126,
+      "note": "报告及表2.1列支出151216万元，表2.2、2.4、2.5均为151126万元；采用多张决算表一致值并保留90万元差异。"
+    }
+  ]
+}

@@ -373,8 +373,11 @@ class RegionStore {
     const marker = selected?.type === 'city' ? this.atlas.cities[selected.index] : null;
     const ancestors = this.namedAncestors(region);
     const children = this.children.get(region.id) || [];
-    const preferred = region.metrics.gdp == null && region.level === 'county' ? 'density' : 'economy';
-    const featured = activeLayer !== 'population' && indicatorSpecs[activeLayer] ? activeLayer : preferred;
+    const taiwan = (region.id === 710000 || region.parent === 710000) && indicatorSpecs.taiwanRegisteredPopulation2025;
+    const population = taiwan ? 'taiwanRegisteredPopulation2025' : 'population';
+    const preferred = taiwan ? (region.level === 'province' ? 'taiwanRegisteredDensity2025' : 'taiwanResidentPopulation2026') :
+      (region.metrics.gdp == null && region.level === 'county' ? 'density' : 'economy');
+    const featured = activeLayer !== 'population' && activeLayer !== population && indicatorSpecs[activeLayer] ? activeLayer : preferred;
     const details = [];
     if (ancestors.length) details.push({ label: '所属地区', value: ancestors.map(item => item.name).join(' · ') });
     if (marker) details.push({ label: '城市坐标', value: '北纬 ' + marker.lat.toFixed(2) + '°，东经 ' + marker.lon.toFixed(2) + '°' });
@@ -385,7 +388,7 @@ class RegionStore {
     });
     const groups = new Map();
     for (const [key, spec] of Object.entries(indicatorSpecs)) {
-      if (key === 'population' || key === featured ||
+      if (key === 'population' || key === population || key === featured ||
           (region.metrics[spec.property] == null && key !== 'economy' && activeLayer !== key)) continue;
       if (!groups.has(spec.group)) groups.set(spec.group, []);
       groups.get(spec.group).push(metric(key, spec, false));
@@ -397,7 +400,7 @@ class RegionStore {
       drill: children.length > 0 && region !== this.parent, childCount: children.length,
       children: region === this.parent ? children.map(locationView) : [],
       statsTitle: (marker && marker.name + '市' !== region.name ? region.name + ' · ' : '') + levelLabels[region.level] + '数据',
-      highlights: ['population', featured].map(key => metric(key, indicatorSpecs[key], true)),
+      highlights: [population, featured].map(key => metric(key, indicatorSpecs[key], true)),
       details, industry: industryView(region, this.censusProfile),
       groups: Object.entries(indicatorGroups).filter(([key]) => groups.has(key))
         .map(([key, group]) => ({ key, title: group.name, rows: groups.get(key) }))

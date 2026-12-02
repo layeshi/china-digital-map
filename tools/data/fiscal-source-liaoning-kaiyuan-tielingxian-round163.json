@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "liaoning-round163-kaiyuan": {
+      "title": "开原市政府2024年决算公开",
+      "publisher": "开原市财政局",
+      "url": "https://www.lnky.gov.cn/kaiyuan/zfxxgk/fdzdgknr/czxx/zfjs/2025071809133239574/index.html"
+    },
+    "liaoning-round163-tielingxian": {
+      "title": "二〇二四年铁岭县国民经济和社会发展统计公报",
+      "publisher": "铁岭县统计局",
+      "url": "https://www.tielingxian.gov.cn/tlx/xxgk/fdzdgknr/tj/tjsj/sjfb/2025061614420217909/index.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 211282,
+      "year": 2024,
+      "source": "liaoning-round163-kaiyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件“开原市2024年一般公共预算收入决算表”录入01表C5、C6、C353；“支出决算表”录入02表C5",
+      "budgetRevenueWan": 61954,
+      "taxRevenueWan": 48713,
+      "nonTaxRevenueWan": 13241,
+      "budgetExpenditureWan": 314032,
+      "note": "全市一般公共预算财政决算，收入和支出均取市表。"
+    },
+    {
+      "code": 211221,
+      "year": 2024,
+      "source": "liaoning-round163-tielingxian",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "统计公报七、财政",
+      "budgetRevenueWan": 103000,
+      "taxRevenueWan": 62000,
+      "nonTaxRevenueWan": 41000,
+      "budgetExpenditureWan": 298000,
+      "roundingWan": 500,
+      "note": "公报公布收入10.3、税收6.2、非税4.1、支出29.8亿元，精度为0.1亿元；公报提及高新区剥离，财政统计范围与图志行政范围关系待核，按县财政范围收录。"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "sources": {
+    "sichuan-round206-guangan-2024": {
+      "title": "2024年广安区地方一般公共预算收入决算表",
+      "publisher": "广安区财政局",
+      "url": "https://www.guanganqu.gov.cn/gaqrmzf/qbj/1996786715965968384/SZA76Rfo.pdf"
+    },
+    "sichuan-round206-guangan-2023": {
+      "title": "广安区2023年财政决算公开",
+      "publisher": "广安区财政局",
+      "url": "https://www.guanganqu.gov.cn/gaqrmzf/qbj/pc/content/content_1846030272789135360.html"
+    },
+    "sichuan-round206-guangan-2025": {
+      "title": "广安区2025年财政决算公开",
+      "publisher": "广安区财政局",
+      "url": "https://www.guanganqu.gov.cn/gaqrmzf/qbj/pc/content/content_2110899874174537728.html"
+    },
+    "sichuan-round206-qianfeng-2023": {
+      "title": "前锋区2023年财政决算公开",
+      "publisher": "前锋区财政局",
+      "url": "https://www.qf.gov.cn/qfqrmzf/c100520/pc/content/content_1904813620435402752.html"
+    },
+    "sichuan-round206-qianfeng-2024": {
+      "title": "前锋区2024年财政决算公开",
+      "publisher": "前锋区财政局",
+      "url": "https://www.qf.gov.cn/qfqrmzf/c100520/pc/content/content_1965678088357388288.html"
+    },
+    "sichuan-round206-yuechi-2023": {
+      "title": "岳池县2023年财政决算公开",
+      "publisher": "岳池县财政局",
+      "url": "https://www.scyc.gov.cn/ycxrmzfw/xbjjs/pc/content/content_1823661059789217792.html"
+    },
+    "sichuan-round206-yuechi-2024": {
+      "title": "岳池县2024年财政决算公开",
+      "publisher": "岳池县财政局",
+      "url": "https://www.scyc.gov.cn/ycxrmzfw/xbjjs/pc/content/content_1953024027635736576.html"
+    },
+    "sichuan-round206-yuechi-2025": {
+      "title": "岳池县2025年财政决算公开",
+      "publisher": "岳池县财政局",
+      "url": "https://www.scyc.gov.cn/ycxrmzfw/xbjjs/pc/content/content_2088198303995441152.html"
+    },
+    "sichuan-round206-wusheng-2023": {
+      "title": "武胜县2023年财政决算公开",
+      "publisher": "武胜县财政局",
+      "url": "https://www.wusheng.gov.cn/gasylbzj/c110251/pc/content/content_1849751301787541504.html"
+    },
+    "sichuan-round206-wusheng-2024": {
+      "title": "武胜县2024年财政决算公开",
+      "publisher": "武胜县财政局",
+      "url": "https://www.wusheng.gov.cn/gasylbzj/c110251/pc/content/content_2001225885755060224.html"
+    },
+    "sichuan-round206-wusheng-2025": {
+      "title": "武胜县2025年预算执行情况和2026年预算草案的报告",
+      "publisher": "武胜县财政局",
+      "url": "https://www.wusheng.gov.cn/gasylbzj/c110389/pc/content/content_2099433009057939456.html"
+    },
+    "sichuan-round206-linshui-2023": {
+      "title": "邻水县2023年财政决算公开",
+      "publisher": "邻水县财政局",
+      "url": "https://www.scls.gov.cn/lsxrmzf/c100301/pc/content/content_1825461222487543808.html"
+    },
+    "sichuan-round206-linshui-2024": {
+      "title": "邻水县2024年财政决算公开",
+      "publisher": "邻水县财政局",
+      "url": "https://www.scls.gov.cn/lsxrmzf/c100301/pc/content/content_1967502158257971200.html"
+    },
+    "sichuan-round206-linshui-2025": {
+      "title": "邻水县2025年财政决算公开",
+      "publisher": "邻水县财政局",
+      "url": "https://www.scls.gov.cn/lsxrmzf/c100301/pc/content/content_2102586391335583744.html"
+    },
+    "sichuan-round206-huaying-2024": {
+      "title": "华蓥市2024年财政决算公开",
+      "publisher": "华蓥市财政局",
+      "url": "https://www.hys.gov.cn/hysrmzfw/sjj2024/pc/content/content_1972956963527266304.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 511602,
+      "year": 2024,
+      "source": "sichuan-round206-guangan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "地方一般公共预算收入决算表第1页及同批一般公共预算经济分类科目支出决算表第1页合计",
+      "note": "区财政汇总乡镇，广安经开区代管枣山街道、穿石镇，园区财政由市本级单列。支出原表 https://www.guanganqu.gov.cn/gaqrmzf/qbj/1996786715965968384/1VB3tEQM.pdf 。",
+      "budgetRevenueWan": 124248,
+      "taxRevenueWan": 47338,
+      "nonTaxRevenueWan": 76910,
+      "budgetExpenditureWan": 527873
+    },
+    {
+      "code": 511602,
+      "year": 2023,
+      "source": "sichuan-round206-guangan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2、3一般公共预算收支决算表第1页",
+      "note": "区财政汇总乡镇，广安经开区代管枣山街道、穿石镇，园区财政由市本级单列。",
+      "budgetRevenueWan": 120622,
+      "taxRevenueWan": 59688,
+      "nonTaxRevenueWan": 60934,
+      "budgetExpenditureWan": 512428
+    },
+    {
+      "code": 511602,
+      "year": 2025,
+      "source": "sichuan-round206-guangan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2、3一般公共预算收支决算表第1页",
+      "note": "区财政汇总乡镇，广安经开区代管枣山街道、穿石镇，园区财政由市本级单列。",
+      "budgetRevenueWan": 123507,
+      "taxRevenueWan": 30406,
+      "nonTaxRevenueWan": 93101,
+      "budgetExpenditureWan": 490891
+    },
+    {
+      "code": 511603,
+      "year": 2023,
+      "source": "sichuan-round206-qianfeng-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2、3一般公共预算收入、支出决算表",
+      "note": "前锋财政决算范围，护安镇、奎阁街道、新桥街道由广安经开区代管，园区财政另列。",
+      "budgetRevenueWan": 76070,
+      "taxRevenueWan": 30936,
+      "nonTaxRevenueWan": 45134,
+      "budgetExpenditureWan": 234905
+    },
+    {
+      "code": 511603,
+      "year": 2024,
+      "source": "sichuan-round206-qianfeng-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2、3一般公共预算收入、支出决算表",
+      "note": "前锋财政决算范围，护安镇、奎阁街道、新桥街道由广安经开区代管，园区财政另列。",
+      "budgetRevenueWan": 78360,
+      "taxRevenueWan": 29233,
+      "nonTaxRevenueWan": 49127,
+      "budgetExpenditureWan": 238630
+    },
+    {
+      "code": 511621,
+      "year": 2023,
+      "source": "sichuan-round206-yuechi-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算草案报告第一部分（一）一般公共预算",
+      "note": "取县级决算报告所列全县地方一般公共预算收支。",
+      "budgetRevenueWan": 179955,
+      "taxRevenueWan": 71424,
+      "nonTaxRevenueWan": 108531,
+      "budgetExpenditureWan": 625157
+    },
+    {
+      "code": 511621,
+      "year": 2024,
+      "source": "sichuan-round206-yuechi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算草案报告第一部分（一）一般公共预算",
+      "note": "取县级决算报告所列全县地方一般公共预算收支。决算对比年初报告的执行数增加税收1万元、减少非税1万元。",
+      "budgetRevenueWan": 184306,
+      "taxRevenueWan": 65204,
+      "nonTaxRevenueWan": 119102,
+      "budgetExpenditureWan": 665413
+    },
+    {
+      "code": 511621,
+      "year": 2025,
+      "source": "sichuan-round206-yuechi-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算草案报告第一部分（一）一般公共预算",
+      "note": "取县级决算报告所列全县地方一般公共预算收支。",
+      "budgetRevenueWan": 184322,
+      "taxRevenueWan": 56514,
+      "nonTaxRevenueWan": 127808,
+      "budgetExpenditureWan": 665758
+    },
+    {
+      "code": 511622,
+      "year": 2023,
+      "source": "sichuan-round206-wusheng-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算压缩包附件1报告的一般公共预算决算情况及财政收支管理段",
+      "note": "采用全县收支；报告明确税额含留抵退税26万元。",
+      "budgetRevenueWan": 126123,
+      "taxRevenueWan": 62227,
+      "nonTaxRevenueWan": 63896,
+      "budgetExpenditureWan": 440012
+    },
+    {
+      "code": 511622,
+      "year": 2024,
+      "source": "sichuan-round206-wusheng-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算压缩包附件1报告的一般公共预算决算情况及财政收支管理段",
+      "note": "采用全县收支。年鉴表6-3的2024年收入、税额各少1万元。",
+      "budgetRevenueWan": 131198,
+      "taxRevenueWan": 56004,
+      "nonTaxRevenueWan": 75194,
+      "budgetExpenditureWan": 468510
+    },
+    {
+      "code": 511622,
+      "year": 2025,
+      "source": "sichuan-round206-wusheng-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第一部分（一）的一般公共预算收支执行情况",
+      "note": "采用全县地方一般公共预算全年执行数，县决算附件待核。",
+      "budgetRevenueWan": 131347,
+      "taxRevenueWan": 58059,
+      "nonTaxRevenueWan": 73288,
+      "budgetExpenditureWan": 480096
+    },
+    {
+      "code": 511623,
+      "year": 2023,
+      "source": "sichuan-round206-linshui-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报表附件表1、3地方一般公共预算收支决算表",
+      "note": "采用全县收支。",
+      "budgetRevenueWan": 167549,
+      "taxRevenueWan": 75232,
+      "nonTaxRevenueWan": 92317,
+      "budgetExpenditureWan": 543361
+    },
+    {
+      "code": 511623,
+      "year": 2024,
+      "source": "sichuan-round206-linshui-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报表附件表1、3地方一般公共预算收支决算表",
+      "note": "采用全县收支；2024年决算收入较广安年鉴表6-3少1万元。",
+      "budgetRevenueWan": 172816,
+      "taxRevenueWan": 69394,
+      "nonTaxRevenueWan": 103422,
+      "budgetExpenditureWan": 605571
+    },
+    {
+      "code": 511623,
+      "year": 2025,
+      "source": "sichuan-round206-linshui-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报表附件表1、3地方一般公共预算收支决算表",
+      "note": "采用全县收支。",
+      "budgetRevenueWan": 173097,
+      "taxRevenueWan": 36899,
+      "nonTaxRevenueWan": 136198,
+      "budgetExpenditureWan": 621843
+    },
+    {
+      "code": 511681,
+      "year": 2024,
+      "source": "sichuan-round206-huaying-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开RAR内表2、3第1页及决算报告第一部分（一）",
+      "note": "采用全市收支。报告明确决算收入较年初执行数增加34万元，主要是年终清算增加非税收入。",
+      "budgetRevenueWan": 125212,
+      "taxRevenueWan": 40795,
+      "nonTaxRevenueWan": 84417,
+      "budgetExpenditureWan": 312559
+    }
+  ]
+}

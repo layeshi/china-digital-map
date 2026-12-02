@@ -1,0 +1,123 @@
+{
+  "sources": {
+    "liaoning-round164-nanpiao-report": {
+      "title": "关于南票区2024年财政决算的报告",
+      "publisher": "南票区财政局",
+      "url": "https://www.npq.gov.cn/xxgk/zfxxgk/fdzdgknr/caizheng/zfczjs/202509/t20250917_1217901.html"
+    },
+    "liaoning-round164-nanpiao-income": {
+      "title": "南票区2024年度一般公共预算收入决算说明及决算报告",
+      "publisher": "南票区财政局",
+      "url": "https://www.npq.gov.cn/xxgk/zfxxgk/fdzdgknr/caizheng/zfczjs/202509/W020250917442093302588.doc"
+    },
+    "liaoning-round164-suizhong": {
+      "title": "绥中县人民政府2024年财政总决算",
+      "publisher": "绥中县人民政府",
+      "url": "https://www.szx.gov.cn/xxgk_21446/zfxxgk/fdzdgknr/czyjs/zfczjsgk/202511/t20251106_1221428.html"
+    },
+    "liaoning-round164-jianchang": {
+      "title": "2024年建昌县一般公共预算公开",
+      "publisher": "建昌县财政局",
+      "url": "https://www.jianchang.gov.cn/xxgk_3511/zfxxgk/fdzdgknr/czzj/czjsgk/zfczjs/202508/P020250813323517930089.pdf"
+    },
+    "liaoning-round164-xingcheng": {
+      "title": "兴城市2024年财政总决算",
+      "publisher": "兴城市财政局",
+      "url": "https://www.zg-xc.gov.cn/xxgk/zfxxgk/fdzdgknr/yjshsgjf/xxgk_jcjsgk/202508/t20250819_1215104.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 211404,
+      "year": 2024,
+      "source": "liaoning-round164-nanpiao-report",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报告一（一）区本级收入及支出",
+      "budgetRevenueWan": 20438,
+      "taxRevenueWan": 15911,
+      "nonTaxRevenueWan": 4527,
+      "budgetExpenditureWan": 140065,
+      "note": "乡镇撤库后4月至12月收入纳入区本级，1月至3月乡镇收入仍在全区口径中。"
+    },
+    {
+      "code": 211404,
+      "year": 2024,
+      "source": "liaoning-round164-nanpiao-income",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2《一般公共预算收入决算说明》首段及第1、2项；同公开页决算报告一（一）全区收支",
+      "budgetRevenueWan": 22292,
+      "taxRevenueWan": 17800,
+      "nonTaxRevenueWan": 4500,
+      "budgetExpenditureWan": 153243,
+      "note": "税收和非税分别公布为1.78和0.45亿元，保留其精度。全区收入支出取报告万元数，二者与分项四舍五入差8万元。",
+      "roundingWan": 50
+    },
+    {
+      "code": 211421,
+      "year": 2024,
+      "source": "liaoning-round164-suizhong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算ZIP《2024年绥中县总决算公开（一般）》全县收入表D5、D6、D22，支出表D5；报告一（一）",
+      "budgetRevenueWan": 120527,
+      "taxRevenueWan": 76801,
+      "nonTaxRevenueWan": 43726,
+      "budgetExpenditureWan": 459591,
+      "note": "工作表名为全县，报告对相同数字称县本级并另列东戴河新区收入与支出，暂以县财政范围保留。"
+    },
+    {
+      "code": 211421,
+      "year": 2023,
+      "source": "liaoning-round164-suizhong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算ZIP《2024年绥中县总决算公开（一般）》全县收入表B5、B6、B22，支出表B5",
+      "budgetRevenueWan": 108057,
+      "taxRevenueWan": 75828,
+      "nonTaxRevenueWan": 32229,
+      "budgetExpenditureWan": 405376,
+      "note": "同一原表对照列，延用县财政范围；东戴河新区纳入边界待核。"
+    },
+    {
+      "code": 211422,
+      "year": 2024,
+      "source": "liaoning-round164-jianchang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第2–3页，2024年决算数列",
+      "budgetRevenueWan": 49978,
+      "taxRevenueWan": 34338,
+      "nonTaxRevenueWan": 15640,
+      "budgetExpenditureWan": 372890,
+      "note": "一般公共预算收入为同表税收与非税之和，排除上级补助等平衡项目。"
+    },
+    {
+      "code": 211422,
+      "year": 2023,
+      "source": "liaoning-round164-jianchang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第2–3页，2023年决算数列",
+      "budgetRevenueWan": 43485,
+      "taxRevenueWan": 30590,
+      "nonTaxRevenueWan": 12895,
+      "budgetExpenditureWan": 363002,
+      "note": "一般公共预算收入为同表税收与非税之和。"
+    },
+    {
+      "code": 211481,
+      "year": 2024,
+      "source": "liaoning-round164-xingcheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算ZIP《2024年度兴城市一般公共预算收支决算表》总表1 B4、B20，总表2 B4、D4；报告一（一）",
+      "budgetRevenueWan": 113694,
+      "taxRevenueWan": 78434,
+      "nonTaxRevenueWan": 35260,
+      "budgetExpenditureWan": 414765,
+      "note": "报告明确全市，附件原表给出税和非税明细。"
+    }
+  ]
+}

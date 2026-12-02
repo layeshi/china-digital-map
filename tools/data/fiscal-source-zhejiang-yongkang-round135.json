@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "zhejiang-round135-yongkang": {
+      "title": "关于永康市2024年财政决算草案的报告",
+      "publisher": "永康市人民政府",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3586/site/attach/0/84e925ba2db2406b9b69968c544a8ac4.pdf"
+    },
+    "zhejiang-round135-longyou": {
+      "title": "关于龙游县2024年财政预算调整方案的报告",
+      "publisher": "龙游县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/f4ac54768a31469084bf6fd2abc55e0a.pdf"
+    },
+    "zhejiang-round135-jiangshan": {
+      "title": "江山市2024年财政预算草案",
+      "publisher": "江山市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1839/site/attach/0/ab0d07a14fd14a06944a9bc0bde92162.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330784,
+      "year": 2024,
+      "source": "zhejiang-round135-yongkang",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "政府决算草案附表1、2，PDF第15、17页，2024年决算数列",
+      "budgetRevenueWan": 752716,
+      "taxRevenueWan": 634984,
+      "nonTaxRevenueWan": 117732,
+      "budgetExpenditureWan": 996303,
+      "note": "全市财政决算草案，收支同为本级合计并含债券安排支出；最终批准状态待核。"
+    },
+    {
+      "code": 330784,
+      "year": 2023,
+      "source": "zhejiang-round135-yongkang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算草案附表1、2，PDF第15、17页，2023年决算数列",
+      "budgetRevenueWan": 715255,
+      "taxRevenueWan": 606294,
+      "nonTaxRevenueWan": 108961,
+      "budgetExpenditureWan": 929344,
+      "note": "全市2023年决算对照。"
+    },
+    {
+      "code": 330825,
+      "year": 2023,
+      "source": "zhejiang-round135-longyou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入、支出调整表，PDF第6–7页，上年决算数列",
+      "budgetRevenueWan": 300134,
+      "taxRevenueWan": 247546,
+      "nonTaxRevenueWan": 52588,
+      "budgetExpenditureWan": 748298,
+      "note": "2023年县财政决算对照；表中2024年数据为调整预算而非全年执行，2024年税额缺口保留。"
+    },
+    {
+      "code": 330881,
+      "year": 2023,
+      "source": "zhejiang-round135-jiangshan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表1、2，PDF第3、5页，上年执行数列",
+      "budgetRevenueWan": 367779,
+      "taxRevenueWan": 223258,
+      "nonTaxRevenueWan": 144521,
+      "budgetExpenditureWan": 903711,
+      "note": "全市2023年执行对照；2024年列为预算并非全年执行，2024年税额缺口保留。"
+    }
+  ]
+}

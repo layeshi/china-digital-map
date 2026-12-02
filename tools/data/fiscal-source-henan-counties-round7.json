@@ -1,0 +1,494 @@
+{
+  "sources": {
+    "henan-410102-final-2024": {
+      "title": "中原区2024年度政府财政决算公开",
+      "publisher": "中原区财政局",
+      "url": "https://public.zhongyuan.gov.cn/D190102X/9712426.jhtml"
+    },
+    "henan-410103-final-2024": {
+      "title": "二七区2024年度政府财政决算公开",
+      "publisher": "二七区财政局",
+      "url": "https://public.erqi.gov.cn/D190102X/9657720.jhtml"
+    },
+    "henan-410104-final-2024": {
+      "title": "管城回族区2024年度政府财政决算公开",
+      "publisher": "管城回族区财政局",
+      "url": "https://public.guancheng.gov.cn/D190102X/9605367.jhtml"
+    },
+    "henan-410105-final-2024": {
+      "title": "金水区2024年度政府财政决算公开",
+      "publisher": "金水区财政局",
+      "url": "https://public.jinshui.gov.cn/D190102X/9722485.jhtml"
+    },
+    "henan-410106-final-2024": {
+      "title": "上街区2024年度政府财政决算公开",
+      "publisher": "上街区财政局",
+      "url": "https://public.zzsj.gov.cn/D190102X/9561947.jhtml"
+    },
+    "henan-410108-final-2024": {
+      "title": "惠济区2024年度政府财政决算公开",
+      "publisher": "惠济区财政局",
+      "url": "https://public.huiji.gov.cn/D190102X/9775873.jhtml"
+    },
+    "henan-410122-final-2024": {
+      "title": "中牟县2024年度政府财政决算公开",
+      "publisher": "中牟县财政局",
+      "url": "https://public.zhongmu.gov.cn/D190102X/9668617.jhtml"
+    },
+    "henan-410181-final-2024": {
+      "title": "巩义市2024年度政府财政决算公开",
+      "publisher": "巩义市财政局",
+      "url": "https://public.gongyishi.gov.cn/D190102X/9623288.jhtml"
+    },
+    "henan-410182-final-2024": {
+      "title": "荥阳市2024年度政府财政决算公开",
+      "publisher": "荥阳市财政局",
+      "url": "https://public.xingyang.gov.cn/D190102X/9717172.jhtml"
+    },
+    "henan-410183-final-2024": {
+      "title": "新密市2024年度政府财政决算公开",
+      "publisher": "新密市财政局",
+      "url": "https://public.xinmi.gov.cn/D190102X/9763967.jhtml"
+    },
+    "henan-410184-final-2024": {
+      "title": "新郑市2024年度政府财政决算公开",
+      "publisher": "新郑市财政局",
+      "url": "https://public.xinzheng.gov.cn/D190102X/9678956.jhtml"
+    },
+    "henan-410185-final-2024": {
+      "title": "登封市2024年度政府财政决算公开",
+      "publisher": "登封市财政局",
+      "url": "https://public.dengfeng.gov.cn/D190102X/9732368.jhtml"
+    },
+    "henan-410221-final-2024": {
+      "title": "杞县2024年度政府财政决算公开",
+      "publisher": "杞县财政局",
+      "url": "https://www.zgqx.gov.cn/qx/c02007/pc/content/content_1986257096907931648.html"
+    },
+    "henan-410225-final-2024": {
+      "title": "兰考县2024年财政决算草案和2025年上半年财政预算执行情况的报告",
+      "publisher": "兰考县人民政府",
+      "url": "https://www.lankao.gov.cn/kfslkxwz/c00474/1997880404891910144/8AXUuoNN.pdf"
+    },
+    "henan-410225-published_actual-2025": {
+      "title": "兰考县情简介统计数据篇",
+      "publisher": "兰考县人民政府",
+      "url": "https://www.lankao.gov.cn/kfslkxwz/xyfz/pc/content/content_1983378237367123968.html"
+    },
+    "henan-410381-execution-2024": {
+      "title": "关于洛阳市偃师区2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "洛阳市偃师区财政局",
+      "url": "https://oss.ly.gov.cn/upload-file/files/20250425/81de741501da435482dff3c349e27675.pdf"
+    },
+    "henan-410323-final-2024": {
+      "title": "新安县2024年财政决算说明",
+      "publisher": "新安县财政局",
+      "url": "https://oss.ly.gov.cn/luoyang_xinanxian/ueditor/upload/file/20251028/1761621639218019464.pdf"
+    },
+    "henan-410324-final-2024": {
+      "title": "2024年度栾川县一般公共预算收入和支出决算表",
+      "publisher": "栾川县财政局",
+      "url": "https://oss.ly.gov.cn/upload-file/files/20251210/666269f64e6a4e05a8104788aba74bae.pdf"
+    },
+    "henan-410327-final-2024": {
+      "title": "2024年宜阳县一般公共预算收入支出决算表",
+      "publisher": "宜阳县财政局",
+      "url": "https://oss.ly.gov.cn/upload-file/files/20251119/a3eaa4db56ed4f88966ccfc530887a5f.pdf"
+    },
+    "henan-lingbao-stat-2024": {
+      "title": "2024年灵宝市国民经济和社会发展统计公报",
+      "publisher": "灵宝市统计局",
+      "url": "https://www.lingbao.gov.cn/16430/617139360/2035438.html"
+    },
+    "henan-luoyang-final-2024": {
+      "title": "关于2024年全市及市级财政决算的说明",
+      "publisher": "洛阳市财政局",
+      "url": "https://oss.ly.gov.cn/upload-file/files/20260805/815f67f3c1924056930dd7a9e484e9d6.pdf"
+    },
+    "henan-jiyuan-final-2023": {
+      "title": "济源市2023年全市和市级财政收支决算",
+      "publisher": "济源市财政局",
+      "url": "https://www.jiyuan.gov.cn/zwgk/zdlyxxgk/czzj/yjxgkpt/zfyjx/zfjx/P020240905386881534582.pdf"
+    },
+    "henan-jiyuan-final-2024": {
+      "title": "济源市2024年全市和市级财政收支决算",
+      "publisher": "济源市财政局",
+      "url": "https://www.jiyuan.gov.cn/zwgk/zdlyxxgk/czzj/yjxgkpt/zfyjx/zfjx/t987073.html"
+    },
+    "henan-jiyuan-final-2025": {
+      "title": "济源市2025年全市和市级财政收支决算",
+      "publisher": "济源市财政局",
+      "url": "https://www.jiyuan.gov.cn/zwgk/zdlyxxgk/czzj/yjxgkpt/zfyjx/zfjx/t1008666.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 410102,
+      "year": 2024,
+      "source": "henan-410102-final-2024",
+      "locator": "PDF 第4、13、19页，全区决算与收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 514566,
+      "taxRevenueWan": 404984,
+      "budgetExpenditureWan": 433524,
+      "nonTaxRevenueWan": 109582
+    },
+    {
+      "code": 410103,
+      "year": 2024,
+      "source": "henan-410103-final-2024",
+      "locator": "附件《2024年财政决算和2025年1—6月份预算执行情况的报告》第1、3页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 471063,
+      "taxRevenueWan": 402531,
+      "budgetExpenditureWan": 499497
+    },
+    {
+      "code": 410104,
+      "year": 2024,
+      "source": "henan-410104-final-2024",
+      "locator": "公开报表第1页及决算报告第2、10页，全区决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 435388,
+      "taxRevenueWan": 318454,
+      "budgetExpenditureWan": 387860,
+      "nonTaxRevenueWan": 116934
+    },
+    {
+      "code": 410105,
+      "year": 2024,
+      "source": "henan-410105-final-2024",
+      "locator": "PDF 第13—14页，全区总表及收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1057331,
+      "taxRevenueWan": 962286,
+      "budgetExpenditureWan": 567948,
+      "nonTaxRevenueWan": 95045
+    },
+    {
+      "code": 410106,
+      "year": 2024,
+      "source": "henan-410106-final-2024",
+      "locator": "PDF 第1、7页及一般公共预算收入表非税合计行",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 137778,
+      "taxRevenueWan": 104464,
+      "budgetExpenditureWan": 171004,
+      "nonTaxRevenueWan": 33314
+    },
+    {
+      "code": 410108,
+      "year": 2024,
+      "source": "henan-410108-final-2024",
+      "locator": "决算报告第1—2、10页；决算公开表决算04表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 191914,
+      "taxRevenueWan": 174707,
+      "budgetExpenditureWan": 246013,
+      "nonTaxRevenueWan": 17207
+    },
+    {
+      "code": 410122,
+      "year": 2024,
+      "source": "henan-410122-final-2024",
+      "locator": "财政总决算公开表格第2—4页，全县预算收支及收入总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 551929,
+      "taxRevenueWan": 228830,
+      "budgetExpenditureWan": 781740,
+      "nonTaxRevenueWan": 323099
+    },
+    {
+      "code": 410181,
+      "year": 2024,
+      "source": "henan-410181-final-2024",
+      "locator": "全市及市级财政收支决算附表1—3",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 580637,
+      "taxRevenueWan": 315160,
+      "budgetExpenditureWan": 833677,
+      "nonTaxRevenueWan": 265477
+    },
+    {
+      "code": 410182,
+      "year": 2023,
+      "source": "henan-410182-final-2024",
+      "locator": "财政决算公开说明第5—7页，收入及支出决算表上年完成列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 503425,
+      "taxRevenueWan": 230950,
+      "budgetExpenditureWan": 666088,
+      "nonTaxRevenueWan": 272475
+    },
+    {
+      "code": 410182,
+      "year": 2024,
+      "source": "henan-410182-final-2024",
+      "locator": "财政决算公开说明第5—7页，全市决算表本年完成列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 515012,
+      "taxRevenueWan": 196433,
+      "budgetExpenditureWan": 704328,
+      "nonTaxRevenueWan": 318579
+    },
+    {
+      "code": 410183,
+      "year": 2024,
+      "source": "henan-410183-final-2024",
+      "locator": "附件PDF第4—5、8—9页，全市决算表（1）—（3）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 414902,
+      "taxRevenueWan": 187666,
+      "budgetExpenditureWan": 642999,
+      "nonTaxRevenueWan": 227236
+    },
+    {
+      "code": 410184,
+      "year": 2024,
+      "source": "henan-410184-final-2024",
+      "locator": "公开表格附件收支总表1、1-1及收入明细表2，全市决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 734459,
+      "taxRevenueWan": 286536,
+      "budgetExpenditureWan": 955427,
+      "nonTaxRevenueWan": 447923
+    },
+    {
+      "code": 410185,
+      "year": 2024,
+      "source": "henan-410185-final-2024",
+      "locator": "决算PDF第5、29—30页，决算01表及全市决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 310955,
+      "taxRevenueWan": 135550,
+      "budgetExpenditureWan": 498420,
+      "nonTaxRevenueWan": 175405
+    },
+    {
+      "code": 410221,
+      "year": 2023,
+      "source": "henan-410221-final-2024",
+      "locator": "2024年决算公开报表工作簿，公开B2—B3表2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 135850,
+      "taxRevenueWan": 97989,
+      "budgetExpenditureWan": 460292,
+      "nonTaxRevenueWan": 37861
+    },
+    {
+      "code": 410221,
+      "year": 2024,
+      "source": "henan-410221-final-2024",
+      "locator": "2024年决算公开报表工作簿，公开B1—B3表2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 106691,
+      "taxRevenueWan": 51262,
+      "budgetExpenditureWan": 483771,
+      "nonTaxRevenueWan": 55429
+    },
+    {
+      "code": 410225,
+      "year": 2024,
+      "source": "henan-410225-final-2024",
+      "locator": "正文第1—2、4页，附表1以及全年税收和非税执行说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 344578,
+      "taxRevenueWan": 206000,
+      "budgetExpenditureWan": 796561,
+      "nonTaxRevenueWan": 139000,
+      "roundingWan": 1000,
+      "note": "税收和非税均按原文 0.1 亿元精度记录。"
+    },
+    {
+      "code": 410225,
+      "year": 2025,
+      "source": "henan-410225-published_actual-2025",
+      "locator": "2025年经济发展，财政收支实绩",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 349700,
+      "taxRevenueWan": 215300,
+      "budgetExpenditureWan": 835700,
+      "roundingWan": 100,
+      "note": "原文金额精确至 0.01 亿元。"
+    },
+    {
+      "code": 410300,
+      "year": 2024,
+      "source": "henan-luoyang-final-2024",
+      "locator": "正文第1—3页，全市一般公共预算决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 4070000,
+      "taxRevenueWan": 2684000,
+      "budgetExpenditureWan": 7018000,
+      "nonTaxRevenueWan": 1385000,
+      "roundingWan": 1000,
+      "note": "原文以 0.1 亿元发布，各项保留原值。"
+    },
+    {
+      "code": 410300,
+      "year": 2024,
+      "source": "henan-luoyang-final-2024",
+      "locator": "正文第5—7页，市级一般公共预算决算说明",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 785000,
+      "taxRevenueWan": 516000,
+      "budgetExpenditureWan": 1753000,
+      "nonTaxRevenueWan": 269000,
+      "roundingWan": 1000,
+      "note": "原文以 0.1 亿元发布。"
+    },
+    {
+      "code": 410323,
+      "year": 2024,
+      "source": "henan-410323-final-2024",
+      "locator": "第1—3页，全县一般公共预算收支和收入结构",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 298920,
+      "taxRevenueWan": 168618,
+      "budgetExpenditureWan": 417563,
+      "nonTaxRevenueWan": 130302
+    },
+    {
+      "code": 410324,
+      "year": 2024,
+      "source": "henan-410324-final-2024",
+      "locator": "第1—2页，全县一般公共预算收入、支出决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 334357,
+      "taxRevenueWan": 318863,
+      "budgetExpenditureWan": 441746,
+      "nonTaxRevenueWan": 15495,
+      "roundingWan": 1,
+      "note": "原表税收和非税合计比收入总额多 1 万元，保留各项原值。"
+    },
+    {
+      "code": 410327,
+      "year": 2024,
+      "source": "henan-410327-final-2024",
+      "locator": "附表1—2，一般公共预算收支决算总表和收入决算表；非税取附表2决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 175569,
+      "taxRevenueWan": 117766,
+      "budgetExpenditureWan": 399639,
+      "nonTaxRevenueWan": 57803
+    },
+    {
+      "code": 410381,
+      "year": 2024,
+      "source": "henan-410381-execution-2024",
+      "locator": "报告第2页和附件2，2024年实际执行数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 287250,
+      "taxRevenueWan": 175133,
+      "budgetExpenditureWan": 403653,
+      "nonTaxRevenueWan": 112117
+    },
+    {
+      "code": 411282,
+      "year": 2024,
+      "source": "henan-lingbao-stat-2024",
+      "locator": "统计公报附件，财政金融部分",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 286501,
+      "taxRevenueWan": 197455,
+      "budgetExpenditureWan": 551828
+    },
+    {
+      "code": 419001,
+      "year": 2023,
+      "source": "henan-jiyuan-final-2023",
+      "locator": "附表1—3",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 600219,
+      "taxRevenueWan": 469673,
+      "budgetExpenditureWan": 755381,
+      "nonTaxRevenueWan": 130546
+    },
+    {
+      "code": 419001,
+      "year": 2023,
+      "source": "henan-jiyuan-final-2023",
+      "locator": "附表7—8",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 304055,
+      "taxRevenueWan": 182480,
+      "budgetExpenditureWan": 561533,
+      "nonTaxRevenueWan": 121575
+    },
+    {
+      "code": 419001,
+      "year": 2024,
+      "source": "henan-jiyuan-final-2024",
+      "locator": "决算附件附表1—3",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 606292,
+      "taxRevenueWan": 458337,
+      "budgetExpenditureWan": 789773,
+      "nonTaxRevenueWan": 147955,
+      "note": "全市收入按附表1、2及正文收入分项的 606292 万元录入；平衡情况说明首段为 606092 万元。"
+    },
+    {
+      "code": 419001,
+      "year": 2024,
+      "source": "henan-jiyuan-final-2024",
+      "locator": "决算附件附表8—9",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 302166,
+      "taxRevenueWan": 167958,
+      "budgetExpenditureWan": 609086,
+      "nonTaxRevenueWan": 134208
+    },
+    {
+      "code": 419001,
+      "year": 2025,
+      "source": "henan-jiyuan-final-2025",
+      "locator": "决算附件附表1—3",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 627838,
+      "taxRevenueWan": 494971,
+      "budgetExpenditureWan": 826633,
+      "nonTaxRevenueWan": 132867
+    },
+    {
+      "code": 419001,
+      "year": 2025,
+      "source": "henan-jiyuan-final-2025",
+      "locator": "决算附件附表8—9",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 318493,
+      "taxRevenueWan": 194557,
+      "budgetExpenditureWan": 648106,
+      "nonTaxRevenueWan": 123936
+    }
+  ]
+}

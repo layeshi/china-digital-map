@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "hebei-round233-jz23": {
+      "url": "http://www.jize.gov.cn/departinfo.aspx?infoId=14574",
+      "publisher": "鸡泽县财政局",
+      "title": "鸡泽县2023年政府财政决算"
+    },
+    "hebei-round233-jz24": {
+      "url": "http://www.jize.gov.cn/departinfo.aspx?infoId=19430",
+      "publisher": "鸡泽县财政局",
+      "title": "鸡泽县2024年政府财政决算"
+    },
+    "hebei-round233-jz25b": {
+      "url": "http://www.jize.gov.cn/departinfo.aspx?infoId=19557",
+      "publisher": "鸡泽县财政局",
+      "title": "鸡泽县2025年预算执行情况及次年预算草案"
+    },
+    "hebei-round233-gt23": {
+      "url": "http://www.guantao.gov.cn/ztzl/czyjs/zfjs/202412/t20241227_2090493.html",
+      "publisher": "馆陶县财政局",
+      "title": "馆陶县2023年政府财政决算"
+    },
+    "hebei-round233-gt24": {
+      "url": "http://www.guantao.gov.cn/ztzl/czyjs/zfjs/202512/t20251219_2179109.html",
+      "publisher": "馆陶县财政局",
+      "title": "馆陶县2024年政府财政决算"
+    },
+    "hebei-round233-gt25": {
+      "url": "http://www.guantao.gov.cn/ztzl/czyjs/zfjs/202611/t20261120_2226583.html",
+      "publisher": "馆陶县财政局",
+      "title": "馆陶县2025年政府财政决算"
+    },
+    "hebei-round233-wa23": {
+      "url": "http://www.wuan.gov.cn/ztlm/czyjsgkzl/zfjs/202412/t20241231_2091135.html",
+      "publisher": "武安市财政局",
+      "title": "武安市2023年政府财政决算"
+    },
+    "hebei-round233-wa25": {
+      "url": "http://www.wuan.gov.cn/ztlm/czyjsgkzl/zfjs/202610/t20261001_2219320.html",
+      "publisher": "武安市财政局",
+      "title": "武安市2025年政府财政决算"
+    },
+    "hebei-round233-wa24": {
+      "url": "http://www.wuan.gov.cn/ztlm/czyjsgkzl/zfjs/202510/t20251030_2164713.html",
+      "publisher": "武安市财政局",
+      "title": "武安市2024年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130431,
+      "year": 2023,
+      "source": "hebei-round233-jz23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《鸡泽县财政决算公开》PDF第5、6页，§1、§2",
+      "note": "决算报告所列县级财政范围。",
+      "budgetRevenueWan": 84265,
+      "taxRevenueWan": 53011,
+      "nonTaxRevenueWan": 31254,
+      "budgetExpenditureWan": 262964
+    },
+    {
+      "code": 130431,
+      "year": 2024,
+      "source": "hebei-round233-jz24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《鸡泽县财政决算公开》PDF第5、6页，§1、§2",
+      "note": "决算报告所列县级财政范围。",
+      "budgetRevenueWan": 87469,
+      "taxRevenueWan": 56546,
+      "nonTaxRevenueWan": 30923,
+      "budgetExpenditureWan": 297380
+    },
+    {
+      "code": 130431,
+      "year": 2025,
+      "source": "hebei-round233-jz25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《鸡泽县2025年预算执行情况和2026年预算草案的报告》PDF第4页，全年快报",
+      "note": "决算报告所列县级财政范围。采用政府公布的全年执行数，决算待补。",
+      "budgetRevenueWan": 90169,
+      "taxRevenueWan": 56851,
+      "nonTaxRevenueWan": 33318,
+      "budgetExpenditureWan": 293660
+    },
+    {
+      "code": 130433,
+      "year": 2023,
+      "source": "hebei-round233-gt23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《馆陶县财政总决算报表及有关情况的说明》PDF第5、7页，§1、§2",
+      "note": "政府财政总决算范围。",
+      "budgetRevenueWan": 100099,
+      "taxRevenueWan": 61613,
+      "nonTaxRevenueWan": 38486,
+      "budgetExpenditureWan": 312929
+    },
+    {
+      "code": 130433,
+      "year": 2024,
+      "source": "hebei-round233-gt24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《馆陶县财政总决算报表及有关情况的说明》PDF第5、7页，§1、§2",
+      "note": "政府财政总决算范围。",
+      "budgetRevenueWan": 104372,
+      "taxRevenueWan": 67055,
+      "nonTaxRevenueWan": 37317,
+      "budgetExpenditureWan": 293490
+    },
+    {
+      "code": 130433,
+      "year": 2025,
+      "source": "hebei-round233-gt25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《馆陶县财政总决算报表及有关情况的说明》PDF第5、7页，§1、§2",
+      "note": "政府财政总决算范围。",
+      "budgetRevenueWan": 106363,
+      "taxRevenueWan": 65024,
+      "nonTaxRevenueWan": 41339,
+      "budgetExpenditureWan": 300002
+    },
+    {
+      "code": 130481,
+      "year": 2023,
+      "source": "hebei-round233-wa23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《武安市财政总决算公开报告》PDF第5、6页，§1、§2",
+      "note": "政府财政总决算范围。",
+      "budgetRevenueWan": 503700,
+      "taxRevenueWan": 309300,
+      "nonTaxRevenueWan": 194400,
+      "budgetExpenditureWan": 868803
+    },
+    {
+      "code": 130481,
+      "year": 2024,
+      "source": "hebei-round233-wa24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《2024年总决算公开报告》DOCX 第一部分§1、§2",
+      "note": "政府财政总决算范围。取决算金额；财政决算情况报告的收入和支出为亿元取整。",
+      "budgetRevenueWan": 510877,
+      "taxRevenueWan": 264693,
+      "nonTaxRevenueWan": 246184,
+      "budgetExpenditureWan": 884404
+    },
+    {
+      "code": 130481,
+      "year": 2025,
+      "source": "hebei-round233-wa25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《武安市财政总决算公开报告》PDF第5、6页，§1、§2",
+      "note": "政府财政总决算范围。",
+      "budgetRevenueWan": 511213,
+      "taxRevenueWan": 268624,
+      "nonTaxRevenueWan": 242589,
+      "budgetExpenditureWan": 900111
+    }
+  ]
+}

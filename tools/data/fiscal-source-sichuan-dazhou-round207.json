@@ -1,0 +1,351 @@
+{
+  "sources": {
+    "sichuan-round207-tchuan-2024": {
+      "title": "关于达州市通川区2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "通川区财政局",
+      "url": "https://www.tchuan.gov.cn/xxgk-show-44431.html"
+    },
+    "sichuan-round207-tchuan-2023": {
+      "title": "关于通川区2023年决算草案的报告",
+      "publisher": "通川区财政局",
+      "url": "https://www.tchuan.gov.cn/uploadfile/1/Attachment/26f60578f9.pdf"
+    },
+    "sichuan-round207-dachuan-2023": {
+      "title": "达川区2023年政府财政决算公开",
+      "publisher": "达川区财政局",
+      "url": "https://www.dachuan.gov.cn/xxgk-show-150419.html"
+    },
+    "sichuan-round207-dachuan-2024": {
+      "title": "达川区2024年政府财政决算公开",
+      "publisher": "达川区财政局",
+      "url": "https://www.dachuan.gov.cn/xxgk-show-152823.html"
+    },
+    "sichuan-round207-dachuan-2025": {
+      "title": "达川区2025年政府财政决算公开",
+      "publisher": "达川区财政局",
+      "url": "https://www.dachuan.gov.cn/xxgk-show-156976.html"
+    },
+    "sichuan-round207-xuanhan-2023": {
+      "title": "关于2024年财政决算的报告",
+      "publisher": "宣汉县财政局",
+      "url": "https://www.xuanhan.gov.cn/xxgk-show-86351.html"
+    },
+    "sichuan-round207-xuanhan-2024": {
+      "title": "关于2024年财政决算的报告",
+      "publisher": "宣汉县财政局",
+      "url": "https://www.xuanhan.gov.cn/xxgk-show-86351.html"
+    },
+    "sichuan-round207-kaijiang-2023": {
+      "title": "开江县2023年财政决算报告及相关表格",
+      "publisher": "开江县财政局",
+      "url": "https://www.kaijiang.gov.cn/xxgk-show-74556.html"
+    },
+    "sichuan-round207-kaijiang-2024": {
+      "title": "开江县2024年财政决算报告及相关表格",
+      "publisher": "开江县财政局",
+      "url": "https://www.kaijiang.gov.cn/xxgk-show-80107.html"
+    },
+    "sichuan-round207-kaijiang-2025": {
+      "title": "开江县2025年财政决算报告及相关表格",
+      "publisher": "开江县财政局",
+      "url": "https://www.kaijiang.gov.cn/xxgk-show-87163.html"
+    },
+    "sichuan-round207-dazhu-2024": {
+      "title": "2024年大竹县国民经济和社会发展统计公报",
+      "publisher": "大竹县统计局",
+      "url": "https://www.dazhu.gov.cn/uploadfile/46/Attachment/02f62a3e4c.pdf"
+    },
+    "sichuan-round207-quxian-2023": {
+      "title": "渠县2023年政府财政决算公开",
+      "publisher": "渠县财政局",
+      "url": "https://www.quxian.gov.cn/xxgk-show-59327.html"
+    },
+    "sichuan-round207-quxian-2024": {
+      "title": "渠县2024年政府财政决算公开",
+      "publisher": "渠县财政局",
+      "url": "https://www.quxian.gov.cn/xxgk-show-64712.html"
+    },
+    "sichuan-round207-quxian-2025": {
+      "title": "渠县2025年政府财政决算公开",
+      "publisher": "渠县财政局",
+      "url": "https://www.quxian.gov.cn/xxgk-show-68969.html"
+    },
+    "sichuan-round207-wanyuan-2023": {
+      "title": "万源市2023年政府财政决算公开",
+      "publisher": "万源市财政局",
+      "url": "https://www.wanyuan.gov.cn/xxgk-show-106955.html"
+    },
+    "sichuan-round207-wanyuan-2024": {
+      "title": "万源市2024年政府财政决算公开",
+      "publisher": "万源市财政局",
+      "url": "https://www.wanyuan.gov.cn/xxgk-show-110288.html"
+    },
+    "sichuan-round207-wanyuan-2025": {
+      "title": "万源市2025年政府财政决算公开",
+      "publisher": "万源市财政局",
+      "url": "https://www.wanyuan.gov.cn/xxgk-show-114326.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 511702,
+      "year": 2024,
+      "source": "sichuan-round207-tchuan-2024",
+      "locator": "报告PDF第1至2页第一部分（一）一般公共预算",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "note": "采用区政府报告的全区全年执行数，政府总决算原表待核。",
+      "budgetRevenueWan": 207924,
+      "taxRevenueWan": 63104,
+      "budgetExpenditureWan": 495386,
+      "nonTaxRevenueWan": 144820
+    },
+    {
+      "code": 511702,
+      "year": 2023,
+      "source": "sichuan-round207-tchuan-2023",
+      "locator": "PDF第1至2页第一部分一般公共预算收支决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全区一般公共预算收支。",
+      "budgetRevenueWan": 196786,
+      "taxRevenueWan": 64218,
+      "budgetExpenditureWan": 406285,
+      "nonTaxRevenueWan": 132568
+    },
+    {
+      "code": 511703,
+      "year": 2023,
+      "source": "sichuan-round207-dachuan-2023",
+      "locator": "财政总决算报告一般公共预算收支决算明细表",
+      "scope": "government_level",
+      "status": "final",
+      "note": "区级财政决算，由市级单列的达州高新区和东部经开区另行披露。",
+      "budgetRevenueWan": 192787,
+      "taxRevenueWan": 46959,
+      "budgetExpenditureWan": 580225,
+      "nonTaxRevenueWan": 145828
+    },
+    {
+      "code": 511703,
+      "year": 2024,
+      "source": "sichuan-round207-dachuan-2024",
+      "locator": "财政总决算报告第2至3页收入、支出决算明细表",
+      "scope": "government_level",
+      "status": "final",
+      "note": "区级财政决算，由市级单列的达州高新区和东部经开区另行披露。",
+      "budgetRevenueWan": 204996,
+      "taxRevenueWan": 66395,
+      "budgetExpenditureWan": 700157,
+      "nonTaxRevenueWan": 138601
+    },
+    {
+      "code": 511703,
+      "year": 2025,
+      "source": "sichuan-round207-dachuan-2025",
+      "locator": "总决算相关附件（内含23张表）表1、2",
+      "scope": "government_level",
+      "status": "final",
+      "note": "区级财政决算，由市级单列的达州高新区和东部经开区另行披露。",
+      "budgetRevenueWan": 204642,
+      "taxRevenueWan": 54749,
+      "budgetExpenditureWan": 665026,
+      "nonTaxRevenueWan": 149893
+    },
+    {
+      "code": 511722,
+      "year": 2023,
+      "source": "sichuan-round207-xuanhan-2023",
+      "locator": "2024年财政决算附件1、2，E列上年决算数，收入表第5、22、31行，支出表第5行",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "全县同口径收支，附件4县级收入同额。",
+      "budgetRevenueWan": 430333,
+      "taxRevenueWan": 234193,
+      "budgetExpenditureWan": 905434,
+      "nonTaxRevenueWan": 196140
+    },
+    {
+      "code": 511722,
+      "year": 2024,
+      "source": "sichuan-round207-xuanhan-2024",
+      "locator": "2024年财政决算附件1、2，D列决算数，收入表第5、22、31行，支出表第5行",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "全县同口径收支，附件4县级收入同额。",
+      "budgetRevenueWan": 449802,
+      "taxRevenueWan": 211325,
+      "budgetExpenditureWan": 995813,
+      "nonTaxRevenueWan": 238477
+    },
+    {
+      "code": 511723,
+      "year": 2023,
+      "source": "sichuan-round207-kaijiang-2023",
+      "locator": "政府财政决算报告第一部分（一）全县一般公共预算收支情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全县收支。东部经开区规划范围所含的开江区域仍由开江县管理。",
+      "budgetRevenueWan": 74340,
+      "taxRevenueWan": 27118,
+      "budgetExpenditureWan": 396294,
+      "nonTaxRevenueWan": 47222
+    },
+    {
+      "code": 511723,
+      "year": 2023,
+      "source": "sichuan-round207-kaijiang-2023",
+      "locator": "决算县本级收入表及报告县本级一般公共预算收支段",
+      "scope": "government_level",
+      "status": "final",
+      "note": "县本级收支。县本级收入与全县收入相同，支出剔除镇级。",
+      "budgetRevenueWan": 74340,
+      "taxRevenueWan": 27118,
+      "budgetExpenditureWan": 367444,
+      "nonTaxRevenueWan": 47222
+    },
+    {
+      "code": 511723,
+      "year": 2024,
+      "source": "sichuan-round207-kaijiang-2024",
+      "locator": "政府财政决算报告第一部分（一）全县一般公共预算收支情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全县收支。东部经开区规划范围所含的开江区域仍由开江县管理。",
+      "budgetRevenueWan": 80456,
+      "taxRevenueWan": 27416,
+      "budgetExpenditureWan": 416009,
+      "nonTaxRevenueWan": 53040
+    },
+    {
+      "code": 511723,
+      "year": 2024,
+      "source": "sichuan-round207-kaijiang-2024",
+      "locator": "决算县本级收入表及报告县本级一般公共预算收支段",
+      "scope": "government_level",
+      "status": "final",
+      "note": "县本级收支。县本级收入与全县收入相同，支出剔除镇级。",
+      "budgetRevenueWan": 80456,
+      "taxRevenueWan": 27416,
+      "budgetExpenditureWan": 390311,
+      "nonTaxRevenueWan": 53040
+    },
+    {
+      "code": 511723,
+      "year": 2025,
+      "source": "sichuan-round207-kaijiang-2025",
+      "locator": "政府财政决算报告第一部分（一）全县一般公共预算收支情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全县收支。东部经开区规划范围所含的开江区域仍由开江县管理。",
+      "budgetRevenueWan": 82174,
+      "taxRevenueWan": 29525,
+      "budgetExpenditureWan": 422300,
+      "nonTaxRevenueWan": 52649
+    },
+    {
+      "code": 511723,
+      "year": 2025,
+      "source": "sichuan-round207-kaijiang-2025",
+      "locator": "决算县本级收入表及报告县本级一般公共预算收支段",
+      "scope": "government_level",
+      "status": "final",
+      "note": "县本级收支。县本级收入与全县收入相同，支出剔除镇级。",
+      "budgetRevenueWan": 82174,
+      "taxRevenueWan": 29525,
+      "budgetExpenditureWan": 387684,
+      "nonTaxRevenueWan": 52649
+    },
+    {
+      "code": 511724,
+      "year": 2024,
+      "source": "sichuan-round207-dazhu-2024",
+      "locator": "PDF第7页第七节财政和金融、保险业",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "note": "公报列示全县地方收支及其中税收，原文亿元保留两位小数。县决算总表待核。",
+      "budgetRevenueWan": 263500,
+      "taxRevenueWan": 80700,
+      "budgetExpenditureWan": 782800,
+      "roundingWan": 100
+    },
+    {
+      "code": 511725,
+      "year": 2023,
+      "source": "sichuan-round207-quxian-2023",
+      "locator": "附件决算表一、表二的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全县年度一般公共预算收支。",
+      "budgetRevenueWan": 232767,
+      "taxRevenueWan": 73380,
+      "budgetExpenditureWan": 809676,
+      "nonTaxRevenueWan": 159387
+    },
+    {
+      "code": 511725,
+      "year": 2024,
+      "source": "sichuan-round207-quxian-2024",
+      "locator": "财政总决算报告第一部分（一）一般公共预算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用报告明确的全县年度一般公共预算收支。",
+      "budgetRevenueWan": 251510,
+      "taxRevenueWan": 75033,
+      "budgetExpenditureWan": 782634,
+      "nonTaxRevenueWan": 176477
+    },
+    {
+      "code": 511725,
+      "year": 2025,
+      "source": "sichuan-round207-quxian-2025",
+      "locator": "财政总决算报告第一部分（一）一般公共预算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用报告明确的全县年度一般公共预算收支。",
+      "budgetRevenueWan": 233839,
+      "taxRevenueWan": 68203,
+      "budgetExpenditureWan": 753537,
+      "nonTaxRevenueWan": 165636
+    },
+    {
+      "code": 511781,
+      "year": 2023,
+      "source": "sichuan-round207-wanyuan-2023",
+      "locator": "附件1、2一般公共预算收入、支出决算表第1页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全市一般公共预算收支。",
+      "budgetRevenueWan": 84123,
+      "taxRevenueWan": 34779,
+      "budgetExpenditureWan": 432754,
+      "nonTaxRevenueWan": 49344
+    },
+    {
+      "code": 511781,
+      "year": 2024,
+      "source": "sichuan-round207-wanyuan-2024",
+      "locator": "附件1、2一般公共预算收入、支出决算表第1页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全市一般公共预算收支。",
+      "budgetRevenueWan": 94335,
+      "taxRevenueWan": 34623,
+      "budgetExpenditureWan": 478482,
+      "nonTaxRevenueWan": 59712
+    },
+    {
+      "code": 511781,
+      "year": 2025,
+      "source": "sichuan-round207-wanyuan-2025",
+      "locator": "附件1、2一般公共预算收入、支出决算表第1页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "采用全市一般公共预算收支。",
+      "budgetRevenueWan": 100174,
+      "taxRevenueWan": 38556,
+      "budgetExpenditureWan": 481485,
+      "nonTaxRevenueWan": 61618
+    }
+  ]
+}

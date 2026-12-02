@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "liaoning-round171-xigang-2023": {
+      "title": "西岗区2023年政府决算",
+      "publisher": "大连市西岗区财政局",
+      "url": "https://www.dlxg.gov.cn/xxgk/zdlyxxgk/czyjs/zfyjs/zfjs/184040.htm"
+    },
+    "liaoning-round171-xigang-2024": {
+      "title": "西岗区2024年政府决算",
+      "publisher": "大连市西岗区财政局",
+      "url": "https://www.dlxg.gov.cn/xxgk/zdlyxxgk/czyjs/zfyjs/zfjs/188307.htm"
+    },
+    "liaoning-round171-xigang-2025": {
+      "title": "西岗区2025年政府决算",
+      "publisher": "大连市西岗区财政局",
+      "url": "https://www.dlxg.gov.cn/xxgk/zdlyxxgk/czyjs/zfyjs/zfjs/189605.htm"
+    },
+    "liaoning-round171-wafangdian-2025": {
+      "title": "2025年度瓦房店市财政总决算公开",
+      "publisher": "瓦房店市财政局",
+      "url": "https://www.dlwfd.gov.cn/uploadfile/cw_file/2026/0916/1789545089_405.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 210203,
+      "year": 2023,
+      "source": "liaoning-round171-xigang-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "西岗区2023年政府决算PDF，报告印刷第1–2页、附表2及附表4",
+      "budgetRevenueWan": 104862,
+      "taxRevenueWan": 85550,
+      "nonTaxRevenueWan": 19312,
+      "budgetExpenditureWan": 154768,
+      "note": "政府决算报告明确为全区数。"
+    },
+    {
+      "code": 210203,
+      "year": 2024,
+      "source": "liaoning-round171-xigang-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报表及说明PDF第4–5页，表2、3",
+      "budgetRevenueWan": 100931,
+      "taxRevenueWan": 86999,
+      "nonTaxRevenueWan": 13932,
+      "budgetExpenditureWan": 154918,
+      "note": "政府决算报告明确为全区数。"
+    },
+    {
+      "code": 210203,
+      "year": 2025,
+      "source": "liaoning-round171-xigang-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表及说明PDF第4–5页，表2、3",
+      "budgetRevenueWan": 114241,
+      "taxRevenueWan": 105273,
+      "nonTaxRevenueWan": 8968,
+      "budgetExpenditureWan": 174692,
+      "note": "政府决算报告明确为全区数。"
+    },
+    {
+      "code": 210281,
+      "year": 2025,
+      "source": "liaoning-round171-wafangdian-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF表9、表10，决算数列",
+      "budgetRevenueWan": 264998,
+      "taxRevenueWan": 166355,
+      "nonTaxRevenueWan": 98643,
+      "budgetExpenditureWan": 513085,
+      "note": "表称全市，财政口径沿用2024；长兴岛、太平湾地理全辖关系仍待核。"
+    }
+  ]
+}

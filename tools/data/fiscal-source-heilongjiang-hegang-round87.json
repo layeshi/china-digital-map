@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round87-xingshan": {
+      "title": "2024年兴山区政府财政决算公开",
+      "publisher": "兴山区人民政府",
+      "url": "https://www.hgxs.gov.cn/xingshanqurenminzhengfu/c2eb3bc442c94c2b9908d16e54b9a01a/202510/81311.shtml"
+    },
+    "heilongjiang-round87-suibin": {
+      "title": "2024年绥滨县政府财政决算公开",
+      "publisher": "绥滨县人民政府",
+      "url": "https://www.suibin.gov.cn/suibinxianrenminzhengfu/b4d285b62b794b99b8ef0dcc09af5d12/202512/83051.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230407,
+      "year": 2024,
+      "source": "heilongjiang-round87-xingshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府财政决算 PDF 表2.3、2.4第14、15页，决算数列",
+      "budgetRevenueWan": 2534,
+      "taxRevenueWan": 1673,
+      "nonTaxRevenueWan": 861,
+      "budgetExpenditureWan": 16187,
+      "note": "按政府公布财政范围保守收录。"
+    },
+    {
+      "code": 230422,
+      "year": 2024,
+      "source": "heilongjiang-round87-suibin",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府财政决算 PDF 表2.3、2.4第16、17页，决算数列",
+      "budgetRevenueWan": 34448,
+      "taxRevenueWan": 7907,
+      "nonTaxRevenueWan": 26541,
+      "budgetExpenditureWan": 259190,
+      "note": "按政府公布财政范围保守收录。"
+    }
+  ]
+}

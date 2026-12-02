@@ -1,0 +1,294 @@
+{
+  "sources": {
+    "sichuan-round211-hs23f": {
+      "url": "https://www.heishui.gov.cn/hsxrmzf/c103332/202409/3ca3b2f3c17641118ba13576cee17639.shtml",
+      "publisher": "黑水县财政局",
+      "title": "黑水县2023年政府财政决算"
+    },
+    "sichuan-round211-hs24": {
+      "url": "https://www.heishui.gov.cn/hsxrmzf/c103332/202509/9378af7bec5a45439c956b712a89167d.shtml",
+      "publisher": "黑水县财政局",
+      "title": "黑水县2024年政府财政决算"
+    },
+    "sichuan-round211-hs25": {
+      "url": "https://www.heishui.gov.cn/hsxrmzf/c103332/202609/383d536e1eb441ba853afe4d723818b9.shtml",
+      "publisher": "黑水县财政局",
+      "title": "黑水县2025年政府财政决算"
+    },
+    "sichuan-round211-hy23f": {
+      "url": "https://www.hongyuan.gov.cn/hyxrmzf/c103224/202411/8bfe62a341554d0898717b25ce06cf40.shtml",
+      "publisher": "红原县财政局",
+      "title": "红原县2023年政府财政决算"
+    },
+    "sichuan-round211-hy24": {
+      "url": "https://www.hongyuan.gov.cn/hyxrmzf/c103224/202509/583794e38e4a47bcb5bff4dfb2304cfa.shtml",
+      "publisher": "红原县财政局",
+      "title": "红原县2024年政府财政决算"
+    },
+    "sichuan-round211-hy25": {
+      "url": "https://www.hongyuan.gov.cn/hyxrmzf/c103224/202610/2c8f4879a2a04657890e90d5487246ea.shtml",
+      "publisher": "红原县财政局",
+      "title": "红原县2025年政府财政决算"
+    },
+    "sichuan-round211-rt23f": {
+      "url": "https://www.rangtang.gov.cn/xtxrmzf/c103129/202410/f47f54d4955b4a0295ae239ffd142e4f.shtml",
+      "publisher": "壤塘县财政局",
+      "title": "壤塘县2023年政府财政决算"
+    },
+    "sichuan-round211-rt24": {
+      "url": "https://www.rangtang.gov.cn/xtxrmzf/c103129/202510/0e3e905c721e48ba8fc290df775e0c0f.shtml",
+      "publisher": "壤塘县财政局",
+      "title": "壤塘县2024年政府财政决算"
+    },
+    "sichuan-round211-rt25": {
+      "url": "https://www.rangtang.gov.cn/xtxrmzf/c103129/202610/f454a91d306646f082d2eafa9dd6095e.shtml",
+      "publisher": "壤塘县财政局",
+      "title": "壤塘县2025年政府财政决算"
+    },
+    "sichuan-round211-mao23f": {
+      "url": "https://www.maoxian.gov.cn/mxrmzf/c102582/202409/14e9127374e349919f321a05a473684d.shtml",
+      "publisher": "茂县财政局",
+      "title": "茂县2023年政府财政决算"
+    },
+    "sichuan-round211-mao24": {
+      "url": "https://www.maoxian.gov.cn/mxrmzf/c102582/202509/6b7c4fd8698f4faca4965d9ce0719f9f.shtml",
+      "publisher": "茂县财政局",
+      "title": "茂县2024年政府财政决算"
+    },
+    "sichuan-round211-mao25": {
+      "url": "https://www.maoxian.gov.cn/mxrmzf/c102582/202608/84e2e395da1441a8a55ffcabd06f501b.shtml",
+      "publisher": "茂县财政局",
+      "title": "茂县2025年政府财政决算"
+    },
+    "sichuan-round211-jzg24": {
+      "url": "https://www.jzg.gov.cn/jzgrmzf/c104960/202510/8f9901655e11415586f6a9b4cdf4ff19.shtml",
+      "publisher": "九寨沟县财政局",
+      "title": "九寨沟县2024年政府财政决算"
+    },
+    "sichuan-round211-jzg25": {
+      "url": "https://www.jzg.gov.cn/jzgrmzf/c104960/202610/1009401b67844e41a3ec3b3ab226aa80.shtml",
+      "publisher": "九寨沟县财政局",
+      "title": "九寨沟县2025年政府财政决算"
+    },
+    "sichuan-round211-abf23": {
+      "url": "https://www.abaxian.gov.cn/abxrmzf/c104811/202402/2bcffe38effe48f6a630e52112bebeab.shtml",
+      "publisher": "阿坝县财政局",
+      "title": "阿坝县2023年财政预算执行情况报告"
+    },
+    "sichuan-round211-abf24": {
+      "url": "https://www.abaxian.gov.cn/abxrmzf/c104811/202503/888c0b47db2d49d583029a34205ebe6e.shtml",
+      "publisher": "阿坝县财政局",
+      "title": "阿坝县2024年财政预算执行情况报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 513228,
+      "year": 2023,
+      "source": "sichuan-round211-hs23f",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件5财政决算工作簿表1、2的D列决算金额",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 9972,
+      "taxRevenueWan": 7066,
+      "nonTaxRevenueWan": 2906,
+      "budgetExpenditureWan": 154234
+    },
+    {
+      "code": 513228,
+      "year": 2024,
+      "source": "sichuan-round211-hs24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件5财政决算工作簿表1、2的D列决算金额",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 11105,
+      "taxRevenueWan": 8068,
+      "nonTaxRevenueWan": 3037,
+      "budgetExpenditureWan": 176954
+    },
+    {
+      "code": 513228,
+      "year": 2025,
+      "source": "sichuan-round211-hs25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件5财政决算工作簿表1、2的D列决算金额",
+      "note": "采用全县收支。2025公开页附件标签误写2024年，工作簿表头均注明2025年。",
+      "budgetRevenueWan": 12243,
+      "taxRevenueWan": 9148,
+      "nonTaxRevenueWan": 3095,
+      "budgetExpenditureWan": 170342
+    },
+    {
+      "code": 513233,
+      "year": 2023,
+      "source": "sichuan-round211-hy23f",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开工作簿表1、2的D列及正文一般公共预算收支段",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 13581,
+      "taxRevenueWan": 4659,
+      "nonTaxRevenueWan": 8922,
+      "budgetExpenditureWan": 245979
+    },
+    {
+      "code": 513233,
+      "year": 2024,
+      "source": "sichuan-round211-hy24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开工作簿表1、2的D列及正文一般公共预算收支段",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 15589,
+      "taxRevenueWan": 6312,
+      "nonTaxRevenueWan": 9277,
+      "budgetExpenditureWan": 220161
+    },
+    {
+      "code": 513233,
+      "year": 2025,
+      "source": "sichuan-round211-hy25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开工作簿表1、2的D列及正文一般公共预算收支段",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 19327,
+      "taxRevenueWan": 14014,
+      "nonTaxRevenueWan": 5313,
+      "budgetExpenditureWan": 227019
+    },
+    {
+      "code": 513230,
+      "year": 2023,
+      "source": "sichuan-round211-rt23f",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算公开工作簿表1、2的D列",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 4012,
+      "taxRevenueWan": 1856,
+      "nonTaxRevenueWan": 2156,
+      "budgetExpenditureWan": 179658
+    },
+    {
+      "code": 513230,
+      "year": 2024,
+      "source": "sichuan-round211-rt24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算公开工作簿表1、2的D列",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 12707,
+      "taxRevenueWan": 4128,
+      "nonTaxRevenueWan": 8579,
+      "budgetExpenditureWan": 200074
+    },
+    {
+      "code": 513230,
+      "year": 2025,
+      "source": "sichuan-round211-rt25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算公开工作簿表1、2的D列",
+      "note": "采用全县收支。2025年报告个别年份误写2024年，附表1、2表头为2025年决算。",
+      "budgetRevenueWan": 13776,
+      "taxRevenueWan": 5810,
+      "nonTaxRevenueWan": 7966,
+      "budgetExpenditureWan": 214855
+    },
+    {
+      "code": 513223,
+      "year": 2023,
+      "source": "sichuan-round211-mao23f",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2023年政府决算ZIP附件1报告印刷页1至3",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 24077,
+      "taxRevenueWan": 19021,
+      "nonTaxRevenueWan": 5056,
+      "budgetExpenditureWan": 194253
+    },
+    {
+      "code": 513223,
+      "year": 2024,
+      "source": "sichuan-round211-mao24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开PDF表1、2",
+      "note": "采用全县收支。税收决算比统计公报多1万元，非税较调整预算少1万元。",
+      "budgetRevenueWan": 23199,
+      "taxRevenueWan": 16456,
+      "nonTaxRevenueWan": 6743,
+      "budgetExpenditureWan": 218169
+    },
+    {
+      "code": 513223,
+      "year": 2025,
+      "source": "sichuan-round211-mao25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "茂县决算表PDF第1、2页表1、2",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 24193,
+      "taxRevenueWan": 18587,
+      "nonTaxRevenueWan": 5606,
+      "budgetExpenditureWan": 224442
+    },
+    {
+      "code": 513225,
+      "year": 2024,
+      "source": "sichuan-round211-jzg24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1财政决算报告第1至2页收入分项和支出",
+      "note": "采用全县收支。税收决算比预算执行快报多1万元，非税少1万元。",
+      "budgetRevenueWan": 20624,
+      "taxRevenueWan": 12320,
+      "nonTaxRevenueWan": 8304,
+      "budgetExpenditureWan": 250774
+    },
+    {
+      "code": 513225,
+      "year": 2025,
+      "source": "sichuan-round211-jzg25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1财政决算报告第一部分（一）",
+      "note": "采用全县地方一般公共预算收支。",
+      "budgetRevenueWan": 23563,
+      "taxRevenueWan": 14610,
+      "nonTaxRevenueWan": 8953,
+      "budgetExpenditureWan": 197190
+    },
+    {
+      "code": 513231,
+      "year": 2023,
+      "source": "sichuan-round211-abf23",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "财政预算执行报告第一部分（一）地方一般公共预算收支",
+      "note": "采用全县年度执行数，县级决算细表待核。",
+      "budgetRevenueWan": 17059,
+      "taxRevenueWan": 5542,
+      "nonTaxRevenueWan": 11517,
+      "budgetExpenditureWan": 278625
+    },
+    {
+      "code": 513231,
+      "year": 2024,
+      "source": "sichuan-round211-abf24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "财政预算执行报告第一部分（一）地方一般公共预算收支",
+      "note": "采用全县年度执行数，县级决算细表待核。",
+      "budgetRevenueWan": 20081,
+      "taxRevenueWan": 11654,
+      "nonTaxRevenueWan": 8427,
+      "budgetExpenditureWan": 281326
+    }
+  ]
+}

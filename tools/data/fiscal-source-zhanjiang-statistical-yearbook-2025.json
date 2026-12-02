@@ -1,0 +1,145 @@
+{
+  "sources": {
+    "zhanjiang-2025-yearbook-fiscal": {
+      "title": "湛江市统计年鉴2025，财政年鉴",
+      "publisher": "湛江市统计局、国家统计局湛江调查队",
+      "url": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/tjxxw/zwgk/tjsjzl/tjnj/content/post_2133225.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440800,
+      "year": 2023,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《收支基本情况》工作表，2023年列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1556288,
+      "taxRevenueWan": 903899,
+      "budgetExpenditureWan": 5453740,
+      "nonTaxRevenueWan": 652389
+    },
+    {
+      "code": 440800,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《收支基本情况》工作表，2024年列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1649645,
+      "taxRevenueWan": 875113,
+      "budgetExpenditureWan": 5358755,
+      "nonTaxRevenueWan": 774532
+    },
+    {
+      "code": 440802,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，赤坎区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 55002,
+      "taxRevenueWan": 28623,
+      "budgetExpenditureWan": 145241,
+      "nonTaxRevenueWan": 26379
+    },
+    {
+      "code": 440803,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，霞山区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 90270,
+      "taxRevenueWan": 49471,
+      "budgetExpenditureWan": 212955,
+      "nonTaxRevenueWan": 40799,
+      "note": "经开区另按独立财政列示，采用年鉴原区财政范围。"
+    },
+    {
+      "code": 440804,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，坡头区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 47842,
+      "taxRevenueWan": 30717,
+      "budgetExpenditureWan": 229774,
+      "nonTaxRevenueWan": 17125
+    },
+    {
+      "code": 440811,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，麻章区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 50484,
+      "taxRevenueWan": 42308,
+      "budgetExpenditureWan": 155927,
+      "nonTaxRevenueWan": 8176,
+      "note": "经开区另按独立财政列示，采用年鉴原区财政范围。"
+    },
+    {
+      "code": 440823,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，遂溪县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 113164,
+      "taxRevenueWan": 42484,
+      "budgetExpenditureWan": 516211,
+      "nonTaxRevenueWan": 70680
+    },
+    {
+      "code": 440825,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，徐闻县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 85249,
+      "taxRevenueWan": 43336,
+      "budgetExpenditureWan": 466192,
+      "nonTaxRevenueWan": 41913
+    },
+    {
+      "code": 440881,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，廉江市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 179205,
+      "taxRevenueWan": 70822,
+      "budgetExpenditureWan": 870435,
+      "nonTaxRevenueWan": 108383
+    },
+    {
+      "code": 440882,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，雷州市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 117631,
+      "taxRevenueWan": 42715,
+      "budgetExpenditureWan": 746885,
+      "nonTaxRevenueWan": 74916
+    },
+    {
+      "code": 440883,
+      "year": 2024,
+      "source": "zhanjiang-2025-yearbook-fiscal",
+      "locator": "财政年鉴《分县区收支基本情况》工作表，吴川市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 93758,
+      "taxRevenueWan": 55726,
+      "budgetExpenditureWan": 513759,
+      "nonTaxRevenueWan": 38032
+    }
+  ]
+}

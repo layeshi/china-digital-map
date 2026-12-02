@@ -1,0 +1,220 @@
+{
+  "sources": {
+    "yunnan-round241-dc24": {
+      "title": "东川区2024年政府财政决算公开",
+      "url": "http://www.kmdc.gov.cn/c/2025-08-04/7038241.shtml",
+      "publisher": "东川区财政局"
+    },
+    "yunnan-round241-dc25": {
+      "title": "东川区2025年政府财政决算公开",
+      "url": "http://www.kmdc.gov.cn/c/2026-08-13/7169345.shtml",
+      "publisher": "东川区财政局"
+    },
+    "yunnan-round241-yl24": {
+      "title": "宜良县2024年政府财政决算公开",
+      "url": "http://www.kmyl.gov.cn/c/2025-09-28/7058663.shtml",
+      "publisher": "宜良县财政局"
+    },
+    "yunnan-round241-yl25": {
+      "title": "宜良县2025年政府财政决算公开",
+      "url": "http://www.kmyl.gov.cn/c/2026-09-24/7182967.shtml",
+      "publisher": "宜良县财政局"
+    },
+    "yunnan-round241-sl24": {
+      "title": "石林彝族自治县2024年政府财政决算公开",
+      "url": "http://www.kmsl.gov.cn/c/2025-08-09/7040374.shtml",
+      "publisher": "石林彝族自治县财政局"
+    },
+    "yunnan-round241-sl25b": {
+      "title": "石林彝族自治县2025年地方财政预算执行情况和2026年地方财政预算草案的报告",
+      "url": "http://www.kmsl.gov.cn/c/2026-02-25/7108794.shtml",
+      "publisher": "石林彝族自治县财政局"
+    },
+    "yunnan-round241-xd24": {
+      "title": "寻甸回族彝族自治县2024年政府财政决算公开",
+      "url": "http://www.kmxd.gov.cn/c/2025-08-05/7038792.shtml",
+      "publisher": "寻甸回族彝族自治县财政局"
+    },
+    "yunnan-round241-xd25": {
+      "title": "寻甸回族彝族自治县2025年政府财政决算公开",
+      "url": "http://www.kmxd.gov.cn/c/2026-08-13/7169322.shtml",
+      "publisher": "寻甸回族彝族自治县财政局"
+    },
+    "yunnan-round241-hz25": {
+      "title": "会泽县2025年政府财政决算公开",
+      "url": "https://www.huize.gov.cn/article/public/description/51028.html",
+      "publisher": "会泽县财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 530113,
+      "year": 2023,
+      "source": "yunnan-round241-dc24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿表1、2，上年决算数列",
+      "note": "采用全区一般公共预算决算，区本级对应表金额一致。",
+      "budgetRevenueWan": 76561,
+      "taxRevenueWan": 49721,
+      "nonTaxRevenueWan": 26840,
+      "budgetExpenditureWan": 353182
+    },
+    {
+      "code": 530113,
+      "year": 2024,
+      "source": "yunnan-round241-dc24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿表1、2，决算数列",
+      "note": "采用全区一般公共预算决算，区本级对应表金额一致。 次年附表的上年决算列一致。",
+      "budgetRevenueWan": 61200,
+      "taxRevenueWan": 38926,
+      "nonTaxRevenueWan": 22274,
+      "budgetExpenditureWan": 350753
+    },
+    {
+      "code": 530113,
+      "year": 2025,
+      "source": "yunnan-round241-dc25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿表1、2，决算数列",
+      "note": "采用全区一般公共预算决算，区本级对应表金额一致。",
+      "budgetRevenueWan": 76725,
+      "taxRevenueWan": 47422,
+      "nonTaxRevenueWan": 29303,
+      "budgetExpenditureWan": 340079
+    },
+    {
+      "code": 530125,
+      "year": 2023,
+      "source": "yunnan-round241-yl24",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "政府决算公开PDF表1、2，上年决算数列",
+      "note": "采用宜良县财政决算范围。汤池街道由阳宗海风景名胜区托管，市级财政附表单列阳宗海。",
+      "budgetRevenueWan": 66990,
+      "taxRevenueWan": 46480,
+      "nonTaxRevenueWan": 20510,
+      "budgetExpenditureWan": 220346
+    },
+    {
+      "code": 530125,
+      "year": 2024,
+      "source": "yunnan-round241-yl24",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "政府决算公开PDF表1、2，决算数列",
+      "note": "采用宜良县财政决算范围。汤池街道由阳宗海风景名胜区托管，市级财政附表单列阳宗海。 次年附表的上年决算列一致。",
+      "budgetRevenueWan": 70132,
+      "taxRevenueWan": 54068,
+      "nonTaxRevenueWan": 16064,
+      "budgetExpenditureWan": 222374
+    },
+    {
+      "code": 530125,
+      "year": 2025,
+      "source": "yunnan-round241-yl25",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "政府决算公开PDF表1、2，决算数列",
+      "note": "采用宜良县财政决算范围。汤池街道由阳宗海风景名胜区托管，市级财政附表单列阳宗海。",
+      "budgetRevenueWan": 71786,
+      "taxRevenueWan": 50486,
+      "nonTaxRevenueWan": 21300,
+      "budgetExpenditureWan": 236386
+    },
+    {
+      "code": 530126,
+      "year": 2023,
+      "source": "yunnan-round241-sl24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿GK01、GK02，上年决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表金额一致。",
+      "budgetRevenueWan": 75012,
+      "taxRevenueWan": 45145,
+      "nonTaxRevenueWan": 29867,
+      "budgetExpenditureWan": 217183
+    },
+    {
+      "code": 530126,
+      "year": 2024,
+      "source": "yunnan-round241-sl24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表金额一致。 公报税额为5.04亿元，按决算万元值录入。",
+      "budgetRevenueWan": 79133,
+      "taxRevenueWan": 50438,
+      "nonTaxRevenueWan": 28695,
+      "budgetExpenditureWan": 241515
+    },
+    {
+      "code": 530126,
+      "year": 2025,
+      "source": "yunnan-round241-sl25b",
+      "status": "execution",
+      "scope": "jurisdiction",
+      "locator": "财政预算执行报告及政府预算附表1-1与1-2的2025年执行数列",
+      "note": "全县全年执行，附表及正文一致，2025年政府决算明细表待核。",
+      "budgetRevenueWan": 81780,
+      "taxRevenueWan": 48486,
+      "nonTaxRevenueWan": 33294,
+      "budgetExpenditureWan": 251976
+    },
+    {
+      "code": 530129,
+      "year": 2023,
+      "source": "yunnan-round241-xd24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿表1、2，上年决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表金额一致。",
+      "budgetRevenueWan": 102306,
+      "taxRevenueWan": 65317,
+      "nonTaxRevenueWan": 36989,
+      "budgetExpenditureWan": 411928
+    },
+    {
+      "code": 530129,
+      "year": 2024,
+      "source": "yunnan-round241-xd24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿表1、2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表金额一致。 2025年工作簿的上年决算列一致，次年报告说明正文误作66543万元，与分项合计不符。",
+      "budgetRevenueWan": 115782,
+      "taxRevenueWan": 67543,
+      "nonTaxRevenueWan": 48239,
+      "budgetExpenditureWan": 399960
+    },
+    {
+      "code": 530129,
+      "year": 2025,
+      "source": "yunnan-round241-xd25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表金额一致。",
+      "budgetRevenueWan": 120432,
+      "taxRevenueWan": 71693,
+      "nonTaxRevenueWan": 48739,
+      "budgetExpenditureWan": 386888
+    },
+    {
+      "code": 530326,
+      "year": 2025,
+      "source": "yunnan-round241-hz25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "政府决算公开PDF表1、2，决算数列",
+      "note": "采用全县一般公共预算决算。2025年附表的2024年对照仅列比例，2024年税额仍待原表。",
+      "budgetRevenueWan": 166780,
+      "taxRevenueWan": 128264,
+      "nonTaxRevenueWan": 38516,
+      "budgetExpenditureWan": 712666
+    }
+  ]
+}

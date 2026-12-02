@@ -1,0 +1,77 @@
+{
+  "sources": {
+    "liaoning-round159-guta": {
+      "title": "古塔区2024年财政决算情况的报告",
+      "publisher": "锦州市古塔区财政局",
+      "url": "http://www.jzgtq.gov.cn/info/1362/12392.htm"
+    },
+    "liaoning-round159-linghe": {
+      "title": "关于凌河区2024年财政决算（草案）编制情况的报告",
+      "publisher": "锦州市凌河区财政局",
+      "url": "https://www.jzlhqzf.gov.cn/info/1454/24945.htm"
+    },
+    "liaoning-round159-taihe": {
+      "title": "关于2024年财政决算（草案）的报告",
+      "publisher": "锦州市太和区财政局",
+      "url": "http://www.jzth.gov.cn/info/1272/13468.htm"
+    },
+    "liaoning-round159-heishan": {
+      "title": "2024年黑山县国民经济和社会发展统计公报",
+      "publisher": "黑山县统计局",
+      "url": "http://www.heishan.gov.cn/info/1419/45801.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 210702,
+      "year": 2024,
+      "source": "liaoning-round159-guta",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）（二）一般公共预算收支决算",
+      "budgetRevenueWan": 127098,
+      "taxRevenueWan": 107930,
+      "budgetExpenditureWan": 80394,
+      "note": "正文明确全区；报告提及2022年财政体制调整，跨年比较需注意。",
+      "nonTaxRevenueWan": 19168
+    },
+    {
+      "code": 210703,
+      "year": 2024,
+      "source": "liaoning-round159-linghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）（二）一般公共预算收支决算",
+      "budgetRevenueWan": 100979,
+      "taxRevenueWan": 69213,
+      "budgetExpenditureWan": 139052,
+      "note": "政府决算报告列示全区一般公共预算实际完成数。",
+      "nonTaxRevenueWan": 31766
+    },
+    {
+      "code": 210711,
+      "year": 2024,
+      "source": "liaoning-round159-taihe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一（一）一般公共预算，财政收入和支出完成情况",
+      "budgetRevenueWan": 93416,
+      "taxRevenueWan": 67496,
+      "budgetExpenditureWan": 160311,
+      "note": "报告称全区财政，区本级含汤河子开发区；松山新区、滨海新区列市本级财政，太和行政区域与市直管新区边界尚待核，按财政范围收录。",
+      "nonTaxRevenueWan": 25920
+    },
+    {
+      "code": 210726,
+      "year": 2024,
+      "source": "liaoning-round159-heishan",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报七、财政和金融",
+      "budgetRevenueWan": 90673,
+      "taxRevenueWan": 43327,
+      "budgetExpenditureWan": 499949,
+      "note": "全县统计公报取年度快报，明确一般公共预算税收与一般公共预算支出；未直接列非税，系统按收入减税收派生。"
+    }
+  ]
+}

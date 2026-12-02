@@ -1,0 +1,280 @@
+{
+  "sources": {
+    "changsha-yearbook-2025": {
+      "title": "长沙统计年鉴2025",
+      "publisher": "长沙市统计局",
+      "url": "http://tjj.changsha.gov.cn/tjxx/tjsj/tjnj/202607/P020260902419097903347.pdf"
+    },
+    "changsha-yearbook-2024": {
+      "title": "长沙统计年鉴2024",
+      "publisher": "长沙市统计局",
+      "url": "http://tjj.changsha.gov.cn/tjxx/tjsj/tjnj/202508/P020260902419328483564.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 430100,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 12645415,
+      "taxRevenueWan": 7869722,
+      "nonTaxRevenueWan": 4775693,
+      "budgetExpenditureWan": 16639383
+    },
+    {
+      "code": 430100,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 5022239,
+      "taxRevenueWan": 3199517,
+      "nonTaxRevenueWan": 1822722,
+      "budgetExpenditureWan": 5662389
+    },
+    {
+      "code": 430102,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 424817,
+      "taxRevenueWan": 271106,
+      "nonTaxRevenueWan": 153711,
+      "budgetExpenditureWan": 597765
+    },
+    {
+      "code": 430103,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 756126,
+      "taxRevenueWan": 446462,
+      "nonTaxRevenueWan": 309664,
+      "budgetExpenditureWan": 833783
+    },
+    {
+      "code": 430104,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1075217,
+      "taxRevenueWan": 667565,
+      "nonTaxRevenueWan": 407652,
+      "budgetExpenditureWan": 1337686
+    },
+    {
+      "code": 430105,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 640596,
+      "taxRevenueWan": 398193,
+      "nonTaxRevenueWan": 242403,
+      "budgetExpenditureWan": 794067
+    },
+    {
+      "code": 430111,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 870977,
+      "taxRevenueWan": 482089,
+      "nonTaxRevenueWan": 388888,
+      "budgetExpenditureWan": 1047459
+    },
+    {
+      "code": 430112,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 496348,
+      "taxRevenueWan": 318929,
+      "nonTaxRevenueWan": 177419,
+      "budgetExpenditureWan": 1282822
+    },
+    {
+      "code": 430121,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1454472,
+      "taxRevenueWan": 934029,
+      "nonTaxRevenueWan": 520443,
+      "budgetExpenditureWan": 1869927
+    },
+    {
+      "code": 430181,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1067591,
+      "taxRevenueWan": 650657,
+      "nonTaxRevenueWan": 416934,
+      "budgetExpenditureWan": 1833907
+    },
+    {
+      "code": 430182,
+      "year": 2024,
+      "source": "changsha-yearbook-2025",
+      "locator": "表16-14和表16-15，第324—327页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 837032,
+      "taxRevenueWan": 501175,
+      "nonTaxRevenueWan": 335857,
+      "budgetExpenditureWan": 1379578
+    },
+    {
+      "code": 430100,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 12270734,
+      "taxRevenueWan": 8210264,
+      "nonTaxRevenueWan": 4060470,
+      "budgetExpenditureWan": 16268337
+    },
+    {
+      "code": 430100,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 5225429,
+      "taxRevenueWan": 3484881,
+      "nonTaxRevenueWan": 1740548,
+      "budgetExpenditureWan": 5619032
+    },
+    {
+      "code": 430102,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 395715,
+      "taxRevenueWan": 264411,
+      "nonTaxRevenueWan": 131304,
+      "budgetExpenditureWan": 561804
+    },
+    {
+      "code": 430103,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 752320,
+      "taxRevenueWan": 469140,
+      "nonTaxRevenueWan": 283180,
+      "budgetExpenditureWan": 871459
+    },
+    {
+      "code": 430104,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 710443,
+      "taxRevenueWan": 601391,
+      "nonTaxRevenueWan": 109052,
+      "budgetExpenditureWan": 1098458
+    },
+    {
+      "code": 430105,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 653782,
+      "taxRevenueWan": 411721,
+      "nonTaxRevenueWan": 242061,
+      "budgetExpenditureWan": 813786
+    },
+    {
+      "code": 430111,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 831195,
+      "taxRevenueWan": 495926,
+      "nonTaxRevenueWan": 335269,
+      "budgetExpenditureWan": 1060750
+    },
+    {
+      "code": 430112,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 435117,
+      "taxRevenueWan": 291603,
+      "nonTaxRevenueWan": 143514,
+      "budgetExpenditureWan": 1125900
+    },
+    {
+      "code": 430121,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1375422,
+      "taxRevenueWan": 921320,
+      "nonTaxRevenueWan": 454102,
+      "budgetExpenditureWan": 1964708
+    },
+    {
+      "code": 430181,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1057758,
+      "taxRevenueWan": 721409,
+      "nonTaxRevenueWan": 336349,
+      "budgetExpenditureWan": 1795054
+    },
+    {
+      "code": 430182,
+      "year": 2023,
+      "source": "changsha-yearbook-2024",
+      "locator": "表16-14和表16-15，第298—301页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 833553,
+      "taxRevenueWan": 548462,
+      "nonTaxRevenueWan": 285091,
+      "budgetExpenditureWan": 1357386
+    }
+  ]
+}

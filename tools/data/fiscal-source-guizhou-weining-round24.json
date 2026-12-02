@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "bijie-weining-fiscal-final-2024": {
+      "title": "威宁自治县2024年度县本级决算公开",
+      "publisher": "威宁自治县财政局",
+      "url": "https://www.gzweining.gov.cn/zwgk/xxgkml/czzj/czysjsgjf/202508/t20250822_88505953.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520526,
+      "year": 2024,
+      "source": "bijie-weining-fiscal-final-2024",
+      "locator": "附件1报告第一部分第（一）项、附件2和4决算数列，报告载明全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 123236,
+      "taxRevenueWan": 70526,
+      "nonTaxRevenueWan": 52710,
+      "budgetExpenditureWan": 1061652,
+      "taxGrowthPct": 1.6,
+      "note": "公开页面标题使用县本级，所附县人大报告正文明确报告全县财政决算。一般公共预算收入和支出均与县统计公报全县栏一致。"
+    }
+  ]
+}

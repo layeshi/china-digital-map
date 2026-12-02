@@ -1,0 +1,405 @@
+{
+  "sources": {
+    "jilin-round268-ng23": {
+      "url": "http://www.nanguan.gov.cn/xxfb/zfxxgkzl/czxx_1/202408/t20240827_3336934.html",
+      "publisher": "长春市南关区人民政府",
+      "title": "2023年长春市南关区政府财政决算"
+    },
+    "jilin-round268-ng24": {
+      "url": "http://www.nanguan.gov.cn/xxfb/zfxxgkzl/czxx_1/202509/t20250902_3424600.html",
+      "publisher": "长春市南关区人民政府",
+      "title": "2024年长春市南关区政府财政决算"
+    },
+    "jilin-round268-ng25": {
+      "url": "http://www.nanguan.gov.cn/xxfb/zfxxgkzl/czxx_1/202608/t20260817_3506475.html",
+      "publisher": "长春市南关区人民政府",
+      "title": "2025年长春市南关区政府财政决算"
+    },
+    "jilin-round268-kc23": {
+      "url": "http://www.jckc.gov.cn/xxgk/zdxxlygk/czxx/czyjs/202410/t20241023_3352645.html",
+      "publisher": "长春市宽城区人民政府",
+      "title": "2023年长春市宽城区政府财政决算"
+    },
+    "jilin-round268-kc24": {
+      "url": "http://www.jckc.gov.cn/xxgk/zdxxlygk/czxx/czyjs/202604/t20260403_3478560.html",
+      "publisher": "长春市宽城区人民政府",
+      "title": "2024年长春市宽城区政府财政决算"
+    },
+    "jilin-round268-kc25": {
+      "url": "http://www.jckc.gov.cn/xxgk/zdxxlygk/czxx/czyjs/202611/t20261124_3527222.html",
+      "publisher": "长春市宽城区人民政府",
+      "title": "2025年长春市宽城区政府财政决算"
+    },
+    "jilin-round268-cy24": {
+      "url": "http://www.ccchaoyang.gov.cn/zwgk/zwgk_zdjy/yjsxxgk/202509/P020250901566068960398.doc",
+      "publisher": "长春市朝阳区人民政府",
+      "title": "2024年长春市朝阳区政府财政决算"
+    },
+    "jilin-round268-cy25": {
+      "url": "http://www.ccchaoyang.gov.cn/zwgk/zwgk_zdjy/yjsxxgk/202609/P020260917381515143399.doc",
+      "publisher": "长春市朝阳区人民政府",
+      "title": "2025年长春市朝阳区政府财政决算"
+    },
+    "jilin-round268-ed23": {
+      "url": "http://www.ccerdao.gov.cn/zwgk/zdly/sgjf/czjs/202410/t20241011_3349014.html",
+      "publisher": "长春市二道区人民政府",
+      "title": "2023年长春市二道区政府财政决算"
+    },
+    "jilin-round268-ed24": {
+      "url": "http://www.ccerdao.gov.cn/zwgk/zdly/sgjf/czjs/202510/t20251031_3437550.html",
+      "publisher": "长春市二道区人民政府",
+      "title": "2024年长春市二道区政府财政决算"
+    },
+    "jilin-round268-ed25": {
+      "url": "http://www.ccerdao.gov.cn/zwgk/zdly/sgjf/czjs/202609/t20260904_3510295.html",
+      "publisher": "长春市二道区人民政府",
+      "title": "2025年长春市二道区政府财政决算"
+    },
+    "jilin-round268-ly23": {
+      "url": "http://zwgk.changchun.gov.cn/ly/szfzcbm/lyqczj/zdlyjczwgk/202410/t20241009_3348022.html",
+      "publisher": "长春市绿园区人民政府",
+      "title": "2023年长春市绿园区政府财政决算"
+    },
+    "jilin-round268-ly24": {
+      "url": "http://zwgk.changchun.gov.cn/ly/szfzcbm/lyqczj/zdlyjczwgk/202512/t20251225_3454613.html",
+      "publisher": "长春市绿园区人民政府",
+      "title": "2024年长春市绿园区政府财政决算"
+    },
+    "jilin-round268-ly25": {
+      "url": "http://zwgk.changchun.gov.cn/ly/szfzcbm/lyqczj/zdlyjczwgk/202611/t20261127_3528344.html",
+      "publisher": "长春市绿园区人民政府",
+      "title": "2025年长春市绿园区政府财政决算"
+    },
+    "jilin-round268-sy23": {
+      "url": "http://www.shuangyang.gov.cn/zwgk/zdly/czxxgk/zfyjs/202409/t20240913_3341813.html",
+      "publisher": "长春市双阳区人民政府",
+      "title": "2023年长春市双阳区政府财政决算"
+    },
+    "jilin-round268-sy24": {
+      "url": "http://www.shuangyang.gov.cn/zwgk/zdly/czxxgk/zfyjs/202510/t20251028_3436444.html",
+      "publisher": "长春市双阳区人民政府",
+      "title": "2024年长春市双阳区政府财政决算"
+    },
+    "jilin-round268-sy25": {
+      "url": "http://www.shuangyang.gov.cn/zwgk/zdly/czxxgk/zfyjs/202611/t20261109_3524373.html",
+      "publisher": "长春市双阳区人民政府",
+      "title": "2025年长春市双阳区政府财政决算"
+    },
+    "jilin-round268-jt23": {
+      "url": "http://www.jiutai.gov.cn/zwgk/zdly/czxx/zfcwyjs/zfczjs/zfczjs_2023/index_2023juesuan.html",
+      "publisher": "长春市九台区人民政府",
+      "title": "2023年长春市九台区政府财政决算"
+    },
+    "jilin-round268-jt24": {
+      "url": "http://www.jiutai.gov.cn/zwgk/zdly/czxx/zfcwyjs/zfczjs/zfczjs_2024/index_2024juesuan.html",
+      "publisher": "长春市九台区人民政府",
+      "title": "2024年长春市九台区政府财政决算"
+    },
+    "jilin-round268-jt25": {
+      "url": "http://www.jiutai.gov.cn/zwgk/zdly/czxx/zfcwyjs/index_1.html",
+      "publisher": "长春市九台区人民政府",
+      "title": "2025年长春市九台区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220102,
+      "year": 2023,
+      "source": "jilin-round268-ng23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算压缩包附表6、7、8，收入及支出决算数",
+      "note": "采用南关区政府财政决算。区本级支出表与预算支出表金额相同，净月高新区财政范围另核。",
+      "budgetRevenueWan": 105187,
+      "taxRevenueWan": 90604,
+      "nonTaxRevenueWan": 14583,
+      "budgetExpenditureWan": 290880
+    },
+    {
+      "code": 220102,
+      "year": 2024,
+      "source": "jilin-round268-ng24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算压缩包附表6、7、8，收入及支出决算数及附件1报告",
+      "note": "区决算报告明确本级收入，当年支出与区本级支出表同额。净月高新区财政边界待核。",
+      "budgetRevenueWan": 104392,
+      "taxRevenueWan": 85800,
+      "nonTaxRevenueWan": 18592,
+      "budgetExpenditureWan": 281768
+    },
+    {
+      "code": 220102,
+      "year": 2025,
+      "source": "jilin-round268-ng25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算压缩包附表6、7、8，收入及支出决算数及附件1报告",
+      "note": "决算报告明确本级收入，地方当年支出与区本级支出表同额。可比同比未用于推算。",
+      "budgetRevenueWan": 93758,
+      "taxRevenueWan": 78721,
+      "nonTaxRevenueWan": 15037,
+      "budgetExpenditureWan": 274249
+    },
+    {
+      "code": 220103,
+      "year": 2023,
+      "source": "jilin-round268-kc23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算压缩包附表2、4及附件1报告",
+      "note": "区政府财政范围。表2列科目101税收与103非税，支出金额与报告一致。",
+      "budgetRevenueWan": 50808,
+      "taxRevenueWan": 34397,
+      "nonTaxRevenueWan": 16411,
+      "budgetExpenditureWan": 278480
+    },
+    {
+      "code": 220103,
+      "year": 2024,
+      "source": "jilin-round268-kc24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算压缩包附表2、4及附件1报告",
+      "note": "区政府财政范围。附件4表头沿用2023年，2024年区政府报告两处明确支出242411万元，次年同比也相符。",
+      "budgetRevenueWan": 54676,
+      "taxRevenueWan": 37698,
+      "nonTaxRevenueWan": 16978,
+      "budgetExpenditureWan": 242411
+    },
+    {
+      "code": 220103,
+      "year": 2025,
+      "source": "jilin-round268-kc25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算压缩包附表2、4及附件1报告",
+      "note": "区政府财政范围。附表金额与决算报告当年部分一致。",
+      "budgetRevenueWan": 71286,
+      "taxRevenueWan": 37990,
+      "nonTaxRevenueWan": 33296,
+      "budgetExpenditureWan": 248270
+    },
+    {
+      "code": 220104,
+      "year": 2024,
+      "source": "jilin-round268-cy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算草案表（一）、（二）和两张表的全区决算说明",
+      "note": "区政府决算口径。附表收入两分项合计与区政府报告一致，高新区单列情况待分。",
+      "budgetRevenueWan": 96326,
+      "taxRevenueWan": 79609,
+      "nonTaxRevenueWan": 16717,
+      "budgetExpenditureWan": 265660
+    },
+    {
+      "code": 220104,
+      "year": 2025,
+      "source": "jilin-round268-cy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算草案表（一）、（二）及说明",
+      "note": "区政府决算口径。将当年支出与上解、年末结转分别核对。",
+      "budgetRevenueWan": 105636,
+      "taxRevenueWan": 79254,
+      "nonTaxRevenueWan": 26382,
+      "budgetExpenditureWan": 286053
+    },
+    {
+      "code": 220105,
+      "year": 2023,
+      "source": "jilin-round268-ed23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表6、7、8，决算数及财政决算报告",
+      "note": "区级政府决算，收入两分项在正文及附表一致。",
+      "budgetRevenueWan": 55180,
+      "taxRevenueWan": 46695,
+      "nonTaxRevenueWan": 8485,
+      "budgetExpenditureWan": 255017
+    },
+    {
+      "code": 220105,
+      "year": 2024,
+      "source": "jilin-round268-ed24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表6、7、8，决算数及财政决算报告",
+      "note": "决算报告称本级收入，支出附表7、8同额，采用区级范围。",
+      "budgetRevenueWan": 70325,
+      "taxRevenueWan": 60396,
+      "nonTaxRevenueWan": 9929,
+      "budgetExpenditureWan": 232489
+    },
+    {
+      "code": 220105,
+      "year": 2025,
+      "source": "jilin-round268-ed25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表6、7、8，决算数及财政决算报告",
+      "note": "区级政府决算。报告明确本级收入，收入表和两类支出表核对。",
+      "budgetRevenueWan": 71814,
+      "taxRevenueWan": 42449,
+      "nonTaxRevenueWan": 29365,
+      "budgetExpenditureWan": 257630
+    },
+    {
+      "code": 220106,
+      "year": 2023,
+      "source": "jilin-round268-ly23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表6、7、8及附件1报告",
+      "note": "采用区政府财政范围，汽开区等按市级单列的财政范围待核。",
+      "budgetRevenueWan": 63566,
+      "taxRevenueWan": 56087,
+      "nonTaxRevenueWan": 7479,
+      "budgetExpenditureWan": 267394
+    },
+    {
+      "code": 220106,
+      "year": 2024,
+      "source": "jilin-round268-ly24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表6、7、8及附件1报告",
+      "note": "采用区政府财政范围，报告所称全区为该份区级政府决算范围，汽开区财政范围待核。",
+      "budgetRevenueWan": 61569,
+      "taxRevenueWan": 51487,
+      "nonTaxRevenueWan": 10082,
+      "budgetExpenditureWan": 236863
+    },
+    {
+      "code": 220106,
+      "year": 2025,
+      "source": "jilin-round268-ly25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附表6、7、8及附件1报告",
+      "note": "区政府财政决算，收支决算原表与报告一致。",
+      "budgetRevenueWan": 87301,
+      "taxRevenueWan": 74286,
+      "nonTaxRevenueWan": 13015,
+      "budgetExpenditureWan": 252449
+    },
+    {
+      "code": 220112,
+      "year": 2023,
+      "source": "jilin-round268-sy23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿J01、J01-2，决算数及政府报告",
+      "note": "全区政府财政决算。J01-2验证收入和支出总额。",
+      "budgetRevenueWan": 128901,
+      "taxRevenueWan": 30884,
+      "nonTaxRevenueWan": 98017,
+      "budgetExpenditureWan": 509124
+    },
+    {
+      "code": 220112,
+      "year": 2024,
+      "source": "jilin-round268-sy24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿L01、L02，决算数及区人大批准决议",
+      "note": "全区政府财政决算，报告所列4.42亿元收入和49.78亿元支出与原表万元数相符。",
+      "budgetRevenueWan": 44176,
+      "taxRevenueWan": 26997,
+      "nonTaxRevenueWan": 17179,
+      "budgetExpenditureWan": 497705
+    },
+    {
+      "code": 220112,
+      "year": 2025,
+      "source": "jilin-round268-sy25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿L01、L02，决算数及区人大批准决议",
+      "note": "全区政府财政决算，区内开发区与区本级共同纳入该范围。",
+      "budgetRevenueWan": 99289,
+      "taxRevenueWan": 20969,
+      "nonTaxRevenueWan": 78320,
+      "budgetExpenditureWan": 492530
+    },
+    {
+      "code": 220113,
+      "year": 2023,
+      "source": "jilin-round268-jt23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算目录的全区收入、支出决算表，决算数",
+      "note": "取全区两张原表金额，支出行在原表称本级支出合计，所在工作表标题及次年全区对照支持全区。",
+      "budgetRevenueWan": 67813,
+      "taxRevenueWan": 42500,
+      "nonTaxRevenueWan": 25313,
+      "budgetExpenditureWan": 694225
+    },
+    {
+      "code": 220113,
+      "year": 2023,
+      "source": "jilin-round268-jt23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算目录的本级收入、支出决算表，决算数",
+      "note": "区本级独立公开，开发区之外的区本级收支。",
+      "budgetRevenueWan": 50780,
+      "taxRevenueWan": 25467,
+      "nonTaxRevenueWan": 25313,
+      "budgetExpenditureWan": 662144
+    },
+    {
+      "code": 220113,
+      "year": 2024,
+      "source": "jilin-round268-jt24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算目录第3、5项及第1项政府决算报告第3页",
+      "note": "全区范围，含区本级和九台经济开发区。报告列示两个财政范围。",
+      "budgetRevenueWan": 66740,
+      "taxRevenueWan": 40755,
+      "nonTaxRevenueWan": 25985,
+      "budgetExpenditureWan": 664848
+    },
+    {
+      "code": 220113,
+      "year": 2024,
+      "source": "jilin-round268-jt24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算目录第4、6项及第1项政府决算报告第1至2页",
+      "note": "区本级独立公开，收入和支出均为本级原表。",
+      "budgetRevenueWan": 53103,
+      "taxRevenueWan": 27125,
+      "nonTaxRevenueWan": 25978,
+      "budgetExpenditureWan": 639086
+    },
+    {
+      "code": 220113,
+      "year": 2025,
+      "source": "jilin-round268-jt25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算目录第3、5项全区收入及支出决算表",
+      "note": "采用同年度全区原表，九台经济开发区与区本级合计范围。",
+      "budgetRevenueWan": 97126,
+      "taxRevenueWan": 39889,
+      "nonTaxRevenueWan": 57237,
+      "budgetExpenditureWan": 703161
+    },
+    {
+      "code": 220113,
+      "year": 2025,
+      "source": "jilin-round268-jt25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算目录第4、6项本级收入及支出决算表",
+      "note": "区本级原表。非税比全区表高87万元，原表两组各自与收入合计吻合，按同范围值分别记载。",
+      "budgetRevenueWan": 82918,
+      "taxRevenueWan": 25594,
+      "nonTaxRevenueWan": 57324,
+      "budgetExpenditureWan": 681308
+    }
+  ]
+}

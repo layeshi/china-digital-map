@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "hebei-round56-haigang": {
+      "title": "海港区2024年财政总决算公开",
+      "publisher": "秦皇岛市海港区财政局",
+      "url": "https://www.qhdhgq.gov.cn/czyjs_show.aspx?id=19967"
+    },
+    "hebei-round56-funing": {
+      "title": "秦皇岛市抚宁区2024年财政总决算公开报表及说明",
+      "publisher": "秦皇岛市抚宁区财政局",
+      "url": "https://www.chinafuning.gov.cn/single/272/70558.html"
+    },
+    "hebei-round56-qinglong": {
+      "title": "青龙满族自治县2024年度财政总决算公开报表及说明",
+      "publisher": "青龙满族自治县财政局",
+      "url": "https://www.chinaqinglong.gov.cn/xxgk/content.jsp?contentId=70874"
+    },
+    "hebei-round56-lulong": {
+      "title": "秦皇岛市卢龙县2024年度财政总决算",
+      "publisher": "卢龙县财政局",
+      "url": "https://www.lulong.gov.cn/single/62/28503.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130302,
+      "year": 2024,
+      "source": "hebei-round56-haigang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府总决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 499545,
+      "taxRevenueWan": 375204,
+      "nonTaxRevenueWan": 124341,
+      "budgetExpenditureWan": 532585,
+      "note": "区级决算；秦皇岛经济技术开发区等另有财政统计范围，未将其税额叠加。收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130306,
+      "year": 2024,
+      "source": "hebei-round56-funing",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算公开报表§1收入PDF第6页、§2支出PDF第8页，决算数列",
+      "budgetRevenueWan": 88627,
+      "taxRevenueWan": 37848,
+      "nonTaxRevenueWan": 50779,
+      "budgetExpenditureWan": 312833,
+      "note": "区政府财政范围；官方国土空间规划显示存在经开区及北戴河新区托管区，尚无园区财政按行政区拆分依据。收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130321,
+      "year": 2024,
+      "source": "hebei-round56-qinglong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算公开报表§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 74487,
+      "taxRevenueWan": 34419,
+      "nonTaxRevenueWan": 40068,
+      "budgetExpenditureWan": 383319,
+      "note": "决算报告称县本级或县级财政范围。收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130324,
+      "year": 2024,
+      "source": "hebei-round56-lulong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "县财政总决算报表§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 48684,
+      "taxRevenueWan": 26584,
+      "nonTaxRevenueWan": 22100,
+      "budgetExpenditureWan": 260965,
+      "note": "政府决算报告标题标注县本级财政。收入和支出与河北统计年鉴对应地区行一致。"
+    }
+  ]
+}

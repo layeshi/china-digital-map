@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "hebei-round57-shg": {
+      "title": "山海关区2024年决算公开",
+      "publisher": "秦皇岛市山海关区财政局",
+      "url": "http://www.shanhaiguan.gov.cn/home/czyjs_three?v_id=101469"
+    },
+    "hebei-round57-changli": {
+      "title": "昌黎县2024年总决算公开",
+      "publisher": "昌黎县财政局",
+      "url": "https://www.clxzf.gov.cn/single/61/72024.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130303,
+      "year": 2024,
+      "source": "hebei-round57-shg",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《山海关区2024年决算公开报表》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 87042,
+      "taxRevenueWan": 42580,
+      "nonTaxRevenueWan": 44462,
+      "budgetExpenditureWan": 159775,
+      "note": "原表本年支出159775万元；246330万元包含上解、还本、结余等结算项目，不作为一般预算支出。2024年收入及支出与省统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130322,
+      "year": 2024,
+      "source": "hebei-round57-changli",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年昌黎县政府决算公开目录附表及说明》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 177371,
+      "taxRevenueWan": 89488,
+      "nonTaxRevenueWan": 87883,
+      "budgetExpenditureWan": 432217,
+      "note": "按县本级财政范围；北戴河新区财政与县财政分列，不擅自叠加新区。2024年收入及支出与省统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130322,
+      "year": 2023,
+      "source": "hebei-round57-changli",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年昌黎县决算公开附表§1、§2，上年同期数列，PDF第6–7页",
+      "budgetRevenueWan": 146693,
+      "taxRevenueWan": 75597,
+      "nonTaxRevenueWan": 71096,
+      "budgetExpenditureWan": 430390,
+      "note": "按县本级财政范围；同表上年同期数列。"
+    }
+  ]
+}

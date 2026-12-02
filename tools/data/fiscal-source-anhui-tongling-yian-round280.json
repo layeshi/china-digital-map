@@ -1,0 +1,63 @@
+{
+  "sources": {
+    "anhui-round280-yaan2023": {
+      "url": "https://www.ahtlyaq.gov.cn/yaqrmzf/zfsj/tjgb/202404/content_1783314659868717056.html",
+      "publisher": "铜陵市义安区统计局",
+      "title": "铜陵市义安区2023年国民经济和社会发展统计公报"
+    },
+    "anhui-round280-yaan2024": {
+      "url": "https://www.ahtlyaq.gov.cn/yaqrmzf/zfsj/tjgb/202505/content_1920752341902745600.html",
+      "publisher": "铜陵市义安区统计局",
+      "title": "铜陵市义安区2024年国民经济和社会发展统计公报"
+    },
+    "anhui-round280-yaan2025": {
+      "url": "https://www.ahtlyaq.gov.cn/yaqrmzf/zfsj/tjgb/202607/content_2080110405331247104.html",
+      "publisher": "铜陵市义安区统计局",
+      "title": "铜陵市义安区2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 340706,
+      "year": 2023,
+      "source": "anhui-round280-yaan2023",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "第八节“财政和保险业”及注8",
+      "note": "公报注明财政收支来自区财政局，原列0.01亿元。按区财政报送范围收录。市级开发区财税单列，乡镇及园区的决算并表范围待核。非税按同期同范围收入减税收。",
+      "roundingWan": 100,
+      "taxRevenueWan": 205500,
+      "nonTaxRevenueWan": 43300,
+      "budgetRevenueWan": 248800,
+      "budgetExpenditureWan": 428500
+    },
+    {
+      "code": 340706,
+      "year": 2024,
+      "source": "anhui-round280-yaan2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "第八节“财政和保险业”及注8",
+      "note": "公报注明财政收支来自区财政局，原列0.01亿元。按区财政报送范围收录。市级开发区财税单列，乡镇及园区的决算并表范围待核。非税按同期同范围收入减税收。",
+      "roundingWan": 100,
+      "taxRevenueWan": 229800,
+      "nonTaxRevenueWan": 40100,
+      "budgetRevenueWan": 269900,
+      "budgetExpenditureWan": 439000
+    },
+    {
+      "code": 340706,
+      "year": 2025,
+      "source": "anhui-round280-yaan2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "第八节“财政和保险业”及注9",
+      "note": "公报注明财政收支来自区财政局，原列0.01亿元。按区财政报送范围收录。市级开发区财税单列，乡镇及园区的决算并表范围待核。非税按同期同范围收入减税收。",
+      "roundingWan": 100,
+      "taxRevenueWan": 236300,
+      "nonTaxRevenueWan": 48800,
+      "budgetRevenueWan": 285100,
+      "budgetExpenditureWan": 463200
+    }
+  ]
+}

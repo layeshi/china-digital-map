@@ -1,0 +1,247 @@
+{
+  "sources": {
+    "yongzhou-lingling-statistics-2023": {
+      "title": "零陵区2023年国民经济和社会发展统计公报",
+      "publisher": "零陵区统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202404/71c1c4d07f504798a6bfdb7f21758389.shtml"
+    },
+    "yongzhou-lingling-statistics-2024": {
+      "title": "零陵区2024年国民经济和社会发展统计公报",
+      "publisher": "零陵区统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/ab6f372d67724bfe86a5b843cea27672.shtml"
+    },
+    "yongzhou-lengshuitan-statistics-2024": {
+      "title": "冷水滩区2024年国民经济和社会发展统计公报",
+      "publisher": "冷水滩区统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/3fb0e77569c543afa1adcb5eb67e091d.shtml"
+    },
+    "yongzhou-qiyang-statistics-2023": {
+      "title": "祁阳市2023年国民经济和社会发展统计公报",
+      "publisher": "祁阳市统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202404/c4e26142497f4a9c906c07939ef2b701.shtml"
+    },
+    "yongzhou-qiyang-statistics-2024": {
+      "title": "祁阳市2024年国民经济和社会发展统计公报",
+      "publisher": "祁阳市统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/2739e1cfcd4d4494bcd015029c2334cf.shtml"
+    },
+    "yongzhou-dongan-statistics-2023": {
+      "title": "东安县2023年国民经济和社会发展统计公报",
+      "publisher": "东安县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202404/a10ca6fb90244592b7bc13ce5befd0a8.shtml"
+    },
+    "yongzhou-dongan-statistics-2024": {
+      "title": "东安县2024年国民经济和社会发展统计公报",
+      "publisher": "东安县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/f69d6ce7ea4f472a9b981e2d12b9240c.shtml"
+    },
+    "yongzhou-shuangpai-statistics-2024": {
+      "title": "双牌县2024年国民经济和社会发展统计公报",
+      "publisher": "双牌县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/18e37e619da346149fb007302ca91b3f.shtml"
+    },
+    "yongzhou-jiangyong-statistics-2023": {
+      "title": "江永县2023年国民经济和社会发展统计公报",
+      "publisher": "江永县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202405/1621e8d4682e46e29698616bc01e8aa3.shtml"
+    },
+    "yongzhou-jiangyong-statistics-2024": {
+      "title": "江永县2024年国民经济和社会发展统计公报",
+      "publisher": "江永县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/734d8542045048af9e46be19daa3a45e.shtml"
+    },
+    "yongzhou-xintian-statistics-2023": {
+      "title": "新田县2023年国民经济和社会发展统计公报",
+      "publisher": "新田县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202405/6a99eb877b8e447c88e47348683d7421.shtml"
+    },
+    "yongzhou-xintian-statistics-2024": {
+      "title": "新田县2024年国民经济和社会发展统计公报",
+      "publisher": "新田县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202505/7ee96100f686486ea530a624e36ca4dc.shtml"
+    },
+    "yongzhou-jianghua-statistics-2023": {
+      "title": "江华瑶族自治县2023年国民经济和社会发展统计公报",
+      "publisher": "江华瑶族自治县统计局",
+      "url": "https://tjj.yzcity.gov.cn/tjj/031005/202405/b7fffd48e9e04ce8baec8e0a34b2cabc.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 431102,
+      "year": 2023,
+      "source": "yongzhou-lingling-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 51100,
+      "taxSharePct": 42.04,
+      "taxGrowthPct": -29.3,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 121600,
+      "budgetExpenditureWan": 467000
+    },
+    {
+      "code": 431102,
+      "year": 2024,
+      "source": "yongzhou-lingling-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 47900,
+      "taxSharePct": 38.7,
+      "taxGrowthPct": -6.4,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 124000,
+      "budgetExpenditureWan": 483000
+    },
+    {
+      "code": 431103,
+      "year": 2024,
+      "source": "yongzhou-lengshuitan-statistics-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 51000,
+      "taxGrowthPct": 2.1,
+      "note": "区属财政，金额按原公报精度保留，税收及非税合计比总额少0.1亿元。",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 70000,
+      "nonTaxRevenueWan": 18000,
+      "budgetExpenditureWan": 380600
+    },
+    {
+      "code": 431121,
+      "year": 2023,
+      "source": "yongzhou-qiyang-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 163100,
+      "taxGrowthPct": 3.8,
+      "roundingWan": 100,
+      "budgetRevenueWan": 200400,
+      "nonTaxRevenueWan": 37300,
+      "budgetExpenditureWan": 642600
+    },
+    {
+      "code": 431121,
+      "year": 2024,
+      "source": "yongzhou-qiyang-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 112400,
+      "taxGrowthPct": -31.1,
+      "roundingWan": 100,
+      "budgetRevenueWan": 180700,
+      "nonTaxRevenueWan": 68300,
+      "budgetExpenditureWan": 634400
+    },
+    {
+      "code": 431122,
+      "year": 2023,
+      "source": "yongzhou-dongan-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 86123,
+      "taxGrowthPct": 2.3,
+      "budgetRevenueWan": 122650,
+      "nonTaxRevenueWan": 36527,
+      "budgetExpenditureWan": 431516
+    },
+    {
+      "code": 431122,
+      "year": 2024,
+      "source": "yongzhou-dongan-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 75201,
+      "taxGrowthPct": -12.7,
+      "budgetRevenueWan": 122811,
+      "nonTaxRevenueWan": 47610,
+      "budgetExpenditureWan": 422289
+    },
+    {
+      "code": 431123,
+      "year": 2024,
+      "source": "yongzhou-shuangpai-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 44500,
+      "taxGrowthPct": -5.1,
+      "roundingWan": 100,
+      "budgetRevenueWan": 66300,
+      "nonTaxRevenueWan": 21800
+    },
+    {
+      "code": 431125,
+      "year": 2023,
+      "source": "yongzhou-jiangyong-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 41600,
+      "taxGrowthPct": 4.7,
+      "roundingWan": 100,
+      "budgetRevenueWan": 58400,
+      "nonTaxRevenueWan": 16800,
+      "budgetExpenditureWan": 252100
+    },
+    {
+      "code": 431125,
+      "year": 2024,
+      "source": "yongzhou-jiangyong-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 37400,
+      "taxGrowthPct": -10.3,
+      "roundingWan": 100,
+      "budgetRevenueWan": 58400,
+      "nonTaxRevenueWan": 21000
+    },
+    {
+      "code": 431128,
+      "year": 2023,
+      "source": "yongzhou-xintian-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 49993,
+      "taxGrowthPct": 2.6,
+      "roundingWan": 1,
+      "budgetRevenueWan": 69427,
+      "nonTaxRevenueWan": 19433
+    },
+    {
+      "code": 431128,
+      "year": 2024,
+      "source": "yongzhou-xintian-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 48406,
+      "taxGrowthPct": -3.18,
+      "budgetRevenueWan": 71649,
+      "nonTaxRevenueWan": 23243
+    },
+    {
+      "code": 431129,
+      "year": 2023,
+      "source": "yongzhou-jianghua-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 90600,
+      "taxGrowthPct": 4.6,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 124000,
+      "nonTaxRevenueWan": 33000,
+      "budgetExpenditureWan": 448100
+    }
+  ]
+}

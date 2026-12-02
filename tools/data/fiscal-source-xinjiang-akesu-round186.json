@@ -1,0 +1,302 @@
+{
+  "sources": {
+    "xinjiang-round186-kuche-2023": {
+      "title": "库车市2023年政府决算公开",
+      "publisher": "库车市财政局",
+      "url": "https://www.xjkc.gov.cn/zwgk/czzj/zfyjs/20261104/i25837"
+    },
+    "xinjiang-round186-kuche-2024": {
+      "title": "库车市2024年政府决算公开",
+      "publisher": "库车市财政局",
+      "url": "https://www.xjkc.gov.cn/zwgk/czzj/zfyjs/20261104/i25849"
+    },
+    "xinjiang-round186-kuche-2025": {
+      "title": "库车市2025年政府决算公开",
+      "publisher": "库车市财政局",
+      "url": "https://www.xjkc.gov.cn/zwgk/czzj/zfyjs/20261104/i25860"
+    },
+    "xinjiang-round186-wensu-2024": {
+      "title": "温宿县2024年政府决算公开",
+      "publisher": "温宿县财政局",
+      "url": "https://www.wszf.gov.cn/zwgk/czzj/czysjs/20261102/i11736.html"
+    },
+    "xinjiang-round186-wensu-2025": {
+      "title": "温宿县2025年政府决算公开",
+      "publisher": "温宿县财政局",
+      "url": "https://www.wszf.gov.cn/zwgk/czzj/czysjs/20261102/i11743.html"
+    },
+    "xinjiang-round186-shaya-2023": {
+      "title": "沙雅县2023年政府决算公开",
+      "publisher": "沙雅县财政局",
+      "url": "https://www.xjsy.gov.cn/zwgk/czxx/zfyjs/20261104/i41700.html"
+    },
+    "xinjiang-round186-shaya-2024": {
+      "title": "沙雅县2024年政府决算公开",
+      "publisher": "沙雅县财政局",
+      "url": "https://www.xjsy.gov.cn/zwgk/czxx/zfyjs/20261104/i41711.html"
+    },
+    "xinjiang-round186-shaya-2025": {
+      "title": "沙雅县2025年政府决算公开",
+      "publisher": "沙雅县财政局",
+      "url": "https://www.xjsy.gov.cn/zwgk/czxx/zfyjs/20261104/i41723.html"
+    },
+    "xinjiang-round186-xinhe-2023": {
+      "title": "新和县2023年政府决算公开",
+      "publisher": "新和县财政局",
+      "url": "https://www.xjxinhe.gov.cn/zwgk/csxx/zfczyjs/20261103/i24728"
+    },
+    "xinjiang-round186-xinhe-2024": {
+      "title": "新和县2024年政府决算公开",
+      "publisher": "新和县财政局",
+      "url": "https://www.xjxinhe.gov.cn/zwgk/csxx/zfczyjs/20261103/i24743"
+    },
+    "xinjiang-round186-xinhe-2025": {
+      "title": "新和县2025年政府决算公开",
+      "publisher": "新和县财政局",
+      "url": "https://www.xjxinhe.gov.cn/zwgk/csxx/zfczyjs/20261103/i24757"
+    },
+    "xinjiang-round186-baicheng-2023": {
+      "title": "拜城县2023年政府决算公开",
+      "publisher": "拜城县财政局",
+      "url": "https://www.xjbc.gov.cn/zwgk/czxx/zfjbmczyjs/zfjs/20261103/i13912"
+    },
+    "xinjiang-round186-baicheng-2024": {
+      "title": "拜城县2024年政府决算公开",
+      "publisher": "拜城县财政局",
+      "url": "https://www.xjbc.gov.cn/zwgk/czxx/zfjbmczyjs/zfjs/20261103/i13921"
+    },
+    "xinjiang-round186-baicheng-2025": {
+      "title": "拜城县2025年政府决算公开",
+      "publisher": "拜城县财政局",
+      "url": "https://www.xjbc.gov.cn/zwgk/czxx/zfjbmczyjs/zfjs/20261103/i13931"
+    },
+    "xinjiang-round186-awati-stat": {
+      "title": "阿瓦提县2024年国民经济和社会发展统计公报",
+      "publisher": "阿瓦提县统计局",
+      "url": "https://www.xjawt.gov.cn/zfsj/20261102/i39341.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 652902,
+      "year": 2023,
+      "source": "xinjiang-round186-kuche-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "收入表PDF第2、9页；支出表PDF第1页",
+      "note": "收入为同表税收与非税合计，与2024年决算报告同比增减额一致。经开区与市级财政边界待核。",
+      "budgetRevenueWan": 500343,
+      "taxRevenueWan": 370341,
+      "nonTaxRevenueWan": 130002,
+      "budgetExpenditureWan": 821855
+    },
+    {
+      "code": 652902,
+      "year": 2024,
+      "source": "xinjiang-round186-kuche-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "收入表PDF第2、9、16页；支出表PDF第1页",
+      "note": "与市财政决算报告一致。经开区与市级财政边界待核。",
+      "budgetRevenueWan": 506108,
+      "taxRevenueWan": 344311,
+      "nonTaxRevenueWan": 161797,
+      "budgetExpenditureWan": 873815
+    },
+    {
+      "code": 652902,
+      "year": 2025,
+      "source": "xinjiang-round186-kuche-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "收入表PDF第2、9、16页；支出表PDF第29页",
+      "note": "采用当年决算，2025年报告同期收入基数与2024年原决算不同。经开区与市级财政边界待核。",
+      "budgetRevenueWan": 395330,
+      "taxRevenueWan": 230073,
+      "nonTaxRevenueWan": 165257,
+      "budgetExpenditureWan": 958800
+    },
+    {
+      "code": 652922,
+      "year": 2023,
+      "source": "xinjiang-round186-wensu-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP第1部分第1项决算报告印刷第1–2页",
+      "note": "按2024年报告决算额和同比增减额还原上年金额。",
+      "budgetRevenueWan": 93638,
+      "taxRevenueWan": 74164,
+      "nonTaxRevenueWan": 19474,
+      "budgetExpenditureWan": 469548
+    },
+    {
+      "code": 652922,
+      "year": 2024,
+      "source": "xinjiang-round186-wensu-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP第2部分收入表PDF第2、11、20页；支出表第35页",
+      "note": "取县级一般公共预算收支原表。",
+      "budgetRevenueWan": 141068,
+      "taxRevenueWan": 89809,
+      "nonTaxRevenueWan": 51259,
+      "budgetExpenditureWan": 449827
+    },
+    {
+      "code": 652922,
+      "year": 2025,
+      "source": "xinjiang-round186-wensu-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP第1部分第1项决算报告印刷第2–3页",
+      "note": "取改革后县级决算实际金额。报告另按2024年口径折算收入166835万元、税收94313万元。",
+      "budgetRevenueWan": 121024,
+      "taxRevenueWan": 62924,
+      "nonTaxRevenueWan": 58100,
+      "budgetExpenditureWan": 528845
+    },
+    {
+      "code": 652924,
+      "year": 2023,
+      "source": "xinjiang-round186-shaya-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算决算PDF第3、13、22、58页",
+      "note": "取县级一般公共预算收支原表。",
+      "budgetRevenueWan": 228270,
+      "taxRevenueWan": 178212,
+      "nonTaxRevenueWan": 50058,
+      "budgetExpenditureWan": 718256
+    },
+    {
+      "code": 652924,
+      "year": 2024,
+      "source": "xinjiang-round186-shaya-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、10、19页；支出表第36页",
+      "note": "取县级一般公共预算收支原表。",
+      "budgetRevenueWan": 231217,
+      "taxRevenueWan": 186572,
+      "nonTaxRevenueWan": 44645,
+      "budgetExpenditureWan": 555719
+    },
+    {
+      "code": 652924,
+      "year": 2025,
+      "source": "xinjiang-round186-shaya-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、10、18页；支出表第32页",
+      "note": "取当年改革后决算值，次年报告的2024年同期比较基数与原决算不同。",
+      "budgetRevenueWan": 191027,
+      "taxRevenueWan": 111829,
+      "nonTaxRevenueWan": 79198,
+      "budgetExpenditureWan": 631943
+    },
+    {
+      "code": 652925,
+      "year": 2023,
+      "source": "xinjiang-round186-xinhe-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第1、7页；支出表第1页",
+      "note": "采用县级决算。",
+      "budgetRevenueWan": 66056,
+      "taxRevenueWan": 45800,
+      "nonTaxRevenueWan": 20256,
+      "budgetExpenditureWan": 375043
+    },
+    {
+      "code": 652925,
+      "year": 2024,
+      "source": "xinjiang-round186-xinhe-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、9页；支出表第1页",
+      "note": "采用县级原决算。次年报告对2024年税额按新体制重算为约3.09亿元，仅作同期比较。",
+      "budgetRevenueWan": 87657,
+      "taxRevenueWan": 42155,
+      "nonTaxRevenueWan": 45502,
+      "budgetExpenditureWan": 375310
+    },
+    {
+      "code": 652925,
+      "year": 2025,
+      "source": "xinjiang-round186-xinhe-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、9页；支出表第1页",
+      "note": "采用扣除上级收入划分后的县级决算。",
+      "budgetRevenueWan": 73006,
+      "taxRevenueWan": 26321,
+      "nonTaxRevenueWan": 46685,
+      "budgetExpenditureWan": 416536
+    },
+    {
+      "code": 652926,
+      "year": 2023,
+      "source": "xinjiang-round186-baicheng-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、7页；支出表第1页",
+      "note": "收入为同一收入表税收与非税之和。",
+      "budgetRevenueWan": 285140,
+      "taxRevenueWan": 243703,
+      "nonTaxRevenueWan": 41437,
+      "budgetExpenditureWan": 551705
+    },
+    {
+      "code": 652926,
+      "year": 2024,
+      "source": "xinjiang-round186-baicheng-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、9、17页；支出表第29页",
+      "note": "取一般公共预算收支原表。",
+      "budgetRevenueWan": 307562,
+      "taxRevenueWan": 273560,
+      "nonTaxRevenueWan": 34002,
+      "budgetExpenditureWan": 617058
+    },
+    {
+      "code": 652926,
+      "year": 2025,
+      "source": "xinjiang-round186-baicheng-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入表PDF第2、9、15页；支出表第27页",
+      "note": "采用当年决算金额，报告的2024年同期收入比较基数另有口径。",
+      "budgetRevenueWan": 263704,
+      "taxRevenueWan": 140127,
+      "nonTaxRevenueWan": 123577,
+      "budgetExpenditureWan": 595324
+    },
+    {
+      "code": 652928,
+      "year": 2023,
+      "source": "xinjiang-round186-awati-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报附件第六节；主要指标（三）六、财政金融税收保险",
+      "note": "采用县统计公报的同口径收入、税收、支出，2024年预算收支与县财政决算报告一致；非税为收入减税收。",
+      "budgetRevenueWan": 43511,
+      "taxRevenueWan": 23041,
+      "nonTaxRevenueWan": 20470,
+      "budgetExpenditureWan": 542115
+    },
+    {
+      "code": 652928,
+      "year": 2024,
+      "source": "xinjiang-round186-awati-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报附件第六节；主要指标（三）六、财政金融税收保险",
+      "note": "采用县统计公报的同口径收入、税收、支出，2024年预算收支与县财政决算报告一致；非税为收入减税收。",
+      "budgetRevenueWan": 47501,
+      "taxRevenueWan": 23503,
+      "nonTaxRevenueWan": 23998,
+      "budgetExpenditureWan": 505990
+    }
+  ]
+}

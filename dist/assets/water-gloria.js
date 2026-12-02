@@ -43,7 +43,7 @@ function activateGloriaStudy(retry=false) {
   const study=lakeSurveyState();
   if (retry) study.error=false;
   if (study.data||study.loading||study.error) return;
-  study.loading=loadGzipData('offline-'+study.asset,'assets/'+study.asset+'.bin?v=38').then(data=>{
+  study.loading=loadWebData(study.asset).then(data=>{
     if (!data.waterbodies?.length||!data.variables?.length||!data.stations?.length) throw new Error('lake observations');
     study.data=data;
     syncGloriaSelection(study);

@@ -1,0 +1,207 @@
+{
+  "sources": {
+    "leshan-statistical-yearbook-2025-fiscal": {
+      "title": "乐山统计年鉴2025",
+      "publisher": "乐山市统计局",
+      "url": "https://www.leshan.gov.cn/yearbook/2025/CHINESE/7-2.htm"
+    },
+    "leshan-shizhong-fiscal-2024": {
+      "title": "乐山市市中区2024年财政决算、政府性债务管理情况和三公经费公开",
+      "publisher": "乐山市市中区人民政府",
+      "url": "https://lsszq.gov.cn/szq/czyjsgk/2025101517082986175400000.shtml"
+    },
+    "leshan-jiajiang-fiscal-2024": {
+      "title": "关于2024年夹江县县级财政决算的报告",
+      "publisher": "夹江县财政局",
+      "url": "https://www.jiajiang.gov.cn/jjx/ysjs/2025092215285860651600000.html"
+    },
+    "leshan-mabian-statistical-communique-2024": {
+      "title": "2024年马边县国民经济和社会发展统计公报",
+      "publisher": "马边彝族自治县统计局",
+      "url": "https://www.mabian.gov.cn/mbyzzzx/mbxtjxx/32335960/2025072809501186749500000.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 511102,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，市中区2024年",
+      "budgetRevenueWan": 111669,
+      "taxRevenueWan": 61158,
+      "budgetExpenditureWan": 300069,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511111,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，沙湾区2024年",
+      "budgetRevenueWan": 93060,
+      "taxRevenueWan": 24903,
+      "budgetExpenditureWan": 200078,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511112,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，五通桥区2024年",
+      "budgetRevenueWan": 200573,
+      "taxRevenueWan": 84472,
+      "budgetExpenditureWan": 353600,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511113,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，金口河区2024年",
+      "budgetRevenueWan": 37829,
+      "taxRevenueWan": 25429,
+      "budgetExpenditureWan": 116977,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511123,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，犍为县2024年",
+      "budgetRevenueWan": 134340,
+      "taxRevenueWan": 42014,
+      "budgetExpenditureWan": 312591,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511124,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，井研县2024年",
+      "budgetRevenueWan": 38964,
+      "taxRevenueWan": 24895,
+      "budgetExpenditureWan": 251439,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511126,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，夹江县2024年",
+      "budgetRevenueWan": 131185,
+      "taxRevenueWan": 52024,
+      "budgetExpenditureWan": 289309,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511129,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，沐川县2024年",
+      "budgetRevenueWan": 38333,
+      "taxRevenueWan": 18224,
+      "budgetExpenditureWan": 214912,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511132,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，峨边彝族自治县2024年",
+      "budgetRevenueWan": 71834,
+      "taxRevenueWan": 28218,
+      "budgetExpenditureWan": 232283,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511133,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，马边彝族自治县2024年",
+      "budgetRevenueWan": 94196,
+      "taxRevenueWan": 76005,
+      "budgetExpenditureWan": 324239,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511181,
+      "year": 2024,
+      "source": "leshan-statistical-yearbook-2025-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-1地方一般公共预算收入、表7-2各项税收、表7-3一般公共预算支出，峨眉山市2024年",
+      "budgetRevenueWan": 240154,
+      "taxRevenueWan": 106534,
+      "budgetExpenditureWan": 331063,
+      "note": "表7-3后一个金额列表头重复标为2023，末列同比及各地决算可核对该列为2024。"
+    },
+    {
+      "code": 511102,
+      "year": 2024,
+      "source": "leshan-shizhong-fiscal-2024",
+      "locator": "决算草案附表一、二（PDF第4、5页）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 111669,
+      "taxRevenueWan": 61158,
+      "nonTaxRevenueWan": 50511,
+      "budgetExpenditureWan": 300069
+    },
+    {
+      "code": 511126,
+      "year": 2024,
+      "source": "leshan-jiajiang-fiscal-2024",
+      "locator": "决算附表1-1、1-2及1-7，夹江县本地区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 131185,
+      "taxRevenueWan": 52024,
+      "nonTaxRevenueWan": 79161,
+      "budgetExpenditureWan": 289309
+    },
+    {
+      "code": 511126,
+      "year": 2024,
+      "source": "leshan-jiajiang-fiscal-2024",
+      "locator": "决算附表1-4、1-5，夹江县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 131185,
+      "taxRevenueWan": 52024,
+      "nonTaxRevenueWan": 79161,
+      "budgetExpenditureWan": 289309
+    },
+    {
+      "code": 511133,
+      "year": 2024,
+      "source": "leshan-mabian-statistical-communique-2024",
+      "locator": "财政金融部分，县级财政一般预算",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 94196,
+      "taxRevenueWan": 76005,
+      "nonTaxRevenueWan": 18191,
+      "budgetExpenditureWan": 324239,
+      "taxGrowthPct": 25.6
+    }
+  ]
+}

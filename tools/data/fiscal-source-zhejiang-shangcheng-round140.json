@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "zhejiang-round140-shangcheng": {
+      "title": "关于上城区2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "杭州市上城区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2208/site/attach/0/7de1f50617b94b39b0fbb267f1e2e52b.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330102,
+      "year": 2024,
+      "source": "zhejiang-round140-shangcheng",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表一，PDF第16页，2024年执行数列",
+      "budgetRevenueWan": 2221065,
+      "taxRevenueWan": 2061208,
+      "nonTaxRevenueWan": 159857,
+      "note": "报告称全区一般公共预算收入；支出称区本级，已另按区本级范围分开记录，不将其与全区收入拼为同一记录。"
+    },
+    {
+      "code": 330102,
+      "year": 2024,
+      "source": "zhejiang-round140-shangcheng",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表二，PDF第17页，2024年执行数列",
+      "budgetExpenditureWan": 1192234,
+      "note": "报告正文将支出称为区本级，单独记录；与全区收入范围对应关系待进一步核实。"
+    },
+    {
+      "code": 330102,
+      "year": 2023,
+      "source": "zhejiang-round140-shangcheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表一，PDF第16页，2023年决算数列",
+      "budgetRevenueWan": 2449376,
+      "taxRevenueWan": 2318654,
+      "nonTaxRevenueWan": 130722,
+      "note": "报告称全区一般公共预算收入；支出称区本级，已另按区本级范围分开记录，不将其与全区收入拼为同一记录。"
+    },
+    {
+      "code": 330102,
+      "year": 2023,
+      "source": "zhejiang-round140-shangcheng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表二，PDF第17页，2023年决算数列",
+      "budgetExpenditureWan": 1347722,
+      "note": "报告正文将支出称为区本级，单独记录；与全区收入范围对应关系待进一步核实。"
+    }
+  ]
+}

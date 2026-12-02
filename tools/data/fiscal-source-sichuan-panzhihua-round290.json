@@ -1,0 +1,271 @@
+{
+  "sources": {
+    "sichuan-round290-east2024": {
+      "url": "http://www.scdongqu.gov.cn/fzlm/zd/pzhgovh5/h5_zfxxgk/fdzdgknr/ysjs/zfyjs/10246116.shtml",
+      "publisher": "攀枝花市东区财政局",
+      "title": "关于攀枝花市东区2024年决算和2025年1至6月预算执行情况的报告"
+    },
+    "sichuan-round290-east2025": {
+      "url": "http://www.scdongqu.gov.cn/fzlm/zd/pzhgovh5/h5_zfxxgk/fdzdgknr/ysjs/zfyjs/10283337.shtml",
+      "publisher": "攀枝花市东区财政局",
+      "title": "关于攀枝花市东区2025年预算执行情况和2026年预算草案的报告"
+    },
+    "sichuan-round290-west2023": {
+      "url": "http://www.pzhsxq.gov.cn/zwgk/czxx/czyjs/zfyjs_1/10158812.shtml",
+      "publisher": "攀枝花市西区财政局",
+      "title": "关于攀枝花市西区2023年财政决算的报告和相关表格"
+    },
+    "sichuan-round290-west2024": {
+      "url": "http://www.pzhsxq.gov.cn/zwgk/czxx/czyjs/zfyjs_1/10246733.shtml",
+      "publisher": "攀枝花市西区财政局",
+      "title": "关于西区2024年财政决算的报告"
+    },
+    "sichuan-round290-west2025": {
+      "url": "http://www.pzhsxq.gov.cn/zwgk/czxx/czyjs/zfyjs_1/10321480.shtml",
+      "publisher": "攀枝花市西区财政局",
+      "title": "关于西区2025年财政决算的报告"
+    },
+    "sichuan-round290-ren2023": {
+      "url": "http://www.screnhe.gov.cn/zwgk/zdxxgk/czxx/zfyjs/10150769.shtml",
+      "publisher": "攀枝花市仁和区财政局",
+      "title": "关于仁和区2023年财政决算和2024年1至6月预算执行情况的报告"
+    },
+    "sichuan-round290-ren2024": {
+      "url": "http://www.screnhe.gov.cn/zwgk/zdxxgk/czxx/zfyjs/10240318.shtml",
+      "publisher": "攀枝花市仁和区财政局",
+      "title": "关于仁和区2024年财政决算和2025年1至6月预算执行情况的报告"
+    },
+    "sichuan-round290-ren2025": {
+      "url": "http://www.screnhe.gov.cn/zwgk/zdxxgk/czxx/zfyjs/10313684.shtml",
+      "publisher": "攀枝花市仁和区财政局",
+      "title": "关于攀枝花市仁和区2025年财政决算的报告"
+    },
+    "sichuan-round290-mi2023": {
+      "url": "http://www.scmiyi.gov.cn/zwgk/czxx/czyjsjsgjf/zfyjs/10148667.shtml",
+      "publisher": "米易县财政局",
+      "title": "米易县2023年总决算公开"
+    },
+    "sichuan-round290-mi2024": {
+      "url": "http://www.scmiyi.gov.cn/zwgk/czxx/czyjsjsgjf/zfyjs/10237641.shtml",
+      "publisher": "米易县财政局",
+      "title": "米易县2024年总决算公开"
+    },
+    "sichuan-round290-mi2025": {
+      "url": "http://www.scmiyi.gov.cn/zwgk/czxx/czyjsjsgjf/zfyjs/10315630.shtml",
+      "publisher": "米易县财政局",
+      "title": "米易县2025年总决算公开"
+    },
+    "sichuan-round290-salt2023": {
+      "url": "http://www.scyanbian.gov.cn/zwgk/czxx/czyjs/zfyjsxxzl/zfjsxxzl/10159425.shtml",
+      "publisher": "盐边县财政局",
+      "title": "盐边县2023年度政府决算公开信息"
+    },
+    "sichuan-round290-salt2024": {
+      "url": "http://www.scyanbian.gov.cn/zwgk/czxx/czyjs/zfyjsxxzl/zfjsxxzl/10246664.shtml",
+      "publisher": "盐边县财政局",
+      "title": "盐边县2024年度政府决算公开信息"
+    },
+    "sichuan-round290-salt2025": {
+      "url": "http://www.scyanbian.gov.cn/zwgk/czxx/czyjs/zfyjsxxzl/zfjsxxzl/10321262.shtml",
+      "publisher": "盐边县财政局",
+      "title": "盐边县2025年度决算公开信息"
+    }
+  },
+  "rows": [
+    {
+      "code": 510402,
+      "year": 2023,
+      "source": "sichuan-round290-east2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年决算工作簿表1、2及4、5，上年决算数",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。",
+      "taxRevenueWan": 60091,
+      "nonTaxRevenueWan": 35373,
+      "budgetRevenueWan": 95464,
+      "budgetExpenditureWan": 197583
+    },
+    {
+      "code": 510402,
+      "year": 2024,
+      "source": "sichuan-round290-east2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿表1、2及4、5，本年决算数",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。",
+      "taxRevenueWan": 61260,
+      "nonTaxRevenueWan": 38008,
+      "budgetRevenueWan": 99268,
+      "budgetExpenditureWan": 217787
+    },
+    {
+      "code": 510402,
+      "year": 2025,
+      "source": "sichuan-round290-east2025",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "全年执行工作簿表1、3及4、6，实际执行数",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。2025年取全年实际执行表，政府决算原表待核。",
+      "taxRevenueWan": 57100,
+      "nonTaxRevenueWan": 51101,
+      "budgetRevenueWan": 108201,
+      "budgetExpenditureWan": 239917
+    },
+    {
+      "code": 510403,
+      "year": 2023,
+      "source": "sichuan-round290-west2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿表1、3及8、10",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。",
+      "taxRevenueWan": 11576,
+      "nonTaxRevenueWan": 16957,
+      "budgetRevenueWan": 28533,
+      "budgetExpenditureWan": 93848
+    },
+    {
+      "code": 510403,
+      "year": 2024,
+      "source": "sichuan-round290-west2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿表1、3及8、10",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。",
+      "taxRevenueWan": 11339,
+      "nonTaxRevenueWan": 19023,
+      "budgetRevenueWan": 30362,
+      "budgetExpenditureWan": 123920
+    },
+    {
+      "code": 510403,
+      "year": 2025,
+      "source": "sichuan-round290-west2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿表1、3及8、10",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。",
+      "taxRevenueWan": 11354,
+      "nonTaxRevenueWan": 19988,
+      "budgetRevenueWan": 31342,
+      "budgetExpenditureWan": 130012
+    },
+    {
+      "code": 510411,
+      "year": 2023,
+      "source": "sichuan-round290-ren2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿第二、三、四、七、八、九表，本年决算数",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。同比列引用的旧基数与报告可比口径不同，仅采本年决算。",
+      "taxRevenueWan": 43120,
+      "nonTaxRevenueWan": 40675,
+      "budgetRevenueWan": 83795,
+      "budgetExpenditureWan": 199238
+    },
+    {
+      "code": 510411,
+      "year": 2024,
+      "source": "sichuan-round290-ren2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿第二、三、四、七、八、九表，本年决算数",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。同比列引用的旧基数与报告可比口径不同，仅采本年决算。",
+      "taxRevenueWan": 42996,
+      "nonTaxRevenueWan": 50553,
+      "budgetRevenueWan": 93549,
+      "budgetExpenditureWan": 232367
+    },
+    {
+      "code": 510411,
+      "year": 2025,
+      "source": "sichuan-round290-ren2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算工作簿第二、三、四、七、八、九表，本年决算数",
+      "note": "原表所列全区汇总与区本级金额相同，按区财政范围收录，市级园区对应关系仍待核。",
+      "taxRevenueWan": 45042,
+      "nonTaxRevenueWan": 50003,
+      "budgetRevenueWan": 95045,
+      "budgetExpenditureWan": 219166
+    },
+    {
+      "code": 510421,
+      "year": 2023,
+      "source": "sichuan-round290-mi2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2总决算工作簿第1、2、3、4、6表",
+      "note": "全县与县本级收入及收支平衡表所列一般公共预算支出同额。",
+      "taxRevenueWan": 120205,
+      "nonTaxRevenueWan": 45729,
+      "budgetRevenueWan": 165934,
+      "budgetExpenditureWan": 267173
+    },
+    {
+      "code": 510421,
+      "year": 2024,
+      "source": "sichuan-round290-mi2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2总决算工作簿第1、2、3、4、6表",
+      "note": "全县与县本级收入及收支平衡表所列一般公共预算支出同额。",
+      "taxRevenueWan": 129824,
+      "nonTaxRevenueWan": 37782,
+      "budgetRevenueWan": 167606,
+      "budgetExpenditureWan": 295937
+    },
+    {
+      "code": 510421,
+      "year": 2025,
+      "source": "sichuan-round290-mi2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2总决算工作簿第1、2、3、4、6表",
+      "note": "全县与县本级收入及收支平衡表所列一般公共预算支出同额。",
+      "taxRevenueWan": 122721,
+      "nonTaxRevenueWan": 57744,
+      "budgetRevenueWan": 180465,
+      "budgetExpenditureWan": 255166
+    },
+    {
+      "code": 510422,
+      "year": 2023,
+      "source": "sichuan-round290-salt2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿第1、2、3、7、8、9表",
+      "note": "全县与县本级收入及收支平衡表所列一般公共预算支出同额。",
+      "taxRevenueWan": 126738,
+      "nonTaxRevenueWan": 175384,
+      "budgetRevenueWan": 302122,
+      "budgetExpenditureWan": 263821
+    },
+    {
+      "code": 510422,
+      "year": 2024,
+      "source": "sichuan-round290-salt2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿第1、2、3、7、8、9表",
+      "note": "全县与县本级收入及收支平衡表所列一般公共预算支出同额。含红格南矿矿业权出让收益139200万元，该款列非税。",
+      "taxRevenueWan": 129385,
+      "nonTaxRevenueWan": 170786,
+      "budgetRevenueWan": 300171,
+      "budgetExpenditureWan": 332775
+    },
+    {
+      "code": 510422,
+      "year": 2025,
+      "source": "sichuan-round290-salt2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿第1、2、3、7、8、9表",
+      "note": "全县与县本级收入及收支平衡表所列一般公共预算支出同额。网页附件显示名称沿用2024年，工作簿表体列2025年决算数。",
+      "taxRevenueWan": 143611,
+      "nonTaxRevenueWan": 56821,
+      "budgetRevenueWan": 200432,
+      "budgetExpenditureWan": 311744
+    }
+  ]
+}

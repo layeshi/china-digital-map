@@ -11,7 +11,7 @@ const universityResearchColor='#97cfc4';
 function activateUniversityResearch(retry=false) {
   if (retry) universityResearch.error=false;
   if (universityResearch.data||universityResearch.loading||universityResearch.error) return;
-  universityResearch.loading=loadGzipData('offline-university-research','assets/university-research.bin?v=38').then(data=>{
+  universityResearch.loading=loadWebData('university-research').then(data=>{
     if (!data.schools?.length) throw new Error('university decision statements');
     universityResearch.data=data;
     if (!data.years.includes(universityResearch.year)) universityResearch.year=data.year;

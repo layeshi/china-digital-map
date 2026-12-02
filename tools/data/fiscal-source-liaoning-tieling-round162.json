@@ -1,0 +1,122 @@
+{
+  "sources": {
+    "liaoning-round162-yinzhou": {
+      "title": "2024年度银州区一般公共预算收入、支出表",
+      "publisher": "铁岭市银州区财政局",
+      "url": "https://www.tlyz.gov.cn/yinzhou/zfxxgk/zdlygk/czyjs/zfjs/2024n/2025090213342718774/2025090213073628483.pdf"
+    },
+    "liaoning-round162-qinghe": {
+      "title": "2024年清河区政府决算报表",
+      "publisher": "铁岭市清河区财政局",
+      "url": "https://tlqh.gov.cn/qinghe/zwgk/zfxxgk/fdzdgknr/czyjs/zfjs/2025070816531672304/2025070816484154527.xls"
+    },
+    "liaoning-round162-changtu": {
+      "title": "2024年昌图县财政决算（草案）及政府决算表",
+      "publisher": "昌图县财政局",
+      "url": "https://changtu.gov.cn/changtu/zwgk/zfxxgk/fdzdgknr57/yjs/zfjs/2025080112491784471/index.html"
+    },
+    "liaoning-round162-xifeng": {
+      "title": "关于西丰县2024年财政决算（草案）的报告",
+      "publisher": "西丰县财政局",
+      "url": "https://lntlxf.gov.cn/xifeng/zwgk/xzqlgk/czj/zwgk/czxx/czyjs/czjsgk/2024njsgk/2025070309555687375/index.html"
+    },
+    "liaoning-round162-diaobingshan": {
+      "title": "调兵山市2024年财政决算的报告",
+      "publisher": "调兵山市财政局",
+      "url": "https://www.lndbss.gov.cn/diaobingshan/zfxxgk/fdzdgknr/ysjs/czyjs/zfjs/2025090908253446585/index.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 211202,
+      "year": 2024,
+      "source": "liaoning-round162-yinzhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入决算表第1页及非税科目；支出表第1页、报告全文",
+      "budgetRevenueWan": 51473,
+      "taxRevenueWan": 48994,
+      "nonTaxRevenueWan": 2479,
+      "budgetExpenditureWan": 119467,
+      "note": "报告称全区；支出表见 https://www.tlyz.gov.cn/yinzhou/zfxxgk/zdlygk/czyjs/zfjs/2024n/2025090213364323657/2025090213354135531.pdf 。"
+    },
+    {
+      "code": 211204,
+      "year": 2024,
+      "source": "liaoning-round162-qinghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "工作簿“一般公共预算收入决算表”C4、C5、C22及“支出决算表”C4",
+      "budgetRevenueWan": 23020,
+      "taxRevenueWan": 20543,
+      "nonTaxRevenueWan": 2477,
+      "budgetExpenditureWan": 76416,
+      "note": "工作簿表头明确全区；报告全区收入及支出一致。"
+    },
+    {
+      "code": 211224,
+      "year": 2024,
+      "source": "liaoning-round162-changtu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件“2024年昌图县一般公共预算收支决算表”B6、B7、B23、D6",
+      "budgetRevenueWan": 75069,
+      "taxRevenueWan": 55357,
+      "nonTaxRevenueWan": 19712,
+      "budgetExpenditureWan": 561580,
+      "note": "县财政局报告明示全县；税务部门征收额与预算税收不同，不混用。"
+    },
+    {
+      "code": 211224,
+      "year": 2024,
+      "source": "liaoning-round162-changtu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件“2024年昌图县县本级一般公共预算收支决算表”B6、B7、B23、D6",
+      "budgetRevenueWan": 64934,
+      "taxRevenueWan": 46709,
+      "nonTaxRevenueWan": 18225,
+      "budgetExpenditureWan": 523436,
+      "note": "县本级决算，2024年撤销镇级金库；与全县表分别录入。"
+    },
+    {
+      "code": 211223,
+      "year": 2024,
+      "source": "liaoning-round162-xifeng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）1全县财政决算情况，及附件县一般公共预算收入、支出表",
+      "budgetRevenueWan": 28731,
+      "taxRevenueWan": 22299,
+      "nonTaxRevenueWan": 6432,
+      "budgetExpenditureWan": 274906,
+      "note": "全县决算。"
+    },
+    {
+      "code": 211223,
+      "year": 2024,
+      "source": "liaoning-round162-xifeng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一（二）县本级财政决算情况",
+      "budgetRevenueWan": 24045,
+      "taxRevenueWan": 18176,
+      "nonTaxRevenueWan": 5869,
+      "budgetExpenditureWan": 260160,
+      "note": "县本级决算，支出金额与公开支出表本级列一致。"
+    },
+    {
+      "code": 211281,
+      "year": 2024,
+      "source": "liaoning-round162-diaobingshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）1、2，全市一般公共预算收支情况",
+      "budgetRevenueWan": 89563,
+      "taxRevenueWan": 82401,
+      "nonTaxRevenueWan": 7162,
+      "budgetExpenditureWan": 186960,
+      "note": "全市决算。报告称税与非税比94:6，但按82401和7162计算约92:8，采用金额计算比例，报告比值待核。"
+    }
+  ]
+}

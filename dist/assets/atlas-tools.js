@@ -1,104 +1,23 @@
 'use strict';
 
-const atlasSources = {
-  censusNotes:{name:'《中国人口普查年鉴—2020》编辑说明',url:'https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/note.htm',owner:'国家统计局'},
-  censusMobility:{name:'第七次全国人口普查人口城乡及流动情况公报',url:'https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/fu03g.pdf',owner:'国家统计局'},
-  census:{name:'《中国人口普查分县资料—2020》电子数据',url:'https://github.com/leiii/census/tree/main/data/census',owner:'董磊等整理，原始数据为第七次全国人口普查'},
-  provincialPopulation:{name:'第七次全国人口普查公报（第三号）',url:'https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html',owner:'国家统计局'},
-  provincialGDP:{name:'《中国统计年鉴 2025》表 3-9',url:'https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg',owner:'国家统计局'},
-  cityEconomy:{name:'《中国城市统计年鉴 2023》整理表',url:'https://github.com/Cause-114/CityEdu-Eco/blob/main/data/DATA_NOTES.md',owner:'原始年鉴由国家统计局编制；城市公开整理表'},
-  beijingGDP:{name:'北京城六区生产总值',url:'https://www.beijing.gov.cn/fuwu/lqfw/gggs/202309/P020230908532430154505.pdf',owner:'北京市人民政府网站'},
-  shenzhenGDP:{name:'深圳市 2022 年统计公报表 1',url:'https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_10577661.html',owner:'深圳市统计局、国家统计局深圳调查队'},
-  chongqingGDP:{name:'《重庆统计年鉴 2023》表 20.2',url:'https://tjj.cq.gov.cn/cslm/tjsjzl/202409/P020240913359957568424.pdf',owner:'重庆市统计局'},
-  beds:{name:'县域社会经济数据',url:'https://doi.org/10.6084/m9.figshare.21541719.v1',owner:'陈雅涵整理，CC BY 4.0'},
-  elevation:{name:'地形瓦片公开数据',url:'https://registry.opendata.aws/terrain-tiles/',owner:'Mapzen'},
-  land:{name:'卫星土地覆盖分类',url:'https://cds.climate.copernicus.eu/datasets/satellite-land-cover',owner:'哥白尼气候变化服务'},
-  worldpop:{name:'WorldPop 2020 · 联合国人口总量校准系列',url:'https://doi.org/10.5258/SOTON/WP00671',owner:'WorldPop / University of Southampton · CC BY 4.0'},
-  mapspam:{name:'MapSPAM 2020 v2.0 Release 2',url:'https://doi.org/10.7910/DVN/SWPENT',owner:'国际食物政策研究所 IFPRI · 派生数据 CC BY-SA 4.0'},
-  mapspam2010:{name:'MapSPAM 2010 V2r0',url:'https://doi.org/10.7910/DVN/PRFF8V',owner:'国际食物政策研究所 IFPRI · CC BY 4.0'},
-  mining:{name:'Global-scale mining polygons (Version 2)',url:'https://doi.pangaea.de/10.1594/PANGAEA.942325',owner:'Maus 等 · 派生数据 CC BY-SA 4.0'},
-  universities:{name:'全国高等学校名单',url:'https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html',owner:'教育部，2026 年 6 月 17 日'},
-  boundaries:{name:'DataV.GeoAtlas 地理小工具',url:'https://datav.aliyun.com/portal/school/atlas/area_selector',owner:'阿里云'},
-  taiwanBoundaries:{name:'台澎县市边界资料',url:'https://github.com/ronnywang/twgeojson',owner:'原始边界由台湾地区测绘部门发布'}
-};
+const atlasSources = { ...regionalCore.sources };
 
-const indicatorNotes = {
-  population:'常住人口为 2020 年 11 月 1 日零时普查数；区划代码和名称与现有地图能匹配时才展示。',
-  population2022:'采用地方统计年鉴或公报发布的 2022 年末常住人口。以万人公布的数值换算为人，原表精度维持。',
-  outOfProvinceHukouPct:'七普常住人口中，户口登记地在本省以外的人数占比。分子按原表户籍登记地分类，分母为本地全部常住人口。表示普查时点的人口构成。',
-  rentalHousingPct:'住房来源为租赁的家庭户占七普长表家庭户的比重。长表抽取约 10% 住户，分母采用原表家庭户数。',
-  ownerSourceHousingPct:'住房来源登记为自建、购买、继承或赠予的家庭户合计，占七普长表家庭户数的比重。仅在五类住房来源分项完整且与家庭户数核对一致时计算。指标描述住房来源。',
-  density:'2020 年常住人口除以地图中该区划的近似面积，单位为人/平方公里。',
-  urban:'城镇人口除以常住人口，采用普查的城乡分类口径。',
-  urbanization2022:'采用地方公布的 2022 年城镇化率。同一地方年鉴同时给出年末城镇和全部常住人口时，可据这两项计算。',
-  child:'0–14 岁人口占总人口的比重，按普查年龄组汇总。',
-  senior:'65 岁及以上人口占总人口的比重，按普查年龄组汇总。',
-  gender:'每 100 位女性对应的男性人数。',
-  household:'家庭户人口的平均每户人数，采用普查的家庭户口径。',
-  schooling:'普查分县资料所列的平均受教育年限，使用两性合计值。',
-  higher:'大专及以上人口数除以常住人口，统计范围包含大学专科、本科及以上。',
-  universities:'按普通高校名录的所在地汇总，含普通本科和高职（专科）院校。一所学校计一个机构。区县仅保留名录中可直接匹配的所在地。',
-  economy:'按现价计。省级采用初步核算数，地市采用全市或全地区口径，区县取已核对的地方公开表。比较时请查看层级及年份。',
-  gdpPerCapita:'地方统计年鉴公布的 2022 年人均地区生产总值，采用年鉴原值。',
-  gdpGrowth:'地方统计年鉴公布的 2022 年地区生产总值同比增速，按可比价格计算。年鉴使用上年等于 100 的指数时，以指数减 100 换算。',
-  industry:'第二产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
-  services:'第三产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。',
-  retail:'地方统计年鉴报告的社会消费品零售总额，统一换算为亿元。',
-  budgetRevenue:'地方统计年鉴报告的一般公共预算收入，统一换算为亿元。',
-  budgetExpenditure:'地方统计年鉴报告的一般公共预算支出，统一换算为亿元，按原表行政口径。',
-  incomeAll:'统计年鉴报告的全体居民人均可支配收入，采用当年名义值。',
-  incomeUrban:'统计年鉴报告的城镇居民人均可支配收入，采用当年名义值。',
-  incomeRural:'统计年鉴报告的农村居民人均可支配收入，采用当年名义值。',
-  agricultureJobs:'农林牧渔业就业人数除以七普长表有行业记录的就业人数。',
-  knowledgeJobs:'信息传输、软件和信息技术服务业，科学研究和技术服务业，以及教育三项就业人数之和，除以七普长表有行业记录的就业人数。',
-  manufacturing:'制造业就业人数占普查长表中有行业记录的就业人数的比重。',
-  information:'信息传输、软件和信息技术服务业就业人数占普查长表中有行业记录的就业人数的比重。',
-  healthcare:'卫生和社会工作就业人数占普查长表中有行业记录的就业人数的比重。',
-  housing:'采用人口普查分县资料报告的人均住房建筑面积，以普查长表所列口径为准。',
-  tapwater:'住房内有管道自来水的家庭户数占普查长表家庭户数的比重。',
-  cars:'拥有家用汽车的家庭户数占普查长表家庭户数的比重。',
-  beds:'采用县域统计资料中卫生机构床位的绝对数量，仅展示有匹配记录的区县。',
-  area:'按地图边界进行等面积投影后计算多边形面积。结果会受边界和水域画法影响。',
-  elevation:'按区划内高程格网做面积加权；区划没有落入格网样本时以代表点高程估算。',
-  forest:'林地为选定的 CCI 树木覆盖、混合树木覆盖及部分淹水森林分类。按区划内有效分类像元的面积加权。',
-  cropland:'选定的雨养、灌溉及耕地占优势的混合分类。按区划内有效分类像元的面积加权。',
-  built:'选取 CCI 城市用地分类（190）。按区划内有效分类像元的面积加权。',
-  watercover:'选取 CCI 水体分类（210）。按区划内有效分类像元的面积加权，海岸地区会受到区划水域范围影响。'
-};
+const indicatorNotes = regionalCore.notes;
 
 function sourcesForIndicator(indicator,level,rows) {
   const prop=indicatorSpecs[indicator].property;
   const matched=rows.filter(row=>Number.isFinite(row.metrics[prop]));
+  const rule = regionalCore.sourceRules[indicator];
+  if (rule) return regionalSourceIds(rule, level, matched, prop);
   const local=matched.filter(row=>row.localSources?.[prop]);
   const references=new Set(local.map(row=>row.localSources[prop]));
+  if (registeredGroups[indicatorSpecs[indicator].group]) return [...references];
   if (isImpactLayer(indicator) || isEnergyLayer(indicator) || isKnowledgeLayer(indicator) || isPublicServiceLayer(indicator)) return [...references];
-  if (indicator==='economy' && level==='province') return ['provincialGDP'];
-  if (['economy','industry','services'].includes(indicator)) {
-    if (level==='city' && (matched.length!==local.length || !matched.length)) references.add('cityEconomy');
-    if (level==='county' && indicator==='economy') {
-      for (const row of matched.filter(item=>!local.includes(item))) {
-        const source={1101:'beijingGDP',4403:'shenzhenGDP',5001:'chongqingGDP',5002:'chongqingGDP'}[Math.floor(Number(row.id)/100)];
-        if (source) references.add(source);
-      }
-    }
-    return [...references];
-  }
-  if (['gdpPerCapita','gdpGrowth','retail','budgetRevenue','budgetExpenditure','population2022','urbanization2022',
-    'incomeAll','incomeUrban','incomeRural'].includes(indicator)) return [...references];
-  if (indicator==='population' && level==='province') return ['provincialPopulation'];
-  if (indicator==='outOfProvinceHukouPct') return ['census','censusMobility'];
-  if (['rentalHousingPct','ownerSourceHousingPct'].includes(indicator)) return ['census','censusNotes'];
-  if (indicator==='density') return [level==='province'?'provincialPopulation':'census','boundaries','taiwanBoundaries'];
-  if (indicator==='area') return ['boundaries','taiwanBoundaries'];
-  if (indicator==='elevation') return ['elevation'];
-  if (indicator==='universities') return ['universities'];
-  if (['forest','cropland','built','watercover'].includes(indicator)) return ['land'];
-  if (indicator==='beds') return ['beds'];
   return ['census'];
 }
 
 function sourceMarkup(source) {
-  return `<li><a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.name}</a><small>${source.owner}</small></li>`;
+  return `<li><a href="${textHTML(source.url)}" target="_blank" rel="noopener noreferrer">${textHTML(source.name)}</a><small>${textHTML(source.owner)}</small></li>`;
 }
 
 function openIndicatorSource(key,level = geography.level,id = null) {
@@ -119,7 +38,7 @@ function openIndicatorSource(key,level = geography.level,id = null) {
     <div><dt>时间或口径</dt><dd>${indicatorYear(meta,level)}</dd></div><div><dt>数据单位</dt><dd>${meta.unit||'比值'}</dd></div>
     <div><dt>${title} · ${scopeLabel}覆盖</dt><dd>${count(visible)} / ${visible.length} 有数据</dd></div>
     ${visible!==nationwide?`<div><dt>全国 · ${levelLabels[level]}覆盖</dt><dd>${count(nationwide)} / ${nationwide.length} 有数据</dd></div>`:''}</dl>
-    <h3>计算口径</h3><p>${indicatorNotes[key]??(isEnergyLayer(key)?energyMetricNote(key):isKnowledgeLayer(key)?knowledgeMetricNote(key):isPublicServiceLayer(key)?publicServiceMetricNote(key):'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。')}</p>
+    <h3>计算口径</h3><p>${registeredGroups[meta.group]?.note??indicatorNotes[key]??(isKnowledgeLayer(key)?knowledgeMetricNote(key):isPublicServiceLayer(key)?publicServiceMetricNote(key):'沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。')}</p>
     <h3>来源</h3>${sourceRows.some(row=>Number.isFinite(row.metrics[meta.property]))?
       `<ul class="metric-sources">${sourcesForIndicator(key,level,sourceRows).filter(source=>atlasSources[source]).map(source=>sourceMarkup(atlasSources[source])).join('')}</ul>`:
       '<p>选定范围内暂无匹配记录。</p>'}`;

@@ -18,7 +18,7 @@ const climateColor = value => {
 function activateClimate() {
   if (climate.data || climate.loading) return;
   climate.error=null;
-  climate.loading=loadGzipData('offline-climate','assets/city-climate.bin?v=38').then(data => {
+  climate.loading=loadWebData('city-climate').then(data => {
     climate.data=data;
     climate.points=data.cities.map(city => {
       const position=atlas.cities.find(marker=>marker.name===city.name) ?? getRegion(city.id);

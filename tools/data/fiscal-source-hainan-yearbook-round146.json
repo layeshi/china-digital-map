@@ -1,0 +1,115 @@
+{
+  "sources": {
+    "hainan-round146-wuzhishan-yearbook-2025": {
+      "title": "五指山统计年鉴2025：各市县地方一般公共预算收入、支出（摘录海南统计年鉴2025）",
+      "publisher": "五指山市统计局",
+      "url": "https://wzs.hainan.gov.cn/wzs/tjnj/202604/68152401765c4a60b42a5352b486517f/files/9715c5eef51443a2b732e85fc7ccbb91.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 469005,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），文昌市行",
+      "budgetRevenueWan": 170492,
+      "taxRevenueWan": 98230,
+      "nonTaxRevenueWan": 72262,
+      "budgetExpenditureWan": 852890,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469007,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），东方市行",
+      "budgetRevenueWan": 120724,
+      "taxRevenueWan": 70673,
+      "nonTaxRevenueWan": 50051,
+      "budgetExpenditureWan": 548645,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469022,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），屯昌县行",
+      "budgetRevenueWan": 30077,
+      "taxRevenueWan": 15536,
+      "nonTaxRevenueWan": 14541,
+      "budgetExpenditureWan": 330869,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469025,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），白沙县行",
+      "budgetRevenueWan": 22072,
+      "taxRevenueWan": 9554,
+      "nonTaxRevenueWan": 12518,
+      "budgetExpenditureWan": 309440,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469026,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），昌江县行",
+      "budgetRevenueWan": 101623,
+      "taxRevenueWan": 70298,
+      "nonTaxRevenueWan": 31325,
+      "budgetExpenditureWan": 364185,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469027,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），乐东县行",
+      "budgetRevenueWan": 77238,
+      "taxRevenueWan": 40381,
+      "nonTaxRevenueWan": 36857,
+      "budgetExpenditureWan": 553471,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469028,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），陵水县行",
+      "budgetRevenueWan": 341880,
+      "taxRevenueWan": 270200,
+      "nonTaxRevenueWan": 71680,
+      "budgetExpenditureWan": 793972,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    },
+    {
+      "code": 469029,
+      "year": 2024,
+      "source": "hainan-round146-wuzhishan-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表4-6及续表、4-7，印刷页61–63（PDF第78–80页），保亭县行",
+      "budgetRevenueWan": 53095,
+      "taxRevenueWan": 31771,
+      "nonTaxRevenueWan": 21324,
+      "budgetExpenditureWan": 374746,
+      "note": "政府发布统计年鉴，表注说明摘自《海南统计年鉴2025》；均为2024年地方一般公共预算收支。"
+    }
+  ]
+}

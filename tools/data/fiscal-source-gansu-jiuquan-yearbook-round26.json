@@ -1,0 +1,164 @@
+{
+  "sources": {
+    "jiuquan-2024-yearbook-fiscal": {
+      "title": "2024年酒泉统计年鉴",
+      "publisher": "酒泉市统计局",
+      "url": "https://www.jiuquan.gov.cn/jiuquan/c103417/202512/f120a13e81ca454fa308a639033ed2fb.shtml"
+    },
+    "jiuquan-2024-city-fiscal-final": {
+      "title": "2024年全市及市级财政决算",
+      "publisher": "酒泉市财政局",
+      "url": "https://czj.jiuquan.gov.cn/czj/c105199/202509/f1261bd159144ca9a4b0beba73fdd3f9.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 620900,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，合计列",
+      "budgetRevenueWan": 647686,
+      "taxRevenueWan": 368995,
+      "nonTaxRevenueWan": 278691,
+      "budgetExpenditureWan": 2364305,
+      "note": "财政局年度决算的全市收入、税收、非税和支出均与年鉴合计相同。"
+    },
+    {
+      "code": 620900,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，市本级列",
+      "budgetRevenueWan": 167030,
+      "taxRevenueWan": 92758,
+      "nonTaxRevenueWan": 74272,
+      "budgetExpenditureWan": 410644,
+      "note": "年鉴的市本级为市级财政与独立披露的酒泉经开区财政的合计。市级决算另保留财政报告中的市级范围。"
+    },
+    {
+      "code": 620902,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，肃州区列",
+      "budgetRevenueWan": 97892,
+      "taxRevenueWan": 51188,
+      "nonTaxRevenueWan": 46704,
+      "budgetExpenditureWan": 405195,
+      "note": "肃州区列按其财政范围列示，酒泉经开区归入年鉴市本级合计。"
+    },
+    {
+      "code": 620981,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，玉门市列",
+      "budgetRevenueWan": 89391,
+      "taxRevenueWan": 64219,
+      "nonTaxRevenueWan": 25172,
+      "budgetExpenditureWan": 351138
+    },
+    {
+      "code": 620982,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，敦煌市列",
+      "budgetRevenueWan": 68628,
+      "taxRevenueWan": 46646,
+      "nonTaxRevenueWan": 21982,
+      "budgetExpenditureWan": 295004
+    },
+    {
+      "code": 620921,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，金塔县列",
+      "budgetRevenueWan": 47903,
+      "taxRevenueWan": 27715,
+      "nonTaxRevenueWan": 20188,
+      "budgetExpenditureWan": 303125
+    },
+    {
+      "code": 620922,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，瓜州县列",
+      "budgetRevenueWan": 100373,
+      "taxRevenueWan": 61197,
+      "nonTaxRevenueWan": 39176,
+      "budgetExpenditureWan": 311991
+    },
+    {
+      "code": 620923,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，肃北县列",
+      "budgetRevenueWan": 65163,
+      "taxRevenueWan": 17552,
+      "nonTaxRevenueWan": 47611,
+      "budgetExpenditureWan": 188156
+    },
+    {
+      "code": 620924,
+      "year": 2024,
+      "source": "jiuquan-2024-yearbook-fiscal",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5-1、5-2，印刷第177—178页，阿克塞县列",
+      "budgetRevenueWan": 11306,
+      "taxRevenueWan": 7720,
+      "nonTaxRevenueWan": 3586,
+      "budgetExpenditureWan": 99052
+    },
+    {
+      "code": 620900,
+      "year": 2024,
+      "source": "jiuquan-2024-city-fiscal-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、5的2024年酒泉市级一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 157326,
+      "taxRevenueWan": 83498,
+      "nonTaxRevenueWan": 73828,
+      "budgetExpenditureWan": 381978,
+      "note": "按财政局决算的市级范围。决算报告第三部分另报酒泉经开区。"
+    },
+    {
+      "code": 620900,
+      "year": 2023,
+      "source": "jiuquan-2024-city-fiscal-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、5市级一般公共预算收入和支出决算表的上年决算数",
+      "budgetRevenueWan": 144585,
+      "taxRevenueWan": 82763,
+      "nonTaxRevenueWan": 61822,
+      "budgetExpenditureWan": 332087
+    },
+    {
+      "code": 620900,
+      "year": 2023,
+      "source": "jiuquan-2024-city-fiscal-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2、4全市一般公共预算收入和支出决算表的上年决算数",
+      "budgetRevenueWan": 557639,
+      "taxRevenueWan": 342989,
+      "nonTaxRevenueWan": 214650,
+      "budgetExpenditureWan": 2086108
+    }
+  ]
+}

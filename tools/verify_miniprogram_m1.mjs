@@ -16,20 +16,6 @@ const { gunzipSync, utf8Decode } = require('../miniprogram/lib/gunzip');
 const manifest = loader.getManifest();
 const assetKeys = Object.keys(manifest.assets);
 const subpackageNames = new Set(manifest.subpackages.map(entry => entry.name));
-const indicatorBindings = {
-  'air-quality-indicators': ['airQualityTopics', 'airQualityIndicatorRows', 'airQualityMetricNotes'],
-  'commuting-indicators': ['commutingTopics', 'commutingIndicatorRows', 'commutingMetricNotes'],
-  'county-economy-indicators': ['countyEconomyTopics', 'countyEconomyIndicatorRows', 'countyEconomyMetricNotes'],
-  'freight-city-indicators': ['freightCityTopics', 'freightCityIndicatorRows', 'freightCityMetricNotes'],
-  'knowledge-indicators': ['knowledgeIndicatorRows'],
-  'local-service-indicators': ['localServiceTopics', 'localServiceIndicatorRows', 'localServiceMetricNotes'],
-  'monitoring-indicators': ['monitoringTopics', 'monitoringIndicatorRows', 'monitoringMetricNotes'],
-  'public-service-indicators': ['publicServiceIndicatorRows', 'publicServiceTopics', 'publicServiceMetricNotes'],
-  'transport-indicators': ['transportIndicatorRows', 'transportTopics', 'transportMetricNotes'],
-  'urban-epochs': ['urbanEpochIndex'],
-  'urban-wup-index': ['urbanWupIndex'],
-  'freight-road-index': ['freightRoadIndex']
-};
 
 function filesIn(directory) {
   const files = [];
@@ -195,11 +181,14 @@ function verifyGunzip() {
 
 function indicatorContext() {
   const context = vm.createContext({});
-  const expected = {};
-  for (const [script, bindings] of Object.entries(indicatorBindings)) {
-    vm.runInContext(readSource(script + '.js').toString('utf8'), context, { filename: script });
-    for (const key of bindings) expected[key] = vm.runInContext(key, context);
+  vm.runInContext(readSource('registered-indicators.js').toString('utf8'), context);
+  const expected = JSON.parse(readSource('datasets/indicators.json'));
+  for (const [key,value] of Object.entries(expected)) {
+    assert.deepEqual(JSON.parse(vm.runInContext(`JSON.stringify(${key})`,context)),value);
   }
+  delete expected.regionalCore;
+  assert.deepEqual(require(join(root, 'utils/regional-core')), JSON.parse(vm.runInContext('JSON.stringify(regionalCore)',context)),
+    'synchronous regional indicator metadata agrees with the web build');
   return { context, expected: JSON.parse(JSON.stringify(expected)) };
 }
 

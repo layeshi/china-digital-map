@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round45-wangdu": {
+      "title": "望都县2024年度决算公开",
+      "publisher": "望都县财政局",
+      "url": "https://www.wangdu.gov.cn/col/1618912827059/2025/10/30/1761805661894.html"
+    },
+    "hebei-round45-yixian": {
+      "title": "易县2024年财政决算",
+      "publisher": "易县财政局",
+      "url": "https://www.bdyixian.gov.cn/atm/7/20260309101036353.pdf"
+    },
+    "hebei-round45-quyang": {
+      "title": "曲阳县2024年财政决算",
+      "publisher": "曲阳县财政局",
+      "url": "https://www.quyang.gov.cn/index.php/download/13149/114/11099.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130631,
+      "year": 2024,
+      "source": "hebei-round45-wangdu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年度望都县财政决算公开》§1、§2，决算数列，PDF第4–6页",
+      "budgetRevenueWan": 42691,
+      "taxRevenueWan": 24708,
+      "nonTaxRevenueWan": 17983,
+      "budgetExpenditureWan": 222141,
+      "note": "收支与河北统计年鉴区县独立行一致。"
+    },
+    {
+      "code": 130633,
+      "year": 2024,
+      "source": "hebei-round45-yixian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 92414,
+      "taxRevenueWan": 46737,
+      "nonTaxRevenueWan": 45677,
+      "budgetExpenditureWan": 569531,
+      "note": "收支与河北统计年鉴区县独立行一致。决算表收入和支出合计明确标注本级，故暂保留本级口径；与年鉴易县行收支相同，并不单独证明覆盖所有可能单列的园区。"
+    },
+    {
+      "code": 130634,
+      "year": 2024,
+      "source": "hebei-round45-quyang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，决算数列，PDF第5–7页",
+      "budgetRevenueWan": 93273,
+      "taxRevenueWan": 48433,
+      "nonTaxRevenueWan": 44840,
+      "budgetExpenditureWan": 433186,
+      "note": "收支与河北统计年鉴区县独立行一致。"
+    }
+  ]
+}

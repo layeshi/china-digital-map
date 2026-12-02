@@ -1,0 +1,153 @@
+{
+  "sources": {
+    "liaoning-round152-haicheng": {
+      "title": "2024年海城市财政决算报表及说明",
+      "publisher": "海城市财政局",
+      "url": "http://files.anshan.gov.cn/files/ueditor/HCS/jsp/upload/file/20250717/1752718109242010156.pdf"
+    },
+    "liaoning-round152-taian": {
+      "title": "关于台安县2024年财政决算（草案）的报告",
+      "publisher": "台安县财政局",
+      "url": "http://www.lntaian.gov.cn/html/TAZF/202509/0175764185466051.html"
+    },
+    "liaoning-round152-xiuyan": {
+      "title": "2024年岫岩满族自治县财政决算公开报告",
+      "publisher": "岫岩满族自治县财政局",
+      "url": "http://files.anshan.gov.cn/files/ueditor/XYXZF/jsp/upload/file/20260512/1778569367019097137.pdf"
+    },
+    "liaoning-round152-tiedong": {
+      "title": "鞍山市铁东区2024年政府财政决算公开",
+      "publisher": "鞍山市铁东区财政局",
+      "url": "http://files.anshan.gov.cn/files/ueditor/ASTDQ/jsp/upload/file/20250928/1759022669605038297.pdf"
+    },
+    "liaoning-round152-lishan": {
+      "title": "2024年鞍山市立山区政府财政决算",
+      "publisher": "鞍山市立山区财政局",
+      "url": "http://files.anshan.gov.cn/files/ueditor/ASLSQ/jsp/upload/file/20260210/1770692024273081583.pdf"
+    },
+    "liaoning-round152-qianshan": {
+      "title": "2024年千山区财政总决算公开",
+      "publisher": "鞍山市千山区财政局",
+      "url": "http://files.anshan.gov.cn/files/ueditor/ASQSQ/jsp/upload/file/20250923/1758588854773027285.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 210381,
+      "year": 2024,
+      "source": "liaoning-round152-haicheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市收入、支出决算总表，印刷页23—24（PDF第26—27页）",
+      "budgetRevenueWan": 426248,
+      "taxRevenueWan": 270488,
+      "nonTaxRevenueWan": 155760,
+      "budgetExpenditureWan": 773864,
+      "note": "全市决算，区别市本级决算及预算数。"
+    },
+    {
+      "code": 210381,
+      "year": 2024,
+      "source": "liaoning-round152-haicheng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "市本级收入、支出决算表，印刷页25—26（PDF第28—29页）",
+      "budgetRevenueWan": 204427,
+      "taxRevenueWan": 50621,
+      "nonTaxRevenueWan": 153806,
+      "budgetExpenditureWan": 635630,
+      "note": "市本级决算，与全市财政范围分列。"
+    },
+    {
+      "code": 210321,
+      "year": 2024,
+      "source": "liaoning-round152-taian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一、一般公共预算收支及平衡情况（一）（二）",
+      "budgetRevenueWan": 100069,
+      "taxRevenueWan": 78296,
+      "nonTaxRevenueWan": 21773,
+      "budgetExpenditureWan": 337228,
+      "note": "全县2024年总决算经上级财政部门批复，区别年末预计数。"
+    },
+    {
+      "code": 210323,
+      "year": 2024,
+      "source": "liaoning-round152-xiuyan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算01表、支出决算总表，PDF第13—14页",
+      "budgetRevenueWan": 88061,
+      "taxRevenueWan": 43822,
+      "nonTaxRevenueWan": 44239,
+      "budgetExpenditureWan": 368602,
+      "note": "全县决算数，区别本级（含办事处、经开区）。"
+    },
+    {
+      "code": 210323,
+      "year": 2024,
+      "source": "liaoning-round152-xiuyan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算08表县本级收入、支出表，PDF第15—16页",
+      "budgetRevenueWan": 67413,
+      "taxRevenueWan": 24016,
+      "nonTaxRevenueWan": 43397,
+      "budgetExpenditureWan": 334310,
+      "note": "表注本级含办事处和经开区；正文概述本级收入约6.45亿元、税收约2.31亿元，与附表67413、24016万元不一致；本条采用附表，待核实差异。"
+    },
+    {
+      "code": 210302,
+      "year": 2024,
+      "source": "liaoning-round152-tiedong",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入决算总表PDF第18页；支出见报告第5页、平衡表第45页",
+      "budgetRevenueWan": 108281,
+      "taxRevenueWan": 95573,
+      "nonTaxRevenueWan": 12708,
+      "budgetExpenditureWan": 168903,
+      "note": "区财政决算总表与报告收入一致；支出使用全区而非本级表。"
+    },
+    {
+      "code": 210304,
+      "year": 2024,
+      "source": "liaoning-round152-lishan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入决算表PDF第18页；全区支出见报告第6页及平衡表第43页",
+      "budgetRevenueWan": 73867,
+      "taxRevenueWan": 61968,
+      "nonTaxRevenueWan": 11899,
+      "budgetExpenditureWan": 157517,
+      "note": "报告明确全区预算支出；采用决算，区别上划收入。"
+    },
+    {
+      "code": 210311,
+      "year": 2024,
+      "source": "liaoning-round152-qianshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "收入决算表PDF第20页、支出表合计第26页",
+      "budgetRevenueWan": 71299,
+      "taxRevenueWan": 62417,
+      "nonTaxRevenueWan": 8882,
+      "budgetExpenditureWan": 115587,
+      "note": "全区决算，与报告中的2024年年末预计执行数区分。"
+    },
+    {
+      "code": 210311,
+      "year": 2024,
+      "source": "liaoning-round152-qianshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级录入01表PDF第27页、录入02表第42页",
+      "budgetRevenueWan": 37749,
+      "taxRevenueWan": 28915,
+      "nonTaxRevenueWan": 8834,
+      "budgetExpenditureWan": 102309,
+      "note": "区本级决算，与全区决算范围分列。"
+    }
+  ]
+}

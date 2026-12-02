@@ -1,0 +1,211 @@
+{
+  "sources": {
+    "xinyang-yearbook-2025-6-6-6-7": {
+      "title": "《信阳统计年鉴 2025》",
+      "publisher": "信阳市统计局",
+      "url": "https://oss.xinyang.gov.cn/xytyptfile/20260325/d6b753884c3f46e6a0db36339ca309d4.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 411502,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，浉河区",
+      "status": "published_actual",
+      "budgetRevenueWan": 133055,
+      "budgetExpenditureWan": 372115
+    },
+    {
+      "code": 411502,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，浉河区",
+      "status": "published_actual",
+      "budgetRevenueWan": 126797,
+      "budgetExpenditureWan": 410063
+    },
+    {
+      "code": 411503,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，平桥区",
+      "status": "published_actual",
+      "budgetRevenueWan": 102122,
+      "budgetExpenditureWan": 373038
+    },
+    {
+      "code": 411503,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，平桥区",
+      "status": "published_actual",
+      "budgetRevenueWan": 95057,
+      "budgetExpenditureWan": 391900
+    },
+    {
+      "code": 411521,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，罗山县",
+      "status": "published_actual",
+      "budgetRevenueWan": 100400,
+      "budgetExpenditureWan": 445450
+    },
+    {
+      "code": 411521,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，罗山县",
+      "status": "published_actual",
+      "budgetRevenueWan": 86360,
+      "budgetExpenditureWan": 480381
+    },
+    {
+      "code": 411522,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，光山县",
+      "status": "published_actual",
+      "budgetRevenueWan": 84595,
+      "budgetExpenditureWan": 567292
+    },
+    {
+      "code": 411522,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，光山县",
+      "status": "published_actual",
+      "budgetRevenueWan": 75503,
+      "budgetExpenditureWan": 560256
+    },
+    {
+      "code": 411523,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，新县",
+      "status": "published_actual",
+      "budgetRevenueWan": 85748,
+      "budgetExpenditureWan": 350375
+    },
+    {
+      "code": 411523,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，新县",
+      "status": "published_actual",
+      "budgetRevenueWan": 80310,
+      "budgetExpenditureWan": 356423
+    },
+    {
+      "code": 411524,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，商城县",
+      "status": "published_actual",
+      "budgetRevenueWan": 91260,
+      "budgetExpenditureWan": 475946
+    },
+    {
+      "code": 411524,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，商城县",
+      "status": "published_actual",
+      "budgetRevenueWan": 81290,
+      "budgetExpenditureWan": 496596
+    },
+    {
+      "code": 411525,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，固始县",
+      "status": "published_actual",
+      "budgetRevenueWan": 217870,
+      "budgetExpenditureWan": 775443
+    },
+    {
+      "code": 411525,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，固始县",
+      "status": "published_actual",
+      "budgetRevenueWan": 167959,
+      "budgetExpenditureWan": 747614
+    },
+    {
+      "code": 411526,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，潢川县",
+      "status": "published_actual",
+      "budgetRevenueWan": 107996,
+      "budgetExpenditureWan": 540589
+    },
+    {
+      "code": 411526,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，潢川县",
+      "status": "published_actual",
+      "budgetRevenueWan": 102950,
+      "budgetExpenditureWan": 565325
+    },
+    {
+      "code": 411527,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，淮滨县",
+      "status": "published_actual",
+      "budgetRevenueWan": 120157,
+      "budgetExpenditureWan": 480324
+    },
+    {
+      "code": 411527,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，淮滨县",
+      "status": "published_actual",
+      "budgetRevenueWan": 116962,
+      "budgetExpenditureWan": 495099
+    },
+    {
+      "code": 411528,
+      "year": 2023,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，息县",
+      "status": "published_actual",
+      "budgetRevenueWan": 106698,
+      "budgetExpenditureWan": 565804
+    },
+    {
+      "code": 411528,
+      "year": 2024,
+      "source": "xinyang-yearbook-2025-6-6-6-7",
+      "scope": "jurisdiction",
+      "locator": "表 6-6、6-7，第 83 页，息县",
+      "status": "published_actual",
+      "budgetRevenueWan": 96684,
+      "budgetExpenditureWan": 613427
+    }
+  ]
+}

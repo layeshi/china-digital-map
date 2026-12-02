@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round113-jiaoqu": {
+      "title": "2024年佳木斯市郊区政府决算公开",
+      "publisher": "佳木斯市郊区财政局",
+      "url": "https://jmsjqzf.gov.cn/jq/c100081/202606/c04_303444.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230811,
+      "year": 2024,
+      "source": "heilongjiang-round113-jiaoqu",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府财政决算表2.3、2.4，PDF第14、15页，决算数列",
+      "budgetRevenueWan": 62851,
+      "taxRevenueWan": 36360,
+      "nonTaxRevenueWan": 26491,
+      "budgetExpenditureWan": 202371,
+      "note": "报告标题称区本级决算草案，金额与表格一致；报告与表格的税收等同比百分比不一致，未采纳同比。"
+    }
+  ]
+}

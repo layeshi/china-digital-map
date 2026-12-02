@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "xinjiang-round176-shanshan": {
+      "title": "鄯善县2024年度政府决算公开",
+      "publisher": "鄯善县财政局",
+      "url": "http://www.xjss.gov.cn/ssx/c106160/202510/a2cba8cef9ad4c9aa3120b7bed975180.shtml"
+    },
+    "xinjiang-round176-tuokexun-24": {
+      "title": "托克逊县2024年度政府决算公开",
+      "publisher": "托克逊县财政局",
+      "url": "http://www.tkx.gov.cn/tkxx/c106516/202509/9149bd082eb1445f853ef787ce325974.shtml"
+    },
+    "xinjiang-round176-tuokexun-25": {
+      "title": "托克逊县2025年度政府决算公开",
+      "publisher": "托克逊县财政局",
+      "url": "http://www.tkx.gov.cn/tkxx/c106516/202609/37053f0905c1479bb6a3a1c0d49fa7b8.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 650421,
+      "year": 2024,
+      "source": "xinjiang-round176-shanshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第15、26、38、83页，县级一般公共预算收入、支出决算表",
+      "note": "正文和原表县级收支一致；本级分表无数。",
+      "budgetRevenueWan": 203210,
+      "taxRevenueWan": 110349,
+      "nonTaxRevenueWan": 92861,
+      "budgetExpenditureWan": 342603
+    },
+    {
+      "code": 650422,
+      "year": 2024,
+      "source": "xinjiang-round176-tuokexun-24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "县级收入决算表印刷第11、26页；报告印刷第2页",
+      "note": "县为财政预算末级。非税取同表收入减税收，支出取报告一般公共预算支出决算。",
+      "budgetRevenueWan": 321368,
+      "taxRevenueWan": 204757,
+      "nonTaxRevenueWan": 116611,
+      "budgetExpenditureWan": 357594
+    },
+    {
+      "code": 650422,
+      "year": 2025,
+      "source": "xinjiang-round176-tuokexun-25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "县级收入决算表印刷第13、28页；报告印刷第2页",
+      "note": "采用新体制下一般公共预算实际收入，报告另列原体制口径353815万元。非税取同表收入减税收。",
+      "budgetRevenueWan": 261192,
+      "taxRevenueWan": 122158,
+      "nonTaxRevenueWan": 139034,
+      "budgetExpenditureWan": 415145
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "sources": {
+    "meishan-statistics-county-fiscal-2024": {
+      "title": "2024年眉山市统计资料",
+      "publisher": "眉山市统计局",
+      "url": "https://www.ms.gov.cn/info/6605/1194641.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 511402,
+      "year": 2024,
+      "source": "meishan-statistics-county-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9-1财政收支情况及续表，印刷第131页（PDF第136页），东坡区",
+      "budgetRevenueWan": 272724,
+      "taxRevenueWan": 122791,
+      "budgetExpenditureWan": 581663
+    },
+    {
+      "code": 511403,
+      "year": 2024,
+      "source": "meishan-statistics-county-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9-1财政收支情况及续表，印刷第131页（PDF第136页），彭山区",
+      "budgetRevenueWan": 265678,
+      "taxRevenueWan": 132478,
+      "budgetExpenditureWan": 424706
+    },
+    {
+      "code": 511421,
+      "year": 2024,
+      "source": "meishan-statistics-county-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9-1财政收支情况及续表，印刷第131页（PDF第136页），仁寿县",
+      "budgetRevenueWan": 527367,
+      "taxRevenueWan": 228935,
+      "budgetExpenditureWan": 1085030
+    },
+    {
+      "code": 511423,
+      "year": 2024,
+      "source": "meishan-statistics-county-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9-1财政收支情况及续表，印刷第131页（PDF第136页），洪雅县",
+      "budgetRevenueWan": 134821,
+      "taxRevenueWan": 44507,
+      "budgetExpenditureWan": 310950
+    },
+    {
+      "code": 511424,
+      "year": 2024,
+      "source": "meishan-statistics-county-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9-1财政收支情况及续表，印刷第131页（PDF第136页），丹棱县",
+      "budgetRevenueWan": 60071,
+      "taxRevenueWan": 26074,
+      "budgetExpenditureWan": 163062
+    },
+    {
+      "code": 511425,
+      "year": 2024,
+      "source": "meishan-statistics-county-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9-1财政收支情况及续表，印刷第131页（PDF第136页），青神县",
+      "budgetRevenueWan": 74037,
+      "taxRevenueWan": 29984,
+      "budgetExpenditureWan": 199593
+    }
+  ]
+}

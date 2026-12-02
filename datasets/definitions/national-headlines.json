@@ -1,0 +1,16 @@
+{
+  "nationalHeadlines": {
+    "population": {
+      "label": "大陆人口 · 2020",
+      "value": "14.12 亿",
+      "period": "2020 年 · 中国大陆",
+      "source": "provincialPopulation"
+    },
+    "economy": {
+      "label": "国内生产总值 · 2024",
+      "value": "134.81 万亿元",
+      "period": "2024 年 · 全国最终核实",
+      "source": "nationalFinalGDP"
+    }
+  }
+}

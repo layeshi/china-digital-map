@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "qinghai-round254-tr23": {
+      "url": "https://www.hntongren.gov.cn/detail.html?id=10427358",
+      "publisher": "同仁市人民政府",
+      "title": "2023年度同仁市政府财政总决算公开"
+    },
+    "qinghai-round254-tr24": {
+      "url": "https://www.hntongren.gov.cn/detail.html?id=10431901",
+      "publisher": "同仁市人民政府",
+      "title": "2024年度同仁市政府财政总决算公开"
+    },
+    "qinghai-round254-tr25": {
+      "url": "https://www.hntongren.gov.cn/detail.html?id=10434447",
+      "publisher": "同仁市人民政府",
+      "title": "2025年度同仁市政府财政总决算公开"
+    },
+    "qinghai-round254-jz25": {
+      "url": "https://www.jianzha.gov.cn/detail.html?id=20433358",
+      "publisher": "尖扎县人民政府",
+      "title": "2025年度尖扎县政府财政总决算公开"
+    },
+    "qinghai-round254-zk23": {
+      "url": "https://www.zeku.gov.cn/affairs/show/1571.html",
+      "publisher": "泽库县人民政府",
+      "title": "2023年度泽库县政府财政总决算公开"
+    },
+    "qinghai-round254-zk24": {
+      "url": "https://www.zeku.gov.cn/affairs/show/1696.html",
+      "publisher": "泽库县人民政府",
+      "title": "2024年度泽库县政府财政总决算公开"
+    },
+    "qinghai-round254-zk25": {
+      "url": "https://www.zeku.gov.cn/affairs/show/1871.html",
+      "publisher": "泽库县人民政府",
+      "title": "2025年度泽库县政府财政总决算公开"
+    },
+    "qinghai-round254-hn23": {
+      "url": "https://www.henanxian.gov.cn/html/jsxx/9343.html",
+      "publisher": "河南蒙古族自治县人民政府",
+      "title": "2023年度河南蒙古族自治县政府财政总决算公开"
+    },
+    "qinghai-round254-hn24": {
+      "url": "https://www.henanxian.gov.cn/html/jsxx/9363.html",
+      "publisher": "河南蒙古族自治县人民政府",
+      "title": "2024年度河南蒙古族自治县政府财政总决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 632301,
+      "year": 2023,
+      "source": "qinghai-round254-tr23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "按同年度政府总决算的本级财政范围。表1-1收入和支出合计格为空，表1-2决算数明确列出本年合计。",
+      "budgetRevenueWan": 15540,
+      "taxRevenueWan": 10088,
+      "nonTaxRevenueWan": 5452,
+      "budgetExpenditureWan": 309169
+    },
+    {
+      "code": 632301,
+      "year": 2024,
+      "source": "qinghai-round254-tr24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "同页本级决算说明列当年收入16542和支出249603，与两张总表一致。",
+      "budgetRevenueWan": 16542,
+      "taxRevenueWan": 10581,
+      "nonTaxRevenueWan": 5961,
+      "budgetExpenditureWan": 249603
+    },
+    {
+      "code": 632301,
+      "year": 2025,
+      "source": "qinghai-round254-tr25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "按同年度政府总决算的本级财政范围。",
+      "budgetRevenueWan": 14224,
+      "taxRevenueWan": 8197,
+      "nonTaxRevenueWan": 6027,
+      "budgetExpenditureWan": 240291
+    },
+    {
+      "code": 632322,
+      "year": 2025,
+      "source": "qinghai-round254-jz25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2财政总决算公开报表，表2收入明细及表1-2本年支出",
+      "note": "表2明细收入14668与表1-2、政府决算报告和情况说明一致。表1-1所列收入15257与后续表不符。2024税额原件仍待核。",
+      "budgetRevenueWan": 14668,
+      "taxRevenueWan": 8725,
+      "nonTaxRevenueWan": 5943,
+      "budgetExpenditureWan": 205451
+    },
+    {
+      "code": 632323,
+      "year": 2023,
+      "source": "qinghai-round254-zk23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "按同年度政府总决算的本级财政范围。",
+      "budgetRevenueWan": 4349,
+      "taxRevenueWan": 3210,
+      "nonTaxRevenueWan": 1139,
+      "budgetExpenditureWan": 273973
+    },
+    {
+      "code": 632323,
+      "year": 2024,
+      "source": "qinghai-round254-zk24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算报表录入01、02表及年度财政决算报告第一部分",
+      "note": "采用实际录入的县级决算数，与决算正文四项一致。附件后段还有空白模板，其零值不作为当年实绩。",
+      "budgetRevenueWan": 4685,
+      "taxRevenueWan": 2506,
+      "nonTaxRevenueWan": 2179,
+      "budgetExpenditureWan": 208043
+    },
+    {
+      "code": 632323,
+      "year": 2025,
+      "source": "qinghai-round254-zk25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "按同年度政府总决算的本级财政范围。",
+      "budgetRevenueWan": 3049,
+      "taxRevenueWan": 1291,
+      "nonTaxRevenueWan": 1758,
+      "budgetExpenditureWan": 214777
+    },
+    {
+      "code": 632324,
+      "year": 2023,
+      "source": "qinghai-round254-hn23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1、1-2，决算数列",
+      "note": "按同年度政府总决算的本级财政范围。",
+      "budgetRevenueWan": 6004,
+      "taxRevenueWan": 3979,
+      "nonTaxRevenueWan": 2025,
+      "budgetExpenditureWan": 199739
+    },
+    {
+      "code": 632324,
+      "year": 2024,
+      "source": "qinghai-round254-hn24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2河南县本级财政总决算公开目录及报表，表1-1、1-2",
+      "note": "县本级财政一般公共预算收入和支出，按报表决算列。",
+      "budgetRevenueWan": 6330,
+      "taxRevenueWan": 3488,
+      "nonTaxRevenueWan": 2842,
+      "budgetExpenditureWan": 174334
+    }
+  ]
+}

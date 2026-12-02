@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "gansu-liangzhou-fiscal-final-2024": {
+      "title": "关于2024年全区及区级财政决算草案和2025年上半年财政预算执行情况的报告",
+      "publisher": "凉州区人民政府",
+      "url": "https://www.gsliangzhou.gov.cn/art/2025/8/20/art_12093_1504887.html"
+    },
+    "gansu-minqin-fiscal-final-2024": {
+      "title": "2024年民勤县财政决算",
+      "publisher": "民勤县人民政府",
+      "url": "https://www.minqin.gov.cn/art/2025/9/2/art_30377_1506738.html"
+    },
+    "gansu-gulang-fiscal-final-2024": {
+      "title": "古浪县2024年财政总决算公开目录",
+      "publisher": "古浪县财政局",
+      "url": "https://www.gulang.gov.cn/art/2025/9/19/art_10380_1513616.html"
+    },
+    "gansu-tianzhu-fiscal-final-2024": {
+      "title": "2024年全县财政决算（草案）",
+      "publisher": "天祝藏族自治县财政局",
+      "url": "https://www.gstianzhu.gov.cn/art/2025/9/25/art_30284_1518813.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620602,
+      "year": 2024,
+      "source": "gansu-liangzhou-fiscal-final-2024",
+      "locator": "附件2全区一般公共预算收入决算表第1页；附件3全区支出决算合计及报告第一部分（一）第1项",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 130209,
+      "taxRevenueWan": 74201,
+      "nonTaxRevenueWan": 56008,
+      "budgetExpenditureWan": 776402,
+      "taxGrowthPct": -4.01
+    },
+    {
+      "code": 620621,
+      "year": 2024,
+      "source": "gansu-minqin-fiscal-final-2024",
+      "locator": "2024年度政府决算公开附表，附表1-1 C5、C19、C28 及 E5，附表1-2 C1333",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40654,
+      "taxRevenueWan": 29469,
+      "nonTaxRevenueWan": 11185,
+      "budgetExpenditureWan": 395665,
+      "taxGrowthPct": 1.26
+    },
+    {
+      "code": 620622,
+      "year": 2024,
+      "source": "gansu-gulang-fiscal-final-2024",
+      "locator": "全县一般公共预算收入决算表第1页及收入决算说明；一般公共预算支出决算表末页合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36096,
+      "taxRevenueWan": 18417,
+      "nonTaxRevenueWan": 17679,
+      "budgetExpenditureWan": 479465,
+      "taxGrowthPct": 4.04
+    },
+    {
+      "code": 620623,
+      "year": 2024,
+      "source": "gansu-tianzhu-fiscal-final-2024",
+      "locator": "附件2及4全县一般公共预算收入决算表和说明，附件5一般公共预算支出决算表，附件32人大批准决议",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40741,
+      "taxRevenueWan": 24565,
+      "nonTaxRevenueWan": 16176,
+      "budgetExpenditureWan": 444735,
+      "taxGrowthPct": 1.41
+    }
+  ]
+}

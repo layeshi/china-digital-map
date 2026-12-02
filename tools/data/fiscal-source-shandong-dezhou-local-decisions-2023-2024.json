@@ -1,0 +1,380 @@
+{
+  "sources": {
+    "shandong-local-fiscal-final-371402-2024": {
+      "title": "德城区2024年财政总决算公开报表及说明",
+      "publisher": "德州市德城区财政局",
+      "url": "http://www.decheng.gov.cn/n55004251/n55004287/n55004585/n67416230/c96542084/content.html"
+    },
+    "shandong-local-fiscal-execution-371422-2024": {
+      "title": "关于宁津县2024年财政预算执行情况和2025年财政预算草案的报告及附表",
+      "publisher": "宁津县财政局",
+      "url": "http://www.sdningjin.gov.cn/n50593881/n50593979/n50594015/n50594017/n50594019/c93723609/part/93723614.pdf"
+    },
+    "shandong-local-fiscal-final-371427-2024": {
+      "title": "2024年夏津县全县财政总决算报表",
+      "publisher": "夏津县财政局",
+      "url": "http://www.xiajin.gov.cn/n31121413/n37746850/n37776167/n37790091/n61907753/c96068490/content.html"
+    },
+    "shandong-local-fiscal-final-371403-2024": {
+      "title": "陵城区2024年政府总决算公开",
+      "publisher": "德州市陵城区财政局",
+      "url": "http://www.dzlc.gov.cn/n55189606/n55189618/n55189836/n55189838/c96680981/part/96680986.pdf"
+    },
+    "shandong-local-fiscal-final-371423-2024": {
+      "title": "庆云县2024年政府决算公开表",
+      "publisher": "庆云县财政局",
+      "url": "http://www.qingyun.gov.cn/n30398511/n37910774/n37915981/n37917589/n39212465/c96601900/part/96601905.pdf"
+    },
+    "shandong-local-fiscal-final-371424-2024": {
+      "title": "临邑县2024年财政总决算公开报表及说明",
+      "publisher": "临邑县财政局",
+      "url": "http://linyixian.gov.cn/n30334494/n38447929/n38447969/n38447954/n44334728/c95468115/part/95468120.pdf"
+    },
+    "shandong-local-fiscal-final-371425-2024": {
+      "title": "齐河县2024年度财政总决算报表",
+      "publisher": "齐河县财政局",
+      "url": "http://www.qihe.gov.cn/n30552226/n38238582/n38254893/n38612162/n40920469/c95885854/part/102079468.pdf"
+    },
+    "shandong-local-fiscal-final-371426-2024": {
+      "title": "2024年平原县政府决算",
+      "publisher": "平原县财政局",
+      "url": "http://www.zgpingyuan.gov.cn/n30446827/n38606119/n38606175/n38606177/n38607100/c96556570/part/96556575.pdf"
+    },
+    "shandong-local-fiscal-final-371428-2024": {
+      "title": "2024年武城县政府决算公开",
+      "publisher": "武城县财政局",
+      "url": "http://www.wucheng.gov.cn/n30667131/n41208002/n41208809/c96136963/part/96136968.pdf"
+    },
+    "shandong-local-fiscal-final-371481-2024": {
+      "title": "乐陵市2024年财政决算报表及有关情况说明",
+      "publisher": "乐陵市财政局",
+      "url": "http://www.laoling.gov.cn/n52006128/n52006285/n52007569/n52007777/n52007958/c95695234/content.html"
+    },
+    "shandong-local-fiscal-final-371482-2024": {
+      "title": "禹城市2024年度财政总决算报表及说明",
+      "publisher": "禹城市财政局",
+      "url": "http://www.yuchengshi.gov.cn/n54812908/n54813082/n62580286/c95607166/part/95607171.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 371402,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371402-2024",
+      "locator": "原表4、5，区本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 251503,
+      "taxRevenueWan": 156492,
+      "nonTaxRevenueWan": 95011,
+      "budgetExpenditureWan": 497651,
+      "taxGrowthPct": 3.4
+    },
+    {
+      "code": 371402,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371402-2024",
+      "locator": "原表1、2，全区，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 410057,
+      "taxRevenueWan": 315046,
+      "nonTaxRevenueWan": 95011,
+      "budgetExpenditureWan": 541145,
+      "taxGrowthPct": -0.8
+    },
+    {
+      "code": 371403,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371403-2024",
+      "locator": "表3、4，区本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 120081,
+      "taxRevenueWan": 55197,
+      "nonTaxRevenueWan": 64884,
+      "budgetExpenditureWan": 420346,
+      "taxGrowthPct": 22.83
+    },
+    {
+      "code": 371403,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371403-2024",
+      "locator": "表1、2，全区，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 148939,
+      "taxRevenueWan": 83996,
+      "nonTaxRevenueWan": 64943,
+      "budgetExpenditureWan": 444753,
+      "taxGrowthPct": 2.95
+    },
+    {
+      "code": 371422,
+      "year": 2024,
+      "source": "shandong-local-fiscal-execution-371422-2024",
+      "locator": "附表4、5，县本级，2024年执行数",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 76287,
+      "taxRevenueWan": 44344,
+      "nonTaxRevenueWan": 31943,
+      "budgetExpenditureWan": 344832
+    },
+    {
+      "code": 371422,
+      "year": 2024,
+      "source": "shandong-local-fiscal-execution-371422-2024",
+      "locator": "附表1、2，全县，2024年执行数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 118935,
+      "taxRevenueWan": 86992,
+      "nonTaxRevenueWan": 31943,
+      "budgetExpenditureWan": 375599
+    },
+    {
+      "code": 371423,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371423-2024",
+      "locator": "表3、4，县本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 76060,
+      "taxRevenueWan": 24783,
+      "nonTaxRevenueWan": 51277,
+      "budgetExpenditureWan": 260864,
+      "taxGrowthPct": -15.28
+    },
+    {
+      "code": 371423,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371423-2024",
+      "locator": "表1、2，全县，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 114420,
+      "taxRevenueWan": 63143,
+      "nonTaxRevenueWan": 51277,
+      "budgetExpenditureWan": 277907,
+      "taxGrowthPct": -14.52
+    },
+    {
+      "code": 371424,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371424-2024",
+      "locator": "表11、12，县本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 177517,
+      "taxRevenueWan": 106553,
+      "nonTaxRevenueWan": 70964,
+      "budgetExpenditureWan": 408015,
+      "taxGrowthPct": 1.38
+    },
+    {
+      "code": 371424,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371424-2024",
+      "locator": "表1、2，全县，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 212154,
+      "taxRevenueWan": 126131,
+      "nonTaxRevenueWan": 86023,
+      "budgetExpenditureWan": 430914,
+      "taxGrowthPct": -3.9
+    },
+    {
+      "code": 371425,
+      "year": 2023,
+      "source": "shandong-local-fiscal-final-371425-2024",
+      "locator": "表3、4，县级，2023年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 312615,
+      "taxRevenueWan": 213327,
+      "nonTaxRevenueWan": 99288,
+      "budgetExpenditureWan": 854240
+    },
+    {
+      "code": 371425,
+      "year": 2023,
+      "source": "shandong-local-fiscal-final-371425-2024",
+      "locator": "表1、2，全县，2023年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 363942,
+      "taxRevenueWan": 263072,
+      "nonTaxRevenueWan": 100870,
+      "budgetExpenditureWan": 885901
+    },
+    {
+      "code": 371425,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371425-2024",
+      "locator": "表3、4，县级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 308588,
+      "taxRevenueWan": 173035,
+      "nonTaxRevenueWan": 135553,
+      "budgetExpenditureWan": 665683,
+      "taxGrowthPct": -18.89
+    },
+    {
+      "code": 371425,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371425-2024",
+      "locator": "表1、2，全县，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 335989,
+      "taxRevenueWan": 199831,
+      "nonTaxRevenueWan": 136158,
+      "budgetExpenditureWan": 693084,
+      "taxGrowthPct": -24.04
+    },
+    {
+      "code": 371426,
+      "year": 2023,
+      "source": "shandong-local-fiscal-final-371426-2024",
+      "locator": "表3、4，县本级，2023年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 110048,
+      "taxRevenueWan": 71957,
+      "nonTaxRevenueWan": 38091,
+      "budgetExpenditureWan": 315881
+    },
+    {
+      "code": 371426,
+      "year": 2023,
+      "source": "shandong-local-fiscal-final-371426-2024",
+      "locator": "表1、2，全县，2023年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 128927,
+      "taxRevenueWan": 90376,
+      "nonTaxRevenueWan": 38551,
+      "budgetExpenditureWan": 338380
+    },
+    {
+      "code": 371426,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371426-2024",
+      "locator": "表3、4，县本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 117979,
+      "taxRevenueWan": 72731,
+      "nonTaxRevenueWan": 45248,
+      "budgetExpenditureWan": 365919,
+      "taxGrowthPct": 1.08
+    },
+    {
+      "code": 371426,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371426-2024",
+      "locator": "表1、2，全县，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 136697,
+      "taxRevenueWan": 91228,
+      "nonTaxRevenueWan": 45469,
+      "budgetExpenditureWan": 389293,
+      "taxGrowthPct": 0.94
+    },
+    {
+      "code": 371427,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371427-2024",
+      "locator": "表一、表二，公开财政报表第3、4图，全县，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 100435,
+      "taxRevenueWan": 60015,
+      "nonTaxRevenueWan": 40420,
+      "budgetExpenditureWan": 422796
+    },
+    {
+      "code": 371428,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371428-2024",
+      "locator": "表3、4，县本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 94835,
+      "taxRevenueWan": 45766,
+      "nonTaxRevenueWan": 49069,
+      "budgetExpenditureWan": 304507,
+      "taxGrowthPct": -15.59
+    },
+    {
+      "code": 371428,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371428-2024",
+      "locator": "表1、2，全县，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 111698,
+      "taxRevenueWan": 61887,
+      "nonTaxRevenueWan": 49811,
+      "budgetExpenditureWan": 321370,
+      "taxGrowthPct": -12.45
+    },
+    {
+      "code": 371481,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371481-2024",
+      "locator": "财政公开图表3、4，市本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 160350,
+      "taxRevenueWan": 94746,
+      "nonTaxRevenueWan": 65604,
+      "budgetExpenditureWan": 675536,
+      "taxGrowthPct": 9.5
+    },
+    {
+      "code": 371481,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371481-2024",
+      "locator": "财政公开图表1、2，全市，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 171965,
+      "taxRevenueWan": 106361,
+      "nonTaxRevenueWan": 65604,
+      "budgetExpenditureWan": 702620,
+      "taxGrowthPct": 8.6
+    },
+    {
+      "code": 371482,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371482-2024",
+      "locator": "表六、表七，市本级，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 210238,
+      "taxRevenueWan": 95031,
+      "nonTaxRevenueWan": 115207,
+      "budgetExpenditureWan": 441639,
+      "taxGrowthPct": 5.6,
+      "note": "市本级支出按表七本年支出合计，表九明细合计另列441640万元。"
+    },
+    {
+      "code": 371482,
+      "year": 2024,
+      "source": "shandong-local-fiscal-final-371482-2024",
+      "locator": "表一、表二，全市，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 266109,
+      "taxRevenueWan": 148076,
+      "nonTaxRevenueWan": 118033,
+      "budgetExpenditureWan": 465164,
+      "taxGrowthPct": -0.5
+    }
+  ]
+}

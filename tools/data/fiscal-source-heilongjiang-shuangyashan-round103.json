@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round103-jixian": {
+      "title": "2024年集贤县政府财政决算公开",
+      "publisher": "集贤县财政局",
+      "url": "http://www.jixian.gov.cn/jx/zfjs2024/202511/c07_239160.shtml"
+    },
+    "heilongjiang-round103-sifangtai": {
+      "title": "2024年四方台区政府财政决算公开",
+      "publisher": "四方台区财政局",
+      "url": "http://www.syssft.gov.cn/sft/sftjs2024/202510/c07_235929.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230521,
+      "year": 2024,
+      "source": "heilongjiang-round103-jixian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第13、14页，决算数列",
+      "budgetRevenueWan": 74686,
+      "taxRevenueWan": 20218,
+      "nonTaxRevenueWan": 54468,
+      "budgetExpenditureWan": 479759,
+      "note": "报告称全县一般公共预算，收支与同附件决算表一致。"
+    },
+    {
+      "code": 230505,
+      "year": 2024,
+      "source": "heilongjiang-round103-sifangtai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第14、15页，决算数列",
+      "budgetRevenueWan": 4217,
+      "taxRevenueWan": 2223,
+      "nonTaxRevenueWan": 1994,
+      "budgetExpenditureWan": 26577,
+      "note": "报告称全区一般公共预算，税收、非税和支出与同附件决算表一致；不采用表中异常同比列。"
+    }
+  ]
+}

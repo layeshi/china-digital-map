@@ -1,0 +1,366 @@
+{
+  "sources": {
+    "xinjiang-round180-alt-2023": {
+      "title": "阿勒泰市2023年政府决算",
+      "publisher": "阿勒泰市财政局",
+      "url": "https://www.alt.gov.cn/govxxgk/001091/2024-09-12/34450c73-9abd-43e3-ae85-81f0d210c285.html"
+    },
+    "xinjiang-round180-alt-2024": {
+      "title": "阿勒泰市2024年政府决算",
+      "publisher": "阿勒泰市财政局",
+      "url": "https://www.alt.gov.cn/govxxgk/001091/2025-09-16/81ec3775-360e-463c-a3f4-a31db1e09133.html"
+    },
+    "xinjiang-round180-alt-2025": {
+      "title": "阿勒泰市2025年政府决算",
+      "publisher": "阿勒泰市财政局",
+      "url": "https://www.alt.gov.cn/govxxgk/001091/2026-08-28/8af0643d-b4f4-40ee-8b2b-8d89a910e9f8.html"
+    },
+    "xinjiang-round180-brj-2023": {
+      "title": "布尔津县2023年政府决算",
+      "publisher": "布尔津县财政局",
+      "url": "https://www.brj.gov.cn/govxxgk/001003/2024-08-19/bd01f73b-fe96-4fc0-9547-36387f2fce74.html"
+    },
+    "xinjiang-round180-brj-2024": {
+      "title": "布尔津县2024年政府决算",
+      "publisher": "布尔津县财政局",
+      "url": "https://www.brj.gov.cn/govxxgk/001003/2025-08-13/52ee8dde-939d-406e-90e4-8b0d4b890653.html"
+    },
+    "xinjiang-round180-brj-2025": {
+      "title": "布尔津县2025年政府决算",
+      "publisher": "布尔津县财政局",
+      "url": "https://www.brj.gov.cn/govxxgk/001003/2026-09-08/b2736f05-5f22-467f-94c5-98a52694f681.html"
+    },
+    "xinjiang-round180-xjfhx-2023": {
+      "title": "福海县2023年政府决算",
+      "publisher": "福海县财政局",
+      "url": "https://www.xjfhx.gov.cn/govxxgk/001002/2024-09-02/b5340bd1-15ab-4275-bff5-2d582f2078d1.html"
+    },
+    "xinjiang-round180-xjfhx-2024": {
+      "title": "福海县2024年政府决算",
+      "publisher": "福海县财政局",
+      "url": "https://www.xjfhx.gov.cn/govxxgk/001002/2025-12-26/4dd99342-2439-4678-9f01-13cd93271b5a.html"
+    },
+    "xinjiang-round180-xjfhx-2025": {
+      "title": "福海县2025年政府决算",
+      "publisher": "福海县财政局",
+      "url": "https://www.xjfhx.gov.cn/govxxgk/001002/2026-09-15/92532f3f-237a-4836-b896-1a9e02635b26.html"
+    },
+    "xinjiang-round180-hbh-2023": {
+      "title": "哈巴河县2023年政府决算",
+      "publisher": "哈巴河县财政局",
+      "url": "https://www.hbh.gov.cn/govxxgk/001022/2024-10-08/ab18c6d4-77fa-48a6-91d8-c727a9b14952.html"
+    },
+    "xinjiang-round180-hbh-2024": {
+      "title": "哈巴河县2024年政府决算",
+      "publisher": "哈巴河县财政局",
+      "url": "https://www.hbh.gov.cn/govxxgk/001022/2025-09-29/5b4b336d-02a5-4525-a740-09d3091e0c63.html"
+    },
+    "xinjiang-round180-xjqh-2023": {
+      "title": "青河县2023年政府决算",
+      "publisher": "青河县财政局",
+      "url": "https://www.xjqh.gov.cn/govxxgk/001019/2024-10-11/aff633ac-ebd9-4ad6-81d3-f7d28516906d.html"
+    },
+    "xinjiang-round180-xjqh-2024": {
+      "title": "青河县2024年政府决算",
+      "publisher": "青河县财政局",
+      "url": "https://www.xjqh.gov.cn/govxxgk/001019/2025-08-11/cf290014-9500-4a55-8cf0-3a8079156b1a.html"
+    },
+    "xinjiang-round180-xjqh-2025": {
+      "title": "青河县2025年政府决算",
+      "publisher": "青河县财政局",
+      "url": "https://www.xjqh.gov.cn/govxxgk/001019/2026-10-21/9ccbeb75-8cf3-4c9e-a7ee-82327919a8ca.html"
+    },
+    "xinjiang-round180-jmn-2023": {
+      "title": "吉木乃县2023年政府决算",
+      "publisher": "吉木乃县财政局",
+      "url": "https://www.jmn.gov.cn/govxxgk/001002/2024-09-13/f23ecefe-52d2-498f-8944-6b61e4b44e65.html"
+    },
+    "xinjiang-round180-jmn-2024": {
+      "title": "吉木乃县2024年政府决算",
+      "publisher": "吉木乃县财政局",
+      "url": "https://www.jmn.gov.cn/govxxgk/001002/2025-11-06/6a76153e-9b5c-4bac-bd1c-afb253bd61cf.html"
+    },
+    "xinjiang-round180-jmn-2025": {
+      "title": "吉木乃县2025年政府决算",
+      "publisher": "吉木乃县财政局",
+      "url": "https://www.jmn.gov.cn/govxxgk/001002/2026-09-12/b6064219-4322-4128-b90f-48bac26df02b.html"
+    },
+    "xinjiang-round180-xjfy-2023": {
+      "title": "富蕴县2023年政府决算",
+      "publisher": "富蕴县财政局",
+      "url": "https://www.xjfy.gov.cn/govxxgk/001019/2024-09-30/2a82b527-8ce6-42c8-bf76-922b005ab8fd.html"
+    },
+    "xinjiang-round180-xjfy-2024": {
+      "title": "富蕴县2024年政府决算",
+      "publisher": "富蕴县财政局",
+      "url": "https://www.xjfy.gov.cn/govxxgk/001019/2025-09-10/0583e2ea-323d-4180-a055-920897a2c09d.html"
+    },
+    "xinjiang-round180-xjfy-2025": {
+      "title": "富蕴县2025年政府决算",
+      "publisher": "富蕴县财政局",
+      "url": "https://www.xjfy.gov.cn/govxxgk/001019/2026-09-18/494e972a-bccf-4244-af6c-8b7340d48c5e.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 654301,
+      "year": 2023,
+      "source": "xinjiang-round180-alt-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第20、22、24、34页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 61660,
+      "taxRevenueWan": 47611,
+      "nonTaxRevenueWan": 14049,
+      "budgetExpenditureWan": 416996
+    },
+    {
+      "code": 654301,
+      "year": 2024,
+      "source": "xinjiang-round180-alt-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第18、21、22、35页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 86765,
+      "taxRevenueWan": 50100,
+      "nonTaxRevenueWan": 36665,
+      "budgetExpenditureWan": 323229
+    },
+    {
+      "code": 654301,
+      "year": 2025,
+      "source": "xinjiang-round180-alt-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第17、20、22、36页",
+      "note": "采用同年同范围的地方一般公共预算收支。 2025年财政体制变化，使用上划自治区、地区后的县（市）级实际数。",
+      "budgetRevenueWan": 77559,
+      "taxRevenueWan": 39534,
+      "nonTaxRevenueWan": 38025,
+      "budgetExpenditureWan": 344191
+    },
+    {
+      "code": 654321,
+      "year": 2023,
+      "source": "xinjiang-round180-brj-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件第二部分一般公共预算收入及支出表",
+      "note": "县财政决算范围。喀纳斯景区管委会另有财政公开入口，地理全辖范围待核。",
+      "budgetRevenueWan": 34219,
+      "taxRevenueWan": 27428,
+      "nonTaxRevenueWan": 6791,
+      "budgetExpenditureWan": 259950
+    },
+    {
+      "code": 654321,
+      "year": 2024,
+      "source": "xinjiang-round180-brj-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算决算工作簿决算01表D5、D21、D40、H40",
+      "note": "县财政决算范围。喀纳斯景区管委会另有财政公开入口，地理全辖范围待核。",
+      "budgetRevenueWan": 60939,
+      "taxRevenueWan": 35947,
+      "nonTaxRevenueWan": 24992,
+      "budgetExpenditureWan": 271571
+    },
+    {
+      "code": 654321,
+      "year": 2025,
+      "source": "xinjiang-round180-brj-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算决算工作簿决算01表D5、D21、D40、H40",
+      "note": "县财政决算范围。喀纳斯景区管委会另有财政公开入口，地理全辖范围待核。 2025年财政体制变化，使用上划自治区、地区后的县（市）级实际数。",
+      "budgetRevenueWan": 63321,
+      "taxRevenueWan": 33977,
+      "nonTaxRevenueWan": 29344,
+      "budgetExpenditureWan": 263503
+    },
+    {
+      "code": 654323,
+      "year": 2023,
+      "source": "xinjiang-round180-xjfhx-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件报告一（一）、（二）",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 40286,
+      "taxRevenueWan": 26825,
+      "nonTaxRevenueWan": 13461,
+      "budgetExpenditureWan": 249046
+    },
+    {
+      "code": 654323,
+      "year": 2024,
+      "source": "xinjiang-round180-xjfhx-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第19、21、23、37页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 46878,
+      "taxRevenueWan": 34332,
+      "nonTaxRevenueWan": 12546,
+      "budgetExpenditureWan": 285657
+    },
+    {
+      "code": 654323,
+      "year": 2025,
+      "source": "xinjiang-round180-xjfhx-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第21、24、26、37页",
+      "note": "采用原表及正文收支平衡段一致的38978万元。正文收入分析段为54091万元，差异原因待核。",
+      "budgetRevenueWan": 38978,
+      "taxRevenueWan": 22443,
+      "nonTaxRevenueWan": 16535,
+      "budgetExpenditureWan": 222541
+    },
+    {
+      "code": 654324,
+      "year": 2023,
+      "source": "xinjiang-round180-hbh-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第17、19、20、33页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 67064,
+      "taxRevenueWan": 54200,
+      "nonTaxRevenueWan": 12864,
+      "budgetExpenditureWan": 255028
+    },
+    {
+      "code": 654324,
+      "year": 2024,
+      "source": "xinjiang-round180-hbh-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第17、19、20、29页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 75133,
+      "taxRevenueWan": 58553,
+      "nonTaxRevenueWan": 16580,
+      "budgetExpenditureWan": 240046
+    },
+    {
+      "code": 654325,
+      "year": 2023,
+      "source": "xinjiang-round180-xjqh-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第23、31、41、87页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 30035,
+      "taxRevenueWan": 20664,
+      "nonTaxRevenueWan": 9371,
+      "budgetExpenditureWan": 248764
+    },
+    {
+      "code": 654325,
+      "year": 2024,
+      "source": "xinjiang-round180-xjqh-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第22、24、26、39页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 38246,
+      "taxRevenueWan": 34043,
+      "nonTaxRevenueWan": 4203,
+      "budgetExpenditureWan": 191707
+    },
+    {
+      "code": 654325,
+      "year": 2025,
+      "source": "xinjiang-round180-xjqh-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第23、26、28、41页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 31987,
+      "taxRevenueWan": 21685,
+      "nonTaxRevenueWan": 10302,
+      "budgetExpenditureWan": 178140
+    },
+    {
+      "code": 654326,
+      "year": 2023,
+      "source": "xinjiang-round180-jmn-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第25、32、40、75页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 34459,
+      "taxRevenueWan": 8531,
+      "nonTaxRevenueWan": 25928,
+      "budgetExpenditureWan": 170155
+    },
+    {
+      "code": 654326,
+      "year": 2024,
+      "source": "xinjiang-round180-jmn-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第25、27、29页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 28685,
+      "taxRevenueWan": 15943,
+      "nonTaxRevenueWan": 12742,
+      "budgetExpenditureWan": 129187
+    },
+    {
+      "code": 654326,
+      "year": 2025,
+      "source": "xinjiang-round180-jmn-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第25、27、29页",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 42443,
+      "taxRevenueWan": 17810,
+      "nonTaxRevenueWan": 24633,
+      "budgetExpenditureWan": 151763
+    },
+    {
+      "code": 654322,
+      "year": 2023,
+      "source": "xinjiang-round180-xjfy-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第二部分一般公共预算收入及支出表",
+      "note": "采用同年同范围的地方一般公共预算收支。",
+      "budgetRevenueWan": 85267,
+      "taxRevenueWan": 59655,
+      "nonTaxRevenueWan": 25612,
+      "budgetExpenditureWan": 260814
+    },
+    {
+      "code": 654322,
+      "year": 2024,
+      "source": "xinjiang-round180-xjfy-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第28、31、33、49页",
+      "note": "采用县级决算原表；全县四项金额与官方统计公报一致。",
+      "budgetRevenueWan": 95793,
+      "taxRevenueWan": 66440,
+      "nonTaxRevenueWan": 29353,
+      "budgetExpenditureWan": 254711
+    },
+    {
+      "code": 654322,
+      "year": 2025,
+      "source": "xinjiang-round180-xjfy-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第二部分一般公共预算收入及支出表",
+      "note": "采用同年同范围的地方一般公共预算收支。 2025年财政体制变化，使用上划自治区、地区后的县（市）级实际数。",
+      "budgetRevenueWan": 75009,
+      "taxRevenueWan": 42395,
+      "nonTaxRevenueWan": 32614,
+      "budgetExpenditureWan": 270893
+    }
+  ]
+}

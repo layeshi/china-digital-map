@@ -1,0 +1,245 @@
+{
+  "sources": {
+    "xiangyang-xiangcheng24-fiscal-final-round25": {
+      "title": "襄城区2024年财政决算公开",
+      "publisher": "襄城区财政局",
+      "url": "http://www.xyxcq.gov.cn/czxx/zfyjgk/202510/t20251015_3893134.shtml"
+    },
+    "xiangyang-fancheng24-fiscal-final-round25": {
+      "title": "樊城区2024年度财政决算公开",
+      "publisher": "樊城区财政局",
+      "url": "http://www.fc.gov.cn/gk/xxgkml/czzj/czyjs/xysfcqzf/202509/t20250915_3910782.html"
+    },
+    "xiangyang-xiangzhou24-fiscal-final-round25": {
+      "title": "襄州区2024年政府决算",
+      "publisher": "襄州区财政局",
+      "url": "http://www.xyxz.gov.cn/zwgk/fdzdgknr/czzj/czyjs/xzqrmzf/202509/t20250909_3874514.shtml"
+    },
+    "xiangyang-nanzhangreport24-fiscal-final-round25": {
+      "title": "关于南漳县2024年本级财政决算和2025年上半年预算执行情况的报告",
+      "publisher": "南漳县财政局",
+      "url": "http://www.hbnz.gov.cn/bmxz/bm/czj/fdzdgk/czgk/czyjs/202509/t20250912_3877166.shtml"
+    },
+    "xiangyang-gucheng24-fiscal-final-round25": {
+      "title": "谷城县2024年决算信息公开",
+      "publisher": "谷城县财政局",
+      "url": "http://www.hbgucheng.gov.cn/xxgk/xxgkml/czzj/czyjs/xjzf/202508/t20250827_3867050.shtml"
+    },
+    "xiangyang-baokangreport24-fiscal-final-round25": {
+      "title": "关于保康县2024年财政决算（草案）的报告",
+      "publisher": "保康县财政局",
+      "url": "https://www.baokang.gov.cn/xxgk/xxgkml/czzj/czyjs/bkxrmzf/202510/t20251010_3890629.shtml"
+    },
+    "xiangyang-baokang25-fiscal-final-round25": {
+      "title": "保康县2025年政府决算草案",
+      "publisher": "保康县财政局",
+      "url": "https://www.baokang.gov.cn/xxgk/xxgkml/czzj/czyjs/bkxrmzf/202610/t20261009_4069527.shtml"
+    },
+    "xiangyang-laohekou24-fiscal-final-round25": {
+      "title": "老河口市2024年市本级财政决算公开目录",
+      "publisher": "老河口市财政局",
+      "url": "http://www.lhk.gov.cn/zwgk/gkml/czzj/zfyjs/202510/t20251029_3900234.shtml"
+    },
+    "xiangyang-zaoyang24-fiscal-final-round25": {
+      "title": "枣阳市本级2024年财政决算和2025年上半年预算执行情况的报告",
+      "publisher": "枣阳市财政局",
+      "url": "http://www.zyzf.gov.cn/zwgk/xxgkml/czzj/czyjs/zysrmzf/202510/t20251009_3888846.html"
+    },
+    "xiangyang-yicheng24-fiscal-final-round25": {
+      "title": "宜城市关于2024年市级决算（草案）的报告",
+      "publisher": "宜城市财政局",
+      "url": "http://www.ych.gov.cn/xxgk/xxgkml/czzj/czyjs/ycsrmzf/202511/t20251104_3903379.shtml"
+    },
+    "xiangyang-yicheng25-fiscal-final-round25": {
+      "title": "宜城市人民政府关于2025年市级决算和2026年上半年预算执行情况的报告",
+      "publisher": "宜城市财政局",
+      "url": "http://www.ych.gov.cn/xxgk/xxgkml/czzj/czyjs/ycsrmzf/202610/t20261009_4069279.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 420602,
+      "year": 2024,
+      "source": "xiangyang-xiangcheng24-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一报告第一部分及附件二表一、二",
+      "note": "襄城区财政范围；鱼梁洲经济开发区财政另报。",
+      "budgetRevenueWan": 140339,
+      "taxRevenueWan": 99265,
+      "nonTaxRevenueWan": 41074,
+      "budgetExpenditureWan": 234868,
+      "taxGrowthPct": -19.0
+    },
+    {
+      "code": 420602,
+      "year": 2024,
+      "source": "xiangyang-xiangcheng24-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "襄城区政府决算表一、二与鱼梁洲经济开发区政府决算表一、二同名决算项相加",
+      "note": "鱼梁洲为单列财政的开发区，其正式行政区划属襄城区。开发区决算：http://ylz.xiangyang.gov.cn/zwgk/zwgkml/czzj/ysjs/202509/t20250909_3874851.shtml。民政局行政区划说明：http://mzj.xiangyang.gov.cn/zwgk/gkml/ghjh/202302/t20230221_3147910.shtml。",
+      "budgetRevenueWan": 145145,
+      "taxRevenueWan": 103879,
+      "nonTaxRevenueWan": 41266,
+      "budgetExpenditureWan": 247372,
+      "budgetRevenueMethod": "sum_of_territorial_components",
+      "taxRevenueMethod": "sum_of_territorial_components",
+      "nonTaxRevenueMethod": "sum_of_territorial_components",
+      "budgetExpenditureMethod": "sum_of_territorial_components"
+    },
+    {
+      "code": 420606,
+      "year": 2024,
+      "source": "xiangyang-fancheng24-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一报告第一部分区本级、附件二预算收入表",
+      "note": "区级决算口径。襄阳高新区财政单列，托管的樊城区与襄州区片区未在高新区税额中分别列出。",
+      "budgetRevenueWan": 202035,
+      "taxRevenueWan": 180133,
+      "nonTaxRevenueWan": 21902,
+      "budgetExpenditureWan": 288692
+    },
+    {
+      "code": 420607,
+      "year": 2024,
+      "source": "xiangyang-xiangzhou24-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "正文第一部分及附件一般公共预算收入、支出决算表",
+      "note": "区级决算口径。襄阳年鉴将东津新区及襄阳高新区另列，高新区跨樊城、襄州托管。",
+      "budgetRevenueWan": 274930,
+      "taxRevenueWan": 191627,
+      "nonTaxRevenueWan": 83303,
+      "budgetExpenditureWan": 792832
+    },
+    {
+      "code": 420624,
+      "year": 2024,
+      "source": "xiangyang-nanzhangreport24-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告第一部分含镇区的全县决算；收入分项与决算目录下独立收入表一致",
+      "note": "报告明确收入175057万元含镇区，收入分项按报告同比。支出比年鉴汇总值高1万元。",
+      "budgetRevenueWan": 175057,
+      "taxRevenueWan": 115354,
+      "nonTaxRevenueWan": 59703,
+      "budgetExpenditureWan": 592699,
+      "taxGrowthPct": 9.5
+    },
+    {
+      "code": 420625,
+      "year": 2024,
+      "source": "xiangyang-gucheng24-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年谷城县政府决算表格》表一、二，决算数",
+      "note": "同一发布页的工作簿全县列与县级报告一致。年鉴收入、支出分别高1万元和2万元。",
+      "budgetRevenueWan": 178639,
+      "taxRevenueWan": 125069,
+      "nonTaxRevenueWan": 53570,
+      "budgetExpenditureWan": 619616
+    },
+    {
+      "code": 420625,
+      "year": 2024,
+      "source": "xiangyang-gucheng24-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年谷城县政府决算表格》表三、四，决算数",
+      "budgetRevenueWan": 121023,
+      "taxRevenueWan": 72125,
+      "nonTaxRevenueWan": 48898,
+      "budgetExpenditureWan": 573237
+    },
+    {
+      "code": 420626,
+      "year": 2024,
+      "source": "xiangyang-baokangreport24-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "正文第一部分县本级及附件收入、支出决算表",
+      "note": "县财政报告采用县本级；全县年鉴收入高1万元，支出相同。",
+      "budgetRevenueWan": 113259,
+      "taxRevenueWan": 87330,
+      "nonTaxRevenueWan": 25929,
+      "budgetExpenditureWan": 442020,
+      "taxGrowthPct": 19.09
+    },
+    {
+      "code": 420626,
+      "year": 2025,
+      "source": "xiangyang-baokang25-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算草案一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 161921,
+      "taxRevenueWan": 98113,
+      "nonTaxRevenueWan": 63808,
+      "budgetExpenditureWan": 410104
+    },
+    {
+      "code": 420682,
+      "year": 2024,
+      "source": "xiangyang-laohekou24-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年老河口市本级决算草案》附表1、3，收入、支出决算总表",
+      "note": "全市及市本级决算表披露相同金额。全市统计公报按亿元精度列税收12.77亿元。",
+      "budgetRevenueWan": 188238,
+      "taxRevenueWan": 127662,
+      "nonTaxRevenueWan": 60576,
+      "budgetExpenditureWan": 639777
+    },
+    {
+      "code": 420683,
+      "year": 2024,
+      "source": "xiangyang-zaoyang24-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2决算草案，2024全市一般收入、2024全市一般支出",
+      "budgetRevenueWan": 336150,
+      "taxRevenueWan": 216534,
+      "nonTaxRevenueWan": 119616,
+      "budgetExpenditureWan": 831735
+    },
+    {
+      "code": 420683,
+      "year": 2024,
+      "source": "xiangyang-zaoyang24-fiscal-final-round25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "正文第一部分市本级及附件2市级一般收入表和市直支出表",
+      "budgetRevenueWan": 234121,
+      "taxRevenueWan": 117413,
+      "nonTaxRevenueWan": 116708,
+      "budgetExpenditureWan": 731209
+    },
+    {
+      "code": 420684,
+      "year": 2024,
+      "source": "xiangyang-yicheng24-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "正文第一部分全市收支，附件一般公共预算收支决算总表",
+      "note": "全市一般公共预算总收入分类的本级收入即当地收入，决算工作簿与正文相同。",
+      "budgetRevenueWan": 182985,
+      "taxRevenueWan": 126939,
+      "nonTaxRevenueWan": 56046,
+      "budgetExpenditureWan": 627287
+    },
+    {
+      "code": 420684,
+      "year": 2025,
+      "source": "xiangyang-yicheng25-fiscal-final-round25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "正文第一部分及附件一般公共预算收支决算总表",
+      "budgetRevenueWan": 198308,
+      "taxRevenueWan": 127919,
+      "nonTaxRevenueWan": 70389,
+      "budgetExpenditureWan": 592999
+    }
+  ]
+}

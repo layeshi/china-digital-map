@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round58-hanshan": {
+      "title": "2024年邯山区财政决算公开",
+      "publisher": "邯郸市邯山区财政局",
+      "url": "http://www.hdhs.gov.cn/ztlm/czyjs/zfjs/202603/t20260320_2194585.html"
+    },
+    "hebei-round58-fuxing": {
+      "title": "邯郸市复兴区2024年财政总决算相关公开",
+      "publisher": "邯郸市复兴区财政局",
+      "url": "http://www.hdfx.gov.cn/ztzl/czyjs/zfjs/202511/t20251114_2168264.html"
+    },
+    "hebei-round58-yongnian": {
+      "title": "邯郸市永年区人民政府2024年财政决算公开",
+      "publisher": "邯郸市永年区财政局",
+      "url": "https://www.hdyn.gov.cn/doc/2025/10/16/142967.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130402,
+      "year": 2024,
+      "source": "hebei-round58-hanshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年财政决算公开》§1、§2，决算数列，图像PDF第5–6页",
+      "budgetRevenueWan": 167333,
+      "taxRevenueWan": 112752,
+      "nonTaxRevenueWan": 54581,
+      "budgetExpenditureWan": 232879,
+      "note": "图像表已目视核对，本级收入及支出；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130404,
+      "year": 2024,
+      "source": "hebei-round58-fuxing",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开附件§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 192192,
+      "taxRevenueWan": 129820,
+      "nonTaxRevenueWan": 62372,
+      "budgetExpenditureWan": 235624,
+      "note": "收入及支出合计明确标注本级；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130408,
+      "year": 2024,
+      "source": "hebei-round58-yongnian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024财政总决算公开》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 204030,
+      "taxRevenueWan": 127248,
+      "nonTaxRevenueWan": 76782,
+      "budgetExpenditureWan": 478196,
+      "note": "收入和支出表明确标注区本级；收入和支出与河北统计年鉴对应地区行一致。"
+    }
+  ]
+}

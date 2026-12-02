@@ -1,0 +1,81 @@
+{
+  "sources": {
+    "xinjiang-round179-tianshan-2023": {
+      "title": "天山区2023年国民经济和社会发展统计公报",
+      "publisher": "天山区统计局",
+      "url": "http://www.xjtsq.gov.cn/__local/7/12/E5/1E80244BF5F5236BA140972750D_38ADA352_BB79E.pdf"
+    },
+    "xinjiang-round179-tianshan-2024": {
+      "title": "天山区2024年国民经济和社会发展统计公报",
+      "publisher": "天山区统计局",
+      "url": "http://www.xjtsq.gov.cn/__local/E/03/87/D2C7B8584A7BC69B29D2B4E5BC5_DC90FA84_A76A8.pdf"
+    },
+    "xinjiang-round179-midong-2024": {
+      "title": "米东区2024年财政预算执行情况",
+      "publisher": "米东区财政局",
+      "url": "http://www.xjmd.gov.cn/P/C/30608.htm"
+    },
+    "xinjiang-round179-midong-2025": {
+      "title": "米东区2025年政府决算公开",
+      "publisher": "米东区财政局",
+      "url": "http://www.xjmd.gov.cn/P/C/34440.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 650102,
+      "year": 2023,
+      "source": "xinjiang-round179-tianshan-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第6、7页，财政和税收",
+      "note": "公报全区数据，精度为0.01亿元。",
+      "roundingWan": 50,
+      "budgetRevenueWan": 444200,
+      "taxRevenueWan": 426700,
+      "nonTaxRevenueWan": 17500,
+      "budgetExpenditureWan": 384200
+    },
+    {
+      "code": 650102,
+      "year": 2024,
+      "source": "xinjiang-round179-tianshan-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第7页，七、财政和税收",
+      "note": "公报正文和封面为2024，文件PDF属性标题沿用2023。财政决算原表待查，原文精度0.01亿元。",
+      "roundingWan": 50,
+      "budgetRevenueWan": 490900,
+      "taxRevenueWan": 465400,
+      "nonTaxRevenueWan": 25500,
+      "budgetExpenditureWan": 450700
+    },
+    {
+      "code": 650109,
+      "year": 2024,
+      "source": "xinjiang-round179-midong-2024",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2025年政府预算公开附件PDF第4页，2024年一般公共预算执行情况",
+      "note": "取报告全年执行段，表1的2024列是预算数。原文精度0.01亿元；2025决算报告同比基数与此执行数不符，待查2024终稿及跨年口径。",
+      "roundingWan": 50,
+      "budgetRevenueWan": 398800,
+      "taxRevenueWan": 300900,
+      "nonTaxRevenueWan": 97900,
+      "budgetExpenditureWan": 307000
+    },
+    {
+      "code": 650109,
+      "year": 2025,
+      "source": "xinjiang-round179-midong-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "区级财政总决算PDF第13、26、39、88页",
+      "note": "封面、标题和详细附表均为2025年，正文首段误写2024；跨年同比基数与2024全年执行数有差异。",
+      "budgetRevenueWan": 348478,
+      "taxRevenueWan": 229281,
+      "nonTaxRevenueWan": 119197,
+      "budgetExpenditureWan": 510910
+    }
+  ]
+}

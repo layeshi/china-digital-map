@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "liaoning-round169-donggang": {
+      "title": "2024年东港市国民经济和社会发展统计公报",
+      "publisher": "东港市统计局",
+      "url": "https://files.dandong.gov.cn/files/ueditor/DGSZF/jsp/upload/file/20250529/1748479809376033724.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 210681,
+      "year": 2024,
+      "source": "liaoning-round169-donggang",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第9页，八、财政、金融",
+      "budgetRevenueWan": 205000,
+      "taxRevenueWan": 93000,
+      "nonTaxRevenueWan": 112000,
+      "budgetExpenditureWan": 481000,
+      "roundingWan": 500,
+      "note": "公报全市一般公共预算收入20.5亿元、其中税收9.3亿元、非税11.2亿元，支出48.1亿元。原文0.1亿元精度，注明原文税占比45.2%，四舍五入金额计算值有轻微差异。"
+    }
+  ]
+}

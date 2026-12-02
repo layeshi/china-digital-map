@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "chengdu-jinjiang-2024-finance-final": {
+      "title": "锦江区2024年一般公共预算财政决算及附表",
+      "publisher": "锦江区财政局",
+      "url": "https://www.cdjinjiang.gov.cn/jjq/c134441/2025-11/24/content_1d92b09bbdae48b9b879a19830f0d356.shtml"
+    },
+    "chengdu-jinniu-2024-finance-final": {
+      "title": "金牛区2024年一般公共预算财政决算及附表",
+      "publisher": "金牛区财政局",
+      "url": "https://www.jinniu.gov.cn/gkml/uploadfiles/1607625546202722304/1432725972871806976%E6%88%90%E9%83%BD%E5%B8%82%E9%87%91%E7%89%9B%E5%8C%BA2024%E5%B9%B4%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80%E5%A5%97%E8%A1%A8.pdf"
+    },
+    "chengdu-wuhou-2024-finance-final": {
+      "title": "武侯区2024年一般公共预算财政决算及附表",
+      "publisher": "武侯区财政局",
+      "url": "http://www.cdwh.gov.cn/wuhou/c110490/2025-11/05/content_c51be35957394738b5eebca1f111802d.shtml"
+    },
+    "chengdu-chenghua-2024-finance-final": {
+      "title": "成华区2024年一般公共预算财政决算及附表",
+      "publisher": "成华区财政局",
+      "url": "https://www.chenghua.gov.cn/chqrmzf/c116145/2025-09/30/ca3d843f23134dde88216bdd273cee86/files/e2b16f0988134926ba9d98baa7dfa4ac.pdf"
+    },
+    "chengdu-xindu-2024-finance-final": {
+      "title": "新都区2024年一般公共预算财政决算及附表",
+      "publisher": "新都区财政局",
+      "url": "https://www.xindu.gov.cn/xdqzfmhwz/c140121/2025-10/10/content_3a93599c1a5b462bb705f38eb0268bc1.shtml"
+    },
+    "chengdu-wenjiang-2024-finance-final": {
+      "title": "温江区2024年一般公共预算财政决算及附表",
+      "publisher": "温江区财政局",
+      "url": "https://www.wenjiang.gov.cn/wjqrmzf/c177090/2025-11/10/8fa063d58938480387b640bf8c466871/files/2c180efd16fd460f9d11df5576f3bb33.pdf"
+    },
+    "chengdu-shuangliu-2024-finance-final": {
+      "title": "双流区2024年一般公共预算财政决算及附表",
+      "publisher": "双流区财政局",
+      "url": "https://www.shuangliu.gov.cn/slqrmzf/c173732/2025-09/30/dbfcd6a65e1344cf9736ab119059c095/files/2e85b532278f4987af6ccb905fe829a6.pdf"
+    },
+    "chengdu-pengzhou-2024-finance-final": {
+      "title": "彭州市2024年一般公共预算财政决算及附表",
+      "publisher": "彭州市财政局",
+      "url": "https://www.pengzhou.gov.cn/pzs/c114250/2025-09/17/d59320edf7e9441ba62d0b6c13462682/files/f36adb9b87ca49a3be05467698ae93d7.pdf"
+    },
+    "chengdu-qionglai-2024-finance-final": {
+      "title": "邛崃市2024年一般公共预算财政决算及附表",
+      "publisher": "邛崃市财政局",
+      "url": "https://www.qionglai.gov.cn/qlsgzxxw/c107985/2025-09/15/content_3c0e63883afe4922923db8ad2ede2ac3.shtml"
+    },
+    "chengdu-chongzhou-2024-finance-final": {
+      "title": "崇州市2024年一般公共预算财政决算及附表",
+      "publisher": "崇州市财政局",
+      "url": "https://www.chongzhou.gov.cn/chongzhou/c141430/2025-10/23/content_9bd3ee3ebd2e42879e5a3250450f3704.shtml"
+    },
+    "chengdu-jianyang-2024-finance-final": {
+      "title": "简阳市2024年一般公共预算财政决算及附表",
+      "publisher": "简阳市财政局",
+      "url": "https://www.scjy.gov.cn/jianyang/c147688/2025-11/10/content_74214a6e0375424aa7e6418e2287c2cb.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 510104,
+      "year": 2024,
+      "source": "chengdu-jinjiang-2024-finance-final",
+      "locator": "公开目录附件1收入决算表及附件3收支决算平衡表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 957345,
+      "taxRevenueWan": 821305,
+      "nonTaxRevenueWan": 136040,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。",
+      "budgetExpenditureWan": 713958
+    },
+    {
+      "code": 510106,
+      "year": 2024,
+      "source": "chengdu-jinniu-2024-finance-final",
+      "locator": "政府决算公开套表，第一张收入决算表与第二张支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 850750,
+      "taxRevenueWan": 635444,
+      "nonTaxRevenueWan": 215306,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。",
+      "budgetExpenditureWan": 848154
+    },
+    {
+      "code": 510107,
+      "year": 2024,
+      "source": "chengdu-wuhou-2024-finance-final",
+      "locator": "决算附件1收入表及附件3收支决算平衡表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 1119950,
+      "taxRevenueWan": 943465,
+      "nonTaxRevenueWan": 176485,
+      "note": "按当地财政公开件的区市政府财政范围收录。四川省年鉴对应区市的地方预算收入另有更大全辖值。",
+      "budgetExpenditureWan": 903961
+    },
+    {
+      "code": 510108,
+      "year": 2024,
+      "source": "chengdu-chenghua-2024-finance-final",
+      "locator": "成华区决算报表第1、2表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 626754,
+      "taxRevenueWan": 530392,
+      "nonTaxRevenueWan": 96362,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。",
+      "budgetExpenditureWan": 805950
+    },
+    {
+      "code": 510114,
+      "year": 2024,
+      "source": "chengdu-xindu-2024-finance-final",
+      "locator": "全区一般公共预算收入决算表及收支决算平衡表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 700533,
+      "taxRevenueWan": 514777,
+      "nonTaxRevenueWan": 185756,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。",
+      "budgetExpenditureWan": 963146
+    },
+    {
+      "code": 510115,
+      "year": 2024,
+      "source": "chengdu-wenjiang-2024-finance-final",
+      "locator": "温江区区级一般公共预算收入决算表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 589262,
+      "taxRevenueWan": 420436,
+      "nonTaxRevenueWan": 168826,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。"
+    },
+    {
+      "code": 510116,
+      "year": 2024,
+      "source": "chengdu-shuangliu-2024-finance-final",
+      "locator": "决算说明第1至3页，区级收入各税种与非税科目、区级支出段",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 1051111,
+      "taxRevenueWan": 840872,
+      "nonTaxRevenueWan": 210239,
+      "note": "按当地财政公开件的区市政府财政范围收录。四川省年鉴对应区市的地方预算收入另有更大全辖值。 决算说明列出的14项税收和7项非税收入加总等于区级一般公共预算收入合计。",
+      "budgetExpenditureWan": 1570707,
+      "taxRevenueMethod": "sum_of_published_tax_items",
+      "nonTaxRevenueMethod": "sum_of_published_non_tax_items"
+    },
+    {
+      "code": 510182,
+      "year": 2024,
+      "source": "chengdu-pengzhou-2024-finance-final",
+      "locator": "彭州市一般公共预算收入决算表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 428500,
+      "taxRevenueWan": 275902,
+      "nonTaxRevenueWan": 152598,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。"
+    },
+    {
+      "code": 510183,
+      "year": 2024,
+      "source": "chengdu-qionglai-2024-finance-final",
+      "locator": "决算附表1一般公共预算收入决算表及附表3一般公共预算收支决算平衡表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 372863,
+      "taxRevenueWan": 168656,
+      "nonTaxRevenueWan": 204207,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。",
+      "budgetExpenditureWan": 669253
+    },
+    {
+      "code": 510184,
+      "year": 2024,
+      "source": "chengdu-chongzhou-2024-finance-final",
+      "locator": "财政决算报告第一部分及附表1一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 383247,
+      "taxRevenueWan": 204371,
+      "nonTaxRevenueWan": 178876,
+      "note": "决算公开财政范围与四川统计年鉴2025对应的区（市）行数值相符。",
+      "budgetExpenditureWan": 637150
+    },
+    {
+      "code": 510185,
+      "year": 2024,
+      "source": "chengdu-jianyang-2024-finance-final",
+      "locator": "财政决算公开目录第2、3项，地方一般公共预算收支决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 381619,
+      "taxRevenueWan": 181378,
+      "nonTaxRevenueWan": 200241,
+      "note": "按当地财政公开件的区市政府财政范围收录。四川省年鉴对应区市的地方预算收入另有更大全辖值。",
+      "budgetExpenditureWan": 757956
+    }
+  ]
+}

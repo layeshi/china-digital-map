@@ -1,0 +1,177 @@
+{
+  "sources": {
+    "yunnan-round38-baoshan-longyang": {
+      "title": "隆阳区2024年地方财政决算报告及公开表",
+      "publisher": "隆阳区财政局",
+      "url": "https://www.longyang.gov.cn/info/2940/14026959.htm"
+    },
+    "yunnan-round38-baoshan-shidian": {
+      "title": "施甸县2024年地方财政决算报告及公开表",
+      "publisher": "施甸县财政局",
+      "url": "https://www.shidian.gov.cn/info/4165/3738313.htm"
+    },
+    "yunnan-round38-baoshan-longling": {
+      "title": "龙陵县2024年地方财政决算报告及公开表",
+      "publisher": "龙陵县财政局",
+      "url": "https://www.longling.gov.cn/info/8654/4294199.htm"
+    },
+    "yunnan-round38-baoshan-changning": {
+      "title": "昌宁县2024年地方财政决算报告及公开表",
+      "publisher": "昌宁县财政局",
+      "url": "https://www.yncn.gov.cn/info/4265/9249760.htm"
+    },
+    "yunnan-round38-baoshan-tengchong": {
+      "title": "腾冲市2024年地方财政决算报告及公开表",
+      "publisher": "腾冲市财政局",
+      "url": "https://www.tengchong.gov.cn/info/10239/5743853.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 530502,
+      "year": 2024,
+      "source": "yunnan-round38-baoshan-longyang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的决算数列",
+      "budgetRevenueWan": 161327,
+      "taxRevenueWan": 123065,
+      "nonTaxRevenueWan": 38262,
+      "budgetExpenditureWan": 606485
+    },
+    {
+      "code": 530502,
+      "year": 2023,
+      "source": "yunnan-round38-baoshan-longyang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的上年决算数列",
+      "budgetRevenueWan": 160482,
+      "taxRevenueWan": 112187,
+      "nonTaxRevenueWan": 48295,
+      "budgetExpenditureWan": 589990
+    },
+    {
+      "code": 530521,
+      "year": 2024,
+      "source": "yunnan-round38-baoshan-shidian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的决算数列",
+      "budgetRevenueWan": 40846,
+      "taxRevenueWan": 26071,
+      "nonTaxRevenueWan": 14775,
+      "budgetExpenditureWan": 276666
+    },
+    {
+      "code": 530521,
+      "year": 2023,
+      "source": "yunnan-round38-baoshan-shidian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的上年决算数列",
+      "budgetRevenueWan": 55076,
+      "taxRevenueWan": 27321,
+      "nonTaxRevenueWan": 27755,
+      "budgetExpenditureWan": 298544
+    },
+    {
+      "code": 530523,
+      "year": 2024,
+      "source": "yunnan-round38-baoshan-longling",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的决算数列",
+      "budgetRevenueWan": 65887,
+      "taxRevenueWan": 34251,
+      "nonTaxRevenueWan": 31636,
+      "budgetExpenditureWan": 305071
+    },
+    {
+      "code": 530523,
+      "year": 2023,
+      "source": "yunnan-round38-baoshan-longling",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的上年决算数列",
+      "budgetRevenueWan": 74236,
+      "taxRevenueWan": 51944,
+      "nonTaxRevenueWan": 22292,
+      "budgetExpenditureWan": 339805
+    },
+    {
+      "code": 530524,
+      "year": 2024,
+      "source": "yunnan-round38-baoshan-changning",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的决算数列",
+      "budgetRevenueWan": 65491,
+      "taxRevenueWan": 32088,
+      "nonTaxRevenueWan": 33403,
+      "budgetExpenditureWan": 321066
+    },
+    {
+      "code": 530524,
+      "year": 2023,
+      "source": "yunnan-round38-baoshan-changning",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的上年决算数列",
+      "budgetRevenueWan": 86842,
+      "taxRevenueWan": 63245,
+      "nonTaxRevenueWan": 23597,
+      "budgetExpenditureWan": 320998
+    },
+    {
+      "code": 530581,
+      "year": 2024,
+      "source": "yunnan-round38-baoshan-tengchong",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的决算数列",
+      "budgetRevenueWan": 176269,
+      "taxRevenueWan": 106839,
+      "nonTaxRevenueWan": 69430,
+      "budgetExpenditureWan": 633070
+    },
+    {
+      "code": 530581,
+      "year": 2023,
+      "source": "yunnan-round38-baoshan-tengchong",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1和支出决算表2的上年决算数列",
+      "budgetRevenueWan": 172813,
+      "taxRevenueWan": 102499,
+      "nonTaxRevenueWan": 70314,
+      "budgetExpenditureWan": 604198
+    },
+    {
+      "code": 530502,
+      "year": 2024,
+      "source": "yunnan-round38-baoshan-longyang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件表5和表6区本级决算数列",
+      "budgetRevenueWan": 152871,
+      "taxRevenueWan": 115041,
+      "nonTaxRevenueWan": 37830,
+      "budgetExpenditureWan": 601566,
+      "note": "区本级表不含云南保山产业园区；全区表与区本级和园区决算逐项相加相等。"
+    },
+    {
+      "code": 530502,
+      "year": 2023,
+      "source": "yunnan-round38-baoshan-longyang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件表5和表6区本级上年决算数列",
+      "budgetRevenueWan": 151279,
+      "taxRevenueWan": 103430,
+      "nonTaxRevenueWan": 47849,
+      "budgetExpenditureWan": 559077,
+      "note": "区本级表不含云南保山产业园区；全区表与区本级和园区决算逐项相加相等。"
+    }
+  ]
+}

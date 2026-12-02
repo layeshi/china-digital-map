@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "anhui-round288-xz2023": {
+      "url": "https://www.xuanzhou.gov.cn/OpennessContent/show/3389383.html",
+      "publisher": "宣城市宣州区财政局",
+      "title": "关于宣州区2023年财政决算草案的报告"
+    },
+    "anhui-round288-xz2024": {
+      "url": "https://www.xuanzhou.gov.cn/OpennessContent/show/3843333.html",
+      "publisher": "宣城市宣州区财政局",
+      "title": "宣州区2024年区级决算表及说明"
+    },
+    "anhui-round288-xz2025": {
+      "url": "https://www.xuanzhou.gov.cn/OpennessContent/show/3832087.html",
+      "publisher": "宣城市宣州区财政局",
+      "title": "宣州区2025年区级决算表及说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 341802,
+      "year": 2023,
+      "source": "anhui-round288-xz2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报告第1页第一部分（一），全区一般公共预算收支",
+      "note": "区级财政汇总，按报告原列0.01亿元折算。区本级收入和支出另列。市级经开区及市现代服务业产业园单列，行政辖区完整合并范围待核。",
+      "taxRevenueWan": 205200,
+      "nonTaxRevenueWan": 130500,
+      "budgetRevenueWan": 335700,
+      "budgetExpenditureWan": 648200,
+      "roundingWan": 100
+    },
+    {
+      "code": 341802,
+      "year": 2024,
+      "source": "anhui-round288-xz2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第1、7页，区级一般公共预算收支决算数",
+      "note": "区级财政汇总，与区人大决算报告全区段落一致。本级收入另列，未用其与区级总支出拼接。市级经开区及市现代服务业产业园单列，行政辖区完整合并范围待核。",
+      "taxRevenueWan": 197574,
+      "nonTaxRevenueWan": 112101,
+      "budgetRevenueWan": 309675,
+      "budgetExpenditureWan": 606356
+    },
+    {
+      "code": 341802,
+      "year": 2025,
+      "source": "anhui-round288-xz2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第1、7页，区级一般公共预算收支决算数",
+      "note": "采用区级财政汇总决算数，含市本级下划企业收入。报告另列剔除下划企业的可比税额19.17亿元及收入31.37亿元。市级经开区及市现代服务业产业园单列，行政辖区完整合并范围待核。",
+      "taxRevenueWan": 212286,
+      "nonTaxRevenueWan": 122751,
+      "budgetRevenueWan": 335037,
+      "budgetExpenditureWan": 606731
+    }
+  ]
+}

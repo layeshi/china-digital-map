@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "heilongjiang-round93-beilin": {
+      "title": "2024年北林区政府财政决算公开",
+      "publisher": "北林区财政局",
+      "url": "https://www.hljbeilin.gov.cn/bl/zfjs/202508/c12_215260.shtml"
+    },
+    "heilongjiang-round93-zhaodong": {
+      "title": "2024年肇东市政府财政决算公开",
+      "publisher": "肇东市财政局",
+      "url": "https://www.hljzhaodong.gov.cn/zd/c61/202509/c12_218193.shtml"
+    },
+    "heilongjiang-round93-suiling": {
+      "title": "2024年绥棱县政府财政决算公开",
+      "publisher": "绥棱县财政局",
+      "url": "https://www.suiling.gov.cn/sl/czyjsgk/202512/c12_222914.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231202,
+      "year": 2024,
+      "source": "heilongjiang-round93-beilin",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算 PDF 表2.3、2.4，决算数列，第14、15页",
+      "budgetRevenueWan": 100190,
+      "taxRevenueWan": 47909,
+      "nonTaxRevenueWan": 52281,
+      "budgetExpenditureWan": 577113,
+      "note": "全区收支及税、非税与同份决算报告一致，页面另附区人大批准本级决算决议。"
+    },
+    {
+      "code": 231282,
+      "year": 2024,
+      "source": "heilongjiang-round93-zhaodong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3政府财政决算表2.3、2.4，决算数列，PDF第6、7页",
+      "budgetRevenueWan": 101503,
+      "taxRevenueWan": 46398,
+      "nonTaxRevenueWan": 55105,
+      "budgetExpenditureWan": 624118,
+      "note": "按政府公布财政范围保守收录，收入和支出与附件决算报告一致。"
+    },
+    {
+      "code": 231226,
+      "year": 2024,
+      "source": "heilongjiang-round93-suiling",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算 PDF 表2.3第21–22页、表2.4第23–24页，决算数列",
+      "budgetRevenueWan": 35108,
+      "taxRevenueWan": 7975,
+      "nonTaxRevenueWan": 27133,
+      "budgetExpenditureWan": 328901,
+      "note": "按政府公布财政范围保守收录，收入和支出与同份报告一致。"
+    }
+  ]
+}

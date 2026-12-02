@@ -1,0 +1,316 @@
+{
+  "sources": {
+    "qdn-kaili-fiscal-final-2024": {
+      "title": "凯里市2024年财政决算（草案）的报告",
+      "publisher": "凯里市财政局",
+      "url": "https://www.kaili.gov.cn/zwgk/zdlygk/czzj/czjsjsgjf/202509/t20250926_88656453.html"
+    },
+    "qdn-huangping-fiscal-execution-2024": {
+      "title": "黄平县2024年预算执行情况和2025年预算（草案）的报告",
+      "publisher": "黄平县财政局",
+      "url": "https://www.qdnhp.gov.cn/xxgk/zdxxgk/czzj/czysjs/202505/t20250512_87846067.html"
+    },
+    "qdn-shibing-fiscal-execution-2024": {
+      "title": "施秉县2024年预算执行情况及2025年预算草案的报告",
+      "publisher": "施秉县财政局",
+      "url": "https://www.qdnsb.gov.cn/zwgk/zdlyxx/czyjsjsgjf/czyjs_5863051/202502/P020250227347188002835.docx"
+    },
+    "qdn-sansui-fiscal-final-2024": {
+      "title": "三穗县关于2024年全县财政决算(草案)及2025年上半年预算执行情况的报告",
+      "publisher": "三穗县财政局",
+      "url": "https://www.gzss.gov.cn/zwgk/zdlyxx/czzj/zfjs/202508/t20250825_90909416.html"
+    },
+    "qdn-zhenyuan-fiscal-final-2024": {
+      "title": "县人民政府关于镇远县2024年县级财政决算情况报告",
+      "publisher": "镇远县财政局",
+      "url": "https://www.zygov.gov.cn/zfbm/czj/zfxxgk/fdzdgknr/czyjs_5695257/202510/t20251011_88687830.html"
+    },
+    "qdn-cengong-statistical-bulletin-2024": {
+      "title": "岑巩县2024年国民经济和社会发展统计公报",
+      "publisher": "岑巩县统计局",
+      "url": "https://www.qdncg.gov.cn/zwgk/zfsj/tjxx/tjgb/202505/t20250509_87829482.html"
+    },
+    "qdn-tianzhu-fiscal-final-2024": {
+      "title": "天柱县2024年财政决算（草案）报告",
+      "publisher": "天柱县财政局",
+      "url": "https://www.tianzhu.gov.cn/zwgk/zdlygk/czzj_5861029/zfjs/202509/t20250912_88606444.html"
+    },
+    "qdn-jinping-fiscal-final-2024": {
+      "title": "县人民政府关于2024年度财政决算及2025年1—8月财政预算执行情况的报告",
+      "publisher": "锦屏县财政局",
+      "url": "https://www.jinping.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202509/t20250926_88655476.html"
+    },
+    "qdn-jianhe-fiscal-final-2024": {
+      "title": "2024年财政决算草案报告",
+      "publisher": "剑河县财政局",
+      "url": "https://www.jhx.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202510/t20251015_88696228.html"
+    },
+    "qdn-taijiang-fiscal-final-2024": {
+      "title": "台江县人民政府关于2024年财政决算（草案）报告",
+      "publisher": "台江县财政局",
+      "url": "https://www.gztaijiang.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202510/t20251013_88689513.html"
+    },
+    "qdn-liping-fiscal-execution-2024": {
+      "title": "黎平县2024年财政预算执行情况及2025年 财政预算（草案）报告",
+      "publisher": "黎平县财政局",
+      "url": "https://www.lp.gov.cn/zwgk/zdlyxxgk/czyjsjsgjf/czysjsgjf/202504/t20250423_88399441.html"
+    },
+    "qdn-rongjiang-statistical-bulletin-2024": {
+      "title": "榕江县2024年国民经济和社会发展统计公报",
+      "publisher": "榕江县统计局",
+      "url": "https://www.rongjiang.gov.cn/zwgk_5903530/zdlyxxgk/tjsj_5903737/202505/t20250512_87844950.html"
+    },
+    "qdn-congjiang-fiscal-final-2024": {
+      "title": "从江县2024年度县级财政决算报告",
+      "publisher": "从江县财政局",
+      "url": "https://www.congjiang.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202509/t20250909_88594619.html"
+    },
+    "qdn-leishan-fiscal-final-2024": {
+      "title": "雷山县人民政府关于2024年度县级财政决算及2025年上半年县级财政预算执行情况的报告",
+      "publisher": "雷山县财政局",
+      "url": "https://www.leishan.gov.cn/zfbm/czj/zfxxgk_5704661/fdzdgknr_5704664/sgjf_5707299/202508/t20250818_88483280.html"
+    },
+    "qdn-majiang-fiscal-execution-2024": {
+      "title": "麻江县2024年预算执行情况和2025年 预算（草案）的报告",
+      "publisher": "麻江县财政局",
+      "url": "https://www.majiang.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202504/t20250417_87535321.html"
+    },
+    "qdn-danzhai-fiscal-final-2024": {
+      "title": "丹寨县2024年财政决算报告及相关表格",
+      "publisher": "丹寨县财政局",
+      "url": "https://www.qdndz.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202511/t20251104_88910456.html"
+    },
+    "qdn-yearbook-2024-13-4": {
+      "title": "2024年《黔东南统计年鉴》",
+      "publisher": "黔东南州统计局",
+      "url": "https://tjj.qdn.gov.cn/tjsj/qdntjnj/202601/P020260116630978146449.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 522600,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-4",
+      "locator": "表13-4第307页2024年列，表13-6第309页全州合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 804228,
+      "taxRevenueWan": 420513,
+      "nonTaxRevenueWan": 383715,
+      "budgetExpenditureWan": 5272571,
+      "note": "表13-4附注注明年终决算数，按年鉴原口径不含增值税留抵退税。"
+    },
+    {
+      "code": 522601,
+      "year": 2024,
+      "source": "qdn-kaili-fiscal-final-2024",
+      "locator": "总决算对外公开表表1、2、3决算数列，全市",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 211180,
+      "taxRevenueWan": 121831,
+      "nonTaxRevenueWan": 89349,
+      "budgetExpenditureWan": 575748,
+      "taxGrowthPct": 11.51,
+      "note": "全市合计含凯里经济开发区，与州统计月报的全市口径一致。"
+    },
+    {
+      "code": 522622,
+      "year": 2024,
+      "source": "qdn-huangping-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项地方一般公共预算征收完成数及支出",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 35327,
+      "taxRevenueWan": 9515,
+      "nonTaxRevenueWan": 25812,
+      "budgetExpenditureWan": 233275,
+      "taxGrowthPct": -8.47,
+      "note": "县财政局预算执行报告列一般公共预算收入35327万元，州统计年鉴列35326万元。"
+    },
+    {
+      "code": 522623,
+      "year": 2024,
+      "source": "qdn-shibing-fiscal-execution-2024",
+      "locator": "政府预算公开首个附件，年度执行报告正文第一部分第（一）项，全县",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 19620,
+      "taxRevenueWan": 10148,
+      "nonTaxRevenueWan": 9472,
+      "budgetExpenditureWan": 170292,
+      "taxGrowthPct": -4.21
+    },
+    {
+      "code": 522624,
+      "year": 2024,
+      "source": "qdn-sansui-fiscal-final-2024",
+      "locator": "正文第一部分一般公共预算决算，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 26891,
+      "taxRevenueWan": 13227,
+      "nonTaxRevenueWan": 13664,
+      "budgetExpenditureWan": 212817
+    },
+    {
+      "code": 522625,
+      "year": 2024,
+      "source": "qdn-zhenyuan-fiscal-final-2024",
+      "locator": "附件1表1、2、3决算数，县级合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 37644,
+      "taxRevenueWan": 18972,
+      "nonTaxRevenueWan": 18672,
+      "budgetExpenditureWan": 236621,
+      "taxGrowthPct": 19.21,
+      "note": "原表提供县级合计和县本级两套表，这四项决算数相同。当前为县级合计表。"
+    },
+    {
+      "code": 522626,
+      "year": 2024,
+      "source": "qdn-cengong-statistical-bulletin-2024",
+      "locator": "第七节财政和金融及表9《2024年财政收支情况》，全县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 26675,
+      "taxRevenueWan": 13334,
+      "nonTaxRevenueWan": 13341,
+      "budgetExpenditureWan": 213490,
+      "taxGrowthPct": 3.9,
+      "note": "县统计公报列一般公共预算收入26675万元，州统计年鉴列26676万元。"
+    },
+    {
+      "code": 522627,
+      "year": 2024,
+      "source": "qdn-tianzhu-fiscal-final-2024",
+      "locator": "正文第一部分，一般公共预算收支决算，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48093,
+      "taxRevenueWan": 21734,
+      "nonTaxRevenueWan": 26359,
+      "budgetExpenditureWan": 329751,
+      "taxGrowthPct": -3.33
+    },
+    {
+      "code": 522628,
+      "year": 2024,
+      "source": "qdn-jinping-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，全县一般公共预算收支决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 25592,
+      "taxRevenueWan": 16948,
+      "nonTaxRevenueWan": 8644,
+      "budgetExpenditureWan": 231313,
+      "taxGrowthPct": 9
+    },
+    {
+      "code": 522629,
+      "year": 2024,
+      "source": "qdn-jianhe-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项第1、2小项，一般公共预算决算，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 25274,
+      "taxRevenueWan": 12151,
+      "nonTaxRevenueWan": 13123,
+      "budgetExpenditureWan": 305290,
+      "taxGrowthPct": -19
+    },
+    {
+      "code": 522630,
+      "year": 2024,
+      "source": "qdn-taijiang-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，一般公共预算收支决算，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 27058,
+      "taxRevenueWan": 17357,
+      "nonTaxRevenueWan": 9701,
+      "budgetExpenditureWan": 248252,
+      "taxGrowthPct": 32.59
+    },
+    {
+      "code": 522631,
+      "year": 2024,
+      "source": "qdn-liping-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项第1、2小项，2024年全县执行完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 45357,
+      "taxRevenueWan": 22616,
+      "nonTaxRevenueWan": 22741,
+      "budgetExpenditureWan": 399532,
+      "taxGrowthPct": 18.29,
+      "note": "县财政局预算执行报告列一般公共预算收入45357万元，州统计年鉴列45356万元。"
+    },
+    {
+      "code": 522632,
+      "year": 2024,
+      "source": "qdn-rongjiang-statistical-bulletin-2024",
+      "locator": "正文第五节财政和金融，全年全县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 36662,
+      "taxRevenueWan": 19242,
+      "budgetExpenditureWan": 328345,
+      "taxGrowthPct": -15.7,
+      "note": "采用后续县统计公报的全县数，与州统计年鉴收支一致。更早的财政执行报告收入和税收各高1万元。"
+    },
+    {
+      "code": 522633,
+      "year": 2024,
+      "source": "qdn-congjiang-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，2024年一般公共预算收入及支出全年完成数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36574,
+      "taxRevenueWan": 15483,
+      "nonTaxRevenueWan": 21091,
+      "budgetExpenditureWan": 343749,
+      "taxGrowthPct": 5.74
+    },
+    {
+      "code": 522634,
+      "year": 2024,
+      "source": "qdn-leishan-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项第1、2小项，全县决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 20228,
+      "taxRevenueWan": 9792,
+      "nonTaxRevenueWan": 10436,
+      "budgetExpenditureWan": 176424,
+      "taxGrowthPct": -2.18
+    },
+    {
+      "code": 522635,
+      "year": 2024,
+      "source": "qdn-majiang-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项第1、2小项与第二部分，全县",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 21525,
+      "taxRevenueWan": 12467,
+      "nonTaxRevenueWan": 9058,
+      "budgetExpenditureWan": 148791,
+      "taxGrowthPct": 18.42
+    },
+    {
+      "code": 522636,
+      "year": 2024,
+      "source": "qdn-danzhai-fiscal-final-2024",
+      "locator": "附件1全县收入、附件3全县支出，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 18262,
+      "taxRevenueWan": 11305,
+      "nonTaxRevenueWan": 6957,
+      "budgetExpenditureWan": 165944,
+      "taxGrowthPct": 30.7
+    }
+  ]
+}

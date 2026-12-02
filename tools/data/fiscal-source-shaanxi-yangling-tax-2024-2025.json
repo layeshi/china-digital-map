@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "yangling-demonstration-fiscal-final-2024": {
+      "title": "杨凌示范区2024年财政决算（草案）的报告",
+      "publisher": "杨凌示范区财政局",
+      "url": "https://yangling.gov.cn/zwgk/fdzdgknr/czjs/sfqbjjs/2001136856969609217.html"
+    },
+    "yangling-demonstration-fiscal-final-2025": {
+      "title": "杨凌示范区2025年财政决算（草案）的报告",
+      "publisher": "杨凌示范区财政局",
+      "url": "https://yangling.gov.cn/zwgk/fdzdgknr/czjs/sfqbjjs/2122938789941522434.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 610403,
+      "year": 2024,
+      "source": "yangling-demonstration-fiscal-final-2024",
+      "locator": "报告一般公共预算收支决算情况，附表一及二的全辖列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 88261,
+      "note": "采用示范区决算表全辖列。杨陵区为示范区唯一县级行政区，双方公布的辖区面积均为132.57平方公里；区本级年鉴值保留政府层级。区划来源：https://yangling.gov.cn/zgyl/ylgk/1.html 和 https://www.ylq.gov.cn/zzzq/qqjs/1906937789172740098.html",
+      "budgetExpenditureWan": 329381,
+      "taxRevenueWan": 71777,
+      "nonTaxRevenueWan": 16484,
+      "taxGrowthPct": 6.57
+    },
+    {
+      "code": 610403,
+      "year": 2025,
+      "source": "yangling-demonstration-fiscal-final-2025",
+      "locator": "报告一般公共预算收支决算情况，附表一及二的全辖列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 76387,
+      "note": "采用示范区决算表全辖列。杨陵区为示范区唯一县级行政区，双方公布的辖区面积均为132.57平方公里；区本级年鉴值保留政府层级。区划来源：https://yangling.gov.cn/zgyl/ylgk/1.html 和 https://www.ylq.gov.cn/zzzq/qqjs/1906937789172740098.html",
+      "budgetExpenditureWan": 447856,
+      "taxRevenueWan": 59688,
+      "nonTaxRevenueWan": 16699,
+      "taxGrowthPct": -16.84
+    }
+  ]
+}

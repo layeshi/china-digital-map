@@ -1,0 +1,81 @@
+{
+  "sources": {
+    "zhejiang-round124-nanhu": {
+      "title": "南湖区2024年财政预算执行情况和2025年预算草案报告",
+      "publisher": "嘉兴市南湖区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3164/site/attach/0/6e9eccf39acd45d29d41926325f8e836.pdf"
+    },
+    "zhejiang-round124-longwan": {
+      "title": "龙湾区2024年预算执行情况及2025年预算草案报告",
+      "publisher": "温州市龙湾区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1826/site/attach/0/68c5bf0765f14e1aadd831dcd885ea72.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330402,
+      "year": 2024,
+      "source": "zhejiang-round124-nanhu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表一、附表二，PDF第17–18页，2024年执行数列",
+      "budgetRevenueWan": 700146,
+      "taxRevenueWan": 601429,
+      "nonTaxRevenueWan": 98717,
+      "budgetExpenditureWan": 665855,
+      "note": "全区财政；2024年执行表按新财政体制列示，跨年比较须关注体制变化。"
+    },
+    {
+      "code": 330402,
+      "year": 2024,
+      "source": "zhejiang-round124-nanhu",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表三、附表四，PDF第19–20页，2024年执行数列",
+      "budgetRevenueWan": 246303,
+      "taxRevenueWan": 150552,
+      "nonTaxRevenueWan": 95751,
+      "budgetExpenditureWan": 417571,
+      "note": "区级财政，与全区分开；表明示2024年收入执行数为新体制口径。"
+    },
+    {
+      "code": 330402,
+      "year": 2023,
+      "source": "zhejiang-round124-nanhu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表一、附表二，PDF第17–18页，2023年决算数列",
+      "budgetRevenueWan": 718084,
+      "taxRevenueWan": 644047,
+      "nonTaxRevenueWan": 74037,
+      "budgetExpenditureWan": 636393,
+      "note": "原表全区2023年决算对照，2024年财政体制调整，跨年比较需审慎。"
+    },
+    {
+      "code": 330402,
+      "year": 2023,
+      "source": "zhejiang-round124-nanhu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表三、附表四，PDF第19–20页，2023年决算数列",
+      "budgetRevenueWan": 183062,
+      "taxRevenueWan": 126437,
+      "nonTaxRevenueWan": 56625,
+      "budgetExpenditureWan": 445161,
+      "note": "原表区级2023年决算对照，与全区分开；2024年财政体制调整，跨年比较需审慎。"
+    },
+    {
+      "code": 330303,
+      "year": 2024,
+      "source": "zhejiang-round124-longwan",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表1-1、附表1-2，PDF第39、41页，2024年执行数列",
+      "budgetRevenueWan": 236174,
+      "taxRevenueWan": 190421,
+      "nonTaxRevenueWan": 45753,
+      "budgetExpenditureWan": 633078,
+      "note": "区本级财政收支；温州湾新区单列，不直接叠加，边界对应和全辖归属仍待核。"
+    }
+  ]
+}

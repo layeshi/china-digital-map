@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "longhua-2024-fourth-quarter": {
+      "title": "龙华区人民政府2024年第四季度政务公开 总第九十八期",
+      "publisher": "海口市龙华区人民政府",
+      "url": "https://lhqzf.haikou.gov.cn/xxgk/zfxxgkzl/zwgk/202502/t1409478.shtml"
+    },
+    "qiongshan-execution-2024": {
+      "title": "关于海口市琼山区2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "海口市琼山区财政局",
+      "url": "https://qsqzf.haikou.gov.cn/hksqsqzf/ghjh/202503/2c1e385656c840c8983c564ee6107cb1.shtml"
+    },
+    "meilan-stat-2024": {
+      "title": "2024年海口市美兰区国民经济和社会发展统计公报",
+      "publisher": "海口市美兰区统计局",
+      "url": "https://mlqzf.haikou.gov.cn/xgk/mlqzf/mlqtjj_8442/fdzdgknr/ywgz_9103/202507/t1439351.shtml"
+    },
+    "meilan-stat-2023": {
+      "title": "2023年海口市美兰区经济和社会发展统计公报",
+      "publisher": "海口市美兰区统计局",
+      "url": "https://mlqzf.haikou.gov.cn/xgk/mlqzf/mlqtjj_8442/fdzdgknr/ywgz_9103/202406/t1364870.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 460106,
+      "year": 2023,
+      "source": "longhua-2024-fourth-quarter",
+      "locator": "第2张图，附表一1—12月财政收入表，上年同期完成数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 469988,
+      "taxRevenueWan": 450264,
+      "nonTaxRevenueWan": 19724
+    },
+    {
+      "code": 460106,
+      "year": 2024,
+      "source": "longhua-2024-fourth-quarter",
+      "locator": "第2、3张图，附表一地方税收与非税完成数、附表二一般公共预算支出完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 471401,
+      "taxRevenueWan": 450066,
+      "nonTaxRevenueWan": 21335,
+      "budgetExpenditureWan": 433774
+    },
+    {
+      "code": 460107,
+      "year": 2023,
+      "source": "qiongshan-execution-2024",
+      "locator": "报告附件附表1《2024年琼山区一般公共预算执行情况表》，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 128999,
+      "taxRevenueWan": 108745,
+      "nonTaxRevenueWan": 20254,
+      "budgetExpenditureWan": 361268
+    },
+    {
+      "code": 460107,
+      "year": 2024,
+      "source": "qiongshan-execution-2024",
+      "locator": "报告附件附表1《2024年琼山区一般公共预算执行情况表》，2024年完成数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 173992,
+      "taxRevenueWan": 102894,
+      "nonTaxRevenueWan": 71098,
+      "budgetExpenditureWan": 401322
+    },
+    {
+      "code": 460108,
+      "year": 2024,
+      "source": "meilan-stat-2024",
+      "locator": "公报附件第七节‘财政’，表6地方一般公共预算收支和地方税收行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 262300,
+      "taxRevenueWan": 247400,
+      "roundingWan": 100,
+      "taxGrowthPct": -13.6,
+      "budgetExpenditureWan": 320300
+    },
+    {
+      "code": 460108,
+      "year": 2023,
+      "source": "meilan-stat-2023",
+      "locator": "公报‘财政’小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 313200,
+      "taxRevenueWan": 286200,
+      "roundingWan": 100,
+      "taxGrowthPct": -6.3,
+      "budgetExpenditureWan": 340200
+    }
+  ]
+}

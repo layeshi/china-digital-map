@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "yunnan-round43-malong": {
+      "title": "曲靖市马龙区人民政府关于2024年地方财政决算的报告",
+      "publisher": "曲靖市马龙区财政局",
+      "url": "https://www.malong.gov.cn/gov/public/detail/qbjzfczyjs/86631.html"
+    },
+    "yunnan-round43-zhanyi": {
+      "title": "曲靖市沾益区2024年政府决算公开",
+      "publisher": "曲靖市沾益区财政局",
+      "url": "https://www.zhanyi.gov.cn/pub/description/53435.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 530304,
+      "year": 2024,
+      "source": "yunnan-round43-malong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开表1一般公共预算收入及表2支出，决算数列",
+      "budgetRevenueWan": 68076,
+      "taxRevenueWan": 50201,
+      "nonTaxRevenueWan": 17875,
+      "budgetExpenditureWan": 236299,
+      "note": "区政府公开的财政决算范围；曲靖经开区及高新区涉及多行政区，园区财税与区行政边界对应关系待核。"
+    },
+    {
+      "code": 530304,
+      "year": 2023,
+      "source": "yunnan-round43-malong",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开表1一般公共预算收入及表2支出，上年决算数列",
+      "budgetRevenueWan": 62937,
+      "taxRevenueWan": 50354,
+      "nonTaxRevenueWan": 12583,
+      "budgetExpenditureWan": 229906,
+      "note": "区政府公开的财政决算范围；曲靖经开区及高新区涉及多行政区，园区财税与区行政边界对应关系待核。"
+    },
+    {
+      "code": 530303,
+      "year": 2024,
+      "source": "yunnan-round43-zhanyi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开表1一般公共预算收入及表2支出，决算数列",
+      "budgetRevenueWan": 134116,
+      "taxRevenueWan": 93285,
+      "nonTaxRevenueWan": 40831,
+      "budgetExpenditureWan": 318188,
+      "note": "区政府公开的财政决算范围；曲靖经开区及高新区涉及多行政区，园区财税与区行政边界对应关系待核。"
+    },
+    {
+      "code": 530303,
+      "year": 2023,
+      "source": "yunnan-round43-zhanyi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件政府决算公开表1一般公共预算收入及表2支出，上年决算数列",
+      "budgetRevenueWan": 112361,
+      "taxRevenueWan": 90067,
+      "nonTaxRevenueWan": 22294,
+      "budgetExpenditureWan": 334767,
+      "note": "区政府公开的财政决算范围；曲靖经开区及高新区涉及多行政区，园区财税与区行政边界对应关系待核。"
+    }
+  ]
+}

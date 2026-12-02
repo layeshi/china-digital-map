@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "jilin-round270-tx23": {
+      "url": "http://txq.siping.gov.cn/zw/zfxxgkzl/czbmjsgk/202410/t20241015_720786.html",
+      "publisher": "四平市铁西区人民政府",
+      "title": "2023年四平市铁西区政府财政决算"
+    },
+    "jilin-round270-tx24": {
+      "url": "http://txq.siping.gov.cn/zw/zfxxgkzl/czbmjsgk/202510/t20251011_749703.html",
+      "publisher": "四平市铁西区人民政府",
+      "title": "2024年四平市铁西区政府财政决算"
+    },
+    "jilin-round270-tx25": {
+      "url": "http://txq.siping.gov.cn/zw/zfxxgkzl/czbmjsgk/202610/t20261015_777993.html",
+      "publisher": "四平市铁西区人民政府",
+      "title": "2025年四平市铁西区政府财政决算"
+    },
+    "jilin-round270-td23": {
+      "url": "http://tdq.siping.gov.cn/zw/zwxxgkzl/czjsgk/202409/t20240926_719456.html",
+      "publisher": "四平市铁东区人民政府",
+      "title": "2023年四平市铁东区政府财政决算"
+    },
+    "jilin-round270-td24": {
+      "url": "http://tdq.siping.gov.cn/zw/zwxxgkzl/czjsgk/202510/t20251014_749983.html",
+      "publisher": "四平市铁东区人民政府",
+      "title": "2024年四平市铁东区政府财政决算"
+    },
+    "jilin-round270-td25": {
+      "url": "http://tdq.siping.gov.cn/zw/zwxxgkzl/czjsgk/202609/t20260929_776844.html",
+      "publisher": "四平市铁东区人民政府",
+      "title": "2025年四平市铁东区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220302,
+      "year": 2023,
+      "source": "jilin-round270-tx23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开的一般公共预算收入决算表和支出决算表，决算数列及政府报告",
+      "note": "区政府财政。原表设全口径列及决算数列，按地方级决算数。收入分项和支出与2024年原表上年列一致。",
+      "budgetRevenueWan": 15072,
+      "taxRevenueWan": 12526,
+      "nonTaxRevenueWan": 2546,
+      "budgetExpenditureWan": 93825
+    },
+    {
+      "code": 220302,
+      "year": 2024,
+      "source": "jilin-round270-tx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开的一般公共预算收入决算表和支出决算表，决算数列及政府报告",
+      "note": "铁西区政府财政。报告第一节与区级原表一致，第四节红嘴经济技术开发区一般公共预算收支另列。",
+      "budgetRevenueWan": 12431,
+      "taxRevenueWan": 10999,
+      "nonTaxRevenueWan": 1432,
+      "budgetExpenditureWan": 99541
+    },
+    {
+      "code": 220302,
+      "year": 2025,
+      "source": "jilin-round270-tx25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开的一般公共预算收入决算表和支出决算表，决算数列及政府报告",
+      "note": "铁西区政府财政。地方级收入及当年支出与决算报告一致。",
+      "budgetRevenueWan": 15859,
+      "taxRevenueWan": 13800,
+      "nonTaxRevenueWan": 2059,
+      "budgetExpenditureWan": 101171
+    },
+    {
+      "code": 220303,
+      "year": 2023,
+      "source": "jilin-round270-td23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿附表1、2及区级收入、支出决算说明及报告收支平衡段",
+      "note": "区本级。工作簿附表2为127838万元，政府支出说明和决算报告两处同列126038万元，且与2024年次年支出同比一致。收入结构采用同范围原表。",
+      "budgetRevenueWan": 13296,
+      "taxRevenueWan": 10704,
+      "nonTaxRevenueWan": 2592,
+      "budgetExpenditureWan": 126038
+    },
+    {
+      "code": 220303,
+      "year": 2024,
+      "source": "jilin-round270-td24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿附表1、2及区级收入、支出决算说明",
+      "note": "区本级。区政府决算PDF第2至4部分与工作簿实际数一致，四平经济开发区财政另有决算，报告另列含开发区地方级收入，开发区收支平衡剔除市级共享收入。",
+      "budgetRevenueWan": 12257,
+      "taxRevenueWan": 9267,
+      "nonTaxRevenueWan": 2990,
+      "budgetExpenditureWan": 146796
+    },
+    {
+      "code": 220303,
+      "year": 2025,
+      "source": "jilin-round270-td25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿附表1、2及区级收入、支出决算说明",
+      "note": "区本级收入与支出，按财政总决算工作簿当年数。",
+      "budgetRevenueWan": 13831,
+      "taxRevenueWan": 11938,
+      "nonTaxRevenueWan": 1893,
+      "budgetExpenditureWan": 136827
+    }
+  ]
+}

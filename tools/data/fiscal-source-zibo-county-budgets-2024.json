@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "zibo-yearbook-2025-8-5": {
+      "title": "《淄博统计年鉴2025》分区县财政金融情况",
+      "publisher": "淄博市统计局",
+      "url": "https://tj.zibo.gov.cn/gongkai/channel_c_5f9fa491ab327f36e4c13077_n_1605682681.5678/doc_69532aa948630dd964c7a414_f3c982e31c5f97c60ab7b302edae3324.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 370302,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 394776,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。高新区、文昌湖区自身财政行另列，保留原表区县财政列。",
+      "budgetExpenditureWan": 483285
+    },
+    {
+      "code": 370303,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 480059,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。高新区、文昌湖区自身财政行另列，保留原表区县财政列。",
+      "budgetExpenditureWan": 623278
+    },
+    {
+      "code": 370304,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 200244,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。",
+      "budgetExpenditureWan": 328669
+    },
+    {
+      "code": 370305,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 667003,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。",
+      "budgetExpenditureWan": 559156
+    },
+    {
+      "code": 370306,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 248191,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。高新区、文昌湖区自身财政行另列，保留原表区县财政列。",
+      "budgetExpenditureWan": 290608
+    },
+    {
+      "code": 370321,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 422256,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。高新区、文昌湖区自身财政行另列，保留原表区县财政列。",
+      "budgetExpenditureWan": 479558
+    },
+    {
+      "code": 370322,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 205151,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。",
+      "budgetExpenditureWan": 300019
+    },
+    {
+      "code": 370323,
+      "year": 2024,
+      "source": "zibo-yearbook-2025-8-5",
+      "locator": "表8-5，印刷第97页（PDF第129页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 248388,
+      "note": "原表只公布一般公共预算收支，未单列地方税收或非税总额。",
+      "budgetExpenditureWan": 470336
+    }
+  ]
+}

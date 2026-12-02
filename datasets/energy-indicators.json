@@ -1,0 +1,298 @@
+{
+  "groups": {
+    "energy": {
+      "name": "省级电力与可再生能源",
+      "icon": "map",
+      "colors": [
+        "#374c49",
+        "#57675c",
+        "#78846a",
+        "#b0aa75",
+        "#e0cd83"
+      ]
+    }
+  },
+  "sources": {},
+  "indicators": [
+    {
+      "id": "pvTotal",
+      "group": "energy",
+      "name": "累计光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年 9 月底 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        300,
+        1000,
+        3500,
+        6500
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "cumulativeTotal"
+      ]
+    },
+    {
+      "id": "pvCentralized",
+      "group": "energy",
+      "name": "累计集中式光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年 9 月底 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        100,
+        600,
+        1800,
+        3600
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "cumulativeCentralized"
+      ]
+    },
+    {
+      "id": "pvDistributed",
+      "group": "energy",
+      "name": "累计分布式光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年 9 月底 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        150,
+        450,
+        1500,
+        3300
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "cumulativeDistributed"
+      ]
+    },
+    {
+      "id": "pvHousehold",
+      "group": "energy",
+      "name": "累计户用光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年 9 月底 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        35,
+        150,
+        700,
+        1600
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "cumulativeHousehold"
+      ]
+    },
+    {
+      "id": "pvNewTotal",
+      "group": "energy",
+      "name": "新增光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年前三季度 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        40,
+        150,
+        400,
+        850
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "newTotal"
+      ]
+    },
+    {
+      "id": "pvNewCentralized",
+      "group": "energy",
+      "name": "新增集中式光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年前三季度 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        0,
+        55,
+        170,
+        400
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "newCentralized"
+      ]
+    },
+    {
+      "id": "pvNewDistributed",
+      "group": "energy",
+      "name": "新增分布式光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年前三季度 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        30,
+        80,
+        220,
+        480
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "newDistributed"
+      ]
+    },
+    {
+      "id": "pvNewHousehold",
+      "group": "energy",
+      "name": "新增户用光伏装机",
+      "unit": "万千瓦",
+      "period": {
+        "province": "2026 年前三季度 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        12,
+        40,
+        150,
+        360
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。",
+      "path": [
+        "pv",
+        "newHousehold"
+      ]
+    },
+    {
+      "id": "energyTotalConsumption",
+      "group": "energy",
+      "name": "可再生能源电力消纳占比",
+      "unit": "%",
+      "period": {
+        "province": "2024 年 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        20,
+        32,
+        48,
+        65
+      ],
+      "sourceRule": {},
+      "note": "分子为统计范围内的可再生能源电力消纳量，分母为全社会用电量。具体消纳及责任权重范围见原报告。",
+      "path": [
+        "monitoring",
+        "totalConsumption",
+        "actualPct"
+      ]
+    },
+    {
+      "id": "energyNonHydroConsumption",
+      "group": "energy",
+      "name": "非水可再生能源电力消纳占比",
+      "unit": "%",
+      "period": {
+        "province": "2024 年 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        12,
+        18,
+        27,
+        37
+      ],
+      "sourceRule": {},
+      "note": "分子为统计范围内的可再生能源电力消纳量，分母为全社会用电量。具体消纳及责任权重范围见原报告。",
+      "path": [
+        "monitoring",
+        "nonHydroConsumption",
+        "actualPct"
+      ]
+    },
+    {
+      "id": "energyWindUse",
+      "group": "energy",
+      "name": "风电利用率",
+      "unit": "%",
+      "period": {
+        "province": "2024 年 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        82,
+        90,
+        95,
+        98
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局公布的 2024 年风电或光伏发电利用率。内蒙古原表分蒙西、蒙东列报，保留全区空值。",
+      "path": [
+        "monitoring",
+        "windUtilization",
+        "2024"
+      ]
+    },
+    {
+      "id": "energySolarUse",
+      "group": "energy",
+      "name": "光伏发电利用率",
+      "unit": "%",
+      "period": {
+        "province": "2024 年 · 省级",
+        "city": "仅列省级统计",
+        "county": "仅列省级统计"
+      },
+      "breaks": [
+        75,
+        88,
+        94,
+        98
+      ],
+      "sourceRule": {},
+      "note": "采用国家能源局公布的 2024 年风电或光伏发电利用率。内蒙古原表分蒙西、蒙东列报，保留全区空值。",
+      "path": [
+        "monitoring",
+        "photovoltaicUtilization",
+        "2024"
+      ]
+    }
+  ]
+}

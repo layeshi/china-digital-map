@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "xinjiang-round177-yizhou-2023": {
+      "title": "伊州区2023年政府决算公开",
+      "publisher": "哈密市伊州区财政局",
+      "url": "https://www.yizhou.gov.cn/xjhm/zfjs/202410/70c587758ce64a7aa90fe945287222a7.shtml"
+    },
+    "xinjiang-round177-yizhou-2024": {
+      "title": "伊州区2024年政府决算公开",
+      "publisher": "哈密市伊州区财政局",
+      "url": "https://www.yizhou.gov.cn/xjhm/zfjs/202509/8cccb9b78ef949a29517ef19812b524f.shtml"
+    },
+    "xinjiang-round177-yizhou-2025": {
+      "title": "伊州区2025年政府决算公开",
+      "publisher": "哈密市伊州区财政局",
+      "url": "https://www.yizhou.gov.cn/xjhm/zfjs/202609/11f47c4f04c5413dbf7b98f64fb0434a.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 650502,
+      "year": 2023,
+      "source": "xinjiang-round177-yizhou-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第17、25、36、82页",
+      "note": "采用区级一般公共预算决算原表。",
+      "budgetRevenueWan": 436210,
+      "taxRevenueWan": 393469,
+      "nonTaxRevenueWan": 42741,
+      "budgetExpenditureWan": 765249
+    },
+    {
+      "code": 650502,
+      "year": 2024,
+      "source": "xinjiang-round177-yizhou-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第18、34、50、111页",
+      "note": "采用区级一般公共预算决算原表，与统计公报税额四舍五入后相符。",
+      "budgetRevenueWan": 476330,
+      "taxRevenueWan": 414623,
+      "nonTaxRevenueWan": 61707,
+      "budgetExpenditureWan": 768820
+    },
+    {
+      "code": 650502,
+      "year": 2025,
+      "source": "xinjiang-round177-yizhou-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版第17、42、90页；报告第4、5页",
+      "note": "表列实际入地方库口径，非税由同口径收入与税收差额得到。正文55.09亿元含自治区分享17.63亿元，其税收47.49亿元亦是较宽口径。",
+      "budgetRevenueWan": 374571,
+      "taxRevenueWan": 301476,
+      "nonTaxRevenueWan": 73095,
+      "budgetExpenditureWan": 791995
+    }
+  ]
+}

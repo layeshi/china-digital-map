@@ -1,0 +1,91 @@
+{
+  "sources": {
+    "hebei-round53-fengrun": {
+      "title": "2024年度财政决算公开",
+      "publisher": "唐山市丰润区财政局",
+      "url": "http://www.fengrun.gov.cn/fengrun/qbjjs/20250910/1501600941.html"
+    },
+    "hebei-round53-laoting": {
+      "title": "2024年乐亭县财政总决算公开",
+      "publisher": "乐亭县财政局",
+      "url": "https://www.laoting.gov.cn/laoting/czyjsgk/20251104/1211610799.html"
+    },
+    "hebei-round53-qianxi": {
+      "title": "迁西县2024年度县本级决算公开",
+      "publisher": "迁西县财政局",
+      "url": "https://www.qianxi.gov.cn/qianxi/zw_qxczjsxbjjs/20250922/1211608477.html"
+    },
+    "hebei-round53-yutian": {
+      "title": "玉田县2024年政府总决算公开",
+      "publisher": "玉田县财政局",
+      "url": "https://www.yutian.gov.cn/yutian/ytxbjjs/20250715/1211606972.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130208,
+      "year": 2024,
+      "source": "hebei-round53-fengrun",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 340045,
+      "taxRevenueWan": 188409,
+      "nonTaxRevenueWan": 151636,
+      "budgetExpenditureWan": 564478,
+      "note": "采用政府财政决算公布范围。收支与河北统计年鉴对应区县行一致。"
+    },
+    {
+      "code": 130208,
+      "year": 2023,
+      "source": "hebei-round53-fengrun",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年决算表§1、§2，上年同期数列，PDF第6–7页",
+      "budgetRevenueWan": 323427,
+      "taxRevenueWan": 176197,
+      "nonTaxRevenueWan": 147230,
+      "budgetExpenditureWan": 592280,
+      "note": "采用政府财政决算公布范围。"
+    },
+    {
+      "code": 130225,
+      "year": 2024,
+      "source": "hebei-round53-laoting",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政总决算报表§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 183320,
+      "taxRevenueWan": 96843,
+      "nonTaxRevenueWan": 86477,
+      "budgetExpenditureWan": 383979,
+      "note": "采用政府财政决算公布范围。收支与河北统计年鉴对应区县行一致。政府公开页或表格目录明确标注县本级，暂保留本级范围。"
+    },
+    {
+      "code": 130227,
+      "year": 2024,
+      "source": "hebei-round53-qianxi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《迁西县2024年决算公开》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 156484,
+      "taxRevenueWan": 70518,
+      "nonTaxRevenueWan": 85966,
+      "budgetExpenditureWan": 348324,
+      "note": "采用政府财政决算公布范围。收支与河北统计年鉴对应区县行一致。政府公开页或表格目录明确标注县本级，暂保留本级范围。"
+    },
+    {
+      "code": 130229,
+      "year": 2024,
+      "source": "hebei-round53-yutian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算公开报表§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 167963,
+      "taxRevenueWan": 90232,
+      "nonTaxRevenueWan": 77731,
+      "budgetExpenditureWan": 470087,
+      "note": "采用政府财政决算公布范围。收支与河北统计年鉴对应区县行一致。"
+    }
+  ]
+}

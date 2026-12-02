@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "liaoning-round149-xishi": {
+      "title": "2024年西市区1-12月份财政收支情况",
+      "publisher": "营口市西市区人民政府",
+      "url": "https://www.ykxs.gov.cn/govxxgk/xsq/2025-01-06/e32f37e9-bf73-4bef-8356-6af4ceee56a5.html"
+    },
+    "liaoning-round149-bayuquan": {
+      "title": "2024年12月份累计财政收支情况",
+      "publisher": "营口市鲅鱼圈区人民政府",
+      "url": "http://www.ykdz.gov.cn/govxxgk/kfq/2025-01-03/55288dd7-7110-45b9-b8c5-e6686c69e95b.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 210803,
+      "year": 2024,
+      "source": "liaoning-round149-xishi",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "一、收入基本情况；二、支出基本情况",
+      "budgetRevenueWan": 31939,
+      "taxRevenueWan": 28335,
+      "nonTaxRevenueWan": 3604,
+      "budgetExpenditureWan": 70145,
+      "note": "2024年1—12月累计预算执行。2024年12月区财政报告将沿海产业基地与区本级分列，此处按区财政范围收录，未经边界核实不加基地。"
+    },
+    {
+      "code": 210804,
+      "year": 2024,
+      "source": "liaoning-round149-bayuquan",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "一、收入基本情况；二、基本支出情况",
+      "budgetRevenueWan": 306402,
+      "taxRevenueWan": 236577,
+      "nonTaxRevenueWan": 69825,
+      "budgetExpenditureWan": 368904,
+      "note": "政府财政收支报告明确2024年12月全区一般公共预算收入累计完成数及全区支出；区政府与营口经济技术开发区政府同门户。 后找到财政总决算工作簿明确标注区本级，故改为财政本级口径；快报支出368904万元、决算368902万元。"
+    }
+  ]
+}

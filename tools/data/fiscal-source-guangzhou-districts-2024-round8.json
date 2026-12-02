@@ -1,0 +1,215 @@
+{
+  "sources": {
+    "gd-440103-final-2024": {
+      "title": "2024年度广州市荔湾区政府决算",
+      "publisher": "广州市荔湾区财政局",
+      "url": "https://www.lw.gov.cn/attachment/7/7974/7974114/10477202.pdf"
+    },
+    "gd-440104-final-2024": {
+      "title": "2024年度广州市越秀区政府决算",
+      "publisher": "广州市越秀区财政局",
+      "url": "https://www.yuexiu.gov.cn/attachment/7/7906/7906895/10488080.pdf"
+    },
+    "gd-440105-final-2024": {
+      "title": "2024年度广州市海珠区政府决算",
+      "publisher": "广州市海珠区财政局",
+      "url": "https://www.haizhu.gov.cn/gzhzcz/attachment/7/7906/7906563/10488160.pdf"
+    },
+    "gd-440106-final-2024": {
+      "title": "2024年度广州市天河区政府决算",
+      "publisher": "广州市天河区财政局",
+      "url": "https://www.thnet.gov.cn/attachment/7/7915/7915058/10479308.pdf"
+    },
+    "gd-440111-final-2024": {
+      "title": "2024年度广州市白云区政府决算",
+      "publisher": "广州市白云区财政局",
+      "url": "https://www.by.gov.cn/attachment/7/7896/7896167/10478933.pdf"
+    },
+    "gd-440112-final-2024": {
+      "title": "2024年度广州开发区、黄埔区政府决算",
+      "publisher": "广州市黄埔区财政局",
+      "url": "https://www.hp.gov.cn/attachment/7/7910/7910623/10490649.pdf"
+    },
+    "gd-440113-final-2024": {
+      "title": "2024年度广州市番禺区政府决算",
+      "publisher": "广州市番禺区财政局",
+      "url": "https://www.panyu.gov.cn/attachment/7/7896/7896346/10479259.pdf"
+    },
+    "gd-440117-final-2024": {
+      "title": "2024年度广州市从化区政府决算",
+      "publisher": "广州市从化区财政局",
+      "url": "https://www.conghua.gov.cn/attachment/7/7925/7925268/10518148.pdf"
+    },
+    "gd-440114-final-2024": {
+      "title": "2024年广州市花都区政府决算公开",
+      "publisher": "广州市花都区财政局",
+      "url": "https://www.huadu.gov.cn/zdlyxxgk/czzj/czyjs/js/content/post_10487910.html"
+    },
+    "gd-440115-final-2024": {
+      "title": "2024年度广州市南沙区本级政府决算",
+      "publisher": "广州市南沙区财政局",
+      "url": "https://www.gzns.gov.cn/zwgk/zdlyxxgk/czgl/czyjs/js/content/post_10482368.html"
+    },
+    "gd-440118-execution-2024": {
+      "title": "增城区2024年12月公共财政预算收支执行情况",
+      "publisher": "广州市增城区财政局",
+      "url": "https://www.zc.gov.cn/gzzccz/gkmlpt/content/10/10096/post_10096998.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440103,
+      "year": 2024,
+      "source": "gd-440103-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第19、20页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 600139,
+      "taxRevenueWan": 402894,
+      "nonTaxRevenueWan": 197245,
+      "budgetExpenditureWan": 1157120,
+      "note": "收支决算金额与广州市各区一般公共预算执行表2、表4同区金额一致。https://www.gz.gov.cn/attachment/7/7785/7785829/10159545.pdf"
+    },
+    {
+      "code": 440104,
+      "year": 2024,
+      "source": "gd-440104-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第27、29页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 596351,
+      "taxRevenueWan": 398100,
+      "nonTaxRevenueWan": 198251,
+      "budgetExpenditureWan": 1342877,
+      "note": "决算报告注明区内无下一级财政。"
+    },
+    {
+      "code": 440105,
+      "year": 2024,
+      "source": "gd-440105-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第19、21页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 698068,
+      "taxRevenueWan": 475797,
+      "nonTaxRevenueWan": 222271,
+      "budgetExpenditureWan": 1327439,
+      "note": "收支决算金额与广州市各区一般公共预算执行表2、表4同区金额一致。https://www.gz.gov.cn/attachment/7/7785/7785829/10159545.pdf"
+    },
+    {
+      "code": 440106,
+      "year": 2024,
+      "source": "gd-440106-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第24、26页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 861597,
+      "taxRevenueWan": 667265,
+      "nonTaxRevenueWan": 194332,
+      "budgetExpenditureWan": 1601127,
+      "note": "收支决算金额与广州市各区一般公共预算执行表2、表4同区金额一致。https://www.gz.gov.cn/attachment/7/7785/7785829/10159545.pdf"
+    },
+    {
+      "code": 440111,
+      "year": 2024,
+      "source": "gd-440111-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第13、14页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 849839,
+      "taxRevenueWan": 526366,
+      "nonTaxRevenueWan": 323473,
+      "budgetExpenditureWan": 1576676,
+      "note": "原表注明镇没有独立金库，镇街预算汇总并纳入全区。"
+    },
+    {
+      "code": 440112,
+      "year": 2024,
+      "source": "gd-440112-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第28、29页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 2132298,
+      "taxRevenueWan": 1596343,
+      "nonTaxRevenueWan": 535955,
+      "budgetExpenditureWan": 2740151,
+      "note": "原表为广州开发区、黄埔区合署财务范围，支出包含新龙镇。"
+    },
+    {
+      "code": 440113,
+      "year": 2024,
+      "source": "gd-440113-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第28、30页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 1199687,
+      "taxRevenueWan": 832941,
+      "nonTaxRevenueWan": 366746,
+      "budgetExpenditureWan": 1762686,
+      "note": "收支决算金额与广州市各区一般公共预算执行表2、表4同区金额一致。https://www.gz.gov.cn/attachment/7/7785/7785829/10159545.pdf"
+    },
+    {
+      "code": 440114,
+      "year": 2024,
+      "source": "gd-440114-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《广州市花都区2024年决算草案》PDF 第4—5页全区收支总表、收入决算表",
+      "budgetRevenueWan": 833471,
+      "taxRevenueWan": 515212,
+      "nonTaxRevenueWan": 318259,
+      "budgetExpenditureWan": 1285037
+    },
+    {
+      "code": 440114,
+      "year": 2024,
+      "source": "gd-440114-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《广州市花都区2024年决算草案》PDF 第16—17页区级收支总表、收入决算表",
+      "budgetRevenueWan": 833471,
+      "taxRevenueWan": 515212,
+      "nonTaxRevenueWan": 318259,
+      "budgetExpenditureWan": 1221520
+    },
+    {
+      "code": 440115,
+      "year": 2024,
+      "source": "gd-440115-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算 PDF 第15、17页，区本级一般公共预算收入及支出",
+      "budgetRevenueWan": 1096154,
+      "taxRevenueWan": 836280,
+      "nonTaxRevenueWan": 259874,
+      "budgetExpenditureWan": 2091312
+    },
+    {
+      "code": 440117,
+      "year": 2024,
+      "source": "gd-440117-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF 第26、27页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 312930,
+      "taxRevenueWan": 210074,
+      "nonTaxRevenueWan": 102856,
+      "budgetExpenditureWan": 827818,
+      "note": "收支决算金额与广州市各区一般公共预算执行表2、表4同区金额一致。https://www.gz.gov.cn/attachment/7/7785/7785829/10159545.pdf"
+    },
+    {
+      "code": 440118,
+      "year": 2024,
+      "source": "gd-440118-execution-2024",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "1—12月全区实际执行收入、税收、支出",
+      "budgetRevenueWan": 941968,
+      "taxRevenueWan": 648626,
+      "budgetExpenditureWan": 1751605,
+      "nonTaxRevenueWan": 293342,
+      "taxGrowthPct": -11.32,
+      "note": "非税数见同期区政府预算执行报告第14页 https://www.zc.gov.cn/gzzccz/attachment/7/7783/7783270/10179856.pdf 。"
+    }
+  ]
+}

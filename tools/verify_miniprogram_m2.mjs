@@ -58,12 +58,12 @@ const [atlas, index, bundles] = await Promise.all(['atlas','regions-index','indi
 function verifyRegistry() {
   const registry = createIndicatorRegistry(bundles, index.economySources);
   const reference = vm.createContext({
-    ...bundles, layer: 'population', geography: { level: 'province', censusProfile: index.censusProfile },
+    ...bundles, regionalCore:require('../miniprogram/utils/regional-core'), layer: 'population', geography: { level: 'province', censusProfile: index.censusProfile },
     isImpactLayer: key => registry.indicatorSpecs[key]?.group === 'impact',
     isEnergyLayer: key => registry.indicatorSpecs[key]?.group === 'energy',
     isKnowledgeLayer: key => ['science','culture'].includes(registry.indicatorSpecs[key]?.group)
   });
-  for (const name of ['public-services','indicators','atlas-tools','profiles']) {
+  for (const name of ['public-services','indicators','region-sources','atlas-tools','profiles']) {
     vm.runInContext(readFileSync(join(source, name + '.js'), 'utf8'), reference, { filename: name + '.js' });
   }
   const ref = name => vm.runInContext(name, reference);
@@ -71,13 +71,17 @@ function verifyRegistry() {
     assert.deepEqual(registry[key], copy(ref(key)), key + ' agrees with the source');
   }
   assert.deepEqual(registry.atlasSources, { ...copy(ref('atlasSources')), ...index.economySources });
-  assert.equal(Object.keys(registry.indicatorGroups).length, 19);
+  assert.equal(Object.keys(registry.indicatorGroups).length, 19 + Object.keys(bundles.registeredGroups).length);
   const keys = Object.keys(registry.indicatorSpecs);
-  assert.equal(keys.length, 1575);
+  assert.equal(keys.length, 1663 + bundles.registeredIndicatorRows.length);
+  const inPicker = key => {
+    const topic = registry.statisticTopic(key);
+    return !topic?.points && (topic?.scope !== 710000 || topic.defaultKey === key);
+  };
   for (const level of Object.keys(registry.levelLabels)) {
     const themed = registry.getThemeGroups(level).flatMap(group => group.indicators.map(item => item.id));
     assert.equal(new Set(themed).size, themed.length, 'no duplicate picker entries');
-    assert.deepEqual([...themed].sort(), keys.filter(key => !registry.statisticTopic(key)?.points).sort());
+    assert.deepEqual([...themed].sort(), keys.filter(inPicker).sort());
     for (const key of keys) {
       const spec = registry.indicatorSpecs[key];
       assert.equal(registry.indicatorYear(spec, level), ref('indicatorYear')(spec, level));
@@ -105,7 +109,8 @@ function verifyRegistry() {
     const records = [{ id: 440305, metrics: { pop: 1, density: 2, area: 3, gdp: 4, schooling: 5 } }];
     assert.deepEqual(registry.sourcesForIndicator(key, level, records), copy(sourceCheck(key, level, records)));
   }
-  console.log('PASS registry: 19 groups, 1,575 source-matched specs, full choropleth picker, three-level breaks/colors/sources');
+  console.log('PASS registry:', Object.keys(registry.indicatorGroups).length, 'groups,', keys.length,
+    'source-matched specs, thematic picker and three-level breaks/colors/sources');
   return reference;
 }
 
@@ -568,6 +573,14 @@ async function verifyPage(files) {
   page.resetNational();
   assert.equal(page.data.level, 'province');
   assert.equal(page.data.sheet, 'collapsed');
+  const fiscalKey = 'ds_fiscal_taxRevenueWan_2024_government_level';
+  await page.themeTap(tap({ key: fiscalKey }));
+  assert.equal(page.store.level, 'county');
+  await page.store.syncRegionView();
+  assert.equal(page.store.getRegion(340802).metrics[fiscalKey], 216027);
+  page.openSource(tap({ key: fiscalKey, level: 'county', id: 340802 }));
+  assert.equal(page.data.source.sources[0].name, '安庆统计年鉴2025');
+  assert.match(page.data.source.sources[0].owner, /迎江区列/);
   page.onUnload();
   console.log('PASS native page: offline API scan, WXML handlers, compact setData, map/search/profile/rank/theme/legend/preview flows and lazy catalog');
 }

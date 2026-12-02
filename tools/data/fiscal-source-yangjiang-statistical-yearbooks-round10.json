@@ -1,0 +1,164 @@
+{
+  "sources": {
+    "yangjiang-2025-yearbook-8-3": {
+      "title": "阳江统计年鉴2025，表8-3 各县（市、区）一般公共预算收支情况",
+      "publisher": "阳江市统计局、国家统计局阳江调查队",
+      "url": "https://www.yangjiang.gov.cn/yj/zwgk/sjfb/tjnj/content/post_932431.html"
+    },
+    "yangjiang-2024-yearbook-8-3": {
+      "title": "阳江统计年鉴2024，表8-3 各县（市、区）一般公共预算收支情况",
+      "publisher": "阳江市统计局、国家统计局阳江调查队",
+      "url": "https://www.yangjiang.gov.cn/yj/zwgk/sjfb/tjnj/content/post_844656.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 441700,
+      "year": 2023,
+      "source": "yangjiang-2024-yearbook-8-3",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，全市列",
+      "budgetRevenueWan": 787139,
+      "taxRevenueWan": 518524,
+      "nonTaxRevenueWan": 268615,
+      "budgetExpenditureWan": 2637545
+    },
+    {
+      "code": 441700,
+      "year": 2023,
+      "source": "yangjiang-2024-yearbook-8-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，市直列",
+      "budgetRevenueWan": 178738,
+      "taxRevenueWan": 78116,
+      "nonTaxRevenueWan": 100622,
+      "budgetExpenditureWan": 624148
+    },
+    {
+      "code": 441700,
+      "year": 2024,
+      "source": "yangjiang-2025-yearbook-8-3",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，全市列",
+      "budgetRevenueWan": 834283,
+      "taxRevenueWan": 504712,
+      "nonTaxRevenueWan": 329571,
+      "budgetExpenditureWan": 2534126
+    },
+    {
+      "code": 441700,
+      "year": 2024,
+      "source": "yangjiang-2025-yearbook-8-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，市直列",
+      "budgetRevenueWan": 214307,
+      "taxRevenueWan": 67534,
+      "nonTaxRevenueWan": 146773,
+      "budgetExpenditureWan": 608164
+    },
+    {
+      "code": 441702,
+      "year": 2023,
+      "source": "yangjiang-2024-yearbook-8-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，江城区列",
+      "budgetRevenueWan": 46320,
+      "taxRevenueWan": 35000,
+      "nonTaxRevenueWan": 11320,
+      "budgetExpenditureWan": 245870,
+      "note": "按年鉴原列，海陵区、高新区、滨海新区财政数据单列。"
+    },
+    {
+      "code": 441702,
+      "year": 2024,
+      "source": "yangjiang-2025-yearbook-8-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，江城区列",
+      "budgetRevenueWan": 49984,
+      "taxRevenueWan": 32801,
+      "nonTaxRevenueWan": 17183,
+      "budgetExpenditureWan": 266395,
+      "note": "按年鉴原列，海陵区、高新区、滨海新区财政数据单列。"
+    },
+    {
+      "code": 441704,
+      "year": 2023,
+      "source": "yangjiang-2024-yearbook-8-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，阳东区列",
+      "budgetRevenueWan": 194048,
+      "taxRevenueWan": 163289,
+      "nonTaxRevenueWan": 30759,
+      "budgetExpenditureWan": 458264,
+      "note": "按年鉴原列，海陵区、高新区、滨海新区财政数据单列。"
+    },
+    {
+      "code": 441704,
+      "year": 2024,
+      "source": "yangjiang-2025-yearbook-8-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，阳东区列",
+      "budgetRevenueWan": 211139,
+      "taxRevenueWan": 156334,
+      "nonTaxRevenueWan": 54805,
+      "budgetExpenditureWan": 442136,
+      "note": "按年鉴原列，海陵区、高新区、滨海新区财政数据单列。"
+    },
+    {
+      "code": 441721,
+      "year": 2023,
+      "source": "yangjiang-2024-yearbook-8-3",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，阳西县列",
+      "budgetRevenueWan": 148908,
+      "taxRevenueWan": 69513,
+      "nonTaxRevenueWan": 79395,
+      "budgetExpenditureWan": 453884
+    },
+    {
+      "code": 441721,
+      "year": 2024,
+      "source": "yangjiang-2025-yearbook-8-3",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，阳西县列",
+      "budgetRevenueWan": 105950,
+      "taxRevenueWan": 70223,
+      "nonTaxRevenueWan": 35727,
+      "budgetExpenditureWan": 409802
+    },
+    {
+      "code": 441781,
+      "year": 2023,
+      "source": "yangjiang-2024-yearbook-8-3",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，阳春市列",
+      "budgetRevenueWan": 129145,
+      "taxRevenueWan": 92001,
+      "nonTaxRevenueWan": 37144,
+      "budgetExpenditureWan": 712564
+    },
+    {
+      "code": 441781,
+      "year": 2024,
+      "source": "yangjiang-2025-yearbook-8-3",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政工作簿表8-3，阳春市列",
+      "budgetRevenueWan": 155714,
+      "taxRevenueWan": 88919,
+      "nonTaxRevenueWan": 66795,
+      "budgetExpenditureWan": 673726
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "sources": {
+    "qianxinan-xingyi-fiscal-final-2024": {
+      "title": "兴义市人民政府关于兴义市2024年财政决算情况的报告",
+      "publisher": "兴义市财政局",
+      "url": "https://www.gzxy.gov.cn/zwgk/zfxxgk/fdzdgknr/21/1290/202510/t20251011_88684769.html"
+    },
+    "qianxinan-xingren-fiscal-final-2024": {
+      "title": "兴仁市2024年度财政决算（草案）和2025年上半年财政预算执行情况的报告",
+      "publisher": "兴仁市财政局",
+      "url": "https://www.gzxr.gov.cn/xxgk/xxgkml/zdlygk_44555/czzj_44559/zfyjsjsgjf/zfjsjsgjf/202509/t20250901_88550663.html"
+    },
+    "qianxinan-zhenfeng-fiscal-final-2024": {
+      "title": "贞丰县人民政府关于2024年财政决算（草案）及2025年1至8月财政预算执行情况的报告",
+      "publisher": "贞丰县财政局",
+      "url": "https://www.gzzf.gov.cn/zwgk/zdlygk/czzj/zfxczyjsjsgjf/zfxczjsjsgjf/202510/t20251013_88691494.html"
+    },
+    "qianxinan-anlong-fiscal-final-2024": {
+      "title": "安龙县人民政府关于2024年度财政决算（草案）情况的报告",
+      "publisher": "安龙县财政局",
+      "url": "https://www.gzal.gov.cn/ztzl/czzjzl/zfyjsjsgjf/xbjjsjsgjf/202509/t20250909_88595101.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 522301,
+      "year": 2024,
+      "source": "qianxinan-xingyi-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告正文第一部分第（一）项和附表收入决算情况明细表，全市",
+      "budgetRevenueWan": 351063,
+      "taxRevenueWan": 184604,
+      "nonTaxRevenueWan": 166459,
+      "budgetExpenditureWan": 840258,
+      "taxGrowthPct": -2.3
+    },
+    {
+      "code": 522302,
+      "year": 2024,
+      "source": "qianxinan-xingren-fiscal-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报告正文第一部分第（一）项，附表1、2的2024年决算数，市本级",
+      "budgetRevenueWan": 119413,
+      "taxRevenueWan": 52368,
+      "nonTaxRevenueWan": 67045,
+      "budgetExpenditureWan": 400204,
+      "taxGrowthPct": -4.21
+    },
+    {
+      "code": 522325,
+      "year": 2024,
+      "source": "qianxinan-zhenfeng-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开首两张原始扫描图，报告第1、2页，全县",
+      "budgetRevenueWan": 78312,
+      "taxRevenueWan": 35787,
+      "nonTaxRevenueWan": 42525,
+      "budgetExpenditureWan": 397578,
+      "taxGrowthPct": -11.42
+    },
+    {
+      "code": 522328,
+      "year": 2024,
+      "source": "qianxinan-anlong-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告正文第一部分第（一）项，全县",
+      "budgetRevenueWan": 67548,
+      "taxRevenueWan": 32629,
+      "nonTaxRevenueWan": 34919,
+      "budgetExpenditureWan": 363856,
+      "taxGrowthPct": 14.08,
+      "note": "沿用县财政全县决算口径，义龙安龙片区的稳定调节基金在决算报告中单独注明。"
+    }
+  ]
+}

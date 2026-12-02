@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "hainan-wuzhishan-2024-finance-final": {
+      "title": "五指山市2024年政府财政决算及附表",
+      "publisher": "五指山市财政局",
+      "url": "http://wzs.hainan.gov.cn/wzs/cz2024/202509/9fb287f6c6f34388bd59334a119c6c7d.shtml?ddtab=true"
+    },
+    "hainan-qionghai-2024-finance-final": {
+      "title": "琼海市2024年政府财政决算及附表",
+      "publisher": "琼海市财政局",
+      "url": "https://qionghai.hainan.gov.cn/xxgk/czgk/czyjs/202510/P020251010389005637825.pdf"
+    },
+    "hainan-chengmai-2024-finance-final": {
+      "title": "澄迈县2024年政府财政决算及附表",
+      "publisher": "澄迈县财政局",
+      "url": "https://chengmai.hainan.gov.cn/cmczj/czgk/202510/604eb2bbb51845d5ab52fce3e1fbbd72.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 469001,
+      "year": 2024,
+      "source": "hainan-wuzhishan-2024-finance-final",
+      "locator": "总决算压缩包内《2024年度五指山市财政决算草案》表1、第2表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 25474,
+      "taxRevenueWan": 16466,
+      "nonTaxRevenueWan": 9008,
+      "budgetExpenditureWan": 299029,
+      "note": "全市预算收支与海南统计月报全年执行数逐项一致。"
+    },
+    {
+      "code": 469002,
+      "year": 2024,
+      "source": "hainan-qionghai-2024-finance-final",
+      "locator": "附件《2024年度琼海市财政决算草案》表1、第2表，市一般公共预算收支决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 136414,
+      "taxRevenueWan": 106037,
+      "nonTaxRevenueWan": 30377,
+      "budgetExpenditureWan": 681994,
+      "note": "表列全市收支与海南统计月报分市县全年执行数逐项一致。"
+    },
+    {
+      "code": 469023,
+      "year": 2024,
+      "source": "hainan-chengmai-2024-finance-final",
+      "locator": "县本级决算报告附件1及决算说明的一般公共预算全县收支、税收及非税",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 551926,
+      "taxRevenueWan": 469100,
+      "nonTaxRevenueWan": 82826,
+      "budgetExpenditureWan": 1035855,
+      "note": "全县收支取财政决算值。决算支出比同年统计月报的全年执行值少33万元，差额由决算报告明列。"
+    },
+    {
+      "code": 469023,
+      "year": 2024,
+      "source": "hainan-chengmai-2024-finance-final",
+      "locator": "财政决算报告附件1一般公共预算“县本级一般公共预算”段及附件2税收、非税",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 551926,
+      "taxRevenueWan": 469100,
+      "nonTaxRevenueWan": 82826,
+      "budgetExpenditureWan": 938271,
+      "note": "县本级与全县收入金额相同，分别列示的支出金额按财政范围记录。"
+    }
+  ]
+}

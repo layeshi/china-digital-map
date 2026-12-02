@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round51-yuanshi": {
+      "title": "2024年度元氏县人民政府决算公开",
+      "publisher": "元氏县财政局",
+      "url": "https://www.yuanshi.gov.cn/columns/876ae474-abe7-4fc0-af0f-de0371a4a34d/202509/08/2d3591d1-ec25-4783-89da-4ae4e04d6ab2.html"
+    },
+    "hebei-round51-xinle": {
+      "title": "新乐市2024年度财政总决算公开",
+      "publisher": "新乐市财政局",
+      "url": "https://www.xinle.gov.cn/columns/67eac007-6570-4cfd-aab8-51e50791e061/202601/09/b5a78f83-4c27-4f3a-a237-ac953797aa7c.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130132,
+      "year": 2024,
+      "source": "hebei-round51-yuanshi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2《2024年元氏县人民政府决算公开》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 183507,
+      "taxRevenueWan": 81667,
+      "nonTaxRevenueWan": 101840,
+      "budgetExpenditureWan": 382458,
+      "note": "收支合计标注本级；与省统计年鉴县行收支一致。县内经开区是否具有独立财政范围待核。"
+    },
+    {
+      "code": 130184,
+      "year": 2024,
+      "source": "hebei-round51-xinle",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《新乐市2024年度财政决算公开情况表及相关情况说明》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 156340,
+      "taxRevenueWan": 65352,
+      "nonTaxRevenueWan": 90988,
+      "budgetExpenditureWan": 339495,
+      "note": "收入及支出合计标注本级；与省统计年鉴市独立行收支一致。"
+    }
+  ]
+}

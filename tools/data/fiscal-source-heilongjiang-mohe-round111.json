@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round111-mohe2024": {
+      "title": "2024年漠河市财政总决算公开",
+      "publisher": "漠河市财政局",
+      "url": "https://www.mohe.gov.cn/mohe/c101111/202508/c13_317546.shtml"
+    },
+    "heilongjiang-round111-mohe2025": {
+      "title": "2025年漠河市财政决算公开",
+      "publisher": "漠河市财政局",
+      "url": "https://www.mohe.gov.cn/mohe/c101111/202609/c13_345549.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 232701,
+      "year": 2024,
+      "source": "heilongjiang-round111-mohe2024",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府财政决算附件扫描表2.3、2.4，PDF第18、19页，决算数列逐项视核",
+      "budgetRevenueWan": 45127,
+      "taxRevenueWan": 30960,
+      "nonTaxRevenueWan": 14167,
+      "budgetExpenditureWan": 142487,
+      "note": "按市本级政府财政范围保守收录；财政报告称决算草案，最终批复待核。"
+    },
+    {
+      "code": 232701,
+      "year": 2025,
+      "source": "heilongjiang-round111-mohe2025",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府财政决算附件扫描表2.3、2.4，PDF第16、17页，决算数列逐项视核",
+      "budgetRevenueWan": 38218,
+      "taxRevenueWan": 22415,
+      "nonTaxRevenueWan": 15803,
+      "budgetExpenditureWan": 223110,
+      "note": "按市本级政府财政范围保守收录；财政报告称决算草案，最终批复待核。"
+    }
+  ]
+}

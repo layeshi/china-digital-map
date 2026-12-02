@@ -1,0 +1,136 @@
+{
+  "sources": {
+    "yongzhou-lanshan-final-2024": {
+      "title": "蓝山县2024年政府决算公开",
+      "publisher": "蓝山县财政局",
+      "url": "https://www.lanshan.gov.cn/lanshan/czyjs/202503/979903ab179943a68e25fdadbfa5e5c6.shtml"
+    },
+    "yongzhou-lanshan-final-2025": {
+      "title": "蓝山县2025年政府决算公开",
+      "publisher": "蓝山县财政局",
+      "url": "https://www.lanshan.gov.cn/lanshan/czyjs/202602/5d30351b07054bb88e9fe58091c50ce1.shtml"
+    },
+    "yongzhou-lanshan-final-2023": {
+      "title": "蓝山县2023年财政总决算公开情况说明",
+      "publisher": "蓝山县财政局",
+      "url": "https://www.lanshan.gov.cn/lanshan/czyjs/202404/97daca404c664ea2be49f4b9b7e6e611.shtml"
+    },
+    "yongzhou-daoxian-final-2023": {
+      "title": "道县2023年政府决算公开",
+      "publisher": "道县财政局",
+      "url": "https://www.dx.gov.cn/dx/caizyjs/202408/2eaf6a44282647f3bd80a88cb1e50cad.shtml"
+    },
+    "yongzhou-daoxian-final-2024": {
+      "title": "道县2024年政府决算公开",
+      "publisher": "道县财政局",
+      "url": "https://www.dx.gov.cn/dx/caizyjs/202508/e945d66ba68940a595805d395113dc4a.shtml"
+    },
+    "yongzhou-daoxian-final-2025": {
+      "title": "道县2025年政府决算公开",
+      "publisher": "道县财政局",
+      "url": "https://www.dx.gov.cn/dx/caizyjs/202609/62a96b558ca34b6dbee443c262c68543.shtml"
+    },
+    "yongzhou-ningyuan-final-2024": {
+      "title": "宁远县政府2024年度决算公开说明",
+      "publisher": "宁远县财政局",
+      "url": "https://www.nyx.gov.cn/nyx/jsgk/202508/b7570742375646079fcbdb6b57bfcf6f.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 431127,
+      "year": 2024,
+      "source": "yongzhou-lanshan-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算工作簿L01、L02、L05表，决算数列",
+      "taxRevenueWan": 71495,
+      "note": "2024年说明正文有一般公共预算支出两种数字，采用收入支出决算表及收支平衡表同列的305254万元。",
+      "budgetRevenueWan": 107457,
+      "nonTaxRevenueWan": 35962,
+      "budgetExpenditureWan": 305254
+    },
+    {
+      "code": 431127,
+      "year": 2025,
+      "source": "yongzhou-lanshan-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算工作簿L01、L02、L05表，决算数列",
+      "taxRevenueWan": 22644,
+      "budgetRevenueWan": 68257,
+      "nonTaxRevenueWan": 45613,
+      "budgetExpenditureWan": 286254
+    },
+    {
+      "code": 431127,
+      "year": 2023,
+      "source": "yongzhou-lanshan-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "说明第一部分，地方一般公共预算收入和税收分项",
+      "taxRevenueWan": 77864,
+      "budgetRevenueWan": 109489,
+      "nonTaxRevenueWan": 31625
+    },
+    {
+      "code": 431124,
+      "year": 2023,
+      "source": "yongzhou-daoxian-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件01、02一般公共预算收支决算总表，附件03收入明细与附件06分级表",
+      "taxRevenueWan": 115855,
+      "budgetRevenueWan": 156778,
+      "nonTaxRevenueWan": 40923,
+      "budgetExpenditureWan": 535005
+    },
+    {
+      "code": 431124,
+      "year": 2024,
+      "source": "yongzhou-daoxian-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件01、02一般公共预算收支总表及附表03、04收入决算表",
+      "taxRevenueWan": 104098,
+      "budgetRevenueWan": 146235,
+      "nonTaxRevenueWan": 42137,
+      "budgetExpenditureWan": 539101
+    },
+    {
+      "code": 431124,
+      "year": 2025,
+      "source": "yongzhou-daoxian-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件01至04的本年一般公共预算收支和税收收入",
+      "taxRevenueWan": 61168,
+      "budgetRevenueWan": 114382,
+      "nonTaxRevenueWan": 53214,
+      "budgetExpenditureWan": 494925
+    },
+    {
+      "code": 431126,
+      "year": 2024,
+      "source": "yongzhou-ningyuan-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算工作簿一般公共预算收入总表及支出总表，决算数列",
+      "taxRevenueWan": 117388,
+      "budgetRevenueWan": 172552,
+      "nonTaxRevenueWan": 55164,
+      "budgetExpenditureWan": 586774
+    },
+    {
+      "code": 431126,
+      "year": 2023,
+      "source": "yongzhou-ningyuan-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算工作簿一般公共预算收入总表，上年决算数列",
+      "taxRevenueWan": 120463,
+      "budgetRevenueWan": 171955,
+      "nonTaxRevenueWan": 51492
+    }
+  ]
+}

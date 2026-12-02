@@ -1,0 +1,91 @@
+{
+  "sources": {
+    "heilongjiang-round78-yilan": {
+      "title": "2024年依兰县财政决算",
+      "publisher": "依兰县财政局",
+      "url": "https://www.hrbyl.gov.cn/hebylx/zfjs/202512/c01_1095839.shtml"
+    },
+    "heilongjiang-round78-mulan": {
+      "title": "2024年度木兰县财政决算",
+      "publisher": "木兰县财政局",
+      "url": "https://www.mulan.gov.cn/hebmlx/c112613/202511/c01_1091154.shtml"
+    },
+    "heilongjiang-round78-shangzhi": {
+      "title": "2024年尚志市财政决算",
+      "publisher": "尚志市财政局",
+      "url": "https://www.shangzhi.gov.cn/szsrmzf/zfyjs1/202509/c01_1075898.shtml"
+    },
+    "heilongjiang-round78-wuchang": {
+      "title": "2024年五常市政府决算公开",
+      "publisher": "五常市财政局",
+      "url": "https://www.hljwch.gov.cn/hebwcs/szfczjs/202509/c01_1080937.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230123,
+      "year": 2024,
+      "source": "heilongjiang-round78-yilan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算表2.3收入PDF第15–16页、2.4支出第17–18页，决算数列",
+      "budgetRevenueWan": 42144,
+      "taxRevenueWan": 18316,
+      "nonTaxRevenueWan": 23828,
+      "budgetExpenditureWan": 405139,
+      "note": "采用政府决算表同一年及同一财政范围。"
+    },
+    {
+      "code": 230127,
+      "year": 2024,
+      "source": "heilongjiang-round78-mulan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算表2.3收入PDF第29–30页、2.4支出第31–32页，决算数列",
+      "budgetRevenueWan": 68758,
+      "taxRevenueWan": 6647,
+      "nonTaxRevenueWan": 62111,
+      "budgetExpenditureWan": 405608,
+      "note": "采用政府决算表同一年及同一财政范围。"
+    },
+    {
+      "code": 230183,
+      "year": 2024,
+      "source": "heilongjiang-round78-shangzhi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算表2.3收入PDF第11–12页、2.4支出第13–14页，决算数列",
+      "budgetRevenueWan": 35703,
+      "taxRevenueWan": 24883,
+      "nonTaxRevenueWan": 10820,
+      "budgetExpenditureWan": 715373,
+      "note": "采用政府决算表同一年及同一财政范围。"
+    },
+    {
+      "code": 230184,
+      "year": 2024,
+      "source": "heilongjiang-round78-wuchang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算表2.3收入PDF第16–17页、2.4支出第18–19页，2024年决算数列",
+      "budgetRevenueWan": 76016,
+      "taxRevenueWan": 50474,
+      "nonTaxRevenueWan": 25542,
+      "budgetExpenditureWan": 806276,
+      "note": "采用政府决算表同一年及同一财政范围。政府报告称全市财政，收支与报告及附件财政收支决算总表一致。"
+    },
+    {
+      "code": 230184,
+      "year": 2023,
+      "source": "heilongjiang-round78-wuchang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024财政决算表2.3收入PDF第16–17页、2.4支出第18–19页，2023年决算数列",
+      "budgetRevenueWan": 75757,
+      "taxRevenueWan": 48010,
+      "nonTaxRevenueWan": 27747,
+      "budgetExpenditureWan": 643577,
+      "note": "采用政府决算表同一年及同一财政范围。政府报告称全市财政，收支与报告及附件财政收支决算总表一致。"
+    }
+  ]
+}

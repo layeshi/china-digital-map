@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "yunnan-round236-ql24": {
+      "url": "https://www.ql.gov.cn/gov/public/detail/1czyjs/78039.html",
+      "publisher": "曲靖市麒麟区人民政府",
+      "title": "麒麟区2024年地方财政决算（草案）的报告"
+    },
+    "yunnan-round236-ll23": {
+      "url": "https://www.luliang.gov.cn/pub/description/52659.html",
+      "publisher": "陆良县人民政府",
+      "title": "陆良县人民政府关于陆良县2023年地方财政决算的报告"
+    },
+    "yunnan-round236-ll25": {
+      "url": "https://www.luliang.gov.cn/pub/description/68375.html",
+      "publisher": "陆良县人民政府",
+      "title": "关于陆良县2025年地方财政决算的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 530302,
+      "year": 2024,
+      "source": "yunnan-round236-ql24",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "报告第一部分（一）一般公共预算收支决算情况、第二部分财政工作非税收入段",
+      "note": "区财政决算收入191931万元与报告非税3.95亿元相减，税额随非税原文精度约至百万元。税收明细仍待原表。曲靖经开区及高新区财政另核。",
+      "budgetRevenueWan": 191931,
+      "taxRevenueWan": 152431,
+      "nonTaxRevenueWan": 39500,
+      "budgetExpenditureWan": 435213,
+      "roundingWan": 100,
+      "taxRevenueMethod": "budget_revenue_minus_non_tax"
+    },
+    {
+      "code": 530322,
+      "year": 2023,
+      "source": "yunnan-round236-ll23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "2023年财政决算公开数据表，GK1及GK2，决算数列",
+      "note": "全县两表决算数。",
+      "budgetRevenueWan": 88906,
+      "taxRevenueWan": 72068,
+      "nonTaxRevenueWan": 16838,
+      "budgetExpenditureWan": 365046
+    },
+    {
+      "code": 530322,
+      "year": 2024,
+      "source": "yunnan-round236-ll25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "2025年决算表GK05、GK06上年决算列及当年全县决算报告、次年预算执行报告",
+      "note": "次年县本级决算上年列与2024年全县执行报告四项一致，并核对2024年全县决算正文的预算收入、支出。2024年决算工作簿链接仍返回403。",
+      "budgetRevenueWan": 90354,
+      "taxRevenueWan": 60739,
+      "nonTaxRevenueWan": 29615,
+      "budgetExpenditureWan": 396562
+    },
+    {
+      "code": 530322,
+      "year": 2025,
+      "source": "yunnan-round236-ll25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "2025年财政总决算数据表GK01及GK02，决算数列",
+      "note": "全县决算。核与附表GK05及GK06的县本级四项同额。",
+      "budgetRevenueWan": 92322,
+      "taxRevenueWan": 66506,
+      "nonTaxRevenueWan": 25816,
+      "budgetExpenditureWan": 378310
+    }
+  ]
+}

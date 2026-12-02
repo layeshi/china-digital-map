@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round88-nenjiang": {
+      "title": "2024年嫩江市政府财政决算公开",
+      "publisher": "嫩江市财政局",
+      "url": "https://www.nenjiang.gov.cn/njs/c100485/202508/c11_337926.shtml"
+    },
+    "heilongjiang-round88-wangkui": {
+      "title": "2024年望奎县政府财政决算公开",
+      "publisher": "望奎县财政局",
+      "url": "https://www.hlwangkui.gov.cn/wk/js2024/202510/c12_219289.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231183,
+      "year": 2024,
+      "source": "heilongjiang-round88-nenjiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3、2.4，决算数列，PDF第26、27页",
+      "budgetRevenueWan": 167728,
+      "taxRevenueWan": 73366,
+      "nonTaxRevenueWan": 94362,
+      "budgetExpenditureWan": 824718,
+      "note": "按政府公布财政范围保守收录。"
+    },
+    {
+      "code": 231221,
+      "year": 2024,
+      "source": "heilongjiang-round88-wangkui",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3、2.4，决算数列，PDF第14、15页",
+      "budgetRevenueWan": 48406,
+      "taxRevenueWan": 12712,
+      "nonTaxRevenueWan": 35694,
+      "budgetExpenditureWan": 449633,
+      "note": "按政府公布财政范围保守收录。"
+    }
+  ]
+}

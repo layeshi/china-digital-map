@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "hebei-round61-congtai": {
+      "title": "2024年区级财政总决算公开",
+      "publisher": "邯郸市丛台区财政局",
+      "url": "http://www.hdct.gov.cn/ztzl/czyjs/zfjs/202512/t20251215_2177672.html"
+    },
+    "hebei-round61-fengfeng": {
+      "title": "2024年峰峰矿区总决算公开情况表",
+      "publisher": "邯郸市峰峰矿区财政局",
+      "url": "http://www.ff.gov.cn/ztzl/czyjs/zfjs/202510/t20251020_2162569.html"
+    },
+    "hebei-round61-feixiang": {
+      "title": "邯郸市肥乡区2024年度政府决算公开",
+      "publisher": "邯郸市肥乡区财政局",
+      "url": "http://www.fxq.gov.cn/ztzl/czyjs/zfjs/202601/t20260108_2183230.html"
+    },
+    "hebei-round61-shexian": {
+      "title": "2024年涉县财政决算公开",
+      "publisher": "涉县财政局",
+      "url": "http://www.shexian.gov.cn/ztzl/czyjs/zfjs/202511/t20251113_2167827.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130403,
+      "year": 2024,
+      "source": "hebei-round61-congtai",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 301282,
+      "taxRevenueWan": 247659,
+      "nonTaxRevenueWan": 53623,
+      "budgetExpenditureWan": 270902,
+      "note": "收入、支出与河北省统计年鉴对应地区行一致。公开页或表格标明本级，保留本级财政范围。"
+    },
+    {
+      "code": 130406,
+      "year": 2024,
+      "source": "hebei-round61-fengfeng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 244044,
+      "taxRevenueWan": 172594,
+      "nonTaxRevenueWan": 71450,
+      "budgetExpenditureWan": 358176,
+      "note": "收入、支出与河北省统计年鉴对应地区行一致。公开页或表格标明本级，保留本级财政范围。"
+    },
+    {
+      "code": 130407,
+      "year": 2024,
+      "source": "hebei-round61-feixiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 155853,
+      "taxRevenueWan": 95862,
+      "nonTaxRevenueWan": 59991,
+      "budgetExpenditureWan": 318543,
+      "note": "收入、支出与河北省统计年鉴对应地区行一致。公开页或表格标明本级，保留本级财政范围。"
+    },
+    {
+      "code": 130426,
+      "year": 2024,
+      "source": "hebei-round61-shexian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 184309,
+      "taxRevenueWan": 105123,
+      "nonTaxRevenueWan": 79186,
+      "budgetExpenditureWan": 382804,
+      "note": "收入、支出与河北省统计年鉴对应地区行一致。"
+    }
+  ]
+}

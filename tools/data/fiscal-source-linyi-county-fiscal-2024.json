@@ -1,0 +1,180 @@
+{
+  "sources": {
+    "linyi-yearbook-2025-7-4": {
+      "title": "《临沂统计年鉴2025》市、县公共财政收支",
+      "publisher": "临沂市统计局",
+      "url": "https://www.linyi.gov.cn/info/9250/409990.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 371300,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 4685068,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 9763889,
+      "taxRevenueWan": 3169798,
+      "nonTaxRevenueWan": 1515270
+    },
+    {
+      "code": 371302,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 1215364,
+      "note": "表7-4为一般公共预算财政口径。保留原表区县财政列；高新区管理兰山区马厂湖镇。涉及功能区的统计范围未并入。",
+      "budgetExpenditureWan": 870085,
+      "taxRevenueWan": 873734,
+      "nonTaxRevenueWan": 341630
+    },
+    {
+      "code": 371311,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 274649,
+      "note": "表7-4为一般公共预算财政口径。保留原表区县财政列；高新区管理罗庄区罗西街道。涉及功能区的统计范围未并入。",
+      "budgetExpenditureWan": 332663,
+      "taxRevenueWan": 195084,
+      "nonTaxRevenueWan": 79565
+    },
+    {
+      "code": 371312,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 187948,
+      "note": "表7-4为一般公共预算财政口径。保留原表区县财政列；沂河新区另列，相关划分涉及河东区。涉及功能区的统计范围未并入。",
+      "budgetExpenditureWan": 329421,
+      "taxRevenueWan": 150366,
+      "nonTaxRevenueWan": 37582
+    },
+    {
+      "code": 371321,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 231321,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 601361,
+      "taxRevenueWan": 144377,
+      "nonTaxRevenueWan": 86944
+    },
+    {
+      "code": 371322,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 200527,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 567088,
+      "taxRevenueWan": 138840,
+      "nonTaxRevenueWan": 61687
+    },
+    {
+      "code": 371323,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 307962,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 848518,
+      "taxRevenueWan": 222212,
+      "nonTaxRevenueWan": 85750
+    },
+    {
+      "code": 371324,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 284044,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 714356,
+      "taxRevenueWan": 203971,
+      "nonTaxRevenueWan": 80073
+    },
+    {
+      "code": 371325,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 380923,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 724927,
+      "taxRevenueWan": 255575,
+      "nonTaxRevenueWan": 125348
+    },
+    {
+      "code": 371326,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 191896,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 623109,
+      "taxRevenueWan": 135231,
+      "nonTaxRevenueWan": 56665
+    },
+    {
+      "code": 371327,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 230246,
+      "note": "表7-4为一般公共预算财政口径。保留原表区县财政列；临港区在表中另列，相关划分涉及莒南县。涉及功能区的统计范围未并入。",
+      "budgetExpenditureWan": 668730,
+      "taxRevenueWan": 154114,
+      "nonTaxRevenueWan": 76132
+    },
+    {
+      "code": 371328,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 140363,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 416168,
+      "taxRevenueWan": 95318,
+      "nonTaxRevenueWan": 45045
+    },
+    {
+      "code": 371329,
+      "year": 2024,
+      "source": "linyi-yearbook-2025-7-4",
+      "locator": "表7-4及续表2至4，印刷第89–91页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 216822,
+      "note": "表7-4为一般公共预算财政口径。",
+      "budgetExpenditureWan": 495446,
+      "taxRevenueWan": 156792,
+      "nonTaxRevenueWan": 60030
+    }
+  ]
+}

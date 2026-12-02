@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "zhejiang-round123-pinghu": {
+      "title": "平湖市2024年财政预算执行情况和2025年财政预算",
+      "publisher": "平湖市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3087/site/attach/0/6777d63465444f4fbb504528fce93743.pdf"
+    },
+    "zhejiang-round123-tongxiang": {
+      "title": "桐乡市2024年财政预算执行情况及2025年财政预算",
+      "publisher": "桐乡市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3159/site/attach/0/dd2948bee93e475381b5b2d523fd682f.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330482,
+      "year": 2024,
+      "source": "zhejiang-round123-pinghu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "表1及表3，PDF第38、40页，2024年执行数列",
+      "budgetRevenueWan": 951139,
+      "taxRevenueWan": 827257,
+      "nonTaxRevenueWan": 123882,
+      "budgetExpenditureWan": 1156465,
+      "note": "报告明确全市财政含嘉兴港区，收入与全部支出均为同一全市口径；港区数未重复叠加。"
+    },
+    {
+      "code": 330482,
+      "year": 2023,
+      "source": "zhejiang-round123-pinghu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1及表3，PDF第38、40页，2023年决算数列",
+      "budgetRevenueWan": 889787,
+      "taxRevenueWan": 789775,
+      "nonTaxRevenueWan": 100012,
+      "budgetExpenditureWan": 1142195,
+      "note": "全市财政同表2023年决算对照列，含嘉兴港区。"
+    },
+    {
+      "code": 330483,
+      "year": 2024,
+      "source": "zhejiang-round123-tongxiang",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表1-1、附表1-2，PDF第9、11页，2024年执行数列",
+      "budgetRevenueWan": 1021035,
+      "taxRevenueWan": 852439,
+      "nonTaxRevenueWan": 168596,
+      "budgetExpenditureWan": 1401239,
+      "note": "报告称全市收入和支出，附表对应本级收入及支出合计；执行情况为初步汇总，最终决算可能调整。"
+    },
+    {
+      "code": 330483,
+      "year": 2023,
+      "source": "zhejiang-round123-tongxiang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表1-1、附表1-2，PDF第9、11页，2023年决算数列",
+      "budgetRevenueWan": 1070164,
+      "taxRevenueWan": 903394,
+      "nonTaxRevenueWan": 166770,
+      "budgetExpenditureWan": 1429663,
+      "note": "全市财政同表2023年决算对照列。"
+    }
+  ]
+}

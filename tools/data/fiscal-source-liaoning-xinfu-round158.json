@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "liaoning-round158-xinfu-report": {
+      "title": "关于新抚区2024年财政决算和2025年上半年财政预算执行情况的报告",
+      "publisher": "抚顺市新抚区财政局",
+      "url": "http://www.fsxf.gov.cn/uf/Attachments/20250929/17591072325189191.doc"
+    },
+    "liaoning-round158-xinfu-local": {
+      "title": "2024年新抚区本级财政总决算",
+      "publisher": "抚顺市新抚区财政局",
+      "url": "http://www.fsxf.gov.cn/uf/Attachments/20250929/17591072317747908.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 210402,
+      "year": 2024,
+      "source": "liaoning-round158-xinfu-report",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）一般公共预算收支完成情况，第1、2项",
+      "budgetRevenueWan": 91647,
+      "taxRevenueWan": 82857,
+      "nonTaxRevenueWan": 8790,
+      "budgetExpenditureWan": 109464,
+      "taxRevenueMethod": "sum_of_reported_district_and_development_zone",
+      "nonTaxRevenueMethod": "sum_of_reported_district_and_development_zone",
+      "note": "政府决算报告将新抚区分为区本级与胜利开发区：收入76118+15529=91647、税收68607+14250=82857、非税7511+1279=8790、支出91681+17783=109464万元。市自然资源部门将胜利开发区列为新抚区属地事项；按报告分列口径合计。"
+    },
+    {
+      "code": 210402,
+      "year": 2024,
+      "source": "liaoning-round158-xinfu-local",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿“1”录入01表C5、C6、C353；“2”录入02表C5",
+      "budgetRevenueWan": 76118,
+      "taxRevenueWan": 68607,
+      "nonTaxRevenueWan": 7511,
+      "budgetExpenditureWan": 91681,
+      "note": "工作簿基础信息和表头明确新抚区本级，胜利开发区财政另列。"
+    }
+  ]
+}

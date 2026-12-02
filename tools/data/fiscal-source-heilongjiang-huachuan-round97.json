@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round97-huachuan": {
+      "title": "2024年桦川县总决算公开",
+      "publisher": "桦川县财政局",
+      "url": "https://www.huachuan.gov.cn/hcx/c100052/202511/c04_280651.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230826,
+      "year": 2024,
+      "source": "heilongjiang-round97-huachuan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3 PDF第25–26页、表2.4第27–28页及表2.5，决算数列",
+      "budgetRevenueWan": 30917,
+      "taxRevenueWan": 12613,
+      "nonTaxRevenueWan": 18304,
+      "budgetExpenditureWan": 374987,
+      "note": "支出表合计跨行，已结合报告和本级支出表核对为374987万元；按政府财政范围保守收录。"
+    }
+  ]
+}

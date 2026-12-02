@@ -1,0 +1,217 @@
+{
+  "sources": {
+    "hecheng-2024-final": {
+      "title": "鹤城区2024年财政总决算公开",
+      "publisher": "怀化市鹤城区财政局",
+      "url": "https://www.hechengqu.gov.cn/hechengqu/c115513/202511/c761a006fb024f9fb9a8a3a7c9c9d28d.shtml"
+    },
+    "zhongfang-2024-final": {
+      "title": "中方县人民政府2024年度决算公开",
+      "publisher": "中方县财政局",
+      "url": "https://www.zhongfang.gov.cn/zhongfang/c104626/202509/0d2f291dd3b64e24a71478da5098e675.shtml"
+    },
+    "hongjiang-2024-final": {
+      "title": "2024年度洪江市总决算",
+      "publisher": "洪江市财政局",
+      "url": "https://www.hjs.gov.cn/hjs/c123767/202510/6eb827845e674b2cb97f19f7ee74d286.shtml"
+    },
+    "xupu-2024-finance-year-end": {
+      "title": "溆浦县财政局2024年工作总结及2025年工作计划",
+      "publisher": "溆浦县财政局",
+      "url": "https://www.xp.gov.cn/xp/c110126/202501/6aa847b6e6684559a0a626f3503582d7.shtml"
+    },
+    "yuanling-2024-statistical-bulletin": {
+      "title": "沅陵县2024年国民经济和社会发展统计公报",
+      "publisher": "沅陵县统计局",
+      "url": "https://www.yuanling.gov.cn/yuanling/c108869/202504/5dd7097ba4c444cc923f416521e15daa.shtml"
+    },
+    "xinhuang-2024-final": {
+      "title": "2024新晃侗族自治县政府决算公开",
+      "publisher": "新晃侗族自治县财政局",
+      "url": "https://www.xinhuang.gov.cn/xinhuang/c137784/202512/73a5ee9a195c4d31ad09ab4279d16641.shtml"
+    },
+    "jingzhou-2024-statistical-bulletin": {
+      "title": "2024年靖州苗族侗族自治县国民经济和社会发展统计公报",
+      "publisher": "靖州苗族侗族自治县统计局",
+      "url": "https://www.huaihua.gov.cn/huaihua/c115179/202504/9233ee273b5b4625a1116618d8295660.shtml"
+    },
+    "tongdao-2024-statistical-bulletin": {
+      "title": "2024年通道侗族自治县国民经济和社会发展统计公报",
+      "publisher": "通道侗族自治县统计局",
+      "url": "https://www.tongdao.gov.cn/tongdao/c132531/202504/3cd92e4bbb34475086ee620bd9a14f96.shtml"
+    },
+    "changsha-yuhua-2024-final": {
+      "title": "关于2024年财政决算草案和2025年1—6月预算执行情况的报告",
+      "publisher": "长沙市雨花区财政局",
+      "url": "http://www.yuhua.gov.cn/zwgk97/rdzt/czyjsgkzl/qjyjshsgjf/202510/t20251011_12018103.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 431202,
+      "year": 2024,
+      "source": "hecheng-2024-final",
+      "locator": "一（二）一般公共预算收支具体情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 88690,
+      "taxRevenueWan": 48510,
+      "note": "报告的全区地方预算决算。",
+      "nonTaxRevenueWan": 40180,
+      "budgetExpenditureWan": 287975,
+      "taxGrowthPct": -5.21
+    },
+    {
+      "code": 431202,
+      "year": 2023,
+      "source": "hecheng-2024-final",
+      "locator": "一（二）一般公共预算收支具体情况所列上年增减额",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 69764,
+      "taxRevenueWan": 51176,
+      "note": "按2024年决算报告给出的四项增减额还原同一口径：收入减18926、税收加2666、非税减21592、支出减6364万元。",
+      "nonTaxRevenueWan": 18588,
+      "budgetExpenditureWan": 281611,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_amount_difference"
+    },
+    {
+      "code": 431221,
+      "year": 2024,
+      "source": "zhongfang-2024-final",
+      "locator": "一（一）一般公共预算收支决算情况第1、2项",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 49653,
+      "taxRevenueWan": 33955,
+      "note": "报告的全县地方预算决算。",
+      "nonTaxRevenueWan": 15698,
+      "budgetExpenditureWan": 242563,
+      "taxGrowthPct": -18.95
+    },
+    {
+      "code": 431221,
+      "year": 2023,
+      "source": "zhongfang-2024-final",
+      "locator": "一（一）一般公共预算收支决算情况第1项上年增减额",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56101,
+      "taxRevenueWan": 41895,
+      "note": "按2024年决算报告给出的增减额还原同一口径：收入加6448、税收加7940、非税减1492万元。",
+      "nonTaxRevenueWan": 14206,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_amount_difference"
+    },
+    {
+      "code": 431281,
+      "year": 2024,
+      "source": "hongjiang-2024-final",
+      "locator": "财政总决算报表工作簿“决算01表”D5、D21、D40、H40",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 65419,
+      "taxRevenueWan": 41537,
+      "note": "工作簿财政统计单位为小洪江市。洪江市统计公报四项金额与表一致。",
+      "nonTaxRevenueWan": 23882,
+      "budgetExpenditureWan": 368112,
+      "taxGrowthPct": -28.1
+    },
+    {
+      "code": 431224,
+      "year": 2024,
+      "source": "xupu-2024-finance-year-end",
+      "locator": "第一部分2024年工作情况第（一）项，12月底地方收入",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 113900,
+      "taxRevenueWan": 56600,
+      "note": "县财政局公布的全年实际收入，金额取至0.01亿元，年鉴地方收入与该发布相符。",
+      "roundingWan": 100,
+      "nonTaxRevenueWan": 57300
+    },
+    {
+      "code": 431222,
+      "year": 2024,
+      "source": "yuanling-2024-statistical-bulletin",
+      "locator": "财政金融部分地方预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 142800,
+      "taxRevenueWan": 91100,
+      "note": "县统计局以0.01亿元发布。收入、支出同湖南省年鉴。",
+      "roundingWan": 100,
+      "budgetExpenditureWan": 474700,
+      "taxGrowthPct": -10.1
+    },
+    {
+      "code": 431227,
+      "year": 2024,
+      "source": "xinhuang-2024-final",
+      "locator": "第一部分一（一）一般公共预算收支决算情况第1、2项",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 37732,
+      "taxRevenueWan": 27950,
+      "note": "决算报告明确27950万元为县地方税收。",
+      "nonTaxRevenueWan": 9782,
+      "budgetExpenditureWan": 261247,
+      "taxGrowthPct": 1.71
+    },
+    {
+      "code": 431229,
+      "year": 2024,
+      "source": "jingzhou-2024-statistical-bulletin",
+      "locator": "表2：2024年地方一般公共预算收入及其增长速度",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 56258,
+      "taxRevenueWan": 35080,
+      "note": "统计公报表2列明万元原值，预算支出与湖南省年鉴的274900万元存在208万元差额，采用公报同张表口径。",
+      "nonTaxRevenueWan": 21178,
+      "budgetExpenditureWan": 274692,
+      "taxGrowthPct": -12.25
+    },
+    {
+      "code": 431230,
+      "year": 2024,
+      "source": "tongdao-2024-statistical-bulletin",
+      "locator": "财政金融部分全年地方预算收支段",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 40900,
+      "taxRevenueWan": 27200,
+      "note": "县政府原文税收单位为亿元。收入和支出与湖南省年鉴同精度一致。",
+      "roundingWan": 100,
+      "budgetExpenditureWan": 317100,
+      "taxGrowthPct": -9.4
+    },
+    {
+      "code": 430111,
+      "year": 2023,
+      "source": "changsha-yuhua-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 831195,
+      "taxRevenueWan": 495926,
+      "nonTaxRevenueWan": 335269,
+      "budgetExpenditureWan": 1060750,
+      "locator": "报告第一部分一般公共预算收入、支出决算情况及上年增减额",
+      "taxRevenueMethod": "same_scope_reported_year_on_year_amount_difference",
+      "note": "按报告明列同比金额还原：收入减39782、税收加13837、非税减53619、支出加13291万元。"
+    },
+    {
+      "code": 430111,
+      "year": 2024,
+      "source": "changsha-yuhua-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 870977,
+      "taxRevenueWan": 482089,
+      "nonTaxRevenueWan": 388888,
+      "budgetExpenditureWan": 1047459,
+      "locator": "报告第一部分一般公共预算收入、支出决算情况及上年增减额",
+      "taxGrowthPct": -2.79,
+      "note": "预算收支按同精度与湖南省统计年鉴对应全区金额一致。"
+    }
+  ]
+}

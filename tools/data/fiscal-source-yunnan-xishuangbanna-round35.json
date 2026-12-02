@@ -1,0 +1,106 @@
+{
+  "sources": {
+    "yunnan-round35-jinghong-2024": {
+      "title": "景洪市2024年地方财政决算的报告及公开表",
+      "publisher": "景洪市财政局",
+      "url": "https://www.jhs.gov.cn/czj/fdzdgknr/czxx/zfyjs/70004953.html"
+    },
+    "yunnan-round35-menghai-2024": {
+      "title": "勐海县2024年政府决算",
+      "publisher": "勐海县财政局",
+      "url": "https://www.ynmh.gov.cn/czj/fdzdgknr/mhxczyjsgkzl/30484959.html"
+    },
+    "yunnan-round35-menghai-2025": {
+      "title": "勐海县2025年度政府决算",
+      "publisher": "勐海县财政局",
+      "url": "https://www.ynmh.gov.cn/czj/fdzdgknr/mhxczyjsgkzl/30509360.html"
+    },
+    "yunnan-round35-mengla-2024": {
+      "title": "勐腊县2024年度政府决算公开",
+      "publisher": "勐腊县财政局",
+      "url": "https://www.ynml.gov.cn/czj/fdzdgknr/czyjs/czyjs/41515731.html"
+    },
+    "yunnan-round35-mengla-2025": {
+      "title": "勐腊县2025年地方财政预算执行情况和2026年地方财政预算草案报告",
+      "publisher": "勐腊县财政局",
+      "url": "https://www.ynml.gov.cn/czj/fdzdgknr/czyjs/zfyjs/520003776.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 532801,
+      "year": 2024,
+      "source": "yunnan-round35-jinghong-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告一（一）及公开表压缩包第1、2表",
+      "budgetRevenueWan": 145240,
+      "taxRevenueWan": 101907,
+      "nonTaxRevenueWan": 43333,
+      "budgetExpenditureWan": 501503
+    },
+    {
+      "code": 532822,
+      "year": 2024,
+      "source": "yunnan-round35-menghai-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2024年度勐海县财政决算公开表PDF第1、3页（表1、表2）",
+      "budgetRevenueWan": 68081,
+      "taxRevenueWan": 46091,
+      "nonTaxRevenueWan": 21990,
+      "budgetExpenditureWan": 364804
+    },
+    {
+      "code": 532822,
+      "year": 2025,
+      "source": "yunnan-round35-menghai-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算公开表压缩包第1、2表",
+      "budgetRevenueWan": 69078,
+      "taxRevenueWan": 44766,
+      "nonTaxRevenueWan": 24312,
+      "budgetExpenditureWan": 346661
+    },
+    {
+      "code": 532823,
+      "year": 2024,
+      "source": "yunnan-round35-mengla-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算工作簿表1、表2的决算数列",
+      "budgetRevenueWan": 44528,
+      "taxRevenueWan": 27237,
+      "nonTaxRevenueWan": 17291,
+      "budgetExpenditureWan": 352796,
+      "note": "县财政决算范围；磨憨镇由昆明市托管并有单独财政体制，未证明已涵盖该镇，暂不认定为全辖。"
+    },
+    {
+      "code": 532823,
+      "year": 2023,
+      "source": "yunnan-round35-mengla-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算工作簿表1、表2的上年决算数列",
+      "budgetRevenueWan": 43065,
+      "taxRevenueWan": 27392,
+      "nonTaxRevenueWan": 15673,
+      "budgetExpenditureWan": 371236,
+      "note": "县财政决算范围；磨憨镇由昆明市托管并有单独财政体制，未证明已涵盖该镇，暂不认定为全辖。"
+    },
+    {
+      "code": 532823,
+      "year": 2025,
+      "source": "yunnan-round35-mengla-2025",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2025年预算执行情况第一部分一般公共预算收支执行情况",
+      "budgetRevenueWan": 47101,
+      "taxRevenueWan": 28912,
+      "nonTaxRevenueWan": 18189,
+      "budgetExpenditureWan": 321515,
+      "note": "县财政决算范围；磨憨镇由昆明市托管并有单独财政体制，未证明已涵盖该镇，暂不认定为全辖。该年为全年预算执行报告数。"
+    }
+  ]
+}

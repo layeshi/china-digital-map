@@ -49,8 +49,7 @@ function initializeRegions(data) {
 function loadRegionBlock(block) {
   if (regionBlocks.loaded.has(block)) return Promise.resolve();
   if (!regionBlocks.pending.has(block)) {
-    const url = `assets/region-data/${block}.bin?v=${regionBlocks.revision}`;
-    const pending = loadGzipData(null,url).then(rows => {
+    const pending = loadWebData('region-data/'+block).then(rows => {
       if (!Array.isArray(rows) || rows.length!==regionBlocks.size.get(block) ||
           new Set(rows.map(row=>row.id)).size!==rows.length ||
           rows.some(row=>getRegion(row.id)?.block!==block)) throw new Error('区划数据与索引不匹配');
@@ -455,7 +454,7 @@ function renderThemePicker() {
   const historyTheme=`<section class="theme-group" style="--theme-color:#e9b588"><h3>${icon('map')}灾害历史</h3>
     <div><button type="button" data-theme="quake" aria-pressed="${layer==='quake'}"><strong>历史地震</strong><small>1990–2025 年震中目录</small></button>
     <button type="button" data-theme="cyclone" aria-pressed="${layer==='cyclone'}"><strong>历史热带气旋</strong><small>1980–2025 年最佳路径</small></button>
-    <button type="button" data-theme="disasterCases" aria-pressed="${layer==='disasterCases'}"><strong>典型灾害</strong><small>2024 年应急管理部发布</small></button>
+    <button type="button" data-theme="disasterCases" aria-pressed="${layer==='disasterCases'}"><strong>典型灾害</strong><small>2024—2025 年应急管理部发布</small></button>
     <button type="button" data-theme="disasterArchive" aria-pressed="${layer==='disasterArchive'}"><strong>历年灾害统计</strong><small>地质灾害与地震灾害</small></button>
     </div></section>`;
   const observedThemes=`<section class="theme-group" style="--theme-color:#8dc6cf"><h3>${icon('map')}气象与水质</h3>
@@ -469,8 +468,8 @@ function renderThemePicker() {
     <button type="button" data-theme="urbanEvolution" aria-pressed="${layer==='urbanEvolution'}"><strong>聚居区历年边界</strong><small>1975—2030 年 · 逐时点范围</small></button>
     <button type="button" data-theme="urbanWup" aria-pressed="${layer==='urbanWup'}"><strong>聚居区长期预测</strong><small>1975—2100 年 · 世界城镇化展望</small></button>
     <button type="button" data-theme="powerPlants" aria-pressed="${layer==='powerPlants'}"><strong>历史电厂</strong><small>按能源类型和装机筛选</small></button>
-    <button type="button" data-theme="pvTotal" aria-pressed="${energyLayers[layer]?.[0]==='pv'}"><strong>光伏装机</strong><small>2026 年前三季度</small></button>
-    <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>2024 年国家能源局监测</small></button>
+    <button type="button" data-theme="pvTotal" aria-pressed="${energyLayers[layer]?.[0]==='pv'}"><strong>光伏装机</strong><small>${textHTML(energyPeriod('pv'))}</small></button>
+    <button type="button" data-theme="energyTotalConsumption" aria-pressed="${energyLayers[layer]?.[0]==='monitoring'}"><strong>消纳与利用率</strong><small>${textHTML(energyPeriod('monitoring'))}国家能源局监测</small></button>
     ${Object.entries(countyEconomyTopics).filter(([,topic])=>topic.defaultKey!=='gdp2024').map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const knowledgeThemes=`<section class="theme-group" style="--theme-color:#bec9dd"><h3>${icon('book')}科教与文化</h3>
     <div><button type="button" data-theme="knowledgeSites" aria-pressed="${layer==='knowledgeSites'}"><strong>地标名录</strong><small>高校、世界遗产与国家公园</small></button>
@@ -483,17 +482,20 @@ function renderThemePicker() {
     <button type="button" data-theme="freightRoads" aria-pressed="${layer==='freightRoads'}"><strong>干线货运分配路段</strong><small>29 个省级地区 · 可下钻至区县</small></button></div></section>`;
   const commutingThemes=`<section class="theme-group" style="--theme-color:#87b8b4"><h3>${icon('map')}城市通勤</h3>
     <div><button type="button" data-theme="${commutingTopics.commuting.defaultKey}" aria-pressed="${publicServiceMode()==='commuting'}"><strong>主要城市通勤</strong><small>${textHTML(commutingTopics.commuting.period)}</small></button></div></section>`;
-  const localServiceThemes=`<section class="theme-group" style="--theme-color:#9abcbf"><h3>${icon('building')}市县医疗与通信</h3>
-    <div>${Object.entries(localServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.heading)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
+  const localThemes=(title,items)=>`<section class="theme-group" style="--theme-color:#9abcbf"><h3>${icon('building')}${title}</h3>
+    <div>${items.map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.heading)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
+  const localTopics=Object.entries(localServiceTopics);
+  const taiwanThemes=localThemes('台湾县市统计',localTopics.filter(([,topic])=>topic.scope===710000));
+  const localServiceThemes=localThemes('市县医疗与通信',localTopics.filter(([,topic])=>topic.scope!==710000));
   const publicServiceThemes=`<section class="theme-group" style="--theme-color:#9fbfd1"><h3>${icon('building')}医疗与公共服务</h3>
     <div>${Object.entries(publicServiceTopics).map(([key,topic])=>`<button type="button" data-theme="${topic.defaultKey}" aria-pressed="${publicServiceMode()===key}"><strong>${textHTML(topic.label)}</strong><small>${textHTML(topic.period)}</small></button>`).join('')}</div></section>`;
   const host=byId('theme-options');
-  host.innerHTML = coreThemes + economyThemes + resourceTheme + historyTheme + observedThemes + railTheme + publicServiceThemes + knowledgeThemes + airQualityThemes + commutingThemes + freightCityThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy','commuting','freightRoad','localServices'].includes(key)).map(([key,group]) => {
+  host.innerHTML = coreThemes + economyThemes + taiwanThemes + resourceTheme + historyTheme + observedThemes + railTheme + publicServiceThemes + knowledgeThemes + airQualityThemes + commutingThemes + freightCityThemes + Object.entries(indicatorGroups).filter(([key])=>!['airQuality','countyEconomy','commuting','freightRoad','localServices','taiwanStatistics'].includes(key)).map(([key,group]) => {
     const items = Object.entries(indicatorSpecs).filter(([id,spec]) => spec.group===key && !['population','economy','gdp2024','pvTotal','energyTotalConsumption','rdSpending','libraryCount'].includes(id) && !Object.values(statisticTopics).some(topic=>topic.defaultKey===id));
     if (!items.length) return '';
     return `<section class="theme-group" style="--theme-color:${group.colors[4]}"><h3>${icon(group.icon)}${group.name}</h3>
       <div>${items.map(([id,spec]) => `<button type="button" data-theme="${id}" aria-pressed="${layer===id}"><strong>${spec.name}</strong><small>${indicatorYear(spec,geography.level)}</small></button>`).join('')}</div></section>`;
-  }).join('') + `<details class="theme-local-drawer"><summary>分省与地方专项统计 <small>· ${Object.keys(localServiceTopics).length} 项</small></summary>${localServiceThemes}</details>`;
+  }).join('') + `<details class="theme-local-drawer"><summary>分省与地方专项统计 <small>· ${localTopics.filter(([,topic])=>topic.scope!==710000).length} 项</small></summary>${localServiceThemes}</details>`;
   const customPalettes={
     crop:cropColors, powerPlants:Object.values(powerFuels).map(([,color])=>color),
     surfaceWater:waterColors, freightRoads:freightRoadColors, climate:climateMode().colors,
@@ -625,9 +627,12 @@ function renderRegionProfile() {
     ...marker ? [['城市坐标',`北纬 ${marker.lat.toFixed(2)}°，东经 ${marker.lon.toFixed(2)}°`]] : [],
     ...typeof region.id === 'number' ? [['区划代码',region.id]] : []
   ];
-  const preferred = region.metrics.gdp==null && region.level==='county' ? 'density' : 'economy';
-  const featured = layer in indicatorSpecs && layer !== 'population' ? layer : preferred;
-  const excluded = new Set(['population',featured]);
+  const taiwan=region.id===710000||region.parent===710000;
+  const population=taiwan?'taiwanRegisteredPopulation2025':'population';
+  const preferred=taiwan?(region.level==='province'?'taiwanRegisteredDensity2025':'taiwanResidentPopulation2026'):
+    (region.metrics.gdp==null&&region.level==='county'?'density':'economy');
+  const featured=layer in indicatorSpecs&&layer!=='population'&&layer!==population?layer:preferred;
+  const excluded = new Set(['population',population,featured]);
   const childLinks = region === geography.parent && children.length ?
     `<details class="child-regions"><summary>下级区划（${children.length}）</summary><div class="places-list">${children.map(child =>
       `<button type="button" data-region="${child.id}">${child.name}</button>`).join('')}</div></details>` : '';
@@ -636,11 +641,12 @@ function renderRegionProfile() {
     <div class="place-hero"><span class="kind">${level}</span><h2 class="${title.length>5?'long-name':''}">${title}</h2>
      <svg class="hero-icon" aria-hidden="true"><use href="#i-${title==='北京'?'building':'map'}"/></svg></div>
     ${cityViewLaunch(region)}
+    ${cityArchiveStatistics(region)}
     ${citySignatureMarkup(region)}
     ${marker ? `<p class="place-intro">${marker.note}</p>` : ''}
     ${children.length && region!==geography.parent ? `<button type="button" class="drill-button" data-drill="${region.id}">${icon('map')}查看下级区划<span>${children.length} 个</span></button>` : childLinks}
     <h3 class="details-title stats-title">${marker && marker.name+'市'!==region.name ? region.name+' · ' : ''}${levelLabels[region.level]}数据</h3>
-    <div class="metrics">${highlightMetric(indicatorSpecs.population,region)}${highlightMetric(indicatorSpecs[featured],region)}</div>
+    <div class="metrics">${highlightMetric(indicatorSpecs[population],region)}${highlightMetric(indicatorSpecs[featured],region)}</div>
     ${lineItems.length ? `<dl class="detail-lines">${lineItems.map(([name,value]) => `<div><dt>${name}</dt><dd>${value}</dd></div>`).join('')}</dl>` : ''}
     ${marker ? `<div class="places-list">${marker.tags.map(tag => `<span>${tag}</span>`).join('')}</div>` : ''}
     ${cityArchiveMarkup(region)}
@@ -683,7 +689,11 @@ function activateTheme(key,label) {
   else if (key==='freightRoads') withinFreightRoads();
   else if (isImpactLayer(key)) withinImpactLayer(key);
   else if (isHazardLayer(key)) withinHazardLayer(key);
-  else setLayer(key);
+  else {
+    const level = registeredGroups[indicatorSpecs[key]?.group]?.level;
+    if (level && geography.level !== level) changeLevel(level);
+    setLayer(key);
+  }
   updateRecentLenses(key,label);
 }
 

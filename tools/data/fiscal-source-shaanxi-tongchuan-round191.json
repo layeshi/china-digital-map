@@ -1,0 +1,222 @@
+{
+  "sources": {
+    "shaanxi-round191-wangyi-2023": {
+      "title": "王益区2023年财政决算公开",
+      "publisher": "王益区财政局",
+      "url": "https://www.tcwy.gov.cn/resources/site/151/html/zfxxgk/fdzdgknr/czxx/qzfczyjs/202412/867779.html"
+    },
+    "shaanxi-round191-wangyi-2024": {
+      "title": "王益区2024年财政决算公开",
+      "publisher": "王益区财政局",
+      "url": "https://www.tcwy.gov.cn/resources/site/151/html/zfxxgk/fdzdgknr/czxx/qzfczyjs/202510/897235.html"
+    },
+    "shaanxi-round191-wangyi-2025": {
+      "title": "王益区2025年财政决算公开",
+      "publisher": "王益区财政局",
+      "url": "https://www.tcwy.gov.cn/resources/site/151/html/zfxxgk/fdzdgknr/czxx/qzfczyjs/202611/929406.html"
+    },
+    "shaanxi-round191-yintai-2023": {
+      "title": "印台区2023年财政决算公开",
+      "publisher": "印台区财政局",
+      "url": "https://www.yintai.gov.cn/resources/site/152/html/ytgk/fdzdgknr/czxx/qzfczjs/202412/865804.html"
+    },
+    "shaanxi-round191-yintai-2024": {
+      "title": "印台区2024年财政决算公开",
+      "publisher": "印台区财政局",
+      "url": "https://www.yintai.gov.cn/resources/site/152/html/ytgk/fdzdgknr/czxx/qzfczjs/202603/910807.html"
+    },
+    "shaanxi-round191-yintai-2025": {
+      "title": "印台区2025年财政决算公开",
+      "publisher": "印台区财政局",
+      "url": "https://www.yintai.gov.cn/resources/site/152/html/ytgk/fdzdgknr/czxx/qzfczjs/202610/927547.html"
+    },
+    "shaanxi-round191-yaozhou-2023": {
+      "title": "耀州区2023年财政决算公开",
+      "publisher": "耀州区财政局",
+      "url": "https://www.yaozhou.gov.cn/resources/site/153/html/yzgk/fdzdgknr/czxx/qzfczyjs/202412/867399.html"
+    },
+    "shaanxi-round191-yaozhou-2024": {
+      "title": "耀州区2024年财政决算公开",
+      "publisher": "耀州区财政局",
+      "url": "https://www.yaozhou.gov.cn/resources/site/153/html/yzgk/fdzdgknr/czxx/qzfczyjs/202510/896892.html"
+    },
+    "shaanxi-round191-yaozhou-2025": {
+      "title": "耀州区2025年财政决算公开",
+      "publisher": "耀州区财政局",
+      "url": "https://www.yaozhou.gov.cn/resources/site/153/html/yzgk/fdzdgknr/czxx/qzfczyjs/202611/928315.html"
+    },
+    "shaanxi-round191-yijun-2023": {
+      "title": "宜君县2023年财政决算公开",
+      "publisher": "宜君县财政局",
+      "url": "https://www.yijun.gov.cn/resources/site/154/html/xxgks/fdzdgknr/czzj/zfczyjs/202412/868859.html"
+    },
+    "shaanxi-round191-yijun-2024": {
+      "title": "宜君县2024年财政决算公开",
+      "publisher": "宜君县财政局",
+      "url": "https://www.yijun.gov.cn/resources/site/154/html/xxgks/fdzdgknr/czzj/zfczyjs/202511/899786.html"
+    },
+    "shaanxi-round191-yijun-2025": {
+      "title": "宜君县2025年财政预算执行情况和2026年财政预算草案的报告",
+      "publisher": "宜君县财政局",
+      "url": "https://www.yijun.gov.cn/resources/site/154/html/xxgks/fdzdgknr/czzj/zfczyjs/202603/909282.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 610202,
+      "year": 2023,
+      "source": "shaanxi-round191-wangyi-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件公共预算收入E5、E18、E25；公共预算支出D30",
+      "note": "取全区当年决算列，正文核对同年度预算收入、支出合计。",
+      "budgetRevenueWan": 27028,
+      "taxRevenueWan": 13774,
+      "nonTaxRevenueWan": 13254,
+      "budgetExpenditureWan": 180442
+    },
+    {
+      "code": 610202,
+      "year": 2024,
+      "source": "shaanxi-round191-wangyi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件公共预算收入D5、D19、D26；公共预算支出D31",
+      "note": "取全区当年决算列，四项与报告正文一致。",
+      "budgetRevenueWan": 28905,
+      "taxRevenueWan": 16740,
+      "nonTaxRevenueWan": 12165,
+      "budgetExpenditureWan": 181653
+    },
+    {
+      "code": 610202,
+      "year": 2025,
+      "source": "shaanxi-round191-wangyi-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件公共预算收入E5、E19、E26；公共预算支出D31",
+      "note": "采用全区本年决算原值，与报告金额一致；报告支出同比降幅与2024年原决算不一致。",
+      "budgetRevenueWan": 23207,
+      "taxRevenueWan": 17083,
+      "nonTaxRevenueWan": 6124,
+      "budgetExpenditureWan": 168247
+    },
+    {
+      "code": 610203,
+      "year": 2023,
+      "source": "shaanxi-round191-yintai-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入执行情况表C8、C22、C30；支出执行情况表C31",
+      "note": "取标题为执行情况表的附表中当年实绩列；2024、2025年列明确标为决算数。",
+      "budgetRevenueWan": 15555,
+      "taxRevenueWan": 9818,
+      "nonTaxRevenueWan": 5737,
+      "budgetExpenditureWan": 184854
+    },
+    {
+      "code": 610203,
+      "year": 2024,
+      "source": "shaanxi-round191-yintai-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入执行情况表C8、C22、C30；支出执行情况表C31",
+      "note": "取标题为执行情况表的附表中当年实绩列；2024、2025年列明确标为决算数。",
+      "budgetRevenueWan": 17802,
+      "taxRevenueWan": 11411,
+      "nonTaxRevenueWan": 6391,
+      "budgetExpenditureWan": 195831
+    },
+    {
+      "code": 610203,
+      "year": 2025,
+      "source": "shaanxi-round191-yintai-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入执行情况表C8、C22、C30；支出执行情况表C31",
+      "note": "取标题为执行情况表的附表中当年实绩列；2024、2025年列明确标为决算数。",
+      "budgetRevenueWan": 15172,
+      "taxRevenueWan": 10472,
+      "nonTaxRevenueWan": 4700,
+      "budgetExpenditureWan": 177981
+    },
+    {
+      "code": 610204,
+      "year": 2023,
+      "source": "shaanxi-round191-yaozhou-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入表E5、E19、E28；一般公共预算支出表E28",
+      "note": "取耀州区财政决算，铜川新区财政单列，与区行政辖区的重合范围待核。",
+      "budgetRevenueWan": 41847,
+      "taxRevenueWan": 24029,
+      "nonTaxRevenueWan": 17818,
+      "budgetExpenditureWan": 277386
+    },
+    {
+      "code": 610204,
+      "year": 2024,
+      "source": "shaanxi-round191-yaozhou-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入表E5、E19、E28；一般公共预算支出表E28",
+      "note": "取耀州区财政决算，铜川新区财政单列，与区行政辖区的重合范围待核。",
+      "budgetRevenueWan": 42168,
+      "taxRevenueWan": 24534,
+      "nonTaxRevenueWan": 17634,
+      "budgetExpenditureWan": 305002
+    },
+    {
+      "code": 610204,
+      "year": 2025,
+      "source": "shaanxi-round191-yaozhou-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入表E5、E19、E28；一般公共预算支出表E28",
+      "note": "取耀州区财政决算，铜川新区财政单列，与区行政辖区的重合范围待核。",
+      "budgetRevenueWan": 43866,
+      "taxRevenueWan": 28426,
+      "nonTaxRevenueWan": 15440,
+      "budgetExpenditureWan": 256853
+    },
+    {
+      "code": 610222,
+      "year": 2023,
+      "source": "shaanxi-round191-yijun-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入决算表E8、E22、E29；支出决算表C30",
+      "note": "取全县当年决算列，与正文一致。",
+      "budgetRevenueWan": 15478,
+      "taxRevenueWan": 7894,
+      "nonTaxRevenueWan": 7584,
+      "budgetExpenditureWan": 186688
+    },
+    {
+      "code": 610222,
+      "year": 2024,
+      "source": "shaanxi-round191-yijun-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件一般公共预算收入决算表E6、E20、E28；支出决算表C28",
+      "note": "取全县当年决算列，与正文一致。",
+      "budgetRevenueWan": 17711,
+      "taxRevenueWan": 7921,
+      "nonTaxRevenueWan": 9790,
+      "budgetExpenditureWan": 184818
+    },
+    {
+      "code": 610222,
+      "year": 2025,
+      "source": "shaanxi-round191-yijun-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "报告第一部分（一）第1项，财政收支完成情况",
+      "note": "采用2025年度全县预算执行完成额。",
+      "budgetRevenueWan": 24913,
+      "taxRevenueWan": 10243,
+      "nonTaxRevenueWan": 14670,
+      "budgetExpenditureWan": 174964
+    }
+  ]
+}

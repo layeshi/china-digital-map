@@ -1,0 +1,222 @@
+{
+  "sources": {
+    "hebei-round231-yh23": {
+      "url": "http://www.yuhuaqu.gov.cn/columns/ecdc7827-d6b6-44a4-8a8d-9d5aba7c1c0d/202410/15/796352fb-7c85-470f-9ab6-8be11d88cb74.html",
+      "publisher": "裕华区财政局",
+      "title": "裕华区2023年政府财政决算"
+    },
+    "hebei-round231-yh24": {
+      "url": "http://www.yuhuaqu.gov.cn/columns/ecdc7827-d6b6-44a4-8a8d-9d5aba7c1c0d/202509/15/b0cef272-1406-4ea3-9740-516bc7be33e8.html",
+      "publisher": "裕华区财政局",
+      "title": "裕华区2024年政府财政决算"
+    },
+    "hebei-round231-yh25": {
+      "url": "http://www.yuhuaqu.gov.cn/columns/ecdc7827-d6b6-44a4-8a8d-9d5aba7c1c0d/202609/23/9c71c706-6baf-4d0c-8f8c-eb3fd06f6ade.html",
+      "publisher": "裕华区财政局",
+      "title": "裕华区2025年政府财政决算"
+    },
+    "hebei-round231-gy23": {
+      "url": "http://www.gyx.gov.cn/columns/3d2fe234-484c-4c9b-b63f-18b020d155b3/202508/20/902f67d9-76bb-43c3-b8ab-62120849e763.html",
+      "publisher": "高邑县财政局",
+      "title": "高邑县2023年政府财政决算"
+    },
+    "hebei-round231-gy24": {
+      "url": "http://www.gyx.gov.cn/columns/3d2fe234-484c-4c9b-b63f-18b020d155b3/202512/11/ea855229-4524-4b67-a22d-0d49077bd684.html",
+      "publisher": "高邑县财政局",
+      "title": "高邑县2024年政府财政决算"
+    },
+    "hebei-round231-gy25": {
+      "url": "http://www.gyx.gov.cn/columns/3d2fe234-484c-4c9b-b63f-18b020d155b3/202611/24/a89febf1-0bf3-4659-873a-351fcc07fa52.html",
+      "publisher": "高邑县财政局",
+      "title": "高邑县2025年政府财政决算"
+    },
+    "hebei-round231-xj23": {
+      "url": "https://www.xinji.gov.cn/html/czyjs_zfjs/179922.html",
+      "publisher": "辛集市财政局",
+      "title": "辛集市2023年政府财政决算"
+    },
+    "hebei-round231-xj24": {
+      "url": "https://www.xinji.gov.cn/html/czyjs_zfjs/181910.html",
+      "publisher": "辛集市财政局",
+      "title": "辛集市2024年政府财政决算"
+    },
+    "hebei-round231-xj25b": {
+      "url": "https://www.xinji.gov.cn/html/czyjs_zfys/184107.html",
+      "publisher": "辛集市财政局",
+      "title": "辛集市2025年预算执行情况及次年预算草案"
+    },
+    "hebei-round231-lc23": {
+      "url": "https://www.lincheng.gov.cn/xxgk/content.jsp?contentId=61176",
+      "publisher": "临城县财政局",
+      "title": "临城县2023年政府财政决算"
+    },
+    "hebei-round231-lc24": {
+      "url": "https://www.lincheng.gov.cn/xxgk/content.jsp?contentId=65383",
+      "publisher": "临城县财政局",
+      "title": "临城县2024年政府财政决算"
+    },
+    "hebei-round231-lc25": {
+      "url": "https://www.lincheng.gov.cn/xxgk/content.jsp?contentId=67857",
+      "publisher": "临城县财政局",
+      "title": "临城县2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130108,
+      "year": 2023,
+      "source": "hebei-round231-yh23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《裕华区2023年政府决算公开报表》PDF第5、6页",
+      "note": "区财政决算范围。高新区单列，市财政批复扣除市级契税，按区收入入库。",
+      "budgetRevenueWan": 396343,
+      "taxRevenueWan": 327487,
+      "nonTaxRevenueWan": 68856,
+      "budgetExpenditureWan": 351355
+    },
+    {
+      "code": 130108,
+      "year": 2024,
+      "source": "hebei-round231-yh24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《关于裕华区2024年决算情况的报告》PDF第1、4、5页，附表1、2",
+      "note": "区财政决算范围。高新区单列，市财政批复扣除市级契税，按区收入入库。相对年初人大报告执行数，市批复将市级契税68,947万元剔除，一般公共预算收入另有1万元舍入差。",
+      "budgetRevenueWan": 399607,
+      "taxRevenueWan": 308080,
+      "nonTaxRevenueWan": 91527,
+      "budgetExpenditureWan": 302214
+    },
+    {
+      "code": 130108,
+      "year": 2025,
+      "source": "hebei-round231-yh25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《关于裕华区2025年决算情况的报告》PDF第4、5页，附表1、2",
+      "note": "区财政决算范围。高新区单列，市财政批复扣除市级契税，按区收入入库。扫描原页逐项核对。",
+      "budgetRevenueWan": 362878,
+      "taxRevenueWan": 325925,
+      "nonTaxRevenueWan": 36953,
+      "budgetExpenditureWan": 303561
+    },
+    {
+      "code": 130127,
+      "year": 2023,
+      "source": "hebei-round231-gy23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《高邑县政府决算公开》PDF第5–7页，§1、§2",
+      "note": "按决算原表的县本级收支范围，县政府报告使用同额的全县决算数据。",
+      "budgetRevenueWan": 72110,
+      "taxRevenueWan": 23426,
+      "nonTaxRevenueWan": 48684,
+      "budgetExpenditureWan": 183146
+    },
+    {
+      "code": 130127,
+      "year": 2024,
+      "source": "hebei-round231-gy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《高邑县政府决算公开》PDF第5–7页，§1、§2",
+      "note": "按决算原表的县本级收支范围，县政府报告使用同额的全县决算数据。",
+      "budgetRevenueWan": 75348,
+      "taxRevenueWan": 27112,
+      "nonTaxRevenueWan": 48236,
+      "budgetExpenditureWan": 235412
+    },
+    {
+      "code": 130127,
+      "year": 2025,
+      "source": "hebei-round231-gy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《高邑县政府决算公开》PDF第5–7页，§1、§2",
+      "note": "按决算原表的县本级收支范围，县政府报告使用同额的全县决算数据。",
+      "budgetRevenueWan": 75430,
+      "taxRevenueWan": 37165,
+      "nonTaxRevenueWan": 38265,
+      "budgetExpenditureWan": 247499
+    },
+    {
+      "code": 130181,
+      "year": 2023,
+      "source": "hebei-round231-xj23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《辛集市财政决算公开表》PDF第5、6页，§1、§2",
+      "note": "辛集市全市一般公共预算收支汇总。",
+      "budgetRevenueWan": 301989,
+      "taxRevenueWan": 166995,
+      "nonTaxRevenueWan": 134994,
+      "budgetExpenditureWan": 748471
+    },
+    {
+      "code": 130181,
+      "year": 2024,
+      "source": "hebei-round231-xj24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《辛集市财政决算公开表》PDF第5、6页，§1、§2",
+      "note": "辛集市全市一般公共预算收支汇总。",
+      "budgetRevenueWan": 313077,
+      "taxRevenueWan": 155842,
+      "nonTaxRevenueWan": 157235,
+      "budgetExpenditureWan": 750115
+    },
+    {
+      "code": 130181,
+      "year": 2025,
+      "source": "hebei-round231-xj25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2025年预算执行情况和2026年预算草案的报告》附表1、2，全市一般公共预算完成情况",
+      "note": "辛集市全市一般公共预算收支汇总。取全年执行数。",
+      "budgetRevenueWan": 313402,
+      "taxRevenueWan": 156108,
+      "nonTaxRevenueWan": 157294,
+      "budgetExpenditureWan": 723036
+    },
+    {
+      "code": 130522,
+      "year": 2023,
+      "source": "hebei-round231-lc23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《临城县政府财政总决算公开报告及报表》PDF第5、6、8页，§1、§2",
+      "note": "县政府财政总决算范围。",
+      "budgetRevenueWan": 38558,
+      "taxRevenueWan": 19826,
+      "nonTaxRevenueWan": 18732,
+      "budgetExpenditureWan": 186712
+    },
+    {
+      "code": 130522,
+      "year": 2024,
+      "source": "hebei-round231-lc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《临城县政府财政总决算公开报告及报表》PDF第5、6、8页，§1、§2",
+      "note": "县政府财政总决算范围。",
+      "budgetRevenueWan": 40479,
+      "taxRevenueWan": 20970,
+      "nonTaxRevenueWan": 19509,
+      "budgetExpenditureWan": 221469
+    },
+    {
+      "code": 130522,
+      "year": 2025,
+      "source": "hebei-round231-lc25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《临城县政府财政总决算公开报告及报表》PDF第5、6、8页，§1、§2",
+      "note": "县政府财政总决算范围。",
+      "budgetRevenueWan": 43074,
+      "taxRevenueWan": 25011,
+      "nonTaxRevenueWan": 18063,
+      "budgetExpenditureWan": 202567
+    }
+  ]
+}

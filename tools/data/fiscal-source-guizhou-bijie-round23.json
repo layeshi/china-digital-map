@@ -1,0 +1,148 @@
+{
+  "sources": {
+    "bijie-qixingguan-fiscal-final-2024": {
+      "title": "毕节市七星关区2024年全区和区本级财政决算(草案)及2025年上半年预算执行情况的报告",
+      "publisher": "毕节市七星关区财政局",
+      "url": "https://www.bjqixingguan.gov.cn/zwgk_500441/xxgkml/zdlyxxgk/czzj/zfyjsgk/202509/t20250904_88566851.html"
+    },
+    "bijie-dafang-fiscal-final-2024": {
+      "title": "大方县 2024年全县和县本级财政决算（草案）及大方县2025年上半年财政预算执行情况报告",
+      "publisher": "大方县财政局",
+      "url": "https://www.gzdafang.gov.cn/zwgk/zdlygk/czzj/xbjczyjsjsgjf/202510/t20251024_88727089.html"
+    },
+    "bijie-qianxi-fiscal-final-2024": {
+      "title": "黔西市2024年政府决算公开",
+      "publisher": "黔西市财政局",
+      "url": "https://www.gzqianxi.gov.cn/zwgk2022/zdly/czxx/xzfyjsbg/202509/t20250919_88632009.html"
+    },
+    "bijie-jinsha-fiscal-final-2024": {
+      "title": "金沙县人民政府2024年度政府决算公开",
+      "publisher": "金沙县财政局",
+      "url": "https://www.gzjinsha.gov.cn/ztzl/jsxczyjsjsgjfgk/zfyjs/202510/t20251015_88696558.html"
+    },
+    "bijie-zhijin-fiscal-execution-2024": {
+      "title": "织金县2024年预算执行情况和2025年预算草案报告",
+      "publisher": "织金县财政局",
+      "url": "http://www.gzzhijin.gov.cn/zwgk/zdlyxx/czzj/zfyjs/202501/t20250123_86675816.html"
+    },
+    "bijie-nayong-fiscal-final-2024": {
+      "title": "纳雍县2024年决算公开",
+      "publisher": "纳雍县财政局",
+      "url": "https://www.gznayong.gov.cn/zwgk/xxgkml/zdlyxx/czzj/czyjsjsgjf/202509/t20250912_88607249.html"
+    },
+    "bijie-hezhang-fiscal-final-2024": {
+      "title": "赫章县2024年度财政总决算公开",
+      "publisher": "赫章县财政局",
+      "url": "https://www.gzhezhang.gov.cn/zwgk/xxgkml/zdlygk/czzj/bjzfyjs/202509/t20250904_88566417.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520502,
+      "year": 2024,
+      "source": "bijie-qixingguan-fiscal-final-2024",
+      "locator": "全区及区本级财政决算公开工作簿表1、3，2024年全区决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 267942,
+      "taxRevenueWan": 178951,
+      "nonTaxRevenueWan": 88991,
+      "budgetExpenditureWan": 1182518,
+      "taxGrowthPct": 9.17
+    },
+    {
+      "code": 520502,
+      "year": 2024,
+      "source": "bijie-qixingguan-fiscal-final-2024",
+      "locator": "全区及区本级财政决算公开工作簿表2、4，2024年区本级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 240967,
+      "taxRevenueWan": 159573,
+      "nonTaxRevenueWan": 81394,
+      "budgetExpenditureWan": 1138443,
+      "taxGrowthPct": 8.78
+    },
+    {
+      "code": 520521,
+      "year": 2024,
+      "source": "bijie-dafang-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项及附表1、2，全县财政决算",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 82225,
+      "taxRevenueWan": 52861,
+      "nonTaxRevenueWan": 29364,
+      "budgetExpenditureWan": 578831,
+      "taxGrowthPct": 12.87,
+      "note": "大方县财政全县决算口径。毕节统计年鉴将百里杜鹃管理区单列。"
+    },
+    {
+      "code": 520522,
+      "year": 2024,
+      "source": "bijie-qianxi-fiscal-final-2024",
+      "locator": "决算报告第一部分第（一）项及总决算公开表1、2，全市财政决算",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 106610,
+      "taxRevenueWan": 65282,
+      "nonTaxRevenueWan": 41328,
+      "budgetExpenditureWan": 583672,
+      "taxGrowthPct": 5.11,
+      "note": "黔西市财政全市决算口径。毕节统计年鉴将百里杜鹃管理区单列。"
+    },
+    {
+      "code": 520523,
+      "year": 2024,
+      "source": "bijie-jinsha-fiscal-final-2024",
+      "locator": "财政收支决算工作簿附表1、2的2024年完成数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 180986,
+      "taxRevenueWan": 128261,
+      "nonTaxRevenueWan": 52725,
+      "budgetExpenditureWan": 570532,
+      "taxGrowthPct": -3.14
+    },
+    {
+      "code": 520524,
+      "year": 2024,
+      "source": "bijie-zhijin-fiscal-execution-2024",
+      "locator": "预算执行附件附表1、2的2024年完成数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 127595,
+      "taxRevenueWan": 81337,
+      "nonTaxRevenueWan": 46258,
+      "budgetExpenditureWan": 658649,
+      "taxGrowthPct": 2.91,
+      "note": "精确至万元的执行表收入127595万元，毕节年鉴收入127596万元。决算正文税收以0.01亿元列示。"
+    },
+    {
+      "code": 520525,
+      "year": 2024,
+      "source": "bijie-nayong-fiscal-final-2024",
+      "locator": "政府决算公开工作簿GK01、GK02的本年决算或完成数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 100714,
+      "taxRevenueWan": 46299,
+      "nonTaxRevenueWan": 54415,
+      "budgetExpenditureWan": 674289,
+      "taxGrowthPct": 8.79
+    },
+    {
+      "code": 520527,
+      "year": 2024,
+      "source": "bijie-hezhang-fiscal-final-2024",
+      "locator": "附件2《2024年度财政决算的报告》第一部分第（一）项",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 51768,
+      "taxRevenueWan": 32388,
+      "nonTaxRevenueWan": 19380,
+      "budgetExpenditureWan": 549990,
+      "taxGrowthPct": 14.32
+    }
+  ]
+}

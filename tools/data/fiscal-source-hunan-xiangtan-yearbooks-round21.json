@@ -1,0 +1,184 @@
+{
+  "sources": {
+    "xiangtan-yearbook-2025": {
+      "title": "湘潭统计年鉴2025",
+      "publisher": "湘潭市统计局",
+      "url": "http://xttj.xiangtan.gov.cn/13228/13195/13198/content_1417927.html"
+    },
+    "xiangtan-yearbook-2024": {
+      "title": "湘潭统计年鉴2024",
+      "publisher": "湘潭市统计局",
+      "url": "http://xttj.xiangtan.gov.cn/13228/13195/13198/content_1384704.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 430300,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1024173,
+      "taxRevenueWan": 689861,
+      "nonTaxRevenueWan": 334312,
+      "budgetExpenditureWan": 2926929
+    },
+    {
+      "code": 430300,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 515428,
+      "taxRevenueWan": 351241,
+      "nonTaxRevenueWan": 164187,
+      "budgetExpenditureWan": 1268573
+    },
+    {
+      "code": 430302,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 83822,
+      "taxRevenueWan": 63308,
+      "nonTaxRevenueWan": 20514,
+      "budgetExpenditureWan": 247107
+    },
+    {
+      "code": 430304,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 67028,
+      "taxRevenueWan": 51968,
+      "nonTaxRevenueWan": 15060,
+      "budgetExpenditureWan": 156468
+    },
+    {
+      "code": 430321,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 136384,
+      "taxRevenueWan": 86529,
+      "nonTaxRevenueWan": 49855,
+      "budgetExpenditureWan": 510285
+    },
+    {
+      "code": 430381,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 146641,
+      "taxRevenueWan": 85129,
+      "nonTaxRevenueWan": 61512,
+      "budgetExpenditureWan": 551368
+    },
+    {
+      "code": 430382,
+      "year": 2024,
+      "source": "xiangtan-yearbook-2025",
+      "locator": "表5-1和表5-2，第120—121页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 74870,
+      "taxRevenueWan": 51686,
+      "nonTaxRevenueWan": 23184,
+      "budgetExpenditureWan": 193128
+    },
+    {
+      "code": 430300,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1240440,
+      "taxRevenueWan": 835594,
+      "nonTaxRevenueWan": 404846,
+      "budgetExpenditureWan": 2857527
+    },
+    {
+      "code": 430300,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 649492,
+      "taxRevenueWan": 403638,
+      "nonTaxRevenueWan": 245854,
+      "budgetExpenditureWan": 1283414
+    },
+    {
+      "code": 430302,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 120021,
+      "taxRevenueWan": 96382,
+      "nonTaxRevenueWan": 23639,
+      "budgetExpenditureWan": 263617
+    },
+    {
+      "code": 430304,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 103298,
+      "taxRevenueWan": 81785,
+      "nonTaxRevenueWan": 21513,
+      "budgetExpenditureWan": 173296
+    },
+    {
+      "code": 430321,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 130114,
+      "taxRevenueWan": 92277,
+      "nonTaxRevenueWan": 37837,
+      "budgetExpenditureWan": 452002
+    },
+    {
+      "code": 430381,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 163538,
+      "taxRevenueWan": 106511,
+      "nonTaxRevenueWan": 57027,
+      "budgetExpenditureWan": 520377
+    },
+    {
+      "code": 430382,
+      "year": 2023,
+      "source": "xiangtan-yearbook-2024",
+      "locator": "表5-1和表5-2，第118—119页，数据由湘潭市财政局提供",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 73977,
+      "taxRevenueWan": 55001,
+      "nonTaxRevenueWan": 18976,
+      "budgetExpenditureWan": 164821
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "liaoning-yearbook-2025-8-4-6": {
+      "title": "《辽宁统计年鉴2025》各地区地方一般公共预算收支",
+      "publisher": "辽宁省统计局、国家统计局辽宁调查总队",
+      "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-04.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 210100,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，沈阳列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 8255810,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 11632122,
+      "taxRevenueWan": 5475394,
+      "nonTaxRevenueWan": 2780416
+    },
+    {
+      "code": 210200,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，大连列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 7747741,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 10851441,
+      "taxRevenueWan": 4892633,
+      "nonTaxRevenueWan": 2855108
+    },
+    {
+      "code": 210300,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，鞍山列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1722473,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 3114601,
+      "taxRevenueWan": 1123627,
+      "nonTaxRevenueWan": 598846
+    },
+    {
+      "code": 210400,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，抚顺列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 724923,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2031008,
+      "taxRevenueWan": 509966,
+      "nonTaxRevenueWan": 214957
+    },
+    {
+      "code": 210500,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，本溪列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 914801,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 1932684,
+      "taxRevenueWan": 597754,
+      "nonTaxRevenueWan": 317047
+    },
+    {
+      "code": 210600,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，丹东列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 803522,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2370629,
+      "taxRevenueWan": 439549,
+      "nonTaxRevenueWan": 363973
+    },
+    {
+      "code": 210700,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，锦州列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1213775,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 3085893,
+      "taxRevenueWan": 642265,
+      "nonTaxRevenueWan": 571510
+    },
+    {
+      "code": 210800,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，营口列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1405561,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2504406,
+      "taxRevenueWan": 915969,
+      "nonTaxRevenueWan": 489592
+    },
+    {
+      "code": 210900,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，阜新列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 500431,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 1724508,
+      "taxRevenueWan": 283899,
+      "nonTaxRevenueWan": 216532
+    },
+    {
+      "code": 211000,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，辽阳列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 863319,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2042385,
+      "taxRevenueWan": 597957,
+      "nonTaxRevenueWan": 265362
+    },
+    {
+      "code": 211100,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，盘锦列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1404501,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2107961,
+      "taxRevenueWan": 1024139,
+      "nonTaxRevenueWan": 380362
+    },
+    {
+      "code": 211200,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，铁岭列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 575685,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2435651,
+      "taxRevenueWan": 393652,
+      "nonTaxRevenueWan": 182033
+    },
+    {
+      "code": 211300,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，朝阳列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 876817,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 3149491,
+      "taxRevenueWan": 576452,
+      "nonTaxRevenueWan": 300365
+    },
+    {
+      "code": 211400,
+      "year": 2024,
+      "source": "liaoning-yearbook-2025-8-4-6",
+      "locator": "表8-4和8-6，葫芦岛列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 752462,
+      "note": "支出原表见http://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/08-06.xls",
+      "budgetExpenditureWan": 2367080,
+      "taxRevenueWan": 498663,
+      "nonTaxRevenueWan": 253799
+    }
+  ]
+}

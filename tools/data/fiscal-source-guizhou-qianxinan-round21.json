@@ -1,0 +1,77 @@
+{
+  "sources": {
+    "qianxinan-puan-fiscal-execution-2024": {
+      "title": "普安县2024年12月财政收支完成情况",
+      "publisher": "普安县财政局",
+      "url": "https://www.puan.gov.cn/zfbm/xczj/zfxxgk_5775251/fdzdgknr_5775254/czzj_5776447/czsz_5776450/202501/t20250116_86633661.html"
+    },
+    "qianxinan-qinglong-statistical-bulletin-2024": {
+      "title": "晴隆县2024年国民经济和社会发展统计公报",
+      "publisher": "晴隆县统计局",
+      "url": "https://www.gzql.gov.cn/zwgk/xxgkml/jcxxgk/tjsj/202505/t20250529_87939359.html"
+    },
+    "qianxinan-wangmo-statistical-bulletin-2024": {
+      "title": "望谟县2024年国民经济和社会发展统计公报",
+      "publisher": "望谟县统计局",
+      "url": "https://www.gzwm.gov.cn/xxgk/xxgkml/jcxxgk/tjxx/202509/t20250909_88595595.html"
+    },
+    "qianxinan-ceheng-statistical-bulletin-2024": {
+      "title": "册亨县2024年国民经济和社会发展统计公报",
+      "publisher": "册亨县统计局",
+      "url": "https://www.gzch.gov.cn/zwgk/zwgk_x/zdlyxxgk_5762660/tjsj/202508/t20250807_88425243.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 522323,
+      "year": 2024,
+      "source": "qianxinan-puan-fiscal-execution-2024",
+      "locator": "2024年12月财政收支完成情况正文第一、二项，全年累计完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 56519,
+      "taxRevenueWan": 25321,
+      "nonTaxRevenueWan": 31198,
+      "budgetExpenditureWan": 444910,
+      "taxGrowthPct": 0.42,
+      "note": "县财政局公布12月累计执行的收入总额为56519万元，贵州统计年鉴列56518万元。税收及非税与本报告执行合计一致。"
+    },
+    {
+      "code": 522324,
+      "year": 2024,
+      "source": "qianxinan-qinglong-statistical-bulletin-2024",
+      "locator": "财政和金融章节及表7《2024年财政收入主要指标及其增长速度》，全县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 40101,
+      "taxRevenueWan": 19081,
+      "nonTaxRevenueWan": 21020,
+      "budgetExpenditureWan": 345894,
+      "taxGrowthPct": 4.7
+    },
+    {
+      "code": 522326,
+      "year": 2024,
+      "source": "qianxinan-wangmo-statistical-bulletin-2024",
+      "locator": "第九节财政和金融，表12《2024年财政收入主要指标及其增长速度》，全县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 31274,
+      "taxRevenueWan": 16618,
+      "nonTaxRevenueWan": 14656,
+      "taxGrowthPct": 9.2
+    },
+    {
+      "code": 522327,
+      "year": 2024,
+      "source": "qianxinan-ceheng-statistical-bulletin-2024",
+      "locator": "第八节财政和金融，原表3图《2024年财政收入主要指标及其增长速度》，全县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 22570,
+      "taxRevenueWan": 11221,
+      "nonTaxRevenueWan": 11349,
+      "taxGrowthPct": 20.2
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "gansu-dingxi-yearbook-2025-fiscal": {
+      "title": "《定西年鉴（2025）》",
+      "publisher": "定西市地方志编纂委员会办公室",
+      "url": "https://www.gsdfszw.org.cn/gssznj/dxs_262/202511/P020251104413751197667.pdf#page=390"
+    }
+  },
+  "rows": [
+    {
+      "code": 621125,
+      "year": 2024,
+      "source": "gansu-dingxi-yearbook-2025-fiscal",
+      "locator": "印刷第324页县区概况漳县国民经济；第212页分级收入表复核收入合计",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 16057,
+      "taxRevenueWan": 8124,
+      "nonTaxRevenueWan": 7933,
+      "budgetExpenditureWan": 180018,
+      "taxGrowthPct": -0.34
+    }
+  ]
+}

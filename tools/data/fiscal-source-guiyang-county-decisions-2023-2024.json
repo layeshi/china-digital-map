@@ -1,0 +1,403 @@
+{
+  "sources": {
+    "guiyang-nan-final-fiscal-final": {
+      "title": "南明区 2024 年财政决算",
+      "publisher": "南明区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/nmq_5624439/202509/P020250929574697687025.xlsx"
+    },
+    "guiyang-yun-final-fiscal-final": {
+      "title": "云岩区 2024 年财政决算",
+      "publisher": "云岩区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/yyq_5624440/202508/P020251124538109662427.pdf"
+    },
+    "guiyang-hua-final-fiscal-final": {
+      "title": "花溪区 2024 年财政决算",
+      "publisher": "花溪区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/hxq_5624441/202510/P020250924521059908612.pdf"
+    },
+    "guiyang-wu-final-fiscal-final": {
+      "title": "乌当区 2024 年财政决算",
+      "publisher": "乌当区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/wdq_5624442/202508/P020250707406212690882.pdf"
+    },
+    "guiyang-bai-final-fiscal-final": {
+      "title": "白云区 2024 年财政决算",
+      "publisher": "白云区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/byq_5624443/202510/P020250922404981223924.pdf"
+    },
+    "guiyang-gsh-area-rev-fiscal-final": {
+      "title": "观山湖区 2024 年财政决算",
+      "publisher": "观山湖区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/gshq_5624444/202510/P020250912352945748084.xls"
+    },
+    "guiyang-gsh-level-rev-fiscal-final": {
+      "title": "观山湖区 2024 年财政决算",
+      "publisher": "观山湖区财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/gshq_5624444/202510/P020250912352945838170.xls"
+    },
+    "guiyang-kai-final-fiscal-final": {
+      "title": "开阳县 2024 年财政决算",
+      "publisher": "开阳县财政局",
+      "url": "https://www.kaiyang.gov.cn/zwgk/zfxxgk/fdzdgk/ysjs/202508/P020250815396444647051.xlsx"
+    },
+    "guiyang-xi-final-fiscal-final": {
+      "title": "息烽县 2024 年财政决算",
+      "publisher": "息烽县财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/xfx_5624446/202507/P020250707791948559956.xls"
+    },
+    "guiyang-xiu-final-fiscal-final": {
+      "title": "修文县 2024 年财政决算",
+      "publisher": "修文县财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/xwx_5624448/202507/P020260713432823346991.xlsx"
+    },
+    "guiyang-qing-final-fiscal-final": {
+      "title": "清镇市 2024 年财政决算",
+      "publisher": "清镇市财政局",
+      "url": "https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/qzs_5624445/202508/P020250718485370123273.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 520102,
+      "year": 2023,
+      "source": "guiyang-nan-final-fiscal-final",
+      "locator": "表1、表2-2，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 252141,
+      "taxRevenueWan": 175970,
+      "nonTaxRevenueWan": 76171,
+      "budgetExpenditureWan": 506119
+    },
+    {
+      "code": 520102,
+      "year": 2024,
+      "source": "guiyang-nan-final-fiscal-final",
+      "locator": "表1、表2-2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 263194,
+      "taxRevenueWan": 180876,
+      "nonTaxRevenueWan": 82318,
+      "budgetExpenditureWan": 546419
+    },
+    {
+      "code": 520103,
+      "year": 2024,
+      "source": "guiyang-yun-final-fiscal-final",
+      "locator": "附件1-1、1-2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 312394,
+      "taxRevenueWan": 233470,
+      "nonTaxRevenueWan": 78924,
+      "budgetExpenditureWan": 582051
+    },
+    {
+      "code": 520111,
+      "year": 2024,
+      "source": "guiyang-hua-final-fiscal-final",
+      "locator": "决算报告第 2–3、5 页及全区收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 161160,
+      "taxRevenueWan": 97321,
+      "nonTaxRevenueWan": 63839,
+      "budgetExpenditureWan": 448711,
+      "note": "按花溪区决算报告的当年财政范围，贵安新区、经开区社会事务经费划转影响跨年对比。"
+    },
+    {
+      "code": 520112,
+      "year": 2023,
+      "source": "guiyang-wu-final-fiscal-final",
+      "locator": "附件1、2，全区，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 178734,
+      "taxRevenueWan": 122750,
+      "nonTaxRevenueWan": 55984,
+      "budgetExpenditureWan": 291311
+    },
+    {
+      "code": 520112,
+      "year": 2024,
+      "source": "guiyang-wu-final-fiscal-final",
+      "locator": "附件1、2，全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 179359,
+      "taxRevenueWan": 125774,
+      "nonTaxRevenueWan": 53585,
+      "budgetExpenditureWan": 327145
+    },
+    {
+      "code": 520112,
+      "year": 2023,
+      "source": "guiyang-wu-final-fiscal-final",
+      "locator": "附件4、5，区本级，上年数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 166438,
+      "taxRevenueWan": 111201,
+      "nonTaxRevenueWan": 55237
+    },
+    {
+      "code": 520112,
+      "year": 2024,
+      "source": "guiyang-wu-final-fiscal-final",
+      "locator": "附件4、5，区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 169346,
+      "taxRevenueWan": 116374,
+      "nonTaxRevenueWan": 52972,
+      "budgetExpenditureWan": 303326
+    },
+    {
+      "code": 520113,
+      "year": 2023,
+      "source": "guiyang-bai-final-fiscal-final",
+      "locator": "附件1-1、1-2，全区，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 131156,
+      "taxRevenueWan": 97529,
+      "nonTaxRevenueWan": 33627,
+      "budgetExpenditureWan": 314877
+    },
+    {
+      "code": 520113,
+      "year": 2024,
+      "source": "guiyang-bai-final-fiscal-final",
+      "locator": "附件1-1、1-2，全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 139313,
+      "taxRevenueWan": 103645,
+      "nonTaxRevenueWan": 35668,
+      "budgetExpenditureWan": 302779
+    },
+    {
+      "code": 520113,
+      "year": 2023,
+      "source": "guiyang-bai-final-fiscal-final",
+      "locator": "附件1-3、1-5，区本级，上年数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 120856,
+      "taxRevenueWan": 87361,
+      "nonTaxRevenueWan": 33495,
+      "budgetExpenditureWan": 287443
+    },
+    {
+      "code": 520113,
+      "year": 2024,
+      "source": "guiyang-bai-final-fiscal-final",
+      "locator": "附件1-3、1-5，区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 128643,
+      "taxRevenueWan": 93054,
+      "nonTaxRevenueWan": 35589,
+      "budgetExpenditureWan": 273438
+    },
+    {
+      "code": 520115,
+      "year": 2023,
+      "source": "guiyang-gsh-area-rev-fiscal-final",
+      "locator": "全区一般公共预算收入、支出决算表，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 566321,
+      "taxRevenueWan": 455850,
+      "nonTaxRevenueWan": 110471,
+      "budgetExpenditureWan": 731366,
+      "note": "决算支出原表 https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/gshq_5624444/202510/P020250912352945777965.xls"
+    },
+    {
+      "code": 520115,
+      "year": 2024,
+      "source": "guiyang-gsh-area-rev-fiscal-final",
+      "locator": "全区一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 591460,
+      "taxRevenueWan": 483778,
+      "nonTaxRevenueWan": 107682,
+      "budgetExpenditureWan": 829663,
+      "note": "决算支出原表 https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/gshq_5624444/202510/P020250912352945777965.xls"
+    },
+    {
+      "code": 520115,
+      "year": 2023,
+      "source": "guiyang-gsh-level-rev-fiscal-final",
+      "locator": "区本级一般公共预算收入、支出决算表，上年数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 550961,
+      "taxRevenueWan": 440680,
+      "nonTaxRevenueWan": 110281,
+      "budgetExpenditureWan": 702717,
+      "note": "决算支出原表 https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/gshq_5624444/202510/P020250912352945855984.xls"
+    },
+    {
+      "code": 520115,
+      "year": 2024,
+      "source": "guiyang-gsh-level-rev-fiscal-final",
+      "locator": "区本级一般公共预算收入、支出决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 575464,
+      "taxRevenueWan": 468033,
+      "nonTaxRevenueWan": 107431,
+      "budgetExpenditureWan": 789652,
+      "note": "决算支出原表 https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/gshq_5624444/202510/P020250912352945855984.xls"
+    },
+    {
+      "code": 520121,
+      "year": 2023,
+      "source": "guiyang-kai-final-fiscal-final",
+      "locator": "一般公共预算收支平衡表、收入和支出明细表，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 132800,
+      "taxRevenueWan": 103446,
+      "nonTaxRevenueWan": 29354,
+      "budgetExpenditureWan": 404077
+    },
+    {
+      "code": 520121,
+      "year": 2024,
+      "source": "guiyang-kai-final-fiscal-final",
+      "locator": "一般公共预算收支平衡表、收入和支出明细表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 151909,
+      "taxRevenueWan": 118607,
+      "nonTaxRevenueWan": 33302,
+      "budgetExpenditureWan": 401861
+    },
+    {
+      "code": 520122,
+      "year": 2023,
+      "source": "guiyang-xi-final-fiscal-final",
+      "locator": "公开01、03表，全县，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62955,
+      "taxRevenueWan": 40838,
+      "nonTaxRevenueWan": 22117,
+      "budgetExpenditureWan": 277414
+    },
+    {
+      "code": 520122,
+      "year": 2024,
+      "source": "guiyang-xi-final-fiscal-final",
+      "locator": "公开01、03表，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 53607,
+      "taxRevenueWan": 44971,
+      "nonTaxRevenueWan": 8636,
+      "budgetExpenditureWan": 278761
+    },
+    {
+      "code": 520122,
+      "year": 2023,
+      "source": "guiyang-xi-final-fiscal-final",
+      "locator": "公开02、04表，县本级，上年数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 50591,
+      "taxRevenueWan": 28539,
+      "nonTaxRevenueWan": 22052,
+      "budgetExpenditureWan": 241637
+    },
+    {
+      "code": 520122,
+      "year": 2024,
+      "source": "guiyang-xi-final-fiscal-final",
+      "locator": "公开02、04表，县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 44691,
+      "taxRevenueWan": 36233,
+      "nonTaxRevenueWan": 8458,
+      "budgetExpenditureWan": 239806
+    },
+    {
+      "code": 520123,
+      "year": 2023,
+      "source": "guiyang-xiu-final-fiscal-final",
+      "locator": "附表1、2，全县，支出取决算支出合计列，上年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 78109.073224,
+      "taxRevenueWan": 57948.404961,
+      "nonTaxRevenueWan": 20160.668263,
+      "budgetExpenditureWan": 235927.838016
+    },
+    {
+      "code": 520123,
+      "year": 2024,
+      "source": "guiyang-xiu-final-fiscal-final",
+      "locator": "附表1、2，全县，支出取决算支出合计列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 81355.685378,
+      "taxRevenueWan": 55833.317304,
+      "nonTaxRevenueWan": 25522.368074,
+      "budgetExpenditureWan": 263038.92124
+    },
+    {
+      "code": 520123,
+      "year": 2023,
+      "source": "guiyang-xiu-final-fiscal-final",
+      "locator": "附表4、5，县本级，支出取决算支出合计列，上年数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 76925.493224,
+      "taxRevenueWan": 56817.783503,
+      "nonTaxRevenueWan": 20107.709721,
+      "budgetExpenditureWan": 225539.058367
+    },
+    {
+      "code": 520123,
+      "year": 2024,
+      "source": "guiyang-xiu-final-fiscal-final",
+      "locator": "附表4、5，县本级，支出取决算支出合计列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 80024.388456,
+      "taxRevenueWan": 54540.869808,
+      "nonTaxRevenueWan": 25483.518648,
+      "budgetExpenditureWan": 246140.789168
+    },
+    {
+      "code": 520181,
+      "year": 2024,
+      "source": "guiyang-qing-final-fiscal-final",
+      "locator": "全市一般公共预算收入决算表、决算报告第 1 页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 198021,
+      "taxRevenueWan": 111137,
+      "nonTaxRevenueWan": 86884,
+      "budgetExpenditureWan": 475688,
+      "note": "预算支出采用财政决算报告收支平衡部分列示的决算数。报告附件 https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/qzs_5624445/202508/P020250718485370087269.pdf"
+    },
+    {
+      "code": 520181,
+      "year": 2024,
+      "source": "guiyang-qing-final-fiscal-final",
+      "locator": "市本级一般公共预算收入决算表、决算报告第 2 页",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 179800,
+      "taxRevenueWan": 94102,
+      "nonTaxRevenueWan": 85698,
+      "budgetExpenditureWan": 431654,
+      "note": "预算支出采用财政决算报告收支平衡部分列示的决算数。报告附件 https://www.guiyang.gov.cn/zwgk/zdlyxxgk2024/czsj/czyjsjsgjf/qsxyjsjsgjf/qzs_5624445/202508/P020250718485370087269.pdf"
+    }
+  ]
+}

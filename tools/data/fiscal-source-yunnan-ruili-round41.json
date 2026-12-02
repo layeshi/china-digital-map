@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "yunnan-round41-ruili-final2024": {
+      "title": "2024年瑞丽市财政决算公开表",
+      "publisher": "瑞丽市财政局",
+      "url": "https://www.rl.gov.cn/czj/Attach/2512/072VH69C3I251205093308305B37EA.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 533102,
+      "year": 2024,
+      "source": "yunnan-round41-ruili-final2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第5、7页，瑞丽市一般公共预算收入决算表1及支出决算表2的决算数列",
+      "budgetRevenueWan": 70382,
+      "taxRevenueWan": 39517,
+      "nonTaxRevenueWan": 30865,
+      "budgetExpenditureWan": 305976
+    },
+    {
+      "code": 533102,
+      "year": 2023,
+      "source": "yunnan-round41-ruili-final2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第5、7页，瑞丽市一般公共预算收入决算表1及支出决算表2的上年决算数列",
+      "budgetRevenueWan": 78008,
+      "taxRevenueWan": 37499,
+      "nonTaxRevenueWan": 40509,
+      "budgetExpenditureWan": 301099
+    }
+  ]
+}

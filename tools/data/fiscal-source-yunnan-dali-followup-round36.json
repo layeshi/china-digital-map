@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "yunnan-round36-weishan-stat": {
+      "title": "巍山彝族回族自治县2024年国民经济和社会发展统计公报",
+      "publisher": "巍山县统计局",
+      "url": "https://www.dlweishan.gov.cn/wsxrmzf/c102610/pc/content/1983778028164059136/content_1983778028164059136.html"
+    },
+    "yunnan-round36-yangbi-stat2025": {
+      "title": "漾濞彝族自治县2025年国民经济和社会发展统计公报",
+      "publisher": "漾濞县统计局",
+      "url": "https://www.yangbi.gov.cn/ybxrmzf/c102096/pc/content/2053651252439474176/content_2053651252439474176.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 532927,
+      "year": 2024,
+      "source": "yunnan-round36-weishan-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报九、财政和金融保险",
+      "budgetRevenueWan": 51176,
+      "taxRevenueWan": 19958,
+      "budgetExpenditureWan": 242398,
+      "note": "公报仅明列收入和税收，非税由构建器以总收入减税收计算。"
+    },
+    {
+      "code": 532922,
+      "year": 2025,
+      "source": "yunnan-round36-yangbi-stat2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报七、财政和金融保险",
+      "budgetRevenueWan": 28065,
+      "taxRevenueWan": 7867,
+      "budgetExpenditureWan": 162800,
+      "note": "公报仅明列收入和税收，非税由构建器以总收入减税收计算。"
+    }
+  ]
+}

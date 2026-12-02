@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "pingliang-2024-yearbook-round27": {
+      "title": "平凉统计年鉴（2024年）",
+      "publisher": "平凉市统计局",
+      "url": "https://www.pingliang.gov.cn/sjkf/tjnj/art/2026/art_da38716e3ed24be9994541266807d676.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620800,
+      "year": 2024,
+      "source": "pingliang-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "《全市公共财政预算收入情况》《全市公共财政预算支出情况》，印刷第362—363页",
+      "budgetRevenueWan": 341586,
+      "taxRevenueWan": 224787,
+      "nonTaxRevenueWan": 116799,
+      "budgetExpenditureWan": 2632826
+    },
+    {
+      "code": 620802,
+      "year": 2024,
+      "source": "pingliang-2024-yearbook-round27",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "《城市高质量发展基本情况表（二）》市辖区列，印刷第408页",
+      "budgetRevenueWan": 48832,
+      "taxRevenueWan": 34477,
+      "nonTaxRevenueWan": 14355,
+      "note": "平凉市仅一个市辖区。分县财政表将工业园区与崆峒区分列，且同书市辖区及崆峒区收入数相差1万元、支出相差1000万元，保留市辖区表内可勾稽的收入分项。"
+    }
+  ]
+}

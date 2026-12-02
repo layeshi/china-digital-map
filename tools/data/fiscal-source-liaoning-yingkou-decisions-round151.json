@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "liaoning-round151-zhanqian": {
+      "title": "营口市站前区2024年政府决算",
+      "publisher": "营口市站前区财政局",
+      "url": "http://www.ykzq.gov.cn/govxxgk/zqqrmzf/2025-09-17/56ce9978-1eaa-430a-9426-86f347c7f414.html"
+    },
+    "liaoning-round151-xishi": {
+      "title": "西市区2024年度财政决算公开",
+      "publisher": "营口市西市区财政局",
+      "url": "https://www.ykxs.gov.cn/govxxgk/xsq/2025-08-26/5bc3be2a-b3d8-4367-834b-164bf174d0c4.html"
+    },
+    "liaoning-round151-bayuquan": {
+      "title": "2024年鲅鱼圈区财政总决算报表",
+      "publisher": "营口市鲅鱼圈区财政局",
+      "url": "http://www.ykdz.gov.cn/kfq/ee569155-542e-49f2-86c0-7764a54f5710/31210d1d-cd6d-4471-b388-7fbef47f9a81/2024年鲅鱼圈区财政总决算报表.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 210802,
+      "year": 2024,
+      "source": "liaoning-round151-zhanqian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "录入01表第1、7图（页面第13、19张图），录入02表第1图（页面第26张图）；决算报告第1页明确全区",
+      "budgetRevenueWan": 182060,
+      "taxRevenueWan": 153093,
+      "nonTaxRevenueWan": 28967,
+      "budgetExpenditureWan": 94823,
+      "note": "2024年全区地方一般公共预算财政决算，原表为万元级，报告正文为亿元四舍五入数。"
+    },
+    {
+      "code": 210803,
+      "year": 2024,
+      "source": "liaoning-round151-xishi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第1—3页（网页第3—5图），收入决算表（网页第16、17图）",
+      "budgetRevenueWan": 31939,
+      "taxRevenueWan": 28335,
+      "nonTaxRevenueWan": 3604,
+      "budgetExpenditureWan": 70145,
+      "note": "区本级，决算报告将沿海产业基地收入税收、支出分别列示；页面“西市区”与“区本级”收入决算表数值相同，不把区表自动当成含产业基地的全辖。"
+    },
+    {
+      "code": 210804,
+      "year": 2024,
+      "source": "liaoning-round151-bayuquan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿IB与L01录入01表C5、C6、C353；L02录入02表C5",
+      "budgetRevenueWan": 306402,
+      "taxRevenueWan": 236577,
+      "nonTaxRevenueWan": 69825,
+      "budgetExpenditureWan": 368902,
+      "note": "工作簿基础信息及表头明确区本级；与全年执行快报的收入、税收相同，决算支出较快报少2万元。"
+    }
+  ]
+}

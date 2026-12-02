@@ -1,0 +1,266 @@
+{
+  "sources": {
+    "yunnan-round238-gc23": {
+      "title": "古城区2023年地方财政决算公开",
+      "url": "http://www.ljgucheng.gov.cn/xljgcq/c100091/202410/e9389550308a4aa1b3153c776dfb774c.shtml",
+      "publisher": "古城区财政局"
+    },
+    "yunnan-round238-gc24": {
+      "title": "古城区2024年地方财政决算公开",
+      "url": "http://www.ljgucheng.gov.cn/xljgcq/c100091/202510/340a19deea1f4a8ba07ab2e1d17fb4c1.shtml",
+      "publisher": "古城区财政局"
+    },
+    "yunnan-round238-gc25": {
+      "title": "古城区2025年地方财政决算公开",
+      "url": "http://www.ljgucheng.gov.cn/xljgcq/c100091/202609/e7472e91f447463b818f0e1798d0c86b.shtml",
+      "publisher": "古城区财政局"
+    },
+    "yunnan-round238-yl23": {
+      "title": "玉龙纳西族自治县2023年地方财政决算公开",
+      "url": "https://yulong.gov.cn/xljylx/c100091/202409/6f27217ddadf4fbcb5539ae454fe688b.shtml",
+      "publisher": "玉龙纳西族自治县财政局"
+    },
+    "yunnan-round238-yl24": {
+      "title": "玉龙纳西族自治县2024年地方财政决算公开",
+      "url": "https://yulong.gov.cn/xljylx/c100091/202509/e0817f2071cf4d9886100b359aef7821.shtml",
+      "publisher": "玉龙纳西族自治县财政局"
+    },
+    "yunnan-round238-yl25": {
+      "title": "玉龙纳西族自治县2025年地方财政决算公开",
+      "url": "https://yulong.gov.cn/xljylx/c100091/202610/1aac2147e2574889a72acc35d5f5d3f9.shtml",
+      "publisher": "玉龙纳西族自治县财政局"
+    },
+    "yunnan-round238-ys23": {
+      "title": "永胜县2023年地方财政决算公开",
+      "url": "https://www.ynljys.gov.cn/xljsysx/c101620/202505/45d9b293bff844829feab82e5d9f4853.shtml",
+      "publisher": "永胜县财政局"
+    },
+    "yunnan-round238-ys24": {
+      "title": "永胜县2024年地方财政决算公开",
+      "url": "https://www.ynljys.gov.cn/xljsysx/c101620/202510/87f8b3fa11b94204ba743897267a8086.shtml",
+      "publisher": "永胜县财政局"
+    },
+    "yunnan-round238-ys25": {
+      "title": "永胜县2025年地方财政决算公开",
+      "url": "https://www.ynljys.gov.cn/xljsysx/c101620/202610/3bc12779a3504b54804c437d9b147a48.shtml",
+      "publisher": "永胜县财政局"
+    },
+    "yunnan-round238-hp23b": {
+      "title": "华坪县2023年地方财政预算执行情况和2024年地方财政预算草案的报告",
+      "url": "https://www.huaping.gov.cn/xljhpx/c102990/202402/92a1888d142c4ecc91b81c25c5da8f30.shtml",
+      "publisher": "华坪县财政局"
+    },
+    "yunnan-round238-hp25": {
+      "title": "华坪县2025年地方财政决算公开",
+      "url": "https://www.huaping.gov.cn/xljhpx/c102988/202610/3d2215f2c2604e00845d932dae24cbf2.shtml",
+      "publisher": "华坪县财政局"
+    },
+    "yunnan-round238-nl24": {
+      "title": "宁蒗彝族自治县2024年地方财政决算公开",
+      "url": "https://www.ynnl.gov.cn/xljnlx/c102075/202509/17928b0204144e4bb4aaa5c859e41465.shtml",
+      "publisher": "宁蒗彝族自治县财政局"
+    },
+    "yunnan-round238-nl25": {
+      "title": "宁蒗彝族自治县2025年地方财政决算公开",
+      "url": "https://www.ynnl.gov.cn/xljnlx/c102075/202611/10ffcf34484e4237b12e937e50141e70.shtml",
+      "publisher": "宁蒗彝族自治县财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 530702,
+      "year": 2023,
+      "source": "yunnan-round238-gc23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算附表GK1、GK2，决算数列",
+      "note": "采用全区决算，对应区本级表四项同额。市本级另安排丽江古城景区支出，景区共享财政收入边界待核。",
+      "budgetRevenueWan": 99919,
+      "taxRevenueWan": 66414,
+      "nonTaxRevenueWan": 33505,
+      "budgetExpenditureWan": 227176
+    },
+    {
+      "code": 530702,
+      "year": 2024,
+      "source": "yunnan-round238-gc24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全区决算，对应区本级表四项同额。市本级另安排丽江古城景区支出，景区共享财政收入边界待核。",
+      "budgetRevenueWan": 105900,
+      "taxRevenueWan": 71519,
+      "nonTaxRevenueWan": 34381,
+      "budgetExpenditureWan": 207527
+    },
+    {
+      "code": 530702,
+      "year": 2025,
+      "source": "yunnan-round238-gc25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全区决算，对应区本级表四项同额。市本级另安排丽江古城景区支出，景区共享财政收入边界待核。",
+      "budgetRevenueWan": 113608,
+      "taxRevenueWan": 78569,
+      "nonTaxRevenueWan": 35039,
+      "budgetExpenditureWan": 222539
+    },
+    {
+      "code": 530721,
+      "year": 2023,
+      "source": "yunnan-round238-yl23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿表1、2，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。 市本级另安排玉龙雪山景区支出，景区共享财政收入边界待核。",
+      "budgetRevenueWan": 67743,
+      "taxRevenueWan": 38777,
+      "nonTaxRevenueWan": 28966,
+      "budgetExpenditureWan": 272976
+    },
+    {
+      "code": 530721,
+      "year": 2024,
+      "source": "yunnan-round238-yl24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿表1、2，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。 市本级另安排玉龙雪山景区支出，景区共享财政收入边界待核。",
+      "budgetRevenueWan": 73062,
+      "taxRevenueWan": 45689,
+      "nonTaxRevenueWan": 27373,
+      "budgetExpenditureWan": 266280
+    },
+    {
+      "code": 530721,
+      "year": 2025,
+      "source": "yunnan-round238-yl25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿表1、2，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。 市本级另安排玉龙雪山景区支出，景区共享财政收入边界待核。",
+      "budgetRevenueWan": 84575,
+      "taxRevenueWan": 55454,
+      "nonTaxRevenueWan": 29121,
+      "budgetExpenditureWan": 277787
+    },
+    {
+      "code": 530722,
+      "year": 2023,
+      "source": "yunnan-round238-ys23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算附表GK1、GK2，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。",
+      "budgetRevenueWan": 40051,
+      "taxRevenueWan": 25226,
+      "nonTaxRevenueWan": 14825,
+      "budgetExpenditureWan": 332698
+    },
+    {
+      "code": 530722,
+      "year": 2024,
+      "source": "yunnan-round238-ys24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列，两个同名决算附件互核",
+      "note": "采用全县决算。对应县本级表四项同额。",
+      "budgetRevenueWan": 41157,
+      "taxRevenueWan": 24879,
+      "nonTaxRevenueWan": 16278,
+      "budgetExpenditureWan": 290885
+    },
+    {
+      "code": 530722,
+      "year": 2025,
+      "source": "yunnan-round238-ys25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。",
+      "budgetRevenueWan": 45620,
+      "taxRevenueWan": 33586,
+      "nonTaxRevenueWan": 12034,
+      "budgetExpenditureWan": 293206
+    },
+    {
+      "code": 530723,
+      "year": 2023,
+      "source": "yunnan-round238-hp23b",
+      "status": "execution",
+      "scope": "jurisdiction",
+      "locator": "政府全年执行报告第一部分（一）全县一般公共预算执行情况",
+      "note": "全县全年执行报告。正文明确含工业园区相关税收，财政决算附表待补。",
+      "budgetRevenueWan": 45140,
+      "taxRevenueWan": 28646,
+      "nonTaxRevenueWan": 16494,
+      "budgetExpenditureWan": 180567
+    },
+    {
+      "code": 530723,
+      "year": 2024,
+      "source": "yunnan-round238-hp25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，上年决算数列，与县政府2024年全年执行表1-1、1-2核对",
+      "note": "2025年决算的2024年上年列与2024年全县全年执行四项同额。独立发布的2024年决算明细仍待定位。",
+      "budgetRevenueWan": 40021,
+      "taxRevenueWan": 17413,
+      "nonTaxRevenueWan": 22608,
+      "budgetExpenditureWan": 165294
+    },
+    {
+      "code": 530723,
+      "year": 2025,
+      "source": "yunnan-round238-hp25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。",
+      "budgetRevenueWan": 46531,
+      "taxRevenueWan": 16011,
+      "nonTaxRevenueWan": 30520,
+      "budgetExpenditureWan": 163867
+    },
+    {
+      "code": 530724,
+      "year": 2023,
+      "source": "yunnan-round238-nl24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，上年决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。",
+      "budgetRevenueWan": 32833,
+      "taxRevenueWan": 16374,
+      "nonTaxRevenueWan": 16459,
+      "budgetExpenditureWan": 311897
+    },
+    {
+      "code": 530724,
+      "year": 2024,
+      "source": "yunnan-round238-nl24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县决算。对应县本级表四项同额。 采用实际入库，报告另列剔除增值税留抵退税后的可比税额14135万元。泸沽湖市级安排与县级财政边界待核。",
+      "budgetRevenueWan": 36222,
+      "taxRevenueWan": 13792,
+      "nonTaxRevenueWan": 22430,
+      "budgetExpenditureWan": 316084
+    },
+    {
+      "code": 530724,
+      "year": 2025,
+      "source": "yunnan-round238-nl25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "《全辖决算公开表》GK01、GK02，决算数列",
+      "note": "政府附件标明全辖，文件所附本级空表不作数值采用。泸沽湖市级安排与县级财政边界待核。",
+      "budgetRevenueWan": 40362,
+      "taxRevenueWan": 19604,
+      "nonTaxRevenueWan": 20758,
+      "budgetExpenditureWan": 305922
+    }
+  ]
+}

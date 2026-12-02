@@ -1,0 +1,373 @@
+{
+  "sources": {
+    "huangshi-2025-final": {
+      "title": "黄石市 2025 年财政决算",
+      "publisher": "黄石市财政局",
+      "url": "https://czj.huangshi.gov.cn/2020xxgkzn/2020gknr/2020czzj/sbjyjs/202609/t20260928_1362717.html"
+    },
+    "daye-2024-final": {
+      "title": "大冶市 2024 年政府决算公开表",
+      "publisher": "大冶市财政局",
+      "url": "https://www.hbdaye.gov.cn/zfxxgk/fdgknr/2021jsgk/2021zfjs/js2024/202509/P020250919521799686374.pdf"
+    },
+    "yangxin-2024-final": {
+      "title": "阳新县 2024 年财政决算报告",
+      "publisher": "阳新县财政局",
+      "url": "https://www.yx.gov.cn/zfxxgk/fdzdgknr/czzj/xjczyjs_11084/2024xzfjs/202510/t20251017_1269716.html"
+    },
+    "huangshigang-2023-final": {
+      "title": "黄石港区 2023 年财政决算报告",
+      "publisher": "黄石港区财政局",
+      "url": "https://www.huangshigang.gov.cn/czgs/zfjsgk/2023/202409/t20240926_1153569.html"
+    },
+    "huangshigang-2024-final": {
+      "title": "黄石港区 2024 年一般公共预算收支决算表",
+      "publisher": "黄石港区财政局",
+      "url": "https://www.huangshigang.gov.cn/czgs/zfjsgk/2024/202510/P020251024705578037251.pdf"
+    },
+    "xialu-2024-final": {
+      "title": "下陆区 2024 年政府决算",
+      "publisher": "下陆区财政局",
+      "url": "https://www.xialuqu.gov.cn/czzj2/xlq/202509/t20250912_1260923.html"
+    },
+    "qianjiang-2024-final": {
+      "title": "潜江市 2024 年财政决算报告",
+      "publisher": "潜江市财政局",
+      "url": "https://www.hbqj.gov.cn/sczj/zfxxgk/fdzdgknr/czzj/sjczyjs/202510/t20251022_5795914.html"
+    },
+    "tianmen-2024-final": {
+      "title": "天门市 2024 年政府决算公开报表",
+      "publisher": "天门市财政局",
+      "url": "https://www.tianmen.gov.cn/zwgk/zfxxgkml/czssxx/sjczyjs/202509/P020250918392094659996.xls"
+    },
+    "huangshi-yearbook-2025-xiantao": {
+      "title": "2025 年黄石统计年鉴",
+      "publisher": "黄石市统计局",
+      "url": "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/gsztj/hss/202604/P020260423369794409964.pdf"
+    },
+    "xianning-yearbook-2025-6-3-6-4": {
+      "title": "2025 年咸宁统计年鉴",
+      "publisher": "咸宁市统计局",
+      "url": "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/gsztj/xns/202604/P020260422409959463661.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 420200,
+      "year": 2024,
+      "source": "huangshi-2025-final",
+      "locator": "全市一般公共预算收入决算情况表，2024 年同期列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1900272,
+      "taxRevenueWan": 1102303,
+      "nonTaxRevenueWan": 797969
+    },
+    {
+      "code": 420200,
+      "year": 2025,
+      "source": "huangshi-2025-final",
+      "locator": "全市一般公共预算收入决算情况表，全市",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2134930,
+      "taxRevenueWan": 1220945,
+      "nonTaxRevenueWan": 913985
+    },
+    {
+      "code": 420281,
+      "year": 2025,
+      "source": "huangshi-2025-final",
+      "locator": "全市一般公共预算收入决算情况表，大冶市",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 626189,
+      "taxRevenueWan": 380988,
+      "nonTaxRevenueWan": 245201
+    },
+    {
+      "code": 420222,
+      "year": 2025,
+      "source": "huangshi-2025-final",
+      "locator": "全市一般公共预算收入决算情况表，阳新县",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 450648,
+      "taxRevenueWan": 175466,
+      "nonTaxRevenueWan": 275182,
+      "note": "按黄石市财政决算所列阳新县财政列收录。"
+    },
+    {
+      "code": 420281,
+      "year": 2024,
+      "source": "daye-2024-final",
+      "locator": "全市一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 542843,
+      "taxRevenueWan": 362659,
+      "nonTaxRevenueWan": 180184,
+      "budgetExpenditureWan": 867933
+    },
+    {
+      "code": 420222,
+      "year": 2024,
+      "source": "yangxin-2024-final",
+      "locator": "一般公共预算收支部分",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 440312,
+      "taxRevenueWan": 167676,
+      "nonTaxRevenueWan": 272636,
+      "budgetExpenditureWan": 927608,
+      "note": "县财政决算数与黄石决算所列阳新县数一致。黄石年鉴县级表另列 45.69 亿元，保留县财政决算范围。",
+      "taxGrowthPct": -14.6
+    },
+    {
+      "code": 420202,
+      "year": 2023,
+      "source": "huangshigang-2023-final",
+      "locator": "一般公共预算收支情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 81934,
+      "taxRevenueWan": 76437,
+      "nonTaxRevenueWan": 5497,
+      "taxGrowthPct": 8.83
+    },
+    {
+      "code": 420202,
+      "year": 2024,
+      "source": "huangshigang-2024-final",
+      "locator": "一般公共预算收入和支出决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 95025,
+      "taxRevenueWan": 69841,
+      "nonTaxRevenueWan": 25184,
+      "budgetExpenditureWan": 126367
+    },
+    {
+      "code": 420204,
+      "year": 2024,
+      "source": "xialu-2024-final",
+      "locator": "地方一般公共预算收入决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 75073,
+      "taxRevenueWan": 58379,
+      "nonTaxRevenueWan": 16694,
+      "taxGrowthPct": -12.53
+    },
+    {
+      "code": 429005,
+      "year": 2024,
+      "source": "qianjiang-2024-final",
+      "locator": "一般公共预算收支决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 352124,
+      "taxRevenueWan": 249690,
+      "budgetExpenditureWan": 945318,
+      "taxGrowthPct": 1.9
+    },
+    {
+      "code": 429006,
+      "year": 2024,
+      "source": "tianmen-2024-final",
+      "locator": "一般公共预算收入决算表、一般公共预算支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 300817,
+      "taxRevenueWan": 189640,
+      "nonTaxRevenueWan": 111177,
+      "budgetExpenditureWan": 1104486
+    },
+    {
+      "code": 429004,
+      "year": 2023,
+      "source": "huangshi-yearbook-2025-xiantao",
+      "locator": "表 17-5，第 257 页，仙桃市。支出见《十堰统计年鉴 2025》附录 2-15，第 410 页。",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 381000,
+      "taxRevenueWan": 304900,
+      "budgetExpenditureWan": 1047700,
+      "note": "预算收支原表为亿元。支出出处 https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/gsztj/sys/202604/P020260421351245048377.pdf"
+    },
+    {
+      "code": 429004,
+      "year": 2024,
+      "source": "huangshi-yearbook-2025-xiantao",
+      "locator": "表 17-5，第 257 页，仙桃市。支出见《十堰统计年鉴 2025》附录 2-15，第 410 页。",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 400300,
+      "taxRevenueWan": 290300,
+      "budgetExpenditureWan": 1068500,
+      "note": "预算收支原表为亿元。支出出处 https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/gsztj/sys/202604/P020260421351245048377.pdf"
+    },
+    {
+      "code": 421200,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，全市",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1069700,
+      "budgetExpenditureWan": 3205500
+    },
+    {
+      "code": 421200,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，全市",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1156800,
+      "budgetExpenditureWan": 3703300
+    },
+    {
+      "code": 421200,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，市本级",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 267500,
+      "budgetExpenditureWan": 631600
+    },
+    {
+      "code": 421200,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，市本级",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 289200,
+      "budgetExpenditureWan": 688600
+    },
+    {
+      "code": 421202,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，咸安区",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 154900,
+      "budgetExpenditureWan": 424800,
+      "note": "高新区在市本级中单列。"
+    },
+    {
+      "code": 421202,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，咸安区",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 167600,
+      "budgetExpenditureWan": 581500,
+      "note": "高新区在市本级中单列。"
+    },
+    {
+      "code": 421221,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，嘉鱼县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 164300,
+      "budgetExpenditureWan": 340700
+    },
+    {
+      "code": 421221,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，嘉鱼县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 168400,
+      "budgetExpenditureWan": 383100
+    },
+    {
+      "code": 421281,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，赤壁市",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 235100,
+      "budgetExpenditureWan": 564100
+    },
+    {
+      "code": 421281,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，赤壁市",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 260600,
+      "budgetExpenditureWan": 597300
+    },
+    {
+      "code": 421222,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，通城县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 91100,
+      "budgetExpenditureWan": 400400
+    },
+    {
+      "code": 421222,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，通城县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 100200,
+      "budgetExpenditureWan": 490300
+    },
+    {
+      "code": 421223,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，崇阳县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 89600,
+      "budgetExpenditureWan": 479900
+    },
+    {
+      "code": 421223,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，崇阳县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 96900,
+      "budgetExpenditureWan": 513300
+    },
+    {
+      "code": 421224,
+      "year": 2023,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，通山县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 67200,
+      "budgetExpenditureWan": 364000
+    },
+    {
+      "code": 421224,
+      "year": 2024,
+      "source": "xianning-yearbook-2025-6-3-6-4",
+      "locator": "表 6-3、6-4，第 93 页，通山县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 74100,
+      "budgetExpenditureWan": 449200
+    }
+  ]
+}

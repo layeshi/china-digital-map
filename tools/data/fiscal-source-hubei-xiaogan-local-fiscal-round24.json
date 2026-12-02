@@ -1,0 +1,331 @@
+{
+  "sources": {
+    "hubei-xiaogan-local-fiscal-xc24-round24": {
+      "title": "2024年度孝昌县政府决算公开",
+      "publisher": "孝昌县财政局",
+      "url": "http://www.xiaochang.gov.cn/c/xcxczj/czyjs/423324.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-dwfin24-round24": {
+      "title": "大悟县本级2024年财政决算公开",
+      "publisher": "大悟县财政局",
+      "url": "http://www.hbdawu.gov.cn/dwxbj2024ndczjs01/2063680.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-ymfin24-round24": {
+      "title": "云梦县2024年财政决算和2025年元至7月财政预算执行情况",
+      "publisher": "云梦县财政局",
+      "url": "http://www.yunmeng.gov.cn/c/ymx/xjys/411397.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-ymfin25-round24": {
+      "title": "云梦县2025年财政决算和2026年元至6月财政预算执行情况",
+      "publisher": "云梦县财政局",
+      "url": "http://www.yunmeng.gov.cn/c/ymx/xjys/452628.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-alfin24-round24": {
+      "title": "安陆市2024年政府决算",
+      "publisher": "安陆市财政局",
+      "url": "http://www.anlu.gov.cn/sczzjs2024/2083649.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-xn23-round24": {
+      "title": "孝南区2023年国民经济和社会发展统计公报",
+      "publisher": "孝南区统计局",
+      "url": "http://www.xiaonan.gov.cn/tjgb/1860415.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-xn24-round24": {
+      "title": "孝南区2024年国民经济和社会发展统计公报",
+      "publisher": "孝南区统计局",
+      "url": "http://www.xiaonan.gov.cn/tjgb/2026897.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-xn25-round24": {
+      "title": "孝南区2025年国民经济和社会发展统计公报",
+      "publisher": "孝南区统计局",
+      "url": "http://www.xiaonan.gov.cn/tjgb/2122928.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-dw23-round24": {
+      "title": "大悟县2023年国民经济和社会发展统计公报",
+      "publisher": "大悟县统计局",
+      "url": "http://www.hbdawu.gov.cn/c/dwx/tjxx/354250.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-dw25-round24": {
+      "title": "大悟县2025年国民经济和社会发展统计公报",
+      "publisher": "大悟县统计局",
+      "url": "http://www.hbdawu.gov.cn/c/dwx/tjxx/445033.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-ym23-round24": {
+      "title": "云梦县2023年国民经济和社会发展统计公报",
+      "publisher": "云梦县统计局",
+      "url": "http://www.yunmeng.gov.cn/c/ymxtjj/tjgb/346452.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-yc24-round24": {
+      "title": "应城市2024年国民经济和社会发展统计公报",
+      "publisher": "应城市统计局",
+      "url": "http://www.yingcheng.gov.cn:80/tjgb/2027049.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-yc25-round24": {
+      "title": "应城市2025年国民经济和社会发展统计公报",
+      "publisher": "应城市统计局",
+      "url": "http://www.yingcheng.gov.cn:80/tjgb/2125197.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-al23-round24": {
+      "title": "安陆市2023年国民经济和社会发展统计公报",
+      "publisher": "安陆市统计局",
+      "url": "http://www.anlu.gov.cn/c/alstjj/tjnb/344750.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-al25-round24": {
+      "title": "安陆市2025年国民经济和社会发展统计公报",
+      "publisher": "安陆市统计局",
+      "url": "http://www.anlu.gov.cn/c/alstjj/tjnb/442199.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-hc23-round24": {
+      "title": "汉川市2023年国民经济和社会发展统计公报",
+      "publisher": "汉川市统计局",
+      "url": "http://www.hanchuan.gov.cn/tjgb/1864337.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-hc24-round24": {
+      "title": "汉川市2024年国民经济和社会发展统计公报",
+      "publisher": "汉川市统计局",
+      "url": "http://www.hanchuan.gov.cn/tjgb/2027348.jhtml"
+    },
+    "hubei-xiaogan-local-fiscal-hc25-round24": {
+      "title": "汉川市2025年国民经济和社会发展统计公报",
+      "publisher": "汉川市统计局",
+      "url": "http://www.hanchuan.gov.cn/tjgb/2125239.jhtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 420921,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-xc24-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2024年决算公开表一般公共预算收入、支出表，报告一（一）",
+      "budgetRevenueWan": 155943,
+      "taxRevenueWan": 131852,
+      "nonTaxRevenueWan": 24091,
+      "budgetExpenditureWan": 495839,
+      "taxGrowthPct": 17.7
+    },
+    {
+      "code": 420922,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-dwfin24-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、2一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 160687,
+      "taxRevenueWan": 126270,
+      "nonTaxRevenueWan": 34417,
+      "budgetExpenditureWan": 563076,
+      "note": "收入与全县统计公报一致。公报称财政支出563064万元，采用决算表中明确的一般公共预算支出。"
+    },
+    {
+      "code": 420923,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-ymfin24-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告第一部分全县公共预算决算",
+      "budgetRevenueWan": 169100,
+      "taxRevenueWan": 130800,
+      "budgetExpenditureWan": 532900,
+      "roundingWan": 100,
+      "taxGrowthPct": 4.3,
+      "note": "保留原文0.01亿元精度。统计公报支出为53.11亿元，采用财政决算53.29亿元。"
+    },
+    {
+      "code": 420923,
+      "year": 2025,
+      "source": "hubei-xiaogan-local-fiscal-ymfin25-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告第一部分全县公共预算决算",
+      "budgetRevenueWan": 194600,
+      "taxRevenueWan": 149100,
+      "budgetExpenditureWan": 463300,
+      "roundingWan": 100,
+      "taxGrowthPct": 14.3,
+      "note": "采用决算报告同比；统计公报同比为14.0%。"
+    },
+    {
+      "code": 420982,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-alfin24-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《安陆2024总决算公开报表》表1、表2",
+      "budgetRevenueWan": 166351,
+      "taxRevenueWan": 126015,
+      "nonTaxRevenueWan": 40336,
+      "budgetExpenditureWan": 570374,
+      "note": "收录决算表中的决算数。发布页正文另有预计执行值。收入及税额按精度与全市统计公报相同。"
+    },
+    {
+      "code": 420902,
+      "year": 2023,
+      "source": "hubei-xiaogan-local-fiscal-xn23-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 259300,
+      "taxRevenueWan": 208500,
+      "budgetExpenditureWan": 574100,
+      "taxGrowthPct": 5.3,
+      "taxSharePct": 80.4,
+      "roundingWan": 100
+    },
+    {
+      "code": 420902,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-xn24-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 286100,
+      "taxRevenueWan": 230800,
+      "budgetExpenditureWan": 618500,
+      "taxGrowthPct": 10.7,
+      "taxSharePct": 80.7,
+      "roundingWan": 100
+    },
+    {
+      "code": 420902,
+      "year": 2025,
+      "source": "hubei-xiaogan-local-fiscal-xn25-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 316300,
+      "taxRevenueWan": 255700,
+      "budgetExpenditureWan": 624900,
+      "taxGrowthPct": 10.8,
+      "taxSharePct": 80.8,
+      "roundingWan": 100
+    },
+    {
+      "code": 420922,
+      "year": 2023,
+      "source": "hubei-xiaogan-local-fiscal-dw23-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 145666,
+      "taxRevenueWan": 110379,
+      "taxGrowthPct": 32.4
+    },
+    {
+      "code": 420922,
+      "year": 2025,
+      "source": "hubei-xiaogan-local-fiscal-dw25-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 181413,
+      "taxRevenueWan": 126501,
+      "taxGrowthPct": 0.2
+    },
+    {
+      "code": 420923,
+      "year": 2023,
+      "source": "hubei-xiaogan-local-fiscal-ym23-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 152800,
+      "taxRevenueWan": 125400,
+      "budgetExpenditureWan": 431300,
+      "taxGrowthPct": 13.1,
+      "roundingWan": 100
+    },
+    {
+      "code": 420981,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-yc24-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 222800,
+      "taxRevenueWan": 175200,
+      "budgetExpenditureWan": 593000,
+      "taxGrowthPct": 6.6,
+      "taxSharePct": 78.6,
+      "roundingWan": 100
+    },
+    {
+      "code": 420981,
+      "year": 2025,
+      "source": "hubei-xiaogan-local-fiscal-yc25-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 258700,
+      "taxRevenueWan": 202700,
+      "budgetExpenditureWan": 534500,
+      "taxGrowthPct": 15.7,
+      "taxSharePct": 78.4,
+      "roundingWan": 100
+    },
+    {
+      "code": 420982,
+      "year": 2023,
+      "source": "hubei-xiaogan-local-fiscal-al23-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 145400,
+      "taxRevenueWan": 113500,
+      "taxGrowthPct": 18.2,
+      "roundingWan": 100
+    },
+    {
+      "code": 420982,
+      "year": 2025,
+      "source": "hubei-xiaogan-local-fiscal-al25-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 219900,
+      "taxRevenueWan": 141500,
+      "taxGrowthPct": 12.3,
+      "roundingWan": 100
+    },
+    {
+      "code": 420984,
+      "year": 2023,
+      "source": "hubei-xiaogan-local-fiscal-hc23-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 322100,
+      "taxRevenueWan": 252500,
+      "taxGrowthPct": 13.0,
+      "taxSharePct": 78.4,
+      "roundingWan": 100
+    },
+    {
+      "code": 420984,
+      "year": 2024,
+      "source": "hubei-xiaogan-local-fiscal-hc24-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 381100,
+      "taxRevenueWan": 276200,
+      "taxGrowthPct": 9.4,
+      "taxSharePct": 72.5,
+      "roundingWan": 100
+    },
+    {
+      "code": 420984,
+      "year": 2025,
+      "source": "hubei-xiaogan-local-fiscal-hc25-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政章节，一般公共预算收入及税收",
+      "budgetRevenueWan": 412800,
+      "taxRevenueWan": 284400,
+      "taxGrowthPct": 3.0,
+      "taxSharePct": 68.9,
+      "roundingWan": 100
+    }
+  ]
+}

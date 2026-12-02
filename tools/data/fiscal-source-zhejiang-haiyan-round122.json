@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "zhejiang-round122-haiyan": {
+      "title": "关于海盐县2024年财政预算执行情况和2025年财政预算的报告",
+      "publisher": "海盐县人民政府",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3018/site/attach/0/698532f1ac2c441cadb97cb76a0d3581.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330424,
+      "year": 2024,
+      "source": "zhejiang-round122-haiyan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《海盐县2024年一般公共预算收入执行情况》《一般公共预算支出执行情况》，PDF第6–7页，2024年执行数列",
+      "budgetRevenueWan": 637151,
+      "taxRevenueWan": 546515,
+      "nonTaxRevenueWan": 90636,
+      "budgetExpenditureWan": 913852,
+      "note": "全县执行数；支出表另列消化暂付款77047万元，后续统计公报的一般公共预算支出约990900万元与该执行表口径不同，待查最终决算及消化暂付款处理。"
+    },
+    {
+      "code": 330424,
+      "year": 2023,
+      "source": "zhejiang-round122-haiyan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《海盐县2024年一般公共预算收入执行情况》《一般公共预算支出执行情况》，PDF第6–7页，2023年决算数列",
+      "budgetRevenueWan": 655397,
+      "taxRevenueWan": 550812,
+      "nonTaxRevenueWan": 104585,
+      "budgetExpenditureWan": 781601,
+      "note": "同一全县执行表中的2023年决算对照列。"
+    }
+  ]
+}

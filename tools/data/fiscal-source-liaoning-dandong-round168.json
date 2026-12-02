@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "liaoning-round168-yuanbao": {
+      "title": "元宝区2024年财政决算公开",
+      "publisher": "元宝区财政局",
+      "url": "https://www.yuanbao.gov.cn/html/YBQZF/202507/0175282210242738.html"
+    },
+    "liaoning-round168-zhenxing": {
+      "title": "振兴区2024年财政决算公开",
+      "publisher": "振兴区财政局",
+      "url": "https://www.zhenxing.gov.cn/html/ZXQZF/202507/0175152446416010.html"
+    },
+    "liaoning-round168-zhenan": {
+      "title": "振安区2024年财政决算公开",
+      "publisher": "振安区财政局",
+      "url": "https://www.zaq.gov.cn/html/ZAQZF/202507/0175255822223721.html"
+    },
+    "liaoning-round168-kuandian": {
+      "title": "宽甸县2024年财政决算公开",
+      "publisher": "宽甸县财政局",
+      "url": "https://www.lnkd.gov.cn/html/KDXZF/202509/0175815576066033.html"
+    },
+    "liaoning-round168-fengcheng": {
+      "title": "凤城市2024年财政决算公开",
+      "publisher": "凤城市财政局",
+      "url": "https://www.lnfc.gov.cn/html/FCSZF/202508/0175636177287240.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 210602,
+      "year": 2024,
+      "source": "liaoning-round168-yuanbao",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入表PDF第1、10页；一般公共预算支出表第1页",
+      "budgetRevenueWan": 32279,
+      "taxRevenueWan": 29247,
+      "nonTaxRevenueWan": 3032,
+      "budgetExpenditureWan": 73639,
+      "note": "支出另有本级表，使用全区支出表。"
+    },
+    {
+      "code": 210603,
+      "year": 2024,
+      "source": "liaoning-round168-zhenxing",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "第2项决算01表；财政决算报告第2页",
+      "budgetRevenueWan": 73907,
+      "taxRevenueWan": 68831,
+      "nonTaxRevenueWan": 5076,
+      "budgetExpenditureWan": 135403,
+      "note": "市财政另列边境经济合作区和高新区，现按区财政范围收录，待核与地图行政范围的关系。"
+    },
+    {
+      "code": 210604,
+      "year": 2024,
+      "source": "liaoning-round168-zhenan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件01全区一般收入C5、C6、C20，全区一般支出E5；附件06报告一（一）",
+      "budgetRevenueWan": 45662,
+      "taxRevenueWan": 35837,
+      "nonTaxRevenueWan": 9825,
+      "budgetExpenditureWan": 107347,
+      "note": "全区决算表与报告一致。区本级收入明细表数38603万元与报告和平衡表21874万元不同，本级税收暂未采。"
+    },
+    {
+      "code": 210624,
+      "year": 2024,
+      "source": "liaoning-round168-kuandian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第23、25页全辖收入表及第29页全辖支出功能表",
+      "budgetRevenueWan": 68524,
+      "taxRevenueWan": 40766,
+      "nonTaxRevenueWan": 27758,
+      "budgetExpenditureWan": 380483,
+      "note": "取全辖决算。"
+    },
+    {
+      "code": 210624,
+      "year": 2024,
+      "source": "liaoning-round168-kuandian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第40、43页本级收入表；决算草案报告印刷页3本级一般公共预算支出",
+      "budgetRevenueWan": 57912.01,
+      "taxRevenueWan": 30579.05,
+      "nonTaxRevenueWan": 27332.96,
+      "budgetExpenditureWan": 338063,
+      "note": "收支均为县本级，收入表保留原表小数，支出取报告万元数。"
+    },
+    {
+      "code": 210682,
+      "year": 2024,
+      "source": "liaoning-round168-fengcheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件9决算录入表第1、7页，附件10支出功能录入表第1页；附件1决算报告",
+      "budgetRevenueWan": 121714,
+      "taxRevenueWan": 70819,
+      "nonTaxRevenueWan": 50895,
+      "budgetExpenditureWan": 378588,
+      "note": "报告明确相同数字为全市。采用财政原表地方一般公共预算税收，统计公报另列全口径税收。"
+    }
+  ]
+}

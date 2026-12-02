@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round46-lixian": {
+      "title": "蠡县2024年度政府总决算公开文本",
+      "publisher": "蠡县财政局",
+      "url": "https://www.lixian.gov.cn/czyscon-1103-91662.html"
+    },
+    "hebei-round46-shunping": {
+      "title": "顺平县2024年总决算公开",
+      "publisher": "顺平县财政局",
+      "url": "http://www.shunping.gov.cn/col/1661149284086/2026/01/16/1768543802986.html"
+    },
+    "hebei-round46-gaobeidian": {
+      "title": "2024年高碑店市本级决算公开",
+      "publisher": "高碑店市财政局",
+      "url": "https://gaobeidian.gov.cn/czyscon-268-46989.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130635,
+      "year": 2024,
+      "source": "hebei-round46-lixian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《蠡县2024年度政府总决算公开文本》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 76949,
+      "taxRevenueWan": 29668,
+      "nonTaxRevenueWan": 47281,
+      "budgetExpenditureWan": 351589,
+      "note": "收支与河北统计年鉴对应县市独立行一致。"
+    },
+    {
+      "code": 130636,
+      "year": 2024,
+      "source": "hebei-round46-shunping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年顺平财政决算公开》§1、§2，决算数列，PDF第4–6页",
+      "budgetRevenueWan": 46976,
+      "taxRevenueWan": 30024,
+      "nonTaxRevenueWan": 16952,
+      "budgetExpenditureWan": 348522,
+      "note": "收支与河北统计年鉴对应县市独立行一致。"
+    },
+    {
+      "code": 130684,
+      "year": 2024,
+      "source": "hebei-round46-gaobeidian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年高碑店市本级财政决算公开表》§1、§2，决算数列，图像PDF第5–6页",
+      "budgetRevenueWan": 259252,
+      "taxRevenueWan": 96181,
+      "nonTaxRevenueWan": 163071,
+      "budgetExpenditureWan": 977822,
+      "note": "收支与河北统计年鉴对应县市独立行一致。政府公开页与附件明确称市本级；收入和支出表图像经目视核对，保留市本级范围。"
+    }
+  ]
+}

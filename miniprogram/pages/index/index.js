@@ -516,6 +516,8 @@ const page = {
     if (this.reportState?.key!==key) this.reportState=null;
     if (key!==previous) this.legendDraft=null;
     if (this.registry.indicatorSpecs[key]) {
+      const level = this.registry.indicatorGroups[this.registry.indicatorSpecs[key].group]?.level;
+      if (!options.restore && level && this.store.level !== level) this.store.changeLevel(level);
       this.store.rankingLayer = key;
       this.store.page = 0;
     }
@@ -1046,7 +1048,7 @@ const page = {
     const item = this.catalogData.items.find(entry => entry.id === id);
     const catalogItem = item && this.data.catalogItem?.id !== id ? {
       id, scope: item.scope, notes: item.notes, publisher: item.source.publisher, source: item.source.name,
-      license: item.license?.name || '', asset: item.asset, sha256: item.sha256
+      hasSourceUrl: Boolean(item.source.url), license: item.license?.name || '', asset: item.asset, sha256: item.sha256
     } : null;
     this.setData({ catalogItem });
   },

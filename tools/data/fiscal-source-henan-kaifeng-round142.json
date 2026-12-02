@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "henan-round142-shunhe": {
+      "title": "2024年度开封市顺河回族区政府决算公开",
+      "publisher": "开封市顺河回族区财政局",
+      "url": "https://www.shunhequ.gov.cn/kfsshhzqwz/c00402/2003373359437836288/7F7p79Jq.pdf"
+    },
+    "henan-round142-yuwangtai": {
+      "title": "2024年开封市禹王台区财政决算公开报表",
+      "publisher": "开封市禹王台区财政局",
+      "url": "https://www.yuwangtai.gov.cn/kfsywtqwz/c00474/1992781123830923264/f6ZQwnEm.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 410203,
+      "year": 2024,
+      "source": "henan-round142-shunhe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告PDF第3–4页；一般公共预算编报说明第23–24页",
+      "budgetRevenueWan": 28636,
+      "taxRevenueWan": 22835,
+      "nonTaxRevenueWan": 5801,
+      "budgetExpenditureWan": 100586,
+      "note": "公开报告和编报说明均明确全区，同年税收、非税、收支一致；部分预算调整报告列数字不同，采用最终财政决算数。"
+    },
+    {
+      "code": 410205,
+      "year": 2024,
+      "source": "henan-round142-yuwangtai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "工作簿表二收入决算表B5、B6、B19；表四支出决算表B5",
+      "budgetRevenueWan": 26282,
+      "taxRevenueWan": 23013,
+      "nonTaxRevenueWan": 3269,
+      "budgetExpenditureWan": 65686,
+      "note": "全区一般公共预算决算；政府编报说明和报告与工作簿一致，另单列区本级。"
+    },
+    {
+      "code": 410205,
+      "year": 2024,
+      "source": "henan-round142-yuwangtai",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿表七本级收入决算表B5、B21及收入合计；表八本级支出决算表B5",
+      "budgetRevenueWan": 24681,
+      "taxRevenueWan": 21412,
+      "nonTaxRevenueWan": 3269,
+      "budgetExpenditureWan": 57410,
+      "note": "区本级税收直接取表七，收入和支出与区级编报说明一致；不与全区数据混用。"
+    }
+  ]
+}

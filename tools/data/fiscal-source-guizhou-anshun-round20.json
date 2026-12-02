@@ -1,0 +1,150 @@
+{
+  "sources": {
+    "anshun-xixiu-fiscal-final-2024": {
+      "title": "西秀区2024年财政决算（草案）报告",
+      "publisher": "西秀区财政局",
+      "url": "https://www.xixiu.gov.cn/web2023/zwgk/zdlyxxgk/czsj/czzj/qzfyjs/202508/t20250820_88494693.html"
+    },
+    "anshun-pingba-fiscal-final-2024": {
+      "title": "安顺市平坝区2024年政府决算公开",
+      "publisher": "安顺市平坝区财政局",
+      "url": "https://www.pingba.gov.cn/zwgk/zdlyxx/czyjs/czjsjsgjf/202508/t20250829_88535249.html"
+    },
+    "anshun-puding-fiscal-final-2024": {
+      "title": "普定县2024年财政决算草案报告",
+      "publisher": "普定县财政局",
+      "url": "https://www.aspd.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202508/t20250806_88406212.html"
+    },
+    "anshun-zhenning-fiscal-final-2024": {
+      "title": "2024年镇宁布依族苗族自治县政府决算公开",
+      "publisher": "镇宁布依族苗族自治县财政局",
+      "url": "https://www.gzzn.gov.cn/gk/zdlyxx/czzj/czyjsjsgjf/202505/t20250515_87876872.html"
+    },
+    "anshun-guanling-fiscal-final-2024": {
+      "title": "2024年关岭布依族苗族自治县政府决算公开",
+      "publisher": "关岭布依族苗族自治县财政局",
+      "url": "https://www.guanling.gov.cn/web2022/zwgk/zdlyxxgk/czsj/czzj/xzfczyjs/202507/t20250715_88288220.html"
+    },
+    "anshun-ziyun-fiscal-final-2024": {
+      "title": "紫云苗族布依族自治县2024年决算公开",
+      "publisher": "紫云苗族布依族自治县财政局",
+      "url": "https://www.gzzy.gov.cn/zwgk/zdlyxxgk/czsj/czyjs/czjsjsgjf/202508/t20250825_88517419.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520402,
+      "year": 2024,
+      "source": "anshun-xixiu-fiscal-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿决算01-1表及报告正文第一部分，西秀区不含开发区",
+      "budgetRevenueWan": 200297,
+      "taxRevenueWan": 73567,
+      "nonTaxRevenueWan": 126730,
+      "budgetExpenditureWan": 544265,
+      "note": "原表不含开发区。正文税收同比与工作簿上年对照数存在差异。"
+    },
+    {
+      "code": 520403,
+      "year": 2024,
+      "source": "anshun-pingba-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《平坝区2024年财政总决算表》决算01表及报告第一部分",
+      "budgetRevenueWan": 55260,
+      "taxRevenueWan": 32972,
+      "nonTaxRevenueWan": 22288,
+      "budgetExpenditureWan": 252416,
+      "taxGrowthPct": 4.93
+    },
+    {
+      "code": 520422,
+      "year": 2024,
+      "source": "anshun-puding-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《2024年财政总决算报表》决算01表（J01），决算数列",
+      "budgetRevenueWan": 63594,
+      "taxRevenueWan": 22522,
+      "nonTaxRevenueWan": 41072,
+      "budgetExpenditureWan": 320908
+    },
+    {
+      "code": 520422,
+      "year": 2024,
+      "source": "anshun-puding-fiscal-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《2024年财政总决算报表》决算08表（J08），县级列",
+      "budgetRevenueWan": 63594,
+      "taxRevenueWan": 22522,
+      "nonTaxRevenueWan": 41072,
+      "budgetExpenditureWan": 299624
+    },
+    {
+      "code": 520423,
+      "year": 2024,
+      "source": "anshun-zhenning-fiscal-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算公开报告及附表1、2（PDF第19、20页），全县，不含黄果树",
+      "budgetRevenueWan": 36057,
+      "taxRevenueWan": 15821,
+      "nonTaxRevenueWan": 20236,
+      "budgetExpenditureWan": 261830,
+      "taxGrowthPct": 4.8,
+      "note": "县级公开资料按不含黄果树口径。"
+    },
+    {
+      "code": 520423,
+      "year": 2024,
+      "source": "anshun-zhenning-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告第二部分（一），全县（含黄果树）一般公共预算完成数",
+      "budgetRevenueWan": 45067,
+      "budgetExpenditureWan": 287631,
+      "note": "此范围的税收和非税未分列。"
+    },
+    {
+      "code": 520424,
+      "year": 2024,
+      "source": "anshun-guanling-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开附表1、2（PDF第21、22页），全县决算数",
+      "budgetRevenueWan": 39061,
+      "taxRevenueWan": 19540,
+      "nonTaxRevenueWan": 19521,
+      "budgetExpenditureWan": 296222,
+      "taxGrowthPct": 20.91
+    },
+    {
+      "code": 520424,
+      "year": 2024,
+      "source": "anshun-guanling-fiscal-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第一部分第（一）项，县本级收支决算情况",
+      "budgetRevenueWan": 39061,
+      "taxRevenueWan": 19540,
+      "nonTaxRevenueWan": 19521,
+      "budgetExpenditureWan": 269671,
+      "taxGrowthPct": 20.91
+    },
+    {
+      "code": 520425,
+      "year": 2024,
+      "source": "anshun-ziyun-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1总决算报表工作表01、02，收入总额与附件10决算报告核对",
+      "budgetRevenueWan": 27714,
+      "taxRevenueWan": 11686,
+      "nonTaxRevenueWan": 16028,
+      "budgetExpenditureWan": 307812,
+      "note": "工作表01的收入合计为17714，与工作表02、决算报告及两项收入之和不符，采用工作表02和决算报告共同列示的27714万元。"
+    }
+  ]
+}

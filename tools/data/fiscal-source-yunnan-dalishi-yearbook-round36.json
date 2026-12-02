@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "yunnan-round36-dalishi-yearbook-2024": {
+      "title": "大理市统计年鉴2024",
+      "publisher": "大理市统计局",
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c106688/2022493694320480256/5sEBHBLG.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 532901,
+      "year": 2023,
+      "source": "yunnan-round36-dalishi-yearbook-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "印刷页36–37，PDF第49–50页，财政收入和支出分项目执行情况的本年及上年同期列",
+      "budgetRevenueWan": 306929,
+      "taxRevenueWan": 193601,
+      "nonTaxRevenueWan": 113328,
+      "budgetExpenditureWan": 587926,
+      "note": "年鉴财政执行表精确至万元，与统计公报的亿元数按公布精度一致。经开区等独立财政是否包含在本表仍待核，暂按公布的市财政范围收录。"
+    },
+    {
+      "code": 532901,
+      "year": 2024,
+      "source": "yunnan-round36-dalishi-yearbook-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "印刷页36–37，PDF第49–50页，财政收入和支出分项目执行情况的本年及上年同期列",
+      "budgetRevenueWan": 300254,
+      "taxRevenueWan": 200852,
+      "nonTaxRevenueWan": 99402,
+      "budgetExpenditureWan": 548730,
+      "note": "年鉴财政执行表精确至万元，与统计公报的亿元数按公布精度一致。经开区等独立财政是否包含在本表仍待核，暂按公布的市财政范围收录。"
+    }
+  ]
+}

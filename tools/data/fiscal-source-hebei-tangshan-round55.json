@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round55-kaiping": {
+      "title": "2024年开平区总决算公开",
+      "publisher": "唐山市开平区财政局",
+      "url": "http://www.tskaiping.gov.cn/tskp/kaipingqbjjs/20251023/1211612884.html"
+    },
+    "hebei-round55-caofeidian": {
+      "title": "2024年曹妃甸区总决算公开",
+      "publisher": "唐山市曹妃甸区财政局",
+      "url": "https://www.caofeidian.gov.cn/caofeidian/cfdqczjs/20251014/1211639161.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130205,
+      "year": 2024,
+      "source": "hebei-round55-kaiping",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《24年开平区决算公开》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 156999,
+      "taxRevenueWan": 70709,
+      "nonTaxRevenueWan": 86290,
+      "budgetExpenditureWan": 206347,
+      "note": "政府财政信息目录分类为区本级决算；收支与河北统计年鉴区行一致。"
+    },
+    {
+      "code": 130209,
+      "year": 2024,
+      "source": "hebei-round55-caofeidian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《关于2024年区级决算和全区总决算情况的报告》，PDF第3页、第9页，全区总决算情况",
+      "budgetRevenueWan": 1310581,
+      "taxRevenueWan": 590886,
+      "nonTaxRevenueWan": 719695,
+      "budgetExpenditureWan": 1288882,
+      "note": "报告区分区本级和全区总决算，采用全区总数，收入和支出与河北省统计年鉴地区行一致；不再叠加本级或下级。"
+    }
+  ]
+}

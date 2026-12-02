@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "xinjiang-round183-yuli": {
+      "title": "尉犁县2024年政府决算公开",
+      "publisher": "尉犁县财政局",
+      "url": "https://www.yuli.gov.cn/xjylx/c127682/202509/adb8764fb85f4ff7b1ab8806e73882e7.shtml"
+    },
+    "xinjiang-round183-ruoqiang": {
+      "title": "若羌县2024年国民经济和社会发展统计公报",
+      "publisher": "若羌县统计局",
+      "url": "https://www.xjrq.gov.cn/rqxrmzf/c108637/202505/ca9aeef7844c4157938434e11d7c91ee.shtml"
+    },
+    "xinjiang-round183-yanqi": {
+      "title": "焉耆回族自治县2024年政府决算公开",
+      "publisher": "焉耆回族自治县财政局",
+      "url": "https://www.xjyq.gov.cn/xjyqx/c127687/202509/7af14404ab984c1183e629f04e468388.shtml"
+    },
+    "xinjiang-round183-bohu": {
+      "title": "博湖县2024年政府决算公开",
+      "publisher": "博湖县财政局",
+      "url": "https://www.xjbh.gov.cn/xjbhx/c118783/202509/4c85815bc1ac4de3b13b314e3af5020b.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 652823,
+      "year": 2024,
+      "source": "xinjiang-round183-yuli",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版第20、125页；同年县统计公报财政节",
+      "note": "税收和支出取决算原表，与公报万元数一致。收入取同年县统计公报，非税由同口径收入减税收。附件开头预算执行报告列21.56亿元，与最终支出原表有差异，采用决算表。",
+      "budgetRevenueWan": 28185,
+      "taxRevenueWan": 14081,
+      "nonTaxRevenueWan": 14104,
+      "budgetExpenditureWan": 215324
+    },
+    {
+      "code": 652824,
+      "year": 2024,
+      "source": "xinjiang-round183-ruoqiang",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "官方统计公报财政节；政府决算报告PDF第10、11页",
+      "note": "县级一般公共预算收支合计与政府决算报告一致。税收取公报，非税取同口径收入减税收。",
+      "budgetRevenueWan": 179841,
+      "taxRevenueWan": 142780,
+      "nonTaxRevenueWan": 37061,
+      "budgetExpenditureWan": 329290
+    },
+    {
+      "code": 652826,
+      "year": 2024,
+      "source": "xinjiang-round183-yanqi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第34、44、55、95页",
+      "note": "县级一般公共预算原表，剔除政府性基金和转移性收支。",
+      "budgetRevenueWan": 37824,
+      "taxRevenueWan": 23626,
+      "nonTaxRevenueWan": 14198,
+      "budgetExpenditureWan": 156068
+    },
+    {
+      "code": 652829,
+      "year": 2024,
+      "source": "xinjiang-round183-bohu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1第二部分第1、2项收支决算表",
+      "note": "县级决算原表，2025年1至7月出现在同一报告中，两年分开处理。",
+      "budgetRevenueWan": 12925,
+      "taxRevenueWan": 6082,
+      "nonTaxRevenueWan": 6843,
+      "budgetExpenditureWan": 117015
+    }
+  ]
+}

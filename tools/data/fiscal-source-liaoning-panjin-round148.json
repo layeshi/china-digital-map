@@ -1,0 +1,63 @@
+{
+  "sources": {
+    "liaoning-round148-panjin-yearbook-2025": {
+      "title": "盘锦统计年鉴2025：分县区一般公共预算收入、支出情况",
+      "publisher": "盘锦市统计局",
+      "url": "https://panjin.gov.cn:803/uploads/govstjj/12317/20260306/5e924b7a309108621fdb1b6b230d4b0d.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 211102,
+      "year": 2024,
+      "source": "liaoning-round148-panjin-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-8、7-9，印刷页80–81（PDF第93–94页），双台子区列",
+      "budgetRevenueWan": 54054,
+      "taxRevenueWan": 47978,
+      "nonTaxRevenueWan": 6076,
+      "budgetExpenditureWan": 140442,
+      "note": "年鉴7-6表2024年全市合计1404501万元与7-8表合计一致，确认7-8、7-9为2024年分县区预算数。"
+    },
+    {
+      "code": 211103,
+      "year": 2024,
+      "source": "liaoning-round148-panjin-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-8、7-9，印刷页80–81（PDF第93–94页），兴隆台区列",
+      "budgetRevenueWan": 214116,
+      "taxRevenueWan": 171411,
+      "nonTaxRevenueWan": 42705,
+      "budgetExpenditureWan": 270250,
+      "note": "年鉴7-6表2024年全市合计1404501万元与7-8表合计一致，确认7-8、7-9为2024年分县区预算数。税收171411万元为万元级，与财政快报中税收约17.1亿元口径一致，精度更高。"
+    },
+    {
+      "code": 211104,
+      "year": 2024,
+      "source": "liaoning-round148-panjin-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7-8、7-9，印刷页80–81（PDF第93–94页），大洼区列",
+      "budgetRevenueWan": 113089,
+      "taxRevenueWan": 97618,
+      "nonTaxRevenueWan": 15471,
+      "budgetExpenditureWan": 411909,
+      "note": "年鉴7-6表2024年全市合计1404501万元与7-8表合计一致，确认7-8、7-9为2024年分县区预算数。辽滨经开区单列；7-9大洼支出411909万元，年鉴7-5历史表及财政局快报为411917万元，差8万元，待核实。"
+    },
+    {
+      "code": 211122,
+      "year": 2024,
+      "source": "liaoning-round148-panjin-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-8、7-9，印刷页80–81（PDF第93–94页），盘山县列",
+      "budgetRevenueWan": 124231,
+      "taxRevenueWan": 93816,
+      "nonTaxRevenueWan": 30415,
+      "budgetExpenditureWan": 439902,
+      "note": "年鉴7-6表2024年全市合计1404501万元与7-8表合计一致，确认7-8、7-9为2024年分县区预算数。"
+    }
+  ]
+}

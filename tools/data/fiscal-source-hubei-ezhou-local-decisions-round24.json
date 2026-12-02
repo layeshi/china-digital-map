@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "hubei-ezhou-local-decisions-lzh24-round24": {
+      "title": "梁子湖区2024年总决算",
+      "publisher": "梁子湖区财政局",
+      "url": "https://www.liangzh.gov.cn/lzhxxgk/xxgkml/czgk/bmyjs/202512/t20251203_737048.html"
+    },
+    "hubei-ezhou-local-decisions-lzh23-round24": {
+      "title": "梁子湖区2023年政府决算公开",
+      "publisher": "梁子湖区财政局",
+      "url": "https://www.liangzh.gov.cn/lzhxxgk/xxgkml/czgk/bmyjs/202608/t20260807_777202.html"
+    },
+    "hubei-ezhou-local-decisions-hr24-round24": {
+      "title": "华容区2024年政府决算公开",
+      "publisher": "华容区财政局",
+      "url": "https://www.hbhr.gov.cn/hrqxxgk/xxgkml/czgk/zfyjs/202611/t20261105_792171.html"
+    },
+    "hubei-ezhou-local-decisions-ec24-round24": {
+      "title": "鄂城区2024年政府决算公开",
+      "publisher": "鄂城区财政局",
+      "url": "https://www.echeng.gov.cn/ecqxxgk/xxgkml/czgk1/bmyjs/202610/t20261020_788051.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 420702,
+      "year": 2024,
+      "source": "hubei-ezhou-local-decisions-lzh24-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算PDF附件1第一部分及附件2-1、2-2",
+      "budgetRevenueWan": 55143,
+      "taxRevenueWan": 41517,
+      "nonTaxRevenueWan": 13626,
+      "budgetExpenditureWan": 143708,
+      "taxGrowthPct": -1.0
+    },
+    {
+      "code": 420702,
+      "year": 2023,
+      "source": "hubei-ezhou-local-decisions-lzh23-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2023年梁子湖区政府决算公开表完整》一般公共预算收入、支出表",
+      "budgetRevenueWan": 53007,
+      "taxRevenueWan": 41920,
+      "nonTaxRevenueWan": 11087,
+      "budgetExpenditureWan": 128592
+    },
+    {
+      "code": 420703,
+      "year": 2024,
+      "source": "hubei-ezhou-local-decisions-hr24-round24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算报告第一部分及决算公开表内一般公共预算收入、支出表",
+      "budgetRevenueWan": 61953,
+      "taxRevenueWan": 46037,
+      "nonTaxRevenueWan": 15916,
+      "budgetExpenditureWan": 135428
+    },
+    {
+      "code": 420704,
+      "year": 2024,
+      "source": "hubei-ezhou-local-decisions-ec24-round24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政总决算报表内一般公共预算收入、支出决算表，报告第一部分",
+      "budgetRevenueWan": 142372,
+      "taxRevenueWan": 110767,
+      "nonTaxRevenueWan": 31605,
+      "budgetExpenditureWan": 307647,
+      "note": "鄂城区财政口径。报告第一部分列鄂城区全区，临空经济区另列；这里的支出取对应的第一部分。"
+    }
+  ]
+}

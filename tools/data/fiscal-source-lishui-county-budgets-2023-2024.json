@@ -1,0 +1,227 @@
+{
+  "sources": {
+    "lishui-data-2025-17-18": {
+      "title": "《数据丽水2025》分县一般公共预算收支",
+      "publisher": "丽水市统计局、国家统计局丽水调查队",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3699/site/attach/0/c54cdc90f7c64c899e4dea408a03f102.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 331102,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 643000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。原表以“其中”项列示丽水经济开发区，莲都区数值含丽水经济开发区。",
+      "budgetExpenditureWan": 1643000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331121,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 244000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 782000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331122,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 235000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 801000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331123,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 166000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 635000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331124,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 109000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 627000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331125,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 95000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 420000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331126,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 65000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 473000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331127,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 179000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 516000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331181,
+      "year": 2023,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 125000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 641000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331102,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 611000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。原表以“其中”项列示丽水经济开发区，莲都区数值含丽水经济开发区。",
+      "budgetExpenditureWan": 1580000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331121,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 267000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 771000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331122,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 260000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 875000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331123,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 180000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 567000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331124,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 114000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 564000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331125,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 103000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 418000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331126,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 71000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 473000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331127,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 188000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 581000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331181,
+      "year": 2024,
+      "source": "lishui-data-2025-17-18",
+      "locator": "分县（市、区）主要指标（九），第十七、十八项（印刷第42页，PDF第52页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 138000,
+      "note": "来源注明丽水市财政局，指标表未列同口径税收或非税。",
+      "budgetExpenditureWan": 672000,
+      "roundingWan": 1000
+    }
+  ]
+}

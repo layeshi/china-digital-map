@@ -1,0 +1,253 @@
+{
+  "sources": {
+    "hebei-round229-ac23": {
+      "url": "https://www.anci.gov.cn/html/web/AnCiGouGouJiCaiZhengYuSuanGongKaiZhuanLan/zhengfujuesuan/1859140591443865601.html",
+      "publisher": "安次区财政局",
+      "title": "安次区2023年政府财政决算"
+    },
+    "hebei-round229-ac24": {
+      "url": "https://www.anci.gov.cn/html/web/AnCiGouGouJiCaiZhengYuSuanGongKaiZhuanLan/zhengfujuesuan/1981552559827222529.html",
+      "publisher": "安次区财政局",
+      "title": "安次区2024年政府财政决算"
+    },
+    "hebei-round229-ac25": {
+      "url": "https://www.anci.gov.cn/html/web/AnCiGouGouJiCaiZhengYuSuanGongKaiZhuanLan/zhengfujuesuan/2119618923564744705.html",
+      "publisher": "安次区财政局",
+      "title": "安次区2025年政府财政决算"
+    },
+    "hebei-round229-gy23": {
+      "url": "http://www.guangyang.gov.cn/1958006902080143362.html",
+      "publisher": "广阳区财政局",
+      "title": "广阳区2023年政府财政决算"
+    },
+    "hebei-round229-gy24": {
+      "url": "http://www.guangyang.gov.cn/1993580555597266945.html",
+      "publisher": "广阳区财政局",
+      "title": "广阳区2024年政府财政决算"
+    },
+    "hebei-round229-gy25": {
+      "url": "http://www.guangyang.gov.cn/2117828430908137474.html",
+      "publisher": "广阳区财政局",
+      "title": "广阳区2025年政府财政决算"
+    },
+    "hebei-round229-xh23": {
+      "url": "http://xxgk.xianghe.gov.cn:8088/index.do?templet=content_new&id=%7BBFA7FFA1-0000-0000-753B-490E0000000A%7D",
+      "publisher": "香河县财政局",
+      "title": "香河县2023年政府财政决算"
+    },
+    "hebei-round229-xh24": {
+      "url": "http://xxgk.xianghe.gov.cn:8088/index.do?templet=content_new&id=%7BBFA7FFA1-0000-0000-6AA9-08F80000000E%7D",
+      "publisher": "香河县财政局",
+      "title": "香河县2024年政府财政决算"
+    },
+    "hebei-round229-xh25": {
+      "url": "http://xxgk.xianghe.gov.cn:8088/index.do?templet=content_new&id=%7BBFA7FFA1-FFFF-FFFF-C323-A92500000005%7D",
+      "publisher": "香河县财政局",
+      "title": "香河县2025年政府财政决算"
+    },
+    "hebei-round229-wa23": {
+      "url": "http://www.wenan.gov.cn:8080/xxgk/article/93385200000002250",
+      "publisher": "文安县财政局",
+      "title": "文安县2023年政府财政决算"
+    },
+    "hebei-round229-wa24": {
+      "url": "http://www.wenan.gov.cn:8080/xxgk/article/93385200000002962",
+      "publisher": "文安县财政局",
+      "title": "文安县2024年政府财政决算"
+    },
+    "hebei-round229-sh24": {
+      "url": "https://xxgk.san-he.gov.cn/Contentx?articleid=17513086463501312",
+      "publisher": "三河市统计局",
+      "title": "三河市2024年1–12月月报"
+    },
+    "hebei-round229-sh25": {
+      "url": "https://xxgk.san-he.gov.cn/Contentx?articleid=17734986400965632",
+      "publisher": "三河市统计局",
+      "title": "三河市2025年1–12月月报"
+    }
+  },
+  "rows": [
+    {
+      "code": 131002,
+      "year": 2023,
+      "source": "hebei-round229-ac23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府决算报表及说明》PDF第5、6页，一般公共预算收入和支出决算表",
+      "note": "区财政范围，市属开发区、临空区单列，财税地理边界待核。原表扫描页复核，财政决算报告确认收支。",
+      "budgetRevenueWan": 142686,
+      "taxRevenueWan": 104540,
+      "nonTaxRevenueWan": 38146,
+      "budgetExpenditureWan": 325330
+    },
+    {
+      "code": 131002,
+      "year": 2024,
+      "source": "hebei-round229-ac24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府决算报表及说明》PDF第5、7页，一般公共预算收入和支出决算表",
+      "note": "区财政范围，市属开发区、临空区单列，财税地理边界待核。",
+      "budgetRevenueWan": 139829,
+      "taxRevenueWan": 84386,
+      "nonTaxRevenueWan": 55443,
+      "budgetExpenditureWan": 329942
+    },
+    {
+      "code": 131002,
+      "year": 2025,
+      "source": "hebei-round229-ac25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府决算报表及说明》PDF第5、6页，一般公共预算收入和支出决算表",
+      "note": "区财政范围，市属开发区、临空区单列，财税地理边界待核。",
+      "budgetRevenueWan": 98753,
+      "taxRevenueWan": 92208,
+      "nonTaxRevenueWan": 6545,
+      "budgetExpenditureWan": 335050
+    },
+    {
+      "code": 131003,
+      "year": 2023,
+      "source": "hebei-round229-gy23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《总决算公开表》PDF第1、2页，§1、§2",
+      "note": "区财政范围，市属开发区、临空区单列，财税地理边界待核。",
+      "budgetRevenueWan": 271035,
+      "taxRevenueWan": 244118,
+      "nonTaxRevenueWan": 26917,
+      "budgetExpenditureWan": 265852
+    },
+    {
+      "code": 131003,
+      "year": 2024,
+      "source": "hebei-round229-gy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《总决算公开表》PDF第1、2页，§1、§2",
+      "note": "区财政范围，市属开发区、临空区单列，财税地理边界待核。",
+      "budgetRevenueWan": 285907,
+      "taxRevenueWan": 254810,
+      "nonTaxRevenueWan": 31097,
+      "budgetExpenditureWan": 257807
+    },
+    {
+      "code": 131003,
+      "year": 2025,
+      "source": "hebei-round229-gy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《总决算公开表》PDF第1、2页，§1、§2",
+      "note": "区财政范围，市属开发区、临空区单列，财税地理边界待核。",
+      "budgetRevenueWan": 308292,
+      "taxRevenueWan": 224067,
+      "nonTaxRevenueWan": 84225,
+      "budgetExpenditureWan": 302708
+    },
+    {
+      "code": 131024,
+      "year": 2023,
+      "source": "hebei-round229-xh23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《总决算报表及说明》PDF第4、5页，第一部分§1、§2",
+      "note": "政府决算报表标注县本级财政。",
+      "budgetRevenueWan": 322301,
+      "taxRevenueWan": 138468,
+      "nonTaxRevenueWan": 183833,
+      "budgetExpenditureWan": 497008
+    },
+    {
+      "code": 131024,
+      "year": 2024,
+      "source": "hebei-round229-xh24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《总决算报表及说明》PDF第4、5页，第一部分§1、§2",
+      "note": "政府决算报表标注县本级财政。同比栏与前一年原决算金额的直接比较不同，采用本年绝对额。",
+      "budgetRevenueWan": 325016,
+      "taxRevenueWan": 132884,
+      "nonTaxRevenueWan": 192132,
+      "budgetExpenditureWan": 535369
+    },
+    {
+      "code": 131024,
+      "year": 2025,
+      "source": "hebei-round229-xh25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《总决算报表及说明》PDF第5、6页，第一部分§1、§2",
+      "note": "政府决算报表标注县本级财政。同比栏与前一年原决算金额的直接比较不同，采用本年绝对额。",
+      "budgetRevenueWan": 331673,
+      "taxRevenueWan": 149407,
+      "nonTaxRevenueWan": 182266,
+      "budgetExpenditureWan": 534012
+    },
+    {
+      "code": 131026,
+      "year": 2023,
+      "source": "hebei-round229-wa23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《文安县政府决算公开及有关情况说明》PDF第4、5页，表1、2",
+      "note": "文安县政府财政总决算范围。",
+      "budgetRevenueWan": 200295,
+      "taxRevenueWan": 111148,
+      "nonTaxRevenueWan": 89147,
+      "budgetExpenditureWan": 432550
+    },
+    {
+      "code": 131026,
+      "year": 2024,
+      "source": "hebei-round229-wa24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《文安县政府决算公开及有关情况说明》PDF第4、5页，表1、2",
+      "note": "文安县政府财政总决算范围。",
+      "budgetRevenueWan": 182632,
+      "taxRevenueWan": 101577,
+      "nonTaxRevenueWan": 81055,
+      "budgetExpenditureWan": 576503
+    },
+    {
+      "code": 131082,
+      "year": 2023,
+      "source": "hebei-round229-sh24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "统计局全年月报 PDF第13、14、16页，印刷页4、5、7",
+      "note": "三河全市财政统计范围，月报分地区表列燕郊高新区。2024年全年月报的上年同期列。",
+      "budgetRevenueWan": 548945,
+      "taxRevenueWan": 386231,
+      "nonTaxRevenueWan": 162714,
+      "budgetExpenditureWan": 864820
+    },
+    {
+      "code": 131082,
+      "year": 2024,
+      "source": "hebei-round229-sh24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "统计局全年月报 PDF第13、14、16页，印刷页4、5、7",
+      "note": "三河全市财政统计范围，月报分地区表列燕郊高新区。本年1–12月完成列。金额与统计公报披露的取整值一致。",
+      "budgetRevenueWan": 470684,
+      "taxRevenueWan": 316753,
+      "nonTaxRevenueWan": 153931,
+      "budgetExpenditureWan": 770290
+    },
+    {
+      "code": 131082,
+      "year": 2025,
+      "source": "hebei-round229-sh25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "统计局全年月报 PDF第13、14、16页，印刷页4、5、7",
+      "note": "三河全市财政统计范围，月报分地区表列燕郊高新区。本年1–12月完成列。金额与统计公报披露的取整值一致。",
+      "budgetRevenueWan": 471920,
+      "taxRevenueWan": 326721,
+      "nonTaxRevenueWan": 145199,
+      "budgetExpenditureWan": 777759
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "sources": {
+    "sichuan-round200-ziliujing-2024": {
+      "title": "自流井区2024年财政决算公开",
+      "publisher": "自流井区财政局",
+      "url": "https://www.zlj.gov.cn/zljqrmzf/c00065/pc/content/1976857375208775680/content_1976857375208775680.html"
+    },
+    "sichuan-round200-ziliujing-2025": {
+      "title": "自流井区2025年财政决算公开",
+      "publisher": "自流井区财政局",
+      "url": "https://www.zlj.gov.cn/zljqrmzf/c00065/pc/content/2119732237802881024/content_2119732237802881024.html"
+    },
+    "sichuan-round200-gongjing-2024": {
+      "title": "贡井区2024年财政决算公开",
+      "publisher": "贡井区财政局",
+      "url": "https://www.gj.gov.cn/gjqrmzf/c00107/pc/content/2017156414055538688/content_2017156414055538688.html"
+    },
+    "sichuan-round200-daan-2024": {
+      "title": "大安区2024年财政决算公开",
+      "publisher": "大安区财政局",
+      "url": "https://www.zgda.gov.cn/daqrmzf/c00107/pc/content/1976539054500356096/content_1976539054500356096.html"
+    },
+    "sichuan-round200-yantan-2024": {
+      "title": "沿滩区2024年财政决算公开",
+      "publisher": "沿滩区财政局",
+      "url": "https://www.zgyt.gov.cn/ytqrmzf/c00081/pc/content/1972842472210833408/content_1972842472210833408.html"
+    },
+    "sichuan-round200-rongxian-2024": {
+      "title": "荣县2024年财政决算公开",
+      "publisher": "荣县财政局",
+      "url": "https://www.rongzhou.gov.cn/rxrmzf/c00186/pc/content/1963524858561044480/content_1963524858561044480.html"
+    },
+    "sichuan-round200-fushun-2023": {
+      "title": "富顺县2023年财政决算公开",
+      "publisher": "富顺县财政局",
+      "url": "https://www.fsxzf.gov.cn/fsxrmzf/c00213/pc/content/1930193986374213632/content_1930193986374213632.html"
+    },
+    "sichuan-round200-fushun-2024": {
+      "title": "富顺县2024年财政决算公开",
+      "publisher": "富顺县财政局",
+      "url": "https://www.fsxzf.gov.cn/fsxrmzf/c00213/pc/content/1980913666914918400/content_1980913666914918400.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 510302,
+      "year": 2023,
+      "source": "sichuan-round200-ziliujing-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年决算报表（1-46）》表1、2的2023年决算列",
+      "note": "采用区级合并镇街收支，高新区单列。2024年决算另列区本级支出170541万元。",
+      "budgetRevenueWan": 90201,
+      "taxRevenueWan": 40213,
+      "budgetExpenditureWan": 172730,
+      "nonTaxRevenueWan": 49988
+    },
+    {
+      "code": 510302,
+      "year": 2024,
+      "source": "sichuan-round200-ziliujing-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年决算报表（1-46）》表1、2的2024年决算列",
+      "note": "采用区级合并镇街收支，高新区单列。2024年决算另列区本级支出170541万元。",
+      "budgetRevenueWan": 82698,
+      "taxRevenueWan": 40080,
+      "budgetExpenditureWan": 175918,
+      "nonTaxRevenueWan": 42618
+    },
+    {
+      "code": 510302,
+      "year": 2025,
+      "source": "sichuan-round200-ziliujing-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算报告第一部分及第三部分收入质量段",
+      "note": "按区财政合并镇街收支；非税为同一决算报告的收入总量扣税额，高新区单列。",
+      "budgetRevenueWan": 74238,
+      "taxRevenueWan": 56785,
+      "budgetExpenditureWan": 176398,
+      "nonTaxRevenueWan": 17453
+    },
+    {
+      "code": 510303,
+      "year": 2024,
+      "source": "sichuan-round200-gongjing-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报表表1、2、3",
+      "note": "按全区一般公共预算决算。",
+      "budgetRevenueWan": 47565,
+      "taxRevenueWan": 23616,
+      "budgetExpenditureWan": 228257,
+      "nonTaxRevenueWan": 23949
+    },
+    {
+      "code": 510303,
+      "year": 2024,
+      "source": "sichuan-round200-gongjing-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算报表表4、5及区本级收支决算平衡表",
+      "note": "按区本级一般公共预算收支，与全区支出分列。",
+      "budgetRevenueWan": 47565,
+      "taxRevenueWan": 23616,
+      "budgetExpenditureWan": 206784,
+      "nonTaxRevenueWan": 23949
+    },
+    {
+      "code": 510304,
+      "year": 2024,
+      "source": "sichuan-round200-daan-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件压缩包表1及报告第1页全区决算部分",
+      "note": "按全区一般公共预算决算。报告区本级支出另列217324万元。",
+      "budgetRevenueWan": 65965,
+      "taxRevenueWan": 24163,
+      "budgetExpenditureWan": 232614,
+      "nonTaxRevenueWan": 41802
+    },
+    {
+      "code": 510311,
+      "year": 2023,
+      "source": "sichuan-round200-yantan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算压缩包附件2、3的2023年决算数列",
+      "note": "采用区财政合并乡镇收支。高新区片区财政归属待核，2024年原表另列区本级支出220043万元。",
+      "budgetRevenueWan": 70191,
+      "taxRevenueWan": 23131,
+      "budgetExpenditureWan": 255065,
+      "nonTaxRevenueWan": 47060
+    },
+    {
+      "code": 510311,
+      "year": 2024,
+      "source": "sichuan-round200-yantan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算压缩包附件2、3的2024年决算数列",
+      "note": "采用区财政合并乡镇收支。高新区片区财政归属待核，2024年原表另列区本级支出220043万元。",
+      "budgetRevenueWan": 81496,
+      "taxRevenueWan": 27538,
+      "budgetExpenditureWan": 249596,
+      "nonTaxRevenueWan": 53958
+    },
+    {
+      "code": 510321,
+      "year": 2023,
+      "source": "sichuan-round200-rongxian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算压缩包附件2、3的2023年决算数列",
+      "note": "全县一般公共预算，县本级另列。",
+      "budgetRevenueWan": 88274,
+      "taxRevenueWan": 36633,
+      "budgetExpenditureWan": 418596,
+      "nonTaxRevenueWan": 51641
+    },
+    {
+      "code": 510321,
+      "year": 2024,
+      "source": "sichuan-round200-rongxian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算压缩包附件2、3的2024年决算数列",
+      "note": "全县一般公共预算，县本级另列。",
+      "budgetRevenueWan": 101212,
+      "taxRevenueWan": 33902,
+      "budgetExpenditureWan": 446219,
+      "nonTaxRevenueWan": 67310
+    },
+    {
+      "code": 510321,
+      "year": 2024,
+      "source": "sichuan-round200-rongxian-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算压缩包附件5、7",
+      "note": "取县本级一般公共预算收支决算。",
+      "budgetRevenueWan": 101212,
+      "taxRevenueWan": 33902,
+      "budgetExpenditureWan": 409733,
+      "nonTaxRevenueWan": 67310
+    },
+    {
+      "code": 510322,
+      "year": 2023,
+      "source": "sichuan-round200-fushun-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "当年决算工作簿附件3、5",
+      "note": "用2023年全县原决算；2024年附表的比较数据口径有变化。",
+      "budgetRevenueWan": 154036,
+      "taxRevenueWan": 70065,
+      "budgetExpenditureWan": 559603,
+      "nonTaxRevenueWan": 83971
+    },
+    {
+      "code": 510322,
+      "year": 2023,
+      "source": "sichuan-round200-fushun-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "当年决算工作簿附件6、9",
+      "note": "取县本级一般公共预算收支。",
+      "budgetRevenueWan": 154036,
+      "taxRevenueWan": 70065,
+      "budgetExpenditureWan": 507628,
+      "nonTaxRevenueWan": 83971
+    },
+    {
+      "code": 510322,
+      "year": 2024,
+      "source": "sichuan-round200-fushun-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算工作簿附件3 D4、D22、D31及附件5 B4、D4",
+      "note": "全县决算。县本级支出在报告与本级收支平衡表中不一致，待进一步核实。",
+      "budgetRevenueWan": 160994,
+      "taxRevenueWan": 64875,
+      "budgetExpenditureWan": 586719,
+      "nonTaxRevenueWan": 96119
+    }
+  ]
+}

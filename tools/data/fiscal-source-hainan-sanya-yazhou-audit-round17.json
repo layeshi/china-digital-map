@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "hainan-sanya-yazhou-2024-local-audit": {
+      "title": "崖州区2024年度区本级政府预算执行情况和决算草案审计报告",
+      "publisher": "三亚市崖州区审计局",
+      "url": "https://yz.sanya.gov.cn/yzqsjjsite/bmwjxx/202508/8ecf8fc6f1bd4800aeda84d975dad6c2.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 460205,
+      "year": 2024,
+      "source": "hainan-sanya-yazhou-2024-local-audit",
+      "locator": "第一部分“2024年度全区财政预算及执行基本情况”第2、6项",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 79484,
+      "taxRevenueWan": 76341,
+      "budgetExpenditureWan": 123575,
+      "taxGrowthPct": 10.6,
+      "note": "采用区审计局公布的全年实际税收及全区地方预算收支科目。报告税收占比另以含转移收入的总收入为分母。"
+    },
+    {
+      "code": 460205,
+      "year": 2023,
+      "source": "hainan-sanya-yazhou-2024-local-audit",
+      "locator": "第一部分“2024年度全区财政预算及执行基本情况”第6项的上年对照",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "taxRevenueWan": 69025,
+      "note": "同一审计报告作为2024年实际税收同比依据的上年金额。"
+    }
+  ]
+}

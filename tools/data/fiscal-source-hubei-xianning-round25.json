@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hubei-xianan-statistical-bulletin-2024": {
+      "title": "2024年咸安区国民经济和社会发展统计公报",
+      "publisher": "咸安区统计局",
+      "url": "http://www.xianan.gov.cn/xxgk/xxgkml/tjsj/202504/t20250402_3958301.shtml"
+    },
+    "hubei-tongcheng-fiscal-final-2024": {
+      "title": "2024年通城县政府决算公开",
+      "publisher": "通城县财政局",
+      "url": "http://www.zgtc.gov.cn/xxgk/xxgkml/czzj/zfczjs/202510/t20251023_4088983.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 421202,
+      "year": 2024,
+      "source": "hubei-xianan-statistical-bulletin-2024",
+      "locator": "统计公报财政章节的地方公共财政预算收支和税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 167554,
+      "taxRevenueWan": 95586,
+      "budgetExpenditureWan": 581505,
+      "taxGrowthPct": -2.1,
+      "note": "保留区统计公报口径，咸宁统计年鉴将高新区列为市本级子项。"
+    },
+    {
+      "code": 421222,
+      "year": 2024,
+      "source": "hubei-tongcheng-fiscal-final-2024",
+      "locator": "财政决算公开正文第一部分一般公共预算收支决算，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 100175,
+      "taxRevenueWan": 65314,
+      "nonTaxRevenueWan": 34861,
+      "budgetExpenditureWan": 490129,
+      "taxGrowthPct": 6.5
+    }
+  ]
+}

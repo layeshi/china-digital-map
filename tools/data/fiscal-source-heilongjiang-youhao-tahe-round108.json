@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "heilongjiang-round108-youhao": {
+      "title": "2024年友好区政府财政决算公开",
+      "publisher": "友好区财政局",
+      "url": "https://www.yhq.gov.cn/yhqrmzf/c100086/202510/413311.shtml"
+    },
+    "heilongjiang-round108-tahe": {
+      "title": "2024年塔河县政府财政决算公开",
+      "publisher": "塔河县财政局",
+      "url": "https://www.dxalth.gov.cn/dxalth/c100935/202511/c13_323449.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230719,
+      "year": 2024,
+      "source": "heilongjiang-round108-youhao",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件3表2.3、2.4，PDF第19、20页，2024年决算数列",
+      "budgetRevenueWan": 2091,
+      "taxRevenueWan": 1670,
+      "nonTaxRevenueWan": 421,
+      "budgetExpenditureWan": 92003,
+      "note": "区本级财政决算，页面附人大批准决算草案的决议。"
+    },
+    {
+      "code": 230719,
+      "year": 2023,
+      "source": "heilongjiang-round108-youhao",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年财政决算附件3表2.3、2.4，PDF第19、20页，上年决算数列",
+      "budgetRevenueWan": 3021,
+      "taxRevenueWan": 1400,
+      "nonTaxRevenueWan": 1621,
+      "budgetExpenditureWan": 77205,
+      "note": "同一政府财政范围的2023年决算对照列。"
+    },
+    {
+      "code": 232722,
+      "year": 2024,
+      "source": "heilongjiang-round108-tahe",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府财政决算表2.3扫描图PDF第12页，表2.4第13–14页；县本级财政报告第4–5页",
+      "budgetRevenueWan": 9789,
+      "taxRevenueWan": 5047,
+      "nonTaxRevenueWan": 4742,
+      "budgetExpenditureWan": 154034,
+      "note": "报告称县本级决算草案；收入表逐项视核，收支、税收、非税与报告一致，最终批复待核。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "anhui-round286-qc2023": {
+      "url": "https://www.bzqc.gov.cn/OpennessContent/show/2694111.html",
+      "publisher": "亳州市谯城区财政局",
+      "title": "亳州市谯城区2023年政府决算表及说明"
+    },
+    "anhui-round286-qc2024": {
+      "url": "https://www.bzqc.gov.cn/OpennessContent/show/2876961.html",
+      "publisher": "亳州市谯城区财政局",
+      "title": "亳州市谯城区2024年政府决算表及说明"
+    },
+    "anhui-round286-qc2025": {
+      "url": "https://www.bzqc.gov.cn/OpennessContent/show/3012075.html",
+      "publisher": "亳州市谯城区财政局",
+      "title": "亳州市谯城区2025年政府决算表及说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 341602,
+      "year": 2023,
+      "source": "anhui-round286-qc2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件收入决算首表及区级一般公共预算支出决算表",
+      "note": "报告将收入表的本地一般公共预算收入列为区级财力，支出取区级功能分类合计。政府报告另有全区汇总支出，亳州高新区及亳芜产业园与谯城区的合并财政边界待核。",
+      "taxRevenueWan": 170651,
+      "nonTaxRevenueWan": 152221,
+      "budgetRevenueWan": 322872,
+      "budgetExpenditureWan": 696066
+    },
+    {
+      "code": 341602,
+      "year": 2024,
+      "source": "anhui-round286-qc2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件收入决算首表及区级一般公共预算支出决算表",
+      "note": "报告将收入表的本地一般公共预算收入列为区级财力，支出取区级功能分类合计。政府报告另有全区汇总支出，亳州高新区及亳芜产业园与谯城区的合并财政边界待核。",
+      "taxRevenueWan": 153078,
+      "nonTaxRevenueWan": 171205,
+      "budgetRevenueWan": 324283,
+      "budgetExpenditureWan": 687973
+    },
+    {
+      "code": 341602,
+      "year": 2025,
+      "source": "anhui-round286-qc2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第1—2、17页，收入表及区级支出表合计",
+      "note": "报告将收入表的本地一般公共预算收入列为区级财力，支出取区级功能分类合计。政府报告另有全区汇总支出，亳州高新区及亳芜产业园与谯城区的合并财政边界待核。",
+      "taxRevenueWan": 141191,
+      "nonTaxRevenueWan": 193346,
+      "budgetRevenueWan": 334537,
+      "budgetExpenditureWan": 681794
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "zhejiang-round132-dongyang": {
+      "title": "东阳市2024年一般公共预算收入及支出执行情况",
+      "publisher": "东阳市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3557/site/attach/0/e9f2e62661374ef2b6954a8e7114ab5a.pdf"
+    },
+    "henan-round132-xiuwu": {
+      "title": "修武县2024年财政预算执行情况及2025年财政收支预算草案",
+      "publisher": "修武县财政局",
+      "url": "https://oss.jiaozuo.gov.cn/jiaozuo_xiuwu/sitesources/xwxrmzf/upload/202504/20250401091315685.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330783,
+      "year": 2024,
+      "source": "zhejiang-round132-dongyang",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "一般执01表、02表，PDF第1–2页，2024年执行列",
+      "budgetRevenueWan": 813286,
+      "taxRevenueWan": 642385,
+      "nonTaxRevenueWan": 170901,
+      "budgetExpenditureWan": 1227341,
+      "note": "全市财政执行口径；另有市本级支出表，未与全市收入混用。"
+    },
+    {
+      "code": 330783,
+      "year": 2023,
+      "source": "zhejiang-round132-dongyang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般执01表、02表，PDF第1–2页，2023年决算列",
+      "budgetRevenueWan": 873399,
+      "taxRevenueWan": 737804,
+      "nonTaxRevenueWan": 135595,
+      "budgetExpenditureWan": 1128523,
+      "note": "全市2023年决算对照。"
+    },
+    {
+      "code": 410821,
+      "year": 2024,
+      "source": "henan-round132-xiuwu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全县一般公共预算收入、支出执行情况表，PDF第5、9页，累计完成数列",
+      "budgetRevenueWan": 66955,
+      "taxRevenueWan": 54469,
+      "nonTaxRevenueWan": 12486,
+      "budgetExpenditureWan": 282733,
+      "note": "全县全年财政执行数；收支、税收和非税来自同一份报告。"
+    },
+    {
+      "code": 410821,
+      "year": 2023,
+      "source": "henan-round132-xiuwu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全县一般公共预算收入、支出执行情况表，PDF第5、9页，上年同期数列",
+      "budgetRevenueWan": 79475,
+      "taxRevenueWan": 59320,
+      "nonTaxRevenueWan": 20155,
+      "budgetExpenditureWan": 202673,
+      "note": "全县财政上年同期全年执行数。"
+    }
+  ]
+}

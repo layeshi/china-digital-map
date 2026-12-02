@@ -1,0 +1,90 @@
+{
+  "sources": {
+    "xinjiang-round182-bole": {
+      "title": "博乐市2024年政府决算公开",
+      "publisher": "博乐市财政局",
+      "url": "https://www.xjbl.gov.cn/xjbl/c126560/202509/68855123ea1845139f3853a7de7de70c.shtml"
+    },
+    "xinjiang-round182-alashankou": {
+      "title": "阿拉山口市2024年政府决算公开",
+      "publisher": "阿拉山口市财政局",
+      "url": "https://www.alsk.gov.cn/alsk/c130078/202509/59004c6f9d88435e84e64999e8373827.shtml"
+    },
+    "xinjiang-round182-jinghe": {
+      "title": "精河县2024年政府决算公开",
+      "publisher": "精河县财政局",
+      "url": "https://www.xjjh.gov.cn/xjjh/c127772/202509/7503524faa9b4338a75cbef9356c1e55.shtml"
+    },
+    "xinjiang-round182-wenquan": {
+      "title": "温泉县2024年政府决算公开",
+      "publisher": "温泉县财政局",
+      "url": "https://www.xjwq.gov.cn/xjwq/c131876/202509/698871b79bee4e659169b195431e8a13.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 652701,
+      "year": 2024,
+      "source": "xinjiang-round182-bole",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第24、35、47、90页",
+      "note": "2024年赛里木湖风景名胜区管委会管理级次上划自治州本级，市决算按当年财政管理范围收录。",
+      "budgetRevenueWan": 192978,
+      "taxRevenueWan": 84028,
+      "nonTaxRevenueWan": 108950,
+      "budgetExpenditureWan": 538998
+    },
+    {
+      "code": 652702,
+      "year": 2024,
+      "source": "xinjiang-round182-alashankou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第23、29、37、71页",
+      "note": "市级一般公共预算收支决算原表。",
+      "budgetRevenueWan": 132083,
+      "taxRevenueWan": 71573,
+      "nonTaxRevenueWan": 60510,
+      "budgetExpenditureWan": 231376
+    },
+    {
+      "code": 652722,
+      "year": 2024,
+      "source": "xinjiang-round182-jinghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第26、37、49、105页",
+      "note": "采用县级一般公共预算决算原表。报告涉及部分债务管理上划，收支取同一县级表。",
+      "budgetRevenueWan": 95748,
+      "taxRevenueWan": 39849,
+      "nonTaxRevenueWan": 55899,
+      "budgetExpenditureWan": 365864
+    },
+    {
+      "code": 652723,
+      "year": 2024,
+      "source": "xinjiang-round182-wenquan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第22、29、37、71页",
+      "note": "取县级一般公共预算决算原表。",
+      "budgetRevenueWan": 30284,
+      "taxRevenueWan": 11343,
+      "nonTaxRevenueWan": 18941,
+      "budgetExpenditureWan": 230362
+    },
+    {
+      "code": 652723,
+      "year": 2023,
+      "source": "xinjiang-round182-wenquan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年决算PDF第5、6页报告一般公共预算收入决算情况",
+      "note": "用2024年税收及非税金额和报告明确的同比增减金额还原，收入取两项之和。2023年支出未核万元级原数。",
+      "budgetRevenueWan": 27277,
+      "taxRevenueWan": 11430,
+      "nonTaxRevenueWan": 15847
+    }
+  ]
+}

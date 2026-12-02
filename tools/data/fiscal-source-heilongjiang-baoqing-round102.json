@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round102-baoqing": {
+      "title": "2024年宝清县政府决算公开",
+      "publisher": "宝清县财政局",
+      "url": "https://www.hlbaoqing.gov.cn/bq/2024js/202510/c07_236608.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230523,
+      "year": 2024,
+      "source": "heilongjiang-round102-baoqing",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3第21–22页、表2.4第23页，决算数列",
+      "budgetRevenueWan": 112797,
+      "taxRevenueWan": 58693,
+      "nonTaxRevenueWan": 54104,
+      "budgetExpenditureWan": 517695,
+      "note": "报告称县级预算收入；收入、支出与同份报告一致，按政府财政范围保守收录。"
+    }
+  ]
+}

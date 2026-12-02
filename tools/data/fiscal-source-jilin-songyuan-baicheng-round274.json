@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "jilin-round274-nj23": {
+      "url": "http://xxgk.ningjiang.gov.cn/czyjs/202408/t20240819_533468.html",
+      "publisher": "松原市宁江区人民政府",
+      "title": "2023年松原市宁江区政府财政决算"
+    },
+    "jilin-round274-nj24": {
+      "url": "http://xxgk.ningjiang.gov.cn/czyjs/202508/t20250825_556670.html",
+      "publisher": "松原市宁江区人民政府",
+      "title": "2024年松原市宁江区政府财政决算"
+    },
+    "jilin-round274-nj25": {
+      "url": "http://xxgk.ningjiang.gov.cn/czyjs/202608/t20260819_577309.html",
+      "publisher": "松原市宁江区人民政府",
+      "title": "2025年松原市宁江区政府财政决算"
+    },
+    "jilin-round274-tb23": {
+      "url": "http://www.taobei.gov.cn/xxgk/czxx/czyjs/202408/t20240807_996847.html",
+      "publisher": "白城市洮北区人民政府",
+      "title": "2023年白城市洮北区政府财政决算"
+    },
+    "jilin-round274-tb24": {
+      "url": "http://www.taobei.gov.cn/xxgk/czxx/czyjs/202509/t20250930_1022177.html",
+      "publisher": "白城市洮北区人民政府",
+      "title": "2024年白城市洮北区政府财政决算"
+    },
+    "jilin-round274-tb25": {
+      "url": "http://www.taobei.gov.cn/xxgk/czxx/czyjs/202609/t20260909_1042349.html",
+      "publisher": "白城市洮北区人民政府",
+      "title": "2025年白城市洮北区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220702,
+      "year": 2023,
+      "source": "jilin-round274-nj23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "本级政府决算目录第7至9项收入、支出及本级支出决算表",
+      "note": "区本级。政府报告和2023年决算工作簿一致。2024年报告使用不同的上年比较基数，保留当年正式决算。",
+      "budgetRevenueWan": 38457,
+      "taxRevenueWan": 30982,
+      "nonTaxRevenueWan": 7475,
+      "budgetExpenditureWan": 217574
+    },
+    {
+      "code": 220702,
+      "year": 2024,
+      "source": "jilin-round274-nj24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "本级政府决算目录第7至9项收入、支出及本级支出决算表和政府决算报告第一部分",
+      "note": "区本级。第8项地方性支出小计及第9项本级支出同为226177万元，排除上解、调节基金和结转等后的当年支出。报告列含上述项目的支出总计304115万元。",
+      "budgetRevenueWan": 42441,
+      "taxRevenueWan": 32248,
+      "nonTaxRevenueWan": 10193,
+      "budgetExpenditureWan": 226177
+    },
+    {
+      "code": 220702,
+      "year": 2025,
+      "source": "jilin-round274-nj25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "本级政府决算目录第7至9项收入、支出及本级支出决算表",
+      "note": "区本级。收入分项与总表核对，本级支出表和一般公共预算支出表同额。",
+      "budgetRevenueWan": 36475,
+      "taxRevenueWan": 25370,
+      "nonTaxRevenueWan": 11105,
+      "budgetExpenditureWan": 204727
+    },
+    {
+      "code": 220802,
+      "year": 2023,
+      "source": "jilin-round274-tb23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算公开附件，一般公共预算收入决算明细表及支出决算功能分类明细表，决算数",
+      "note": "区政府财政，支出明细表和本级支出表同额。",
+      "budgetRevenueWan": 18239,
+      "taxRevenueWan": 10516,
+      "nonTaxRevenueWan": 7723,
+      "budgetExpenditureWan": 268839
+    },
+    {
+      "code": 220802,
+      "year": 2024,
+      "source": "jilin-round274-tb24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算公开附件，一般公共预算收入决算明细表及支出决算功能分类明细表，决算数及政府决算报告",
+      "note": "区政府财政，报告同额，本级支出表与区政府一般公共预算支出同额。白城经开区财政与行政区合并范围待核。",
+      "budgetRevenueWan": 19634,
+      "taxRevenueWan": 10805,
+      "nonTaxRevenueWan": 8829,
+      "budgetExpenditureWan": 305044
+    },
+    {
+      "code": 220802,
+      "year": 2025,
+      "source": "jilin-round274-tb25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算公开附件，一般公共预算收入决算明细表及支出决算功能分类明细表，决算数",
+      "note": "区政府财政，同年度收入分项、收入和支出均取原表实际数。",
+      "budgetRevenueWan": 30026,
+      "taxRevenueWan": 10600,
+      "nonTaxRevenueWan": 19426,
+      "budgetExpenditureWan": 371525
+    }
+  ]
+}

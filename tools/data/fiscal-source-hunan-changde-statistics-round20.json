@@ -1,0 +1,148 @@
+{
+  "sources": {
+    "changde-wuling-stat-2024": {
+      "title": "武陵区2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950139051.html"
+    },
+    "changde-dingcheng-stat-2024": {
+      "title": "鼎城区2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950139181.html"
+    },
+    "changde-anxiang-stat-2024": {
+      "title": "安乡县2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950141901.html"
+    },
+    "changde-hanshou-stat-2024": {
+      "title": "汉寿县2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950139571.html"
+    },
+    "changde-linli-stat-2024": {
+      "title": "临澧县2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950143731.html"
+    },
+    "changde-taoyuan-stat-2024": {
+      "title": "桃源县2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950142931.html"
+    },
+    "changde-shimen-stat-2024": {
+      "title": "石门县2024年国民经济和社会发展统计公报",
+      "publisher": "常德市统计局",
+      "url": "https://tjj.changde.gov.cn/zwgk/public/6617368/2950144561.html"
+    },
+    "changde-lixian-final-2024": {
+      "title": "2024年澧县财政总决算公开",
+      "publisher": "澧县财政局",
+      "url": "https://www.li-xian.gov.cn/zwgk/public/6616363/3322161201.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 430702,
+      "year": 2024,
+      "source": "changde-wuling-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 90000,
+      "taxRevenueWan": 53000,
+      "roundingWan": 1000,
+      "budgetExpenditureWan": 283000
+    },
+    {
+      "code": 430703,
+      "year": 2024,
+      "source": "changde-dingcheng-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 212000,
+      "taxRevenueWan": 68000,
+      "roundingWan": 1000,
+      "taxGrowthPct": -4.2,
+      "budgetExpenditureWan": 651000
+    },
+    {
+      "code": 430721,
+      "year": 2024,
+      "source": "changde-anxiang-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 40299,
+      "taxRevenueWan": 23016,
+      "taxGrowthPct": -11.5,
+      "nonTaxRevenueWan": 17283,
+      "budgetExpenditureWan": 396543
+    },
+    {
+      "code": 430722,
+      "year": 2024,
+      "source": "changde-hanshou-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 137100,
+      "taxRevenueWan": 54000,
+      "roundingWan": 1000,
+      "nonTaxRevenueWan": 83100,
+      "budgetExpenditureWan": 645000
+    },
+    {
+      "code": 430724,
+      "year": 2024,
+      "source": "changde-linli-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 55959,
+      "taxRevenueWan": 36639,
+      "taxGrowthPct": -13.9,
+      "budgetExpenditureWan": 423975
+    },
+    {
+      "code": 430725,
+      "year": 2024,
+      "source": "changde-taoyuan-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 148000,
+      "taxRevenueWan": 71000,
+      "roundingWan": 1000,
+      "taxGrowthPct": -17.7,
+      "nonTaxRevenueWan": 77000,
+      "budgetExpenditureWan": 764000
+    },
+    {
+      "code": 430726,
+      "year": 2024,
+      "source": "changde-shimen-stat-2024",
+      "locator": "公报财政小节，地方一般公共预算收支和地方税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 124700,
+      "taxRevenueWan": 55900,
+      "roundingWan": 100,
+      "taxGrowthPct": -12.5,
+      "budgetExpenditureWan": 569800
+    },
+    {
+      "code": 430723,
+      "year": 2024,
+      "source": "changde-lixian-final-2024",
+      "locator": "《2024年澧县决算公开表格》一般公共预算收入、地方收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 147025,
+      "taxRevenueWan": 45004,
+      "nonTaxRevenueWan": 102021,
+      "budgetExpenditureWan": 696159
+    }
+  ]
+}

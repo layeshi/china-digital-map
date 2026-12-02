@@ -1,0 +1,166 @@
+{
+  "sources": {
+    "heilongjiang-round264-xx23": {
+      "url": "https://www.hljxinxing.gov.cn/hljxinxing/c100620/202411/67dcf5bcdfd74a6c9d488ab0b30c864b.shtml",
+      "publisher": "七台河市新兴区人民政府",
+      "title": "2023年七台河市新兴区政府财政决算"
+    },
+    "heilongjiang-round264-xx24": {
+      "url": "https://www.hljxinxing.gov.cn/hljxinxing/c100620/202602/fa12b4a7767645f99296f6ce1aa045ac.shtml",
+      "publisher": "七台河市新兴区人民政府",
+      "title": "2024年七台河市新兴区政府财政决算"
+    },
+    "heilongjiang-round264-ts23": {
+      "url": "https://www.hljtsq.gov.cn/hljtsq/c100883/202412/6139855d9a184ea6aa80d476538baebb.shtml",
+      "publisher": "七台河市桃山区人民政府",
+      "title": "2023年七台河市桃山区政府财政决算"
+    },
+    "heilongjiang-round264-ts24": {
+      "url": "https://www.hljtsq.gov.cn/hljtsq/c100883/202511/69ae4b95b09d4051a4ac3b05850828ca.shtml",
+      "publisher": "七台河市桃山区人民政府",
+      "title": "2024年七台河市桃山区政府财政决算"
+    },
+    "heilongjiang-round264-tsexec25": {
+      "url": "https://www.hljtsq.gov.cn/hljtsq/c100883/202601/1db6e8d63bbb4093b3466bf4c42d0c64.shtml",
+      "publisher": "七台河市桃山区人民政府",
+      "title": "2025年七台河市桃山区预算执行情况和2026年政府预算"
+    },
+    "heilongjiang-round264-bl23": {
+      "url": "https://www.hljboli.gov.cn/hljboli/c100481/202409/e248d2ea4d01407691e493e0bdddd8a9.shtml",
+      "publisher": "勃利县人民政府",
+      "title": "2023年勃利县政府财政决算"
+    },
+    "heilongjiang-round264-bl24": {
+      "url": "https://www.hljboli.gov.cn/hljboli/c100481/202509/9884f9523d344f2a93bf0e618aebdc3f.shtml",
+      "publisher": "勃利县人民政府",
+      "title": "2024年勃利县政府财政决算"
+    },
+    "heilongjiang-round264-bl25": {
+      "url": "https://www.hljboli.gov.cn/hljboli/c100481/202610/f58ba184b5d0460780c1c36a4ecc57a1.shtml",
+      "publisher": "勃利县人民政府",
+      "title": "2025年勃利县政府财政决算"
+    },
+    "heilongjiang-round264-xxexec25": {
+      "url": "https://www.hljxinxing.gov.cn/hljxinxing/c100620/202602/97df8dfea4a3469eaf655ee498f47379.shtml",
+      "publisher": "七台河市新兴区人民政府",
+      "title": "2025年七台河市新兴区预算执行情况和2026年政府预算"
+    }
+  },
+  "rows": [
+    {
+      "code": 230902,
+      "year": 2023,
+      "source": "heilongjiang-round264-xx23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "全区决算表2.1至2.4同额，且与2024年同比关系一致。决算报告正文沿用2022年度数字，以标明2023年决算的报表为准。",
+      "budgetRevenueWan": 17754,
+      "budgetExpenditureWan": 68372,
+      "taxRevenueWan": 14929,
+      "nonTaxRevenueWan": 2825
+    },
+    {
+      "code": 230902,
+      "year": 2024,
+      "source": "heilongjiang-round264-xx24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "全区财政决算。收入和支出表与正文第二、三部分一致。",
+      "budgetRevenueWan": 12985,
+      "budgetExpenditureWan": 117233,
+      "taxRevenueWan": 9241,
+      "nonTaxRevenueWan": 3744
+    },
+    {
+      "code": 230903,
+      "year": 2023,
+      "source": "heilongjiang-round264-ts23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "正文将收支均列为区本级，表2.3和2.4同额。",
+      "budgetRevenueWan": 20085,
+      "budgetExpenditureWan": 49905,
+      "taxRevenueWan": 12994,
+      "nonTaxRevenueWan": 7091
+    },
+    {
+      "code": 230903,
+      "year": 2024,
+      "source": "heilongjiang-round264-ts24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "区本级。以原表决算金额为准，部分比例栏显示格式异常。",
+      "budgetRevenueWan": 11322,
+      "budgetExpenditureWan": 38995,
+      "taxRevenueWan": 8598,
+      "nonTaxRevenueWan": 2724
+    },
+    {
+      "code": 230903,
+      "year": 2025,
+      "source": "heilongjiang-round264-tsexec25",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2026年政府预算附件PDF第111至112页，2025年全年一般公共预算执行",
+      "note": "采用2025年全年执行收入和支出。政府预算中的税额为2026年预算，2025年税收分项待查。",
+      "budgetRevenueWan": 20354,
+      "budgetExpenditureWan": 40999
+    },
+    {
+      "code": 230921,
+      "year": 2023,
+      "source": "heilongjiang-round264-bl23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "决算报告列县本级一般公共预算收入和支出，原表支持税额和非税额。",
+      "budgetRevenueWan": 35848,
+      "budgetExpenditureWan": 344141,
+      "taxRevenueWan": 17606,
+      "nonTaxRevenueWan": 18242
+    },
+    {
+      "code": 230921,
+      "year": 2024,
+      "source": "heilongjiang-round264-bl24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "县本级，决算已经上级财政批复。年度统计公报列本级收支，精度较低。",
+      "budgetRevenueWan": 28963,
+      "budgetExpenditureWan": 322999,
+      "taxRevenueWan": 14037,
+      "nonTaxRevenueWan": 14926
+    },
+    {
+      "code": 230921,
+      "year": 2025,
+      "source": "heilongjiang-round264-bl25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "县本级。收入表税收同比列与实数不符，采用相加与收入合计一致的2025年决算金额。",
+      "budgetRevenueWan": 37322,
+      "budgetExpenditureWan": 329587,
+      "taxRevenueWan": 17676,
+      "nonTaxRevenueWan": 19646
+    },
+    {
+      "code": 230902,
+      "year": 2025,
+      "source": "heilongjiang-round264-xxexec25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2026年政府预算附件PDF第66至67页，2025年全年执行第一部分",
+      "note": "扫描原件。批准的年度预算报告明确列全区本年执行收入、税收、非税及支出。",
+      "budgetRevenueWan": 8435,
+      "budgetExpenditureWan": 80370,
+      "taxRevenueWan": 6219,
+      "nonTaxRevenueWan": 2216
+    }
+  ]
+}

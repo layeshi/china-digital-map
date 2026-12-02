@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "heilongjiang-round86-jianhua-stat": {
+      "title": "2024年建华区统计公报",
+      "publisher": "建华区人民政府",
+      "url": "https://www.jhq.gov.cn/jhq/c100806/202511/c02_587151.shtml"
+    },
+    "heilongjiang-round86-kedong-2024": {
+      "title": "2024年克东县财政决算",
+      "publisher": "克东县人民政府",
+      "url": "https://www.kedong.gov.cn/kedong/c100915/202508/c02_570451.shtml"
+    },
+    "heilongjiang-round86-kedong-2025": {
+      "title": "2025年克东县财政决算",
+      "publisher": "克东县人民政府",
+      "url": "https://www.kedong.gov.cn/kedong/c100915/202608/c02_636245.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230203,
+      "year": 2024,
+      "source": "heilongjiang-round86-jianhua-stat",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "统计公报第六部分财政和税收；同年政府决算附件表2.4第15页支出",
+      "budgetRevenueWan": 17746,
+      "taxRevenueWan": 12411,
+      "nonTaxRevenueWan": 5335,
+      "budgetExpenditureWan": 157650,
+      "note": "政府统计公报明确收入、税收、非税；税收与政府决算表2.3各税种加总一致。决算表2.3税收合计列14802，与明细及统计公报冲突，采用公报；同份决算表2.4支出157650万元，公报约15.77亿元。决算来源：https://www.jhq.gov.cn/jhq/c100528/202512/c02_596284.shtml"
+    },
+    {
+      "code": 230230,
+      "year": 2024,
+      "source": "heilongjiang-round86-kedong-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024政府财政决算表2.3 PDF第16–17页、2.4第18–19页，决算数列",
+      "budgetRevenueWan": 87788,
+      "taxRevenueWan": 75497,
+      "nonTaxRevenueWan": 12291,
+      "budgetExpenditureWan": 369477,
+      "note": "按县政府公布财政范围保守收录。"
+    },
+    {
+      "code": 230230,
+      "year": 2025,
+      "source": "heilongjiang-round86-kedong-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2025政府财政决算表2.3 PDF第13–14页、2.4第15–16页，决算数列",
+      "budgetRevenueWan": 63586,
+      "taxRevenueWan": 51153,
+      "nonTaxRevenueWan": 12433,
+      "budgetExpenditureWan": 373915,
+      "note": "按县政府公布财政范围保守收录。"
+    }
+  ]
+}

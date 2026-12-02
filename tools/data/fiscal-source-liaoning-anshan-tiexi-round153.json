@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "liaoning-round153-anshan-tiexi": {
+      "title": "鞍山市铁西区2024年政府决算公开",
+      "publisher": "鞍山市铁西区人民政府",
+      "url": "http://files.anshan.gov.cn/files/ueditor/TXQ/jsp/upload/file/20251011/1760175816308088750.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 210303,
+      "year": 2024,
+      "source": "liaoning-round153-anshan-tiexi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入决算表PDF第25页，支出决算表第31页",
+      "budgetRevenueWan": 63164,
+      "taxRevenueWan": 48676,
+      "nonTaxRevenueWan": 14488,
+      "budgetExpenditureWan": 134315,
+      "note": "鞍山铁西区政府决算；支出按一般公共预算功能分类决算表合计134315万元，经济分类表和转移支付表为134303万元，相差12万元待核。收入与税收、非税合计一致。"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "sources": {
+    "zhangjiajie-yongding-statistics-2024": {
+      "title": "永定区2024年国民经济和社会发展统计公报",
+      "publisher": "永定区统计局",
+      "url": "https://tjj.zjj.gov.cn/c1996/20250427/i1058678.html"
+    },
+    "zhangjiajie-wulingyuan-statistics-2024": {
+      "title": "武陵源区2024年国民经济和社会发展统计公报",
+      "publisher": "武陵源区统计局",
+      "url": "https://tjj.zjj.gov.cn/c1996/20250427/i1058679.html"
+    },
+    "zhangjiajie-cili-statistics-2023": {
+      "title": "慈利县2023年国民经济和社会发展统计公报",
+      "publisher": "慈利县统计局",
+      "url": "https://tjj.zjj.gov.cn/c1996/20240409/i880005.html"
+    },
+    "zhangjiajie-cili-statistics-2024": {
+      "title": "慈利县2024年国民经济和社会发展统计公报",
+      "publisher": "慈利县统计局",
+      "url": "https://tjj.zjj.gov.cn/c1996/20250427/i1058680.html"
+    },
+    "zhangjiajie-sangzhi-statistics-2023": {
+      "title": "桑植县2023年国民经济和社会发展统计公报",
+      "publisher": "桑植县统计局",
+      "url": "https://tjj.zjj.gov.cn/c1996/20240409/i880004.html"
+    },
+    "zhangjiajie-sangzhi-statistics-2024": {
+      "title": "桑植县2024年国民经济和社会发展统计公报",
+      "publisher": "桑植县统计局",
+      "url": "https://tjj.zjj.gov.cn/c1996/20250427/i1058694.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 430802,
+      "year": 2024,
+      "source": "zhangjiajie-yongding-statistics-2024",
+      "locator": "第七节金融财税，第4页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 62879,
+      "taxRevenueWan": 47199,
+      "taxGrowthPct": -9.2,
+      "nonTaxRevenueWan": 15680,
+      "budgetExpenditureWan": 430512
+    },
+    {
+      "code": 430811,
+      "year": 2024,
+      "source": "zhangjiajie-wulingyuan-statistics-2024",
+      "locator": "财政和金融小节，财政收入和支出主要指标表，第4页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 45650,
+      "taxRevenueWan": 22032,
+      "taxGrowthPct": 3.31,
+      "nonTaxRevenueWan": 23618,
+      "budgetExpenditureWan": 152672
+    },
+    {
+      "code": 430821,
+      "year": 2023,
+      "source": "zhangjiajie-cili-statistics-2023",
+      "locator": "第七节财政和金融，第6页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 81000,
+      "taxRevenueWan": 49000,
+      "taxGrowthPct": -3.1,
+      "roundingWan": 1000,
+      "budgetExpenditureWan": 619000
+    },
+    {
+      "code": 430821,
+      "year": 2024,
+      "source": "zhangjiajie-cili-statistics-2024",
+      "locator": "第七节财政和金融，第6页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 84000,
+      "taxRevenueWan": 51000,
+      "taxGrowthPct": 4.2,
+      "roundingWan": 1000,
+      "nonTaxRevenueWan": 33031,
+      "budgetExpenditureWan": 572000
+    },
+    {
+      "code": 430822,
+      "year": 2023,
+      "source": "zhangjiajie-sangzhi-statistics-2023",
+      "locator": "第七节财政、金融业，第4页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 43300,
+      "taxRevenueWan": 31800,
+      "taxGrowthPct": 7.96,
+      "roundingWan": 100,
+      "budgetExpenditureWan": 526300
+    },
+    {
+      "code": 430822,
+      "year": 2024,
+      "source": "zhangjiajie-sangzhi-statistics-2024",
+      "locator": "第七节财政、金融业，第4页",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 45000,
+      "taxRevenueWan": 32600,
+      "taxGrowthPct": 2.48,
+      "roundingWan": 1000,
+      "budgetExpenditureWan": 543600
+    }
+  ]
+}

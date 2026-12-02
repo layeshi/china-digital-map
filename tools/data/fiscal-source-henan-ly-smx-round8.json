@@ -1,0 +1,344 @@
+{
+  "sources": {
+    "hn-jianxi-stat-2024": {
+      "title": "涧西区2024年国民经济和社会发展统计公报",
+      "publisher": "洛阳市涧西区统计局",
+      "url": "https://oss.ly.gov.cn/luoyang_jianxiqu/UploadFiles/xxgk/2025/7/202507081646175430.pdf"
+    },
+    "hn-hubin-final-2024": {
+      "title": "湖滨区2024年财政总决算",
+      "publisher": "三门峡市湖滨区财政局",
+      "url": "https://www.hubin.gov.cn/25200/2025/9/2170720.html"
+    },
+    "hn-shanzhou-execution-2024": {
+      "title": "三门峡市陕州区2025年财政收支预算（草案）",
+      "publisher": "三门峡市陕州区财政局",
+      "url": "https://www.shanzhou.gov.cn/group1/M00/06/2F/CqDI22k7w_SAMJAiAAYEBFzhZWw962.pdf"
+    },
+    "hn-mianchi-execution-2023": {
+      "title": "渑池县2023年全县财政预算执行情况及2024年全县财政收支预算（草案）表格及情况说明",
+      "publisher": "渑池县财政局",
+      "url": "https://www.mianchi.gov.cn/23327/616695264/1514983.html"
+    },
+    "hn-mianchi-execution-2024": {
+      "title": "渑池县2024年全县财政预算执行情况及2025年全县财政收支预算的报告",
+      "publisher": "渑池县财政局",
+      "url": "https://www.mianchi.gov.cn/23327/617032224/1917070.html"
+    },
+    "hn-mianchi-execution-2025": {
+      "title": "关于渑池县2025年财政预算执行情况和2026年财政预算（草案）的报告",
+      "publisher": "渑池县财政局",
+      "url": "https://www.mianchi.gov.cn/23327/2026/4/2250478.html"
+    },
+    "hn-lushi-final-2024": {
+      "title": "卢氏县人民政府关于2024年财政决算（草案）和2025年上半年财政预算执行情况的报告",
+      "publisher": "卢氏县财政局",
+      "url": "https://www.lushixian.gov.cn/group1/M00/05/E5/CqDI22jBQZKAZ_BQAAXuq5TQjAA242.pdf"
+    },
+    "hn-lushi-budget-2025": {
+      "title": "2025年卢氏县政府预算公开",
+      "publisher": "卢氏县财政局",
+      "url": "https://www.lushixian.gov.cn/group1/M00/06/6A/CqDIKWnON0aAJMsfAA0BYP8_bwY177.pdf"
+    },
+    "hn-yima-stat-2025": {
+      "title": "2025年义马市国民经济和社会发展统计公报",
+      "publisher": "义马市统计局",
+      "url": "https://www.yima.gov.cn/14574/2026/7/2277240.html"
+    },
+    "hn-yima-stat-2023": {
+      "title": "2023年义马市国民经济和社会发展统计公报",
+      "publisher": "义马市统计局",
+      "url": "https://www.yima.gov.cn/14574/616855968/1817638.html"
+    },
+    "hn-yima-stat-2024": {
+      "title": "2024年义马市国民经济和社会发展统计公报",
+      "publisher": "义马市统计局",
+      "url": "https://www.yima.gov.cn/14574/617183424/2058967.html"
+    },
+    "hn-yichuan-exec-2024": {
+      "title": "伊川县2024年财政预算执行情况和2025年财政预算（草案）的报告",
+      "publisher": "伊川县财政局",
+      "url": "https://oss.ly.gov.cn/luoyang_yichuanxian/ueditor/upload/file/20251105/1762335427108068799.pdf"
+    },
+    "hn-yichuan-exec-2025": {
+      "title": "伊川县2025年财政预算执行情况和2026年财政预算（草案）的报告",
+      "publisher": "伊川县财政局",
+      "url": "https://oss.ly.gov.cn/upload-file/files/20260608/300e4b63a302459fba38f3c711d23db3.pdf"
+    },
+    "hn-lingbao-stat-2023": {
+      "title": "2023年灵宝市国民经济和社会发展统计公报",
+      "publisher": "灵宝市统计局",
+      "url": "https://www.lingbao.gov.cn/16430/616825728/1800580.html"
+    },
+    "hn-lingbao-stat-2025": {
+      "title": "2025年灵宝市国民经济和社会发展统计公报",
+      "publisher": "灵宝市统计局",
+      "url": "https://www.lingbao.gov.cn/16430/2026/5/2263538.html"
+    },
+    "hn-sanmenxia-stat-2024": {
+      "title": "2024年三门峡市国民经济和社会发展统计公报",
+      "publisher": "三门峡市统计局、国家统计局三门峡调查队",
+      "url": "https://www.smx.gov.cn/10486/617151456/2040853.html"
+    },
+    "hn-sanmenxia-stat-2025": {
+      "title": "2025年三门峡市国民经济和社会发展统计公报",
+      "publisher": "三门峡市统计局、国家统计局三门峡调查队",
+      "url": "https://www.smx.gov.cn/10486/2026/6/2269438.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 410305,
+      "year": 2024,
+      "source": "hn-jianxi-stat-2024",
+      "locator": "第七节财政，全区一般公共预算收支及税收收入",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 352000,
+      "taxRevenueWan": 195000,
+      "budgetExpenditureWan": 400000,
+      "roundingWan": 1000,
+      "note": "原文以 0.1 亿元发布。全区收支另与政府年度执行报告的 352365、400120 万元核对。"
+    },
+    {
+      "code": 410329,
+      "year": 2024,
+      "source": "hn-yichuan-exec-2024",
+      "locator": "第2页，全县一般公共预算实际执行",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 226800,
+      "taxRevenueWan": 152200,
+      "nonTaxRevenueWan": 74600,
+      "budgetExpenditureWan": 462100,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。"
+    },
+    {
+      "code": 410329,
+      "year": 2025,
+      "source": "hn-yichuan-exec-2025",
+      "locator": "第2页，全县一般公共预算实际执行",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 230600,
+      "taxRevenueWan": 148200,
+      "nonTaxRevenueWan": 82400,
+      "budgetExpenditureWan": 494300,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。"
+    },
+    {
+      "code": 411200,
+      "year": 2024,
+      "source": "hn-sanmenxia-stat-2024",
+      "locator": "财政金融，市域一般公共预算实际完成值",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1435400,
+      "taxRevenueWan": 883200,
+      "budgetExpenditureWan": 2863200,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。",
+      "taxGrowthPct": -2.7
+    },
+    {
+      "code": 411200,
+      "year": 2025,
+      "source": "hn-sanmenxia-stat-2025",
+      "locator": "财政金融，市域一般公共预算实际完成值",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1495100,
+      "taxRevenueWan": 894400,
+      "budgetExpenditureWan": 2867200,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。",
+      "taxGrowthPct": 1.3
+    },
+    {
+      "code": 411202,
+      "year": 2024,
+      "source": "hn-hubin-final-2024",
+      "locator": "工作簿 L01、L02、L05，全区税收、非税和一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 112903,
+      "taxRevenueWan": 86673,
+      "nonTaxRevenueWan": 26230,
+      "budgetExpenditureWan": 161340,
+      "note": "支出取政府决算录入表和人大报告一致值 161340 万元，执行说明正文为 161339 万元。"
+    },
+    {
+      "code": 411203,
+      "year": 2024,
+      "source": "hn-shanzhou-execution-2024",
+      "locator": "第1页《陕州区2025年一般公共预算收入预算表》，2024年执行数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 185488,
+      "taxRevenueWan": 111721,
+      "nonTaxRevenueWan": 73767,
+      "budgetExpenditureWan": 294563,
+      "note": "支出取同口径的《陕州区2024年财政预算执行情况和2025年财政预算（草案）的报告》第2页 https://www.shanzhou.gov.cn/group1/M00/05/B9/CqDIKWin5e2ABJyIAASdiGELYkc017.pdf 。"
+    },
+    {
+      "code": 411221,
+      "year": 2023,
+      "source": "hn-mianchi-execution-2023",
+      "locator": "附件《2023年渑池县一般公共预算收入、支出执行情况表》完成数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 244841,
+      "taxRevenueWan": 139998,
+      "nonTaxRevenueWan": 104843,
+      "budgetExpenditureWan": 333485
+    },
+    {
+      "code": 411221,
+      "year": 2023,
+      "source": "hn-mianchi-execution-2023",
+      "locator": "附件《2023年渑池县一般公共预算收入执行情况表》县本级列及县本级支出执行表",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 132505,
+      "taxRevenueWan": 57913,
+      "nonTaxRevenueWan": 74592,
+      "budgetExpenditureWan": 278711
+    },
+    {
+      "code": 411221,
+      "year": 2024,
+      "source": "hn-mianchi-execution-2024",
+      "locator": "附件《2024年渑池县一般公共预算收入、支出执行情况表》完成数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 231031,
+      "taxRevenueWan": 143020,
+      "nonTaxRevenueWan": 88011,
+      "budgetExpenditureWan": 330344
+    },
+    {
+      "code": 411221,
+      "year": 2024,
+      "source": "hn-mianchi-execution-2024",
+      "locator": "附件《2024年渑池县一般公共预算收入执行情况表》县本级列及县本级支出执行表",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 158506,
+      "taxRevenueWan": 90955,
+      "nonTaxRevenueWan": 67551,
+      "budgetExpenditureWan": 280842
+    },
+    {
+      "code": 411221,
+      "year": 2025,
+      "source": "hn-mianchi-execution-2025",
+      "locator": "附件《2025年渑池县一般公共预算收入、支出执行情况表》完成数列",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 203043,
+      "taxRevenueWan": 131450,
+      "nonTaxRevenueWan": 71593,
+      "budgetExpenditureWan": 344315
+    },
+    {
+      "code": 411221,
+      "year": 2025,
+      "source": "hn-mianchi-execution-2025",
+      "locator": "附件《2025年渑池县一般公共预算收入执行情况表》县本级列及县本级支出执行表",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 159920,
+      "taxRevenueWan": 100158,
+      "nonTaxRevenueWan": 59762,
+      "budgetExpenditureWan": 311890
+    },
+    {
+      "code": 411224,
+      "year": 2023,
+      "source": "hn-lushi-budget-2025",
+      "locator": "报告第3页，一般公共预算上年实际完成值",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 94896,
+      "taxRevenueWan": 67124,
+      "nonTaxRevenueWan": 27772
+    },
+    {
+      "code": 411224,
+      "year": 2024,
+      "source": "hn-lushi-final-2024",
+      "locator": "第1—2页，县本级一般公共预算收入、税收、非税和支出",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 100166,
+      "taxRevenueWan": 72873,
+      "nonTaxRevenueWan": 27293,
+      "budgetExpenditureWan": 447082
+    },
+    {
+      "code": 411281,
+      "year": 2023,
+      "source": "hn-yima-stat-2023",
+      "locator": "财政金融，全市一般公共预算收支和税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 160500,
+      "taxRevenueWan": 80900,
+      "budgetExpenditureWan": 254400,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。",
+      "taxGrowthPct": -57.4
+    },
+    {
+      "code": 411281,
+      "year": 2024,
+      "source": "hn-yima-stat-2024",
+      "locator": "财政金融，全市一般公共预算收支和税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 143100,
+      "taxRevenueWan": 72200,
+      "budgetExpenditureWan": 236700,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。",
+      "taxGrowthPct": -10.7
+    },
+    {
+      "code": 411281,
+      "year": 2025,
+      "source": "hn-yima-stat-2025",
+      "locator": "第七节财政金融，全市一般公共预算收支及税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 150400,
+      "taxRevenueWan": 78300,
+      "budgetExpenditureWan": 238000,
+      "roundingWan": 100,
+      "note": "原文以 0.01 亿元发布。"
+    },
+    {
+      "code": 411282,
+      "year": 2023,
+      "source": "hn-lingbao-stat-2023",
+      "locator": "公报附件财政金融部分，全市预算收支和税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 263850,
+      "taxRevenueWan": 196912,
+      "budgetExpenditureWan": 616509
+    },
+    {
+      "code": 411282,
+      "year": 2025,
+      "source": "hn-lingbao-stat-2025",
+      "locator": "公报附件财政金融部分，全市预算收支和税收",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 301546,
+      "taxRevenueWan": 195154,
+      "budgetExpenditureWan": 546836
+    }
+  ]
+}

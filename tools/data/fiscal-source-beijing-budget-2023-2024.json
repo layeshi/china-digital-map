@@ -1,0 +1,385 @@
+{
+  "sources": {
+    "beijing-regional-yearbook-2025-public-budgets": {
+      "title": "《北京区域统计年鉴 2025》一般公共预算收入、支出",
+      "publisher": "北京市统计局、北京市财政局",
+      "url": "https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-05.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 110000,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，全市，2023 年列",
+      "budgetRevenueWan": 61810970,
+      "budgetExpenditureWan": 79712477,
+      "note": "财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110000,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，全市，2024 年列",
+      "budgetRevenueWan": 63726778,
+      "budgetExpenditureWan": 83964860,
+      "note": "财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110101,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，东城区，2023 年列",
+      "budgetRevenueWan": 2005018,
+      "budgetExpenditureWan": 2922518,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110101,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，东城区，2024 年列",
+      "budgetRevenueWan": 1950018,
+      "budgetExpenditureWan": 2603516,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110102,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，西城区，2023 年列",
+      "budgetRevenueWan": 4526786,
+      "budgetExpenditureWan": 4203703,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110102,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，西城区，2024 年列",
+      "budgetRevenueWan": 4545917,
+      "budgetExpenditureWan": 4090683,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110105,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，朝阳区，2023 年列",
+      "budgetRevenueWan": 5634904,
+      "budgetExpenditureWan": 5477868,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110105,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，朝阳区，2024 年列",
+      "budgetRevenueWan": 5663315,
+      "budgetExpenditureWan": 5880328,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110106,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，丰台区，2023 年列",
+      "budgetRevenueWan": 1557909,
+      "budgetExpenditureWan": 2891677,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110106,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，丰台区，2024 年列",
+      "budgetRevenueWan": 1635230,
+      "budgetExpenditureWan": 2991876,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110107,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，石景山区，2023 年列",
+      "budgetRevenueWan": 802094,
+      "budgetExpenditureWan": 1644719,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110107,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，石景山区，2024 年列",
+      "budgetRevenueWan": 883089,
+      "budgetExpenditureWan": 1569887,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110108,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，海淀区，2023 年列",
+      "budgetRevenueWan": 5489150,
+      "budgetExpenditureWan": 7262507,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110108,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，海淀区，2024 年列",
+      "budgetRevenueWan": 5820194,
+      "budgetExpenditureWan": 7772570,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110109,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，门头沟区，2023 年列",
+      "budgetRevenueWan": 305492,
+      "budgetExpenditureWan": 1209502,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110109,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，门头沟区，2024 年列",
+      "budgetRevenueWan": 331921,
+      "budgetExpenditureWan": 1732933,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110111,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，房山区，2023 年列",
+      "budgetRevenueWan": 960764,
+      "budgetExpenditureWan": 2601346,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110111,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，房山区，2024 年列",
+      "budgetRevenueWan": 743113,
+      "budgetExpenditureWan": 3813253,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110112,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，通州区，2023 年列",
+      "budgetRevenueWan": 941062,
+      "budgetExpenditureWan": 3951122,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110112,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，通州区，2024 年列",
+      "budgetRevenueWan": 952781,
+      "budgetExpenditureWan": 3660494,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110113,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，顺义区，2023 年列",
+      "budgetRevenueWan": 1749748,
+      "budgetExpenditureWan": 2961090,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110113,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，顺义区，2024 年列",
+      "budgetRevenueWan": 1802304,
+      "budgetExpenditureWan": 3228558,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110114,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，昌平区，2023 年列",
+      "budgetRevenueWan": 1486644,
+      "budgetExpenditureWan": 2741641,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110114,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，昌平区，2024 年列",
+      "budgetRevenueWan": 1576638,
+      "budgetExpenditureWan": 3358090,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110115,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，大兴区，2023 年列",
+      "budgetRevenueWan": 1051012,
+      "budgetExpenditureWan": 2956374,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110115,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，大兴区，2024 年列",
+      "budgetRevenueWan": 1104047,
+      "budgetExpenditureWan": 3018841,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110116,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，怀柔区，2023 年列",
+      "budgetRevenueWan": 424904,
+      "budgetExpenditureWan": 1298844,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110116,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，怀柔区，2024 年列",
+      "budgetRevenueWan": 416078,
+      "budgetExpenditureWan": 1471068,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110117,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，平谷区，2023 年列",
+      "budgetRevenueWan": 401720,
+      "budgetExpenditureWan": 1273907,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110117,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，平谷区，2024 年列",
+      "budgetRevenueWan": 407323,
+      "budgetExpenditureWan": 1548142,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110118,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，密云区，2023 年列",
+      "budgetRevenueWan": 413082,
+      "budgetExpenditureWan": 1594111,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110118,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，密云区，2024 年列",
+      "budgetRevenueWan": 428133,
+      "budgetExpenditureWan": 1563833,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110119,
+      "year": 2023,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，延庆区，2023 年列",
+      "budgetRevenueWan": 251321,
+      "budgetExpenditureWan": 1278928,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    },
+    {
+      "code": 110119,
+      "year": 2024,
+      "source": "beijing-regional-yearbook-2025-public-budgets",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表 2-5、2-6，延庆区，2024 年列",
+      "budgetRevenueWan": 260014,
+      "budgetExpenditureWan": 1374225,
+      "note": "原表各区为同名区财政口径，财政局支出表 https://hgk.tjj.beijing.gov.cn/2025qynj/qynj/zk/html/2-06.xls"
+    }
+  ]
+}

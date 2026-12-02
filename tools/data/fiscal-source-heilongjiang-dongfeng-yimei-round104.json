@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round104-dongfeng": {
+      "title": "2024年佳木斯市东风区政府财政决算公开",
+      "publisher": "佳木斯市东风区财政局",
+      "url": "https://jmsdf.gov.cn/dfq/c100046/202508/c04_129036.shtml"
+    },
+    "heilongjiang-round104-yimei": {
+      "title": "2024年伊春市伊美区政府财政决算公开",
+      "publisher": "伊春市伊美区财政局",
+      "url": "https://www.ycym.gov.cn/ymqrmzf/c101931/202510/413859.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230805,
+      "year": 2024,
+      "source": "heilongjiang-round104-dongfeng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件表2.3、2.4，PDF第13、14页，决算数列",
+      "budgetRevenueWan": 13429,
+      "taxRevenueWan": 9662,
+      "nonTaxRevenueWan": 3767,
+      "budgetExpenditureWan": 56300,
+      "note": "报告称全区，一般公共预算收入和支出与表格一致。"
+    },
+    {
+      "code": 230717,
+      "year": 2024,
+      "source": "heilongjiang-round104-yimei",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件表2.3、2.4，PDF第17、18页，决算数列",
+      "budgetRevenueWan": 22555,
+      "taxRevenueWan": 19616,
+      "nonTaxRevenueWan": 2939,
+      "budgetExpenditureWan": 143130,
+      "note": "收入、税收、非税及支出与同份财政报告一致；按政府财政范围保守收录。"
+    }
+  ]
+}

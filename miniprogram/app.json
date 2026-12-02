@@ -11,34 +11,6 @@
   "sitemapLocation": "sitemap.json",
   "subpackages": [
     {
-      "root": "pkg-regions-1",
-      "name": "pkg-regions-1",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
-      "root": "pkg-regions-2",
-      "name": "pkg-regions-2",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
-      "root": "pkg-hex-base",
-      "name": "pkg-hex-base",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
-      "root": "pkg-hex-crops",
-      "name": "pkg-hex-crops",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
       "root": "pkg-thematic-1",
       "name": "pkg-thematic-1",
       "pages": [
@@ -55,6 +27,41 @@
     {
       "root": "pkg-hazards",
       "name": "pkg-hazards",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-freight-1",
+      "name": "pkg-freight-1",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-freight-2",
+      "name": "pkg-freight-2",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-freight-3",
+      "name": "pkg-freight-3",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-hex-crops",
+      "name": "pkg-hex-crops",
+      "pages": [
+        "stub/index"
+      ]
+    },
+    {
+      "root": "pkg-hex-base",
+      "name": "pkg-hex-base",
       "pages": [
         "stub/index"
       ]
@@ -88,22 +95,15 @@
       ]
     },
     {
-      "root": "pkg-freight-1",
-      "name": "pkg-freight-1",
+      "root": "pkg-regions-1",
+      "name": "pkg-regions-1",
       "pages": [
         "stub/index"
       ]
     },
     {
-      "root": "pkg-freight-2",
-      "name": "pkg-freight-2",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
-      "root": "pkg-freight-3",
-      "name": "pkg-freight-3",
+      "root": "pkg-regions-2",
+      "name": "pkg-regions-2",
       "pages": [
         "stub/index"
       ]

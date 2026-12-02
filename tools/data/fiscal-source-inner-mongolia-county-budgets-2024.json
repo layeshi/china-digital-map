@@ -1,0 +1,1654 @@
+{
+  "sources": {
+    "inner-mongolia-yearbook-2025-20-007": {
+      "title": "《内蒙古统计年鉴2025》表20-7 呼和浩特市新城区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-007.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-008": {
+      "title": "《内蒙古统计年鉴2025》表20-8 呼和浩特市回民区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-008.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-009": {
+      "title": "《内蒙古统计年鉴2025》表20-9 呼和浩特市玉泉区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-009.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-010": {
+      "title": "《内蒙古统计年鉴2025》表20-10 呼和浩特市赛罕区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-010.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-011": {
+      "title": "《内蒙古统计年鉴2025》表20-11 呼和浩特市土默特左旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-011.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-012": {
+      "title": "《内蒙古统计年鉴2025》表20-12 呼和浩特市托克托县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-012.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-013": {
+      "title": "《内蒙古统计年鉴2025》表20-13 呼和浩特市和林格尔县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-013.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-014": {
+      "title": "《内蒙古统计年鉴2025》表20-14 呼和浩特市清水河县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-014.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-015": {
+      "title": "《内蒙古统计年鉴2025》表20-15 呼和浩特市武川县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-015.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-016": {
+      "title": "《内蒙古统计年鉴2025》表20-16 包头市东河区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-016.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-017": {
+      "title": "《内蒙古统计年鉴2025》表20-17 包头市昆都仑区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-017.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-018": {
+      "title": "《内蒙古统计年鉴2025》表20-18 包头市青山区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-018.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-019": {
+      "title": "《内蒙古统计年鉴2025》表20-19 包头市九原区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-019.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-020": {
+      "title": "《内蒙古统计年鉴2025》表20-20 包头市石拐区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-020.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-021": {
+      "title": "《内蒙古统计年鉴2025》表20-21 包头市白云鄂博矿区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-021.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-022": {
+      "title": "《内蒙古统计年鉴2025》表20-22 包头市土默特右旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-022.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-023": {
+      "title": "《内蒙古统计年鉴2025》表20-23 包头市固阳县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-023.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-024": {
+      "title": "《内蒙古统计年鉴2025》表20-24 包头市达尔罕茂明安联合旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-024.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-025": {
+      "title": "《内蒙古统计年鉴2025》表20-25 呼伦贝尔市海拉尔区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-025.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-026": {
+      "title": "《内蒙古统计年鉴2025》表20-26 呼伦贝尔市满洲里扎赉诺尔区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-026.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-027": {
+      "title": "《内蒙古统计年鉴2025》表20-27 呼伦贝尔市阿荣旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-027.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-028": {
+      "title": "《内蒙古统计年鉴2025》表20-28 呼伦贝尔市莫力达瓦达斡尔族自治旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-028.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-029": {
+      "title": "《内蒙古统计年鉴2025》表20-29 呼伦贝尔市鄂伦春自治旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-029.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-030": {
+      "title": "《内蒙古统计年鉴2025》表20-30 呼伦贝尔市鄂温克族自治旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-030.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-031": {
+      "title": "《内蒙古统计年鉴2025》表20-31 呼伦贝尔市陈巴尔虎旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-031.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-032": {
+      "title": "《内蒙古统计年鉴2025》表20-32 呼伦贝尔市新巴尔虎左旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-032.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-033": {
+      "title": "《内蒙古统计年鉴2025》表20-33 呼伦贝尔市新巴尔虎右旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-033.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-034": {
+      "title": "《内蒙古统计年鉴2025》表20-34 呼伦贝尔市满洲里市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-034.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-035": {
+      "title": "《内蒙古统计年鉴2025》表20-35 呼伦贝尔市牙克石市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-035.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-036": {
+      "title": "《内蒙古统计年鉴2025》表20-36 呼伦贝尔市扎兰屯市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-036.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-037": {
+      "title": "《内蒙古统计年鉴2025》表20-37 呼伦贝尔市额尔古纳市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-037.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-038": {
+      "title": "《内蒙古统计年鉴2025》表20-38 呼伦贝尔市根河市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-038.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-039": {
+      "title": "《内蒙古统计年鉴2025》表20-39 兴安盟乌兰浩特市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-039.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-040": {
+      "title": "《内蒙古统计年鉴2025》表20-40 兴安盟阿尔山市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-040.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-041": {
+      "title": "《内蒙古统计年鉴2025》表20-41 兴安盟科尔沁右翼前旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-041.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-042": {
+      "title": "《内蒙古统计年鉴2025》表20-42 兴安盟科尔沁右翼中旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-042.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-043": {
+      "title": "《内蒙古统计年鉴2025》表20-43 兴安盟扎赉特旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-043.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-044": {
+      "title": "《内蒙古统计年鉴2025》表20-44 兴安盟突泉县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-044.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-045": {
+      "title": "《内蒙古统计年鉴2025》表20-45 通辽市科尔沁区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-045.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-046": {
+      "title": "《内蒙古统计年鉴2025》表20-46 通辽市科尔沁左翼中旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-046.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-047": {
+      "title": "《内蒙古统计年鉴2025》表20-47 通辽市科尔沁左翼后旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-047.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-048": {
+      "title": "《内蒙古统计年鉴2025》表20-48 通辽市开鲁县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-048.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-049": {
+      "title": "《内蒙古统计年鉴2025》表20-49 通辽市库伦旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-049.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-050": {
+      "title": "《内蒙古统计年鉴2025》表20-50 通辽市奈曼旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-050.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-051": {
+      "title": "《内蒙古统计年鉴2025》表20-51 通辽市扎鲁特旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-051.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-052": {
+      "title": "《内蒙古统计年鉴2025》表20-52 通辽市霍林郭勒市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-052.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-053": {
+      "title": "《内蒙古统计年鉴2025》表20-53 赤峰市红山区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-053.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-054": {
+      "title": "《内蒙古统计年鉴2025》表20-54 赤峰市元宝山区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-054.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-055": {
+      "title": "《内蒙古统计年鉴2025》表20-55 赤峰市松山区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-055.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-056": {
+      "title": "《内蒙古统计年鉴2025》表20-56 赤峰市阿鲁科尔沁旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-056.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-057": {
+      "title": "《内蒙古统计年鉴2025》表20-57 赤峰市巴林左旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-057.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-058": {
+      "title": "《内蒙古统计年鉴2025》表20-58 赤峰市巴林右旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-058.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-059": {
+      "title": "《内蒙古统计年鉴2025》表20-59 赤峰市林西县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-059.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-060": {
+      "title": "《内蒙古统计年鉴2025》表20-60 赤峰市克什克腾旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-060.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-061": {
+      "title": "《内蒙古统计年鉴2025》表20-61 赤峰市翁牛特旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-061.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-062": {
+      "title": "《内蒙古统计年鉴2025》表20-62 赤峰市喀喇沁旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-062.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-063": {
+      "title": "《内蒙古统计年鉴2025》表20-63 赤峰市宁城县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-063.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-064": {
+      "title": "《内蒙古统计年鉴2025》表20-64 赤峰市敖汉旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-064.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-065": {
+      "title": "《内蒙古统计年鉴2025》表20-65 锡林郭勒盟二连浩特市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-065.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-066": {
+      "title": "《内蒙古统计年鉴2025》表20-66 锡林郭勒盟锡林浩特市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-066.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-067": {
+      "title": "《内蒙古统计年鉴2025》表20-67 锡林郭勒盟阿巴嘎旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-067.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-068": {
+      "title": "《内蒙古统计年鉴2025》表20-68 锡林郭勒盟苏尼特左旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-068.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-069": {
+      "title": "《内蒙古统计年鉴2025》表20-69 锡林郭勒盟苏尼特右旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-069.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-070": {
+      "title": "《内蒙古统计年鉴2025》表20-70 锡林郭勒盟东乌珠穆沁旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-070.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-071": {
+      "title": "《内蒙古统计年鉴2025》表20-71 锡林郭勒盟西乌珠穆沁旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-071.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-072": {
+      "title": "《内蒙古统计年鉴2025》表20-72 锡林郭勒盟太仆寺旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-072.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-073": {
+      "title": "《内蒙古统计年鉴2025》表20-73 锡林郭勒盟镶黄旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-073.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-074": {
+      "title": "《内蒙古统计年鉴2025》表20-74 锡林郭勒盟正镶白旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-074.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-075": {
+      "title": "《内蒙古统计年鉴2025》表20-75 锡林郭勒盟正蓝旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-075.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-076": {
+      "title": "《内蒙古统计年鉴2025》表20-76 锡林郭勒盟多伦县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-076.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-077": {
+      "title": "《内蒙古统计年鉴2025》表20-77 乌兰察布市集宁区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-077.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-078": {
+      "title": "《内蒙古统计年鉴2025》表20-78 乌兰察布市卓资县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-078.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-079": {
+      "title": "《内蒙古统计年鉴2025》表20-79 乌兰察布市化德县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-079.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-080": {
+      "title": "《内蒙古统计年鉴2025》表20-80 乌兰察布市商都县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-080.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-081": {
+      "title": "《内蒙古统计年鉴2025》表20-81 乌兰察布市兴和县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-081.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-082": {
+      "title": "《内蒙古统计年鉴2025》表20-82 乌兰察布市凉城县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-082.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-083": {
+      "title": "《内蒙古统计年鉴2025》表20-83 乌兰察布市察哈尔右翼前旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-083.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-084": {
+      "title": "《内蒙古统计年鉴2025》表20-84 乌兰察布市察哈尔右翼中旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-084.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-085": {
+      "title": "《内蒙古统计年鉴2025》表20-85 乌兰察布市察哈尔右翼后旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-085.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-086": {
+      "title": "《内蒙古统计年鉴2025》表20-86 乌兰察布市四子王旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-086.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-087": {
+      "title": "《内蒙古统计年鉴2025》表20-87 乌兰察布市丰镇市",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-087.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-088": {
+      "title": "《内蒙古统计年鉴2025》表20-88 鄂尔多斯市东胜区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-088.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-089": {
+      "title": "《内蒙古统计年鉴2025》表20-89 鄂尔多斯市康巴什区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-089.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-090": {
+      "title": "《内蒙古统计年鉴2025》表20-90 鄂尔多斯市达拉特旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-090.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-091": {
+      "title": "《内蒙古统计年鉴2025》表20-91 鄂尔多斯市准格尔旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-091.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-092": {
+      "title": "《内蒙古统计年鉴2025》表20-92 鄂尔多斯市鄂托克前旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-092.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-093": {
+      "title": "《内蒙古统计年鉴2025》表20-93 鄂尔多斯市鄂托克旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-093.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-094": {
+      "title": "《内蒙古统计年鉴2025》表20-94 鄂尔多斯市杭锦旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-094.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-095": {
+      "title": "《内蒙古统计年鉴2025》表20-95 鄂尔多斯市乌审旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-095.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-096": {
+      "title": "《内蒙古统计年鉴2025》表20-96 鄂尔多斯市伊金霍洛旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-096.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-097": {
+      "title": "《内蒙古统计年鉴2025》表20-97 巴彦淖尔市临河区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-097.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-098": {
+      "title": "《内蒙古统计年鉴2025》表20-98 巴彦淖尔市五原县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-098.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-099": {
+      "title": "《内蒙古统计年鉴2025》表20-99 巴彦淖尔市磴口县",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-099.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-100": {
+      "title": "《内蒙古统计年鉴2025》表20-100 巴彦淖尔市乌拉特前旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-100.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-101": {
+      "title": "《内蒙古统计年鉴2025》表20-101 巴彦淖尔市乌拉特中旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-101.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-102": {
+      "title": "《内蒙古统计年鉴2025》表20-102 巴彦淖尔市乌拉特后旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-102.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-103": {
+      "title": "《内蒙古统计年鉴2025》表20-103 巴彦淖尔市杭锦后旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-103.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-104": {
+      "title": "《内蒙古统计年鉴2025》表20-104 乌海市海勃湾区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-104.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-105": {
+      "title": "《内蒙古统计年鉴2025》表20-105 乌海市海南区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-105.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-106": {
+      "title": "《内蒙古统计年鉴2025》表20-106 乌海市乌达区",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-106.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-107": {
+      "title": "《内蒙古统计年鉴2025》表20-107 阿拉善盟阿拉善左旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-107.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-108": {
+      "title": "《内蒙古统计年鉴2025》表20-108 阿拉善盟阿拉善右旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-108.xls"
+    },
+    "inner-mongolia-yearbook-2025-20-109": {
+      "title": "《内蒙古统计年鉴2025》表20-109 阿拉善盟额济纳旗",
+      "publisher": "内蒙古自治区统计局、国家统计局内蒙古调查总队",
+      "url": "https://tj.nmg.gov.cn/files_pub/content/PAGEPACK/a73e78d1e1d149ffbcb24a69bd36e4d1/zk/html/20-109.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 150102,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-007",
+      "locator": "表20-7，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 380218,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 339478
+    },
+    {
+      "code": 150103,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-008",
+      "locator": "表20-8，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 117051,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 222911
+    },
+    {
+      "code": 150104,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-009",
+      "locator": "表20-9，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 225020,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 232538
+    },
+    {
+      "code": 150105,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-010",
+      "locator": "表20-10，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 463859,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 429641
+    },
+    {
+      "code": 150121,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-011",
+      "locator": "表20-11，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 229989,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 529640
+    },
+    {
+      "code": 150122,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-012",
+      "locator": "表20-12，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 99271,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 241888
+    },
+    {
+      "code": 150123,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-013",
+      "locator": "表20-13，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 168569,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 374661
+    },
+    {
+      "code": 150124,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-014",
+      "locator": "表20-14，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 62800,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 266346
+    },
+    {
+      "code": 150125,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-015",
+      "locator": "表20-15，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35176,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 284129
+    },
+    {
+      "code": 150202,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-016",
+      "locator": "表20-16，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 123876,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 339710
+    },
+    {
+      "code": 150203,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-017",
+      "locator": "表20-17，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 342745,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 557668
+    },
+    {
+      "code": 150204,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-018",
+      "locator": "表20-18，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 291946,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 443048
+    },
+    {
+      "code": 150205,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-020",
+      "locator": "表20-20，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 50726,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 176818
+    },
+    {
+      "code": 150206,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-021",
+      "locator": "表20-21，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 80777,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 77028
+    },
+    {
+      "code": 150207,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-019",
+      "locator": "表20-19，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 169143,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 255896
+    },
+    {
+      "code": 150221,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-022",
+      "locator": "表20-22，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 146447,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 448180
+    },
+    {
+      "code": 150222,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-023",
+      "locator": "表20-23，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 107470,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 301561
+    },
+    {
+      "code": 150223,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-024",
+      "locator": "表20-24，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 104574,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 265823
+    },
+    {
+      "code": 150302,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-104",
+      "locator": "表20-104，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 393324,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 419146
+    },
+    {
+      "code": 150303,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-105",
+      "locator": "表20-105，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 186455,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 194568
+    },
+    {
+      "code": 150304,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-106",
+      "locator": "表20-106，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 172154,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 243581
+    },
+    {
+      "code": 150402,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-053",
+      "locator": "表20-53，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 211460,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 376493
+    },
+    {
+      "code": 150403,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-054",
+      "locator": "表20-54，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 180931,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 342626
+    },
+    {
+      "code": 150404,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-055",
+      "locator": "表20-55，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 147324,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 546324
+    },
+    {
+      "code": 150421,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-056",
+      "locator": "表20-56，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 57836,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 440573
+    },
+    {
+      "code": 150422,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-057",
+      "locator": "表20-57，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 54880,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 483520
+    },
+    {
+      "code": 150423,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-058",
+      "locator": "表20-58，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 46914,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 349058
+    },
+    {
+      "code": 150424,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-059",
+      "locator": "表20-59，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 34558,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 315003
+    },
+    {
+      "code": 150425,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-060",
+      "locator": "表20-60，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 110926,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 381604
+    },
+    {
+      "code": 150426,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-061",
+      "locator": "表20-61，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 122673,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 578555
+    },
+    {
+      "code": 150428,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-062",
+      "locator": "表20-62，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 47364,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 341279
+    },
+    {
+      "code": 150429,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-063",
+      "locator": "表20-63，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 74561,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 482940
+    },
+    {
+      "code": 150430,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-064",
+      "locator": "表20-64，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 59213,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 477236
+    },
+    {
+      "code": 150502,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-045",
+      "locator": "表20-45，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 113691,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 583117
+    },
+    {
+      "code": 150521,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-046",
+      "locator": "表20-46，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 37921,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 562047
+    },
+    {
+      "code": 150522,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-047",
+      "locator": "表20-47，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35949,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 445395
+    },
+    {
+      "code": 150523,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-048",
+      "locator": "表20-48，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 40168,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 466558
+    },
+    {
+      "code": 150524,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-049",
+      "locator": "表20-49，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 23749,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 328539
+    },
+    {
+      "code": 150525,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-050",
+      "locator": "表20-50，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 39381,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 583804
+    },
+    {
+      "code": 150526,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-051",
+      "locator": "表20-51，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 107684,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 416018
+    },
+    {
+      "code": 150581,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-052",
+      "locator": "表20-52，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 200990,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 351721
+    },
+    {
+      "code": 150602,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-088",
+      "locator": "表20-88，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 886795,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 1524021
+    },
+    {
+      "code": 150603,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-089",
+      "locator": "表20-89，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 135227,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 368832
+    },
+    {
+      "code": 150621,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-090",
+      "locator": "表20-90，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 348880,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 959457
+    },
+    {
+      "code": 150622,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-091",
+      "locator": "表20-91，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1556844,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 1589595
+    },
+    {
+      "code": 150623,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-092",
+      "locator": "表20-92，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 315478,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 504935
+    },
+    {
+      "code": 150624,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-093",
+      "locator": "表20-93，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 341178,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 595140
+    },
+    {
+      "code": 150625,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-094",
+      "locator": "表20-94，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 159837,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 653282
+    },
+    {
+      "code": 150626,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-095",
+      "locator": "表20-95，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1277932,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 1365663
+    },
+    {
+      "code": 150627,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-096",
+      "locator": "表20-96，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1083525,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 1471722
+    },
+    {
+      "code": 150702,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-025",
+      "locator": "表20-25，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 94982,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 385493
+    },
+    {
+      "code": 150703,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-026",
+      "locator": "表20-26，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 32504,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。年鉴含满洲里代管字样，按图志法定行政区匹配。",
+      "budgetExpenditureWan": 132911
+    },
+    {
+      "code": 150721,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-027",
+      "locator": "表20-27，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 47801,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 574642
+    },
+    {
+      "code": 150722,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-028",
+      "locator": "表20-28，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 32750,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 673192
+    },
+    {
+      "code": 150723,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-029",
+      "locator": "表20-29，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 27439,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 545262
+    },
+    {
+      "code": 150724,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-030",
+      "locator": "表20-30，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 124062,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 291045
+    },
+    {
+      "code": 150725,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-031",
+      "locator": "表20-31，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 105633,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 218669
+    },
+    {
+      "code": 150726,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-032",
+      "locator": "表20-32，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 14089,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 145146
+    },
+    {
+      "code": 150727,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-033",
+      "locator": "表20-33，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 78976,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 169643
+    },
+    {
+      "code": 150781,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-034",
+      "locator": "表20-34，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 90593,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 352401
+    },
+    {
+      "code": 150782,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-035",
+      "locator": "表20-35，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 53494,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 396737
+    },
+    {
+      "code": 150783,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-036",
+      "locator": "表20-36，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 65353,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 563752
+    },
+    {
+      "code": 150784,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-037",
+      "locator": "表20-37，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 25766,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 245579
+    },
+    {
+      "code": 150785,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-038",
+      "locator": "表20-38，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 13896,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 177777
+    },
+    {
+      "code": 150802,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-097",
+      "locator": "表20-97，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 212199,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 591652
+    },
+    {
+      "code": 150821,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-098",
+      "locator": "表20-98，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 37119,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 345262
+    },
+    {
+      "code": 150822,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-099",
+      "locator": "表20-99，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 45019,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 275000
+    },
+    {
+      "code": 150823,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-100",
+      "locator": "表20-100，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 100917,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 378397
+    },
+    {
+      "code": 150824,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-101",
+      "locator": "表20-101，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 146750,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 467946
+    },
+    {
+      "code": 150825,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-102",
+      "locator": "表20-102，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 134084,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 319295
+    },
+    {
+      "code": 150826,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-103",
+      "locator": "表20-103，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 42392,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 348033
+    },
+    {
+      "code": 150902,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-077",
+      "locator": "表20-77，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 137571,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 421324
+    },
+    {
+      "code": 150921,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-078",
+      "locator": "表20-78，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 31886,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 239163
+    },
+    {
+      "code": 150922,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-079",
+      "locator": "表20-79，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 46667,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 218828
+    },
+    {
+      "code": 150923,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-080",
+      "locator": "表20-80，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 43213,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 340304
+    },
+    {
+      "code": 150924,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-081",
+      "locator": "表20-81，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 22936,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 331637
+    },
+    {
+      "code": 150925,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-082",
+      "locator": "表20-82，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 32623,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 260422
+    },
+    {
+      "code": 150926,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-083",
+      "locator": "表20-83，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 64961,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 263971
+    },
+    {
+      "code": 150927,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-084",
+      "locator": "表20-84，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 18199,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 217362
+    },
+    {
+      "code": 150928,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-085",
+      "locator": "表20-85，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 34590,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 229875
+    },
+    {
+      "code": 150929,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-086",
+      "locator": "表20-86，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 36123,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 342323
+    },
+    {
+      "code": 150981,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-087",
+      "locator": "表20-87，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 58758,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 295900
+    },
+    {
+      "code": 152201,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-039",
+      "locator": "表20-39，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 155369,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 464256
+    },
+    {
+      "code": 152202,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-040",
+      "locator": "表20-40，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 10957,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 209188
+    },
+    {
+      "code": 152221,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-041",
+      "locator": "表20-41，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 32849,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 609762
+    },
+    {
+      "code": 152222,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-042",
+      "locator": "表20-42，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 32060,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 439481
+    },
+    {
+      "code": 152223,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-043",
+      "locator": "表20-43，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 37476,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 724388
+    },
+    {
+      "code": 152224,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-044",
+      "locator": "表20-44，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35925,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 407139
+    },
+    {
+      "code": 152501,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-065",
+      "locator": "表20-65，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 45207,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 205892
+    },
+    {
+      "code": 152502,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-066",
+      "locator": "表20-66，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 408051,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 544045
+    },
+    {
+      "code": 152522,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-067",
+      "locator": "表20-67，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 53205,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 167841
+    },
+    {
+      "code": 152523,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-068",
+      "locator": "表20-68，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 72425,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 161972
+    },
+    {
+      "code": 152524,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-069",
+      "locator": "表20-69，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 31665,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 187708
+    },
+    {
+      "code": 152525,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-070",
+      "locator": "表20-70，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 174292,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 323250
+    },
+    {
+      "code": 152526,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-071",
+      "locator": "表20-71，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 341066,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 325910
+    },
+    {
+      "code": 152527,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-072",
+      "locator": "表20-72，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35769,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 307278
+    },
+    {
+      "code": 152528,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-073",
+      "locator": "表20-73，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 20526,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 108553
+    },
+    {
+      "code": 152529,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-074",
+      "locator": "表20-74，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 17955,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 148975
+    },
+    {
+      "code": 152530,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-075",
+      "locator": "表20-75，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 29802,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 184352
+    },
+    {
+      "code": 152531,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-076",
+      "locator": "表20-76，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 30675,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 246713
+    },
+    {
+      "code": 152921,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-107",
+      "locator": "表20-107，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 161553,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 552513
+    },
+    {
+      "code": 152922,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-108",
+      "locator": "表20-108，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 27455,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 165576
+    },
+    {
+      "code": 152923,
+      "year": 2024,
+      "source": "inner-mongolia-yearbook-2025-20-109",
+      "locator": "表20-109，工作表第14、15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 22894,
+      "note": "年鉴为旗县独立表；原表只列一般公共预算收支，未公布税收或非税总额。",
+      "budgetExpenditureWan": 187689
+    }
+  ]
+}

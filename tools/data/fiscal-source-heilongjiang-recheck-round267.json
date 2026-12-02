@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "heilongjiang-round267-hs23": {
+      "url": "http://jixihengshan.gov.cn/hsq/0dc60d75f5a7487dafa7fbf5ebba4e3d/202409/c06_306187.shtml",
+      "publisher": "鸡西市恒山区人民政府",
+      "title": "2023年鸡西市恒山区政府财政决算"
+    },
+    "heilongjiang-round267-hs24": {
+      "url": "http://jixihengshan.gov.cn/hsq/0dc60d75f5a7487dafa7fbf5ebba4e3d/202509/c06_340948.shtml",
+      "publisher": "鸡西市恒山区人民政府",
+      "title": "2024年鸡西市恒山区政府财政决算"
+    },
+    "heilongjiang-round267-hs25": {
+      "url": "http://jixihengshan.gov.cn/hsq/0dc60d75f5a7487dafa7fbf5ebba4e3d/202608/c06_372275.shtml",
+      "publisher": "鸡西市恒山区人民政府",
+      "title": "2025年鸡西市恒山区政府财政决算"
+    },
+    "heilongjiang-round267-nzs23": {
+      "url": "https://www.nzs.gov.cn/nzsq/c102382/202412/c02_517162.shtml",
+      "publisher": "齐齐哈尔市碾子山区人民政府",
+      "title": "2023年齐齐哈尔市碾子山区政府财政决算"
+    },
+    "heilongjiang-round267-nzs24": {
+      "url": "https://www.nzs.gov.cn/nzsq/c102382/202511/c02_589337.shtml",
+      "publisher": "齐齐哈尔市碾子山区人民政府",
+      "title": "2024年齐齐哈尔市碾子山区政府财政决算"
+    },
+    "heilongjiang-round267-nzs25": {
+      "url": "https://www.nzs.gov.cn/nzsq/c102382/202611/c02_651511.shtml",
+      "publisher": "齐齐哈尔市碾子山区人民政府",
+      "title": "2025年齐齐哈尔市碾子山区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 230303,
+      "year": 2023,
+      "source": "heilongjiang-round267-hs23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "全区财政决算，2024年总表上年列同额。",
+      "budgetRevenueWan": 13169,
+      "taxRevenueWan": 9963,
+      "nonTaxRevenueWan": 3206,
+      "budgetExpenditureWan": 61812
+    },
+    {
+      "code": 230303,
+      "year": 2024,
+      "source": "heilongjiang-round267-hs24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "全区财政决算。税种明细合计5,552万元，与表2.3税收总额一致。同比列部分与两年金额不符，采用实际金额。",
+      "budgetRevenueWan": 14621,
+      "taxRevenueWan": 5552,
+      "nonTaxRevenueWan": 9069,
+      "budgetExpenditureWan": 72437
+    },
+    {
+      "code": 230303,
+      "year": 2025,
+      "source": "heilongjiang-round267-hs25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "全区财政决算。政府报告及一般公共预算收支总表、决算表可交叉核对。",
+      "budgetRevenueWan": 10505,
+      "taxRevenueWan": 4452,
+      "nonTaxRevenueWan": 6053,
+      "budgetExpenditureWan": 75962
+    },
+    {
+      "code": 230207,
+      "year": 2023,
+      "source": "heilongjiang-round267-nzs23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "报告按区级政府决算收录，表2.3、2.4及2024年总表上年列核对。",
+      "budgetRevenueWan": 5904,
+      "taxRevenueWan": 1186,
+      "nonTaxRevenueWan": 4718,
+      "budgetExpenditureWan": 73408
+    },
+    {
+      "code": 230207,
+      "year": 2024,
+      "source": "heilongjiang-round267-nzs24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数及正文",
+      "note": "公开标题为区本级，正文明确市财政局已批复。区政府报告与决算表一致。",
+      "budgetRevenueWan": 2282,
+      "taxRevenueWan": 825,
+      "nonTaxRevenueWan": 1457,
+      "budgetExpenditureWan": 73487
+    },
+    {
+      "code": 230207,
+      "year": 2025,
+      "source": "heilongjiang-round267-nzs25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件PDF第4页报告及第9页表2.3、表2.4",
+      "note": "区级政府决算已由市财政局批复，报告收支与表2.3扫描收入及支出表吻合。",
+      "budgetRevenueWan": 2980,
+      "taxRevenueWan": 1023,
+      "nonTaxRevenueWan": 1957,
+      "budgetExpenditureWan": 74995
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "ningxia-shapotou-commun-2024": {
+      "title": "中卫市沙坡头区 2024 年国民经济和社会发展统计公报",
+      "publisher": "中卫市沙坡头区统计局",
+      "url": "https://www.spt.gov.cn/xxgk/bmxxgkml/sptqtjj/fdzdgknr_51652/tjxx_51662/tjgb_51663/202505/W020250520582029321755.png"
+    },
+    "shanghai-hongkou-final-2024": {
+      "title": "关于虹口区 2024 年财政决算的报告",
+      "publisher": "虹口区财政局，载虹口区人大常委会公报",
+      "url": "https://www.hkrd.gov.cn/upload/resources/file/2025/12/23/30315.pdf"
+    },
+    "shanghai-fengxian-yearbook-2025": {
+      "title": "《奉贤统计年鉴 2025》",
+      "publisher": "上海市奉贤区统计局",
+      "url": "https://www.fengxian.gov.cn/tjj/tjsj/tjnj/20251113/98582/8b00c66a565e47608a5251ee3461006f.pdf"
+    },
+    "ningxia-yinchuan-communique-2025": {
+      "title": "银川市 2025 年国民经济和社会发展统计公报",
+      "publisher": "银川市统计局",
+      "url": "https://www.yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202604/t20260427_5226142.html"
+    },
+    "ningxia-wuzhong-communique-2025": {
+      "title": "吴忠市 2025 年国民经济和社会发展统计公报",
+      "publisher": "吴忠市统计局",
+      "url": "https://www.wuzhong.gov.cn/tjsj/tjgb_42038/202605/t20260507_5233509.html"
+    },
+    "tianjin-municipality-communique-2025": {
+      "title": "天津市 2025 年国民经济和社会发展统计公报",
+      "publisher": "天津市统计局、国家统计局天津调查总队",
+      "url": "https://www.tj.gov.cn/sq/tjgb/202603/t20260327_7271193.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 640502,
+      "year": 2024,
+      "source": "ningxia-shapotou-commun-2024",
+      "locator": "第 15 页，七、财政和金融",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 46400,
+      "taxGrowthPct": 14.8,
+      "roundingWan": 100,
+      "budgetExpenditureWan": 340900,
+      "taxRevenueWan": 30600
+    },
+    {
+      "code": 310109,
+      "year": 2024,
+      "source": "shanghai-hongkou-final-2024",
+      "locator": "2025 年第三号公报，第 37 页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2088207,
+      "note": "报告在该段公布年度一般公共预算收支。",
+      "budgetExpenditureWan": 2815350
+    },
+    {
+      "code": 310120,
+      "year": 2024,
+      "source": "shanghai-fengxian-yearbook-2025",
+      "locator": "财政收入表区级收入；统计公报财政支出",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 2168394,
+      "roundingWan": 100,
+      "note": "税务部门征收额和全区税收总额的统计范围不同于地方预算税收，故保留已明确的区级收支项目。",
+      "budgetExpenditureWan": 3327300
+    },
+    {
+      "code": 640100,
+      "year": 2025,
+      "source": "ningxia-yinchuan-communique-2025",
+      "locator": "财政金融段",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 2097000,
+      "taxGrowthPct": 4.3,
+      "roundingWan": 100,
+      "taxRevenueWan": 1524700
+    },
+    {
+      "code": 640300,
+      "year": 2025,
+      "source": "ningxia-wuzhong-communique-2025",
+      "locator": "财政金融段",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 474900,
+      "taxGrowthPct": 7.7,
+      "roundingWan": 100,
+      "taxRevenueWan": 332900
+    },
+    {
+      "code": 120000,
+      "year": 2025,
+      "source": "tianjin-municipality-communique-2025",
+      "locator": "财政收支段",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 22217300,
+      "taxGrowthPct": 4.3,
+      "roundingWan": 100,
+      "budgetExpenditureWan": 33596900,
+      "taxRevenueWan": 16903900
+    }
+  ]
+}

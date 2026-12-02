@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "hebei-round232-ln23": {
+      "url": "https://www.luannan.gov.cn/OpennessContent/show/5025.html",
+      "publisher": "滦南县财政局",
+      "title": "滦南县2023年政府财政决算"
+    },
+    "hebei-round232-ln24": {
+      "url": "https://www.luannan.gov.cn/OpennessContent/show/7806.html",
+      "publisher": "滦南县财政局",
+      "title": "滦南县2024年政府财政决算"
+    },
+    "hebei-round232-ln25": {
+      "url": "https://www.luannan.gov.cn/OpennessContent/show/9060.html",
+      "publisher": "滦南县财政局",
+      "title": "滦南县2025年政府财政决算"
+    },
+    "hebei-round232-zh23": {
+      "url": "http://www.zunhua.gov.cn/zunhua/shijijuesuan/20240823/1201604012.html",
+      "publisher": "遵化市财政局",
+      "title": "遵化市2023年政府财政决算"
+    },
+    "hebei-round232-zh24": {
+      "url": "http://www.zunhua.gov.cn/zunhua/shijijuesuan/20250903/1211605024.html",
+      "publisher": "遵化市财政局",
+      "title": "遵化市2024年政府财政决算"
+    },
+    "hebei-round232-zh25": {
+      "url": "http://www.zunhua.gov.cn/zunhua/shijijuesuan/20260831/1211637619.html",
+      "publisher": "遵化市财政局",
+      "title": "遵化市2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130224,
+      "year": 2023,
+      "source": "hebei-round232-ln23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府总决算公开报表》PDF第6、7页，§1、§2",
+      "note": "原表列滦南县本级财政，按同年财政管理范围。",
+      "budgetRevenueWan": 177786,
+      "taxRevenueWan": 71234,
+      "nonTaxRevenueWan": 106552,
+      "budgetExpenditureWan": 424650
+    },
+    {
+      "code": 130224,
+      "year": 2024,
+      "source": "hebei-round232-ln24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府总决算公开报表》PDF第6、7页，§1、§2",
+      "note": "原表列滦南县本级财政，按同年财政管理范围。县人大报告与报表的收支绝对额一致，支出同比和调整预算数有差异。",
+      "budgetRevenueWan": 148787,
+      "taxRevenueWan": 80924,
+      "nonTaxRevenueWan": 67863,
+      "budgetExpenditureWan": 445969
+    },
+    {
+      "code": 130224,
+      "year": 2025,
+      "source": "hebei-round232-ln25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府总决算公开报表》PDF第6、7页，§1、§2",
+      "note": "原表列滦南县本级财政，按同年财政管理范围。",
+      "budgetRevenueWan": 150935,
+      "taxRevenueWan": 80974,
+      "nonTaxRevenueWan": 69961,
+      "budgetExpenditureWan": 452309
+    },
+    {
+      "code": 130281,
+      "year": 2023,
+      "source": "hebei-round232-zh23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《政府总决算公开报表》PDF第6、7页，§1、§2",
+      "note": "遵化市财政总决算范围。",
+      "budgetRevenueWan": 200122,
+      "taxRevenueWan": 74832,
+      "nonTaxRevenueWan": 125290,
+      "budgetExpenditureWan": 562447
+    },
+    {
+      "code": 130281,
+      "year": 2024,
+      "source": "hebei-round232-zh24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《政府总决算公开报表》PDF第6、7页，§1、§2",
+      "note": "遵化市财政总决算范围。",
+      "budgetRevenueWan": 200690,
+      "taxRevenueWan": 82685,
+      "nonTaxRevenueWan": 118005,
+      "budgetExpenditureWan": 599314
+    },
+    {
+      "code": 130281,
+      "year": 2025,
+      "source": "hebei-round232-zh25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《政府总决算公开报表》PDF第6、7页，§1、§2",
+      "note": "遵化市财政总决算范围。",
+      "budgetRevenueWan": 180707,
+      "taxRevenueWan": 87303,
+      "nonTaxRevenueWan": 93404,
+      "budgetExpenditureWan": 640576
+    }
+  ]
+}

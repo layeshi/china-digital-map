@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "zunyi-xishui-fiscal-final-2024": {
+      "title": "习水县2024年财政决算（草案）和2025年1-6月财政预算执行情况报告",
+      "publisher": "习水县财政局",
+      "url": "https://www.xsx.gov.cn/zwgk/zdlyxx/czzj/czszqk/202508/t20250812_88450970.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520330,
+      "year": 2024,
+      "source": "zunyi-xishui-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项第2、3小项，附表二、四2024年决算数列，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 287648,
+      "taxRevenueWan": 245095,
+      "nonTaxRevenueWan": 42553,
+      "budgetExpenditureWan": 670674,
+      "taxGrowthPct": 4.96
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "sources": {
+    "xinjiang-round187-shule-2024": {
+      "title": "疏勒县2024年政府决算公开",
+      "publisher": "疏勒县财政局",
+      "url": "http://www.shule.gov.cn/slx/c107670/202511/713f196c86ed44ae87258df9b554d2fa.shtml"
+    },
+    "xinjiang-round187-shule-2025": {
+      "title": "疏勒县2025年政府决算公开",
+      "publisher": "疏勒县财政局",
+      "url": "http://www.shule.gov.cn/slx/c107670/202611/b05c48d19b94467a9e78c1355606d29c.shtml"
+    },
+    "xinjiang-round187-yingjisha-2024": {
+      "title": "英吉沙县2024年政府决算公开",
+      "publisher": "英吉沙县财政局",
+      "url": "http://www.yjs.gov.cn/yjs/c106881/202509/ae0596e8b9ed49ae99ed99634493ed96.shtml"
+    },
+    "xinjiang-round187-yingjisha-2025": {
+      "title": "英吉沙县2025年政府决算公开",
+      "publisher": "英吉沙县财政局",
+      "url": "http://www.yjs.gov.cn/yjs/c106881/202609/cd079be329da450a98543f29cccedf11.shtml"
+    },
+    "xinjiang-round187-zepu-2024": {
+      "title": "泽普县2024年政府决算公开",
+      "publisher": "泽普县财政局",
+      "url": "http://www.xjzp.gov.cn/zpx/c106974/202510/76b1deb4cfaf418a81ddeee2d117cefe.shtml"
+    },
+    "xinjiang-round187-maigaiti-2024": {
+      "title": "麦盖提县2024年政府决算公开",
+      "publisher": "麦盖提县财政局",
+      "url": "http://www.mgt.gov.cn/mgtx/c107787/202511/fd941dd335574fb59e6e2eb2aa650d61.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 653122,
+      "year": 2024,
+      "source": "xinjiang-round187-shule-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第42、52、63、102页",
+      "note": "按县财政决算范围。喀什经济开发区单列，县域内涉及开发区的财政边界待核。",
+      "budgetRevenueWan": 61918,
+      "taxRevenueWan": 36008,
+      "nonTaxRevenueWan": 25910,
+      "budgetExpenditureWan": 497382
+    },
+    {
+      "code": 653122,
+      "year": 2025,
+      "source": "xinjiang-round187-shule-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第57、71、84、136页",
+      "note": "按当年县级决算报告及一般公共预算收支表，财政体制调整改变收入分享范围。",
+      "budgetRevenueWan": 53403,
+      "taxRevenueWan": 26532,
+      "nonTaxRevenueWan": 26871,
+      "budgetExpenditureWan": 436599
+    },
+    {
+      "code": 653123,
+      "year": 2024,
+      "source": "xinjiang-round187-yingjisha-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版印刷第4–5、35、49、85页",
+      "note": "核对县级一般公共预算收支原表和全县决算报告。本级细表另列。",
+      "budgetRevenueWan": 29894,
+      "taxRevenueWan": 12871,
+      "nonTaxRevenueWan": 17023,
+      "budgetExpenditureWan": 418546
+    },
+    {
+      "code": 653123,
+      "year": 2025,
+      "source": "xinjiang-round187-yingjisha-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版第4–5页，政府决算报告",
+      "note": "采用当年县级留存实数，报告同时列有上级分成前收入35502万元。",
+      "budgetRevenueWan": 26906,
+      "taxRevenueWan": 9930,
+      "nonTaxRevenueWan": 16976,
+      "budgetExpenditureWan": 442768
+    },
+    {
+      "code": 653124,
+      "year": 2024,
+      "source": "xinjiang-round187-zepu-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算ZIP第2部分，收入表PDF第1、9、19页及支出表第46页",
+      "note": "县级一般公共预算收支原表与政府决算报告一致。",
+      "budgetRevenueWan": 34756,
+      "taxRevenueWan": 22930,
+      "nonTaxRevenueWan": 11826,
+      "budgetExpenditureWan": 310813
+    },
+    {
+      "code": 653127,
+      "year": 2023,
+      "source": "xinjiang-round187-maigaiti-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年政府决算图版印刷第2页",
+      "note": "按2024年原报告列税收同比减收和非税同比增收额还原2023年，收入是分项合计。",
+      "budgetRevenueWan": 29553,
+      "taxRevenueWan": 14595,
+      "nonTaxRevenueWan": 14958
+    },
+    {
+      "code": 653127,
+      "year": 2024,
+      "source": "xinjiang-round187-maigaiti-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版印刷第2、46、59、81页",
+      "note": "核对县级一般公共预算收支表与政府决算报告。本级细表另列。",
+      "budgetRevenueWan": 35594,
+      "taxRevenueWan": 14516,
+      "nonTaxRevenueWan": 21078,
+      "budgetExpenditureWan": 394758
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "gd-445302-final-2024": {
+      "title": "2024年云浮市云城区政府决算",
+      "publisher": "云浮市云城区财政局",
+      "url": "http://www.yfyunchengqu.gov.cn/attachment/0/117/117990/1956366.pdf"
+    },
+    "gd-445303-final-2024": {
+      "title": "2024年云浮市云安区政府决算",
+      "publisher": "云浮市云安区财政局",
+      "url": "https://www.yunan.gov.cn/attachment/0/115/115909/1947157.pdf"
+    },
+    "gd-445321-final-2024": {
+      "title": "2024年新兴县政府决算",
+      "publisher": "新兴县财政局",
+      "url": "https://www.xinxing.gov.cn/yfxxczj/gkmlpt/content/1/1961/post_1961806.html"
+    },
+    "gd-445322-final-2024": {
+      "title": "2024年郁南县政府决算",
+      "publisher": "郁南县财政局",
+      "url": "https://www.gdyunan.gov.cn/yfynczj/gkmlpt/content/1/1952/post_1952134.html"
+    },
+    "gd-445381-final-2024": {
+      "title": "2024年罗定市政府决算",
+      "publisher": "罗定市财政局",
+      "url": "https://www.luoding.gov.cn/attachment/0/117/117047/1952968.pdf"
+    },
+    "gd-445300-final-2024": {
+      "title": "2024年云浮市本级政府决算",
+      "publisher": "云浮市财政局",
+      "url": "https://www.yunfu.gov.cn/yfczj/attachment/0/126/126684/1947119.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 445300,
+      "year": 2024,
+      "source": "gd-445300-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算 PDF 第17、18页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 132892,
+      "taxRevenueWan": 84477,
+      "nonTaxRevenueWan": 48415,
+      "budgetExpenditureWan": 335437
+    },
+    {
+      "code": 445302,
+      "year": 2024,
+      "source": "gd-445302-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第15、16页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 88574,
+      "taxRevenueWan": 24069,
+      "nonTaxRevenueWan": 64505,
+      "budgetExpenditureWan": 296336
+    },
+    {
+      "code": 445303,
+      "year": 2024,
+      "source": "gd-445303-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第14、15页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 59185,
+      "taxRevenueWan": 12880,
+      "nonTaxRevenueWan": 46305,
+      "budgetExpenditureWan": 270270,
+      "note": "非税采用收入决算表的 46,305 万元，报告正文写为 45,305 万元。"
+    },
+    {
+      "code": 445321,
+      "year": 2024,
+      "source": "gd-445321-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第11、12页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 152544,
+      "taxRevenueWan": 82138,
+      "nonTaxRevenueWan": 70406,
+      "budgetExpenditureWan": 519962
+    },
+    {
+      "code": 445322,
+      "year": 2024,
+      "source": "gd-445322-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第12、13页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 52380,
+      "taxRevenueWan": 28804,
+      "nonTaxRevenueWan": 23576,
+      "budgetExpenditureWan": 388609
+    },
+    {
+      "code": 445381,
+      "year": 2024,
+      "source": "gd-445381-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算 PDF 第11、12页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 137451,
+      "taxRevenueWan": 57693,
+      "nonTaxRevenueWan": 79758,
+      "budgetExpenditureWan": 764551
+    }
+  ]
+}

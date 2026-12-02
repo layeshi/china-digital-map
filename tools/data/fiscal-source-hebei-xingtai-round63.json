@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "hebei-round63-xindu": {
+      "title": "2024年度信都区财政总决算公开",
+      "publisher": "邢台市信都区财政局",
+      "url": "https://www.xinduqu.gov.cn/content/content_xxgk.jsp?contentId=151194"
+    },
+    "hebei-round63-nanhe": {
+      "title": "邢台市南和区2024年度财政决算",
+      "publisher": "邢台市南和区财政局",
+      "url": "http://info.nanhe.gov.cn/main/file/2026-08-27/1787797546996402be5829e8636a376001a04109a7f42a77.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 130503,
+      "year": 2024,
+      "source": "hebei-round63-xindu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 318855,
+      "taxRevenueWan": 196955,
+      "nonTaxRevenueWan": 121900,
+      "budgetExpenditureWan": 598244,
+      "note": "区政府财政决算公布范围；收入及支出与省统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130503,
+      "year": 2023,
+      "source": "hebei-round63-xindu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024年财政总决算表§1、§2，上年同期数列，PDF第5–6页",
+      "budgetRevenueWan": 330346,
+      "taxRevenueWan": 205244,
+      "nonTaxRevenueWan": 125102,
+      "budgetExpenditureWan": 483526,
+      "note": "区政府财政决算公布范围；采用原表上年同期列。"
+    },
+    {
+      "code": 130506,
+      "year": 2024,
+      "source": "hebei-round63-nanhe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 83221,
+      "taxRevenueWan": 48743,
+      "nonTaxRevenueWan": 34478,
+      "budgetExpenditureWan": 278933,
+      "note": "区政府财政决算公布范围；收入表明确标注本级；收入及支出与省统计年鉴对应地区行一致。"
+    }
+  ]
+}

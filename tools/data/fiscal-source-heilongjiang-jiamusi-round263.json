@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "heilongjiang-round263-hn23": {
+      "url": "https://www.huanan.gov.cn/hnx/c100184/202411/c04_105279.shtml",
+      "publisher": "桦南县人民政府",
+      "title": "2023年桦南县政府财政决算"
+    },
+    "heilongjiang-round263-hn24": {
+      "url": "https://www.huanan.gov.cn/hnx/c100184/202508/c04_169727.shtml",
+      "publisher": "桦南县人民政府",
+      "title": "2024年桦南县政府财政决算"
+    },
+    "heilongjiang-round263-hn25": {
+      "url": "https://www.huanan.gov.cn/hnx/c100184/202611/c04_316122.shtml",
+      "publisher": "桦南县人民政府",
+      "title": "2025年桦南县政府财政决算"
+    },
+    "heilongjiang-round263-jq23": {
+      "url": "https://www.jmsqjq.gov.cn/qjq/c100063/202408/c04_117291.shtml",
+      "publisher": "佳木斯市前进区人民政府",
+      "title": "2023年佳木斯市前进区政府财政决算"
+    },
+    "heilongjiang-round263-jq24": {
+      "url": "https://www.jmsqjq.gov.cn/qjq/c100063/202608/c04_117294.shtml",
+      "publisher": "佳木斯市前进区人民政府",
+      "title": "2024年佳木斯市前进区政府财政决算"
+    },
+    "heilongjiang-round263-jqexec25": {
+      "url": "https://www.jmsqjq.gov.cn/qjq/c100046/202602/c04_286196.shtml",
+      "publisher": "佳木斯市前进区人民政府",
+      "title": "2025年佳木斯市前进区预算执行情况和2026年预算草案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 230822,
+      "year": 2023,
+      "source": "heilongjiang-round263-hn23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "政府总决算表与全县预算执行报告一致。",
+      "budgetRevenueWan": 70056,
+      "taxRevenueWan": 19557,
+      "nonTaxRevenueWan": 50499,
+      "budgetExpenditureWan": 428401
+    },
+    {
+      "code": 230822,
+      "year": 2024,
+      "source": "heilongjiang-round263-hn24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "政府决算报告及表2.4的全县支出为500827万元。年度统计公报为500915万元，收入和税额一致。采用当年正式决算的四个值。",
+      "budgetRevenueWan": 70730,
+      "taxRevenueWan": 19690,
+      "nonTaxRevenueWan": 51040,
+      "budgetExpenditureWan": 500827
+    },
+    {
+      "code": 230822,
+      "year": 2025,
+      "source": "heilongjiang-round263-hn25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "全县政府决算。表2.3单位为万元，正文非税单位误写作元；原表及官方统计公报相互核对。",
+      "budgetRevenueWan": 85030,
+      "taxRevenueWan": 18164,
+      "nonTaxRevenueWan": 66866,
+      "budgetExpenditureWan": 499987
+    },
+    {
+      "code": 230804,
+      "year": 2023,
+      "source": "heilongjiang-round263-jq23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5，决算数",
+      "note": "政府公开标题为区本级总决算。次年收支对照列同额。",
+      "budgetRevenueWan": 15463,
+      "taxRevenueWan": 11779,
+      "nonTaxRevenueWan": 3684,
+      "budgetExpenditureWan": 55428
+    },
+    {
+      "code": 230804,
+      "year": 2024,
+      "source": "heilongjiang-round263-jq24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5及报告第一部分",
+      "note": "政府公开标题为区本级财政总决算，正文称全区、未另列财政范围不同的收支，按区本级保守收录。",
+      "budgetRevenueWan": 13828,
+      "taxRevenueWan": 10968,
+      "nonTaxRevenueWan": 2860,
+      "budgetExpenditureWan": 46754
+    },
+    {
+      "code": 230804,
+      "year": 2025,
+      "source": "heilongjiang-round263-jqexec25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2026年政府预算附件PDF第4至5页，2025年全年执行及落实年度重点工作",
+      "note": "全年预算执行报告明确称全区。非税为同范围收入减税额。2025年政府决算尚未取得。",
+      "budgetRevenueWan": 16259,
+      "taxRevenueWan": 14469,
+      "nonTaxRevenueWan": 1790,
+      "budgetExpenditureWan": 42386
+    }
+  ]
+}

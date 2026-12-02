@@ -1,0 +1,1842 @@
+{
+  "sources": {
+    "sichuan-county-yearbook-2025-12-09": {
+      "title": "《四川统计年鉴 2025》12-9 各县（市、区）财政、贸易主要指标",
+      "publisher": "四川省统计局",
+      "url": "https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/12-09.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 510104,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 14 行",
+      "budgetRevenueWan": 957345,
+      "budgetExpenditureWan": 713958
+    },
+    {
+      "code": 510105,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 15 行",
+      "budgetRevenueWan": 1164972,
+      "budgetExpenditureWan": 834657
+    },
+    {
+      "code": 510106,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 16 行",
+      "budgetRevenueWan": 850750,
+      "budgetExpenditureWan": 848154
+    },
+    {
+      "code": 510107,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 17 行",
+      "budgetRevenueWan": 4174298,
+      "budgetExpenditureWan": 3882592
+    },
+    {
+      "code": 510108,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 18 行",
+      "budgetRevenueWan": 626754,
+      "budgetExpenditureWan": 805950
+    },
+    {
+      "code": 510112,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 19 行",
+      "budgetRevenueWan": 1086104,
+      "budgetExpenditureWan": 1446662
+    },
+    {
+      "code": 510113,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 20 行",
+      "budgetRevenueWan": 518209,
+      "budgetExpenditureWan": 953969
+    },
+    {
+      "code": 510114,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 21 行",
+      "budgetRevenueWan": 700533,
+      "budgetExpenditureWan": 963146
+    },
+    {
+      "code": 510115,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 22 行",
+      "budgetRevenueWan": 589262,
+      "budgetExpenditureWan": 782458
+    },
+    {
+      "code": 510116,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 23 行",
+      "budgetRevenueWan": 2336959,
+      "budgetExpenditureWan": 2972467
+    },
+    {
+      "code": 510117,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 24 行",
+      "budgetRevenueWan": 643238,
+      "budgetExpenditureWan": 883461
+    },
+    {
+      "code": 510118,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 25 行",
+      "budgetRevenueWan": 400562,
+      "budgetExpenditureWan": 620222
+    },
+    {
+      "code": 510121,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 26 行",
+      "budgetRevenueWan": 511113,
+      "budgetExpenditureWan": 917969
+    },
+    {
+      "code": 510129,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 27 行",
+      "budgetRevenueWan": 255389,
+      "budgetExpenditureWan": 533039
+    },
+    {
+      "code": 510131,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 28 行",
+      "budgetRevenueWan": 164987,
+      "budgetExpenditureWan": 307246
+    },
+    {
+      "code": 510181,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 29 行",
+      "budgetRevenueWan": 406356,
+      "budgetExpenditureWan": 692220
+    },
+    {
+      "code": 510182,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 30 行",
+      "budgetRevenueWan": 428500,
+      "budgetExpenditureWan": 712207
+    },
+    {
+      "code": 510183,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 31 行",
+      "budgetRevenueWan": 372863,
+      "budgetExpenditureWan": 669253
+    },
+    {
+      "code": 510184,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 32 行",
+      "budgetRevenueWan": 383247,
+      "budgetExpenditureWan": 637150
+    },
+    {
+      "code": 510185,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 33 行",
+      "budgetRevenueWan": 566873,
+      "budgetExpenditureWan": 1290719
+    },
+    {
+      "code": 510302,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 35 行",
+      "budgetRevenueWan": 82698,
+      "budgetExpenditureWan": 175918
+    },
+    {
+      "code": 510303,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 36 行",
+      "budgetRevenueWan": 47565,
+      "budgetExpenditureWan": 228257
+    },
+    {
+      "code": 510304,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 37 行",
+      "budgetRevenueWan": 65965,
+      "budgetExpenditureWan": 232614
+    },
+    {
+      "code": 510311,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 38 行",
+      "budgetRevenueWan": 81496,
+      "budgetExpenditureWan": 249596
+    },
+    {
+      "code": 510321,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 39 行",
+      "budgetRevenueWan": 101212,
+      "budgetExpenditureWan": 446219
+    },
+    {
+      "code": 510322,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 40 行",
+      "budgetRevenueWan": 160994,
+      "budgetExpenditureWan": 586719
+    },
+    {
+      "code": 510402,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 42 行",
+      "budgetRevenueWan": 99268,
+      "budgetExpenditureWan": 217787
+    },
+    {
+      "code": 510403,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 43 行",
+      "budgetRevenueWan": 30362,
+      "budgetExpenditureWan": 123920
+    },
+    {
+      "code": 510411,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 44 行",
+      "budgetRevenueWan": 93549,
+      "budgetExpenditureWan": 232367
+    },
+    {
+      "code": 510421,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 45 行",
+      "budgetRevenueWan": 167606,
+      "budgetExpenditureWan": 295937
+    },
+    {
+      "code": 510422,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 46 行",
+      "budgetRevenueWan": 300171,
+      "budgetExpenditureWan": 332775
+    },
+    {
+      "code": 510502,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 48 行",
+      "budgetRevenueWan": 284166,
+      "budgetExpenditureWan": 517137
+    },
+    {
+      "code": 510503,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 49 行",
+      "budgetRevenueWan": 156594,
+      "budgetExpenditureWan": 344951
+    },
+    {
+      "code": 510504,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 50 行",
+      "budgetRevenueWan": 196668,
+      "budgetExpenditureWan": 359435
+    },
+    {
+      "code": 510521,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 51 行",
+      "budgetRevenueWan": 135136,
+      "budgetExpenditureWan": 591629
+    },
+    {
+      "code": 510522,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 52 行",
+      "budgetRevenueWan": 116285,
+      "budgetExpenditureWan": 493635
+    },
+    {
+      "code": 510524,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 53 行",
+      "budgetRevenueWan": 125588,
+      "budgetExpenditureWan": 512770
+    },
+    {
+      "code": 510525,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 54 行",
+      "budgetRevenueWan": 327485,
+      "budgetExpenditureWan": 692253
+    },
+    {
+      "code": 510603,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 56 行",
+      "budgetRevenueWan": 233104,
+      "budgetExpenditureWan": 449336
+    },
+    {
+      "code": 510604,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 57 行",
+      "budgetRevenueWan": 105133,
+      "budgetExpenditureWan": 250456
+    },
+    {
+      "code": 510623,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 58 行",
+      "budgetRevenueWan": 149006,
+      "budgetExpenditureWan": 733082
+    },
+    {
+      "code": 510681,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 59 行",
+      "budgetRevenueWan": 360119,
+      "budgetExpenditureWan": 547704
+    },
+    {
+      "code": 510682,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 60 行",
+      "budgetRevenueWan": 311120,
+      "budgetExpenditureWan": 462199
+    },
+    {
+      "code": 510683,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 61 行",
+      "budgetRevenueWan": 367008,
+      "budgetExpenditureWan": 564529
+    },
+    {
+      "code": 510703,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 63 行",
+      "budgetRevenueWan": 778875,
+      "budgetExpenditureWan": 1082917
+    },
+    {
+      "code": 510704,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 64 行",
+      "budgetRevenueWan": 182817,
+      "budgetExpenditureWan": 491727
+    },
+    {
+      "code": 510705,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 65 行",
+      "budgetRevenueWan": 160775,
+      "budgetExpenditureWan": 391399
+    },
+    {
+      "code": 510722,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 66 行",
+      "budgetRevenueWan": 175919,
+      "budgetExpenditureWan": 734998
+    },
+    {
+      "code": 510723,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 67 行",
+      "budgetRevenueWan": 72609,
+      "budgetExpenditureWan": 437332
+    },
+    {
+      "code": 510725,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 68 行",
+      "budgetRevenueWan": 58107,
+      "budgetExpenditureWan": 302016
+    },
+    {
+      "code": 510726,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 69 行",
+      "budgetRevenueWan": 70129,
+      "budgetExpenditureWan": 275370
+    },
+    {
+      "code": 510727,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 70 行",
+      "budgetRevenueWan": 37032,
+      "budgetExpenditureWan": 280728
+    },
+    {
+      "code": 510781,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 71 行",
+      "budgetRevenueWan": 388027,
+      "budgetExpenditureWan": 640377
+    },
+    {
+      "code": 510802,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 73 行",
+      "budgetRevenueWan": 103429,
+      "budgetExpenditureWan": 389220,
+      "note": "采用利州区财政范围；广元经开区有代管利州区乡镇街道，园区财政未并入。相关范围证据见第210批来源调查。"
+    },
+    {
+      "code": 510811,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 74 行",
+      "budgetRevenueWan": 44187,
+      "budgetExpenditureWan": 282367
+    },
+    {
+      "code": 510812,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 75 行",
+      "budgetRevenueWan": 40385,
+      "budgetExpenditureWan": 257256
+    },
+    {
+      "code": 510821,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 76 行",
+      "budgetRevenueWan": 66907,
+      "budgetExpenditureWan": 386701
+    },
+    {
+      "code": 510822,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 77 行",
+      "budgetRevenueWan": 64983,
+      "budgetExpenditureWan": 350747
+    },
+    {
+      "code": 510823,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 78 行",
+      "budgetRevenueWan": 65579,
+      "budgetExpenditureWan": 487002
+    },
+    {
+      "code": 510824,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 79 行",
+      "budgetRevenueWan": 109466,
+      "budgetExpenditureWan": 529204
+    },
+    {
+      "code": 510903,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 81 行",
+      "budgetRevenueWan": 231746,
+      "budgetExpenditureWan": 729649
+    },
+    {
+      "code": 510904,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 82 行",
+      "budgetRevenueWan": 100267,
+      "budgetExpenditureWan": 453706
+    },
+    {
+      "code": 510921,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 83 行",
+      "budgetRevenueWan": 69699,
+      "budgetExpenditureWan": 450022
+    },
+    {
+      "code": 510923,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 84 行",
+      "budgetRevenueWan": 80144,
+      "budgetExpenditureWan": 320949
+    },
+    {
+      "code": 510981,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 85 行",
+      "budgetRevenueWan": 343696,
+      "budgetExpenditureWan": 707602
+    },
+    {
+      "code": 511002,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 87 行",
+      "budgetRevenueWan": 65955,
+      "budgetExpenditureWan": 299345
+    },
+    {
+      "code": 511011,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 88 行",
+      "budgetRevenueWan": 120362,
+      "budgetExpenditureWan": 480839
+    },
+    {
+      "code": 511024,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 89 行",
+      "budgetRevenueWan": 161375,
+      "budgetExpenditureWan": 492231
+    },
+    {
+      "code": 511025,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 90 行",
+      "budgetRevenueWan": 126718,
+      "budgetExpenditureWan": 657688
+    },
+    {
+      "code": 511083,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 91 行",
+      "budgetRevenueWan": 126322,
+      "budgetExpenditureWan": 478496
+    },
+    {
+      "code": 511102,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 93 行",
+      "budgetRevenueWan": 111669,
+      "budgetExpenditureWan": 300069
+    },
+    {
+      "code": 511111,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 94 行",
+      "budgetRevenueWan": 93060,
+      "budgetExpenditureWan": 200078
+    },
+    {
+      "code": 511112,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 95 行",
+      "budgetRevenueWan": 200573,
+      "budgetExpenditureWan": 353600
+    },
+    {
+      "code": 511113,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 96 行",
+      "budgetRevenueWan": 37829,
+      "budgetExpenditureWan": 116977
+    },
+    {
+      "code": 511123,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 97 行",
+      "budgetRevenueWan": 134340,
+      "budgetExpenditureWan": 312591
+    },
+    {
+      "code": 511124,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 98 行",
+      "budgetRevenueWan": 38964,
+      "budgetExpenditureWan": 251439
+    },
+    {
+      "code": 511126,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 99 行",
+      "budgetRevenueWan": 131185,
+      "budgetExpenditureWan": 289309
+    },
+    {
+      "code": 511129,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 100 行",
+      "budgetRevenueWan": 38333,
+      "budgetExpenditureWan": 214912
+    },
+    {
+      "code": 511132,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 101 行",
+      "budgetRevenueWan": 71834,
+      "budgetExpenditureWan": 232283
+    },
+    {
+      "code": 511133,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 102 行",
+      "budgetRevenueWan": 94196,
+      "budgetExpenditureWan": 324239
+    },
+    {
+      "code": 511181,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 103 行",
+      "budgetRevenueWan": 240154,
+      "budgetExpenditureWan": 331063
+    },
+    {
+      "code": 511302,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 105 行",
+      "budgetRevenueWan": 160584,
+      "budgetExpenditureWan": 486929
+    },
+    {
+      "code": 511303,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 106 行",
+      "budgetRevenueWan": 76111,
+      "budgetExpenditureWan": 399159
+    },
+    {
+      "code": 511304,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 107 行",
+      "budgetRevenueWan": 92249,
+      "budgetExpenditureWan": 462116
+    },
+    {
+      "code": 511321,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 108 行",
+      "budgetRevenueWan": 107622,
+      "budgetExpenditureWan": 685553
+    },
+    {
+      "code": 511322,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 109 行",
+      "budgetRevenueWan": 100189,
+      "budgetExpenditureWan": 570711
+    },
+    {
+      "code": 511323,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 110 行",
+      "budgetRevenueWan": 76803,
+      "budgetExpenditureWan": 420215
+    },
+    {
+      "code": 511324,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 111 行",
+      "budgetRevenueWan": 105568,
+      "budgetExpenditureWan": 671187
+    },
+    {
+      "code": 511325,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 112 行",
+      "budgetRevenueWan": 57111,
+      "budgetExpenditureWan": 435383
+    },
+    {
+      "code": 511381,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 113 行",
+      "budgetRevenueWan": 109429,
+      "budgetExpenditureWan": 584366
+    },
+    {
+      "code": 511402,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 115 行",
+      "budgetRevenueWan": 272724,
+      "budgetExpenditureWan": 581663
+    },
+    {
+      "code": 511403,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 116 行",
+      "budgetRevenueWan": 265678,
+      "budgetExpenditureWan": 424706
+    },
+    {
+      "code": 511421,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 117 行",
+      "budgetRevenueWan": 527367,
+      "budgetExpenditureWan": 1085030
+    },
+    {
+      "code": 511423,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 118 行",
+      "budgetRevenueWan": 134821,
+      "budgetExpenditureWan": 310950
+    },
+    {
+      "code": 511424,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 119 行",
+      "budgetRevenueWan": 60071,
+      "budgetExpenditureWan": 163062
+    },
+    {
+      "code": 511425,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 120 行",
+      "budgetRevenueWan": 74037,
+      "budgetExpenditureWan": 199593
+    },
+    {
+      "code": 511502,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 122 行",
+      "budgetRevenueWan": 384994,
+      "budgetExpenditureWan": 725527
+    },
+    {
+      "code": 511503,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 123 行",
+      "budgetRevenueWan": 155165,
+      "budgetExpenditureWan": 386026
+    },
+    {
+      "code": 511504,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 124 行",
+      "budgetRevenueWan": 228312,
+      "budgetExpenditureWan": 582312
+    },
+    {
+      "code": 511523,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 125 行",
+      "budgetRevenueWan": 152212,
+      "budgetExpenditureWan": 397990
+    },
+    {
+      "code": 511524,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 126 行",
+      "budgetRevenueWan": 70758,
+      "budgetExpenditureWan": 297708
+    },
+    {
+      "code": 511525,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 127 行",
+      "budgetRevenueWan": 104355,
+      "budgetExpenditureWan": 378122
+    },
+    {
+      "code": 511526,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 128 行",
+      "budgetRevenueWan": 135889,
+      "budgetExpenditureWan": 321675
+    },
+    {
+      "code": 511527,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 129 行",
+      "budgetRevenueWan": 123838,
+      "budgetExpenditureWan": 318859
+    },
+    {
+      "code": 511528,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 130 行",
+      "budgetRevenueWan": 155226,
+      "budgetExpenditureWan": 428051
+    },
+    {
+      "code": 511529,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 131 行",
+      "budgetRevenueWan": 116259,
+      "budgetExpenditureWan": 278637
+    },
+    {
+      "code": 511602,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 133 行",
+      "budgetRevenueWan": 124248,
+      "budgetExpenditureWan": 556099
+    },
+    {
+      "code": 511603,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 134 行",
+      "budgetRevenueWan": 78360,
+      "budgetExpenditureWan": 250179
+    },
+    {
+      "code": 511621,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 135 行",
+      "budgetRevenueWan": 184306,
+      "budgetExpenditureWan": 665413
+    },
+    {
+      "code": 511622,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 136 行",
+      "budgetRevenueWan": 131198,
+      "budgetExpenditureWan": 468510
+    },
+    {
+      "code": 511623,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 137 行",
+      "budgetRevenueWan": 172816,
+      "budgetExpenditureWan": 605571
+    },
+    {
+      "code": 511681,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 138 行",
+      "budgetRevenueWan": 125212,
+      "budgetExpenditureWan": 312559
+    },
+    {
+      "code": 511702,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 140 行",
+      "budgetRevenueWan": 207924,
+      "budgetExpenditureWan": 495386
+    },
+    {
+      "code": 511703,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 141 行",
+      "budgetRevenueWan": 204996,
+      "budgetExpenditureWan": 700157
+    },
+    {
+      "code": 511722,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 142 行",
+      "budgetRevenueWan": 449802,
+      "budgetExpenditureWan": 995813
+    },
+    {
+      "code": 511723,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 143 行",
+      "budgetRevenueWan": 80456,
+      "budgetExpenditureWan": 416009
+    },
+    {
+      "code": 511724,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 144 行",
+      "budgetRevenueWan": 263505,
+      "budgetExpenditureWan": 782834
+    },
+    {
+      "code": 511725,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 145 行",
+      "budgetRevenueWan": 251510,
+      "budgetExpenditureWan": 782634
+    },
+    {
+      "code": 511781,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 146 行",
+      "budgetRevenueWan": 94335,
+      "budgetExpenditureWan": 478482
+    },
+    {
+      "code": 511802,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 148 行",
+      "budgetRevenueWan": 80584,
+      "budgetExpenditureWan": 252414
+    },
+    {
+      "code": 511803,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 149 行",
+      "budgetRevenueWan": 68326,
+      "budgetExpenditureWan": 261415
+    },
+    {
+      "code": 511822,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 150 行",
+      "budgetRevenueWan": 81236,
+      "budgetExpenditureWan": 227688
+    },
+    {
+      "code": 511823,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 151 行",
+      "budgetRevenueWan": 127643,
+      "budgetExpenditureWan": 316534
+    },
+    {
+      "code": 511824,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 152 行",
+      "budgetRevenueWan": 110170,
+      "budgetExpenditureWan": 300871
+    },
+    {
+      "code": 511825,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 153 行",
+      "budgetRevenueWan": 51529,
+      "budgetExpenditureWan": 204546
+    },
+    {
+      "code": 511826,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 154 行",
+      "budgetRevenueWan": 39371,
+      "budgetExpenditureWan": 173445
+    },
+    {
+      "code": 511827,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 155 行",
+      "budgetRevenueWan": 93610,
+      "budgetExpenditureWan": 260295
+    },
+    {
+      "code": 511902,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 157 行",
+      "budgetRevenueWan": 106921,
+      "budgetExpenditureWan": 555644
+    },
+    {
+      "code": 511903,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 158 行",
+      "budgetRevenueWan": 76618,
+      "budgetExpenditureWan": 459948
+    },
+    {
+      "code": 511921,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 159 行",
+      "budgetRevenueWan": 70106,
+      "budgetExpenditureWan": 683324
+    },
+    {
+      "code": 511922,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 160 行",
+      "budgetRevenueWan": 100091,
+      "budgetExpenditureWan": 563859
+    },
+    {
+      "code": 511923,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 161 行",
+      "budgetRevenueWan": 106646,
+      "budgetExpenditureWan": 612174
+    },
+    {
+      "code": 512002,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 163 行",
+      "budgetRevenueWan": 201061,
+      "budgetExpenditureWan": 521982
+    },
+    {
+      "code": 512021,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 164 行",
+      "budgetRevenueWan": 201737,
+      "budgetExpenditureWan": 613483
+    },
+    {
+      "code": 512022,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 165 行",
+      "budgetRevenueWan": 88452,
+      "budgetExpenditureWan": 431163
+    },
+    {
+      "code": 513201,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 167 行",
+      "budgetRevenueWan": 39081,
+      "budgetExpenditureWan": 239992
+    },
+    {
+      "code": 513221,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 168 行",
+      "budgetRevenueWan": 61277,
+      "budgetExpenditureWan": 253938
+    },
+    {
+      "code": 513222,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 169 行",
+      "budgetRevenueWan": 12076,
+      "budgetExpenditureWan": 139384
+    },
+    {
+      "code": 513223,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 170 行",
+      "budgetRevenueWan": 23199,
+      "budgetExpenditureWan": 218169
+    },
+    {
+      "code": 513224,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 171 行",
+      "budgetRevenueWan": 13308,
+      "budgetExpenditureWan": 207891
+    },
+    {
+      "code": 513225,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 172 行",
+      "budgetRevenueWan": 20624,
+      "budgetExpenditureWan": 250774
+    },
+    {
+      "code": 513226,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 173 行",
+      "budgetRevenueWan": 30311,
+      "budgetExpenditureWan": 222190
+    },
+    {
+      "code": 513227,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 174 行",
+      "budgetRevenueWan": 14625,
+      "budgetExpenditureWan": 202392
+    },
+    {
+      "code": 513228,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 175 行",
+      "budgetRevenueWan": 11105,
+      "budgetExpenditureWan": 176954
+    },
+    {
+      "code": 513230,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 176 行",
+      "budgetRevenueWan": 12707,
+      "budgetExpenditureWan": 200074
+    },
+    {
+      "code": 513231,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 177 行",
+      "budgetRevenueWan": 20081,
+      "budgetExpenditureWan": 281332
+    },
+    {
+      "code": 513232,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 178 行",
+      "budgetRevenueWan": 11811,
+      "budgetExpenditureWan": 261598
+    },
+    {
+      "code": 513233,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 179 行",
+      "budgetRevenueWan": 15589,
+      "budgetExpenditureWan": 220161
+    },
+    {
+      "code": 513301,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 181 行",
+      "budgetRevenueWan": 87787,
+      "budgetExpenditureWan": 295193
+    },
+    {
+      "code": 513322,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 182 行",
+      "budgetRevenueWan": 44260,
+      "budgetExpenditureWan": 213939
+    },
+    {
+      "code": 513323,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 183 行",
+      "budgetRevenueWan": 26215,
+      "budgetExpenditureWan": 177211
+    },
+    {
+      "code": 513324,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 184 行",
+      "budgetRevenueWan": 32063,
+      "budgetExpenditureWan": 192786
+    },
+    {
+      "code": 513325,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 185 行",
+      "budgetRevenueWan": 38028,
+      "budgetExpenditureWan": 178246
+    },
+    {
+      "code": 513326,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 186 行",
+      "budgetRevenueWan": 19501,
+      "budgetExpenditureWan": 190631
+    },
+    {
+      "code": 513327,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 187 行",
+      "budgetRevenueWan": 7906,
+      "budgetExpenditureWan": 189726
+    },
+    {
+      "code": 513328,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 188 行",
+      "budgetRevenueWan": 8988,
+      "budgetExpenditureWan": 205193
+    },
+    {
+      "code": 513329,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 189 行",
+      "budgetRevenueWan": 6386,
+      "budgetExpenditureWan": 191503
+    },
+    {
+      "code": 513330,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 190 行",
+      "budgetRevenueWan": 11605,
+      "budgetExpenditureWan": 215157
+    },
+    {
+      "code": 513331,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 191 行",
+      "budgetRevenueWan": 22563,
+      "budgetExpenditureWan": 194902
+    },
+    {
+      "code": 513332,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 192 行",
+      "budgetRevenueWan": 10110,
+      "budgetExpenditureWan": 268148
+    },
+    {
+      "code": 513333,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 193 行",
+      "budgetRevenueWan": 7586,
+      "budgetExpenditureWan": 210347
+    },
+    {
+      "code": 513334,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 194 行",
+      "budgetRevenueWan": 19344,
+      "budgetExpenditureWan": 251176
+    },
+    {
+      "code": 513335,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 195 行",
+      "budgetRevenueWan": 25817,
+      "budgetExpenditureWan": 177971
+    },
+    {
+      "code": 513336,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 196 行",
+      "budgetRevenueWan": 14195,
+      "budgetExpenditureWan": 128031
+    },
+    {
+      "code": 513337,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 197 行",
+      "budgetRevenueWan": 12183,
+      "budgetExpenditureWan": 153124
+    },
+    {
+      "code": 513338,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 198 行",
+      "budgetRevenueWan": 8247,
+      "budgetExpenditureWan": 129835
+    },
+    {
+      "code": 513401,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 200 行",
+      "budgetRevenueWan": 700027,
+      "budgetExpenditureWan": 1008101
+    },
+    {
+      "code": 513425,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 201 行",
+      "budgetRevenueWan": 145643,
+      "budgetExpenditureWan": 442368
+    },
+    {
+      "code": 513422,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 202 行",
+      "budgetRevenueWan": 73129,
+      "budgetExpenditureWan": 307778
+    },
+    {
+      "code": 513423,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 203 行",
+      "budgetRevenueWan": 156341,
+      "budgetExpenditureWan": 471323
+    },
+    {
+      "code": 513424,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 204 行",
+      "budgetRevenueWan": 67895,
+      "budgetExpenditureWan": 230254
+    },
+    {
+      "code": 513426,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 205 行",
+      "budgetRevenueWan": 145089,
+      "budgetExpenditureWan": 389318
+    },
+    {
+      "code": 513427,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 206 行",
+      "budgetRevenueWan": 72233,
+      "budgetExpenditureWan": 234902
+    },
+    {
+      "code": 513428,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 207 行",
+      "budgetRevenueWan": 25322,
+      "budgetExpenditureWan": 274784
+    },
+    {
+      "code": 513429,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 208 行",
+      "budgetRevenueWan": 22931,
+      "budgetExpenditureWan": 350117
+    },
+    {
+      "code": 513430,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 209 行",
+      "budgetRevenueWan": 41389,
+      "budgetExpenditureWan": 354617
+    },
+    {
+      "code": 513431,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 210 行",
+      "budgetRevenueWan": 27247,
+      "budgetExpenditureWan": 400777
+    },
+    {
+      "code": 513432,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 211 行",
+      "budgetRevenueWan": 19175,
+      "budgetExpenditureWan": 285603
+    },
+    {
+      "code": 513433,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 212 行",
+      "budgetRevenueWan": 108713,
+      "budgetExpenditureWan": 334204
+    },
+    {
+      "code": 513434,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 213 行",
+      "budgetRevenueWan": 40016,
+      "budgetExpenditureWan": 371512
+    },
+    {
+      "code": 513435,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 214 行",
+      "budgetRevenueWan": 40353,
+      "budgetExpenditureWan": 297070
+    },
+    {
+      "code": 513436,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 215 行",
+      "budgetRevenueWan": 23035,
+      "budgetExpenditureWan": 369781
+    },
+    {
+      "code": 513437,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-county-yearbook-2025-12-09",
+      "locator": "表 12-9，第 216 行",
+      "budgetRevenueWan": 122957,
+      "budgetExpenditureWan": 419680
+    }
+  ]
+}

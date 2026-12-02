@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round100-hailin": {
+      "title": "2024年海林市政府财政决算公开",
+      "publisher": "海林市财政局",
+      "url": "https://hailin.gov.cn/mdjhlsrmzf/shizhengfuyusuan/202511/c03_1026325.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231083,
+      "year": 2024,
+      "source": "heilongjiang-round100-hailin",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第19、20页，决算数列；表2.1全市收支",
+      "budgetRevenueWan": 72021,
+      "taxRevenueWan": 35163,
+      "nonTaxRevenueWan": 36858,
+      "budgetExpenditureWan": 539607,
+      "note": "决算报告与表2.1所列全市收入、支出及税收一致。"
+    }
+  ]
+}

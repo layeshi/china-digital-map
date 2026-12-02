@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "hebei-round44-mancheng": {
+      "title": "保定市满城区2024年度政府决算公开",
+      "publisher": "保定市满城区财政局",
+      "url": "http://www.mancheng.gov.cn/uploadfile/ueditor/file/202512/17670808641661c3.pdf"
+    },
+    "hebei-round44-xushui": {
+      "title": "2024年度保定市徐水区政府决算公开报表",
+      "publisher": "保定市徐水区财政局",
+      "url": "https://xushui.gov.cn/resources/file/2025/11/04/737690664534085.pdf"
+    },
+    "hebei-round44-laishui": {
+      "title": "涞水县2024年总决算公开",
+      "publisher": "涞水县财政局",
+      "url": "https://www.laishui.gov.cn/index.php?m=content&c=index&a=show&catid=173&id=18960"
+    },
+    "hebei-round44-tang": {
+      "title": "唐县2024年度政府决算公开",
+      "publisher": "唐县财政局",
+      "url": "https://www.tangxian.gov.cn/czyscon-1116-393749.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130607,
+      "year": 2024,
+      "source": "hebei-round44-mancheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1收入表、§2支出表，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 97491,
+      "taxRevenueWan": 67949,
+      "nonTaxRevenueWan": 29542,
+      "budgetExpenditureWan": 299457,
+      "note": "采用区县政府公布的决算范围；收支与河北统计年鉴区县独立行一致，单列开发区不重复加计。"
+    },
+    {
+      "code": 130609,
+      "year": 2024,
+      "source": "hebei-round44-xushui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "§1收入表、§2支出表，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 228456,
+      "taxRevenueWan": 170133,
+      "nonTaxRevenueWan": 58323,
+      "budgetExpenditureWan": 454106,
+      "note": "采用区县政府公布的决算范围；收支与河北统计年鉴区县独立行一致，单列开发区不重复加计。"
+    },
+    {
+      "code": 130623,
+      "year": 2024,
+      "source": "hebei-round44-laishui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件压缩包《涞水县2024年财政决算公开》§1收入表、§2支出表，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 64883,
+      "taxRevenueWan": 46083,
+      "nonTaxRevenueWan": 18800,
+      "budgetExpenditureWan": 474031,
+      "note": "采用区县政府公布的决算范围；收支与河北统计年鉴区县独立行一致，单列开发区不重复加计。"
+    },
+    {
+      "code": 130627,
+      "year": 2024,
+      "source": "hebei-round44-tang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件政府决算公开PDF §1收入表第5–6页、§2支出表第7页，决算数列",
+      "budgetRevenueWan": 90510,
+      "taxRevenueWan": 40475,
+      "nonTaxRevenueWan": 50035,
+      "budgetExpenditureWan": 435337,
+      "note": "采用区县政府公布的决算范围；收支与河北统计年鉴区县独立行一致，单列开发区不重复加计。"
+    }
+  ]
+}

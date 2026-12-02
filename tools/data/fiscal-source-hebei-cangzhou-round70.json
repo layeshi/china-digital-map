@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round70-haixing": {
+      "title": "海兴县2024年政府决算公开",
+      "publisher": "海兴县财政局",
+      "url": "https://haixing.gov.cn/haixing/c118668/202509/47e60ff75f354526a148c6338148c4b3.shtml"
+    },
+    "hebei-round70-botou": {
+      "title": "泊头市2024年总决算公开",
+      "publisher": "泊头市财政局",
+      "url": "http://www.botou.gov.cn/botou/c117146/202603/4d6cdcd97b4f4c2cba2c33984d9ccbb3.shtml"
+    },
+    "hebei-round70-huanghua": {
+      "title": "沧州渤海新区黄骅市2024年度政府决算公开",
+      "publisher": "沧州渤海新区黄骅市财政局",
+      "url": "http://huanghua.gov.cn/huanghua/c119692/202512/e5f224a282c74f809f0c3fb561b73b51.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130924,
+      "year": 2024,
+      "source": "hebei-round70-haixing",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《海兴县人民政府关于2024年财政决算情况报告》附表1、2，PDF第9–10页",
+      "budgetRevenueWan": 75322,
+      "taxRevenueWan": 22499,
+      "nonTaxRevenueWan": 52823,
+      "budgetExpenditureWan": 220216,
+      "note": "采用政府决算报告同一附件收入及支出决算表；另一政府决算公开表的支出合计栏空白，收入与支出均与省年鉴县行一致。"
+    },
+    {
+      "code": 130981,
+      "year": 2024,
+      "source": "hebei-round70-botou",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府总决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 122154,
+      "taxRevenueWan": 74999,
+      "nonTaxRevenueWan": 47155,
+      "budgetExpenditureWan": 372532,
+      "note": "按市政府决算公布财政范围保守收录；收入和支出与省年鉴对应市行一致。"
+    },
+    {
+      "code": 130983,
+      "year": 2024,
+      "source": "hebei-round70-huanghua",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表第一部分市本级§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 291210,
+      "taxRevenueWan": 157378,
+      "nonTaxRevenueWan": 133832,
+      "budgetExpenditureWan": 605119,
+      "note": "按渤海新区黄骅市政府公布的市本级财政范围收录；附件另列新区黄骅市全区域，覆盖范围与黄骅行政区对应关系待核，未将全区域值标为黄骅市全辖或与本级叠加。"
+    }
+  ]
+}

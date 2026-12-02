@@ -1,0 +1,377 @@
+{
+  "sources": {
+    "qdn-yearbook-2023-13-6": {
+      "title": "2023 年《黔东南统计年鉴》",
+      "publisher": "黔东南州统计局",
+      "url": "https://tjj.qdn.gov.cn/tjsj/qdntjnj/202501/P020250103616366722482.pdf"
+    },
+    "qdn-yearbook-2024-13-6": {
+      "title": "2024 年《黔东南统计年鉴》",
+      "publisher": "黔东南州统计局",
+      "url": "https://tjj.qdn.gov.cn/tjsj/qdntjnj/202601/P020260116630978146449.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 522600,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，全州合计",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 772454,
+      "budgetExpenditureWan": 4923975
+    },
+    {
+      "code": 522601,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，凯里市",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 182600,
+      "budgetExpenditureWan": 512081,
+      "note": "凯里开发区在年鉴中单列，保留凯里市原表范围。"
+    },
+    {
+      "code": 522622,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，黄平县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 32639,
+      "budgetExpenditureWan": 230341
+    },
+    {
+      "code": 522623,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，施秉县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 18590,
+      "budgetExpenditureWan": 172600
+    },
+    {
+      "code": 522624,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，三穗县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 24180,
+      "budgetExpenditureWan": 198263
+    },
+    {
+      "code": 522625,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，镇远县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35743,
+      "budgetExpenditureWan": 196397
+    },
+    {
+      "code": 522626,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，岑巩县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 25799,
+      "budgetExpenditureWan": 208374
+    },
+    {
+      "code": 522627,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，天柱县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 46267,
+      "budgetExpenditureWan": 318093
+    },
+    {
+      "code": 522628,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，锦屏县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 24807,
+      "budgetExpenditureWan": 190888
+    },
+    {
+      "code": 522629,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，剑河县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 33270,
+      "budgetExpenditureWan": 237148
+    },
+    {
+      "code": 522630,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，台江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 25528,
+      "budgetExpenditureWan": 218698
+    },
+    {
+      "code": 522631,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，黎平县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 41715,
+      "budgetExpenditureWan": 364623
+    },
+    {
+      "code": 522632,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，榕江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35117,
+      "budgetExpenditureWan": 303368
+    },
+    {
+      "code": 522633,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，从江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 34747,
+      "budgetExpenditureWan": 318600
+    },
+    {
+      "code": 522634,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，雷山县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 19289,
+      "budgetExpenditureWan": 165276
+    },
+    {
+      "code": 522635,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，麻江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 20114,
+      "budgetExpenditureWan": 160733
+    },
+    {
+      "code": 522636,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，丹寨县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 16854,
+      "budgetExpenditureWan": 167831
+    },
+    {
+      "code": 522600,
+      "year": 2023,
+      "source": "qdn-yearbook-2023-13-6",
+      "locator": "表 13-6，第 303 页，州级",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 137301,
+      "budgetExpenditureWan": 937258
+    },
+    {
+      "code": 522600,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，全州合计",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 804228,
+      "budgetExpenditureWan": 5272571
+    },
+    {
+      "code": 522601,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，凯里市",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 211180,
+      "budgetExpenditureWan": 575748
+    },
+    {
+      "code": 522622,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，黄平县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 35326,
+      "budgetExpenditureWan": 233275
+    },
+    {
+      "code": 522623,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，施秉县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 19620,
+      "budgetExpenditureWan": 170292
+    },
+    {
+      "code": 522624,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，三穗县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 26891,
+      "budgetExpenditureWan": 212817
+    },
+    {
+      "code": 522625,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，镇远县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 37644,
+      "budgetExpenditureWan": 236621
+    },
+    {
+      "code": 522626,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，岑巩县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 26676,
+      "budgetExpenditureWan": 213490
+    },
+    {
+      "code": 522627,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，天柱县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 48093,
+      "budgetExpenditureWan": 329751
+    },
+    {
+      "code": 522628,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，锦屏县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 25592,
+      "budgetExpenditureWan": 231313
+    },
+    {
+      "code": 522629,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，剑河县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 25274,
+      "budgetExpenditureWan": 305290
+    },
+    {
+      "code": 522630,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，台江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 27058,
+      "budgetExpenditureWan": 248252
+    },
+    {
+      "code": 522631,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，黎平县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 45356,
+      "budgetExpenditureWan": 399532
+    },
+    {
+      "code": 522632,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，榕江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 36662,
+      "budgetExpenditureWan": 328345
+    },
+    {
+      "code": 522633,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，从江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 36574,
+      "budgetExpenditureWan": 343749
+    },
+    {
+      "code": 522634,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，雷山县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 20228,
+      "budgetExpenditureWan": 176424
+    },
+    {
+      "code": 522635,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，麻江县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 21525,
+      "budgetExpenditureWan": 148791
+    },
+    {
+      "code": 522636,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，丹寨县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 18262,
+      "budgetExpenditureWan": 165944
+    },
+    {
+      "code": 522600,
+      "year": 2024,
+      "source": "qdn-yearbook-2024-13-6",
+      "locator": "表 13-6，第 309 页，州级",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 142267,
+      "budgetExpenditureWan": 952937
+    }
+  ]
+}

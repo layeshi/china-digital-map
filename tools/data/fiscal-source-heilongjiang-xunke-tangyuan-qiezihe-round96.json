@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "heilongjiang-round96-xunke": {
+      "title": "2024年逊克县政府财政决算公开",
+      "publisher": "逊克县财政局",
+      "url": "https://xunke.gov.cn/xkx/c100783/202509/c11_338390.shtml"
+    },
+    "heilongjiang-round96-xunke2025": {
+      "title": "2025年逊克县政府财政决算公开",
+      "publisher": "逊克县财政局",
+      "url": "https://xunke.gov.cn/xkx/c100783/202608/c11_358691.shtml"
+    },
+    "heilongjiang-round96-tangyuan": {
+      "title": "2024年汤原县政府财政决算公开",
+      "publisher": "汤原县财政局",
+      "url": "https://www.tangyuan.gov.cn/tyx/c101935/202508/c04_265542.shtml"
+    },
+    "heilongjiang-round96-qiezihe": {
+      "title": "2024年茄子河区政府财政决算公开",
+      "publisher": "茄子河区财政局",
+      "url": "https://www.hljqzh.gov.cn/hljqzh/c100818/202606/62466c3034004654b98f158996dbb152.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231123,
+      "year": 2024,
+      "source": "heilongjiang-round96-xunke",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "决算附件表2.3第15–16页、表2.4第17–18页，决算数列",
+      "budgetRevenueWan": 61266,
+      "taxRevenueWan": 20721,
+      "nonTaxRevenueWan": 40545,
+      "budgetExpenditureWan": 356174,
+      "note": "报告称全县并与同年决算表收支合计一致，报告标注草案。"
+    },
+    {
+      "code": 231123,
+      "year": 2025,
+      "source": "heilongjiang-round96-xunke2025",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "决算附件表2.3第14–15页、表2.4第16–17页，决算数列",
+      "budgetRevenueWan": 65014,
+      "taxRevenueWan": 27638,
+      "nonTaxRevenueWan": 37376,
+      "budgetExpenditureWan": 362433,
+      "note": "报告称本级并与决算表收支合计一致，报告标注草案。"
+    },
+    {
+      "code": 230828,
+      "year": 2024,
+      "source": "heilongjiang-round96-tangyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件表2.3、2.4，PDF第21、22页，决算数列",
+      "budgetRevenueWan": 66149,
+      "taxRevenueWan": 18964,
+      "nonTaxRevenueWan": 47185,
+      "budgetExpenditureWan": 476926,
+      "note": "决算表税收、非税各项加总分别为18964、47185万元；同附件第6页报告分别为18965、47184万元，相差各1万元，预算收支合计一致，保留两种来源数供复核。"
+    },
+    {
+      "code": 230904,
+      "year": 2024,
+      "source": "heilongjiang-round96-qiezihe",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "决算附件表7收入PDF第18、28页、表8支出第39页",
+      "budgetRevenueWan": 12441,
+      "taxRevenueWan": 7705,
+      "nonTaxRevenueWan": 4736,
+      "budgetExpenditureWan": 106274,
+      "note": "全区收支、税及非税与同份财政报告一致；报告称决算草案，待核最终批复。"
+    }
+  ]
+}

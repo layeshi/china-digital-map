@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "zhejiang-round128-wuxing": {
+      "title": "关于湖州市吴兴区2024年预算执行情况及2025年预算草案的报告",
+      "publisher": "湖州市吴兴区财政局",
+      "url": "https://custom.huzhou.gov.cn/DFS/file/2025/02/25/20250225111017839skqier.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330502,
+      "year": 2024,
+      "source": "zhejiang-round128-wuxing",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件1、2，PDF第15–16页，2024年执行数列",
+      "budgetRevenueWan": 675997,
+      "taxRevenueWan": 542378,
+      "nonTaxRevenueWan": 133619,
+      "budgetExpenditureWan": 643573,
+      "note": "吴兴区财政执行表口径；报告同时披露大吴兴总收入，南太湖新区涉及跨区范围，未经归属核验不叠加。政府原PDF当前直接访问403，数值经政府原文搜索索引的原表核验。"
+    },
+    {
+      "code": 330502,
+      "year": 2023,
+      "source": "zhejiang-round128-wuxing",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件1、2，PDF第15–16页，2023年实绩数列",
+      "budgetRevenueWan": 665600,
+      "taxRevenueWan": 573536,
+      "nonTaxRevenueWan": 92064,
+      "budgetExpenditureWan": 702017,
+      "note": "吴兴区财政执行表口径；报告同时披露大吴兴总收入，南太湖新区涉及跨区范围，未经归属核验不叠加。政府原PDF当前直接访问403，数值经政府原文搜索索引的原表核验。"
+    }
+  ]
+}

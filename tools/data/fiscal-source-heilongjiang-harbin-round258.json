@@ -1,0 +1,136 @@
+{
+  "sources": {
+    "heilongjiang-round258-dw24": {
+      "url": "http://www.hrbdw.gov.cn/hrbdw/c110487/202509/c01_1077859.shtml",
+      "publisher": "哈尔滨市道外区人民政府",
+      "title": "道外区2024年政府财政决算公开"
+    },
+    "heilongjiang-round258-xf23": {
+      "url": "https://www.hrbxf.gov.cn/xiangfangqu/c266/202409/c01_1012911.shtml",
+      "publisher": "哈尔滨市香坊区人民政府",
+      "title": "香坊区2023年政府财政决算公开"
+    },
+    "heilongjiang-round258-xf24": {
+      "url": "https://www.hrbxf.gov.cn/xiangfangqu/c266/202512/c01_1094186.shtml",
+      "publisher": "哈尔滨市香坊区人民政府",
+      "title": "香坊区2024年政府财政决算公开"
+    },
+    "heilongjiang-round258-xf25": {
+      "url": "https://www.hrbxf.gov.cn/xiangfangqu/c266/202611/c01_1160303.shtml",
+      "publisher": "哈尔滨市香坊区人民政府",
+      "title": "香坊区2025年政府财政决算公开"
+    },
+    "heilongjiang-round258-sc24": {
+      "url": "http://www.hrbsc.gov.cn/hebscq/c110702/202509/c01_1080310.shtml",
+      "publisher": "哈尔滨市双城区人民政府",
+      "title": "双城区2024年政府财政决算公开"
+    },
+    "heilongjiang-round258-sc25": {
+      "url": "http://www.hrbsc.gov.cn/hebscq/c110702/202609/c01_1143694.shtml",
+      "publisher": "哈尔滨市双城区人民政府",
+      "title": "双城区2025年政府财政决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 230104,
+      "year": 2023,
+      "source": "heilongjiang-round258-dw24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年政府财政决算附件表2.1，2023年决算对照列",
+      "note": "采用预算收支原表明确列示的上年金额，税收与非税分项留空。",
+      "budgetRevenueWan": 83462,
+      "budgetExpenditureWan": 388645
+    },
+    {
+      "code": 230104,
+      "year": 2024,
+      "source": "heilongjiang-round258-dw24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1、2.3、2.4，收入及支出决算数",
+      "note": "全区地方一般公共预算决算。收入表、支出表和政府财政决算报告相符。",
+      "budgetRevenueWan": 99062,
+      "budgetExpenditureWan": 431237,
+      "taxRevenueWan": 77076,
+      "nonTaxRevenueWan": 21986
+    },
+    {
+      "code": 230110,
+      "year": 2023,
+      "source": "heilongjiang-round258-xf23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1、2.3、2.4，收入及支出决算数",
+      "note": "采用政府财政决算表所列全区地方一般公共预算收入和支出。",
+      "budgetRevenueWan": 134539,
+      "budgetExpenditureWan": 387725,
+      "taxRevenueWan": 112124,
+      "nonTaxRevenueWan": 22415
+    },
+    {
+      "code": 230110,
+      "year": 2024,
+      "source": "heilongjiang-round258-xf24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1、2.3、2.4，收入及支出决算数",
+      "note": "全区决算一般公共预算收支。两张收支决算表和当年政府报告交叉核对。",
+      "budgetRevenueWan": 136975,
+      "budgetExpenditureWan": 479624,
+      "taxRevenueWan": 116161,
+      "nonTaxRevenueWan": 20814
+    },
+    {
+      "code": 230110,
+      "year": 2025,
+      "source": "heilongjiang-round258-xf25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1、2.3、2.4，收入及支出决算数",
+      "note": "采用政府财政决算表所列全区地方一般公共预算收入和支出。",
+      "budgetRevenueWan": 137856,
+      "budgetExpenditureWan": 511370,
+      "taxRevenueWan": 123393,
+      "nonTaxRevenueWan": 14463
+    },
+    {
+      "code": 230113,
+      "year": 2023,
+      "source": "heilongjiang-round258-sc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年政府财政决算附件表2.1，2023年决算列的本年一般公共预算收入及支出",
+      "note": "县区上年对照以表2.1明列的2023年决算数为准，税收及非税分项留空。",
+      "budgetRevenueWan": 36137,
+      "budgetExpenditureWan": 525300
+    },
+    {
+      "code": 230113,
+      "year": 2024,
+      "source": "heilongjiang-round258-sc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1、2.3、2.4，收入及支出决算数",
+      "note": "全区决算原表。报告及收支总表核对收入42158、支出609547，收入分项按表2.3当年决算数。",
+      "budgetRevenueWan": 42158,
+      "budgetExpenditureWan": 609547,
+      "taxRevenueWan": 27699,
+      "nonTaxRevenueWan": 14459
+    },
+    {
+      "code": 230113,
+      "year": 2025,
+      "source": "heilongjiang-round258-sc25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1、2.3、2.4，收入及支出决算数",
+      "note": "采用政府财政决算表所列全区地方一般公共预算收入和支出。",
+      "budgetRevenueWan": 46107,
+      "budgetExpenditureWan": 591564,
+      "taxRevenueWan": 30689,
+      "nonTaxRevenueWan": 15418
+    }
+  ]
+}

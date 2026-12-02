@@ -1,0 +1,127 @@
+{
+  "sources": {
+    "yunnan-round41-mangshi": {
+      "title": "芒市2024年政府决算",
+      "publisher": "芒市财政局",
+      "url": "https://www.dhms.gov.cn/czj/Web/_F0_0_6CNG0EIL2F2D39DBE54441F28F.htm"
+    },
+    "yunnan-round41-lianghe2024": {
+      "title": "梁河县2024年国民经济和社会发展统计公报",
+      "publisher": "梁河县统计局",
+      "url": "https://www.dhlh.gov.cn/tjj/Web/_F0_0_66RKN9TT4246E9354ECC45DABB.htm"
+    },
+    "yunnan-round41-lianghe2023": {
+      "title": "梁河县2023年国民经济和社会发展统计公报",
+      "publisher": "梁河县统计局",
+      "url": "https://www.dhlh.gov.cn/tjj/Web/_F0_0_5S35WZG1F4C4F6F0ABB04E99B7.htm"
+    },
+    "yunnan-round41-yingjiang": {
+      "title": "2024年度盈江县政府决算公开",
+      "publisher": "盈江县财政局",
+      "url": "https://www.dhyj.gov.cn/czj/Web/_F0_0_6CPYG1FZ8D1A32B96A584DDE8D.htm"
+    },
+    "yunnan-round41-longchuan": {
+      "title": "2024年陇川县政府决算公开",
+      "publisher": "陇川县财政局",
+      "url": "https://www.dhlc.gov.cn/czj/Web/_F0_0_6CQBIYOVB77629C666CB4BC393.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 533103,
+      "year": 2024,
+      "source": "yunnan-round41-mangshi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表压缩包中一般公共预算收入决算表1及支出决算表2，决算数列",
+      "budgetRevenueWan": 95584,
+      "taxRevenueWan": 40000,
+      "nonTaxRevenueWan": 55584,
+      "budgetExpenditureWan": 321296
+    },
+    {
+      "code": 533103,
+      "year": 2023,
+      "source": "yunnan-round41-mangshi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表压缩包中一般公共预算收入决算表1及支出决算表2，上年决算数列",
+      "budgetRevenueWan": 100829,
+      "taxRevenueWan": 50436,
+      "nonTaxRevenueWan": 50393,
+      "budgetExpenditureWan": 333988
+    },
+    {
+      "code": 533122,
+      "year": 2024,
+      "source": "yunnan-round41-lianghe2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报六、财政金融",
+      "budgetRevenueWan": 29905,
+      "taxRevenueWan": 11332,
+      "nonTaxRevenueWan": 18573,
+      "budgetExpenditureWan": 183800
+    },
+    {
+      "code": 533122,
+      "year": 2023,
+      "source": "yunnan-round41-lianghe2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报六、财政金融",
+      "budgetRevenueWan": 21993,
+      "taxRevenueWan": 11675,
+      "nonTaxRevenueWan": 10318,
+      "budgetExpenditureWan": 168037
+    },
+    {
+      "code": 533123,
+      "year": 2024,
+      "source": "yunnan-round41-yingjiang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表压缩包中一般公共预算收入决算表1及支出决算表2，决算数列",
+      "budgetRevenueWan": 53958,
+      "taxRevenueWan": 30391,
+      "nonTaxRevenueWan": 23567,
+      "budgetExpenditureWan": 300875
+    },
+    {
+      "code": 533123,
+      "year": 2023,
+      "source": "yunnan-round41-yingjiang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表压缩包中一般公共预算收入决算表1及支出决算表2，上年决算数列",
+      "budgetRevenueWan": 54691,
+      "taxRevenueWan": 32389,
+      "nonTaxRevenueWan": 22302,
+      "budgetExpenditureWan": 285353
+    },
+    {
+      "code": 533124,
+      "year": 2024,
+      "source": "yunnan-round41-longchuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表压缩包中一般公共预算收入决算表1及支出决算表2，决算数列",
+      "budgetRevenueWan": 32271,
+      "taxRevenueWan": 16600,
+      "nonTaxRevenueWan": 15671,
+      "budgetExpenditureWan": 225164
+    },
+    {
+      "code": 533124,
+      "year": 2023,
+      "source": "yunnan-round41-longchuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表压缩包中一般公共预算收入决算表1及支出决算表2，上年决算数列",
+      "budgetRevenueWan": 59192,
+      "taxRevenueWan": 16816,
+      "nonTaxRevenueWan": 42376,
+      "budgetExpenditureWan": 274394
+    }
+  ]
+}

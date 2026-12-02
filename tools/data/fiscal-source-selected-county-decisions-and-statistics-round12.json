@@ -1,0 +1,120 @@
+{
+  "sources": {
+    "nileke-2024-final-accounts": {
+      "title": "伊犁州尼勒克县2024年度政府决算公开",
+      "publisher": "尼勒克县财政局",
+      "url": "https://www.xjnlk.gov.cn/xjnlk/c113095/202510/e66ae8a7c0fb4f3a902e6d36bba077ca/files/%E4%BC%8A%E7%8A%81%E5%B7%9E%E5%B0%BC%E5%8B%92%E5%85%8B%E5%8E%BF2024%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "heshuo-2024-final-accounts": {
+      "title": "2024年度和硕县政府决算公开",
+      "publisher": "和硕县财政局",
+      "url": "https://www.xjhs.gov.cn/xjhsx/c127662/202509/20767c293faa43b783bc9a1f4a48bd5e/files/2024%E5%B9%B4%E5%92%8C%E7%A1%95%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "celei-2024-statistical-communique": {
+      "title": "2024年策勒县国民经济和社会发展统计公报",
+      "publisher": "策勒县统计局",
+      "url": "http://www.xjcl.gov.cn/clxrmzf/c118985/202505/3365f46b91a647afbac77358ed024319.shtml"
+    },
+    "huitong-2024-final-accounts": {
+      "title": "会同县2024年度政府财政决算公开",
+      "publisher": "会同县财政局",
+      "url": "https://www.huitong.gov.cn/huitong/c117743/202512/76da5f27a9ec49c499b6d32104729b72.shtml?from=app"
+    },
+    "yuanyang-2024-final-accounts": {
+      "title": "元阳县2024年政府决算公开",
+      "publisher": "元阳县财政局",
+      "url": "https://www.hhyy.gov.cn/info/76011/383261.htm"
+    },
+    "yuanyang-2023-final-accounts": {
+      "title": "元阳县2023年政府决算公开",
+      "publisher": "元阳县财政局",
+      "url": "https://www.hhyy.gov.cn/info/76011/378371.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 654028,
+      "year": 2024,
+      "source": "nileke-2024-final-accounts",
+      "locator": "报告第4至5页第一节“一般公共预算收支决算情况”",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 60430,
+      "taxRevenueWan": 48260,
+      "nonTaxRevenueWan": 12170,
+      "budgetExpenditureWan": 249341,
+      "taxGrowthPct": 27.74,
+      "note": "县财政报告收支及税收、非税决算实绩。"
+    },
+    {
+      "code": 652828,
+      "year": 2024,
+      "source": "heshuo-2024-final-accounts",
+      "locator": "报告第5页及第19页一般公共预算收入决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 26351,
+      "taxRevenueWan": 15967,
+      "nonTaxRevenueWan": 10384,
+      "budgetExpenditureWan": 156500,
+      "taxGrowthPct": 3.15,
+      "note": "财政报告明确为县本级金额。收入及税收与附表对应项目一致。"
+    },
+    {
+      "code": 653225,
+      "year": 2024,
+      "source": "celei-2024-statistical-communique",
+      "locator": "“财政、金融和保险业”全年一般公共预算收支段",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 29074,
+      "taxRevenueWan": 13542,
+      "nonTaxRevenueWan": 15532,
+      "budgetExpenditureWan": 348944,
+      "taxGrowthPct": 14.2,
+      "note": "全县收入、税收、非税与同年财政决算可检索原文一致。"
+    },
+    {
+      "code": 431225,
+      "year": 2024,
+      "source": "huitong-2024-final-accounts",
+      "locator": "第一部分“一、2024年全县财政决算情况（一）一般公共预算收支决算情况”",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 66184,
+      "taxRevenueWan": 43021,
+      "nonTaxRevenueWan": 23163,
+      "budgetExpenditureWan": 343511,
+      "taxGrowthPct": -8.27,
+      "note": "报告列示的全县地方收入及实际支出。"
+    },
+    {
+      "code": 532528,
+      "year": 2024,
+      "source": "yuanyang-2024-final-accounts",
+      "locator": "财政决算报告“一、2024年地方财政收支决算情况（一）地方一般公共预算收支决算情况”",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 31254,
+      "taxRevenueWan": 9281,
+      "nonTaxRevenueWan": 21973,
+      "budgetExpenditureWan": 292780,
+      "taxGrowthPct": -0.3,
+      "note": "全县地方一般公共预算税收，保持县财政报告列示的口径。"
+    },
+    {
+      "code": 532528,
+      "year": 2023,
+      "source": "yuanyang-2023-final-accounts",
+      "locator": "财政决算报告“一、2023年地方财政收支决算情况（一）地方一般公共预算收支决算情况”",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 30200,
+      "taxRevenueWan": 9306,
+      "nonTaxRevenueWan": 20894,
+      "budgetExpenditureWan": 307238,
+      "taxGrowthPct": 13,
+      "note": "与2024年决算报告的上年增减额复核一致。"
+    }
+  ]
+}

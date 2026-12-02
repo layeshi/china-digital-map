@@ -1,0 +1,279 @@
+{
+  "sources": {
+    "sichuan-fiscal-mianyang-fucheng-2024": {
+      "title": "关于涪城区2024年区级决算草案的报告",
+      "publisher": "涪城区财政局",
+      "url": "https://www.myfc.gov.cn/fcqrmzf/c122577/202510/0d00102592a14217aa95ea90607be006.shtml"
+    },
+    "sichuan-fiscal-mianyang-youxian-2024": {
+      "title": "游仙区2024年区级财政决算报告（草案）",
+      "publisher": "游仙区财政局",
+      "url": "https://www.youxian.gov.cn/youxian/c122907/202509/990a615f10ae483c94c876e467e90bf7.shtml"
+    },
+    "sichuan-fiscal-mianyang-anzhou-2024": {
+      "title": "绵阳市安州区人民政府关于绵阳市安州区2024年区级决算草案的报告",
+      "publisher": "安州区财政局",
+      "url": "https://www.anzhou.gov.cn/anzhou/c102635/202512/d92492f91ed34c50bf1045d303615ced.shtml"
+    },
+    "sichuan-fiscal-mianyang-santai-2024": {
+      "title": "三台县2024年财政决算报告和相关表格",
+      "publisher": "三台县财政局",
+      "url": "https://www.santai.gov.cn/stxrmzf/c5896855/202510/61d63fa9f0504014b86cce4c8f36fde3.shtml"
+    },
+    "sichuan-fiscal-mianyang-yanting-2024": {
+      "title": "盐亭县人民政府关于2024年财政决算（草案）的报告",
+      "publisher": "盐亭县财政局",
+      "url": "https://www.yanting.gov.cn/yanting/c121587/202509/a74444b82e00431fb1907206d73af895.shtml"
+    },
+    "sichuan-fiscal-mianyang-zitong-2024": {
+      "title": "关于2024年县级决算草案的报告",
+      "publisher": "梓潼县财政局",
+      "url": "https://www.zitong.gov.cn/ztxrmzf/c125573/202510/3fad39641d6242c0a155d29d12dab62e.shtml"
+    },
+    "sichuan-fiscal-mianyang-beichuan-2024": {
+      "title": "关于2024年财政决算（草案）的报告",
+      "publisher": "北川羌族自治县财政局",
+      "url": "https://www.beichuan.gov.cn/beichuan/c108356/202509/02c9571b01864e7bbe73675c3f4294e3.shtml"
+    },
+    "sichuan-fiscal-mianyang-pingwu-2024": {
+      "title": "关于2024年财政决算草案的报告",
+      "publisher": "平武县财政局",
+      "url": "https://www.pingwu.gov.cn/pingwu/c115923/202509/5c116edab7aa4ed68270619ee884bc84.shtml"
+    },
+    "sichuan-fiscal-mianyang-mianyang-yearbook-2024": {
+      "title": "绵阳统计年鉴2025",
+      "publisher": "绵阳市统计局",
+      "url": "https://tjj.my.gov.cn/mystjj/c101742/202601/a8a394b499a34740a4fe02c1caf540c0/files/2025%E5%B9%B4%E7%BB%9F%E8%AE%A1%E5%B9%B4%E9%89%B4.pdf"
+    },
+    "sichuan-fiscal-mianyang-jiangyou-2024": {
+      "title": "江油市2024年市级决算的报告和相关表格",
+      "publisher": "江油市财政局",
+      "url": "https://www.jiangyou.gov.cn/jysrmzf/c104926/202509/fb73e9d4e4b44680b23159fa368255dc.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 510703,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-fucheng-2024",
+      "locator": "附表一、二（PDF第3、4页），涪城区全区决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 343305,
+      "taxRevenueWan": 251679,
+      "nonTaxRevenueWan": 91626,
+      "budgetExpenditureWan": 523071,
+      "taxGrowthPct": -2.84,
+      "note": "涪城区财政局决算口径。绵阳统计年鉴的涪城区汇总另外包含高新区（科技城直管区）、科技城新区及经开区。"
+    },
+    {
+      "code": 510703,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-fucheng-2024",
+      "locator": "附表五、六（PDF第7、8页），区本级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 343305,
+      "taxRevenueWan": 251679,
+      "nonTaxRevenueWan": 91626,
+      "budgetExpenditureWan": 441851,
+      "taxGrowthPct": -2.84,
+      "note": "涪城区财政局决算口径。绵阳统计年鉴的涪城区汇总另外包含高新区（科技城直管区）、科技城新区及经开区。"
+    },
+    {
+      "code": 510704,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-youxian-2024",
+      "locator": "决算工作簿表四、五，游仙区本级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 165728,
+      "taxRevenueWan": 109362,
+      "nonTaxRevenueWan": 56366,
+      "budgetExpenditureWan": 470055,
+      "taxGrowthPct": 0.4,
+      "note": "按区财政表四及表五取本级，科学城收入另列。"
+    },
+    {
+      "code": 510705,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-anzhou-2024",
+      "locator": "附表1、2（PDF第2、3页），全区决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 160775,
+      "taxRevenueWan": 79250,
+      "nonTaxRevenueWan": 81525,
+      "budgetExpenditureWan": 391399,
+      "taxGrowthPct": 2.78
+    },
+    {
+      "code": 510705,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-anzhou-2024",
+      "locator": "附表4、5（PDF第6、7页），区级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 160775,
+      "taxRevenueWan": 79250,
+      "nonTaxRevenueWan": 81525,
+      "budgetExpenditureWan": 391399,
+      "taxGrowthPct": 2.78
+    },
+    {
+      "code": 510722,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-santai-2024",
+      "locator": "附件2、3，全县决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 175919,
+      "taxRevenueWan": 65805,
+      "nonTaxRevenueWan": 110114,
+      "budgetExpenditureWan": 734998,
+      "taxGrowthPct": -0.76
+    },
+    {
+      "code": 510722,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-santai-2024",
+      "locator": "附件5、6，县级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 175919,
+      "taxRevenueWan": 65805,
+      "nonTaxRevenueWan": 110114,
+      "budgetExpenditureWan": 655963,
+      "taxGrowthPct": -0.76
+    },
+    {
+      "code": 510723,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-yanting-2024",
+      "locator": "表一、二（PDF第7、8页），全县决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 72609,
+      "taxRevenueWan": 31013,
+      "nonTaxRevenueWan": 41596,
+      "budgetExpenditureWan": 437332,
+      "taxGrowthPct": 10.6
+    },
+    {
+      "code": 510723,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-yanting-2024",
+      "locator": "表五、六（PDF第41、42页），县本级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 72609,
+      "taxRevenueWan": 31013,
+      "nonTaxRevenueWan": 41596,
+      "budgetExpenditureWan": 437332,
+      "taxGrowthPct": 10.6
+    },
+    {
+      "code": 510725,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-zitong-2024",
+      "locator": "决算公开表（PDF第2、3页），全县决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 58107,
+      "taxRevenueWan": 28668,
+      "nonTaxRevenueWan": 29439,
+      "budgetExpenditureWan": 302016,
+      "taxGrowthPct": -2.3
+    },
+    {
+      "code": 510725,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-zitong-2024",
+      "locator": "决算公开表（PDF第5、6页），县本级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 58107,
+      "taxRevenueWan": 28668,
+      "nonTaxRevenueWan": 29439,
+      "budgetExpenditureWan": 272877,
+      "taxGrowthPct": -2.3
+    },
+    {
+      "code": 510726,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-beichuan-2024",
+      "locator": "2024年县级财政决算附表一、二，全县决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 70129,
+      "taxRevenueWan": 37592,
+      "nonTaxRevenueWan": 32537,
+      "budgetExpenditureWan": 275370,
+      "taxGrowthPct": 0.17
+    },
+    {
+      "code": 510726,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-beichuan-2024",
+      "locator": "2024年县级财政决算附表四、五，县级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 70129,
+      "taxRevenueWan": 37592,
+      "nonTaxRevenueWan": 32537,
+      "budgetExpenditureWan": 275370,
+      "taxGrowthPct": 0.17
+    },
+    {
+      "code": 510727,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-pingwu-2024",
+      "locator": "附表一、四（PDF第3、32页），本级收支决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 37032,
+      "taxRevenueWan": 25401,
+      "nonTaxRevenueWan": 11631,
+      "budgetExpenditureWan": 280728,
+      "taxGrowthPct": -3.07
+    },
+    {
+      "code": 510727,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-mianyang-yearbook-2024",
+      "locator": "表8-5、8-6（印刷第124、125页），平武县",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 37032,
+      "taxRevenueWan": 25401,
+      "nonTaxRevenueWan": 11631,
+      "budgetExpenditureWan": 280728
+    },
+    {
+      "code": 510781,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-jiangyou-2024",
+      "locator": "决算表汇总附件1、2，全市决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 388027,
+      "taxRevenueWan": 133994,
+      "nonTaxRevenueWan": 254033,
+      "budgetExpenditureWan": 640377,
+      "taxGrowthPct": -5.4
+    },
+    {
+      "code": 510781,
+      "year": 2024,
+      "source": "sichuan-fiscal-mianyang-jiangyou-2024",
+      "locator": "决算表汇总附件4、5，市本级决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 319854,
+      "taxRevenueWan": 65821,
+      "nonTaxRevenueWan": 254033,
+      "budgetExpenditureWan": 591006,
+      "taxGrowthPct": -14.9
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "sources": {
+    "guangyuan-lizhou-fiscal-2024": {
+      "title": "关于广元市利州区2024年财政决算草案的报告",
+      "publisher": "广元市利州区财政局",
+      "url": "https://lzq.gov.cn/UploadFile/SiteFile/20180917141129839/2025/09/10/17da257d5fb043cdbec47dcce011fa21.pdf"
+    },
+    "guangyuan-wangcang-fiscal-2024": {
+      "title": "旺苍县2024年财政预算执行及2025年财政预算（草案）表",
+      "publisher": "旺苍县财政局",
+      "url": "https://www.scgw.gov.cn/UploadFile/ArticFile/2025/4/2/410bf74d-496d-4cb6-8c8c-3770df1c2b28.pdf"
+    },
+    "guangyuan-cangxi-fiscal-2024": {
+      "title": "苍溪县2024年决算公开材料",
+      "publisher": "苍溪县财政局",
+      "url": "https://www.cncx.gov.cn/UploadFile/SiteFile/20150708164626/2025/08/05/eaf94a5481744e4b94fdc94d14784b82.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 510802,
+      "year": 2024,
+      "source": "guangyuan-lizhou-fiscal-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报告第一部分第（一）项，印刷第2页，全区",
+      "budgetRevenueWan": 103429,
+      "taxRevenueWan": 55363,
+      "nonTaxRevenueWan": 48066,
+      "budgetExpenditureWan": 389220,
+      "note": "采用利州区财政范围；广元经开区有代管利州区乡镇街道，园区财政未并入。相关范围证据见第210批来源调查。"
+    },
+    {
+      "code": 510821,
+      "year": 2024,
+      "source": "guangyuan-wangcang-fiscal-2024",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件1至3，印刷第4至6页，县级收支执行数",
+      "budgetRevenueWan": 66907,
+      "taxRevenueWan": 25883,
+      "nonTaxRevenueWan": 41024,
+      "budgetExpenditureWan": 386701,
+      "taxGrowthPct": 3.4,
+      "note": "来源为县财政局2024年全年预算执行表。"
+    },
+    {
+      "code": 510824,
+      "year": 2024,
+      "source": "guangyuan-cangxi-fiscal-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开材料附件6至8，全县预算收支决算",
+      "budgetRevenueWan": 109466,
+      "taxRevenueWan": 56854,
+      "nonTaxRevenueWan": 52612,
+      "budgetExpenditureWan": 529204,
+      "taxGrowthPct": -4.17
+    },
+    {
+      "code": 510824,
+      "year": 2024,
+      "source": "guangyuan-cangxi-fiscal-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算公开材料附件9、10，县本级预算收支决算",
+      "budgetRevenueWan": 109466,
+      "taxRevenueWan": 56854,
+      "nonTaxRevenueWan": 52612,
+      "budgetExpenditureWan": 529204,
+      "taxGrowthPct": -4.17
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "sources": {
+    "guangxi-round33-hechi-city": {
+      "title": "关于2024年市本级决算的报告",
+      "publisher": "河池市财政局",
+      "url": "http://171.111.153.233/index.aspx?lanmuid=105&sublanmuid=1205&id=6221"
+    },
+    "guangxi-round33-jinchengjiang-t26098326": {
+      "title": "河池市金城江区 关于2024年决算（草案）的报告",
+      "publisher": "金城江区财政局",
+      "url": "http://www.jcj.gov.cn/xxgk/zfxxgkzl/fdzdgknr/czxx1/zfjs/2024/t26098326.shtml"
+    },
+    "guangxi-round33-yizhou-t26521869": {
+      "title": "关于宜州区2024年财政收支决算情况的报告",
+      "publisher": "宜州区财政局",
+      "url": "http://www.hcyzq.gov.cn/zwgk/zdlyxxgk/czyjs/yzzfjs/2025nd_zfjs/t26521869.shtml"
+    },
+    "guangxi-round33-nandan-t26049966": {
+      "title": "南丹县2024年度财政决算报告",
+      "publisher": "南丹县财政局",
+      "url": "http://www.gxnd.gov.cn/xxgk/zdlyxxgk/czxx/ndzfjs/2024ndzfjs/t26049966.shtml"
+    },
+    "guangxi-round33-tiane-id4683": {
+      "title": "天峨县2024年度财政决算报告",
+      "publisher": "天峨县财政局",
+      "url": "http://119.91.121.87:8082/index.php?r=article/Content/index&content_id=4683"
+    },
+    "guangxi-round33-fengshan-t26610263": {
+      "title": "凤山县2024年财政决算报告",
+      "publisher": "凤山县财政局",
+      "url": "http://www.gxfsx.gov.cn/xxgk/fdzdgknr/jcxxgk/czxx/zfjs/t26610263.shtml"
+    },
+    "guangxi-round33-donglan-t28026301": {
+      "title": "关于2024年东兰县决算的报告",
+      "publisher": "东兰县财政局",
+      "url": "http://www.donglan.gov.cn/xxgk/dlxyjsgk/cz_dlxzfjs/zfjs2025/t28026301.shtml"
+    },
+    "guangxi-round33-luocheng-t26096351": {
+      "title": "关于2024年自治县财政决算（草案）的报告",
+      "publisher": "罗城仫佬族自治县财政局",
+      "url": "http://www.luocheng.gov.cn/xxgk/czxx/lczfjs/t26096351.shtml"
+    },
+    "guangxi-round33-huanjiang-id131830": {
+      "title": "关于自治县2024年财政决算的报告",
+      "publisher": "环江毛南族自治县财政局",
+      "url": "http://119.91.121.87:8081/index.php?r=article/Content/index&content_id=131830"
+    },
+    "guangxi-round33-bama-t27497162": {
+      "title": "关于巴马瑶族自治县2024年决算的报告",
+      "publisher": "巴马瑶族自治县财政局",
+      "url": "http://www.bama.gov.cn/czyjs/zfjs/t27497162.shtml"
+    },
+    "guangxi-round33-duan-t26213214": {
+      "title": "关于2024年自治县决算报告",
+      "publisher": "都安瑶族自治县财政局",
+      "url": "http://www.duan.gov.cn/xxgk/czxxgk/dazfjs/t26213214.shtml"
+    },
+    "guangxi-round33-dahua-t26209382": {
+      "title": "大化瑶族自治县2024年度财政总决算报告",
+      "publisher": "大化瑶族自治县财政局",
+      "url": "http://www.gxdh.gov.cn/xxgk/ztzl/dhxyjsgkzl/zfjs/zfjs2024n/t26209382.shtml"
+    },
+    "guangxi-round33-babu-t23391278": {
+      "title": "贺州市八步区人民政府 关于2024年度八步区财政总决算报告",
+      "publisher": "八步区财政局",
+      "url": "http://www.gxbabu.gov.cn/zwgk_81325/zwxxgkzl_1/czxx/zfjs_1/2025nian02/t23391278.shtml"
+    },
+    "guangxi-round33-pinggui-t25910615": {
+      "title": "贺州市平桂区人民政府关于平桂区2024年决算的报告",
+      "publisher": "平桂区财政局",
+      "url": "http://www.pinggui.gov.cn/xxgk/yjsgk/zfjslm/t25910615.shtml"
+    },
+    "guangxi-round33-zhaoping-t23373218": {
+      "title": "关于昭平县2024年度财政决算的报告",
+      "publisher": "昭平县财政局",
+      "url": "http://www.gxzp.gov.cn/zwgk/czyjs/zfjs/zfjselesn/t23373218.shtml"
+    },
+    "guangxi-round33-zhongshan-t25966635": {
+      "title": "关于钟山县2024年财政决算的报告",
+      "publisher": "钟山县财政局",
+      "url": "http://www.gxzs.gov.cn/xxgk/zfxxgk/jcxxgk/yjsgkpt/zfjs/t25966635.shtml"
+    },
+    "guangxi-round33-fuchuan-t25952291": {
+      "title": "富川瑶族自治县2024年总决算信息公开",
+      "publisher": "富川瑶族自治县财政局",
+      "url": "http://www.gxfc.gov.cn/zwgk/zfxxgkzl/fdzdgknr01/fcyzzzxysjsgkpt/zfjs/t25952291.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 451200,
+      "year": 2024,
+      "source": "guangxi-round33-hechi-city",
+      "locator": "市本级财政收支决算附件表一、表二和表三的当年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 115133,
+      "taxRevenueWan": 22999,
+      "nonTaxRevenueWan": 92134,
+      "budgetExpenditureWan": 631429
+    },
+    {
+      "code": 451200,
+      "year": 2023,
+      "source": "guangxi-round33-hechi-city",
+      "locator": "市本级财政收支决算附件表二、表三的上年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 124178,
+      "taxRevenueWan": 26085,
+      "nonTaxRevenueWan": 98093,
+      "budgetExpenditureWan": 561685
+    },
+    {
+      "code": 451202,
+      "year": 2024,
+      "source": "guangxi-round33-jinchengjiang-t26098326",
+      "locator": "决算工作簿表一、表二，全区一般公共预算收入及支出决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36490,
+      "taxRevenueWan": 27339,
+      "nonTaxRevenueWan": 9151,
+      "budgetExpenditureWan": 224937,
+      "note": "统计年鉴支出为225452万元，区报告及支出决算表合计均为224937万元。"
+    },
+    {
+      "code": 451203,
+      "year": 2024,
+      "source": "guangxi-round33-yizhou-t26521869",
+      "locator": "政府财政收支决算报告第一部分，全区一般公共预算收入及支出决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48095,
+      "taxRevenueWan": 30043,
+      "nonTaxRevenueWan": 18052,
+      "budgetExpenditureWan": 355177
+    },
+    {
+      "code": 451221,
+      "year": 2024,
+      "source": "guangxi-round33-nandan-t26049966",
+      "locator": "财政决算工作簿表一收支决算总表及表二、表三，当年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74675,
+      "taxRevenueWan": 55822,
+      "nonTaxRevenueWan": 18853,
+      "budgetExpenditureWan": 282650
+    },
+    {
+      "code": 451221,
+      "year": 2023,
+      "source": "guangxi-round33-nandan-t26049966",
+      "locator": "财政决算工作簿表二、表三，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 85847,
+      "taxRevenueWan": 56298,
+      "nonTaxRevenueWan": 29549,
+      "budgetExpenditureWan": 310556
+    },
+    {
+      "code": 451222,
+      "year": 2024,
+      "source": "guangxi-round33-tiane-id4683",
+      "locator": "县政府链接的财政公开平台决算工作簿表一、表二和表三，本年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21122,
+      "taxRevenueWan": 14658,
+      "nonTaxRevenueWan": 6464,
+      "budgetExpenditureWan": 199266
+    },
+    {
+      "code": 451222,
+      "year": 2023,
+      "source": "guangxi-round33-tiane-id4683",
+      "locator": "财政公开平台决算工作簿表一、表二和表三，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 26118,
+      "taxRevenueWan": 15667,
+      "nonTaxRevenueWan": 10451,
+      "budgetExpenditureWan": 200925
+    },
+    {
+      "code": 451223,
+      "year": 2024,
+      "source": "guangxi-round33-fengshan-t26610263",
+      "locator": "凤山县本级财政收支决算工作簿表一、表二及县人大批准决算所附报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21026,
+      "taxRevenueWan": 7839,
+      "nonTaxRevenueWan": 13187,
+      "budgetExpenditureWan": 257379,
+      "note": "采用收支决算表及报告同列支出257379万元，统计年鉴为257396万元。"
+    },
+    {
+      "code": 451223,
+      "year": 2023,
+      "source": "guangxi-round33-fengshan-t26610263",
+      "locator": "凤山县财政收支决算工作簿表二，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21130,
+      "taxRevenueWan": 11828,
+      "nonTaxRevenueWan": 9302
+    },
+    {
+      "code": 451224,
+      "year": 2024,
+      "source": "guangxi-round33-donglan-t28026301",
+      "locator": "财政决算工作簿表一、表二、表三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 23598,
+      "taxRevenueWan": 9216,
+      "nonTaxRevenueWan": 14382,
+      "budgetExpenditureWan": 268440
+    },
+    {
+      "code": 451224,
+      "year": 2023,
+      "source": "guangxi-round33-donglan-t28026301",
+      "locator": "财政决算工作簿表二、表三，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21018,
+      "taxRevenueWan": 9009,
+      "nonTaxRevenueWan": 12009,
+      "budgetExpenditureWan": 282140
+    },
+    {
+      "code": 451225,
+      "year": 2024,
+      "source": "guangxi-round33-luocheng-t26096351",
+      "locator": "财政决算工作簿表一收支决算总表和报告第一部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33429,
+      "taxRevenueWan": 15923,
+      "nonTaxRevenueWan": 17506,
+      "budgetExpenditureWan": 350472
+    },
+    {
+      "code": 451225,
+      "year": 2023,
+      "source": "guangxi-round33-luocheng-t26096351",
+      "locator": "财政决算工作簿表二的上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33105,
+      "taxRevenueWan": 15056,
+      "nonTaxRevenueWan": 18049
+    },
+    {
+      "code": 451226,
+      "year": 2024,
+      "source": "guangxi-round33-huanjiang-id131830",
+      "locator": "县政府链接的财政公开平台决算收入表和报告第一部分全县收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 41005,
+      "taxRevenueWan": 24891,
+      "nonTaxRevenueWan": 16114,
+      "budgetExpenditureWan": 334867,
+      "note": "报告另列税务部门组织税收58115万元，采用一般公共预算的地方税收24891万元。"
+    },
+    {
+      "code": 451227,
+      "year": 2024,
+      "source": "guangxi-round33-bama-t27497162",
+      "locator": "总决算附件J01一般公共预算收支总表与县人大决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 25138,
+      "taxRevenueWan": 14796,
+      "nonTaxRevenueWan": 10342,
+      "budgetExpenditureWan": 323828,
+      "note": "统计年鉴的预算收入比县政府决算多1万元。"
+    },
+    {
+      "code": 451228,
+      "year": 2024,
+      "source": "guangxi-round33-duan-t26213214",
+      "locator": "政府决算工作簿收支总表及一般公共预算收入明细表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 42208,
+      "taxRevenueWan": 18642,
+      "nonTaxRevenueWan": 23566,
+      "budgetExpenditureWan": 512658
+    },
+    {
+      "code": 451228,
+      "year": 2023,
+      "source": "guangxi-round33-duan-t26213214",
+      "locator": "政府决算工作簿收支总表，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 41466,
+      "taxRevenueWan": 16960,
+      "nonTaxRevenueWan": 24506
+    },
+    {
+      "code": 451229,
+      "year": 2024,
+      "source": "guangxi-round33-dahua-t26209382",
+      "locator": "总决算工作簿表一、表二及一般公共预算收支决算平衡表，本年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 59423,
+      "taxRevenueWan": 24525,
+      "nonTaxRevenueWan": 34898,
+      "budgetExpenditureWan": 384732,
+      "note": "报告另一段落的预算收入、非税分别高1万元，支出比表列少30万元，采用决算工作簿一致的四项。"
+    },
+    {
+      "code": 451229,
+      "year": 2023,
+      "source": "guangxi-round33-dahua-t26209382",
+      "locator": "总决算工作簿表一及一般公共预算收支决算平衡表，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 57269,
+      "taxRevenueWan": 23533,
+      "nonTaxRevenueWan": 33736,
+      "budgetExpenditureWan": 413030
+    },
+    {
+      "code": 451102,
+      "year": 2024,
+      "source": "guangxi-round33-babu-t23391278",
+      "locator": "财政总决算附件的一般公共预算收入和支出表、报告第一部分全区数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 70449,
+      "taxRevenueWan": 43681,
+      "nonTaxRevenueWan": 26768,
+      "budgetExpenditureWan": 344731
+    },
+    {
+      "code": 451103,
+      "year": 2024,
+      "source": "guangxi-round33-pinggui-t25910615",
+      "locator": "决算公开表一般公共预算收入、支出及收支平衡表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 60665,
+      "taxRevenueWan": 35967,
+      "nonTaxRevenueWan": 24698,
+      "budgetExpenditureWan": 300571
+    },
+    {
+      "code": 451103,
+      "year": 2023,
+      "source": "guangxi-round33-pinggui-t25910615",
+      "locator": "决算公开表一般公共预算收入表、收支平衡表，上年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74603,
+      "taxRevenueWan": 34517,
+      "nonTaxRevenueWan": 40086,
+      "budgetExpenditureWan": 297134
+    },
+    {
+      "code": 451121,
+      "year": 2024,
+      "source": "guangxi-round33-zhaoping-t23373218",
+      "locator": "财政决算附件表一、表二及报告第一部分全县决算年数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35231,
+      "taxRevenueWan": 16250,
+      "nonTaxRevenueWan": 18981,
+      "budgetExpenditureWan": 312738
+    },
+    {
+      "code": 451122,
+      "year": 2024,
+      "source": "guangxi-round33-zhongshan-t25966635",
+      "locator": "决算工作簿表一县公收、表二县公支及报告全县一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 51133,
+      "taxRevenueWan": 30776,
+      "nonTaxRevenueWan": 20357,
+      "budgetExpenditureWan": 299958,
+      "note": "统计年鉴的预算收入比县政府决算少1万元，采用决算原表。"
+    },
+    {
+      "code": 451122,
+      "year": 2023,
+      "source": "guangxi-round33-zhongshan-t25966635",
+      "locator": "决算工作簿表一县公收，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 55708,
+      "taxRevenueWan": 30273,
+      "nonTaxRevenueWan": 25435
+    },
+    {
+      "code": 451123,
+      "year": 2024,
+      "source": "guangxi-round33-fuchuan-t25952291",
+      "locator": "总决算公开表一般公共预算收入和支出表、报告第一部分全县收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 34043,
+      "taxRevenueWan": 19932,
+      "nonTaxRevenueWan": 14111,
+      "budgetExpenditureWan": 300644
+    }
+  ]
+}

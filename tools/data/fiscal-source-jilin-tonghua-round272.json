@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "jilin-round272-dc23": {
+      "url": "https://www.dc.gov.cn/xxgk/czxx/jsgk/202410/t20241022_723155.html",
+      "publisher": "通化市东昌区人民政府",
+      "title": "2023年通化市东昌区政府财政决算"
+    },
+    "jilin-round272-dc24": {
+      "url": "https://www.dc.gov.cn/xxgk/czxx/jsgk/202510/t20251029_755051.html",
+      "publisher": "通化市东昌区人民政府",
+      "title": "2024年通化市东昌区政府财政决算"
+    },
+    "jilin-round272-dc25": {
+      "url": "https://www.dc.gov.cn/xxgk/czxx/jsgk/202609/t20260902_781623.html",
+      "publisher": "通化市东昌区人民政府",
+      "title": "2025年通化市东昌区政府财政决算"
+    },
+    "jilin-round272-ej23": {
+      "url": "https://www.edj.gov.cn/zwgk/czxx/zyjs/202409/t20240913_720047.html",
+      "publisher": "通化市二道江区人民政府",
+      "title": "2023年通化市二道江区政府财政决算"
+    },
+    "jilin-round272-ej24": {
+      "url": "https://www.edj.gov.cn/zwgk/czxx/zyjs/202602/t20260209_765724.html",
+      "publisher": "通化市二道江区人民政府",
+      "title": "2024年通化市二道江区政府财政决算"
+    },
+    "jilin-round272-ej25": {
+      "url": "https://www.edj.gov.cn/zwgk/czxx/zyjs/202611/t20261110_787995.html",
+      "publisher": "通化市二道江区人民政府",
+      "title": "2025年通化市二道江区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220502,
+      "year": 2023,
+      "source": "jilin-round272-dc23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿一般公共预算财政收入、支出及经济分类支出表，决算列",
+      "note": "区政府地方级财政。决算支出说明与原表一致，次年收入对照同额。",
+      "budgetRevenueWan": 51437,
+      "taxRevenueWan": 42800,
+      "nonTaxRevenueWan": 8637,
+      "budgetExpenditureWan": 121840
+    },
+    {
+      "code": 220502,
+      "year": 2024,
+      "source": "jilin-round272-dc24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿一般公共预算财政收入、支出及经济分类支出表，决算列及决算情况说明",
+      "note": "区政府地方级财政，说明另列全口径183371万元。开发区与行政区财政汇总边界待核。",
+      "budgetRevenueWan": 73359,
+      "taxRevenueWan": 64072,
+      "nonTaxRevenueWan": 9287,
+      "budgetExpenditureWan": 111909
+    },
+    {
+      "code": 220502,
+      "year": 2025,
+      "source": "jilin-round272-dc25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿一般公共预算财政收入、支出及经济分类支出表，决算列及决算情况说明",
+      "note": "区政府地方级财政，收入分项合计与原表一致，支出明细与说明同额。",
+      "budgetRevenueWan": 77022,
+      "taxRevenueWan": 66935,
+      "nonTaxRevenueWan": 10087,
+      "budgetExpenditureWan": 136861
+    },
+    {
+      "code": 220503,
+      "year": 2023,
+      "source": "jilin-round272-ej23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿区级收入、区级支出及支出明细表，决算列",
+      "note": "区级财政。支出表主标题沿用2022年，2023年决算列与政府另页公布的2023年决算说明一致。",
+      "budgetRevenueWan": 11792,
+      "taxRevenueWan": 9099,
+      "nonTaxRevenueWan": 2693,
+      "budgetExpenditureWan": 78262
+    },
+    {
+      "code": 220503,
+      "year": 2024,
+      "source": "jilin-round272-ej24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿区级收入、区级支出及支出明细表，决算列及决算说明",
+      "note": "区级地方财政。支出表若干列名沿用上年，表标题及决算说明支持2024年94650万元，次年上年列同额。",
+      "budgetRevenueWan": 18752,
+      "taxRevenueWan": 16773,
+      "nonTaxRevenueWan": 1979,
+      "budgetExpenditureWan": 94650
+    },
+    {
+      "code": 220503,
+      "year": 2025,
+      "source": "jilin-round272-ej25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算工作簿区级收入、区级支出及支出明细表，决算列及支出经济分类明细表",
+      "note": "区级财政。支出三表均为91593万元，政府说明写91953万元，按三表同额及政府说明同比下降3.23%复核。",
+      "budgetRevenueWan": 16676,
+      "taxRevenueWan": 8862,
+      "nonTaxRevenueWan": 7814,
+      "budgetExpenditureWan": 91593
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "yunnan-round36-dalishi-stat": {
+      "title": "大理市2024年国民经济和社会发展统计公报",
+      "publisher": "大理市统计局",
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c106688/pc/content/1983722742204174336/content_1983722742204174336.html"
+    },
+    "yunnan-round36-xiangyun-stat": {
+      "title": "祥云县2024年国民经济和社会发展统计公报",
+      "publisher": "祥云县统计局",
+      "url": "https://www.xiangyun.gov.cn/xyxrmzf/c106017/pc/content/1986826226688430080/content_1986826226688430080.html"
+    },
+    "yunnan-round36-nanjian-stat": {
+      "title": "南涧彝族自治县2024年国民经济和社会发展统计公报",
+      "publisher": "南涧彝族自治县统计局",
+      "url": "https://www.zgnj.gov.cn/njxrmzf/c106396/pc/content/1984372532231376896/content_1984372532231376896.html"
+    },
+    "yunnan-round36-yunlong-stat": {
+      "title": "云龙县2024年国民经济和社会发展统计公报",
+      "publisher": "云龙县统计局",
+      "url": "https://www.ylx.gov.cn/ylxrmzf/c106971/pc/content/1988771196924170240/content_1988771196924170240.html"
+    },
+    "yunnan-round36-jianchuan-stat": {
+      "title": "剑川县2024年国民经济和社会发展统计公报",
+      "publisher": "剑川县统计局",
+      "url": "https://www.jianchuan.gov.cn/jcxrmzf/c107042/pc/102098/pc/content/1984350556871823360/content_1984350556871823360.html"
+    },
+    "yunnan-round36-heqing-final2025": {
+      "title": "鹤庆县2025年县本级财政决算报告及总决算公开表",
+      "publisher": "鹤庆县财政局",
+      "url": "https://www.heqing.gov.cn/hqxrmzf/c106511/pc/content/2100113307111309312/content_2100113307111309312.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 532901,
+      "year": 2024,
+      "source": "yunnan-round36-dalishi-stat",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报九、财政金融",
+      "budgetRevenueWan": 300300,
+      "taxRevenueWan": 200900,
+      "budgetExpenditureWan": 548700,
+      "nonTaxRevenueWan": 99400,
+      "roundingWan": 100,
+      "note": "财政收入与税收均以0.01亿元公布；大理市辖经开区等独立财政，公报未明确统计是否含各单列财政，暂按所公布市财政范围收录。"
+    },
+    {
+      "code": 532923,
+      "year": 2024,
+      "source": "yunnan-round36-xiangyun-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报八、财政和金融保险",
+      "budgetRevenueWan": 86400,
+      "taxRevenueWan": 45200,
+      "budgetExpenditureWan": 343900,
+      "nonTaxRevenueWan": 41300,
+      "roundingWan": 150,
+      "note": "三项收入分别按0.01亿元四舍五入，税收与非税之和比合计高0.01亿元。"
+    },
+    {
+      "code": 532926,
+      "year": 2024,
+      "source": "yunnan-round36-nanjian-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报八、财政和金融保险",
+      "budgetRevenueWan": 31500,
+      "taxRevenueWan": 17775,
+      "budgetExpenditureWan": 216851,
+      "nonTaxRevenueWan": 13725
+    },
+    {
+      "code": 532929,
+      "year": 2024,
+      "source": "yunnan-round36-yunlong-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报七、财政金融",
+      "budgetRevenueWan": 30106,
+      "taxRevenueWan": 21088,
+      "budgetExpenditureWan": 208803,
+      "nonTaxRevenueWan": 9018
+    },
+    {
+      "code": 532931,
+      "year": 2024,
+      "source": "yunnan-round36-jianchuan-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报九、财政和金融保险",
+      "budgetRevenueWan": 36100,
+      "taxRevenueWan": 14600,
+      "budgetExpenditureWan": 207000,
+      "roundingWan": 100,
+      "note": "收入、税收以0.01亿元公布，支出以0.1亿元公布；非税由构建器按同口径收入口径差额估算。"
+    },
+    {
+      "code": 532932,
+      "year": 2024,
+      "source": "yunnan-round36-heqing-final2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件3总决算公开表表1、表2的上年决算数，PDF第4–7页",
+      "budgetRevenueWan": 87699,
+      "taxRevenueWan": 66170,
+      "budgetExpenditureWan": 286981,
+      "nonTaxRevenueWan": 21529
+    },
+    {
+      "code": 532932,
+      "year": 2025,
+      "source": "yunnan-round36-heqing-final2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件3总决算公开表表1、表2的决算数，PDF第4–7页",
+      "budgetRevenueWan": 93970,
+      "taxRevenueWan": 80385,
+      "budgetExpenditureWan": 287939,
+      "nonTaxRevenueWan": 13585
+    }
+  ]
+}

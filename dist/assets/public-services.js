@@ -20,7 +20,7 @@ function activatePublicServices() {
   if (publicServiceSelection.data[mode] || publicServiceSelection.loading.has(family)) return;
   publicServiceSelection.errors.delete(family);
   publicServiceSelection.loading.add(family);
-  loadGzipData(`offline-${family}`,`assets/${family}.bin?v=${family==='county-economy'?39:38}`)
+  loadWebData(family)
     .then(data=>{ Object.assign(publicServiceSelection.data,data); })
     .catch(()=>{ publicServiceSelection.errors.add(family); })
     .finally(()=>{
@@ -171,7 +171,7 @@ function renderPublicServiceStats(data,topic) {
   const page=paginate?Math.min(publicServiceSelection.scopePage,pageCount-1):0;
   const visible=paginate?rows.slice(page*rankPageSize,(page+1)*rankPageSize):rows;
   return `${data.years?.length>1?`<label class="observed-picker">统计年份<select id="public-service-year">
-    ${[...data.years].reverse().map(year=>`<option value="${year}"${year===column.year?' selected':''}>${year} 年</option>`).join('')}</select></label>`:''}
+    ${[...data.years].reverse().map(year=>`<option value="${year}"${year===column.year?' selected':''}>${textHTML(data.columns.find(entry=>entry.year===year)?.periodLabel??year+' 年')}</option>`).join('')}</select></label>`:''}
     ${data.periods?.length>1?`<label class="observed-picker">统计期<select id="public-service-period">
       ${[...data.periods].reverse().map(period=>`<option value="${textHTML(period.key)}"${period.key===column.period?' selected':''}>${textHTML(period.label)}</option>`).join('')}</select></label>`:''}
     ${topic.scopes?`<label class="observed-picker">统计范围<select id="county-stats-scope"><option value="all">所有已收录省份</option>
@@ -316,12 +316,13 @@ function statisticDatasetCredit(data) {
 function exportStatisticTable(data,topic) {
   const {year,period}=data.columns.find(column=>column.key===layer);
   const columns=data.columns.filter(column=>column.year===year&&column.period===period);
-  const headers=[data.sourceRegionCodes?'图资源代码':'行政区划代码','行政单元',...(topic.allLevels?['层级']:[]),...(year?['观测年份']:[]),...(period?['统计期']:[]),
+  const edition=columns[0].periodLabel;
+  const headers=[data.sourceRegionCodes?'图资源代码':'行政区划代码','行政单元',...(topic.allLevels?['层级']:[]),...(year?['观测年份']:[]),...(period||edition?['统计期']:[]),
     ...columns.map(column=>column.name+'（'+column.unit+'）')];
   const rows=publicServiceRows(data,topic).map(([id,record])=>{
     const region=getRegion(id);
     return [data.sourceRegionCodes?.[id]??id,region.name,
-      ...(topic.allLevels?[topic.levelLabels?.[region.level]??levelLabels[region.level]]:[]),...(year?[year]:[]),...(period?[period]:[]),
+      ...(topic.allLevels?[topic.levelLabels?.[region.level]??levelLabels[region.level]]:[]),...(year?[year]:[]),...(period||edition?[edition??period]:[]),
       ...columns.map(column=>record[column.key])];
   });
   const suffix=topic.allLevels?'-'+levelLabels[geography.level]:'';
@@ -339,7 +340,8 @@ function renderPublicServices() {
   const mode=publicServiceMode();
   const data=publicServiceSelection.data[mode];
   const topic=statisticTopic(), family=statisticFamily(), title=statisticFamilyName();
-  const variants=Object.entries(statisticTopics).filter(([,entry])=>(entry.family??'public-services')===family);
+  const variants=Object.entries(statisticTopics).filter(([,entry])=>(entry.family??'public-services')===family&&
+    (family!=='local-services'||(topic.scope===710000)===(entry.scope===710000)));
   const current=data?.columns.find(entry=>entry.key===layer);
   const period=current?.periodLabel??(current?.year?current.year+' 年':topic.period);
   const publisher=data&&current?serviceColumnSource(data,current,geography.level)?.publisher??data.source.publisher:null;
@@ -366,7 +368,7 @@ function openPublicServiceRegion(region,locate=false) {
   publicServiceSelection.focus=region.id;
   if (topic.points) queueDraw();
   for (const button of panelBody.querySelectorAll('[data-public-service-region]')) {
-    button.setAttribute('aria-pressed',String(Number(button.dataset.publicServiceRegion)===region.id));
+    button.setAttribute('aria-pressed',String(button.dataset.publicServiceRegion===String(region.id)));
   }
   const column=data.columns.find(entry=>entry.key===layer);
   const selectedColumns=data.columns.filter(entry=>entry.year===column.year&&entry.period===column.period);
@@ -428,7 +430,7 @@ function openPublicServiceRegion(region,locate=false) {
         <dd>${publicServiceValue(priorBoundary[entry.key],entry)}</dd></div>`).join('')}</dl></details>`:''}
      ${rowNotes.map(line=>`<p class="profile-caption">${textHTML(line)}</p>`).join('')}
     <ul>${(data.notes??[]).map(line=>`<li>${textHTML(line)}</li>`).join('')}</ul>${statisticDatasetCredit(data)}<ul>
-      ${sources.map(source=>sourceMarkup({name:textHTML(source.title),owner:textHTML(source.publisher??data.source.publisher),url:textHTML(source.url)})).join('')}</ul>`;
+      ${sources.map(source=>sourceMarkup({name:source.title,owner:source.publisher??data.source.publisher,url:source.url})).join('')}</ul>`;
   if (!byId('public-service-detail').open) byId('public-service-detail').showModal();
   return true;
 }
@@ -482,7 +484,8 @@ function bindPublicServices() {
     if (event.target.id==='public-service-year') {
       const data=publicServiceSelection.data[publicServiceMode()];
       const current=data?.columns.find(entry=>entry.key===layer);
-      const next=data?.columns.find(entry=>entry.baseKey===current?.baseKey&&entry.year===Number(event.target.value));
+      const available=data?.columns.filter(entry=>entry.year===Number(event.target.value))??[];
+      const next=available.find(entry=>entry.baseKey===current?.baseKey)??available[0];
       if (next) withinPublicServiceLayer(next.key);
       byId('public-service-year')?.focus({preventScroll:true});
       return;

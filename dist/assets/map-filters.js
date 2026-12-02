@@ -26,6 +26,17 @@ function setEmploymentMetrics(region) {
 }
 
 function initializeNationalIndicators() {
+  for (const [key,headline] of Object.entries(regionalCore.nationalHeadlines)) {
+    const button=document.querySelector(`[data-national="${key}"]`);
+    const [value,unit]=headline.value.split(' ');
+    const numeric=button.querySelector('b');
+    numeric.textContent=value;
+    const suffix=document.createElement('span');
+    suffix.textContent=' '+unit;
+    numeric.append(suffix);
+    button.querySelector('small').textContent=headline.label;
+  }
+  byId('region-overview').querySelector('b').textContent=geography.byLevel.get('province').length;
   for (const [key,indices] of Object.entries(employmentGroups)) {
     const {nationalIndustry,sample}=geography.censusProfile;
     const share=employmentShare(nationalIndustry,sample,indices);
@@ -40,9 +51,9 @@ function nationalReport(key) {
   if (!button) return '';
   const meta=indicatorSpecs[key];
   const value=button.querySelector('b').textContent.trim();
-  const year=Object.hasOwn(employmentGroups,key)?'2020 年七普长表 · 全国有行业记录的就业样本':key==='population'?'2020 年 · 中国大陆':'2024 年 · 全国最终核实';
-  const source=Object.hasOwn(employmentGroups,key)?atlasSources.census:key==='population'?atlasSources.provincialPopulation:
-    {name:'国家统计局 GDP 最终核实公告',url:'https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html',owner:'国家统计局'};
+  const headline=regionalCore.nationalHeadlines[key];
+  const year=headline?.period??'2020 年七普长表 · 全国有行业记录的就业样本';
+  const source=atlasSources[headline?.source??'census'];
   const growthSource=key==='population'&&reportState.mode==='growth'?sourceMarkup(atlasSources.census):'';
   return `<section class="national-report" aria-label="全国指标">
     <header class="report-header"><span class="report-icon">${icon(reportIcons[key])}</span>

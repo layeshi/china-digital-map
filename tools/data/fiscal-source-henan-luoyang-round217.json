@@ -1,0 +1,402 @@
+{
+  "sources": {
+    "henan-round217-lc23": {
+      "url": "https://www.lylc.gov.cn/2025/08-15/744496.html",
+      "publisher": "老城区财政局",
+      "title": "老城区2023年政府财政决算"
+    },
+    "henan-round217-lc24": {
+      "url": "https://www.lylc.gov.cn/2025/08-15/745113.html",
+      "publisher": "老城区财政局",
+      "title": "老城区2024年政府财政决算"
+    },
+    "henan-round217-lc25e": {
+      "url": "https://www.lylc.gov.cn/2026/03-18/1048201.html",
+      "publisher": "老城区财政局",
+      "title": "老城区2025年预算执行情况和次年预算（草案）的报告"
+    },
+    "henan-round217-xg23": {
+      "url": "https://www.xigong.gov.cn/2025/02-12/624217.html",
+      "publisher": "西工区财政局",
+      "title": "西工区2023年政府财政决算"
+    },
+    "henan-round217-xg24": {
+      "url": "https://www.xigong.gov.cn/2025/11-07/1050854.html",
+      "publisher": "西工区财政局",
+      "title": "西工区2024年政府财政决算"
+    },
+    "henan-round217-xg25": {
+      "url": "https://www.xigong.gov.cn/2026/09-14/1085023.html",
+      "publisher": "西工区财政局",
+      "title": "西工区2025年政府财政决算"
+    },
+    "henan-round217-ch23": {
+      "url": "https://www.chanhe.gov.cn/2024/12-26/865873.html",
+      "publisher": "瀍河回族区财政局",
+      "title": "瀍河回族区2023年政府财政决算"
+    },
+    "henan-round217-ch24": {
+      "url": "https://www.chanhe.gov.cn/2025/12-17/1043446.html",
+      "publisher": "瀍河回族区财政局",
+      "title": "瀍河回族区2024年政府财政决算"
+    },
+    "henan-round217-ll23": {
+      "url": "https://www.luolong.gov.cn/2026/02-26/742567.html",
+      "publisher": "洛龙区财政局",
+      "title": "洛龙区2023年政府财政决算"
+    },
+    "henan-round217-ll24": {
+      "url": "https://www.luolong.gov.cn/2026/02-26/744449.html",
+      "publisher": "洛龙区财政局",
+      "title": "洛龙区2024年政府财政决算"
+    },
+    "henan-round217-ll25": {
+      "url": "https://www.luolong.gov.cn/2026/07-27/1075849.html",
+      "publisher": "洛龙区财政局",
+      "title": "洛龙区2025年政府财政决算"
+    },
+    "henan-round217-mj23": {
+      "url": "https://www.mengjin.gov.cn/2024/10-17/856324.html",
+      "publisher": "孟津区财政局",
+      "title": "孟津区2023年政府财政决算"
+    },
+    "henan-round217-mj24": {
+      "url": "https://www.mengjin.gov.cn/2025/07-29/903443.html",
+      "publisher": "孟津区财政局",
+      "title": "孟津区2024年政府财政决算"
+    },
+    "henan-round217-mj25": {
+      "url": "https://www.mengjin.gov.cn/2026/08-11/1078617.html",
+      "publisher": "孟津区财政局",
+      "title": "孟津区2025年政府财政决算"
+    },
+    "henan-round217-sx24": {
+      "url": "https://www.hnsongxian.gov.cn/2025/12-10/974928.html",
+      "publisher": "嵩县财政局",
+      "title": "嵩县2024年政府财政决算"
+    },
+    "henan-round217-sx25e": {
+      "url": "https://www.ly.gov.cn/public-jc/2026/03-23/22173.html?depId=4103250007",
+      "publisher": "嵩县财政局",
+      "title": "嵩县2025年预算执行情况和次年预算（草案）的报告"
+    },
+    "henan-round217-ry23": {
+      "url": "https://www.ly.gov.cn/public-jc/2026/05-09/23787.html?depId=4103260003",
+      "publisher": "汝阳县财政局",
+      "title": "汝阳县2023年政府财政决算"
+    },
+    "henan-round217-ry24": {
+      "url": "https://www.ly.gov.cn/public-jc/2026/05-09/23788.html?depId=4103260003",
+      "publisher": "汝阳县财政局",
+      "title": "汝阳县2024年政府财政决算"
+    },
+    "henan-round217-ry25": {
+      "url": "https://www.ly.gov.cn/public-jc/2026/08-19/26829.html?depId=4103260003",
+      "publisher": "汝阳县财政局",
+      "title": "汝阳县2025年政府财政决算"
+    },
+    "henan-round217-ln23": {
+      "url": "https://www.luoning.gov.cn/2025/04-11/1014914.html",
+      "publisher": "洛宁县财政局",
+      "title": "洛宁县2023年政府财政决算"
+    },
+    "henan-round217-ln24": {
+      "url": "https://www.luoning.gov.cn/2025/11-19/1014916.html",
+      "publisher": "洛宁县财政局",
+      "title": "洛宁县2024年政府财政决算"
+    },
+    "henan-round217-ln25": {
+      "url": "https://www.luoning.gov.cn/2026/10-19/1091243.html",
+      "publisher": "洛宁县财政局",
+      "title": "洛宁县2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 410302,
+      "year": 2023,
+      "source": "henan-round217-lc23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附表2一般公共预算收入决算表、附表3一般公共预算支出决算表，完成情况列",
+      "note": "区级决算，使用同年收支相应区财政汇总表。收入明细表合计89388，税额加非税同额；总表及正文收入89387。",
+      "budgetRevenueWan": 89388,
+      "taxRevenueWan": 54479,
+      "nonTaxRevenueWan": 34909,
+      "budgetExpenditureWan": 123068
+    },
+    {
+      "code": 410302,
+      "year": 2024,
+      "source": "henan-round217-lc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附表2一般公共预算收入决算表、附表3一般公共预算支出决算表，完成情况列",
+      "note": "区级决算，使用同年收支相应区财政汇总表。统计公报税额按0.1亿元取整。",
+      "budgetRevenueWan": 76033,
+      "taxRevenueWan": 55040,
+      "nonTaxRevenueWan": 20993,
+      "budgetExpenditureWan": 134243
+    },
+    {
+      "code": 410302,
+      "year": 2025,
+      "source": "henan-round217-lc25e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "报告附件工作簿，2025年一般公共预算收入、支出情况表，完成情况列",
+      "note": "全年区财政执行。",
+      "budgetRevenueWan": 78090,
+      "taxRevenueWan": 51290,
+      "nonTaxRevenueWan": 26800,
+      "budgetExpenditureWan": 156863
+    },
+    {
+      "code": 410303,
+      "year": 2023,
+      "source": "henan-round217-xg23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算工作簿录入01表、录入02表",
+      "note": "全区一般公共预算决算。",
+      "budgetRevenueWan": 174560,
+      "taxRevenueWan": 97321,
+      "nonTaxRevenueWan": 77239,
+      "budgetExpenditureWan": 178603
+    },
+    {
+      "code": 410303,
+      "year": 2024,
+      "source": "henan-round217-xg24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算工作簿录入01表、录入02表",
+      "note": "全区一般公共预算决算。年公报税额81451，与总决算差1万元。",
+      "budgetRevenueWan": 159895,
+      "taxRevenueWan": 81452,
+      "nonTaxRevenueWan": 78443,
+      "budgetExpenditureWan": 216058
+    },
+    {
+      "code": 410303,
+      "year": 2025,
+      "source": "henan-round217-xg25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附件一般公共预算收入、支出决算报表，PDF第1、2页",
+      "note": "全区一般公共预算决算。",
+      "budgetRevenueWan": 171054,
+      "taxRevenueWan": 88358,
+      "nonTaxRevenueWan": 82696,
+      "budgetExpenditureWan": 273845
+    },
+    {
+      "code": 410304,
+      "year": 2023,
+      "source": "henan-round217-ch23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附件区级2023决算工作簿，表2收入、表3支出决算数",
+      "note": "区级总决算，按财政局公布的区汇总收支。",
+      "budgetRevenueWan": 76030,
+      "taxRevenueWan": 49038,
+      "nonTaxRevenueWan": 26992,
+      "budgetExpenditureWan": 120318
+    },
+    {
+      "code": 410304,
+      "year": 2024,
+      "source": "henan-round217-ch24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告第一部分（一）一般公共预算、第二部分（一）多措并举增收",
+      "note": "报告全区与区级一般公共预算收入同为73157，按全区财政汇总公开范围。",
+      "budgetRevenueWan": 73157,
+      "taxRevenueWan": 47260,
+      "nonTaxRevenueWan": 25897,
+      "budgetExpenditureWan": 122756
+    },
+    {
+      "code": 410306,
+      "year": 2023,
+      "source": "henan-round217-mj23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府总决算公开报表，PDF第1、11、22页",
+      "note": "采用全区决算，区级另表的支出与该全区口径不同。",
+      "budgetRevenueWan": 418148,
+      "taxRevenueWan": 250767,
+      "nonTaxRevenueWan": 167381,
+      "budgetExpenditureWan": 468657
+    },
+    {
+      "code": 410306,
+      "year": 2024,
+      "source": "henan-round217-mj24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府总决算公开报表，PDF第1、10、20页",
+      "note": "采用全区决算，区级另表的支出与该全区口径不同。",
+      "budgetRevenueWan": 417095,
+      "taxRevenueWan": 271625,
+      "nonTaxRevenueWan": 145470,
+      "budgetExpenditureWan": 545990
+    },
+    {
+      "code": 410306,
+      "year": 2025,
+      "source": "henan-round217-mj25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府总决算公开报表，PDF第1、10、21页",
+      "note": "采用全区决算，区级另表的支出与该全区口径不同。",
+      "budgetRevenueWan": 428570,
+      "taxRevenueWan": 317484,
+      "nonTaxRevenueWan": 111086,
+      "budgetExpenditureWan": 567975
+    },
+    {
+      "code": 410311,
+      "year": 2023,
+      "source": "henan-round217-ll23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件附表2、3，2023年决算数",
+      "note": "洛龙区本级政府账。洛龙经开区另有一套决算收支表，区内其他市级单列区域的边界待核。",
+      "budgetRevenueWan": 254471,
+      "taxRevenueWan": 159865,
+      "nonTaxRevenueWan": 94606,
+      "budgetExpenditureWan": 324912
+    },
+    {
+      "code": 410311,
+      "year": 2024,
+      "source": "henan-round217-ll24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件附表2、3，2024年决算数",
+      "note": "洛龙区本级政府账。洛龙经开区另有一套决算收支表，区内其他市级单列区域的边界待核。",
+      "budgetRevenueWan": 264897,
+      "taxRevenueWan": 159520,
+      "nonTaxRevenueWan": 105377,
+      "budgetExpenditureWan": 342794
+    },
+    {
+      "code": 410311,
+      "year": 2025,
+      "source": "henan-round217-ll25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件附表2、3，2025年决算数",
+      "note": "洛龙区本级政府账。洛龙经开区另有一套决算收支表，区内其他市级单列区域的边界待核。",
+      "budgetRevenueWan": 276208,
+      "taxRevenueWan": 166274,
+      "nonTaxRevenueWan": 109934,
+      "budgetExpenditureWan": 383979
+    },
+    {
+      "code": 410325,
+      "year": 2024,
+      "source": "henan-round217-sx24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年度财政决算公开报告，财政决算说明、表一平衡表及表二收入决算表",
+      "note": "全县年度决算。",
+      "budgetRevenueWan": 108728,
+      "taxRevenueWan": 71062,
+      "nonTaxRevenueWan": 37666,
+      "budgetExpenditureWan": 469562
+    },
+    {
+      "code": 410325,
+      "year": 2025,
+      "source": "henan-round217-sx25e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算执行报告正文第一部分（一）2025年预算收支情况，PDF第2至4页",
+      "note": "全年执行。非税为同口径收入减税收。",
+      "budgetRevenueWan": 102512,
+      "taxRevenueWan": 75276,
+      "nonTaxRevenueWan": 27236,
+      "budgetExpenditureWan": 421006
+    },
+    {
+      "code": 410326,
+      "year": 2023,
+      "source": "henan-round217-ry23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附件一般公共预算收入与支出决算表，PDF第24、25页",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 168059,
+      "taxRevenueWan": 109054,
+      "nonTaxRevenueWan": 59005,
+      "budgetExpenditureWan": 317884
+    },
+    {
+      "code": 410326,
+      "year": 2024,
+      "source": "henan-round217-ry24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附件一般公共预算收入与支出决算表，PDF第19、20页",
+      "note": "全县财政决算。2024年统计公报税收104214，与决算差2万元；2025年决算上年列印证104212。",
+      "budgetRevenueWan": 172769,
+      "taxRevenueWan": 104212,
+      "nonTaxRevenueWan": 68557,
+      "budgetExpenditureWan": 327790
+    },
+    {
+      "code": 410326,
+      "year": 2025,
+      "source": "henan-round217-ry25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告附件一般公共预算收入与支出决算表，PDF第15、16页",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 161202,
+      "taxRevenueWan": 100107,
+      "nonTaxRevenueWan": 61095,
+      "budgetExpenditureWan": 340362
+    },
+    {
+      "code": 410328,
+      "year": 2023,
+      "source": "henan-round217-ln23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算情况说明附表1、2，PDF第13、14页",
+      "note": "全县一般公共预算决算。",
+      "budgetRevenueWan": 160470,
+      "taxRevenueWan": 92753,
+      "nonTaxRevenueWan": 67717,
+      "budgetExpenditureWan": 357470
+    },
+    {
+      "code": 410328,
+      "year": 2024,
+      "source": "henan-round217-ln24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算情况说明附表1、2，PDF第13、14页",
+      "note": "全县一般公共预算决算。公报税务部门入库85727与决算税收科目85731相差4万元，2025年决算上年列印证85731。",
+      "budgetRevenueWan": 142700,
+      "taxRevenueWan": 85731,
+      "nonTaxRevenueWan": 56969,
+      "budgetExpenditureWan": 376078
+    },
+    {
+      "code": 410328,
+      "year": 2025,
+      "source": "henan-round217-ln25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政收支决算附件工作簿附表1、2，本年完成数",
+      "note": "全县一般公共预算决算。",
+      "budgetRevenueWan": 150374,
+      "taxRevenueWan": 92889,
+      "nonTaxRevenueWan": 57485,
+      "budgetExpenditureWan": 395958
+    }
+  ]
+}

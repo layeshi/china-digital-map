@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round60-guangping": {
+      "title": "广平县2024年政府决算公开",
+      "publisher": "广平县财政局",
+      "url": "https://www.gpx.gov.cn/policyDocument/40515.cshtml"
+    },
+    "hebei-round60-quzhou": {
+      "title": "曲周县2024年度财政总决算公开",
+      "publisher": "曲周县财政局",
+      "url": "http://www.qzx.gov.cn/xxgk-show-14079.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130432,
+      "year": 2024,
+      "source": "hebei-round60-guangping",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年度县级财政总决算公开文本》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 113677,
+      "taxRevenueWan": 77061,
+      "nonTaxRevenueWan": 36616,
+      "budgetExpenditureWan": 282120,
+      "note": "原表标注本级，收入和支出与省统计年鉴县行一致。"
+    },
+    {
+      "code": 130435,
+      "year": 2024,
+      "source": "hebei-round60-quzhou",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年总决算公开报表及相关情况说明》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 103870,
+      "taxRevenueWan": 68143,
+      "nonTaxRevenueWan": 35727,
+      "budgetExpenditureWan": 302214,
+      "note": "原表支出合计标注本级；政府决算收入103870万元，比省年鉴103871万元少1万元，原因待核，保留原表整行。"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "sources": {
+    "heilongjiang-round105-nancha": {
+      "title": "2024年南岔县政府财政决算公开",
+      "publisher": "南岔县财政局",
+      "url": "https://www.nancha.gov.cn/ncxrmzf/c100840/202511/414025.shtml"
+    },
+    "heilongjiang-round105-fenglin": {
+      "title": "2024年丰林县政府财政决算公开",
+      "publisher": "丰林县财政局",
+      "url": "https://www.ycfl.gov.cn/flxrmzf/c101489/202509/409987.shtml"
+    },
+    "heilongjiang-round105-tangwang": {
+      "title": "2024年汤旺县政府财政决算公开",
+      "publisher": "汤旺县财政局",
+      "url": "https://www.yctwx.gov.cn/twxrmzf/c101287/202510/413485.shtml"
+    },
+    "heilongjiang-round105-tieli": {
+      "title": "2024年铁力市政府财政决算公开",
+      "publisher": "铁力市财政局",
+      "url": "https://www.tls.gov.cn/newtlsrmzf/c104464/202510/413632.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230726,
+      "year": 2024,
+      "source": "heilongjiang-round105-nancha",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算附件表2.3、2.4，PDF第19、20页，2024年决算数列",
+      "budgetRevenueWan": 11044,
+      "taxRevenueWan": 3375,
+      "nonTaxRevenueWan": 7669,
+      "budgetExpenditureWan": 190059,
+      "note": "报告称县本级财政决算。"
+    },
+    {
+      "code": 230726,
+      "year": 2023,
+      "source": "heilongjiang-round105-nancha",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2024财政决算附件表2.3、2.4，PDF第19、20页，2023年决算数列",
+      "budgetRevenueWan": 8468,
+      "taxRevenueWan": 3895,
+      "nonTaxRevenueWan": 4573,
+      "budgetExpenditureWan": 157557,
+      "note": "同一县本级表格的2023决算对照列。"
+    },
+    {
+      "code": 230724,
+      "year": 2024,
+      "source": "heilongjiang-round105-fenglin",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "财政决算附件表2.3第11–12页、表2.4第13–14页，决算数列",
+      "budgetRevenueWan": 5964,
+      "taxRevenueWan": 2328,
+      "nonTaxRevenueWan": 3636,
+      "budgetExpenditureWan": 225767,
+      "note": "报告称一般公共预算本级收入，且草案报告对于省级批复有待确认的表述。"
+    },
+    {
+      "code": 230723,
+      "year": 2024,
+      "source": "heilongjiang-round105-tangwang",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "财政决算附件表2.3、2.4，PDF第13、14页，决算数列",
+      "budgetRevenueWan": 3123,
+      "taxRevenueWan": 1143,
+      "nonTaxRevenueWan": 1980,
+      "budgetExpenditureWan": 149907,
+      "note": "财政报告称本级收入、决算草案，收入和支出与决算表一致。"
+    },
+    {
+      "code": 230781,
+      "year": 2024,
+      "source": "heilongjiang-round105-tieli",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算附件表2.2收入及支出，PDF第21、22页，决算数列",
+      "budgetRevenueWan": 104366,
+      "taxRevenueWan": 20055,
+      "nonTaxRevenueWan": 84311,
+      "budgetExpenditureWan": 471624,
+      "note": "收入、税收、非税及支出与同附件报告和全市财政总表一致。"
+    }
+  ]
+}

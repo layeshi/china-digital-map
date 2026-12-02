@@ -1,0 +1,357 @@
+{
+  "sources": {
+    "chishui-final-2024": {
+      "title": "赤水市2024年财政决算（草案）报告及附表、决算公开表等",
+      "publisher": "赤水市财政局",
+      "url": "https://www.gzchishui.gov.cn/jgsz/zfbm/sczj/zfxxgk/fdzdgknr/czyjs/202508/t20250820_88494981.html"
+    },
+    "chishui-final-2025": {
+      "title": "2025年赤水市财政决算（草案）报告及附表、决算公开表、相关说明等",
+      "publisher": "赤水市财政局",
+      "url": "https://www.gzchishui.gov.cn/jgsz/zfbm/sczj/zfxxgk/fdzdgknr/czyjs/202608/t20260812_90726104.html"
+    },
+    "tongzi-budget-execution-2024": {
+      "title": "桐梓县2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "桐梓县财政局",
+      "url": "https://www.gztongzi.gov.cn/zwgk/zdxxgk/czzj_5887947/yjsgk_5887949/2025n/ysgk2025/202511/t20251110_88928850.html"
+    },
+    "suiyang-execution-2024": {
+      "title": "2024年1-12月全县财政收支完成情况",
+      "publisher": "绥阳县财政局",
+      "url": "https://www.suiyang.gov.cn/zwgk/zdlygk/czzj/czszqk/202501/t20250107_86585086.html"
+    },
+    "suiyang-execution-2025": {
+      "title": "2025年1-12月全县财政收支完成情况",
+      "publisher": "绥阳县财政局",
+      "url": "https://www.suiyang.gov.cn/zwgk/zdlygk/czzj/czszqk/202601/t20260106_89122768.html"
+    },
+    "meitan-final-2024": {
+      "title": "湄潭县及县本级2024年度财政决算",
+      "publisher": "湄潭县财政局",
+      "url": "https://www.meitan.gov.cn/zfxxgk/fdzdgknr/czzj_5626620/zfyjsjsgjf1/xjzfyjsjsgjf/202508/t20250827_88525706.html"
+    },
+    "meitan-final-2023": {
+      "title": "2023 年度湄潭县及县本级财政决算公开",
+      "publisher": "湄潭县财政局",
+      "url": "https://www.meitan.gov.cn/zfxxgk/fdzdgknr/czzj_5626620/zfyjsjsgjf1/xjzfyjsjsgjf/202408/t20240819_85404113.html"
+    },
+    "meitan-final-2025": {
+      "title": "湄潭县人民政府关于2025年全县及县本级财政决算和2026年上半年预算执行情况的报告",
+      "publisher": "湄潭县财政局",
+      "url": "https://www.meitan.gov.cn/zfxxgk/fdzdgknr/czzj_5626620/zfyjsjsgjf1/xjzfyjsjsgjf/202608/t20260825_90779294.html"
+    },
+    "yuqing-final-2024": {
+      "title": "余庆县2024年财政决算报告及相关表格",
+      "publisher": "余庆县财政局",
+      "url": "https://www.zgyq.gov.cn/bmxzxxgk/xczj/zdlyxxgk/czyjs/202509/t20250915_88619361.html"
+    },
+    "yuqing-final-2025": {
+      "title": "2025年余庆县县级财政决算报告",
+      "publisher": "余庆县财政局",
+      "url": "https://www.zgyq.gov.cn/bmxzxxgk/xczj/zdlyxxgk/czyjs/202609/t20260901_90804754.html"
+    },
+    "renhuai-final-2024": {
+      "title": "2024年度仁怀市财政决算公开目录",
+      "publisher": "仁怀市财政局",
+      "url": "https://www.rh.gov.cn/zwgk/zdlyxx/czxx/czyjs/202507/t20250714_88281371.html"
+    },
+    "renhuai-final-2025": {
+      "title": "仁怀市2025年财政收支决算报告",
+      "publisher": "仁怀市财政局",
+      "url": "https://www.rh.gov.cn/zwgk/zdlyxx/czxx/czyjs/202607/t20260703_90583202.html"
+    },
+    "zhengan-final-2025": {
+      "title": "正安县2025年财政决算",
+      "publisher": "正安县财政局",
+      "url": "https://www.gzza.gov.cn/xxgk/zdxxgk/zjxx/czyjs_58811/202609/t20260922_90929267.html"
+    },
+    "honghuagang-final-2025": {
+      "title": "遵义市红花岗区2025年财政决算（草案）及2026年1-5月预算执行情况",
+      "publisher": "红花岗区财政局",
+      "url": "https://www.zyhhg.gov.cn/zwgk/qzfxxgkml/czyjsjsgjf/202607/t20260723_90653462.html"
+    },
+    "daozhen-stat-2024": {
+      "title": "道真自治县2024年国民经济和社会发展统计公报",
+      "publisher": "道真自治县统计局",
+      "url": "https://www.gzdaozhen.gov.cn/xxgk/xxgkml/jcgk/tjxx/tjfx/202505/t20250507_87674626.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520381,
+      "year": 2023,
+      "source": "chishui-final-2024",
+      "locator": "附件1-2，附1一般公共预算收支决算表，第1页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 42759,
+      "taxRevenueWan": 29361,
+      "note": "官方遵义统计年鉴相应年度的赤水市一般公共预算收入及支出与附1一致。",
+      "nonTaxRevenueWan": 13398,
+      "budgetExpenditureWan": 282803
+    },
+    {
+      "code": 520381,
+      "year": 2024,
+      "source": "chishui-final-2024",
+      "locator": "附件1-2，附1一般公共预算收支决算表，第1页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 45002,
+      "taxRevenueWan": 30049,
+      "note": "官方遵义统计年鉴相应年度的赤水市一般公共预算收入及支出与附1一致。",
+      "nonTaxRevenueWan": 14953,
+      "budgetExpenditureWan": 298220
+    },
+    {
+      "code": 520381,
+      "year": 2025,
+      "source": "chishui-final-2025",
+      "locator": "附件1-2，附1市级一般公共预算收支决算表，第1页",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 46652,
+      "taxRevenueWan": 33313,
+      "note": "该年财政附表标示市级，沿用原表范围。",
+      "nonTaxRevenueWan": 13339,
+      "budgetExpenditureWan": 297984
+    },
+    {
+      "code": 520322,
+      "year": 2024,
+      "source": "tongzi-budget-execution-2024",
+      "locator": "第一部分2024年财政预算执行情况，（一）财政收支执行情况，第1、2项",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 85537,
+      "taxRevenueWan": 44448,
+      "nonTaxRevenueWan": 41089,
+      "budgetExpenditureWan": 426097
+    },
+    {
+      "code": 520323,
+      "year": 2024,
+      "source": "suiyang-execution-2024",
+      "locator": "正文第2段，全县一般公共预算收支全年完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 49612,
+      "taxRevenueWan": 33266,
+      "nonTaxRevenueWan": 16346,
+      "budgetExpenditureWan": 367505
+    },
+    {
+      "code": 520323,
+      "year": 2025,
+      "source": "suiyang-execution-2025",
+      "locator": "正文第2段，全县一般公共预算收支全年完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 51250,
+      "taxRevenueWan": 33184,
+      "nonTaxRevenueWan": 18066,
+      "budgetExpenditureWan": 329840
+    },
+    {
+      "code": 520328,
+      "year": 2024,
+      "source": "meitan-final-2024",
+      "locator": "决算公开表2、3，一般公共预算收入及支出决算表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48444,
+      "taxRevenueWan": 31250,
+      "nonTaxRevenueWan": 17194,
+      "budgetExpenditureWan": 307259
+    },
+    {
+      "code": 520328,
+      "year": 2024,
+      "source": "meitan-final-2024",
+      "locator": "决算公开表14、15，一般公共预算收入及支出决算表，决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 48444,
+      "taxRevenueWan": 31250,
+      "nonTaxRevenueWan": 17194,
+      "budgetExpenditureWan": 271385
+    },
+    {
+      "code": 520328,
+      "year": 2023,
+      "source": "meitan-final-2023",
+      "locator": "决算公开表2第1页，全县一般公共预算收入决算数；报告第1部分全县一般公共预算支出",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 76395,
+      "taxRevenueWan": 33536,
+      "note": "收入口径采用可勾稽的全县收入决算明细表；报告正文和遵义统计年鉴的收入总额为76425万元。",
+      "nonTaxRevenueWan": 42859,
+      "budgetExpenditureWan": 357774
+    },
+    {
+      "code": 520328,
+      "year": 2023,
+      "source": "meitan-final-2023",
+      "locator": "决算公开表14、15第1页，县本级收支决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 71637,
+      "taxRevenueWan": 28897,
+      "nonTaxRevenueWan": 42740,
+      "budgetExpenditureWan": 323544
+    },
+    {
+      "code": 520328,
+      "year": 2025,
+      "source": "meitan-final-2025",
+      "locator": "全县财政决算公开表工作簿，附表2和附表3，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 50539,
+      "taxRevenueWan": 37625,
+      "nonTaxRevenueWan": 12914,
+      "budgetExpenditureWan": 315297
+    },
+    {
+      "code": 520329,
+      "year": 2023,
+      "source": "yuqing-final-2024",
+      "locator": "《2024年财政决算附表》附表3收入决算对比及附表4支出功能分类",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 27422,
+      "taxRevenueWan": 17028,
+      "note": "县级财政数据的收支总额与遵义统计年鉴的余庆县列一致。",
+      "nonTaxRevenueWan": 10394,
+      "budgetExpenditureWan": 221309
+    },
+    {
+      "code": 520329,
+      "year": 2024,
+      "source": "yuqing-final-2024",
+      "locator": "《2024年财政决算附表》附表3收入决算对比及附表4支出功能分类",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 28789,
+      "taxRevenueWan": 22450,
+      "note": "县级财政数据的收支总额与遵义统计年鉴的余庆县列一致。",
+      "nonTaxRevenueWan": 6339,
+      "budgetExpenditureWan": 226668
+    },
+    {
+      "code": 520329,
+      "year": 2025,
+      "source": "yuqing-final-2025",
+      "locator": "财政决算报告附表2、3，2025决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 31422,
+      "taxRevenueWan": 24708,
+      "nonTaxRevenueWan": 6714,
+      "budgetExpenditureWan": 234354
+    },
+    {
+      "code": 520382,
+      "year": 2023,
+      "source": "renhuai-final-2024",
+      "locator": "《决算目录3-17》工作簿第4、5张决算表；报告明确为全市一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1151257,
+      "taxRevenueWan": 999505,
+      "note": "上年同期列收入总额与遵义统计年鉴2024版表23-20有差异，此处采用财政部门决算比较列。",
+      "nonTaxRevenueWan": 151752,
+      "budgetExpenditureWan": 1300223
+    },
+    {
+      "code": 520382,
+      "year": 2024,
+      "source": "renhuai-final-2024",
+      "locator": "《决算目录3-17》工作簿第4、5张决算表；报告明确为全市一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1278396,
+      "taxRevenueWan": 1082385,
+      "nonTaxRevenueWan": 196011,
+      "budgetExpenditureWan": 1371975
+    },
+    {
+      "code": 520382,
+      "year": 2025,
+      "source": "renhuai-final-2025",
+      "locator": "《仁怀市2025年财政收支决算》工作簿，附件1、2决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1305270,
+      "taxRevenueWan": 1066150,
+      "nonTaxRevenueWan": 239120,
+      "budgetExpenditureWan": 1409173
+    },
+    {
+      "code": 520324,
+      "year": 2024,
+      "source": "zhengan-final-2025",
+      "locator": "《2025年公开信息表》公开表2、3，决算数与上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 66256,
+      "taxRevenueWan": 30728,
+      "note": "2024年收支总额与《遵义统计年鉴2025》表23-17、23-18一致。",
+      "nonTaxRevenueWan": 35528,
+      "budgetExpenditureWan": 430424
+    },
+    {
+      "code": 520324,
+      "year": 2025,
+      "source": "zhengan-final-2025",
+      "locator": "《2025年公开信息表》公开表2、3，决算数与上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62253,
+      "taxRevenueWan": 26325,
+      "nonTaxRevenueWan": 35928,
+      "budgetExpenditureWan": 409705
+    },
+    {
+      "code": 520302,
+      "year": 2024,
+      "source": "honghuagang-final-2025",
+      "locator": "附件2、3，区本级收支决算表，决算数与2024年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 156979,
+      "taxRevenueWan": 110351,
+      "note": "2024年收支与遵义统计年鉴红花岗区不含新蒲新区的分列一致。",
+      "nonTaxRevenueWan": 46628,
+      "budgetExpenditureWan": 418744
+    },
+    {
+      "code": 520302,
+      "year": 2025,
+      "source": "honghuagang-final-2025",
+      "locator": "附件2、3，区本级收支决算表，决算数与2024年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 160411,
+      "taxRevenueWan": 119969,
+      "note": "2024年收支与遵义统计年鉴红花岗区不含新蒲新区的分列一致。",
+      "nonTaxRevenueWan": 40442,
+      "budgetExpenditureWan": 418609
+    },
+    {
+      "code": 520325,
+      "year": 2024,
+      "source": "daozhen-stat-2024",
+      "locator": "附件统计公报‘财政金融’章，正文及表8",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 51700,
+      "taxRevenueWan": 26000,
+      "roundingWan": 1000,
+      "taxSharePct": 50.3,
+      "note": "税收单位使用原公报精度0.1亿元，税收占比采用原公报公布值。",
+      "budgetExpenditureWan": 368600
+    }
+  ]
+}

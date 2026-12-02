@@ -1,0 +1,348 @@
+{
+  "sources": {
+    "hebei-round228-sq23": {
+      "url": "https://www.sqq.gov.cn/art/2024/12/9/art_6536_1035009.html",
+      "publisher": "双桥区财政局",
+      "title": "双桥区2023年政府财政决算"
+    },
+    "hebei-round228-sq24": {
+      "url": "https://www.sqq.gov.cn/art/2025/12/18/art_6536_1096246.html",
+      "publisher": "双桥区财政局",
+      "title": "双桥区2024年政府财政决算"
+    },
+    "hebei-round228-sq25b": {
+      "url": "https://www.sqq.gov.cn/art/2026/2/12/art_6535_1115870.html",
+      "publisher": "双桥区财政局",
+      "title": "双桥区2025年预算执行情况和2026年预算草案"
+    },
+    "hebei-round228-sl23": {
+      "url": "https://www.slq.gov.cn/art/2024/12/20/art_6193_1036845.html",
+      "publisher": "双滦区财政局",
+      "title": "双滦区2023年政府财政决算"
+    },
+    "hebei-round228-sl24": {
+      "url": "https://www.slq.gov.cn/art/2025/11/14/art_6193_1092290.html",
+      "publisher": "双滦区财政局",
+      "title": "双滦区2024年政府财政决算"
+    },
+    "hebei-round228-sl25b": {
+      "url": "https://www.slq.gov.cn/art/2026/1/29/art_6192_1102523.html",
+      "publisher": "双滦区财政局",
+      "title": "双滦区2025年预算执行情况和2026年预算草案"
+    },
+    "hebei-round228-yz23": {
+      "url": "https://www.ysyz.gov.cn/art/2024/11/5/art_7234_1032626.html",
+      "publisher": "鹰手营子矿区财政局",
+      "title": "鹰手营子矿区2023年政府财政决算"
+    },
+    "hebei-round228-yz24": {
+      "url": "https://www.ysyz.gov.cn/art/2025/11/3/art_7234_1125941.html",
+      "publisher": "鹰手营子矿区财政局",
+      "title": "鹰手营子矿区2024年政府财政决算"
+    },
+    "hebei-round228-cd23": {
+      "url": "http://www.cdx.gov.cn/xxgk/content.jsp?code=30563",
+      "publisher": "承德县财政局",
+      "title": "承德县2023年政府财政决算"
+    },
+    "hebei-round228-cd24": {
+      "url": "http://www.cdx.gov.cn/xxgk/content.jsp?code=32037",
+      "publisher": "承德县财政局",
+      "title": "承德县2024年政府财政决算"
+    },
+    "hebei-round228-cd25": {
+      "url": "http://www.cdx.gov.cn/xxgk/content.jsp?code=33546",
+      "publisher": "承德县财政局",
+      "title": "承德县2025年政府财政决算"
+    },
+    "hebei-round228-xl23": {
+      "url": "https://www.hbxl.gov.cn/art/2024/12/16/art_7490_1036585.html",
+      "publisher": "兴隆县财政局",
+      "title": "兴隆县2023年政府财政决算"
+    },
+    "hebei-round228-xl23-level": {
+      "url": "https://www.hbxl.gov.cn/art/2024/12/16/art_7490_1036585.html",
+      "publisher": "兴隆县财政局",
+      "title": "兴隆县2023年政府财政决算（县本级分表）"
+    },
+    "hebei-round228-xl24": {
+      "url": "https://www.hbxl.gov.cn/art/2025/10/10/art_7490_1087814.html",
+      "publisher": "兴隆县财政局",
+      "title": "兴隆县2024年政府财政决算"
+    },
+    "hebei-round228-xl24-level": {
+      "url": "https://www.hbxl.gov.cn/art/2025/10/10/art_7490_1087814.html",
+      "publisher": "兴隆县财政局",
+      "title": "兴隆县2024年政府财政决算（县本级分表）"
+    },
+    "hebei-round228-xl25b": {
+      "url": "https://www.hbxl.gov.cn/art/2026/2/12/art_7489_1104358.html",
+      "publisher": "兴隆县财政局",
+      "title": "兴隆县2025年预算执行情况和2026年预算草案"
+    },
+    "hebei-round228-lh23": {
+      "url": "http://www.hebeilonghua.gov.cn/art/2024/9/23/art_11947_1022321.html",
+      "publisher": "隆化县财政局",
+      "title": "隆化县2023年政府财政决算"
+    },
+    "hebei-round228-lh24": {
+      "url": "http://www.hebeilonghua.gov.cn/art/2025/9/20/art_11947_1084041.html",
+      "publisher": "隆化县财政局",
+      "title": "隆化县2024年政府财政决算"
+    },
+    "hebei-round228-lh25": {
+      "url": "http://www.hebeilonghua.gov.cn/col/col11947/art/2026/art_d4519842c4104d268c9541e91c586e9a.html",
+      "publisher": "隆化县财政局",
+      "title": "隆化县2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130802,
+      "year": 2023,
+      "source": "hebei-round228-sq23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "双桥区财政总决算公开报表 PDF 第5、6页",
+      "note": "双桥区财政本级。市属高新技术开发区在市决算单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 130591,
+      "taxRevenueWan": 117263,
+      "nonTaxRevenueWan": 13328,
+      "budgetExpenditureWan": 251192
+    },
+    {
+      "code": 130802,
+      "year": 2024,
+      "source": "hebei-round228-sq24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算公开页面附件二 PDF 第5、6页及附件一决算报告",
+      "note": "双桥区财政本级。市属高新技术开发区在市决算单列，完整行政区财政边界待核。公开页附件二链接标题误写2023年，PDF内表题和数值为2024年。",
+      "budgetRevenueWan": 138034,
+      "taxRevenueWan": 127549,
+      "nonTaxRevenueWan": 10485,
+      "budgetExpenditureWan": 308655
+    },
+    {
+      "code": 130802,
+      "year": 2025,
+      "source": "hebei-round228-sq25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《2025年预算执行和2026年预算草案的报告》第一部分（一）一般公共预算",
+      "note": "双桥区财政本级。市属高新技术开发区在市决算单列，完整行政区财政边界待核。取全年执行数。",
+      "budgetRevenueWan": 182361,
+      "taxRevenueWan": 112726,
+      "nonTaxRevenueWan": 69635,
+      "budgetExpenditureWan": 412740
+    },
+    {
+      "code": 130803,
+      "year": 2023,
+      "source": "hebei-round228-sl23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "双滦区政府决算公开表 PDF 第1、2页，附表2-1、2-2",
+      "note": "双滦区区级财政决算。",
+      "budgetRevenueWan": 129087,
+      "taxRevenueWan": 80067,
+      "nonTaxRevenueWan": 49020,
+      "budgetExpenditureWan": 187600
+    },
+    {
+      "code": 130803,
+      "year": 2024,
+      "source": "hebei-round228-sl24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "双滦区政府决算公开表 PDF 第1、2页，附表2-1、2-2",
+      "note": "双滦区区级财政决算。",
+      "budgetRevenueWan": 115590,
+      "taxRevenueWan": 74366,
+      "nonTaxRevenueWan": 41224,
+      "budgetExpenditureWan": 167221
+    },
+    {
+      "code": 130803,
+      "year": 2025,
+      "source": "hebei-round228-sl25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《2026年人代会报告》PDF第1、2页，全区预算收支执行",
+      "note": "双滦区区级财政决算。扫描页核对，取全年执行数。",
+      "budgetRevenueWan": 108241,
+      "taxRevenueWan": 74027,
+      "nonTaxRevenueWan": 34214,
+      "budgetExpenditureWan": 189047
+    },
+    {
+      "code": 130804,
+      "year": 2023,
+      "source": "hebei-round228-yz23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《2023年度政府财政决算》PDF第12、13、15页，§1、§2",
+      "note": "全辖财政汇总。",
+      "budgetRevenueWan": 24018,
+      "taxRevenueWan": 18382,
+      "nonTaxRevenueWan": 5636,
+      "budgetExpenditureWan": 65725
+    },
+    {
+      "code": 130804,
+      "year": 2024,
+      "source": "hebei-round228-yz24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《2024年度营子区总决算公开》PDF第14、16页，§1、§2",
+      "note": "全辖财政汇总。",
+      "budgetRevenueWan": 20758,
+      "taxRevenueWan": 14716,
+      "nonTaxRevenueWan": 6042,
+      "budgetExpenditureWan": 79455
+    },
+    {
+      "code": 130821,
+      "year": 2023,
+      "source": "hebei-round228-cd23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《承德县财政决算公开报表及有关情况的说明》PDF第5、6页，§1、§2",
+      "note": "县本级一般公共预算收入与县级支出。",
+      "budgetRevenueWan": 77251,
+      "taxRevenueWan": 54029,
+      "nonTaxRevenueWan": 23222,
+      "budgetExpenditureWan": 263648
+    },
+    {
+      "code": 130821,
+      "year": 2024,
+      "source": "hebei-round228-cd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《承德县财政决算公开报表及有关情况的说明》PDF第5、6页，§1、§2",
+      "note": "县本级一般公共预算收入与县级支出。",
+      "budgetRevenueWan": 92931,
+      "taxRevenueWan": 65617,
+      "nonTaxRevenueWan": 27314,
+      "budgetExpenditureWan": 326156
+    },
+    {
+      "code": 130821,
+      "year": 2025,
+      "source": "hebei-round228-cd25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《承德县财政决算公开报表及有关情况的说明》PDF第5、6页，§1、§2",
+      "note": "县本级一般公共预算收入与县级支出。扫描页核对。",
+      "budgetRevenueWan": 98194,
+      "taxRevenueWan": 64406,
+      "nonTaxRevenueWan": 33788,
+      "budgetExpenditureWan": 352635
+    },
+    {
+      "code": 130822,
+      "year": 2023,
+      "source": "hebei-round228-xl23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《财政总决算公开报表及说明》PDF第44、46页，第二部分全县§1、§2",
+      "note": "全辖财政汇总。",
+      "budgetRevenueWan": 86558,
+      "taxRevenueWan": 38582,
+      "nonTaxRevenueWan": 47976,
+      "budgetExpenditureWan": 327911
+    },
+    {
+      "code": 130822,
+      "year": 2023,
+      "source": "hebei-round228-xl23-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算公开报表及说明》PDF第6、7页，第一部分本级§1、§2",
+      "note": "狭义县本级财政。本级收入分项与全县同额，支出取县本级表。",
+      "budgetRevenueWan": 86558,
+      "taxRevenueWan": 38582,
+      "nonTaxRevenueWan": 47976,
+      "budgetExpenditureWan": 310517
+    },
+    {
+      "code": 130822,
+      "year": 2024,
+      "source": "hebei-round228-xl24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《财政总决算公开报表及说明》PDF第44、45页，第二部分全县§1、§2",
+      "note": "全辖财政汇总。",
+      "budgetRevenueWan": 68334,
+      "taxRevenueWan": 29162,
+      "nonTaxRevenueWan": 39172,
+      "budgetExpenditureWan": 287308
+    },
+    {
+      "code": 130822,
+      "year": 2024,
+      "source": "hebei-round228-xl24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算公开报表及说明》PDF第6、8页，第一部分本级§1、§2",
+      "note": "狭义县本级财政。本级收入分项与全县同额，支出取县本级表。",
+      "budgetRevenueWan": 68334,
+      "taxRevenueWan": 29162,
+      "nonTaxRevenueWan": 39172,
+      "budgetExpenditureWan": 271273
+    },
+    {
+      "code": 130822,
+      "year": 2025,
+      "source": "hebei-round228-xl25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "《2025年预算执行情况和2026年预算（草案）的报告》PDF第12、13页，附表1、2",
+      "note": "全辖财政汇总。取全县全年执行数。",
+      "budgetRevenueWan": 53878,
+      "taxRevenueWan": 32727,
+      "nonTaxRevenueWan": 21151,
+      "budgetExpenditureWan": 316702
+    },
+    {
+      "code": 130825,
+      "year": 2023,
+      "source": "hebei-round228-lh23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《隆化县政府决算公开报表及有关情况的说明》PDF第5、6页，§1、§2",
+      "note": "县财政决算报告所列本级财政。",
+      "budgetRevenueWan": 88256,
+      "taxRevenueWan": 44277,
+      "nonTaxRevenueWan": 43979,
+      "budgetExpenditureWan": 381329
+    },
+    {
+      "code": 130825,
+      "year": 2024,
+      "source": "hebei-round228-lh24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《隆化县政府决算公开报表及有关情况的说明》PDF第5、6页，§1、§2",
+      "note": "县财政决算报告所列本级财政。",
+      "budgetRevenueWan": 101113,
+      "taxRevenueWan": 52094,
+      "nonTaxRevenueWan": 49019,
+      "budgetExpenditureWan": 490696
+    },
+    {
+      "code": 130825,
+      "year": 2025,
+      "source": "hebei-round228-lh25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《隆化县政府决算公开报表及有关情况的说明》PDF第5、6页，§1、§2",
+      "note": "县财政决算报告所列本级财政。",
+      "budgetRevenueWan": 95326,
+      "taxRevenueWan": 50049,
+      "nonTaxRevenueWan": 45277,
+      "budgetExpenditureWan": 451376
+    }
+  ]
+}

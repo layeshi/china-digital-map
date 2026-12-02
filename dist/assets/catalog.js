@@ -14,7 +14,7 @@ function renderCatalog() {
     <div class="catalog-grid">${data.items.map(item=>`<details class="catalog-item">
       <summary><span>${textHTML(item.title)}</span><small>${(item.bytes/1024).toLocaleString('zh-CN',{maximumFractionDigits:1})} KiB</small></summary>
       <p class="catalog-scope">${textHTML(item.scope)}</p><p>${textHTML(item.notes)}</p>
-      <p><a href="${textHTML(item.source.url)}" target="_blank" rel="noopener noreferrer">${textHTML(item.source.name)}</a> · ${textHTML(item.source.publisher)}</p>
+      <p>${item.source.url?`<a href="${textHTML(item.source.url)}" target="_blank" rel="noopener noreferrer">${textHTML(item.source.name)}</a>`:textHTML(item.source.name)} · ${textHTML(item.source.publisher)}</p>
       ${item.license?`<p><a href="${textHTML(item.license.url)}" target="_blank" rel="noopener noreferrer">${textHTML(item.license.name)}</a></p>`:''}
       <dl class="detail-lines"><div><dt>交付文件</dt><dd><code>${textHTML(item.asset)}</code></dd></div>
       <div><dt>SHA-256</dt><dd class="catalog-hash"><code>${textHTML(item.sha256)}</code></dd></div></dl>
@@ -26,11 +26,7 @@ function prepareCatalog() {
   if (catalogState.load) return;
   catalogState.error=false;
   catalogState.load=Promise.resolve().then(async()=>{
-    const embed=byId('offline-catalog').content.querySelector('script');
-    const data=embed?JSON.parse(embed.textContent):await fetch('assets/catalog.json?v=39').then(response=>{
-      if (!response.ok) throw new Error('数据目录载入失败');
-      return response.json();
-    });
+    const data=await loadWebData('catalog');
     if (data.version!==1) throw new Error('数据目录格式无法识别');
     catalogState.data=data;
     if (byId('catalog').open) renderCatalog();
@@ -61,11 +57,10 @@ function bindCatalog() {
     if (!item?.download) return;
     button.disabled=true;
     try {
-      const embedded=byId(item.download.template).content.querySelector('script');
-      const bytes=embedded?Uint8Array.from(atob(embedded.textContent.trim()),char=>char.charCodeAt(0)):await fetch('assets/'+item.asset+'?v=38').then(response=>{
-        if (!response.ok) throw new Error('派生数据载入失败');
-        return response.arrayBuffer();
-      });
+      const entry=Object.values(webDataAssets).find(resource=>resource.file===item.asset);
+      if (!entry) throw new Error('未登记的派生数据');
+      const embedded=embeddedAsset(entry);
+      const bytes=embedded?embeddedBytes(embedded):await (await fetchAsset({...entry,revision:item.sha256})).arrayBuffer();
       const sha=await crypto.subtle.digest('SHA-256',bytes);
       const digest=Array.from(new Uint8Array(sha),byte=>byte.toString(16).padStart(2,'0')).join('');
       if (digest!==item.sha256) throw new Error('派生数据与目录校验值不一致');

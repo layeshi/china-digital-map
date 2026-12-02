@@ -1,19 +1,6 @@
 'use strict';
 
-const energyLayers={
-  pvTotal:['pv','cumulativeTotal'],
-  pvCentralized:['pv','cumulativeCentralized'],
-  pvDistributed:['pv','cumulativeDistributed'],
-  pvHousehold:['pv','cumulativeHousehold'],
-  pvNewTotal:['pv','newTotal'],
-  pvNewCentralized:['pv','newCentralized'],
-  pvNewDistributed:['pv','newDistributed'],
-  pvNewHousehold:['pv','newHousehold'],
-  energyTotalConsumption:['monitoring','totalConsumption','actualPct'],
-  energyNonHydroConsumption:['monitoring','nonHydroConsumption','actualPct'],
-  energyWindUse:['monitoring','windUtilization','2024'],
-  energySolarUse:['monitoring','photovoltaicUtilization','2024']
-};
+const energyLayers = regionalCore.series.energy.fields;
 const energyLabels={pv:'光伏装机',monitoring:'消纳与利用率',plants:'历史电厂'};
 const powerFuels={
   Coal:['煤电','#d5ab83'],Hydro:['水电','#8ac5d7'],Wind:['风电','#9fd1c5'],Solar:['太阳能','#f2cc71'],
@@ -29,6 +16,11 @@ const energyValue=(key,record)=>{
   return sub?record?.[field]?.[sub]:record?.[field];
 };
 
+function energyPeriod(mode) {
+  const key = mode === 'pv' ? 'pvNewTotal' : 'energyTotalConsumption';
+  return indicatorYear(indicatorSpecs[key], 'province').split(' · ')[0];
+}
+
 function activateEnergy() {
   if (energyMode()==='plants') {
     if (typeof energy.focus!=='string') energy.focus=null;
@@ -40,7 +32,7 @@ function activateEnergy() {
   energy.last[energyMode()]=layer;
   if (energy.data || energy.loading) return;
   energy.error=false;
-  energy.loading=loadGzipData('offline-energy','assets/energy.bin?v=38').then(data=>{
+  energy.loading=loadWebData('energy').then(data=>{
     energy.data=data;
   }).catch(()=>{
     energy.error=true;
@@ -165,8 +157,7 @@ function renderEnergyStats(data) {
 function renderEnergyPanel() {
   const mode=energyMode(), data=energy.data?.[mode];
   panelBody.innerHTML=`<section class="explorer-panel atlas-topic-panel">
-    <div class="explorer-heading"><div><h2>电力与可再生能源</h2><p>${mode==='pv'?'2026 年前三季度 · 国家能源局':
-      mode==='monitoring'?'2024 年 · 国家能源局':'世界资源研究所 · 2021 年发布'}</p></div></div>
+    <div class="explorer-heading"><div><h2>电力与可再生能源</h2><p>${mode==='plants'?'世界资源研究所 · 2021 年发布':textHTML(energyPeriod(mode)+' · '+(data?.source.publisher??'国家能源局'))}</p></div></div>
     <nav class="analysis-switch" aria-label="电力数据">${Object.entries(energyLabels).map(([key,name])=>
       `<button type="button" data-energy-mode="${key}" aria-pressed="${mode===key}">${name}</button>`).join('')}</nav>
     ${mode==='plants'?renderPowerPlants():data?renderEnergyStats(data):energy.error?
@@ -207,7 +198,7 @@ function openEnergyProvince(region,locate=false) {
     }).join('');
     const areas=region.id===150000?Object.values(dataset.gridAreas):[{...row,sourceName:region.name}];
     const rates=areas.map(area=>`<section><h3>${textHTML(area.sourceName)}风光利用率</h3>${energyDetailRows(
-      ['2023','2024'].flatMap(year=>[['风电 '+year+' 年',number(area.windUtilization?.[year],'%')],
+      [...new Set([...dataset.tables.windUtilization.years,...dataset.tables.photovoltaicUtilization.years])].sort((a,b)=>a-b).flatMap(year=>[['风电 '+year+' 年',number(area.windUtilization?.[year],'%')],
         ['光伏 '+year+' 年',number(area.photovoltaicUtilization?.[year],'%')]]))}</section>`).join('');
     const demonstration=row.demonstrationConsumption;
     const demo=demonstration?`<h3>示范省区消纳电量</h3>${energyDetailRows([
@@ -268,10 +259,4 @@ function bindEnergy() {
       renderEnergyPanel();
     }
   });
-}
-
-function energyMetricNote(key) {
-  if (energyLayers[key][0]==='pv') return '采用国家能源局省级表的并网容量，单位万千瓦。户用光伏是分布式的子项，部分新增值包含统计修正。';
-  if (key.endsWith('Consumption')) return '分子为统计范围内的可再生能源电力消纳量，分母为全社会用电量。具体消纳及责任权重范围见原报告。';
-  return '采用国家能源局公布的 2024 年风电或光伏发电利用率。内蒙古原表分蒙西、蒙东列报，保留全区空值。';
 }

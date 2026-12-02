@@ -1,0 +1,202 @@
+{
+  "sources": {
+    "xinjiang-hutubi-fiscal-2024": {
+      "title": "呼图壁县 2024 年政府决算公开",
+      "publisher": "呼图壁县财政局",
+      "url": "https://www.htb.gov.cn/u/cms/htbxrmzf/202510/24131945de11.pdf"
+    },
+    "xinjiang-fukang-fiscal-2024": {
+      "title": "阜康市 2024 年政府决算公开",
+      "publisher": "阜康市财政局",
+      "url": "https://www.fk.gov.cn/u/cms/fkrmzf/202607/29162403501m.pdf"
+    },
+    "xinjiang-manas-dir-fiscal-2024": {
+      "title": "玛纳斯县 2024 年政府决算公开",
+      "publisher": "玛纳斯县财政局",
+      "url": "https://www.mns.gov.cn/u/cms/mnsxrmzf/202609/2113173079kz.pdf"
+    },
+    "xinjiang-qitai-fiscal-2024": {
+      "title": "奇台县 2024 年政府决算公开",
+      "publisher": "奇台县财政局",
+      "url": "https://www.xjqt.gov.cn/u/cms/qtxrmzf/202512/05113823n4z2.pdf"
+    },
+    "xinjiang-qabqal-dir-fiscal-2024": {
+      "title": "察布查尔锡伯自治县 2024 年政府决算公开",
+      "publisher": "察布查尔锡伯自治县财政局",
+      "url": "https://www.xjcbcr.gov.cn/xjcbcr/c115391/202511/a375f00ab3f6464186a813f4946d06b8/files/察布查尔锡伯自治县2024年度政府决算公开.pdf"
+    },
+    "xinjiang-jimusaer-fiscal-2024": {
+      "title": "吉木萨尔县 2024 年政府决算公开",
+      "publisher": "吉木萨尔县财政局",
+      "url": "https://www.jmser.gov.cn/u/cms/jmsexrmzfw/202609/28200859ma0w.pdf"
+    },
+    "xinjiang-mulei-fiscal-2024": {
+      "title": "木垒哈萨克自治县 2024 年政府决算公开",
+      "publisher": "木垒哈萨克自治县财政局",
+      "url": "https://www.mlx.gov.cn/u/cms/mlhskzzxrmzfw/202512/101745551y53.zip"
+    },
+    "xinjiang-yining-fiscal-2024": {
+      "title": "伊宁县 2024 年政府决算公开",
+      "publisher": "伊宁县财政局",
+      "url": "https://www.xjyn.gov.cn/xjyn/c113722/202510/f8add13e4bd0493696af4c2559e73bff/files/2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 652323,
+      "year": 2024,
+      "source": "xinjiang-hutubi-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 129476,
+      "taxRevenueWan": 63318,
+      "nonTaxRevenueWan": 66158,
+      "budgetExpenditureWan": 398228
+    },
+    {
+      "code": 652302,
+      "year": 2024,
+      "source": "xinjiang-fukang-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 237219,
+      "taxRevenueWan": 142968,
+      "nonTaxRevenueWan": 94251,
+      "budgetExpenditureWan": 459533
+    },
+    {
+      "code": 652324,
+      "year": 2023,
+      "source": "xinjiang-manas-dir-fiscal-2024",
+      "locator": "财政决算收支报告，根据原文逐项列示的上年增减金额核对",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 112869,
+      "taxRevenueWan": 65837,
+      "nonTaxRevenueWan": 47032,
+      "budgetExpenditureWan": 409052
+    },
+    {
+      "code": 652324,
+      "year": 2024,
+      "source": "xinjiang-manas-dir-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 124128,
+      "taxRevenueWan": 79725,
+      "nonTaxRevenueWan": 44403,
+      "budgetExpenditureWan": 359332
+    },
+    {
+      "code": 652325,
+      "year": 2024,
+      "source": "xinjiang-qitai-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 162269,
+      "taxRevenueWan": 97242,
+      "nonTaxRevenueWan": 65027,
+      "budgetExpenditureWan": 513156
+    },
+    {
+      "code": 654022,
+      "year": 2023,
+      "source": "xinjiang-qabqal-dir-fiscal-2024",
+      "locator": "财政决算收支报告，根据原文逐项列示的上年增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62680,
+      "taxRevenueWan": 49331,
+      "nonTaxRevenueWan": 13349,
+      "budgetExpenditureWan": 381441
+    },
+    {
+      "code": 654022,
+      "year": 2024,
+      "source": "xinjiang-qabqal-dir-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 72323,
+      "taxRevenueWan": 56146,
+      "nonTaxRevenueWan": 16177,
+      "budgetExpenditureWan": 433780
+    },
+    {
+      "code": 652327,
+      "year": 2023,
+      "source": "xinjiang-jimusaer-fiscal-2024",
+      "locator": "财政决算收支报告，根据原文逐项列示的上年增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 86589,
+      "taxRevenueWan": 75776,
+      "nonTaxRevenueWan": 10813,
+      "budgetExpenditureWan": 370239
+    },
+    {
+      "code": 652327,
+      "year": 2024,
+      "source": "xinjiang-jimusaer-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 96402,
+      "taxRevenueWan": 75853,
+      "nonTaxRevenueWan": 20549,
+      "budgetExpenditureWan": 454602
+    },
+    {
+      "code": 652328,
+      "year": 2023,
+      "source": "xinjiang-mulei-fiscal-2024",
+      "locator": "财政决算收支报告，根据原文逐项列示的上年增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 57418,
+      "taxRevenueWan": 45857,
+      "nonTaxRevenueWan": 11561,
+      "budgetExpenditureWan": 248561
+    },
+    {
+      "code": 652328,
+      "year": 2024,
+      "source": "xinjiang-mulei-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 67136,
+      "taxRevenueWan": 60938,
+      "nonTaxRevenueWan": 6198,
+      "budgetExpenditureWan": 285124
+    },
+    {
+      "code": 654021,
+      "year": 2023,
+      "source": "xinjiang-yining-fiscal-2024",
+      "locator": "财政决算收支报告，根据原文逐项列示的上年增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 102345,
+      "taxRevenueWan": 83518,
+      "nonTaxRevenueWan": 18827,
+      "budgetExpenditureWan": 509473
+    },
+    {
+      "code": 654021,
+      "year": 2024,
+      "source": "xinjiang-yining-fiscal-2024",
+      "locator": "一般公共预算收入、支出决算表及报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 115202,
+      "taxRevenueWan": 96534,
+      "nonTaxRevenueWan": 18668,
+      "budgetExpenditureWan": 511900
+    }
+  ]
+}

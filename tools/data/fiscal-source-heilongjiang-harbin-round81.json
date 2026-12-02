@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round81-acheng": {
+      "title": "2024年哈尔滨市阿城区财政决算（更正版）",
+      "publisher": "阿城区财政局",
+      "url": "http://www.acheng.gov.cn/achengqu/zfjs/202610/c01_1150136.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230112,
+      "year": 2024,
+      "source": "heilongjiang-round81-acheng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算更正版表2.3、2.4，决算数列，PDF第18、19页",
+      "budgetRevenueWan": 60672,
+      "taxRevenueWan": 32154,
+      "nonTaxRevenueWan": 28518,
+      "budgetExpenditureWan": 440778,
+      "note": "按区政府公布财政决算范围保守收录；收入与支出与政府决算报告所列全区数一致。"
+    }
+  ]
+}

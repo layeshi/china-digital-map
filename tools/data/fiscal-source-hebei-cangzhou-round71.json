@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hebei-round71-suning": {
+      "title": "2024年度肃宁县财政决算公开",
+      "publisher": "肃宁县财政局",
+      "url": "https://www.suning.gov.cn/suning/c118361/202510/fab9926ac25a43b58ba4cd3697e081ec.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130926,
+      "year": 2024,
+      "source": "hebei-round71-suning",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年肃宁县财政决算公开》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 157557,
+      "taxRevenueWan": 94781,
+      "nonTaxRevenueWan": 62776,
+      "budgetExpenditureWan": 331870,
+      "note": "采用县政府公布财政决算范围；与同一政府财政决算报告及省年鉴县行的收入、支出一致。"
+    }
+  ]
+}

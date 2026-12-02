@@ -1,0 +1,140 @@
+{
+  "sources": {
+    "xizang-round249-pl23": {
+      "url": "https://pulan.gov.cn/info/2341/159851.htm",
+      "publisher": "普兰县人民政府",
+      "title": "普兰县2023年财政总决算（草案）报告"
+    },
+    "xizang-round249-zd23": {
+      "url": "https://zhada.gov.cn/info/1911/89321.htm",
+      "publisher": "札达县人民政府",
+      "title": "札达县人民政府关于2023年预算执行情况和2024年预算草案的报告"
+    },
+    "xizang-round249-ga24": {
+      "url": "https://www.gaer.gov.cn/info/1048/25307.htm",
+      "publisher": "噶尔县人民政府",
+      "title": "2024年度噶尔县总决算公开说明"
+    },
+    "xizang-round249-ga25": {
+      "url": "https://gaer.gov.cn/info/1048/38347.htm",
+      "publisher": "噶尔县人民政府",
+      "title": "2025年度噶尔县总决算公开说明"
+    },
+    "xizang-round249-rt24": {
+      "url": "https://rituxian.gov.cn/info/1048/243011.htm",
+      "publisher": "日土县人民政府",
+      "title": "西藏自治区日土县2024年度财政总决算公开报告"
+    },
+    "xizang-round249-ge24": {
+      "url": "https://geji.gov.cn/info/2201/148131.htm",
+      "publisher": "革吉县人民政府",
+      "title": "革吉县2024年度财政总决算"
+    },
+    "xizang-round249-gz23": {
+      "url": "https://gaizexian.gov.cn/info/2291/303721.htm",
+      "publisher": "改则县人民政府",
+      "title": "改则县2023年政府决算公开的报告"
+    },
+    "xizang-round249-gz24r": {
+      "url": "https://www.gaizexian.gov.cn/info/1025/304681.htm",
+      "publisher": "改则县人民政府",
+      "title": "2024年改则经济概况"
+    }
+  },
+  "rows": [
+    {
+      "code": 542521,
+      "year": 2023,
+      "source": "xizang-round249-pl23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算报告第一部分（一）全县一般公共预算收支",
+      "note": "公开正文列当年度收入分项和支出。2024、2025年公开仅附需验证码下载的文件。",
+      "budgetRevenueWan": 6090,
+      "taxRevenueWan": 4737,
+      "nonTaxRevenueWan": 1353,
+      "budgetExpenditureWan": 136458
+    },
+    {
+      "code": 542522,
+      "year": 2023,
+      "source": "xizang-round249-zd23",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县政府预算执行报告第一部分全县一般公共预算收支",
+      "note": "当年全年预算收入和支出，税收分项留缺。",
+      "budgetRevenueWan": 7037,
+      "budgetExpenditureWan": 205567
+    },
+    {
+      "code": 542523,
+      "year": 2024,
+      "source": "xizang-round249-ga24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府总决算公开说明第二部分第一项（一）",
+      "note": "县本级收支数，报告正文未列税收与非税，原表附件待核。",
+      "budgetRevenueWan": 10185,
+      "budgetExpenditureWan": 156094
+    },
+    {
+      "code": 542523,
+      "year": 2025,
+      "source": "xizang-round249-ga25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府总决算公开说明第一项一般公共预算收支",
+      "note": "县本级收支数，报告正文未列税收与非税，原表附件待核。",
+      "budgetRevenueWan": 11817,
+      "budgetExpenditureWan": 167219
+    },
+    {
+      "code": 542524,
+      "year": 2024,
+      "source": "xizang-round249-rt24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算公开正文年度收支和财政主要工作情况",
+      "note": "正文全县决算，税收、非税与本级地方收入合计一致。",
+      "budgetRevenueWan": 8743,
+      "taxRevenueWan": 5656,
+      "nonTaxRevenueWan": 3087,
+      "budgetExpenditureWan": 155217
+    },
+    {
+      "code": 542525,
+      "year": 2024,
+      "source": "xizang-round249-ge24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府总决算正文2024年度一般公共预算收入、支出及收支平衡段",
+      "note": "报告全县地方一般公共预算收支，税收与非税分项同段。",
+      "budgetRevenueWan": 4721,
+      "taxRevenueWan": 2208,
+      "nonTaxRevenueWan": 2513,
+      "budgetExpenditureWan": 120884
+    },
+    {
+      "code": 542526,
+      "year": 2023,
+      "source": "xizang-round249-gz23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开报告当年财政收入与支出",
+      "note": "收入及支出取本年一般公共预算，税收分项缺。",
+      "budgetRevenueWan": 8437,
+      "budgetExpenditureWan": 163355
+    },
+    {
+      "code": 542526,
+      "year": 2024,
+      "source": "xizang-round249-gz24r",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "县政府《2024年改则经济概况》全年一般公共预算收入",
+      "note": "原文为3.45亿元，精度0.01亿元，税收分项和支出待核决算。",
+      "budgetRevenueWan": 34500,
+      "roundingWan": 100
+    }
+  ]
+}

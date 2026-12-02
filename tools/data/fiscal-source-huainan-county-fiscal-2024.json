@@ -1,0 +1,128 @@
+{
+  "sources": {
+    "huainan-yearbook-2025-7-4-7-7": {
+      "title": "《淮南统计年鉴2025》全市及县区一般公共预算收支",
+      "publisher": "淮南市统计局、国家统计局淮南调查队",
+      "url": "https://tjj.huainan.gov.cn/group4/M00/11/0D/rB40qWld5y2ARyVjBaBG-awh5pQ571.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 340400,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-4、7-5，印刷第91及92页（PDF第99及100页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1357912,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 3396075,
+      "taxRevenueWan": 934945,
+      "nonTaxRevenueWan": 422967
+    },
+    {
+      "code": 340402,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-6、7-7，印刷第93及94页（PDF第101及102页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 43799,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 97245,
+      "taxRevenueWan": 36680,
+      "nonTaxRevenueWan": 7119
+    },
+    {
+      "code": 340403,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-6、7-7，印刷第93及94页（PDF第101及102页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 100858,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 177278,
+      "taxRevenueWan": 82262,
+      "nonTaxRevenueWan": 18596
+    },
+    {
+      "code": 340404,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-6、7-7，印刷第93及94页（PDF第101及102页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 26222,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 116770,
+      "taxRevenueWan": 18573,
+      "nonTaxRevenueWan": 7649
+    },
+    {
+      "code": 340405,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-6、7-7，印刷第93及94页（PDF第101及102页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 23173,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 55418,
+      "taxRevenueWan": 8482,
+      "nonTaxRevenueWan": 14691
+    },
+    {
+      "code": 340406,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-6、7-7，印刷第93及94页（PDF第101及102页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 72258,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 214046,
+      "taxRevenueWan": 58504,
+      "nonTaxRevenueWan": 13754
+    },
+    {
+      "code": 340421,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-4、7-5，印刷第91及92页（PDF第99及100页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 294965,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。毛集实验区作为单列财政管理区，原表凤台县行未纳入。",
+      "budgetExpenditureWan": 509308,
+      "taxRevenueWan": 242521,
+      "nonTaxRevenueWan": 52444
+    },
+    {
+      "code": 340421,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-4至7-7，凤台县及毛集实验区两行，印刷第91至94页（PDF第99至102页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 347216,
+      "note": "合并凤台县及毛集实验区单列财政原值。淮南市政府确认毛集、夏集、焦岗湖三镇行政隶属凤台县，合计与安徽省统计年鉴县域四项金额均相同。区划来源：https://www.huainan.gov.cn/zjhn/xzqh/5229581.html",
+      "budgetExpenditureWan": 599001,
+      "taxRevenueWan": 273810,
+      "nonTaxRevenueWan": 73406
+    },
+    {
+      "code": 340422,
+      "year": 2024,
+      "source": "huainan-yearbook-2025-7-4-7-7",
+      "locator": "表7-4、7-5，印刷第91及92页（PDF第99及100页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 207365,
+      "note": "年鉴扫描表中2024年一般公共预算收支及税收、非税原值。",
+      "budgetExpenditureWan": 807603,
+      "taxRevenueWan": 115420,
+      "nonTaxRevenueWan": 91945
+    }
+  ]
+}

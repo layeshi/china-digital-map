@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round69-hejian": {
+      "title": "河间市2024年政府决算公开",
+      "publisher": "河间市财政局",
+      "url": "https://hejian.gov.cn/hejian/c120616/202509/eb7cfd78182a47a59f2b53b5d9abc1b4.shtml"
+    },
+    "hebei-round69-renqiu": {
+      "title": "任丘市2024政府决算",
+      "publisher": "任丘市财政局",
+      "url": "https://renqiu.gov.cn/renqiu/czzfjs/202512/c43c4da9499b48fcad1b9dd9b425053f.shtml"
+    },
+    "hebei-round69-xianxian": {
+      "title": "献县2024年政府决算公开及其说明",
+      "publisher": "献县财政局",
+      "url": "https://www.xianxian.gov.cn/xianxian/ADD100091/202608/6370bf540a1944c5a6c15cb33588d985.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130984,
+      "year": 2024,
+      "source": "hebei-round69-hejian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 172891,
+      "taxRevenueWan": 97743,
+      "nonTaxRevenueWan": 75148,
+      "budgetExpenditureWan": 458055,
+      "note": "按政府公布的县市财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130982,
+      "year": 2024,
+      "source": "hebei-round69-renqiu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 486171,
+      "taxRevenueWan": 316145,
+      "nonTaxRevenueWan": 170026,
+      "budgetExpenditureWan": 592034,
+      "note": "按政府公布的县市财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130929,
+      "year": 2024,
+      "source": "hebei-round69-xianxian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开表§1收入PDF第5–6页、§2支出第7页，决算数列",
+      "budgetRevenueWan": 104944,
+      "taxRevenueWan": 62397,
+      "nonTaxRevenueWan": 42547,
+      "budgetExpenditureWan": 632424,
+      "note": "按政府公布的县市财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。PDF部分表头提取缺失，已目视核对图像及数字。"
+    }
+  ]
+}

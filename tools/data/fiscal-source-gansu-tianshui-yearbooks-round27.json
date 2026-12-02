@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "gansu-qinzhou-yearbook-2025-fiscal": {
+      "title": "《秦州年鉴2025》",
+      "publisher": "天水市秦州区委党史和地方志研究室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/tss_301/qzqnj/202511/P020251124587104915949.pdf#page=229"
+    },
+    "gansu-gangu-yearbook-2025-fiscal": {
+      "title": "《甘谷年鉴（2025）》收录的2024年甘谷县国民经济和社会发展统计公报",
+      "publisher": "甘谷县地方志编纂中心",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/tss_301/ggnj/202511/P020251124595315770247.pdf#page=400"
+    },
+    "gansu-wushan-yearbook-2025-fiscal": {
+      "title": "《武山年鉴（2025）》",
+      "publisher": "《武山年鉴（2025）》编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/tss_301/wsnj/202511/P020251124589189858649.pdf#page=314"
+    }
+  },
+  "rows": [
+    {
+      "code": 620502,
+      "year": 2024,
+      "source": "gansu-qinzhou-yearbook-2025-fiscal",
+      "locator": "印刷第173至174页，财政大口径收入完成情况表的地方一般预算收入拆分；第173页正文一般公共预算支出",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 94553,
+      "taxRevenueWan": 72639,
+      "nonTaxRevenueWan": 21914,
+      "budgetExpenditureWan": 486923,
+      "note": "以全区地方一般预算收入项下完整列出的13项非零税收及5项非税收入分别加总，两项合计与原表地方一般预算收入94553万元一致。"
+    },
+    {
+      "code": 620523,
+      "year": 2024,
+      "source": "gansu-gangu-yearbook-2025-fiscal",
+      "locator": "印刷第343页统计公报第七节及第350页财政金融税收情况表；第164至165页县财政局预算执行篇",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 42100,
+      "taxRevenueWan": 19400,
+      "nonTaxRevenueWan": 22700,
+      "budgetExpenditureWan": 409480,
+      "taxGrowthPct": -4.4,
+      "roundingWan": 100,
+      "note": "税收与非税收入原文精度为0.01亿元；同一年鉴县财政局篇提供精确收支，公报收入增幅与财政局篇不一致，未采收入口径增幅。"
+    },
+    {
+      "code": 620524,
+      "year": 2024,
+      "source": "gansu-wushan-yearbook-2025-fiscal",
+      "locator": "印刷第266页2024年财政一般预算收支决算情况，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 24558,
+      "taxRevenueWan": 11215,
+      "nonTaxRevenueWan": 13343,
+      "budgetExpenditureWan": 371014
+    }
+  ]
+}

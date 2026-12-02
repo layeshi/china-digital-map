@@ -1,0 +1,526 @@
+{
+  "sources": {
+    "yunnan-round239-sm24": {
+      "title": "思茅区2024年地方财政决算公开",
+      "publisher": "思茅区财政局",
+      "url": "https://www.smqzf.gov.cn/info/24218/690772.htm"
+    },
+    "yunnan-round239-sm25": {
+      "title": "思茅区2025年地方财政决算公开",
+      "publisher": "思茅区财政局",
+      "url": "https://www.smqzf.gov.cn/info/24218/730882.htm"
+    },
+    "yunnan-round239-ne24": {
+      "title": "宁洱哈尼族彝族自治县2024年地方财政决算公开",
+      "publisher": "宁洱哈尼族彝族自治县财政局",
+      "url": "https://www.ne.gov.cn/info/8071/1480701.htm"
+    },
+    "yunnan-round239-ne25": {
+      "title": "宁洱哈尼族彝族自治县2025年地方财政决算公开",
+      "publisher": "宁洱哈尼族彝族自治县财政局",
+      "url": "https://www.ne.gov.cn/info/8071/1520581.htm"
+    },
+    "yunnan-round239-mj24": {
+      "title": "墨江哈尼族自治县2024年地方财政决算公开",
+      "publisher": "墨江哈尼族自治县财政局",
+      "url": "https://www.mojiang.gov.cn/info/28378/1378241.htm"
+    },
+    "yunnan-round239-mj25": {
+      "title": "墨江哈尼族自治县2025年地方财政决算公开",
+      "publisher": "墨江哈尼族自治县财政局",
+      "url": "https://www.mojiang.gov.cn/info/28378/1428181.htm"
+    },
+    "yunnan-round239-jd23": {
+      "title": "景东彝族自治县2023年地方财政决算公开",
+      "publisher": "景东彝族自治县财政局",
+      "url": "http://www.jingdong.gov.cn/info/64694/2245072.htm"
+    },
+    "yunnan-round239-jd24": {
+      "title": "景东彝族自治县2024年地方财政决算公开",
+      "publisher": "景东彝族自治县财政局",
+      "url": "http://www.jingdong.gov.cn/info/64694/2422972.htm"
+    },
+    "yunnan-round239-jd25": {
+      "title": "景东彝族自治县2025年地方财政决算公开",
+      "publisher": "景东彝族自治县财政局",
+      "url": "http://www.jingdong.gov.cn/info/64694/2492212.htm"
+    },
+    "yunnan-round239-jg24": {
+      "title": "景谷傣族彝族自治县2024年地方财政决算公开",
+      "publisher": "景谷傣族彝族自治县财政局",
+      "url": "https://www.jinggu.gov.cn/info/35926/1001161.htm"
+    },
+    "yunnan-round239-jg25": {
+      "title": "景谷傣族彝族自治县2025年地方财政决算公开",
+      "publisher": "景谷傣族彝族自治县财政局",
+      "url": "https://www.jinggu.gov.cn/info/35926/1051371.htm"
+    },
+    "yunnan-round239-zy23": {
+      "title": "镇沅彝族哈尼族拉祜族自治县2023年地方财政决算公开",
+      "publisher": "镇沅彝族哈尼族拉祜族自治县财政局",
+      "url": "https://www.pezhenyuan.gov.cn/info/30305/456842.htm"
+    },
+    "yunnan-round239-zy24": {
+      "title": "镇沅彝族哈尼族拉祜族自治县2024年地方财政决算公开",
+      "publisher": "镇沅彝族哈尼族拉祜族自治县财政局",
+      "url": "https://www.pezhenyuan.gov.cn/info/30305/546782.htm"
+    },
+    "yunnan-round239-zy25": {
+      "title": "镇沅彝族哈尼族拉祜族自治县2025年地方财政决算公开",
+      "publisher": "镇沅彝族哈尼族拉祜族自治县财政局",
+      "url": "https://www.pezhenyuan.gov.cn/info/30305/593032.htm"
+    },
+    "yunnan-round239-jc23": {
+      "title": "江城哈尼族彝族自治县2023年地方财政决算公开",
+      "publisher": "江城哈尼族彝族自治县财政局",
+      "url": "https://www.jcx.gov.cn/info/1974/445341.htm"
+    },
+    "yunnan-round239-jc24": {
+      "title": "江城哈尼族彝族自治县2024年地方财政决算公开",
+      "publisher": "江城哈尼族彝族自治县财政局",
+      "url": "https://www.jcx.gov.cn/info/1974/494281.htm"
+    },
+    "yunnan-round239-jc25": {
+      "title": "江城哈尼族彝族自治县2025年地方财政决算公开",
+      "publisher": "江城哈尼族彝族自治县财政局",
+      "url": "https://www.jcx.gov.cn/info/1974/531581.htm"
+    },
+    "yunnan-round239-ml23": {
+      "title": "孟连傣族拉祜族佤族自治县2023年地方财政决算公开",
+      "publisher": "孟连傣族拉祜族佤族自治县财政局",
+      "url": "https://www.menglian.gov.cn/info/63264/884941.htm"
+    },
+    "yunnan-round239-ml24": {
+      "title": "孟连傣族拉祜族佤族自治县2024年地方财政决算公开",
+      "publisher": "孟连傣族拉祜族佤族自治县财政局",
+      "url": "https://www.menglian.gov.cn/info/63264/980251.htm"
+    },
+    "yunnan-round239-ml25": {
+      "title": "孟连傣族拉祜族佤族自治县2025年地方财政决算公开",
+      "publisher": "孟连傣族拉祜族佤族自治县财政局",
+      "url": "https://www.menglian.gov.cn/info/63264/1027651.htm"
+    },
+    "yunnan-round239-lc23": {
+      "title": "澜沧拉祜族自治县2023年地方财政决算公开",
+      "publisher": "澜沧拉祜族自治县财政局",
+      "url": "https://www.lancang.gov.cn/info/51747/745652.htm"
+    },
+    "yunnan-round239-lc24": {
+      "title": "澜沧拉祜族自治县2024年地方财政决算公开",
+      "publisher": "澜沧拉祜族自治县财政局",
+      "url": "https://www.lancang.gov.cn/info/61127/771022.htm"
+    },
+    "yunnan-round239-lc25": {
+      "title": "澜沧拉祜族自治县2025年地方财政决算公开",
+      "publisher": "澜沧拉祜族自治县财政局",
+      "url": "https://www.lancang.gov.cn/info/51747/791362.htm"
+    },
+    "yunnan-round239-xm23": {
+      "title": "西盟佤族自治县2023年地方财政决算公开",
+      "publisher": "西盟佤族自治县财政局",
+      "url": "https://www.ximeng.gov.cn/info/17394/468281.htm"
+    },
+    "yunnan-round239-xm24": {
+      "title": "西盟佤族自治县2024年地方财政决算公开",
+      "publisher": "西盟佤族自治县财政局",
+      "url": "https://www.ximeng.gov.cn/info/17394/555881.htm"
+    },
+    "yunnan-round239-xm25": {
+      "title": "西盟佤族自治县2025年地方财政决算公开",
+      "publisher": "西盟佤族自治县财政局",
+      "url": "https://www.ximeng.gov.cn/info/17394/590101.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 530802,
+      "year": 2023,
+      "source": "yunnan-round239-sm24",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开工作簿GK01、GK02，上年决算数列",
+      "note": "采用区财政公开范围，市级债务表另列云南思茅产业园区，区级税收并表范围待查。",
+      "budgetRevenueWan": 126706,
+      "taxRevenueWan": 59562,
+      "nonTaxRevenueWan": 67144,
+      "budgetExpenditureWan": 307760
+    },
+    {
+      "code": 530802,
+      "year": 2024,
+      "source": "yunnan-round239-sm24",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用区财政公开范围，市级债务表另列云南思茅产业园区，区级税收并表范围待查。",
+      "budgetRevenueWan": 113214,
+      "taxRevenueWan": 59617,
+      "nonTaxRevenueWan": 53597,
+      "budgetExpenditureWan": 279664
+    },
+    {
+      "code": 530802,
+      "year": 2025,
+      "source": "yunnan-round239-sm25",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用区财政公开范围，市级债务表另列云南思茅产业园区，区级税收并表范围待查。",
+      "budgetRevenueWan": 96257,
+      "taxRevenueWan": 63648,
+      "nonTaxRevenueWan": 32609,
+      "budgetExpenditureWan": 253299
+    },
+    {
+      "code": 530821,
+      "year": 2023,
+      "source": "yunnan-round239-ne24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，上年决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 38455,
+      "taxRevenueWan": 19619,
+      "nonTaxRevenueWan": 18836,
+      "budgetExpenditureWan": 208035
+    },
+    {
+      "code": 530821,
+      "year": 2024,
+      "source": "yunnan-round239-ne24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 36186,
+      "taxRevenueWan": 17590,
+      "nonTaxRevenueWan": 18596,
+      "budgetExpenditureWan": 192707
+    },
+    {
+      "code": 530821,
+      "year": 2025,
+      "source": "yunnan-round239-ne25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "《2025年度宁洱县财政决算公开表》GK1、GK2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 27856,
+      "taxRevenueWan": 22359,
+      "nonTaxRevenueWan": 5497,
+      "budgetExpenditureWan": 176772
+    },
+    {
+      "code": 530822,
+      "year": 2023,
+      "source": "yunnan-round239-mj24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，上年决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 63405,
+      "taxRevenueWan": 23052,
+      "nonTaxRevenueWan": 40353,
+      "budgetExpenditureWan": 325553
+    },
+    {
+      "code": 530822,
+      "year": 2024,
+      "source": "yunnan-round239-mj24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 65062,
+      "taxRevenueWan": 24594,
+      "nonTaxRevenueWan": 40468,
+      "budgetExpenditureWan": 301379
+    },
+    {
+      "code": 530822,
+      "year": 2025,
+      "source": "yunnan-round239-mj25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 51275,
+      "taxRevenueWan": 27305,
+      "nonTaxRevenueWan": 23970,
+      "budgetExpenditureWan": 307370
+    },
+    {
+      "code": 530823,
+      "year": 2023,
+      "source": "yunnan-round239-jd23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开PDF表1（一般公共预算收入）、表2（支出），决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 55548,
+      "taxRevenueWan": 29066,
+      "nonTaxRevenueWan": 26482,
+      "budgetExpenditureWan": 274817
+    },
+    {
+      "code": 530823,
+      "year": 2024,
+      "source": "yunnan-round239-jd24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开PDF表1（一般公共预算收入）、表2（支出），决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 62023,
+      "taxRevenueWan": 28136,
+      "nonTaxRevenueWan": 33887,
+      "budgetExpenditureWan": 289600
+    },
+    {
+      "code": 530823,
+      "year": 2025,
+      "source": "yunnan-round239-jd25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开PDF表1（一般公共预算收入）、表2（支出），决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 65803,
+      "taxRevenueWan": 30896,
+      "nonTaxRevenueWan": 34907,
+      "budgetExpenditureWan": 286600
+    },
+    {
+      "code": 530824,
+      "year": 2023,
+      "source": "yunnan-round239-jg24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK1、GK2，上年决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 51587,
+      "taxRevenueWan": 34508,
+      "nonTaxRevenueWan": 17079,
+      "budgetExpenditureWan": 242491
+    },
+    {
+      "code": 530824,
+      "year": 2024,
+      "source": "yunnan-round239-jg24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK1、GK2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 53262,
+      "taxRevenueWan": 34334,
+      "nonTaxRevenueWan": 18928,
+      "budgetExpenditureWan": 228548
+    },
+    {
+      "code": 530824,
+      "year": 2025,
+      "source": "yunnan-round239-jg25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 55166,
+      "taxRevenueWan": 37814,
+      "nonTaxRevenueWan": 17352,
+      "budgetExpenditureWan": 244082
+    },
+    {
+      "code": 530825,
+      "year": 2023,
+      "source": "yunnan-round239-zy23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK1、GK2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 31928,
+      "taxRevenueWan": 22734,
+      "nonTaxRevenueWan": 9194,
+      "budgetExpenditureWan": 205209
+    },
+    {
+      "code": 530825,
+      "year": 2024,
+      "source": "yunnan-round239-zy24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 32701,
+      "taxRevenueWan": 19909,
+      "nonTaxRevenueWan": 12792,
+      "budgetExpenditureWan": 222346
+    },
+    {
+      "code": 530825,
+      "year": 2025,
+      "source": "yunnan-round239-zy25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 34416,
+      "taxRevenueWan": 22290,
+      "nonTaxRevenueWan": 12126,
+      "budgetExpenditureWan": 197089
+    },
+    {
+      "code": 530826,
+      "year": 2023,
+      "source": "yunnan-round239-jc23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK1、GK2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 18787,
+      "taxRevenueWan": 10982,
+      "nonTaxRevenueWan": 7805,
+      "budgetExpenditureWan": 187887
+    },
+    {
+      "code": 530826,
+      "year": 2024,
+      "source": "yunnan-round239-jc24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 19634,
+      "taxRevenueWan": 8615,
+      "nonTaxRevenueWan": 11019,
+      "budgetExpenditureWan": 204678
+    },
+    {
+      "code": 530826,
+      "year": 2025,
+      "source": "yunnan-round239-jc25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 18371,
+      "taxRevenueWan": 8704,
+      "nonTaxRevenueWan": 9667,
+      "budgetExpenditureWan": 169044
+    },
+    {
+      "code": 530827,
+      "year": 2023,
+      "source": "yunnan-round239-ml23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "《孟连县2023年度财政决算公开表》PDF第3、5页（表内页码1、3），GK1、GK2决算数列",
+      "note": "采用全县一般公共预算决算，勐阿边合区部分债券项目列在孟连县名下，园区税收边界待核。",
+      "budgetRevenueWan": 24021,
+      "taxRevenueWan": 12362,
+      "nonTaxRevenueWan": 11659,
+      "budgetExpenditureWan": 187707
+    },
+    {
+      "code": 530827,
+      "year": 2024,
+      "source": "yunnan-round239-ml24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "附件《数据包》财政决算公开工作簿GK01、GK02，决算数列；图版PDF第3、5页",
+      "note": "采用全县一般公共预算决算，勐阿边合区部分债券项目列在孟连县名下，园区税收边界待核。",
+      "budgetRevenueWan": 25760,
+      "taxRevenueWan": 12652,
+      "nonTaxRevenueWan": 13108,
+      "budgetExpenditureWan": 172226
+    },
+    {
+      "code": 530827,
+      "year": 2025,
+      "source": "yunnan-round239-ml25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "《2025年度孟连县财政决算公开表》图版PDF第3、5页，决算数列",
+      "note": "采用全县一般公共预算决算，勐阿边合区部分债券项目列在孟连县名下，园区税收边界待核。",
+      "budgetRevenueWan": 17613,
+      "taxRevenueWan": 14416,
+      "nonTaxRevenueWan": 3197,
+      "budgetExpenditureWan": 166385
+    },
+    {
+      "code": 530828,
+      "year": 2023,
+      "source": "yunnan-round239-lc23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK1、GK2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 109879,
+      "taxRevenueWan": 39744,
+      "nonTaxRevenueWan": 70135,
+      "budgetExpenditureWan": 515700
+    },
+    {
+      "code": 530828,
+      "year": 2024,
+      "source": "yunnan-round239-lc24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK01、GK02，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 110296,
+      "taxRevenueWan": 38498,
+      "nonTaxRevenueWan": 71798,
+      "budgetExpenditureWan": 479919
+    },
+    {
+      "code": 530828,
+      "year": 2025,
+      "source": "yunnan-round239-lc25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开PDF表1（一般公共预算收入）、表2（支出），决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 70108,
+      "taxRevenueWan": 41413,
+      "nonTaxRevenueWan": 28695,
+      "budgetExpenditureWan": 440439
+    },
+    {
+      "code": 530829,
+      "year": 2023,
+      "source": "yunnan-round239-xm23",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开工作簿GK1、GK2，决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 10198,
+      "taxRevenueWan": 6045,
+      "nonTaxRevenueWan": 4153,
+      "budgetExpenditureWan": 151339
+    },
+    {
+      "code": 530829,
+      "year": 2024,
+      "source": "yunnan-round239-xm24",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开PDF表1（一般公共预算收入）、表2（支出），决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 8063,
+      "taxRevenueWan": 5950,
+      "nonTaxRevenueWan": 2113,
+      "budgetExpenditureWan": 162886
+    },
+    {
+      "code": 530829,
+      "year": 2025,
+      "source": "yunnan-round239-xm25",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开PDF表1（一般公共预算收入）、表2（支出），决算数列",
+      "note": "采用全县一般公共预算决算，县本级对应表同额。",
+      "budgetRevenueWan": 10234,
+      "taxRevenueWan": 7867,
+      "nonTaxRevenueWan": 2367,
+      "budgetExpenditureWan": 155207
+    }
+  ]
+}

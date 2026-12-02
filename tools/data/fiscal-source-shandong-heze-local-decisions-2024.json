@@ -1,0 +1,277 @@
+{
+  "sources": {
+    "shandong-fiscal-heze-mudan-2024": {
+      "title": "2024年牡丹区财政决算公开",
+      "publisher": "菏泽市牡丹区财政局",
+      "url": "http://www.mudan.gov.cn/2c908084831c4eb30183205259ac001f/2c9080888364f9ed0183ac62bb5e0084/1960554254469046272.html"
+    },
+    "shandong-fiscal-heze-dingtao-2024": {
+      "title": "2024年菏泽市定陶区决算公开表",
+      "publisher": "菏泽市定陶区财政局",
+      "url": "http://www.dingtao.gov.cn/2c90808883d172a50183e8a9a6d1003c/2c90808483d171790183e8daee840021/1955919804024221696.html"
+    },
+    "shandong-fiscal-heze-caoxian-2024": {
+      "title": "2024年曹县财政决算公开",
+      "publisher": "曹县财政局",
+      "url": "http://www.caoxian.gov.cn/2c90808883d172a50183e89e80f5003b/2c90808883d172a50183e9354fd10079/1971061787927396352.html"
+    },
+    "shandong-fiscal-heze-shanxian-2024": {
+      "title": "2024年单县人民政府决算",
+      "publisher": "单县财政局",
+      "url": "http://www.shanxian.gov.cn/10087/8a1af4577d6741fa017d765e12220095/1972838850443231233.html"
+    },
+    "shandong-fiscal-heze-chengwu-2024": {
+      "title": "2024决算公开表",
+      "publisher": "成武县财政局",
+      "url": "http://www.chengwu.gov.cn/10086/8a1af4577d6741fa017d763a7f39000f/1965307155938689024.html"
+    },
+    "shandong-fiscal-heze-juye-2024": {
+      "title": "2024年度巨野县本级政府决算公开",
+      "publisher": "巨野县财政局",
+      "url": "http://www.juye.gov.cn/89003/2c9080888317c94501831b1b02670031/1967778209873469440.html"
+    },
+    "shandong-fiscal-heze-yuncheng-2024": {
+      "title": "2024年度郓城县县级决算公开",
+      "publisher": "郓城县财政局",
+      "url": "http://www.cnyc.gov.cn/2c90808483d171790183e4d0219b0002/2c90808883d172a50183e8c568fe0054/2048936478381314048.html"
+    },
+    "shandong-fiscal-heze-juancheng-2024": {
+      "title": "鄄城县2024年决算公开",
+      "publisher": "鄄城县财政局",
+      "url": "http://www.juancheng.gov.cn/88904/88922/1986365115775201280.html"
+    },
+    "shandong-fiscal-heze-dongming-2024": {
+      "title": "2024年东明县财政总决算公开",
+      "publisher": "东明县财政局",
+      "url": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d171790183ee6057e5003f/1981275405088387072.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 371702,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-mudan-2024",
+      "locator": "决算附表1、2（PDF第6、7页），全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 304639,
+      "taxRevenueWan": 189310,
+      "nonTaxRevenueWan": 115329,
+      "budgetExpenditureWan": 572398,
+      "taxGrowthPct": -0.2
+    },
+    {
+      "code": 371702,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-mudan-2024",
+      "locator": "决算附表7、8（PDF第24、25页），区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 161776,
+      "taxRevenueWan": 46447,
+      "nonTaxRevenueWan": 115329,
+      "budgetExpenditureWan": 479449,
+      "taxGrowthPct": 30.2
+    },
+    {
+      "code": 371703,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-dingtao-2024",
+      "locator": "表1、2（PDF第3、4页），全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 176452,
+      "taxRevenueWan": 98156,
+      "nonTaxRevenueWan": 78296,
+      "budgetExpenditureWan": 391607,
+      "taxGrowthPct": -9.0
+    },
+    {
+      "code": 371703,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-dingtao-2024",
+      "locator": "表5、6（PDF第9、10页），区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 151688,
+      "taxRevenueWan": 74633,
+      "nonTaxRevenueWan": 77055,
+      "budgetExpenditureWan": 352550,
+      "taxGrowthPct": -1.22
+    },
+    {
+      "code": 371721,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-caoxian-2024",
+      "locator": "财政总决算报表，决算01表（J01），决算数，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 287522,
+      "taxRevenueWan": 187331,
+      "nonTaxRevenueWan": 100191,
+      "budgetExpenditureWan": 788151
+    },
+    {
+      "code": 371721,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-caoxian-2024",
+      "locator": "财政总决算报表，决算08表（J08），县级列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 226359,
+      "taxRevenueWan": 128505,
+      "nonTaxRevenueWan": 97854,
+      "budgetExpenditureWan": 690247
+    },
+    {
+      "code": 371722,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-shanxian-2024",
+      "locator": "表1、3（PDF第5、11页），全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 281229,
+      "taxRevenueWan": 174333,
+      "nonTaxRevenueWan": 106896,
+      "budgetExpenditureWan": 675947,
+      "taxGrowthPct": -1.1
+    },
+    {
+      "code": 371722,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-shanxian-2024",
+      "locator": "表6、7（PDF第24、25页），县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 255156,
+      "taxRevenueWan": 166773,
+      "nonTaxRevenueWan": 88383,
+      "budgetExpenditureWan": 631630
+    },
+    {
+      "code": 371723,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-chengwu-2024",
+      "locator": "工作簿表1、2，2024年决算数，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 172280,
+      "taxRevenueWan": 91283,
+      "nonTaxRevenueWan": 80997,
+      "budgetExpenditureWan": 500625,
+      "taxGrowthPct": -20.81
+    },
+    {
+      "code": 371723,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-chengwu-2024",
+      "locator": "工作簿表5、6，决算数，县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 135547,
+      "taxRevenueWan": 55823,
+      "nonTaxRevenueWan": 79724,
+      "budgetExpenditureWan": 459340
+    },
+    {
+      "code": 371724,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-juye-2024",
+      "locator": "工作簿表1、2，2024年决算数，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 367193,
+      "taxRevenueWan": 237070,
+      "nonTaxRevenueWan": 130123,
+      "budgetExpenditureWan": 667142,
+      "taxGrowthPct": -4.16
+    },
+    {
+      "code": 371724,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-juye-2024",
+      "locator": "工作簿表5、6，决算数，县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 296716,
+      "taxRevenueWan": 169590,
+      "nonTaxRevenueWan": 127126,
+      "budgetExpenditureWan": 561369,
+      "taxGrowthPct": -7.35
+    },
+    {
+      "code": 371725,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-yuncheng-2024",
+      "locator": "决算公开表表1、2（PDF第4、5页），全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 404601,
+      "taxRevenueWan": 263197,
+      "nonTaxRevenueWan": 141404,
+      "budgetExpenditureWan": 702616,
+      "taxGrowthPct": -4.28
+    },
+    {
+      "code": 371725,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-yuncheng-2024",
+      "locator": "决算公开表表5、6（PDF第9、10页），县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 369226,
+      "taxRevenueWan": 229610,
+      "nonTaxRevenueWan": 139616,
+      "budgetExpenditureWan": 652920,
+      "taxGrowthPct": -1.33
+    },
+    {
+      "code": 371726,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-juancheng-2024",
+      "locator": "财政总决算报表，决算01表（J01），决算数，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 181621,
+      "taxRevenueWan": 110450,
+      "nonTaxRevenueWan": 71171,
+      "budgetExpenditureWan": 507979
+    },
+    {
+      "code": 371726,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-juancheng-2024",
+      "locator": "财政总决算报表，决算08表（J08），县级列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 135232,
+      "taxRevenueWan": 66879,
+      "nonTaxRevenueWan": 68353,
+      "budgetExpenditureWan": 457047
+    },
+    {
+      "code": 371728,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-dongming-2024",
+      "locator": "财政总决算报表，决算01表（J01#P），决算数，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 302594,
+      "taxRevenueWan": 208103,
+      "nonTaxRevenueWan": 94491,
+      "budgetExpenditureWan": 532098
+    },
+    {
+      "code": 371728,
+      "year": 2024,
+      "source": "shandong-fiscal-heze-dongming-2024",
+      "locator": "财政总决算报表，决算08表（J08#P），县级列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 246999,
+      "taxRevenueWan": 155497,
+      "nonTaxRevenueWan": 91502,
+      "budgetExpenditureWan": 464324
+    }
+  ]
+}

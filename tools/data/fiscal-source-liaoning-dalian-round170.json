@@ -1,0 +1,130 @@
+{
+  "sources": {
+    "liaoning-round170-pulandian-2024": {
+      "title": "普兰店区财政决算公开",
+      "publisher": "普兰店区财政局",
+      "url": "https://www.dlpld.gov.cn/html/PuLanDianQuBenJiJueSuan/04cb7f9b3b104874a8510664fd636f99.html"
+    },
+    "liaoning-round170-pulandian-2023": {
+      "title": "普兰店区财政决算公开",
+      "publisher": "普兰店区财政局",
+      "url": "https://www.dlpld.gov.cn/html/PuLanDianQuBenJiJueSuan/e0a7b4132422481f89112d047cc6cb81.html"
+    },
+    "liaoning-round170-zhuanghe": {
+      "title": "庄河市财政决算公开",
+      "publisher": "庄河市财政局",
+      "url": "https://dlzh.gov.cn/html/newsShow/57535/569.html"
+    },
+    "liaoning-round170-wafangdian": {
+      "title": "瓦房店市财政决算公开",
+      "publisher": "瓦房店市财政局",
+      "url": "https://www.dlwfd.gov.cn/uploadfile/cw_file/2025/0916/1758023969_0.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 210214,
+      "year": 2024,
+      "source": "liaoning-round170-pulandian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第4、5页，表2及表3决算数",
+      "budgetRevenueWan": 336273,
+      "taxRevenueWan": 138116,
+      "nonTaxRevenueWan": 198157,
+      "budgetExpenditureWan": 493890,
+      "note": "与报告全区收支一致；附表区县级指区县层级。"
+    },
+    {
+      "code": 210214,
+      "year": 2023,
+      "source": "liaoning-round170-pulandian-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第4、5页，区县级收入、支出表决算数",
+      "budgetRevenueWan": 314156,
+      "taxRevenueWan": 129491,
+      "nonTaxRevenueWan": 184665,
+      "budgetExpenditureWan": 487055,
+      "note": "同范围上年决算。"
+    },
+    {
+      "code": 210283,
+      "year": 2024,
+      "source": "liaoning-round170-zhuanghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2全市表9 D4、D5、D19，表10 D4",
+      "budgetRevenueWan": 555354,
+      "taxRevenueWan": 247302,
+      "nonTaxRevenueWan": 308052,
+      "budgetExpenditureWan": 952604,
+      "note": "决算全市口径，含北黄海经开区及街镇；2024年支出含集中核销暂付款。"
+    },
+    {
+      "code": 210283,
+      "year": 2024,
+      "source": "liaoning-round170-zhuanghe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2市级表2 D4、D5、D20，表3 D4；2024年支出按表1及报告显示的万元整数",
+      "budgetRevenueWan": 359984,
+      "taxRevenueWan": 64368,
+      "nonTaxRevenueWan": 295616,
+      "budgetExpenditureWan": 782338,
+      "note": "市本级，与全市分别记录。"
+    },
+    {
+      "code": 210283,
+      "year": 2023,
+      "source": "liaoning-round170-zhuanghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2全市表9 E4、E5、E19，表10 E4",
+      "budgetRevenueWan": 623526,
+      "taxRevenueWan": 260820,
+      "nonTaxRevenueWan": 362706,
+      "budgetExpenditureWan": 872367,
+      "note": "决算全市口径，含北黄海经开区及街镇；2024年支出含集中核销暂付款。"
+    },
+    {
+      "code": 210283,
+      "year": 2023,
+      "source": "liaoning-round170-zhuanghe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2市级表2 E4、E5、E20，表3 E4；2024年支出按表1及报告显示的万元整数",
+      "budgetRevenueWan": 381409,
+      "taxRevenueWan": 48483,
+      "nonTaxRevenueWan": 332926,
+      "budgetExpenditureWan": 647209,
+      "note": "市本级，与全市分别记录。"
+    },
+    {
+      "code": 210281,
+      "year": 2024,
+      "source": "liaoning-round170-wafangdian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第11、12页，全市财政表9、10的决算数列",
+      "budgetRevenueWan": 250314,
+      "taxRevenueWan": 145922,
+      "nonTaxRevenueWan": 104392,
+      "budgetExpenditureWan": 521193,
+      "note": "按较宽的瓦房店财政范围收录，2023年总决算明确不含长兴岛经济区及太平湾合作创新区，2024年待确认具体范围。公报财政数与决算明显不同，不混用。"
+    },
+    {
+      "code": 210281,
+      "year": 2023,
+      "source": "liaoning-round170-wafangdian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第11、12页，全市财政表9、10的上年决算数列",
+      "budgetRevenueWan": 256315,
+      "taxRevenueWan": 160927,
+      "nonTaxRevenueWan": 95388,
+      "budgetExpenditureWan": 538403,
+      "note": "按较宽的瓦房店财政范围收录，2023年总决算明确不含长兴岛经济区及太平湾合作创新区，2024年待确认具体范围。公报财政数与决算明显不同，不混用。"
+    }
+  ]
+}

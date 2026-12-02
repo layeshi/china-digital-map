@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round68-wuqiao": {
+      "title": "吴桥县2024年财政决算",
+      "publisher": "吴桥县财政局",
+      "url": "http://www.wuqiao.gov.cn/wuqiao/c119379/202509/a636e364c2894c29999430a34388e13a/files/8ad4d33059d343f993ad4128f5e5f4dd.pdf"
+    },
+    "hebei-round68-nanpi": {
+      "title": "2024年南皮县政府决算公开",
+      "publisher": "南皮县财政局",
+      "url": "http://nanpi.gov.cn/nanpi/c118491/202607/2a5eec90be124151860dfd5a07b41eb3.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130928,
+      "year": 2024,
+      "source": "hebei-round68-wuqiao",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 25410,
+      "taxRevenueWan": 15694,
+      "nonTaxRevenueWan": 9716,
+      "budgetExpenditureWan": 198664,
+      "note": "采用政府县财政决算公布范围；收入及支出与省统计年鉴对应县行一致。"
+    },
+    {
+      "code": 130927,
+      "year": 2024,
+      "source": "hebei-round68-nanpi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开附件§1收入PDF第5页、§2支出PDF第7–8页，决算数列",
+      "budgetRevenueWan": 77554,
+      "taxRevenueWan": 51463,
+      "nonTaxRevenueWan": 26091,
+      "budgetExpenditureWan": 282730,
+      "note": "收入和支出表明确标注县级；与省统计年鉴县行一致。"
+    }
+  ]
+}

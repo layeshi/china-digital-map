@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "hebei-round65-pingxiang": {
+      "title": "2024年度平乡县财政总决算公开",
+      "publisher": "平乡县财政局",
+      "url": "https://www.pingxiangxian.gov.cn/content/content_xxgk.jsp?contentId=104380"
+    },
+    "hebei-round65-xinhe": {
+      "title": "新河县2024年政府决算公开",
+      "publisher": "新河县财政局",
+      "url": "http://www.xinhe.gov.cn:81/content/content_xxgk.jsp?contentId=50850"
+    },
+    "hebei-round65-linxi": {
+      "title": "临西县2024年财政决算公开",
+      "publisher": "临西县财政局",
+      "url": "https://www.linxi.gov.cn/single/85/70261.html"
+    },
+    "hebei-round65-qinghe": {
+      "title": "2024年县级和全县财政决算公开报表及有关情况的说明",
+      "publisher": "清河县财政局",
+      "url": "https://qinghexian.gov.cn/news/11240.cshtml"
+    },
+    "hebei-round65-shahe": {
+      "title": "2024年度沙河市政府决算公开",
+      "publisher": "沙河市财政局",
+      "url": "https://www.shaheshi.gov.cn/article/188/88138.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130532,
+      "year": 2024,
+      "source": "hebei-round65-pingxiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "县本级财政总决算表§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 57601,
+      "taxRevenueWan": 37716,
+      "nonTaxRevenueWan": 19885,
+      "budgetExpenditureWan": 244838,
+      "note": "按政府公布的本级或区县财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130530,
+      "year": 2024,
+      "source": "hebei-round65-xinhe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 34718,
+      "taxRevenueWan": 21040,
+      "nonTaxRevenueWan": 13678,
+      "budgetExpenditureWan": 160026,
+      "note": "按政府公布的本级或区县财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130535,
+      "year": 2024,
+      "source": "hebei-round65-linxi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 73948,
+      "taxRevenueWan": 37237,
+      "nonTaxRevenueWan": 36711,
+      "budgetExpenditureWan": 268491,
+      "note": "按政府公布的本级或区县财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130534,
+      "year": 2024,
+      "source": "hebei-round65-qinghe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "县级决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 132343,
+      "taxRevenueWan": 89839,
+      "nonTaxRevenueWan": 42504,
+      "budgetExpenditureWan": 316788,
+      "note": "来源分县级及全县，本记录取第一部分县级财政决算；收入和支出与省年鉴县行一致。"
+    },
+    {
+      "code": 130582,
+      "year": 2024,
+      "source": "hebei-round65-shahe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 155780,
+      "taxRevenueWan": 95912,
+      "nonTaxRevenueWan": 59868,
+      "budgetExpenditureWan": 355439,
+      "note": "按政府公布的本级或区县财政范围保守收录；收入和支出与河北统计年鉴对应地区行一致。"
+    }
+  ]
+}

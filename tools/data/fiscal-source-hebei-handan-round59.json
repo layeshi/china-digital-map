@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round59-linzhang": {
+      "title": "2024年临漳县财政总决算公开内容",
+      "publisher": "临漳县财政局",
+      "url": "http://www.linzhang.gov.cn/ztzl/czyjs/zfjs/202511/t20251104_2165405.html"
+    },
+    "hebei-round59-daming": {
+      "title": "大名县人民政府2024年政府决算公开",
+      "publisher": "大名县财政局",
+      "url": "http://www.daming.gov.cn/zwgk/czyjszl/zfjs/202510/t20251015_2161649.html"
+    },
+    "hebei-round59-qiuxian": {
+      "title": "2024年邱县政府总决算公开说明",
+      "publisher": "邱县财政局",
+      "url": "http://www.qiuxian.gov.cn/ztzl/czyjs/zfjs/202511/t20251111_2167093.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130423,
+      "year": 2024,
+      "source": "hebei-round59-linzhang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开表§1、§2，决算数列，PDF第1–2页",
+      "budgetRevenueWan": 105585,
+      "taxRevenueWan": 72681,
+      "nonTaxRevenueWan": 32904,
+      "budgetExpenditureWan": 428268,
+      "note": "政府财政决算收入和支出与省统计年鉴对应县行一致。"
+    },
+    {
+      "code": 130425,
+      "year": 2024,
+      "source": "hebei-round59-daming",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 107111,
+      "taxRevenueWan": 89030,
+      "nonTaxRevenueWan": 18081,
+      "budgetExpenditureWan": 473536,
+      "note": "政府财政决算收入和支出与省统计年鉴对应县行一致。原表收入及支出合计标明本级。"
+    },
+    {
+      "code": 130430,
+      "year": 2024,
+      "source": "hebei-round59-qiuxian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开事项附件§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 94518,
+      "taxRevenueWan": 64774,
+      "nonTaxRevenueWan": 29744,
+      "budgetExpenditureWan": 253814,
+      "note": "政府财政决算收入和支出与省统计年鉴对应县行一致。"
+    }
+  ]
+}

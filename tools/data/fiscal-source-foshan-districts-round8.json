@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "gd-440607-final-2024": {
+      "title": "2024年佛山市三水区政府决算公开",
+      "publisher": "佛山市三水区财政局",
+      "url": "https://www.ss.gov.cn/zwgk/zdlyxxgkzl/czyjsysgjfgk/czyjs/content/post_6852041.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440607,
+      "year": 2024,
+      "source": "gd-440607-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年佛山市三水区政府决算表》PDF 第4、6、8页，表1—3决算数",
+      "budgetRevenueWan": 571062,
+      "taxRevenueWan": 292487,
+      "nonTaxRevenueWan": 278575,
+      "budgetExpenditureWan": 682197,
+      "note": "按市区税收分库后的决算数录入，采用决算表支出，较广东年鉴少 1 万元。"
+    },
+    {
+      "code": 440607,
+      "year": 2024,
+      "source": "gd-440607-final-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年佛山市三水区政府决算表》PDF 第9页，表4区级决算合计",
+      "budgetRevenueWan": 393630,
+      "taxRevenueWan": 213872,
+      "nonTaxRevenueWan": 179758,
+      "budgetExpenditureWan": 512185,
+      "note": "区级决算范围包含区直属和街道财政。"
+    }
+  ]
+}

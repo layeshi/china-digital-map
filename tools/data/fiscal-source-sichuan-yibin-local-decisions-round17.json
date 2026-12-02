@@ -1,0 +1,316 @@
+{
+  "sources": {
+    "yibin-cuiping-2024-fiscal": {
+      "title": "翠屏区2024年一般公共预算财政决算及附表",
+      "publisher": "翠屏区财政局",
+      "url": "https://www.cuiping.gov.cn/zwgk/zdlyxxgk/czyjs/qjczyjs/bqczyjs_4049/202511/t20251112_2169402.html"
+    },
+    "yibin-nanxi-2024-fiscal": {
+      "title": "南溪区2024年一般公共预算财政决算及附表",
+      "publisher": "南溪区财政局",
+      "url": "https://www.scnx.gov.cn/zwgk/zdxxgk/czyjs/czyjsgk_8907/bqczyjs/202510/t20251017_2158324.html"
+    },
+    "yibin-xuzhou-2024-fiscal": {
+      "title": "叙州区2024年一般公共预算财政决算及附表",
+      "publisher": "叙州区财政局",
+      "url": "https://www.ybxz.gov.cn/ztzl/czyjsgk/qbjczyjsgk/jsqksm/202510/t20251020_2158769.html"
+    },
+    "yibin-jiangan-2024-fiscal": {
+      "title": "江安县2024年一般公共预算财政决算及附表",
+      "publisher": "江安县财政局",
+      "url": "https://www.ybja.gov.cn/zwgk/zdlyxxgk/czyjs/xbj/bxczyjs/jsqksm/202510/t20251010_2155965.html"
+    },
+    "yibin-changning-2024-fiscal": {
+      "title": "长宁县2024年一般公共预算财政决算及附表",
+      "publisher": "长宁县财政局",
+      "url": "https://www.sccn.gov.cn/zwgk/czyjsgk/xbjczyjs/jsqksm_101/202510/t20251017_2158567.html"
+    },
+    "yibin-gaoxian-2024-fiscal": {
+      "title": "高县2024年一般公共预算财政决算及附表",
+      "publisher": "高县财政局",
+      "url": "https://www.gaoxian.gov.cn/ztzl/xjbmczyjs/xbjczyjs/xbjczyjs001/jsqksm_10350/202510/t20251010_2156120.html"
+    },
+    "yibin-gongxian-2024-fiscal": {
+      "title": "珙县2024年一般公共预算财政决算及附表",
+      "publisher": "珙县财政局",
+      "url": "https://www.gongxian.gov.cn/ztzl/xjbmysgk/xbjyjs/xbjjs/202509/t20250926_2153201.html"
+    },
+    "yibin-junlian-2024-fiscal": {
+      "title": "筠连县2024年一般公共预算财政决算及附表",
+      "publisher": "筠连县财政局",
+      "url": "https://www.scjlx.gov.cn/sy/czyjsxxgkzl/xjczyjsgk/jsxxgk/202512/t20251224_2182218.html"
+    },
+    "yibin-xingwen-2024-fiscal": {
+      "title": "兴文县2024年财政收支完成情况",
+      "publisher": "兴文县财政局",
+      "url": "https://www.scxw.gov.cn/zwgk/zdxxgk/czzj/202501/t20250107_2082834.html"
+    },
+    "yibin-pingshan-2024-fiscal": {
+      "title": "屏山县2024年一般公共预算财政决算及附表",
+      "publisher": "屏山县财政局",
+      "url": "https://www.ybps.gov.cn/zwgk/zdlyxxgk/czyjs/xjczyjs/jsxxgk_3770/202510/t20251010_2156012.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 511502,
+      "year": 2024,
+      "source": "yibin-cuiping-2024-fiscal",
+      "locator": "附表1一般公共预算收入决算表及附表2一般公共预算支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 384994,
+      "taxRevenueWan": 259479,
+      "budgetExpenditureWan": 725527,
+      "nonTaxRevenueWan": 125515,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511503,
+      "year": 2024,
+      "source": "yibin-nanxi-2024-fiscal",
+      "locator": "附件《2024年决算公开表》一般公共预算收支表1、2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 155165,
+      "taxRevenueWan": 59142,
+      "budgetExpenditureWan": 386026,
+      "nonTaxRevenueWan": 96023,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511504,
+      "year": 2024,
+      "source": "yibin-xuzhou-2024-fiscal",
+      "locator": "决算信息公开工作簿表1收入决算、表3收支平衡",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 228312,
+      "taxRevenueWan": 115608,
+      "budgetExpenditureWan": 582312,
+      "nonTaxRevenueWan": 112704,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511523,
+      "year": 2024,
+      "source": "yibin-jiangan-2024-fiscal",
+      "locator": "决算公开工作簿附表1、2及财政决算报告第一部分全县收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 152212,
+      "taxRevenueWan": 61209,
+      "budgetExpenditureWan": 397990,
+      "nonTaxRevenueWan": 91003,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511524,
+      "year": 2024,
+      "source": "yibin-changning-2024-fiscal",
+      "locator": "决算信息公开工作簿附表1、2地方一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 70758,
+      "taxRevenueWan": 28324,
+      "budgetExpenditureWan": 297708,
+      "nonTaxRevenueWan": 42434,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511525,
+      "year": 2024,
+      "source": "yibin-gaoxian-2024-fiscal",
+      "locator": "财政决算公开表附件的全县一般公共预算收入和支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 104355,
+      "taxRevenueWan": 41783,
+      "budgetExpenditureWan": 378122,
+      "nonTaxRevenueWan": 62572,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511526,
+      "year": 2024,
+      "source": "yibin-gongxian-2024-fiscal",
+      "locator": "财政决算工作簿表一至三，收入决算数及支出全年执行实绩列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 135889,
+      "taxRevenueWan": 60053,
+      "budgetExpenditureWan": 321675,
+      "nonTaxRevenueWan": 75836,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511527,
+      "year": 2024,
+      "source": "yibin-junlian-2024-fiscal",
+      "locator": "财政决算报告第一节全县一般公共预算收入和支出完成情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 123838,
+      "taxRevenueWan": 70060,
+      "budgetExpenditureWan": 318859,
+      "nonTaxRevenueWan": 53778,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511528,
+      "year": 2024,
+      "source": "yibin-xingwen-2024-fiscal",
+      "locator": "财政局发布的截至2024年12月31日地方一般公共预算收支和税收",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 155200,
+      "taxRevenueWan": 78500,
+      "budgetExpenditureWan": 428000,
+      "note": "收入和税收精确至0.01亿元，支出精确至0.1亿元。一般公共预算收支与省年鉴取同精度后相符。",
+      "roundingWan": 1000
+    },
+    {
+      "code": 511529,
+      "year": 2024,
+      "source": "yibin-pingshan-2024-fiscal",
+      "locator": "全县财政决算报告第一部分县级一般公共预算实际完成段",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 116259,
+      "taxRevenueWan": 74763,
+      "budgetExpenditureWan": 278637,
+      "nonTaxRevenueWan": 41496,
+      "note": "当年地方预算收支决算数与四川统计年鉴对应区县逐项相符。"
+    },
+    {
+      "code": 511502,
+      "year": 2024,
+      "source": "yibin-cuiping-2024-fiscal",
+      "locator": "区级财政表4和表5",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 384994,
+      "taxRevenueWan": 259479,
+      "budgetExpenditureWan": 686386,
+      "nonTaxRevenueWan": 125515,
+      "note": "决算原表列示的财政本级范围。"
+    },
+    {
+      "code": 511503,
+      "year": 2024,
+      "source": "yibin-nanxi-2024-fiscal",
+      "locator": "决算公开表区级一般公共预算收入、支出决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 153117,
+      "taxRevenueWan": 57094,
+      "budgetExpenditureWan": 363487,
+      "nonTaxRevenueWan": 96023,
+      "note": "决算原表列示的财政本级范围。"
+    },
+    {
+      "code": 511504,
+      "year": 2024,
+      "source": "yibin-xuzhou-2024-fiscal",
+      "locator": "决算工作簿表4、6区级一般公共预算收入、收支决算平衡表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 228312,
+      "taxRevenueWan": 115608,
+      "budgetExpenditureWan": 542092,
+      "nonTaxRevenueWan": 112704,
+      "note": "决算原表列示的财政本级范围。"
+    },
+    {
+      "code": 511523,
+      "year": 2024,
+      "source": "yibin-jiangan-2024-fiscal",
+      "locator": "决算报告第一部分第二节县本级一般公共预算收支",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 147498,
+      "taxRevenueWan": 56900,
+      "budgetExpenditureWan": 356895,
+      "nonTaxRevenueWan": 90598,
+      "note": "决算原表列示的财政本级范围。"
+    },
+    {
+      "code": 511524,
+      "year": 2024,
+      "source": "yibin-changning-2024-fiscal",
+      "locator": "工作簿表4、6本级一般公共预算收入及收支平衡表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 64577,
+      "taxRevenueWan": 27181,
+      "budgetExpenditureWan": 284887,
+      "nonTaxRevenueWan": 37396,
+      "note": "决算原表列示的财政本级范围。"
+    },
+    {
+      "code": 511524,
+      "year": 2023,
+      "source": "yibin-changning-2024-fiscal",
+      "locator": "决算工作簿附表1、2，上年决算比较列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 78354,
+      "taxRevenueWan": 32087,
+      "budgetExpenditureWan": 267454,
+      "nonTaxRevenueWan": 46267,
+      "note": "决算原表列出的上年实际数。"
+    },
+    {
+      "code": 511504,
+      "year": 2023,
+      "source": "yibin-xuzhou-2024-fiscal",
+      "locator": "决算工作簿表1和表2的2023年全区决算数列（支出合计第1357行）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 226389,
+      "taxRevenueWan": 125969,
+      "budgetExpenditureWan": 707187,
+      "nonTaxRevenueWan": 100420,
+      "note": "决算原表列出的上年实际数。"
+    },
+    {
+      "code": 511504,
+      "year": 2023,
+      "source": "yibin-xuzhou-2024-fiscal",
+      "locator": "决算工作簿表4和表5的2023年区级决算数列（支出合计第1357行）",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 226389,
+      "taxRevenueWan": 125969,
+      "budgetExpenditureWan": 660278,
+      "nonTaxRevenueWan": 100420,
+      "note": "决算原表列出的上年实际数。"
+    },
+    {
+      "code": 511524,
+      "year": 2023,
+      "source": "yibin-changning-2024-fiscal",
+      "locator": "决算工作簿附表4、5，上年本级决算比较列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 72910,
+      "taxRevenueWan": 30741,
+      "budgetExpenditureWan": 245031,
+      "nonTaxRevenueWan": 42169,
+      "note": "决算原表列出的上年实际数。"
+    },
+    {
+      "code": 511526,
+      "year": 2023,
+      "source": "yibin-gongxian-2024-fiscal",
+      "locator": "财政决算工作簿表一、二的上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 185536,
+      "taxRevenueWan": 123870,
+      "budgetExpenditureWan": 381076,
+      "nonTaxRevenueWan": 61666,
+      "note": "决算原表列出的上年实际数。"
+    }
+  ]
+}

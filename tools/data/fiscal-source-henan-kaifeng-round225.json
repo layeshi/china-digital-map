@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "henan-round225-lt23": {
+      "url": "http://www.longting.gov.cn/ltq/c00155/pc/content/content_2003662050131570688.html",
+      "publisher": "龙亭区财政局",
+      "title": "龙亭区2023年政府财政决算"
+    },
+    "henan-round225-lt24": {
+      "url": "http://www.longting.gov.cn/ltq/c00155/pc/content/content_2003661784804093952.html",
+      "publisher": "龙亭区财政局",
+      "title": "龙亭区2024年政府财政决算"
+    },
+    "henan-round225-lt25": {
+      "url": "http://www.longting.gov.cn/ltq/c00122/pc/content/content_2043527258021867520.html",
+      "publisher": "龙亭区财政局",
+      "title": "龙亭区2025年预算执行情况和2026年预算草案"
+    },
+    "henan-round225-gl23": {
+      "url": "http://www.gulou.gov.cn/kfsglqwz/c00165/pc/content/content_1894642678843129856.html",
+      "publisher": "鼓楼区财政局",
+      "title": "鼓楼区2023年政府财政决算"
+    },
+    "henan-round225-gl24": {
+      "url": "http://www.gulou.gov.cn/kfsglqwz/c00165/pc/content/content_2001856561940918272.html",
+      "publisher": "鼓楼区财政局",
+      "title": "鼓楼区2024年政府财政决算"
+    },
+    "henan-round225-ws23": {
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00206/pc/content/content_1912010770808127488.html",
+      "publisher": "尉氏县财政局",
+      "title": "尉氏县2023年政府财政决算"
+    },
+    "henan-round225-ws23-level": {
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00206/pc/content/content_1912010770808127488.html",
+      "publisher": "尉氏县财政局",
+      "title": "尉氏县2023年政府财政决算（本级分表）"
+    },
+    "henan-round225-ws24": {
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00206/pc/content/content_1994231819130355712.html",
+      "publisher": "尉氏县财政局",
+      "title": "尉氏县2024年政府财政决算"
+    },
+    "henan-round225-ws24-level": {
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00206/pc/content/content_1994231819130355712.html",
+      "publisher": "尉氏县财政局",
+      "title": "尉氏县2024年政府财政决算（本级分表）"
+    },
+    "henan-round225-ws25": {
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00206/pc/content/content_2102600822337236992.html",
+      "publisher": "尉氏县财政局",
+      "title": "尉氏县2025年政府财政决算"
+    },
+    "henan-round225-ws25-level": {
+      "url": "https://www.wschina.gov.cn/kfswsxwz/c00206/pc/content/content_2102600822337236992.html",
+      "publisher": "尉氏县财政局",
+      "title": "尉氏县2025年政府财政决算（本级分表）"
+    }
+  },
+  "rows": [
+    {
+      "code": 410202,
+      "year": 2023,
+      "source": "henan-round225-lt23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府总决算草案》PDF第1、4、5页，全区一般公共预算决算表",
+      "note": "龙亭区财政合计，市城乡一体化示范区另行管理。",
+      "budgetRevenueWan": 23729,
+      "taxRevenueWan": 20194,
+      "nonTaxRevenueWan": 3535,
+      "budgetExpenditureWan": 44556
+    },
+    {
+      "code": 410202,
+      "year": 2024,
+      "source": "henan-round225-lt24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府总决算草案》PDF第1、4、5页，全区一般公共预算决算表",
+      "note": "龙亭区财政合计，市城乡一体化示范区另行管理。",
+      "budgetRevenueWan": 23839,
+      "taxRevenueWan": 22156,
+      "nonTaxRevenueWan": 1683,
+      "budgetExpenditureWan": 48679
+    },
+    {
+      "code": 410202,
+      "year": 2025,
+      "source": "henan-round225-lt25",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "区政府2026年预算公开附件《预算执行情况和预算草案的报告》PDF第1、2页",
+      "note": "全区财政范围的全年执行数，市城乡一体化示范区另行管理。",
+      "budgetRevenueWan": 25549,
+      "taxRevenueWan": 23113,
+      "nonTaxRevenueWan": 2436,
+      "budgetExpenditureWan": 60927
+    },
+    {
+      "code": 410204,
+      "year": 2023,
+      "source": "henan-round225-gl23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《鼓楼区总决算终版》录入01表和录入02表，决算列",
+      "note": "鼓楼区全区财政决算。",
+      "budgetRevenueWan": 23931,
+      "taxRevenueWan": 19251,
+      "nonTaxRevenueWan": 4680,
+      "budgetExpenditureWan": 65373
+    },
+    {
+      "code": 410204,
+      "year": 2024,
+      "source": "henan-round225-gl24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《鼓楼区总决算终版》录入01表和录入02表，决算列",
+      "note": "鼓楼区全区财政决算。",
+      "budgetRevenueWan": 21685,
+      "taxRevenueWan": 15580,
+      "nonTaxRevenueWan": 6105,
+      "budgetExpenditureWan": 67205
+    },
+    {
+      "code": 410223,
+      "year": 2023,
+      "source": "henan-round225-ws23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》PDF第5、6页，附表（2）、（3）决算数",
+      "note": "县财政汇总。大营镇、洧川镇等由郑州航空港区管理，县行政区与财税归属边界待核。",
+      "budgetRevenueWan": 260310,
+      "taxRevenueWan": 210171,
+      "nonTaxRevenueWan": 50139,
+      "budgetExpenditureWan": 593696
+    },
+    {
+      "code": 410223,
+      "year": 2023,
+      "source": "henan-round225-ws23-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》PDF第32、35页，附表（6）、（8）决算数",
+      "note": "县本级财政。收入附表（8）取地方一般公共预算税收和非税行。",
+      "budgetRevenueWan": 76109,
+      "taxRevenueWan": 25970,
+      "nonTaxRevenueWan": 50139,
+      "budgetExpenditureWan": 419395
+    },
+    {
+      "code": 410223,
+      "year": 2024,
+      "source": "henan-round225-ws24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》PDF第5、6页，附表（2）、（3）决算数",
+      "note": "县财政汇总。大营镇、洧川镇等由郑州航空港区管理，县行政区与财税归属边界待核。",
+      "budgetRevenueWan": 183873,
+      "taxRevenueWan": 121545,
+      "nonTaxRevenueWan": 62328,
+      "budgetExpenditureWan": 449108
+    },
+    {
+      "code": 410223,
+      "year": 2024,
+      "source": "henan-round225-ws24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》PDF第30、33页，附表（6）、（8）决算数",
+      "note": "县本级财政。收入附表（8）取地方一般公共预算税收和非税行。",
+      "budgetRevenueWan": 97675,
+      "taxRevenueWan": 35347,
+      "nonTaxRevenueWan": 62328,
+      "budgetExpenditureWan": 388713
+    },
+    {
+      "code": 410223,
+      "year": 2025,
+      "source": "henan-round225-ws25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》PDF第5、6页，附表（2）、（3）决算数",
+      "note": "县财政汇总。大营镇、洧川镇等由郑州航空港区管理，县行政区与财税归属边界待核。",
+      "budgetRevenueWan": 185977,
+      "taxRevenueWan": 123773,
+      "nonTaxRevenueWan": 62204,
+      "budgetExpenditureWan": 451266
+    },
+    {
+      "code": 410223,
+      "year": 2025,
+      "source": "henan-round225-ws25-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》PDF第31、34页，附表（6）、（8）决算数",
+      "note": "县本级财政。收入附表（8）取地方一般公共预算税收和非税行。",
+      "budgetRevenueWan": 102065,
+      "taxRevenueWan": 39861,
+      "nonTaxRevenueWan": 62204,
+      "budgetExpenditureWan": 378090
+    }
+  ]
+}

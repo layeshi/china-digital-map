@@ -1,0 +1,346 @@
+{
+  "sources": {
+    "zhuzhou-hetang-statistics-2023": {
+      "title": "荷塘区2023年国民经济和社会发展统计公报",
+      "publisher": "荷塘区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20240322/i2177955.html"
+    },
+    "zhuzhou-hetang-statistics-2024": {
+      "title": "荷塘区2024年国民经济和社会发展统计公报",
+      "publisher": "荷塘区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20250327/i2337109.html"
+    },
+    "zhuzhou-hetang-statistics-2025": {
+      "title": "荷塘区2025年国民经济和社会发展统计公报",
+      "publisher": "荷塘区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20260506/i2495565.html"
+    },
+    "zhuzhou-lusong-statistics-2023": {
+      "title": "芦淞区2023年国民经济和社会发展统计公报",
+      "publisher": "芦淞区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20240325/i2178604.html"
+    },
+    "zhuzhou-lusong-statistics-2024": {
+      "title": "芦淞区2024年国民经济和社会发展统计公报",
+      "publisher": "芦淞区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20250327/i2337112.html"
+    },
+    "zhuzhou-lusong-statistics-2025": {
+      "title": "芦淞区2025年国民经济和社会发展统计公报",
+      "publisher": "芦淞区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20260506/i2495566.html"
+    },
+    "zhuzhou-shifeng-statistics-2023": {
+      "title": "石峰区2023年国民经济和社会发展统计公报",
+      "publisher": "石峰区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20240322/i2177956.html"
+    },
+    "zhuzhou-shifeng-statistics-2024": {
+      "title": "石峰区2024年国民经济和社会发展统计公报",
+      "publisher": "石峰区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20250327/i2337115.html"
+    },
+    "zhuzhou-shifeng-statistics-2025": {
+      "title": "石峰区2025年国民经济和社会发展统计公报",
+      "publisher": "石峰区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20260506/i2495570.html"
+    },
+    "zhuzhou-tianyuan-statistics-2023": {
+      "title": "天元区2023年国民经济和社会发展统计公报",
+      "publisher": "天元区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20240322/i2177958.html"
+    },
+    "zhuzhou-tianyuan-statistics-2024": {
+      "title": "天元区2024年国民经济和社会发展统计公报",
+      "publisher": "天元区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20250401/i2339632.html"
+    },
+    "zhuzhou-tianyuan-statistics-2025": {
+      "title": "天元区2025年国民经济和社会发展统计公报",
+      "publisher": "天元区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20260506/i2495577.html"
+    },
+    "zhuzhou-lukou-statistics-2023": {
+      "title": "渌口区2023年国民经济和社会发展统计公报",
+      "publisher": "渌口区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20240322/i2177936.html"
+    },
+    "zhuzhou-lukou-statistics-2024": {
+      "title": "渌口区2024年国民经济和社会发展统计公报",
+      "publisher": "渌口区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20250327/i2337385.html"
+    },
+    "zhuzhou-lukou-statistics-2025": {
+      "title": "渌口区2025年国民经济和社会发展统计公报",
+      "publisher": "渌口区统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20260506/i2495581.html"
+    },
+    "zhuzhou-youxian-statistics-2023": {
+      "title": "攸县2023年国民经济和社会发展统计公报",
+      "publisher": "攸县统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20240325/i2178314.html"
+    },
+    "zhuzhou-youxian-statistics-2024": {
+      "title": "攸县2024年国民经济和社会发展统计公报",
+      "publisher": "攸县统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20250401/i2339637.html"
+    },
+    "zhuzhou-youxian-statistics-2025": {
+      "title": "攸县2025年国民经济和社会发展统计公报",
+      "publisher": "攸县统计局",
+      "url": "https://tjj.zhuzhou.gov.cn/c19066/20260506/i2495582.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 430202,
+      "year": 2023,
+      "source": "zhuzhou-hetang-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 32994,
+      "taxGrowthPct": -0.1,
+      "budgetRevenueWan": 39373,
+      "nonTaxRevenueWan": 6379,
+      "budgetExpenditureWan": 258187
+    },
+    {
+      "code": 430202,
+      "year": 2024,
+      "source": "zhuzhou-hetang-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 35000,
+      "taxGrowthPct": 4.9,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 43000,
+      "nonTaxRevenueWan": 8000,
+      "budgetExpenditureWan": 204000
+    },
+    {
+      "code": 430202,
+      "year": 2025,
+      "source": "zhuzhou-hetang-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 98000,
+      "note": "2025年公报的收入同比口径与上一年另行公布的金额不直接对应。",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 154000,
+      "nonTaxRevenueWan": 56000
+    },
+    {
+      "code": 430203,
+      "year": 2023,
+      "source": "zhuzhou-lusong-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 38489,
+      "taxGrowthPct": 21.5,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 49265,
+      "budgetExpenditureWan": 189000
+    },
+    {
+      "code": 430203,
+      "year": 2024,
+      "source": "zhuzhou-lusong-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 36349,
+      "taxGrowthPct": 7.8,
+      "note": "税收增速采用扣除留抵退税政策影响的同口径公报值。",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 52182,
+      "budgetExpenditureWan": 179000
+    },
+    {
+      "code": 430203,
+      "year": 2025,
+      "source": "zhuzhou-lusong-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 36734,
+      "taxGrowthPct": 1.1,
+      "roundingWan": 100,
+      "budgetRevenueWan": 55005,
+      "budgetExpenditureWan": 182400
+    },
+    {
+      "code": 430204,
+      "year": 2023,
+      "source": "zhuzhou-shifeng-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 58900,
+      "taxGrowthPct": 23.1,
+      "roundingWan": 100,
+      "budgetRevenueWan": 70700,
+      "budgetExpenditureWan": 198600
+    },
+    {
+      "code": 430204,
+      "year": 2024,
+      "source": "zhuzhou-shifeng-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 53000,
+      "taxGrowthPct": -9.8,
+      "taxSharePct": 80.3,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 66000,
+      "budgetExpenditureWan": 187000
+    },
+    {
+      "code": 430204,
+      "year": 2025,
+      "source": "zhuzhou-shifeng-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 55000,
+      "taxGrowthPct": 3.2,
+      "taxSharePct": 79.8,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 69000,
+      "budgetExpenditureWan": 181000
+    },
+    {
+      "code": 430211,
+      "year": 2023,
+      "source": "zhuzhou-tianyuan-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 409000,
+      "taxSharePct": 88.3,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 463000,
+      "budgetExpenditureWan": 456000
+    },
+    {
+      "code": 430211,
+      "year": 2024,
+      "source": "zhuzhou-tianyuan-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 353000,
+      "taxGrowthPct": -13.5,
+      "taxSharePct": 84.2,
+      "note": "预算收入总量与湖南统计年鉴天元区地方收入419800万元按公报精度一致。2025年同系列公报明确这一序列为地方一般公共预算收入。",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 420000,
+      "nonTaxRevenueWan": 66000,
+      "budgetExpenditureWan": 407000
+    },
+    {
+      "code": 430211,
+      "year": 2025,
+      "source": "zhuzhou-tianyuan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 366000,
+      "taxGrowthPct": 3.5,
+      "taxSharePct": 83.7,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 437000,
+      "nonTaxRevenueWan": 71000,
+      "budgetExpenditureWan": 496000
+    },
+    {
+      "code": 430212,
+      "year": 2023,
+      "source": "zhuzhou-lukou-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 64000,
+      "taxGrowthPct": -18.5,
+      "taxSharePct": 66.2,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 96000,
+      "budgetExpenditureWan": 280000
+    },
+    {
+      "code": 430212,
+      "year": 2024,
+      "source": "zhuzhou-lukou-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 64000,
+      "taxGrowthPct": 0.9,
+      "taxSharePct": 64.9,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 99000,
+      "budgetExpenditureWan": 254000
+    },
+    {
+      "code": 430212,
+      "year": 2025,
+      "source": "zhuzhou-lukou-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 63000,
+      "taxGrowthPct": -2.2,
+      "taxSharePct": 65,
+      "roundingWan": 1000,
+      "budgetRevenueWan": 97000,
+      "budgetExpenditureWan": 293000
+    },
+    {
+      "code": 430223,
+      "year": 2023,
+      "source": "zhuzhou-youxian-statistics-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 94900,
+      "taxGrowthPct": 0.3,
+      "roundingWan": 100,
+      "budgetRevenueWan": 137500,
+      "nonTaxRevenueWan": 42600,
+      "budgetExpenditureWan": 541900
+    },
+    {
+      "code": 430223,
+      "year": 2024,
+      "source": "zhuzhou-youxian-statistics-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 80100,
+      "taxGrowthPct": -15.58,
+      "taxSharePct": 60.19,
+      "roundingWan": 100,
+      "budgetRevenueWan": 133100,
+      "nonTaxRevenueWan": 53000,
+      "budgetExpenditureWan": 529600
+    },
+    {
+      "code": 430223,
+      "year": 2025,
+      "source": "zhuzhou-youxian-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政章节，地方一般公共预算内税收",
+      "taxRevenueWan": 67100,
+      "taxGrowthPct": -16.2,
+      "roundingWan": 100,
+      "budgetRevenueWan": 122800,
+      "nonTaxRevenueWan": 55700,
+      "budgetExpenditureWan": 539100
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "liaoning-round166-lianshan-2024": {
+      "title": "连山区2024年财政总决算",
+      "publisher": "葫芦岛市连山区人民政府",
+      "url": "https://www.lianshan.gov.cn/zwgk/zwgkzdgz/czxx/czjs/jsgklswj/202509/t20250910_1217327.html"
+    },
+    "liaoning-round166-lianshan-2023": {
+      "title": "2023年决算情况及2024年上半年预算执行情况报告",
+      "publisher": "葫芦岛市连山区人民政府",
+      "url": "https://lianshan.gov.cn/zwgk/zwgkzdgz/czxx/czjs/czjsgk/czjsgk_qbj/202409/t20240919_1186393.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 211402,
+      "year": 2024,
+      "source": "liaoning-round166-lianshan-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "正文2024年财政决算，全区一般公共预算收入及收支平衡段",
+      "budgetRevenueWan": 163520,
+      "taxRevenueWan": 136068,
+      "nonTaxRevenueWan": 27452,
+      "budgetExpenditureWan": 229609,
+      "note": "政府公开正文的搜索索引分段载明全区决算数。原站访问超时，ZIP附表待复核。"
+    },
+    {
+      "code": 211402,
+      "year": 2023,
+      "source": "liaoning-round166-lianshan-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "正文2023年财政决算，全区一般公共预算收入及收支平衡段",
+      "budgetRevenueWan": 183388,
+      "taxRevenueWan": 154501,
+      "nonTaxRevenueWan": 28887,
+      "budgetExpenditureWan": 239004,
+      "note": "政府公开正文的搜索索引分段载明全区决算数。原站访问超时，ZIP附表待复核。"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "panjin-finance-2024-fiscal-execution": {
+      "title": "盘锦市2024年财政预算执行情况",
+      "publisher": "盘锦市财政局",
+      "url": "https://czj.panjin.gov.cn/2025_01/08_10/content-508554.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 211102,
+      "year": 2023,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 50897,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。",
+      "budgetExpenditureWan": 165872
+    },
+    {
+      "code": 211103,
+      "year": 2023,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 200047,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。",
+      "budgetExpenditureWan": 246777
+    },
+    {
+      "code": 211104,
+      "year": 2023,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 106630,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。辽滨经济开发区单列，保留原表区财政统计范围。",
+      "budgetExpenditureWan": 390301
+    },
+    {
+      "code": 211122,
+      "year": 2023,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 106197,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。",
+      "budgetExpenditureWan": 366180
+    },
+    {
+      "code": 211102,
+      "year": 2024,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 54054,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。",
+      "budgetExpenditureWan": 140442
+    },
+    {
+      "code": 211103,
+      "year": 2024,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 214116,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。全区财政口径税收原发布精确到0.1亿元。兴隆台区政府2024年1—12月指标：https://www.xlt.gov.cn/2025_01/22_09/content-505859.html",
+      "budgetExpenditureWan": 270250,
+      "taxRevenueWan": 171000,
+      "taxGrowthPct": -4.2,
+      "roundingWan": 1000
+    },
+    {
+      "code": 211104,
+      "year": 2024,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 113089,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。辽滨经济开发区单列，保留原表区财政统计范围。",
+      "budgetExpenditureWan": 411917
+    },
+    {
+      "code": 211122,
+      "year": 2024,
+      "source": "panjin-finance-2024-fiscal-execution",
+      "locator": "2024年全市一般公共预算收入、支出分区县变动情况图表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 124231,
+      "note": "附图本期为2024快报数，同期为2023年；区县预算收支金额按万元原值。",
+      "budgetExpenditureWan": 439902
+    }
+  ]
+}

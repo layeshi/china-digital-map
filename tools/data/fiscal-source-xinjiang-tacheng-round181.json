@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "xinjiang-round181-tacheng": {
+      "title": "塔城市2024年政府决算公开",
+      "publisher": "塔城市财政局",
+      "url": "https://www.xjtcsh.gov.cn/zfxxgk/fdzdgknr/czgk/content_7036"
+    },
+    "xinjiang-round181-tuoli": {
+      "title": "托里县2024年政府决算公开",
+      "publisher": "托里县财政局",
+      "url": "https://www.xjtl.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/czyjsgk/content_4781"
+    },
+    "xinjiang-round181-yumin": {
+      "title": "裕民县2024年政府决算公开",
+      "publisher": "裕民县财政局",
+      "url": "https://www.xjym.gov.cn/zwgk/fdzdgknr/czgk/czyjs/content_3369"
+    },
+    "xinjiang-round181-hebukesaier": {
+      "title": "和布克赛尔蒙古自治县2024年政府决算公开",
+      "publisher": "和布克赛尔蒙古自治县财政局",
+      "url": "https://www.xjhbk.gov.cn/xjhbk/csxx/202510/e1154953619149f582c4e863009caded.shtml"
+    },
+    "xinjiang-round181-wusu-2023": {
+      "title": "乌苏市2023年国民经济和社会发展统计公报",
+      "publisher": "乌苏市统计局",
+      "url": "https://www.xjws.gov.cn/zwgk/zfxxgkml/tjxx11wssrmzf/content_10167"
+    },
+    "xinjiang-round181-wusu-2024": {
+      "title": "乌苏市2024年国民经济和社会发展统计公报",
+      "publisher": "乌苏市统计局",
+      "url": "https://www.xjws.gov.cn/zwgk/zfxxgkml/tjxx11wssrmzf/content_11487"
+    }
+  },
+  "rows": [
+    {
+      "code": 654201,
+      "year": 2024,
+      "source": "xinjiang-round181-tacheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算RAR第二部分第1、2项收支表",
+      "note": "同一财政范围的地方一般公共预算收入、税收、非税及支出。",
+      "budgetRevenueWan": 70197,
+      "taxRevenueWan": 41855,
+      "nonTaxRevenueWan": 28342,
+      "budgetExpenditureWan": 297856
+    },
+    {
+      "code": 654201,
+      "year": 2023,
+      "source": "xinjiang-round181-tacheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告第四（一）",
+      "note": "按2024年决算报告同期或同比增减金额还原。决算报告第四（一）列2024金额及上年增减额。",
+      "budgetRevenueWan": 52663,
+      "taxRevenueWan": 34001,
+      "nonTaxRevenueWan": 18662,
+      "budgetExpenditureWan": 248254
+    },
+    {
+      "code": 654224,
+      "year": 2024,
+      "source": "xinjiang-round181-tuoli",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算RAR第2部分第1、2项收支表",
+      "note": "同一财政范围的地方一般公共预算收入、税收、非税及支出。",
+      "budgetRevenueWan": 40801,
+      "taxRevenueWan": 33055,
+      "nonTaxRevenueWan": 7746,
+      "budgetExpenditureWan": 202144
+    },
+    {
+      "code": 654224,
+      "year": 2023,
+      "source": "xinjiang-round181-tuoli",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告一（一）第1、2项",
+      "note": "按2024年决算报告同期或同比增减金额还原。决算报告一（一）第1、2项列2024金额及上年增减额。",
+      "budgetRevenueWan": 39569,
+      "taxRevenueWan": 22022,
+      "nonTaxRevenueWan": 17547,
+      "budgetExpenditureWan": 206625
+    },
+    {
+      "code": 654225,
+      "year": 2024,
+      "source": "xinjiang-round181-yumin",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算ZIP第二部分第1、2项收支表",
+      "note": "同一财政范围的地方一般公共预算收入、税收、非税及支出。",
+      "budgetRevenueWan": 14912,
+      "taxRevenueWan": 9694,
+      "nonTaxRevenueWan": 5218,
+      "budgetExpenditureWan": 177493
+    },
+    {
+      "code": 654225,
+      "year": 2023,
+      "source": "xinjiang-round181-yumin",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告二（二）及三",
+      "note": "按2024年决算报告同期或同比增减金额还原。决算报告二（二）及三列2024金额及上年增减额。",
+      "budgetRevenueWan": 13249,
+      "taxRevenueWan": 8527,
+      "nonTaxRevenueWan": 4722,
+      "budgetExpenditureWan": 164441
+    },
+    {
+      "code": 654226,
+      "year": 2024,
+      "source": "xinjiang-round181-hebukesaier",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算ZIP第一部分第1项报告一（一）",
+      "note": "同一财政范围的地方一般公共预算收入、税收、非税及支出。",
+      "budgetRevenueWan": 146552,
+      "taxRevenueWan": 111716,
+      "nonTaxRevenueWan": 34836,
+      "budgetExpenditureWan": 217648
+    },
+    {
+      "code": 654226,
+      "year": 2023,
+      "source": "xinjiang-round181-hebukesaier",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算ZIP第一部分第1项报告一（一）",
+      "note": "按2024年决算报告同期或同比增减金额还原。收入与非税有明确同期列，税收和支出由本年金额减报告同比增量。",
+      "budgetRevenueWan": 117513,
+      "taxRevenueWan": 104236,
+      "nonTaxRevenueWan": 13277,
+      "budgetExpenditureWan": 211084
+    },
+    {
+      "code": 654202,
+      "year": 2023,
+      "source": "xinjiang-round181-wusu-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报附件PDF第6页，八、财政和金融",
+      "note": "税额为0.01亿元精度。",
+      "budgetRevenueWan": 139200,
+      "taxRevenueWan": 79700,
+      "nonTaxRevenueWan": 59500,
+      "budgetExpenditureWan": 570600,
+      "roundingWan": 50
+    },
+    {
+      "code": 654202,
+      "year": 2024,
+      "source": "xinjiang-round181-wusu-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报附件PDF第10页，八、财政和金融",
+      "note": "税额按公报原精度保留。2024年政府决算归档需密码，暂用官方公报。",
+      "budgetRevenueWan": 163100,
+      "taxRevenueWan": 83000,
+      "nonTaxRevenueWan": 80100,
+      "budgetExpenditureWan": 602100,
+      "roundingWan": 500
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "heilongjiang-round99-aimin": {
+      "title": "2024年牡丹江市爱民区政府财政决算",
+      "publisher": "爱民区财政局",
+      "url": "https://aimin.gov.cn/mdjamqrmzf/c102557/202510/c03_1022071.shtml"
+    },
+    "heilongjiang-round99-xian": {
+      "title": "2024年牡丹江市西安区政府财政决算",
+      "publisher": "西安区财政局",
+      "url": "https://www.mdjxa.gov.cn/mdjxaqrmzf/c104968/202509/c03_1018435.shtml"
+    },
+    "heilongjiang-round99-dongning": {
+      "title": "2024年牡丹江市东宁市政府财政决算",
+      "publisher": "东宁市财政局",
+      "url": "https://dongning.gov.cn/mdjdnsrmzf/c104835/202511/c03_1025563.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231004,
+      "year": 2024,
+      "source": "heilongjiang-round99-aimin",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "财政决算 PDF 表2.3第12–13页、2.4第14–15页，决算数列",
+      "budgetRevenueWan": 15012,
+      "taxRevenueWan": 13292,
+      "nonTaxRevenueWan": 1720,
+      "budgetExpenditureWan": 50468,
+      "note": "报告称全区，收支与决算表一致；报告标注草案，最终批复待核。"
+    },
+    {
+      "code": 231005,
+      "year": 2024,
+      "source": "heilongjiang-round99-xian",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "政府财政决算附件 DOCX 表2.3、2.4，决算数列及报告",
+      "budgetRevenueWan": 19726,
+      "taxRevenueWan": 17861,
+      "nonTaxRevenueWan": 1865,
+      "budgetExpenditureWan": 72765,
+      "note": "报告称全区，四项与决算表一致；报告标注草案，最终批复待核。"
+    },
+    {
+      "code": 231086,
+      "year": 2024,
+      "source": "heilongjiang-round99-dongning",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，PDF第22、23页，决算数列",
+      "budgetRevenueWan": 31361,
+      "taxRevenueWan": 18413,
+      "nonTaxRevenueWan": 12948,
+      "budgetExpenditureWan": 349227,
+      "note": "报告所列全市预算收入及决算表收入支出一致。"
+    }
+  ]
+}

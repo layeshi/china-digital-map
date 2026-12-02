@@ -1,0 +1,280 @@
+{
+  "sources": {
+    "nanchong-yearbook-2024-8-2-8-3": {
+      "title": "南充统计年鉴 2024",
+      "publisher": "南充市统计局",
+      "url": "https://www.nanchong.gov.cn/zwgk/sjfb/tjnj/202504/P020261103380304629277.zip"
+    },
+    "nanchong-yearbook-2025-8-2-8-3": {
+      "title": "南充统计年鉴 2025",
+      "publisher": "南充市统计局",
+      "url": "https://www.nanchong.gov.cn/zwgk/sjfb/tjnj/202605/P020260519336936861625.zip"
+    }
+  },
+  "rows": [
+    {
+      "code": 511300,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，全市",
+      "budgetRevenueWan": 1101962,
+      "taxRevenueWan": 552173,
+      "nonTaxRevenueWan": 549789,
+      "budgetExpenditureWan": 5564951
+    },
+    {
+      "code": 511300,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "第八章财政和金融，表 8-2、8-3，市本级",
+      "budgetRevenueWan": 248627,
+      "taxRevenueWan": 152997,
+      "nonTaxRevenueWan": 95630,
+      "budgetExpenditureWan": 1113385
+    },
+    {
+      "code": 511302,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，顺庆区",
+      "budgetRevenueWan": 158178,
+      "taxRevenueWan": 73208,
+      "nonTaxRevenueWan": 84970,
+      "budgetExpenditureWan": 504346
+    },
+    {
+      "code": 511303,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，高坪区",
+      "budgetRevenueWan": 78700,
+      "taxRevenueWan": 47619,
+      "nonTaxRevenueWan": 31081,
+      "budgetExpenditureWan": 398169
+    },
+    {
+      "code": 511304,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，嘉陵区",
+      "budgetRevenueWan": 88380,
+      "taxRevenueWan": 32324,
+      "nonTaxRevenueWan": 56056,
+      "budgetExpenditureWan": 408756
+    },
+    {
+      "code": 511321,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，南部县",
+      "budgetRevenueWan": 100897,
+      "taxRevenueWan": 40951,
+      "nonTaxRevenueWan": 59946,
+      "budgetExpenditureWan": 549778
+    },
+    {
+      "code": 511322,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，营山县",
+      "budgetRevenueWan": 91758,
+      "taxRevenueWan": 31336,
+      "nonTaxRevenueWan": 60422,
+      "budgetExpenditureWan": 548600
+    },
+    {
+      "code": 511323,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，蓬安县",
+      "budgetRevenueWan": 71726,
+      "taxRevenueWan": 37379,
+      "nonTaxRevenueWan": 34347,
+      "budgetExpenditureWan": 415224
+    },
+    {
+      "code": 511324,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，仪陇县",
+      "budgetRevenueWan": 86292,
+      "taxRevenueWan": 43117,
+      "nonTaxRevenueWan": 43175,
+      "budgetExpenditureWan": 667537
+    },
+    {
+      "code": 511325,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，西充县",
+      "budgetRevenueWan": 71914,
+      "taxRevenueWan": 34332,
+      "nonTaxRevenueWan": 37582,
+      "budgetExpenditureWan": 420091
+    },
+    {
+      "code": 511381,
+      "year": 2023,
+      "source": "nanchong-yearbook-2024-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，阆中市",
+      "budgetRevenueWan": 105523,
+      "taxRevenueWan": 59065,
+      "nonTaxRevenueWan": 46458,
+      "budgetExpenditureWan": 527322
+    },
+    {
+      "code": 511300,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，全市",
+      "budgetRevenueWan": 1157254,
+      "taxRevenueWan": 582504,
+      "nonTaxRevenueWan": 574750,
+      "budgetExpenditureWan": 5905875
+    },
+    {
+      "code": 511300,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "第八章财政和金融，表 8-2、8-3，市本级",
+      "budgetRevenueWan": 270344,
+      "taxRevenueWan": 160173,
+      "nonTaxRevenueWan": 110171,
+      "budgetExpenditureWan": 1174075
+    },
+    {
+      "code": 511302,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，顺庆区",
+      "budgetRevenueWan": 160584,
+      "taxRevenueWan": 75352,
+      "nonTaxRevenueWan": 85232,
+      "budgetExpenditureWan": 486929
+    },
+    {
+      "code": 511303,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，高坪区",
+      "budgetRevenueWan": 76111,
+      "taxRevenueWan": 48508,
+      "nonTaxRevenueWan": 27603,
+      "budgetExpenditureWan": 399159
+    },
+    {
+      "code": 511304,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，嘉陵区",
+      "budgetRevenueWan": 92249,
+      "taxRevenueWan": 35225,
+      "nonTaxRevenueWan": 57024,
+      "budgetExpenditureWan": 462116
+    },
+    {
+      "code": 511321,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，南部县",
+      "budgetRevenueWan": 107622,
+      "taxRevenueWan": 45159,
+      "nonTaxRevenueWan": 62463,
+      "budgetExpenditureWan": 685553
+    },
+    {
+      "code": 511322,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，营山县",
+      "budgetRevenueWan": 100189,
+      "taxRevenueWan": 45117,
+      "nonTaxRevenueWan": 55072,
+      "budgetExpenditureWan": 570711
+    },
+    {
+      "code": 511323,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，蓬安县",
+      "budgetRevenueWan": 76803,
+      "taxRevenueWan": 37432,
+      "nonTaxRevenueWan": 39371,
+      "budgetExpenditureWan": 420215
+    },
+    {
+      "code": 511324,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，仪陇县",
+      "budgetRevenueWan": 105568,
+      "taxRevenueWan": 46797,
+      "nonTaxRevenueWan": 58771,
+      "budgetExpenditureWan": 671187
+    },
+    {
+      "code": 511325,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，西充县",
+      "budgetRevenueWan": 57111,
+      "taxRevenueWan": 28327,
+      "nonTaxRevenueWan": 28784,
+      "budgetExpenditureWan": 435383
+    },
+    {
+      "code": 511381,
+      "year": 2024,
+      "source": "nanchong-yearbook-2025-8-2-8-3",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "第八章财政和金融，表 8-2、8-3，阆中市",
+      "budgetRevenueWan": 109429,
+      "taxRevenueWan": 59326,
+      "nonTaxRevenueWan": 50103,
+      "budgetExpenditureWan": 584366
+    }
+  ]
+}

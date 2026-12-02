@@ -1,0 +1,325 @@
+{
+  "sources": {
+    "sichuan-round215-xc23": {
+      "url": "https://www.xichang.gov.cn/ztzl_15908/czyjsjsgjfgk_16120/sbj_16121/202411/t20241114_2754628.html",
+      "publisher": "西昌市财政局",
+      "title": "西昌市2023年财政决算"
+    },
+    "sichuan-round215-xc24": {
+      "url": "https://www.xichang.gov.cn/ztzl_15908/czyjsjsgjfgk_16120/sbj_16121/202511/t20251105_2902735.html",
+      "publisher": "西昌市财政局",
+      "title": "西昌市2024年财政决算"
+    },
+    "sichuan-round215-xc25": {
+      "url": "https://www.xichang.gov.cn/ztzl_15908/czyjsjsgjfgk_16120/sbj_16121/202609/t20260930_3023373.html",
+      "publisher": "西昌市财政局",
+      "title": "西昌市2025年财政决算"
+    },
+    "sichuan-round215-hl23e": {
+      "url": "https://www.huili.gov.cn/xxgk/zdxxgk/csxx/czyjsgk/xbjys/202404/t20240415_2664181.html",
+      "publisher": "会理市财政局",
+      "title": "会理市2023年预算执行情况和2024年预算草案的报告和相关表格"
+    },
+    "sichuan-round215-hl24e": {
+      "url": "https://www.huili.gov.cn/xxgk/zdxxgk/csxx/czyjsgk/xbjys/202503/t20250303_2801446.html",
+      "publisher": "会理市财政局",
+      "title": "会理市2024年预算执行情况和2025年预算草案的报告和相关表格"
+    },
+    "sichuan-round215-hl25e": {
+      "url": "https://www.huili.gov.cn/xxgk/zdxxgk/csxx/czyjsgk/xbjys/202604/t20260429_2977379.html",
+      "publisher": "会理市财政局",
+      "title": "会理市2025年预算执行情况和2026年预算草案的报告和相关表格"
+    },
+    "sichuan-round215-yy23": {
+      "url": "https://www.yanyuan.gov.cn/zfxxgk/zfxxgknr/zdlyxxgk/czxx/czyjsbg/202409/t20240914_2728344.html",
+      "publisher": "盐源县财政局",
+      "title": "盐源县2023年财政决算"
+    },
+    "sichuan-round215-yy24": {
+      "url": "https://www.yanyuan.gov.cn/zt/czyjsgk/xbjyjs/202509/t20250912_2880201.html",
+      "publisher": "盐源县财政局",
+      "title": "盐源县2024年财政决算"
+    },
+    "sichuan-round215-yy25": {
+      "url": "https://www.yanyuan.gov.cn/zt/czyjsgk/xbjyjs/202609/t20260904_3014151.html",
+      "publisher": "盐源县财政局",
+      "title": "盐源县2025年财政决算"
+    },
+    "sichuan-round215-bt23": {
+      "url": "https://www.bt.gov.cn/zfxxgk/zfxxgknr/czyjsgk_1/xbjyjs/202503/t20250327_2811615.html",
+      "publisher": "布拖县财政局",
+      "title": "布拖县2023年财政决算"
+    },
+    "sichuan-round215-bt24e": {
+      "url": "https://www.bt.gov.cn/zfxxgk/zfxxgknr/czyjsgk_1/xbjyjs/202503/t20250320_2808268.html",
+      "publisher": "布拖县财政局",
+      "title": "布拖县2024年财政预算执行情况和2025年财政预算草案的报告"
+    },
+    "sichuan-round215-bt25": {
+      "url": "https://www.bt.gov.cn/zfxxgk/zfxxgknr/czyjsgk_1/xbjyjs/202609/t20260916_3016999.html",
+      "publisher": "布拖县财政局",
+      "title": "布拖县2025年财政决算"
+    },
+    "sichuan-round215-xz23": {
+      "url": "https://www.scxd.gov.cn/ztzl/yjsgk/xbj/202409/t20240914_2728600.html",
+      "publisher": "喜德县财政局",
+      "title": "喜德县2023年财政决算"
+    },
+    "sichuan-round215-xz24": {
+      "url": "https://www.scxd.gov.cn/ztzl/yjsgk/xbj/202509/t20250919_2883362.html",
+      "publisher": "喜德县财政局",
+      "title": "喜德县2024年财政决算"
+    },
+    "sichuan-round215-xz25": {
+      "url": "https://www.scxd.gov.cn/ztzl/yjsgk/xbj/202609/t20260917_3017712.html",
+      "publisher": "喜德县财政局",
+      "title": "喜德县2025年财政决算"
+    },
+    "sichuan-round215-gl24": {
+      "url": "https://www.ganluo.gov.cn/zfxxgk/zfxxgknr/czjzjsj/xbjjs/202510/t20251023_2897371.html",
+      "publisher": "甘洛县财政局",
+      "title": "甘洛县2024年度县本级财政决算情况及工作簿"
+    },
+    "sichuan-round215-gl25": {
+      "url": "https://www.ganluo.gov.cn/zfxxgk/zfxxgknr/czjzjsj/xbjjs/202609/t20260923_3020562.html",
+      "publisher": "甘洛县财政局",
+      "title": "甘洛县2025年度县本级财政决算情况及工作簿"
+    }
+  },
+  "rows": [
+    {
+      "code": 513401,
+      "year": 2023,
+      "source": "sichuan-round215-xc23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市财政总决算公开附表的一般公共预算收入、支出表",
+      "note": "取全市一般公共预算决算金额。市本级对应表同额，公报另列财政支出合计。",
+      "budgetRevenueWan": 651215,
+      "taxRevenueWan": 393181,
+      "nonTaxRevenueWan": 258034,
+      "budgetExpenditureWan": 890222
+    },
+    {
+      "code": 513401,
+      "year": 2024,
+      "source": "sichuan-round215-xc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市财政总决算公开附表的一般公共预算收入、支出表",
+      "note": "取全市一般公共预算决算金额。市本级对应表同额，公报另列财政支出合计。",
+      "budgetRevenueWan": 700027,
+      "taxRevenueWan": 366088,
+      "nonTaxRevenueWan": 333939,
+      "budgetExpenditureWan": 1008101
+    },
+    {
+      "code": 513401,
+      "year": 2025,
+      "source": "sichuan-round215-xc25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市财政总决算公开附表的一般公共预算收入、支出表",
+      "note": "取全市一般公共预算决算金额。市本级对应表同额，公报另列财政支出合计。",
+      "budgetRevenueWan": 713000,
+      "taxRevenueWan": 359814,
+      "nonTaxRevenueWan": 353186,
+      "budgetExpenditureWan": 1076455
+    },
+    {
+      "code": 513425,
+      "year": 2023,
+      "source": "sichuan-round215-hl23e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算公开ZIP当年一般公共预算收入、支出执行表，本年执行数",
+      "note": "按图志会理市实体代码513425对接会理市决算统计范围。采用全市全年执行。",
+      "budgetRevenueWan": 132021,
+      "taxRevenueWan": 98327,
+      "nonTaxRevenueWan": 33694,
+      "budgetExpenditureWan": 395552
+    },
+    {
+      "code": 513425,
+      "year": 2024,
+      "source": "sichuan-round215-hl24e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算公开ZIP当年一般公共预算收入、支出执行表，本年执行数",
+      "note": "按图志会理市实体代码513425对接会理市决算统计范围。采用全市全年执行。2025年执行附表的2024对照税、非税和支出分别差1万元，采用2024年当年执行表。",
+      "budgetRevenueWan": 145643,
+      "taxRevenueWan": 116302,
+      "nonTaxRevenueWan": 29341,
+      "budgetExpenditureWan": 442369
+    },
+    {
+      "code": 513425,
+      "year": 2025,
+      "source": "sichuan-round215-hl25e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算公开ZIP当年一般公共预算收入、支出执行表，本年执行数",
+      "note": "按图志会理市实体代码513425对接会理市决算统计范围。采用全市全年执行。",
+      "budgetRevenueWan": 153268,
+      "taxRevenueWan": 117771,
+      "nonTaxRevenueWan": 35497,
+      "budgetExpenditureWan": 403071
+    },
+    {
+      "code": 513423,
+      "year": 2023,
+      "source": "sichuan-round215-yy23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全年财政决算工作簿表1、2及报告第一部分",
+      "note": "采用全县地方一般公共预算税收。报告另有按征收部门分类的金额。",
+      "budgetRevenueWan": 127626,
+      "taxRevenueWan": 82411,
+      "nonTaxRevenueWan": 45215,
+      "budgetExpenditureWan": 423442
+    },
+    {
+      "code": 513423,
+      "year": 2024,
+      "source": "sichuan-round215-yy24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全年财政决算工作簿表1、2及报告第一部分",
+      "note": "采用全县地方一般公共预算税收。报告另有按征收部门分类的金额。",
+      "budgetRevenueWan": 156341,
+      "taxRevenueWan": 116030,
+      "nonTaxRevenueWan": 40311,
+      "budgetExpenditureWan": 471323
+    },
+    {
+      "code": 513423,
+      "year": 2025,
+      "source": "sichuan-round215-yy25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全年财政决算工作簿表1、2及报告第一部分",
+      "note": "采用全县地方一般公共预算税收。报告另有按征收部门分类的金额。",
+      "budgetRevenueWan": 163549,
+      "taxRevenueWan": 122399,
+      "nonTaxRevenueWan": 41150,
+      "budgetExpenditureWan": 518751
+    },
+    {
+      "code": 513429,
+      "year": 2023,
+      "source": "sichuan-round215-bt23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "县本级财政决算报告第一部分全县一般公共预算",
+      "note": "取同年全辖地方一般公共预算收支。",
+      "budgetRevenueWan": 20482,
+      "taxRevenueWan": 9711,
+      "nonTaxRevenueWan": 10771,
+      "budgetExpenditureWan": 300412
+    },
+    {
+      "code": 513429,
+      "year": 2024,
+      "source": "sichuan-round215-bt24e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县财政预算执行报告第一部分一般公共预算收入、支出段",
+      "note": "采用全县全年执行数，县级政府决算原表待查。",
+      "budgetRevenueWan": 22931,
+      "taxRevenueWan": 11136,
+      "nonTaxRevenueWan": 11795,
+      "budgetExpenditureWan": 350117
+    },
+    {
+      "code": 513429,
+      "year": 2025,
+      "source": "sichuan-round215-bt25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿L01、L02录入表",
+      "note": "采用正式附表。报告中的税收和非税分项分别相差1万元，收入及支出相同。",
+      "budgetRevenueWan": 25652,
+      "taxRevenueWan": 9817,
+      "nonTaxRevenueWan": 15835,
+      "budgetExpenditureWan": 325202
+    },
+    {
+      "code": 513432,
+      "year": 2023,
+      "source": "sichuan-round215-xz23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿01一般收入、03一般支出",
+      "note": "全县表与县本级表四项同值，取全县表。",
+      "budgetRevenueWan": 15963,
+      "taxRevenueWan": 10140,
+      "nonTaxRevenueWan": 5823,
+      "budgetExpenditureWan": 261982
+    },
+    {
+      "code": 513432,
+      "year": 2024,
+      "source": "sichuan-round215-xz24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿01一般收入、03一般支出",
+      "note": "全县表与县本级表四项同值，取全县表。",
+      "budgetRevenueWan": 19175,
+      "taxRevenueWan": 9836,
+      "nonTaxRevenueWan": 9339,
+      "budgetExpenditureWan": 285603
+    },
+    {
+      "code": 513432,
+      "year": 2025,
+      "source": "sichuan-round215-xz25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿01一般收入、03一般支出",
+      "note": "全县表与县本级表四项同值，取全县表。",
+      "budgetRevenueWan": 21268,
+      "taxRevenueWan": 8982,
+      "nonTaxRevenueWan": 12286,
+      "budgetExpenditureWan": 292518
+    },
+    {
+      "code": 513435,
+      "year": 2023,
+      "source": "sichuan-round215-gl24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2024年公开表表1的I5、I22、I32和表2的H31，明确上年执行数",
+      "note": "取2023年上年执行数列的金额，收入及支出与2024年决算报告明列的上年差额核对一致。",
+      "budgetRevenueWan": 33364,
+      "taxRevenueWan": 24761,
+      "nonTaxRevenueWan": 8603,
+      "budgetExpenditureWan": 278056
+    },
+    {
+      "code": 513435,
+      "year": 2024,
+      "source": "sichuan-round215-gl24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿表1、2的D列当年决算",
+      "note": "报告第一部分明确全县财政决算，工作簿全县和县本级金额一致。",
+      "budgetRevenueWan": 40353,
+      "taxRevenueWan": 26560,
+      "nonTaxRevenueWan": 13793,
+      "budgetExpenditureWan": 297070
+    },
+    {
+      "code": 513435,
+      "year": 2025,
+      "source": "sichuan-round215-gl25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开工作簿表1、2的D列当年决算",
+      "note": "报告第一部分明确全县财政决算，工作簿全县和县本级金额一致。",
+      "budgetRevenueWan": 48097,
+      "taxRevenueWan": 26709,
+      "nonTaxRevenueWan": 21388,
+      "budgetExpenditureWan": 317809
+    }
+  ]
+}

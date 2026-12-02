@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round47-dingxing": {
+      "title": "定兴县2024年财政总决算公开",
+      "publisher": "定兴县财政局",
+      "url": "https://www.dingxing.gov.cn/czyscon-394-44465.html"
+    },
+    "hebei-round47-boye": {
+      "title": "博野县2024年度财政决算公开",
+      "publisher": "博野县财政局",
+      "url": "https://www.boye.gov.cn/czyscon-1103-273615.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130626,
+      "year": 2024,
+      "source": "hebei-round47-dingxing",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《定兴县2024年财政总决算公开报表》§1、§2，决算数列，PDF第5–7页",
+      "budgetRevenueWan": 107442,
+      "taxRevenueWan": 64309,
+      "nonTaxRevenueWan": 43133,
+      "budgetExpenditureWan": 541410,
+      "note": "采用县政府公开的县级决算；收入和支出与河北统计年鉴县独立行一致。"
+    },
+    {
+      "code": 130637,
+      "year": 2024,
+      "source": "hebei-round47-boye",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《博野县2024年度财政决算公开》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 39154,
+      "taxRevenueWan": 18514,
+      "nonTaxRevenueWan": 20640,
+      "budgetExpenditureWan": 209145,
+      "note": "采用县政府公开的县级决算；收入和支出与河北统计年鉴县独立行一致。"
+    }
+  ]
+}

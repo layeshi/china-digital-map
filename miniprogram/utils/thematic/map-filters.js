@@ -1,23 +1,24 @@
 'use strict';
 
+const { nationalHeadlines } = require('../regional-core');
 const defaultRegistry = require('../indicator-registry');
 const { formatGrowth, indicatorValue } = require('../format');
 const { employmentGroups, employmentShare, historicalPopulationGrowth } = require('../region-store');
 
 const headlines = [
-  ['population','大陆人口 · 2020','14.12 亿','#a8bd72'],
-  ['economy','国内生产总值 · 2024','134.81 万亿元','#e2bc69'],
-  ['agricultureJobs','农业就业','','#b9d077'],
-  ['manufacturing','制造业就业','','#ed9d63'],
-  ['knowledgeJobs','知识服务就业','','#82cbe9']
+  ['population','#a8bd72'],
+  ['economy','#e2bc69'],
+  ['agricultureJobs','#b9d077','农业就业'],
+  ['manufacturing','#ed9d63','制造业就业'],
+  ['knowledgeJobs','#82cbe9','知识服务就业']
 ];
 
 function getNationalIndicators(store) {
   const {nationalIndustry,sample}=store.censusProfile??{};
-  return [...headlines.map(([id,label,total,color])=>({
-    id,label,color,value:total || indicatorValue(employmentShare(nationalIndustry,sample,employmentGroups[id]),
+  return [...headlines.map(([id,color,label])=>({
+    id,label:nationalHeadlines[id]?.label??label,color,value:nationalHeadlines[id]?.value?? indicatorValue(employmentShare(nationalIndustry,sample,employmentGroups[id]),
       store.registry.indicatorSpecs[id],true)
-  })),{ id:'provinces',label:'省级地区',value:'34',color:'#c4b9d8' }];
+  })),{ id:'provinces',label:'省级地区',value:String(store.byLevel.get('province').length),color:'#c4b9d8' }];
 }
 
 function buildNationalReport(store,key,reportState={}) {
@@ -28,8 +29,8 @@ function buildNationalReport(store,key,reportState={}) {
   const pool=store.byLevel.get(scope)??[];
   const growth=key==='population'&&reportState.mode==='growth';
   const employment=Boolean(employmentGroups[key]);
-  const source=employment ? registry.atlasSources.census : key==='population' ? registry.atlasSources.provincialPopulation :
-    {name:'国家统计局 GDP 最终核实公告',url:'https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html'};
+  const published=nationalHeadlines[key];
+  const source=registry.atlasSources[published?.source??'census'];
   const values=pool.map(region=>({ region,value:growth ? historicalPopulationGrowth(region) : region.metrics[spec.property] }))
     .filter(row=>Number.isFinite(row.value)).sort((a,b)=>b.value-a.value||a.region.id-b.region.id);
   const maximum=Math.max(1e-12,...values.map(item=>Math.abs(item.value)));
@@ -39,7 +40,7 @@ function buildNationalReport(store,key,reportState={}) {
   const bottom=values.slice(-3).reverse();
   return { key,title:spec.name,total:headline.value,color:headline.color,scope,mode:growth?'growth':'size',
     canGrow:key==='population',advisor:key==='population'?'people':'economy',
-    year:employment?'2020 年七普长表 · 全国有行业记录的就业样本':key==='population'?'2020 年 · 中国大陆':'2024 年 · 全国最终核实',
+    year:published?.period??'2020 年七普长表 · 全国有行业记录的就业样本',
     note:employment?registry.indicatorNotes[key]:'',
     coverage:(growth?'2010–2020 年 · 两期均有记录':registry.indicatorYear(spec,scope))+' · 有数据 '+values.length+' / '+pool.length+' 个',
     loading:Boolean(reportState.loading),error:Boolean(reportState.error),

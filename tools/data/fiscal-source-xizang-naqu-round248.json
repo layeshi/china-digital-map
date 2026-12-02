@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "xizang-round248-sn23": {
+      "url": "http://www.nqsnq.gov.cn/nqsnq/czzj/202412/87a8ae383c2c48a1ba435c959e6d3d89.shtml",
+      "publisher": "色尼区人民政府",
+      "title": "色尼区2023年政府财政决算公开"
+    },
+    "xizang-round248-sn24": {
+      "url": "http://www.nqsnq.gov.cn/nqsnq/czzj/202510/762f14309b124138b55babd5eceb1953.shtml",
+      "publisher": "色尼区人民政府",
+      "title": "色尼区2024年政府财政决算公开"
+    },
+    "xizang-round248-sn25": {
+      "url": "http://www.nqsnq.gov.cn/nqsnq/czzj/202611/c93a92e97cd64c52a2a539c53dd115da.shtml",
+      "publisher": "色尼区人民政府",
+      "title": "色尼区2025年政府财政决算公开"
+    },
+    "xizang-round248-br25": {
+      "url": "http://www.nqbrx.gov.cn/nqbrx/czzj/202609/7a2239a1c0d948209a7fc0f62480e493.shtml",
+      "publisher": "比如县人民政府",
+      "title": "关于公开2025年比如县本级财政决算的说明"
+    },
+    "xizang-round248-sx24": {
+      "url": "http://www.nqsx.gov.cn/nqsx/tggs/202604/149da138a232460fa0948cc3293adbe1.shtml",
+      "publisher": "索县人民政府",
+      "title": "索县2024年政府财政决算公开"
+    },
+    "xizang-round248-sz24": {
+      "url": "http://www.nqszx.gov.cn/nqszx/czzj/202601/f2ad3cb7ef284661ab90df414ad056cd.shtml",
+      "publisher": "申扎县人民政府",
+      "title": "关于申扎县本级2024年本级财政决算的报告"
+    },
+    "xizang-round248-sz25b": {
+      "url": "http://www.nqszx.gov.cn/nqszx/czzj/202602/d0e4dad85c584c3e8bc6dba89bea291b.shtml",
+      "publisher": "申扎县人民政府",
+      "title": "申扎县2025年财政预算执行情况与2026年财政预算草案的报告"
+    },
+    "xizang-round248-sh25r": {
+      "url": "http://www.nqshx.gov.cn/nqshx/czzj/202611/1f2ce226d2da4a3b97209b66c2077fbb.shtml",
+      "publisher": "双湖县人民政府",
+      "title": "双湖县人民政府关于双湖县2025年本级财政决算（草案）的报告"
+    },
+    "xizang-round248-sh25": {
+      "url": "http://www.nqshx.gov.cn/nqshx/czzj/202611/ae786fc955c64067b90c2cfc8b6cef7a.shtml",
+      "publisher": "双湖县人民政府",
+      "title": "2025年度双湖县一般公共预算收支决算总表"
+    }
+  },
+  "rows": [
+    {
+      "code": 540602,
+      "year": 2023,
+      "source": "xizang-round248-sn23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算正文一般公共预算收入段及同页工作簿L02一般公共预算支出",
+      "note": "区财政范围，收入分项取报告至0.01万元，支出工作簿为整数万元。",
+      "budgetRevenueWan": 11363.28,
+      "taxRevenueWan": 7350.31,
+      "nonTaxRevenueWan": 4012.97,
+      "budgetExpenditureWan": 292911
+    },
+    {
+      "code": 540602,
+      "year": 2024,
+      "source": "xizang-round248-sn24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《色尼区2024年决算报告》第一部分（一），与财政总决算工作簿L01、L02核对",
+      "note": "区本级地方一般公共预算收支。取报告至0.01万元，工作簿为整数万元。报告非税同比与数值不符，采用两年各自原值。",
+      "budgetRevenueWan": 16789.69,
+      "taxRevenueWan": 9602.56,
+      "nonTaxRevenueWan": 7187.13,
+      "budgetExpenditureWan": 367193.19
+    },
+    {
+      "code": 540602,
+      "year": 2025,
+      "source": "xizang-round248-sn25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《色尼区2025年本级决算报告》第一部分（一），与财政总决算工作簿J01、J08核对",
+      "note": "区本级一般公共预算收入和支出，报告数四舍五入至万元与工作簿相符。",
+      "budgetRevenueWan": 17933.81,
+      "taxRevenueWan": 10055.72,
+      "nonTaxRevenueWan": 7878.09,
+      "budgetExpenditureWan": 384505.61
+    },
+    {
+      "code": 540622,
+      "year": 2025,
+      "source": "xizang-round248-br25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《比如县2025年县本级财政决算报告》第一部分一般公共预算收支",
+      "note": "采用县本级当年决算同节数据。2024年税收对照只有同比百分比，留缺。",
+      "budgetRevenueWan": 10416.92,
+      "taxRevenueWan": 2656.84,
+      "nonTaxRevenueWan": 7760.08,
+      "budgetExpenditureWan": 288221.54
+    },
+    {
+      "code": 540624,
+      "year": 2024,
+      "source": "xizang-round248-sx24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿录入01、02表，决算数列",
+      "note": "县政府另发的2024年财政决算报告第一部分全口径收入、税收、非税和支出均与工作簿相符。",
+      "budgetRevenueWan": 7141,
+      "taxRevenueWan": 2129,
+      "nonTaxRevenueWan": 5012,
+      "budgetExpenditureWan": 214971
+    },
+    {
+      "code": 540625,
+      "year": 2024,
+      "source": "xizang-round248-sz24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政总决算工作簿录入01、02表，决算数列",
+      "note": "按县财政决算范围。政府报告列明本级一般公共预算收入，支出与工作簿相符。",
+      "budgetRevenueWan": 4829,
+      "taxRevenueWan": 1283,
+      "nonTaxRevenueWan": 3546,
+      "budgetExpenditureWan": 176505
+    },
+    {
+      "code": 540625,
+      "year": 2025,
+      "source": "xizang-round248-sz25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "全年预算执行报告第一部分（一）和财政重点工作收入分项",
+      "note": "政府公开2025年执行实绩。本级收入和同范围支出均采用同一报告。",
+      "budgetRevenueWan": 4305.1,
+      "taxRevenueWan": 1114.9,
+      "nonTaxRevenueWan": 3190.2,
+      "budgetExpenditureWan": 152910.72
+    },
+    {
+      "code": 540630,
+      "year": 2024,
+      "source": "xizang-round248-sh25r",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2025年政府决算报告第一部分，明列上年收入合计及税收、非税、支出的同比绝对增减额",
+      "note": "上年税收为1046减718，非税为1279加1111，与报告明列上年收入2718一致。2025年全县支出94557，同比减少2600。待核2024年原表。",
+      "budgetRevenueWan": 2718,
+      "taxRevenueWan": 328,
+      "nonTaxRevenueWan": 2390,
+      "budgetExpenditureWan": 97157
+    },
+    {
+      "code": 540630,
+      "year": 2025,
+      "source": "xizang-round248-sh25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "网页内一般公共预算收支决算01、08表，决算数合计列",
+      "note": "县级列与合计相同，和同年度公开财政决算报告的全县金额相符。",
+      "budgetRevenueWan": 2325,
+      "taxRevenueWan": 1046,
+      "nonTaxRevenueWan": 1279,
+      "budgetExpenditureWan": 94557
+    }
+  ]
+}

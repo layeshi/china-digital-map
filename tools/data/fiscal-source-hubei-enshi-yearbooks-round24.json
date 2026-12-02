@@ -1,0 +1,282 @@
+{
+  "sources": {
+    "hubei-enshi-yearbooks-enshizhou2024-round24": {
+      "title": "2024年恩施州统计年鉴",
+      "publisher": "恩施州统计局",
+      "url": "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/gsztj/ess/202504/P020250422445464779917.pdf"
+    },
+    "hubei-enshi-yearbooks-enshizhou2025-round24": {
+      "title": "2025年恩施州统计年鉴",
+      "publisher": "恩施州统计局",
+      "url": "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/gsztj/ess/202604/P020260421391547770013.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 422800,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 930692,
+      "taxRevenueWan": 606283,
+      "nonTaxRevenueWan": 324409,
+      "budgetExpenditureWan": 4729968
+    },
+    {
+      "code": 422801,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 272050,
+      "taxRevenueWan": 166384,
+      "nonTaxRevenueWan": 105666,
+      "budgetExpenditureWan": 957082,
+      "note": "恩施市与高新区分列加总。年鉴表1-3明确将高新区计入恩施市财政数据。"
+    },
+    {
+      "code": 422802,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 150126,
+      "taxRevenueWan": 100121,
+      "nonTaxRevenueWan": 50005,
+      "budgetExpenditureWan": 722331
+    },
+    {
+      "code": 422822,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 75894,
+      "taxRevenueWan": 51873,
+      "nonTaxRevenueWan": 24021,
+      "budgetExpenditureWan": 487289
+    },
+    {
+      "code": 422823,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 69166,
+      "taxRevenueWan": 43528,
+      "nonTaxRevenueWan": 25638,
+      "budgetExpenditureWan": 519895
+    },
+    {
+      "code": 422825,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 42295,
+      "taxRevenueWan": 32437,
+      "nonTaxRevenueWan": 9858,
+      "budgetExpenditureWan": 374213
+    },
+    {
+      "code": 422826,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 49192,
+      "taxRevenueWan": 33937,
+      "nonTaxRevenueWan": 15255,
+      "budgetExpenditureWan": 409796
+    },
+    {
+      "code": 422827,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 45460,
+      "taxRevenueWan": 35690,
+      "nonTaxRevenueWan": 9770,
+      "budgetExpenditureWan": 361303
+    },
+    {
+      "code": 422828,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页",
+      "budgetRevenueWan": 32788,
+      "taxRevenueWan": 23075,
+      "nonTaxRevenueWan": 9713,
+      "budgetExpenditureWan": 295560
+    },
+    {
+      "code": 422800,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页，州直",
+      "budgetRevenueWan": 193721,
+      "taxRevenueWan": 119238,
+      "nonTaxRevenueWan": 74483,
+      "budgetExpenditureWan": 602499
+    },
+    {
+      "code": 422801,
+      "year": 2023,
+      "source": "hubei-enshi-yearbooks-enshizhou2024-round24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第114—117页，恩施市列，不含单列的高新区",
+      "budgetRevenueWan": 245233,
+      "taxRevenueWan": 143135,
+      "nonTaxRevenueWan": 102098,
+      "budgetExpenditureWan": 922932
+    },
+    {
+      "code": 422800,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 1020431,
+      "taxRevenueWan": 633900,
+      "nonTaxRevenueWan": 386531,
+      "budgetExpenditureWan": 5013380
+    },
+    {
+      "code": 422801,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 277623,
+      "taxRevenueWan": 164830,
+      "nonTaxRevenueWan": 112793,
+      "budgetExpenditureWan": 909215,
+      "note": "恩施市与高新区分列加总。年鉴表1-3明确将高新区计入恩施市财政数据。"
+    },
+    {
+      "code": 422802,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 181639,
+      "taxRevenueWan": 106178,
+      "nonTaxRevenueWan": 75461,
+      "budgetExpenditureWan": 836004
+    },
+    {
+      "code": 422822,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 86963,
+      "taxRevenueWan": 53051,
+      "nonTaxRevenueWan": 33912,
+      "budgetExpenditureWan": 510402
+    },
+    {
+      "code": 422823,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 80399,
+      "taxRevenueWan": 45749,
+      "nonTaxRevenueWan": 34650,
+      "budgetExpenditureWan": 541758
+    },
+    {
+      "code": 422825,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 54601,
+      "taxRevenueWan": 36573,
+      "nonTaxRevenueWan": 18028,
+      "budgetExpenditureWan": 380280
+    },
+    {
+      "code": 422826,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 55183,
+      "taxRevenueWan": 36199,
+      "nonTaxRevenueWan": 18984,
+      "budgetExpenditureWan": 469973
+    },
+    {
+      "code": 422827,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 50669,
+      "taxRevenueWan": 40957,
+      "nonTaxRevenueWan": 9712,
+      "budgetExpenditureWan": 460548
+    },
+    {
+      "code": 422828,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页",
+      "budgetRevenueWan": 38066,
+      "taxRevenueWan": 25033,
+      "nonTaxRevenueWan": 13033,
+      "budgetExpenditureWan": 317528
+    },
+    {
+      "code": 422800,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页，州直",
+      "budgetRevenueWan": 195288,
+      "taxRevenueWan": 125330,
+      "nonTaxRevenueWan": 69958,
+      "budgetExpenditureWan": 587672
+    },
+    {
+      "code": 422801,
+      "year": 2024,
+      "source": "hubei-enshi-yearbooks-enshizhou2025-round24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表6-1续表1、2和表6-2及其续表，第116—119页，恩施市列，不含单列的高新区",
+      "budgetRevenueWan": 253659,
+      "taxRevenueWan": 143587,
+      "nonTaxRevenueWan": 110072,
+      "budgetExpenditureWan": 861527
+    }
+  ]
+}

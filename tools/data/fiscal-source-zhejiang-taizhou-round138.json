@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "zhejiang-round138-jiaojiang": {
+      "title": "台州市椒江区2024年度一般公共预算执行情况",
+      "publisher": "台州市椒江区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2432/site/attach/0/f4b82766bbdd4a909cb5d28332743e75.pdf"
+    },
+    "zhejiang-round138-wenling": {
+      "title": "温岭市2024年预算执行情况和2025年预算草案",
+      "publisher": "温岭市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2760/site/attach/0/fc9954b6549c4529b7639ae863fdd036.pdf"
+    },
+    "zhejiang-round138-dinghai23": {
+      "title": "舟山市定海区2023年一般公共预算收支执行情况",
+      "publisher": "舟山市定海区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2785/site/attach/0/43e52ecd54de4d7f9c21a3a1e34a2243.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 331002,
+      "year": 2024,
+      "source": "zhejiang-round138-jiaojiang",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "收入、支出执行表，PDF第10–11页，2024年执行数列",
+      "budgetRevenueWan": 503017,
+      "taxRevenueWan": 442411,
+      "nonTaxRevenueWan": 60606,
+      "budgetExpenditureWan": 680324,
+      "note": "报告称全区，表中收入和支出均列为本级合计；开发区与行政全辖的财政归属尚待核。"
+    },
+    {
+      "code": 331081,
+      "year": 2024,
+      "source": "zhejiang-round138-wenling",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表1、2，PDF第27、29页，2024年执行数列",
+      "budgetRevenueWan": 855670,
+      "taxRevenueWan": 744097,
+      "nonTaxRevenueWan": 111573,
+      "budgetExpenditureWan": 1196473,
+      "note": "市本级财政收入与支出配对，行政全辖财政归属待核。"
+    },
+    {
+      "code": 331081,
+      "year": 2023,
+      "source": "zhejiang-round138-wenling",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表1、2，PDF第27、29页，2023年执行数列",
+      "budgetRevenueWan": 857728,
+      "taxRevenueWan": 744955,
+      "nonTaxRevenueWan": 112773,
+      "budgetExpenditureWan": 1228471,
+      "note": "同一市本级预算表中2023年全年执行对照。"
+    },
+    {
+      "code": 330902,
+      "year": 2023,
+      "source": "zhejiang-round138-dinghai23",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "一般公共预算收入、支出执行情况，PDF第1–2页，2023年执行数列",
+      "budgetRevenueWan": 307680,
+      "taxRevenueWan": 239627,
+      "nonTaxRevenueWan": 68053,
+      "budgetExpenditureWan": 517914,
+      "note": "区本级2023年执行数；2024年仍使用另行登记的统计手册近似值，需寻找精确决算原表。"
+    }
+  ]
+}

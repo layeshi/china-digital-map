@@ -1,0 +1,366 @@
+{
+  "sources": {
+    "xizang-round242-by24": {
+      "url": "https://www.bayiqu.gov.cn/byq/c106790mt/202512/1ba3d3db8ecd44d49a65438f45621bf8.shtml",
+      "publisher": "巴宜区财政局",
+      "title": "巴宜区2024年政府财政决算公开"
+    },
+    "xizang-round242-gb24": {
+      "url": "https://www.gongbujiangda.gov.cn/gbjd/c106808gu/202511/bbdb530dc4164dfb93effc91def5e7e5.shtml",
+      "publisher": "工布江达县财政局",
+      "title": "工布江达县2024年政府财政决算公开"
+    },
+    "xizang-round242-gb25": {
+      "url": "https://www.gongbujiangda.gov.cn/gbjd/c106808guk/202611/ee6572612696471d9c090e6bdf895cb3.shtml",
+      "publisher": "工布江达县财政局",
+      "title": "工布江达县2025年政府财政决算公开"
+    },
+    "xizang-round242-ml23": {
+      "url": "https://www.milin.gov.cn/mlx/c106826m/202412/9d27e27b4aa54b638457e617b876f15d.shtml",
+      "publisher": "米林市财政局",
+      "title": "米林市2023年政府财政决算公开"
+    },
+    "xizang-round242-ml23-county": {
+      "url": "https://www.milin.gov.cn/mlx/c106826m/202412/9d27e27b4aa54b638457e617b876f15d.shtml",
+      "publisher": "米林市财政局",
+      "title": "米林市2023年政府财政决算公开"
+    },
+    "xizang-round242-ml24": {
+      "url": "https://www.milin.gov.cn/mlx/c106826mu/202511/b079b37846e34989aa1ab5a75224b236.shtml",
+      "publisher": "米林市财政局",
+      "title": "米林市2024年政府财政决算公开"
+    },
+    "xizang-round242-ml24-county": {
+      "url": "https://www.milin.gov.cn/mlx/c106826mu/202511/b079b37846e34989aa1ab5a75224b236.shtml",
+      "publisher": "米林市财政局",
+      "title": "米林市2024年政府财政决算公开"
+    },
+    "xizang-round242-lx23d": {
+      "url": "https://www.langxian.gov.cn/lx/c106841me/202411/b0b349d7460f4dcc8646c8dc7e1758e7.shtml",
+      "publisher": "朗县财政局",
+      "title": "朗县2023年政府财政决算公开"
+    },
+    "xizang-round242-lx23d-county": {
+      "url": "https://www.langxian.gov.cn/lx/c106841me/202411/b0b349d7460f4dcc8646c8dc7e1758e7.shtml",
+      "publisher": "朗县财政局",
+      "title": "朗县2023年政府财政决算公开"
+    },
+    "xizang-round242-lx24": {
+      "url": "https://www.langxian.gov.cn/lx/c106841mes/202510/e28df519e2f943e2944f0bc145d0d0ce.shtml",
+      "publisher": "朗县财政局",
+      "title": "朗县2024年政府财政决算公开"
+    },
+    "xizang-round242-lx24-county": {
+      "url": "https://www.langxian.gov.cn/lx/c106841mes/202510/e28df519e2f943e2944f0bc145d0d0ce.shtml",
+      "publisher": "朗县财政局",
+      "title": "朗县2024年政府财政决算公开"
+    },
+    "xizang-round242-lx25d": {
+      "url": "https://www.langxian.gov.cn/lx/c106841mes/202609/4f0fbc02f25c4bb6b7e307b2c9756361.shtml",
+      "publisher": "朗县财政局",
+      "title": "朗县2025年政府财政决算公开"
+    },
+    "xizang-round242-lx25d-county": {
+      "url": "https://www.langxian.gov.cn/lx/c106841mes/202609/4f0fbc02f25c4bb6b7e307b2c9756361.shtml",
+      "publisher": "朗县财政局",
+      "title": "朗县2025年政府财政决算公开"
+    },
+    "xizang-round242-mt23": {
+      "url": "https://www.motuo.gov.cn/mtx/c106847s/202411/87551335446d4af18e1cee03332510ea.shtml",
+      "publisher": "墨脱县财政局",
+      "title": "墨脱县2023年政府财政决算公开"
+    },
+    "xizang-round242-mt24": {
+      "url": "https://www.motuo.gov.cn/mtx/c106847p/202511/fe944c42bf9c4f5b8969bf7ce148b839.shtml",
+      "publisher": "墨脱县财政局",
+      "title": "墨脱县2024年政府财政决算公开"
+    },
+    "xizang-round242-mt25b": {
+      "url": "https://www.motuo.gov.cn/mtx/czys2025p/202602/6ae80e969a9d462192a58676262e28ae.shtml",
+      "publisher": "墨脱县财政局",
+      "title": "墨脱县2025年地方财政预算执行与2026年政府预算公开"
+    },
+    "xizang-round242-bm23": {
+      "url": "https://www.bomi.gov.cn/bmx/c106844ff/202410/9366e80bd110479bb3f048420c5c2c4e.shtml",
+      "publisher": "波密县财政局",
+      "title": "波密县2023年政府财政决算公开"
+    },
+    "xizang-round242-bm24": {
+      "url": "https://www.bomi.gov.cn/bmx/c106844f/202511/7e04ddd459a84da2afb6c89bff1581fe.shtml",
+      "publisher": "波密县财政局",
+      "title": "波密县2024年政府财政决算公开"
+    },
+    "xizang-round242-bm25b": {
+      "url": "https://www.bomi.gov.cn/bmx/c106843pcs/202602/ba1a4de2b9ca42dca7d4a892bba4ee45.shtml",
+      "publisher": "波密县财政局",
+      "title": "波密县2025年财政预算执行情况与2026年地方财政预算草案的报告"
+    },
+    "xizang-round242-cy24doc": {
+      "url": "https://www.chayu.gov.cn/chyx/c106850kd/202512/66a30b412dae4619bc2dc485ce6aa79e.shtml",
+      "publisher": "察隅县财政局",
+      "title": "2024年度察隅县政府决算公开报告及公开明细表"
+    }
+  },
+  "rows": [
+    {
+      "code": 540402,
+      "year": 2024,
+      "source": "xizang-round242-by24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "第七部分《一般公共预算决算情况》附表1、2，决算数列",
+      "note": "按巴宜区财政决算范围。位于巴宜区的林芝经开区实行独立财政预决算，园区本级留存部分由市财政另安排。",
+      "budgetRevenueWan": 30300,
+      "taxRevenueWan": 24517,
+      "nonTaxRevenueWan": 5783,
+      "budgetExpenditureWan": 261578
+    },
+    {
+      "code": 540421,
+      "year": 2024,
+      "source": "xizang-round242-gb24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表、一般公共预算支出决算表，决算数列",
+      "note": "采用全县一般公共预算决算，2024年本级支出附表同额。",
+      "budgetRevenueWan": 9768,
+      "taxRevenueWan": 3936,
+      "nonTaxRevenueWan": 5832,
+      "budgetExpenditureWan": 225560
+    },
+    {
+      "code": 540421,
+      "year": 2025,
+      "source": "xizang-round242-gb25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开附件1-1、1-2，决算数列，与正文第一部分交叉核对",
+      "note": "采用全县一般公共预算决算。县本级收支报告的全县支出段和附表一致。",
+      "budgetRevenueWan": 10851,
+      "taxRevenueWan": 2455,
+      "nonTaxRevenueWan": 8396,
+      "budgetExpenditureWan": 182839
+    },
+    {
+      "code": 540422,
+      "year": 2023,
+      "source": "xizang-round242-ml23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿决算01表及决算08表，决算数合计列",
+      "note": "取决算08表合计，支出含乡级；县级和合计收入同额。 财政源用现名米林市，图志对应米林县代码540422。",
+      "budgetRevenueWan": 20365,
+      "taxRevenueWan": 6535,
+      "nonTaxRevenueWan": 13830,
+      "budgetExpenditureWan": 209562
+    },
+    {
+      "code": 540422,
+      "year": 2023,
+      "source": "xizang-round242-ml23-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿决算08表，县级列",
+      "note": "采用分级表县级金额，县级收入与决算合计同额，县级支出按县级列。",
+      "budgetRevenueWan": 20365,
+      "taxRevenueWan": 6535,
+      "nonTaxRevenueWan": 13830,
+      "budgetExpenditureWan": 190180
+    },
+    {
+      "code": 540422,
+      "year": 2024,
+      "source": "xizang-round242-ml24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿决算01表及决算08表，决算数合计列",
+      "note": "取决算08表合计，支出含乡级；县级和合计收入同额。 财政源用现名米林市，图志对应米林县代码540422。",
+      "budgetRevenueWan": 26875,
+      "taxRevenueWan": 7997,
+      "nonTaxRevenueWan": 18878,
+      "budgetExpenditureWan": 315282
+    },
+    {
+      "code": 540422,
+      "year": 2024,
+      "source": "xizang-round242-ml24-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿决算08表，县级列",
+      "note": "采用分级表县级金额，县级收入与决算合计同额，县级支出按县级列。",
+      "budgetRevenueWan": 26875,
+      "taxRevenueWan": 7997,
+      "nonTaxRevenueWan": 18878,
+      "budgetExpenditureWan": 289382
+    },
+    {
+      "code": 540426,
+      "year": 2023,
+      "source": "xizang-round242-lx23d",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿决算01表及决算08表，决算数合计列",
+      "note": "取决算08表合计，支出含乡级；县级和合计收入同额。",
+      "budgetRevenueWan": 7709,
+      "taxRevenueWan": 2413,
+      "nonTaxRevenueWan": 5296,
+      "budgetExpenditureWan": 130188
+    },
+    {
+      "code": 540426,
+      "year": 2023,
+      "source": "xizang-round242-lx23d-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿决算08表，县级列",
+      "note": "采用分级表县级金额，县级收入与决算合计同额，县级支出按县级列。",
+      "budgetRevenueWan": 7709,
+      "taxRevenueWan": 2413,
+      "nonTaxRevenueWan": 5296,
+      "budgetExpenditureWan": 117663
+    },
+    {
+      "code": 540426,
+      "year": 2024,
+      "source": "xizang-round242-lx24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿决算01表及决算08表，决算数合计列",
+      "note": "取决算08表合计，支出含乡级；县级和合计收入同额。",
+      "budgetRevenueWan": 10323,
+      "taxRevenueWan": 5463,
+      "nonTaxRevenueWan": 4860,
+      "budgetExpenditureWan": 187714
+    },
+    {
+      "code": 540426,
+      "year": 2024,
+      "source": "xizang-round242-lx24-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿决算08表，县级列",
+      "note": "采用分级表县级金额，县级收入与决算合计同额，县级支出按县级列。",
+      "budgetRevenueWan": 10323,
+      "taxRevenueWan": 5463,
+      "nonTaxRevenueWan": 4860,
+      "budgetExpenditureWan": 173026
+    },
+    {
+      "code": 540426,
+      "year": 2025,
+      "source": "xizang-round242-lx25d",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿决算01表及决算08表，决算数合计列",
+      "note": "取决算08表合计，支出含乡级；县级和合计收入同额。 附件文件名写2024年，表头及报告确认为2025年度。",
+      "budgetRevenueWan": 10640,
+      "taxRevenueWan": 3071,
+      "nonTaxRevenueWan": 7569,
+      "budgetExpenditureWan": 167648
+    },
+    {
+      "code": 540426,
+      "year": 2025,
+      "source": "xizang-round242-lx25d-county",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿决算08表，县级列",
+      "note": "采用分级表县级金额，县级收入与决算合计同额，县级支出按县级列。",
+      "budgetRevenueWan": 10640,
+      "taxRevenueWan": 3071,
+      "nonTaxRevenueWan": 7569,
+      "budgetExpenditureWan": 150532
+    },
+    {
+      "code": 540423,
+      "year": 2023,
+      "source": "xizang-round242-mt23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府本级决算公开明细表，公开01表和02表",
+      "note": "采用政府附件所列全县财政收支，公开03表本级支出同额。",
+      "budgetRevenueWan": 7750,
+      "taxRevenueWan": 4788,
+      "nonTaxRevenueWan": 2962,
+      "budgetExpenditureWan": 175448
+    },
+    {
+      "code": 540423,
+      "year": 2024,
+      "source": "xizang-round242-mt24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府本级决算公开明细表，公开01表和02表",
+      "note": "采用政府附件所列全县财政收支，公开03表本级支出同额。",
+      "budgetRevenueWan": 10451,
+      "taxRevenueWan": 5826,
+      "nonTaxRevenueWan": 4625,
+      "budgetExpenditureWan": 218187
+    },
+    {
+      "code": 540423,
+      "year": 2025,
+      "source": "xizang-round242-mt25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2026年政府预算公开附件，2025年全年预算执行报告收入及支出执行段",
+      "note": "采用全县全年执行数。次年预算工作簿上年执行数未填，取同一公开页报告。",
+      "budgetRevenueWan": 14768,
+      "taxRevenueWan": 8976,
+      "nonTaxRevenueWan": 5792,
+      "budgetExpenditureWan": 192949
+    },
+    {
+      "code": 540424,
+      "year": 2023,
+      "source": "xizang-round242-bm23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开第六部分（1）一般公共预算收入表、（2）支出表",
+      "note": "采用政府决算全县预算收支。第六部分（3）本级支出同额。",
+      "budgetRevenueWan": 16122,
+      "taxRevenueWan": 8513,
+      "nonTaxRevenueWan": 7609,
+      "budgetExpenditureWan": 165150
+    },
+    {
+      "code": 540424,
+      "year": 2024,
+      "source": "xizang-round242-bm24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开第六部分（1）一般公共预算收入表、（2）支出表",
+      "note": "采用政府决算全县预算收支。第六部分（3）本级支出同额。",
+      "budgetRevenueWan": 20738,
+      "taxRevenueWan": 15614,
+      "nonTaxRevenueWan": 5124,
+      "budgetExpenditureWan": 213676
+    },
+    {
+      "code": 540424,
+      "year": 2025,
+      "source": "xizang-round242-bm25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年财政预算执行报告第一部分（一），收入及支出执行段",
+      "note": "采用全县全年执行数，非税收入取与财政报告总收入相符的分项。",
+      "budgetRevenueWan": 20193,
+      "taxRevenueWan": 12539,
+      "nonTaxRevenueWan": 7654,
+      "budgetExpenditureWan": 207290
+    },
+    {
+      "code": 540425,
+      "year": 2024,
+      "source": "xizang-round242-cy24doc",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年度察隅县政府决算公开明细表》公开01表、02表，决算数",
+      "note": "采用全县政府决算附件。网页题名为县政府办公室，所附报告与明细表均标明县政府决算。收入和支出按明细表万元精度。",
+      "budgetRevenueWan": 10706,
+      "taxRevenueWan": 4512,
+      "nonTaxRevenueWan": 6194,
+      "budgetExpenditureWan": 283548
+    }
+  ]
+}

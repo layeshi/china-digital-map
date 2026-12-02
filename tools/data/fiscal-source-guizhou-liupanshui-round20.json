@@ -1,0 +1,90 @@
+{
+  "sources": {
+    "liupanshui-zhongshan-statistical-communique-2024": {
+      "title": "六盘水市钟山区2024年国民经济和社会发展统计公报",
+      "publisher": "六盘水市钟山区统计局",
+      "url": "https://www.gzzs.gov.cn/zwgk1/zdlyxxgk/tjxx/202505/P020250523563339026209.pdf"
+    },
+    "liupanshui-liuzhi-fiscal-final-2024": {
+      "title": "六枝特区人民政府关于2024年财政决算（草案）的报告",
+      "publisher": "六枝特区财政局",
+      "url": "https://www.liuzhi.gov.cn/newsite/zwgk_5753282/zdlyxxgk/czzj_5753400/czjshsgjf_5753402/202508/t20250814_88469174.html"
+    },
+    "liupanshui-shuicheng-statistical-communique-2024": {
+      "title": "水城区2024年国民经济和社会发展统计公报",
+      "publisher": "六盘水市水城区统计局",
+      "url": "https://www.shuicheng.gov.cn/newsite/zfsj/tjgb/202507/t20250721_88316841.html"
+    },
+    "liupanshui-panzhou-fiscal-final-2025": {
+      "title": "盘州市人民政府关于盘州市2025年财政决算草案与2026年1-6月财政预算执行情况的报告",
+      "publisher": "盘州市财政局",
+      "url": "https://www.panzhou.gov.cn/zwgk/zdly/czzj/czyjsjsgjf/202607/t20260730_90676275.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520201,
+      "year": 2024,
+      "source": "liupanshui-zhongshan-statistical-communique-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5 2024年财政收支情况及续表，印刷第10、11页，全区",
+      "budgetRevenueWan": 124404,
+      "taxRevenueWan": 88161,
+      "nonTaxRevenueWan": 36243,
+      "budgetExpenditureWan": 443424,
+      "taxGrowthPct": -5.7
+    },
+    {
+      "code": 520203,
+      "year": 2024,
+      "source": "liupanshui-liuzhi-fiscal-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "六枝特区2024年财政总决算附表，附件1、2的决算数",
+      "budgetRevenueWan": 58449,
+      "taxRevenueWan": 34944,
+      "nonTaxRevenueWan": 23505,
+      "budgetExpenditureWan": 489496,
+      "taxGrowthPct": -14.03
+    },
+    {
+      "code": 520221,
+      "year": 2024,
+      "source": "liupanshui-shuicheng-statistical-communique-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表5 2024年水城区财政收支情况，印刷第14页，全区",
+      "budgetRevenueWan": 141538,
+      "taxRevenueWan": 74833,
+      "nonTaxRevenueWan": 66705,
+      "budgetExpenditureWan": 641792,
+      "taxGrowthPct": -7.8
+    },
+    {
+      "code": 520281,
+      "year": 2024,
+      "source": "liupanshui-panzhou-fiscal-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《盘州市2025年总决算公开表》工作表1、2的2024年决算数列，全市",
+      "budgetRevenueWan": 479668,
+      "taxRevenueWan": 264408,
+      "nonTaxRevenueWan": 215260,
+      "budgetExpenditureWan": 1090523
+    },
+    {
+      "code": 520281,
+      "year": 2025,
+      "source": "liupanshui-panzhou-fiscal-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《盘州市2025年总决算公开表》工作表1、2的2025年决算数列，全市",
+      "budgetRevenueWan": 487817,
+      "taxRevenueWan": 214457,
+      "nonTaxRevenueWan": 273360,
+      "budgetExpenditureWan": 1064606,
+      "taxGrowthPct": -18.89
+    }
+  ]
+}

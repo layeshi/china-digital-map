@@ -5,14 +5,7 @@ const { civilDetail, civilLayers, drawCivilIcon } = require('./civil');
 const { number, detail, legend, select, input, matching, listed, row, csv, points, dot, nearest,
   visible, memoize } = require('./view');
 
-const energyFields = {
-  pvTotal:['pv','cumulativeTotal'],pvCentralized:['pv','cumulativeCentralized'],
-  pvDistributed:['pv','cumulativeDistributed'],pvHousehold:['pv','cumulativeHousehold'],
-  pvNewTotal:['pv','newTotal'],pvNewCentralized:['pv','newCentralized'],pvNewDistributed:['pv','newDistributed'],
-  pvNewHousehold:['pv','newHousehold'],energyTotalConsumption:['monitoring','totalConsumption','actualPct'],
-  energyNonHydroConsumption:['monitoring','nonHydroConsumption','actualPct'],
-  energyWindUse:['monitoring','windUtilization','2024'],energySolarUse:['monitoring','photovoltaicUtilization','2024']
-};
+const energyFields = require('../regional-core').series.energy.fields;
 
 const powerFuels = { Coal:['煤电','#d5ab83'],Hydro:['水电','#8ac5d7'],Wind:['风电','#9fd1c5'],
   Solar:['太阳能','#f2cc71'],Gas:['天然气','#d3aedf'],Nuclear:['核能','#e8a997'],Oil:['石油','#b7bba8'],Geothermal:['地热','#eeb5ad'] };
@@ -252,7 +245,8 @@ function createRegionalStatistics(engine,key) {
         energy ? mode === 'pv' ? 'pvTotal' : 'energyTotalConsumption' : mode === 'science' ? 'rdSpending' : 'libraryCount',true));
       if (topic) {
         const familyTopics = Object.values(registry.statisticTopics).filter(item =>
-          (item.assetFamily ?? item.family ?? 'public-services') === family);
+          (item.assetFamily ?? item.family ?? 'public-services') === family &&
+          (family !== 'local-services' || (topic.scope === 710000) === (item.scope === 710000)));
         if (familyTopics.length > 1) controls.push(select('layer','统计资料',familyTopics.map(item =>
           [item.defaultKey,item.label ?? item.heading ?? registry.indicatorSpecs[item.defaultKey]?.name]),topic.defaultKey));
       }
@@ -263,7 +257,8 @@ function createRegionalStatistics(engine,key) {
         return (possible.find(item => item.baseKey != null && item.baseKey === col.baseKey) ?? possible[0])?.key;
       };
       if (data?.years?.length > 1 && col.year != null) controls.push(select('layer','统计年份',data.years.slice().reverse()
-        .map(year => [switchEdition('year',year),year+' 年']).filter(([id]) => id),switchEdition('year',col.year)));
+        .map(year => [switchEdition('year',year),indicators(data).find(item => item.year === year)?.periodLabel ?? year+' 年'])
+        .filter(([id]) => id),switchEdition('year',col.year)));
       if (data?.periods?.length > 1 && col.period != null) controls.push(select('layer','统计期',data.periods.slice().reverse()
         .map(period => [switchEdition('period',period.key),period.label]).filter(([id]) => id),switchEdition('period',col.period)));
       if (available.length) controls.push(select('layer','统计指标',available.map(item =>
@@ -326,7 +321,7 @@ function createRegionalStatistics(engine,key) {
             [label+'同比变化',number(recordHere.yoyPp,'个百分点')],[label+'高于最低目标',number(recordHere.aboveMinimumPp,'个百分点')]);
         }
         if (Number(id) === 150000) for (const area of Object.values(data.gridAreas)) entries.push([area.sourceName+' · 风电／光伏利用率',
-          number(area.windUtilization?.['2024'],'%')+' / '+number(area.photovoltaicUtilization?.['2024'],'%')]);
+          number(reading(area,'energyWindUse'),'%')+' / '+number(reading(area,'energySolarUse'),'%')]);
       }
       const series = col.baseKey && columns(data).filter(item => item.baseKey === col.baseKey &&
         (item.year !== col.year || item.period !== col.period) && reading(record,item.key) != null);
@@ -342,9 +337,10 @@ function createRegionalStatistics(engine,key) {
       return detail(region.name+' · '+spec.name,entries,notes.join(' · '),{ regionId:region.id,source:source?.url ?? (typeof source === 'string' ? source : '') });
     },
     csv(c) {
-      const data = get(c), cols = edition(data,selectedColumn(data));
-      return csv(['区划代码','地区',...cols.map(column => column.name+(column.unit ? '（'+column.unit+'）' : ''))],
-        rows(c).map(item => [item.id,item.region.name,...cols.map(column => reading(item.record,column.key))]));
+      const data = get(c), selected = selectedColumn(data), cols = edition(data,selected);
+      const period = topic?.scope === 710000 ? selected.periodLabel ?? selected.year : null;
+      return csv(['区划代码','地区',...(period ? ['统计期'] : []),...cols.map(column => column.name+(column.unit ? '（'+column.unit+'）' : ''))],
+        rows(c).map(item => [item.id,item.region.name,...(period ? [period] : []),...cols.map(column => reading(item.record,column.key))]));
     }
   };
 }

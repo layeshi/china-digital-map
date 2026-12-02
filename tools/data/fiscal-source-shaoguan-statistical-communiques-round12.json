@@ -1,0 +1,81 @@
+{
+  "sources": {
+    "qujiang-2024-statistical-communique": {
+      "title": "2024年曲江区国民经济和社会发展统计公报",
+      "publisher": "韶关市曲江区人民政府",
+      "url": "https://www.qujiang.gov.cn/zwgk/tjxx/content/post_2745659.html"
+    },
+    "xinfeng-2024-statistical-communique": {
+      "title": "2024年新丰县国民经济和社会发展统计公报",
+      "publisher": "新丰县统计局",
+      "url": "https://www.xinfeng.gov.cn/attachment/0/276/276931/2746534.pdf"
+    },
+    "wujiang-2024-statistical-communique": {
+      "title": "2024年武江区国民经济和社会发展统计公报（武江区统计局原版PDF镜像）",
+      "publisher": "韶关市武江区统计局",
+      "url": "https://maptable.com/tjgb/rundata/xjtjgb/xj2020/60479/1745576500-2739130.pdf"
+    },
+    "nanxiong-2024-statistical-communique": {
+      "title": "2024年南雄市国民经济和社会发展统计公报",
+      "publisher": "南雄市统计局、国家统计局南雄调查队",
+      "url": "https://www.gdnx.gov.cn/zwgk/zfxxgk/tjxx/content/post_2736361.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440205,
+      "year": 2024,
+      "source": "qujiang-2024-statistical-communique",
+      "locator": "第八节“财政、金融和保险”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 100,
+      "budgetRevenueWan": 122000,
+      "taxRevenueWan": 40700,
+      "budgetExpenditureWan": 290500,
+      "taxGrowthPct": -21.9,
+      "note": "公报按0.01亿元公布地方一般公共预算收支和税收。将广东省年鉴收支按同精度取值后与公报相符。"
+    },
+    {
+      "code": 440233,
+      "year": 2024,
+      "source": "xinfeng-2024-statistical-communique",
+      "locator": "第2页第一节“综合”地方财政",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 100,
+      "budgetRevenueWan": 51400,
+      "taxRevenueWan": 25500,
+      "budgetExpenditureWan": 269600,
+      "taxGrowthPct": -9.5,
+      "note": "公报按0.01亿元公布地方一般公共预算收支和税收。将广东省年鉴收支按同精度取值后与公报相符。"
+    },
+    {
+      "code": 440203,
+      "year": 2024,
+      "source": "wujiang-2024-statistical-communique",
+      "locator": "第8页第七节“财政金融”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 47298,
+      "taxRevenueWan": 29382,
+      "budgetExpenditureWan": 188448,
+      "taxGrowthPct": -2.7,
+      "note": "按署名武江区统计局的公报原版PDF录入，所列收支与广东省年鉴数值逐项相同。"
+    },
+    {
+      "code": 440282,
+      "year": 2024,
+      "source": "nanxiong-2024-statistical-communique",
+      "locator": "印刷第7页表3“南雄市2024年一般公共预算收支情况表（快报数）”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 100,
+      "budgetRevenueWan": 70600,
+      "taxRevenueWan": 42700,
+      "budgetExpenditureWan": 478300,
+      "taxGrowthPct": 5.6,
+      "note": "统计公报的全年快报实际量，精确至0.01亿元。于原件PDF镜像复核图像，收支与广东省年鉴同精度一致。"
+    }
+  ]
+}

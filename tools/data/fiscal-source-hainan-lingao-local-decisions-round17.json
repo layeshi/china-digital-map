@@ -1,0 +1,50 @@
+{
+  "sources": {
+    "hainan-lingao-2024-local-final": {
+      "title": "2024年临高县县本级财政决算（含财政决算收支工作簿）",
+      "publisher": "临高县财政局",
+      "url": "http://lingao.hainan.gov.cn/zwgk_32990/czgk/202510/t20251014_3945938.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 469024,
+      "year": 2024,
+      "source": "hainan-lingao-2024-local-final",
+      "locator": "工作簿表一、二全县收支，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 76166,
+      "taxRevenueWan": 33306,
+      "nonTaxRevenueWan": 42860,
+      "budgetExpenditureWan": 602816,
+      "note": "全县2024年决算收入与海南统计月报同年全年执行收入相同，支出决算较月报全年执行数少3756万元。"
+    },
+    {
+      "code": 469024,
+      "year": 2023,
+      "source": "hainan-lingao-2024-local-final",
+      "locator": "工作簿表一、二全县收支，2023年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 55143,
+      "taxRevenueWan": 31633,
+      "nonTaxRevenueWan": 23510,
+      "budgetExpenditureWan": 523175,
+      "note": "决算工作簿明列的上年比较值。"
+    },
+    {
+      "code": 469024,
+      "year": 2023,
+      "source": "hainan-lingao-2024-local-final",
+      "locator": "工作簿表三、四县本级收支，2023年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 55126,
+      "taxRevenueWan": 31633,
+      "nonTaxRevenueWan": 23493,
+      "budgetExpenditureWan": 460083,
+      "note": "决算工作簿明列的上年比较值。"
+    }
+  ]
+}

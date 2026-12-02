@@ -1,0 +1,132 @@
+{
+  "sources": {
+    "yantai-yearbook-2025-8-5": {
+      "title": "《烟台统计年鉴2025》各区市财政收支完成情况",
+      "publisher": "烟台市统计局",
+      "url": "https://www.yantai.gov.cn/col/col43178/art/2026/art_ffa8a7d4c1fe4b908106141616c52243.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 370602,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第6行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 809056,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 563870
+    },
+    {
+      "code": 370611,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第7行",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 370699,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。高新区、开发区和长岛综合试验区另列，涉及托管部分。",
+      "budgetExpenditureWan": 513870
+    },
+    {
+      "code": 370612,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第8行",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 301290,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。高新区、开发区和长岛综合试验区另列，涉及托管部分。",
+      "budgetExpenditureWan": 460157
+    },
+    {
+      "code": 370613,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第9行",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 504245,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。高新区、开发区和长岛综合试验区另列，涉及托管部分。",
+      "budgetExpenditureWan": 444827
+    },
+    {
+      "code": 370614,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第10行",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 400030,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。高新区、开发区和长岛综合试验区另列，涉及托管部分。",
+      "budgetExpenditureWan": 588673
+    },
+    {
+      "code": 370681,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第14行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1233699,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 1269752
+    },
+    {
+      "code": 370682,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第15行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 264156,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 530882
+    },
+    {
+      "code": 370683,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第16行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 522051,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 627342
+    },
+    {
+      "code": 370685,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第17行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 527031,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 686501
+    },
+    {
+      "code": 370686,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第18行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 101338,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 382153
+    },
+    {
+      "code": 370687,
+      "year": 2024,
+      "source": "yantai-yearbook-2025-8-5",
+      "locator": "下载ZIP内08-05.xlsx第19行",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 325424,
+      "note": "表8-5原表只公布一般公共预算收支，未单列地方税收或非税总额；表8-7另为税务征收口径。",
+      "budgetExpenditureWan": 542172
+    }
+  ]
+}

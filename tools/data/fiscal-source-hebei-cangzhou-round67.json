@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "hebei-round67-xinhua": {
+      "title": "沧州市新华区2024年政府决算公开",
+      "publisher": "沧州市新华区财政局",
+      "url": "http://czxh.gov.cn/czxh/add102300/202509/2e6096949d8642eb93954f78842acb86.shtml"
+    },
+    "hebei-round67-yunhe": {
+      "title": "2024年运河区财政决算公开报表及有关情况的说明",
+      "publisher": "沧州市运河区财政局",
+      "url": "http://czyh.gov.cn/czyh/c104004/202509/3adab4d94e654ba6911a1b5454b46335.shtml"
+    },
+    "hebei-round67-cangxian": {
+      "title": "沧县2024年度全县财政决算",
+      "publisher": "沧县财政局",
+      "url": "http://www.cangxian.gov.cn/cangxian/c117958/202510/4074c822d9e74c7eb114ef30d8111037/files/99cf154496424698ab98cbd392e6e6ae.pdf"
+    },
+    "hebei-round67-qingxian": {
+      "title": "青县2024年政府决算公开",
+      "publisher": "青县财政局",
+      "url": "https://www.qingxian.gov.cn/qingxian/c118787/202509/96c85b925d8745619b1449127f31a74d.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130902,
+      "year": 2024,
+      "source": "hebei-round67-xinhua",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算情况表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 50023,
+      "taxRevenueWan": 48231,
+      "nonTaxRevenueWan": 1792,
+      "budgetExpenditureWan": 122369,
+      "note": "区政府公布财政范围，沧州开发区等单列，不额外叠加；收入及支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130903,
+      "year": 2024,
+      "source": "hebei-round67-yunhe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算公开报表§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 103623,
+      "taxRevenueWan": 98019,
+      "nonTaxRevenueWan": 5604,
+      "budgetExpenditureWan": 190189,
+      "note": "区政府公布财政范围，开发区等单列，不额外叠加；收入及支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130921,
+      "year": 2024,
+      "source": "hebei-round67-cangxian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《2024年度全县财政决算》§1、§2，扫描PDF第5–6页",
+      "budgetRevenueWan": 126044,
+      "taxRevenueWan": 71434,
+      "nonTaxRevenueWan": 54610,
+      "budgetExpenditureWan": 416312,
+      "note": "按政府全县决算公布范围，扫描表目视逐项核对；收入及支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130922,
+      "year": 2024,
+      "source": "hebei-round67-qingxian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 146578,
+      "taxRevenueWan": 87192,
+      "nonTaxRevenueWan": 59386,
+      "budgetExpenditureWan": 402468,
+      "note": "收入及支出合计标明本级；收入及支出与河北统计年鉴对应地区行一致。"
+    }
+  ]
+}

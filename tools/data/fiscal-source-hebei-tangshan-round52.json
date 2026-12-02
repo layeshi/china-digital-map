@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round52-lubei": {
+      "title": "唐山市路北区2024年决算公开",
+      "publisher": "唐山市路北区财政局",
+      "url": "http://www.tslb.gov.cn/index.php?m=content&c=index&a=show&catid=644&id=43855"
+    },
+    "hebei-round52-fengnan": {
+      "title": "唐山市丰南区2024年财政总决算公开",
+      "publisher": "唐山市丰南区财政局",
+      "url": "https://www.fengnanqu.gov.cn/tsfengnan/fnqbjjs/20250620/1211636034.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130203,
+      "year": 2024,
+      "source": "hebei-round52-lubei",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年决算说明》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 587817,
+      "taxRevenueWan": 341088,
+      "nonTaxRevenueWan": 246729,
+      "budgetExpenditureWan": 638175,
+      "note": "政府公开目录列区本级年度决算；与河北统计年鉴区独立行收支相同。"
+    },
+    {
+      "code": 130207,
+      "year": 2024,
+      "source": "hebei-round52-fengnan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《唐山市丰南区2024年财政总决算》§1、§2，决算数列，PDF第4–5页",
+      "budgetRevenueWan": 473657,
+      "taxRevenueWan": 284009,
+      "nonTaxRevenueWan": 189648,
+      "budgetExpenditureWan": 667418,
+      "note": "采用区政府财政总决算公布范围；与河北统计年鉴区独立行收支相同。"
+    }
+  ]
+}

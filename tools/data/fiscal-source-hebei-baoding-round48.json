@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round48-dingzhou": {
+      "title": "定州市2024年政府决算公开",
+      "publisher": "定州市财政局",
+      "url": "http://www.dzs.gov.cn/col/1598595998514/2025/09/28/1759048800302.html"
+    },
+    "hebei-round48-qingyuan2024": {
+      "title": "保定市清苑区2024年度政府决算公开",
+      "publisher": "保定市清苑区财政局",
+      "url": "https://www.qingyuanqu.gov.cn/yujuesuancon.html?mid=2669"
+    },
+    "hebei-round48-qingyuan2023": {
+      "title": "清苑区2023政府决算",
+      "publisher": "保定市清苑区财政局",
+      "url": "https://www.qingyuanqu.gov.cn/yujuesuancon.html?mid=2201"
+    }
+  },
+  "rows": [
+    {
+      "code": 130682,
+      "year": 2024,
+      "source": "hebei-round48-dingzhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《定州市2024年度政府决算草案附表及说明》，第一部分全市财政决算§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 350519,
+      "taxRevenueWan": 154315,
+      "nonTaxRevenueWan": 196204,
+      "budgetExpenditureWan": 789821,
+      "note": "政府决算公布的全市或区财政范围；2024年收入与支出均与河北省统计年鉴同名地区行一致。"
+    },
+    {
+      "code": 130608,
+      "year": 2024,
+      "source": "hebei-round48-qingyuan2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《清苑区2024年财政决算公开》§1、§2，决算数列，PDF第4–5页",
+      "budgetRevenueWan": 134275,
+      "taxRevenueWan": 68305,
+      "nonTaxRevenueWan": 65970,
+      "budgetExpenditureWan": 705353,
+      "note": "政府决算公布的全市或区财政范围；2024年收入与支出均与河北省统计年鉴同名地区行一致。"
+    },
+    {
+      "code": 130608,
+      "year": 2023,
+      "source": "hebei-round48-qingyuan2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《清苑区2023年总决算公开文本》§1、§2，决算数列，PDF第4–5页",
+      "budgetRevenueWan": 132354,
+      "taxRevenueWan": 64553,
+      "nonTaxRevenueWan": 67801,
+      "budgetExpenditureWan": 387566,
+      "note": "按2023年政府决算公布的清苑区财政范围。"
+    }
+  ]
+}

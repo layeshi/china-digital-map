@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "gd-440604-final-2023": {
+      "title": "2023年度佛山市禅城区政府决算",
+      "publisher": "佛山市禅城区财政局",
+      "url": "https://www.chancheng.gov.cn/fsccczj/gkmlpt/content/6/6171/post_6171417.html"
+    },
+    "gd-440604-final-2024": {
+      "title": "2024年度佛山市禅城区政府决算",
+      "publisher": "佛山市禅城区财政局",
+      "url": "https://www.chancheng.gov.cn/fsccczj/gkmlpt/content/6/6843/post_6843803.html"
+    },
+    "gd-440604-final-2025": {
+      "title": "2025年度佛山市禅城区政府决算",
+      "publisher": "佛山市禅城区财政局",
+      "url": "https://www.chancheng.gov.cn/fsccczj/gkmlpt/content/7/7338/post_7338929.html"
+    },
+    "gd-440605-final-2023": {
+      "title": "2023年度佛山市南海区政府决算",
+      "publisher": "佛山市南海区财政局",
+      "url": "https://www.nanhai.gov.cn/fsnhczj/gkmlpt/content/6/6151/post_6151862.html"
+    },
+    "gd-440605-final-2024": {
+      "title": "2024年度佛山市南海区政府决算",
+      "publisher": "佛山市南海区财政局",
+      "url": "https://www.nanhai.gov.cn/fsnhczj/gkmlpt/content/6/6829/post_6829016.html"
+    },
+    "gd-440605-final-2025": {
+      "title": "2025年度佛山市南海区政府决算",
+      "publisher": "佛山市南海区财政局",
+      "url": "https://www.nanhai.gov.cn/fsnhczj/gkmlpt/content/7/7323/post_7323866.html"
+    },
+    "gd-440606-final-2023": {
+      "title": "2023年度佛山市顺德区政府决算",
+      "publisher": "佛山市顺德区财政局",
+      "url": "https://www.shunde.gov.cn/sdqczj/czysjshsgjfgk/czyjs/content/post_6159628.html"
+    },
+    "gd-440606-final-2024": {
+      "title": "2024年度佛山市顺德区政府决算",
+      "publisher": "佛山市顺德区财政局",
+      "url": "https://www.shunde.gov.cn/sdqczj/czysjshsgjfgk/czyjs/content/post_6847973.html"
+    },
+    "gd-440606-final-2025": {
+      "title": "2025年度佛山市顺德区政府决算",
+      "publisher": "佛山市顺德区财政局",
+      "url": "https://www.shunde.gov.cn/sdqczj/czysjshsgjfgk/czyjs/content/post_7342972.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440604,
+      "year": 2023,
+      "source": "gd-440604-final-2023",
+      "locator": "决算附件 PDF 第16、18页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 970934,
+      "taxRevenueWan": 519431,
+      "nonTaxRevenueWan": 451503,
+      "budgetExpenditureWan": 1150311,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440604,
+      "year": 2024,
+      "source": "gd-440604-final-2024",
+      "locator": "决算附件 PDF 第17、19页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 936914,
+      "taxRevenueWan": 522672,
+      "nonTaxRevenueWan": 414242,
+      "budgetExpenditureWan": 1097222,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440604,
+      "year": 2025,
+      "source": "gd-440604-final-2025",
+      "locator": "决算附件 PDF 第16、17页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1001297,
+      "taxRevenueWan": 584511,
+      "nonTaxRevenueWan": 416786,
+      "budgetExpenditureWan": 1297261,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440605,
+      "year": 2023,
+      "source": "gd-440605-final-2023",
+      "locator": "决算附件 PDF 第17、18页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2265802,
+      "taxRevenueWan": 1198419,
+      "nonTaxRevenueWan": 1067383,
+      "budgetExpenditureWan": 2819002,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440605,
+      "year": 2024,
+      "source": "gd-440605-final-2024",
+      "locator": "决算附件 PDF 第15、16页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2125092,
+      "taxRevenueWan": 1104092,
+      "nonTaxRevenueWan": 1021000,
+      "budgetExpenditureWan": 2830479,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440605,
+      "year": 2025,
+      "source": "gd-440605-final-2025",
+      "locator": "决算附件 PDF 第15、16页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2183822,
+      "taxRevenueWan": 1202284,
+      "nonTaxRevenueWan": 981538,
+      "budgetExpenditureWan": 2684562,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440606,
+      "year": 2023,
+      "source": "gd-440606-final-2023",
+      "locator": "决算附件 PDF 第15、17页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2286131,
+      "taxRevenueWan": 1343195,
+      "nonTaxRevenueWan": 942936,
+      "budgetExpenditureWan": 2659379,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440606,
+      "year": 2024,
+      "source": "gd-440606-final-2024",
+      "locator": "决算附件 PDF 第15、16页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2170716,
+      "taxRevenueWan": 1195768,
+      "nonTaxRevenueWan": 974948,
+      "budgetExpenditureWan": 2457802,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    },
+    {
+      "code": 440606,
+      "year": 2025,
+      "source": "gd-440606-final-2025",
+      "locator": "决算附件 PDF 第17、18页，一般公共预算收入与支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2225885,
+      "taxRevenueWan": 1366397,
+      "nonTaxRevenueWan": 859488,
+      "budgetExpenditureWan": 2395289,
+      "note": "收入和税收采用区财政实际入库的决算表口径，市级分库部分按当地原表说明另行核算。"
+    }
+  ]
+}

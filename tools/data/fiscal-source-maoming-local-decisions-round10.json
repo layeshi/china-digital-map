@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "gd-440982-final-2024": {
+      "title": "2024年度化州市政府决算公开",
+      "publisher": "化州市财政局",
+      "url": "http://www.huazhou.gov.cn/zdlyxxgk/czysjshsgjf/czyjs/content/post_1539520.html"
+    },
+    "gd-440902-final-2024": {
+      "title": "2024年度茂名市茂南区政府决算",
+      "publisher": "茂名市茂南区财政局",
+      "url": "http://www.maonan.gov.cn/zwgk/zdlyxxgkzl/czzj/czyjs/bjczjs/content/post_1524588.html"
+    },
+    "gd-440904-final-2024": {
+      "title": "2024年度茂名市电白区政府决算",
+      "publisher": "茂名市电白区财政局",
+      "url": "http://www.dianbai.gov.cn/gkmlpt/content/1/1523/post_1523441.html"
+    },
+    "gd-440981-final-2024": {
+      "title": "2024年度高州市政府决算",
+      "publisher": "高州市财政局",
+      "url": "http://www.gaozhou.gov.cn/zdlyxxgk/czzj/czyjs/content/post_1515136.html"
+    },
+    "gd-440983-final-2024": {
+      "title": "2024年度信宜市政府决算",
+      "publisher": "信宜市财政局",
+      "url": "http://www.xinyi.gov.cn/zdly/czysjshsgjf/czyjs/bjczjs/content/post_1537490.html"
+    },
+    "gd-440982-final-2023": {
+      "title": "2023年度化州市政府决算",
+      "publisher": "化州市财政局",
+      "url": "http://www.huazhou.gov.cn/zdlyxxgk/czysjshsgjf/czyjs/content/post_1391917.html"
+    },
+    "gd-440982-final-2025": {
+      "title": "2025年度化州市政府决算",
+      "publisher": "化州市财政局",
+      "url": "http://www.huazhou.gov.cn/zdlyxxgk/czysjshsgjf/czyjs/content/post_1662603.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440902,
+      "year": 2024,
+      "source": "gd-440902-final-2024",
+      "locator": "决算附件 PDF 第12、13页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 135973,
+      "taxRevenueWan": 67829,
+      "nonTaxRevenueWan": 68144,
+      "budgetExpenditureWan": 463668
+    },
+    {
+      "code": 440904,
+      "year": 2024,
+      "source": "gd-440904-final-2024",
+      "locator": "决算附件 PDF 第19、20页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 278420,
+      "taxRevenueWan": 107779,
+      "nonTaxRevenueWan": 170641,
+      "budgetExpenditureWan": 931605
+    },
+    {
+      "code": 440981,
+      "year": 2024,
+      "source": "gd-440981-final-2024",
+      "locator": "决算附件 PDF 第12、13页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 192304,
+      "taxRevenueWan": 82224,
+      "nonTaxRevenueWan": 110080,
+      "budgetExpenditureWan": 1035192
+    },
+    {
+      "code": 440982,
+      "year": 2023,
+      "source": "gd-440982-final-2023",
+      "locator": "决算附件 PDF 第21、22页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 171172,
+      "taxRevenueWan": 68706,
+      "nonTaxRevenueWan": 102466,
+      "budgetExpenditureWan": 850771
+    },
+    {
+      "code": 440982,
+      "year": 2024,
+      "source": "gd-440982-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第23、24页，一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 201095,
+      "taxRevenueWan": 67541,
+      "nonTaxRevenueWan": 133554,
+      "budgetExpenditureWan": 882903
+    },
+    {
+      "code": 440982,
+      "year": 2025,
+      "source": "gd-440982-final-2025",
+      "locator": "决算附件 PDF 第20、21页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 248493,
+      "taxRevenueWan": 92060,
+      "nonTaxRevenueWan": 156433,
+      "budgetExpenditureWan": 901192
+    },
+    {
+      "code": 440983,
+      "year": 2024,
+      "source": "gd-440983-final-2024",
+      "locator": "决算附件 PDF 第9、10页，一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 140186,
+      "taxRevenueWan": 70718,
+      "nonTaxRevenueWan": 69468,
+      "budgetExpenditureWan": 855795
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "sources": {
+    "guilin-fiscal-city-t26796961": {
+      "title": "关于桂林市全市与市本级2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "桂林市财政局",
+      "url": "http://czj.guilin.gov.cn/zwgk/bjczxxgk/t26796961.shtml"
+    },
+    "guilin-fiscal-city-t26797021": {
+      "title": "桂林市人民政府关于2024年桂林市本级财政决算的报告",
+      "publisher": "桂林市财政局",
+      "url": "http://czj.guilin.gov.cn/zwgk/bjczxxgk/t26797021.shtml"
+    },
+    "guilin-fiscal-xiufeng-t26698645": {
+      "title": "关于2024年秀峰区财政决算（草案）的报告",
+      "publisher": "秀峰区财政局",
+      "url": "http://www.glxfq.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czyjs/zfjs/t26698645.shtml"
+    },
+    "guilin-fiscal-diecai-t26620265": {
+      "title": "桂林市叠彩区人民政府关于2024年财政决算草案的报告",
+      "publisher": "叠彩区财政局",
+      "url": "http://www.glsdcqzf.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czyjs/zfjs/t26620265.shtml"
+    },
+    "guilin-fiscal-xiangshan-t26719747": {
+      "title": "象山区人民政府关于2024年象山区决算的报告",
+      "publisher": "象山区财政局",
+      "url": "http://www.glxsqzf.gov.cn/zfxxgk/fdzdgknr/jcxxgk/xsqyjsgkpt/bjzfzjs/t26719747.shtml"
+    },
+    "guilin-fiscal-qixing-t26743301": {
+      "title": "关于2024年桂林市七星区财政决算的报告",
+      "publisher": "七星区财政局",
+      "url": "http://www.glqx.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/zfjs/t26743301.shtml"
+    },
+    "guilin-fiscal-yanshan-t27797316": {
+      "title": "2024年桂林市雁山区财政决算报告",
+      "publisher": "雁山区财政局",
+      "url": "http://www.glyszf.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/bjzfzjs/t27797316.shtml"
+    },
+    "guilin-fiscal-lingui-t26820214": {
+      "title": "关于2024年桂林市临桂区财政决算的报告",
+      "publisher": "临桂区财政局",
+      "url": "http://www.lingui.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czyjs/zfjs/t26820214.shtml"
+    },
+    "guilin-fiscal-yangshuo-t26743913": {
+      "title": "阳朔县2024年政府决算公开说明",
+      "publisher": "阳朔县财政局",
+      "url": "http://www.yangshuo.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/zfjs/t26743913.shtml"
+    },
+    "guilin-fiscal-lingchuan-t26447684": {
+      "title": "关于灵川县2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "灵川县财政局",
+      "url": "http://www.lcxzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/yjsgk/xzfys/t26447684.shtml"
+    },
+    "guilin-fiscal-quanzhou-t27755607": {
+      "title": "关于全州县2024年财政决算草案的报告",
+      "publisher": "全州县财政局",
+      "url": "http://www.glqz.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/zfyjs/zfjs/t27755607.shtml"
+    },
+    "guilin-fiscal-xingan-t26737192": {
+      "title": "兴安县2024年县本级财政决算的报告",
+      "publisher": "兴安县财政局",
+      "url": "http://www.xazf.gov.cn/zfxxgk/fdzdgknr/jcxxgk/xaxyjsgkpt/zfjs/t26737192.shtml"
+    },
+    "guilin-fiscal-yongfu-t26551790": {
+      "title": "永福县2024年度财政总决算公开",
+      "publisher": "永福县财政局",
+      "url": "http://www.yfzf.gov.cn/zfxxgk/fdzdgknr/jcxxgk/yfxyjsgkpt/zfjs/t26551790.shtml"
+    },
+    "guilin-fiscal-guanyang-t27136978": {
+      "title": "灌阳县2024年政府决算公开",
+      "publisher": "灌阳县财政局",
+      "url": "http://www.guanyang.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/xzfjs/xzfjs2024n/t27136978.shtml"
+    },
+    "guilin-fiscal-longsheng-t27194168": {
+      "title": "2024年龙胜各族自治县政府决算信息公开",
+      "publisher": "龙胜各族自治县财政局",
+      "url": "http://www.glls.gov.cn/zfxxgk/fdzdgknr/jcxxgk/lsxyjsgkpt/xzfjs/zfjsxxgk2024n/t27194168.shtml"
+    },
+    "guilin-fiscal-ziyuan-t26669061": {
+      "title": "资源县2024年度财政决算报告",
+      "publisher": "资源县财政局",
+      "url": "http://www.ziyuan.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/zfjs/t26669061.shtml"
+    },
+    "guilin-fiscal-pingle-t26307152": {
+      "title": "平乐县2024年政府决算公开",
+      "publisher": "平乐县财政局",
+      "url": "http://www.pingle.gov.cn/zfxxgk/fdzdgknr/czyjs/zfjs/t26307152.shtml"
+    },
+    "guilin-fiscal-gongcheng-t26525152": {
+      "title": "恭城瑶族自治县人民政府关于2024年自治县本级财政决算的报告",
+      "publisher": "恭城瑶族自治县财政局",
+      "url": "http://www.gongcheng.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czxx/zfjsgk/t26525152.shtml"
+    },
+    "guilin-fiscal-lipu-t26413064": {
+      "title": "荔浦市及本级2024年政府决算公开材料",
+      "publisher": "荔浦市财政局",
+      "url": "http://www.lipu.gov.cn/zfxxgk/fdzdgknr/jcxxgk/lpsyjsgkpt/zfjs/t26413064.shtml"
+    },
+    "guilin-fiscal-xiufeng-t28148040": {
+      "title": "关于2025年秀峰区财政决算（草案）的报告",
+      "publisher": "秀峰区财政局",
+      "url": "http://www.glxfq.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czyjs/zfjs/t28148040.shtml"
+    },
+    "guilin-fiscal-lingui-t28114726": {
+      "title": "关于2025年桂林市临桂区财政决算的报告",
+      "publisher": "临桂区财政局",
+      "url": "http://www.lingui.gov.cn/zfxxgk/fdzdgknr/jcxxgk/czyjs/zfjs/t28114726.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 450300,
+      "year": 2024,
+      "source": "guilin-fiscal-city-t26796961",
+      "locator": "附件1全市一般公共预算收入、支出表，2024年执行数列；报告第一部分",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 1270556,
+      "taxRevenueWan": 651123,
+      "nonTaxRevenueWan": 619433,
+      "budgetExpenditureWan": 5196427,
+      "taxGrowthPct": 0.4
+    },
+    {
+      "code": 450300,
+      "year": 2024,
+      "source": "guilin-fiscal-city-t26797021",
+      "locator": "附件市本级一般公共预算收入及支出决算表，2024年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 505545,
+      "taxRevenueWan": 185165,
+      "nonTaxRevenueWan": 320380,
+      "budgetExpenditureWan": 1623839,
+      "taxGrowthPct": 14.9
+    },
+    {
+      "code": 450302,
+      "year": 2024,
+      "source": "guilin-fiscal-xiufeng-t26698645",
+      "locator": "决算附件区本级总决算收入、支出两表的2024年财政决算数，对应报告所列全区数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 24045,
+      "taxRevenueWan": 19120,
+      "nonTaxRevenueWan": 4925,
+      "budgetExpenditureWan": 58434
+    },
+    {
+      "code": 450302,
+      "year": 2023,
+      "source": "guilin-fiscal-xiufeng-t26698645",
+      "locator": "决算附件区本级总决算收入、支出两表的2023年财政决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21829,
+      "taxRevenueWan": 18546,
+      "nonTaxRevenueWan": 3283,
+      "budgetExpenditureWan": 56417
+    },
+    {
+      "code": 450303,
+      "year": 2024,
+      "source": "guilin-fiscal-diecai-t26620265",
+      "locator": "报告第一部分一般公共预算决算的全区收入、支出",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 20609,
+      "taxRevenueWan": 17061,
+      "nonTaxRevenueWan": 3548,
+      "budgetExpenditureWan": 85347,
+      "taxGrowthPct": 8.26
+    },
+    {
+      "code": 450304,
+      "year": 2024,
+      "source": "guilin-fiscal-xiangshan-t26719747",
+      "locator": "附件1、2一般公共预算收入和支出决算表，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 23022,
+      "taxRevenueWan": 17311,
+      "nonTaxRevenueWan": 5711,
+      "budgetExpenditureWan": 67837,
+      "taxGrowthPct": 0.4
+    },
+    {
+      "code": 450305,
+      "year": 2024,
+      "source": "guilin-fiscal-qixing-t26743301",
+      "locator": "财政决算附件一般公共预算收入表、支出表，2024年执行数；采用支出表末行小计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 89220,
+      "taxRevenueWan": 67761,
+      "nonTaxRevenueWan": 21459,
+      "budgetExpenditureWan": 179379,
+      "note": "广西统计年鉴的七星区预算支出与区决算表有1万元尾差，采用区决算支出表。"
+    },
+    {
+      "code": 450305,
+      "year": 2023,
+      "source": "guilin-fiscal-qixing-t26743301",
+      "locator": "财政决算附件一般公共预算收入表、支出表，2023年完成数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 77501,
+      "taxRevenueWan": 62737,
+      "nonTaxRevenueWan": 14764,
+      "budgetExpenditureWan": 124972
+    },
+    {
+      "code": 450311,
+      "year": 2024,
+      "source": "guilin-fiscal-yanshan-t27797316",
+      "locator": "附件一全区一般公共预算收支决算总表，2024年财政决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 4960,
+      "taxRevenueWan": 2714,
+      "nonTaxRevenueWan": 2246,
+      "budgetExpenditureWan": 63579
+    },
+    {
+      "code": 450311,
+      "year": 2023,
+      "source": "guilin-fiscal-yanshan-t27797316",
+      "locator": "附件一全区一般公共预算收支决算总表，2023年财政决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 5264,
+      "taxRevenueWan": 3530,
+      "nonTaxRevenueWan": 1734,
+      "budgetExpenditureWan": 70788
+    },
+    {
+      "code": 450312,
+      "year": 2024,
+      "source": "guilin-fiscal-lingui-t26820214",
+      "locator": "决算报表J01一般公共预算收支决算总表，报告第一部分全区数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 130796,
+      "taxRevenueWan": 96086,
+      "nonTaxRevenueWan": 34710,
+      "budgetExpenditureWan": 350395,
+      "taxGrowthPct": -18.66
+    },
+    {
+      "code": 450321,
+      "year": 2024,
+      "source": "guilin-fiscal-yangshuo-t26743913",
+      "locator": "政府决算附表一全县收支决算总表、附表六及决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 34194,
+      "taxRevenueWan": 19015,
+      "nonTaxRevenueWan": 15179,
+      "budgetExpenditureWan": 206569,
+      "taxGrowthPct": 6.21,
+      "note": "附表二同时分列县本级和乡镇。全县税收选用附表一的税收科目，报告同值。"
+    },
+    {
+      "code": 450323,
+      "year": 2024,
+      "source": "guilin-fiscal-lingchuan-t26447684",
+      "locator": "2025年预算附件一般公共预算收入表的2024年执行数列，报告第一部分全县全年收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 73101,
+      "taxRevenueWan": 47569,
+      "nonTaxRevenueWan": 25532,
+      "budgetExpenditureWan": 276408,
+      "taxGrowthPct": -3.9
+    },
+    {
+      "code": 450324,
+      "year": 2024,
+      "source": "guilin-fiscal-quanzhou-t27755607",
+      "locator": "决算附件一般公共预算收入和支出表，本年财政决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62277,
+      "taxRevenueWan": 25363,
+      "nonTaxRevenueWan": 36914,
+      "budgetExpenditureWan": 476142,
+      "note": "执行表税收25364万元。采用实际决算25363万元。"
+    },
+    {
+      "code": 450324,
+      "year": 2023,
+      "source": "guilin-fiscal-quanzhou-t27755607",
+      "locator": "决算附件一般公共预算收入和支出表，上年财政决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 63526,
+      "taxRevenueWan": 28139,
+      "nonTaxRevenueWan": 35387,
+      "budgetExpenditureWan": 473375
+    },
+    {
+      "code": 450325,
+      "year": 2024,
+      "source": "guilin-fiscal-xingan-t26737192",
+      "locator": "财政决算公开表一般公共预算收入及报告第一部分全县预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48549,
+      "taxRevenueWan": 25056,
+      "nonTaxRevenueWan": 23493,
+      "budgetExpenditureWan": 275407,
+      "taxGrowthPct": -0.3
+    },
+    {
+      "code": 450326,
+      "year": 2024,
+      "source": "guilin-fiscal-yongfu-t26551790",
+      "locator": "财政总决算报表决算01表全县一般公共预算收支，本年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 43372,
+      "taxRevenueWan": 24819,
+      "nonTaxRevenueWan": 18553,
+      "budgetExpenditureWan": 241844
+    },
+    {
+      "code": 450327,
+      "year": 2024,
+      "source": "guilin-fiscal-guanyang-t27136978",
+      "locator": "灌阳县2024年决算公开表表一收支总表、表二收入决算明细表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 30266,
+      "taxRevenueWan": 15344,
+      "nonTaxRevenueWan": 14922,
+      "budgetExpenditureWan": 206290
+    },
+    {
+      "code": 450328,
+      "year": 2024,
+      "source": "guilin-fiscal-longsheng-t27194168",
+      "locator": "政府决算公开表第1张收入表、第4张转移性收支表，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 28560,
+      "taxRevenueWan": 15404,
+      "nonTaxRevenueWan": 13156,
+      "budgetExpenditureWan": 202124
+    },
+    {
+      "code": 450329,
+      "year": 2024,
+      "source": "guilin-fiscal-ziyuan-t26669061",
+      "locator": "财政总决算报表J01一般公共预算收支决算总表及报告第一部分全县收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 16070,
+      "taxRevenueWan": 9052,
+      "nonTaxRevenueWan": 7018,
+      "budgetExpenditureWan": 191318
+    },
+    {
+      "code": 450330,
+      "year": 2024,
+      "source": "guilin-fiscal-pingle-t26307152",
+      "locator": "财政决算报表表一、表二及报告第一部分全县收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 49158,
+      "taxRevenueWan": 23469,
+      "nonTaxRevenueWan": 25689,
+      "budgetExpenditureWan": 251355
+    },
+    {
+      "code": 450332,
+      "year": 2024,
+      "source": "guilin-fiscal-gongcheng-t26525152",
+      "locator": "财政决算公开表表一（1）一般公共预算收支决算总表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40501,
+      "taxRevenueWan": 14987,
+      "nonTaxRevenueWan": 25514,
+      "budgetExpenditureWan": 214748,
+      "taxGrowthPct": -1.03
+    },
+    {
+      "code": 450381,
+      "year": 2024,
+      "source": "guilin-fiscal-lipu-t26413064",
+      "locator": "财政决算报表表一、表二，市级辖区合计；报告第一部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 46309,
+      "taxRevenueWan": 25825,
+      "nonTaxRevenueWan": 20484,
+      "budgetExpenditureWan": 225412,
+      "note": "广西统计年鉴市预算收入为56470万元。荔浦当年政府决算报告和附表均为46309万元，采用财政决算。"
+    },
+    {
+      "code": 450381,
+      "year": 2023,
+      "source": "guilin-fiscal-lipu-t26413064",
+      "locator": "财政决算报表表一、表二，上年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 52702,
+      "taxRevenueWan": 29607,
+      "nonTaxRevenueWan": 23095,
+      "budgetExpenditureWan": 261768
+    },
+    {
+      "code": 450302,
+      "year": 2025,
+      "source": "guilin-fiscal-xiufeng-t28148040",
+      "locator": "决算报告第一部分一般公共预算收入和支出执行情况，及决算附件",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 23075,
+      "taxRevenueWan": 17992,
+      "nonTaxRevenueWan": 5083,
+      "budgetExpenditureWan": 75625
+    },
+    {
+      "code": 450312,
+      "year": 2025,
+      "source": "guilin-fiscal-lingui-t28114726",
+      "locator": "决算报表J01一般公共预算收支决算总表及报告全区收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 117994,
+      "taxRevenueWan": 81583,
+      "nonTaxRevenueWan": 36411,
+      "budgetExpenditureWan": 380148,
+      "taxGrowthPct": -15.09
+    }
+  ]
+}

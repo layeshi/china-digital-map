@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "zhejiang-round127-taishun": {
+      "title": "2024年泰顺县一般公共预算收支执行表",
+      "publisher": "泰顺县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2326/site/attach/0/3e2b64f1ef6a49fda97e476fc735ad08.pdf"
+    },
+    "zhejiang-round127-dongtou": {
+      "title": "关于温州市洞头区2023年预算执行情况和2024年预算草案的报告",
+      "publisher": "温州市洞头区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1832/site/attach/0/06aa0579a06542d9b94c3ff8f0358a20.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330329,
+      "year": 2024,
+      "source": "zhejiang-round127-taishun",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表1、2，PDF第1–2页，预算执行数列",
+      "budgetRevenueWan": 162830,
+      "taxRevenueWan": 115002,
+      "nonTaxRevenueWan": 47828,
+      "budgetExpenditureWan": 650280,
+      "note": "县政府执行报告明确称全县收支；本级附表与全县附表数值一致。税收分项包含负数。"
+    },
+    {
+      "code": 330329,
+      "year": 2023,
+      "source": "zhejiang-round127-taishun",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附表1、2，PDF第1–2页，上年执行数列",
+      "budgetRevenueWan": 160181,
+      "taxRevenueWan": 126826,
+      "nonTaxRevenueWan": 33355,
+      "budgetExpenditureWan": 615723,
+      "note": "全县2023年上年执行对照列；本级附表与全县附表数值一致。"
+    },
+    {
+      "code": 330305,
+      "year": 2023,
+      "source": "zhejiang-round127-dongtou",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件1、2，PDF第15–16页，2023年执行数列",
+      "budgetRevenueWan": 112081,
+      "taxRevenueWan": 60771,
+      "nonTaxRevenueWan": 51310,
+      "budgetExpenditureWan": 369799,
+      "note": "区财政本级执行口径，非2024年数；2024年税额仍待查。"
+    }
+  ]
+}

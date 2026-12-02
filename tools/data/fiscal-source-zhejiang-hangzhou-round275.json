@@ -1,0 +1,135 @@
+{
+  "sources": {
+    "zhejiang-round275-qt23": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3176/site/attach/0/5ab07c82eae54a608dc46b088cbdd607.pdf",
+      "publisher": "杭州市钱塘区财政局",
+      "title": "关于杭州市钱塘区2023年决算草案和2024年上半年预算执行情况的报告"
+    },
+    "zhejiang-round275-qt24exec": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3176/site/attach/0/3a43b1bef7804f0f80303c68b40ff4ea.pdf",
+      "publisher": "杭州市钱塘区财政局",
+      "title": "关于杭州市钱塘区2024年预算执行情况和2025年预算草案的报告"
+    },
+    "zhejiang-round275-jd24": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2210/site/attach/0/1cccd34bd5c644b7936d20e211166dd2.pdf",
+      "publisher": "建德市财政局",
+      "title": "建德市2024年财政决算情况"
+    },
+    "zhejiang-round275-fy23table": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2754/site/attach/0/51cdc89791b746fc99247243609714e1.pdf",
+      "publisher": "杭州市富阳区财政局",
+      "title": "富阳区2023年一般公共预算执行情况附表"
+    },
+    "zhejiang-round275-ca23": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2241/site/attach/0/05ecc07ee00c48f086dbacca7272891f.pdf",
+      "publisher": "淳安县财政局",
+      "title": "2023年淳安县财政决算情况"
+    }
+  },
+  "rows": [
+    {
+      "code": 330114,
+      "year": 2023,
+      "source": "zhejiang-round275-qt23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "区人大常委会会议文件附表一、二及八，2023年决算数",
+      "note": "全区政府财政决算。全区支出与本级附表三同额，报告明确无对下转移支付。",
+      "budgetRevenueWan": 1270814,
+      "taxRevenueWan": 1157990,
+      "nonTaxRevenueWan": 112824,
+      "budgetExpenditureWan": 1407343
+    },
+    {
+      "code": 330114,
+      "year": 2024,
+      "source": "zhejiang-round275-qt24exec",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "区人大会议文件的2024年一般公共预算收入执行情况表、支出执行情况表和本级支出表",
+      "note": "2024年全年执行数。全区支出与区本级表同额，区财政报告明确无对下转移支付。",
+      "budgetRevenueWan": 1348506,
+      "taxRevenueWan": 1219091,
+      "nonTaxRevenueWan": 129415,
+      "budgetExpenditureWan": 1396587
+    },
+    {
+      "code": 330182,
+      "year": 2023,
+      "source": "zhejiang-round275-jd24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "建德市2024年财政决算第2至3项，第18和20页，上年实绩，全市汇总",
+      "note": "原件封面和报告均为2024年财政决算。分别采用全市和市本级原表的四项同范围数据，市本级不含乡镇街道的财政收支。",
+      "budgetRevenueWan": 475927,
+      "taxRevenueWan": 356015,
+      "nonTaxRevenueWan": 119912,
+      "budgetExpenditureWan": 874210
+    },
+    {
+      "code": 330182,
+      "year": 2023,
+      "source": "zhejiang-round275-jd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "建德市2024年财政决算第2至3项，第18和20页，上年实绩，市本级",
+      "note": "原件封面和报告均为2024年财政决算。分别采用全市和市本级原表的四项同范围数据，市本级不含乡镇街道的财政收支。",
+      "budgetRevenueWan": 306172,
+      "taxRevenueWan": 186260,
+      "nonTaxRevenueWan": 119912,
+      "budgetExpenditureWan": 709208
+    },
+    {
+      "code": 330182,
+      "year": 2024,
+      "source": "zhejiang-round275-jd24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "建德市2024年财政决算第2至3项，第18和20页，本年决算数，全市汇总",
+      "note": "原件封面和报告均为2024年财政决算。分别采用全市和市本级原表的四项同范围数据，市本级不含乡镇街道的财政收支。",
+      "budgetRevenueWan": 458892,
+      "taxRevenueWan": 345856,
+      "nonTaxRevenueWan": 113036,
+      "budgetExpenditureWan": 950513
+    },
+    {
+      "code": 330182,
+      "year": 2024,
+      "source": "zhejiang-round275-jd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "建德市2024年财政决算第2至3项，第18和20页，本年决算数，市本级",
+      "note": "原件封面和报告均为2024年财政决算。分别采用全市和市本级原表的四项同范围数据，市本级不含乡镇街道的财政收支。",
+      "budgetRevenueWan": 288447,
+      "taxRevenueWan": 175411,
+      "nonTaxRevenueWan": 113036,
+      "budgetExpenditureWan": 781158
+    },
+    {
+      "code": 330111,
+      "year": 2023,
+      "source": "zhejiang-round275-fy23table",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2023年一般公共预算执行情况附表一、二，完成实绩或支出实绩",
+      "note": "政府财政报告全区收入和支出亿元数与该两张表的万元数一致。地方税收单独列示，未计上划中央收入。",
+      "budgetRevenueWan": 1005385,
+      "taxRevenueWan": 813010,
+      "nonTaxRevenueWan": 192375,
+      "budgetExpenditureWan": 1376229
+    },
+    {
+      "code": 330127,
+      "year": 2023,
+      "source": "zhejiang-round275-ca23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2023年财政决算报告第1至2页、一般公共预算收入及支出决算表",
+      "note": "2023年全县地方一般公共预算收支决算。税非税合计与收入相符，支出与正文一致。",
+      "budgetRevenueWan": 269917,
+      "taxRevenueWan": 220350,
+      "nonTaxRevenueWan": 49567,
+      "budgetExpenditureWan": 894069
+    }
+  ]
+}

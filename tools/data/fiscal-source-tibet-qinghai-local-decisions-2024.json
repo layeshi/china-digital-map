@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "duilongdeqing-2024-fiscal-final": {
+      "title": "堆龙德庆区 2024 年财政总决算表",
+      "publisher": "拉萨市堆龙德庆区财政局",
+      "url": "https://www.dldqq.gov.cn/dldqqrmzf/czjs/202512/70518f3ca4fc46cebf5bf31bace4a8c0/files/74e01c07575f4bcf849849e729681c75.xlsx"
+    },
+    "huangzhong-2024-fiscal-final": {
+      "title": "西宁市湟中区 2024 年度本级财政总决算报表",
+      "publisher": "西宁市湟中区财政局",
+      "url": "https://www.huangzhong.gov.cn/upload/37/3c77e255a7fa090be73743475ee859.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 540103,
+      "year": 2024,
+      "source": "duilongdeqing-2024-fiscal-final",
+      "scope": "government_level",
+      "locator": "决算01表，一般公共预算收支决算总表",
+      "status": "final",
+      "budgetRevenueWan": 79236,
+      "taxRevenueWan": 69775,
+      "nonTaxRevenueWan": 9461,
+      "budgetExpenditureWan": 382266,
+      "note": "按堆龙德庆区财政决算。柳梧街道、热玛岗街道划归高新区代管，拉萨市预决算财政分地区表另列柳梧新区。"
+    },
+    {
+      "code": 630106,
+      "year": 2024,
+      "source": "huangzhong-2024-fiscal-final",
+      "scope": "government_level",
+      "locator": "区本级一般公共预算收支决算总表，第 1–2 页",
+      "status": "final",
+      "budgetRevenueWan": 27960,
+      "taxRevenueWan": 18965,
+      "nonTaxRevenueWan": 8995,
+      "budgetExpenditureWan": 551781
+    }
+  ]
+}

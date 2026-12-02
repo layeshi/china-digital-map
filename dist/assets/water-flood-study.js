@@ -10,7 +10,7 @@ function floodMetric() {
 function activateFloodStudy(retry=false) {
   if (retry) floodStudy.error=false;
   if (floodStudy.data||floodStudy.loading||floodStudy.error) return;
-  floodStudy.loading=loadGzipData('offline-water-poyang-flood','assets/water-poyang-flood.bin?v=38').then(data=>{
+  floodStudy.loading=loadWebData('water-poyang-flood').then(data=>{
     if (!data.stations?.length||!data.years?.length||!data.variables?.length) throw new Error('Poyang flood data');
     floodStudy.data=data;
     if (!data.years.includes(floodStudy.year)) floodStudy.year=data.years.at(-1);

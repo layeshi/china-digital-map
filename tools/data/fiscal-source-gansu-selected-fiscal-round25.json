@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "gansu-baiyinmonth24-round25": {
+      "title": "2024年12月份全区财政收支情况",
+      "publisher": "白银区财政局",
+      "url": "http://www.baiyinqu.gov.cn/XZJDBMDW/bmdw/byqczj/fdzdgknr/ysjs/czszxx/art/2025/art_7b1ed2c09365453bb4e07a5cf4d6bf02.html"
+    },
+    "gansu-jingyuan24-round25": {
+      "title": "2024年靖远县国民经济和社会发展统计公报",
+      "publisher": "靖远县统计局",
+      "url": "https://www.jingyuan.gov.cn/zfxxgk/bmhxzxxgk/bmdw/tjj/fdzdgknr/tjxx/tjgb/art/2025/art_7af78637cac54541b9702d35f280738b.html"
+    },
+    "gansu-jingyuan25-round25": {
+      "title": "2025年靖远县国民经济和社会发展统计公报",
+      "publisher": "靖远县统计局",
+      "url": "https://www.jingyuan.gov.cn/zfxxgk/bmhxzxxgk/bmdw/tjj/fdzdgknr/tjxx/tjgb/art/2026/art_dadf16b9b3d84b498bae8dc7a7d84ba4.html"
+    },
+    "gansu-huining25-round25": {
+      "title": "2025年会宁县国民经济和社会发展统计公报",
+      "publisher": "会宁县统计局",
+      "url": "https://www.huining.gov.cn/xxgk/bmxxgk/tjj/fdzdgknr/tjxx/art/2026/art_60604d0a633445e188a9c39a8caade9f.html"
+    },
+    "gansu-zybook24-round25": {
+      "title": "2024年张掖统计年鉴",
+      "publisher": "张掖市统计局",
+      "url": "https://www.zhangye.gov.cn/sjfb/xbtjnj/202512/t20251201_1483409.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620402,
+      "year": 2024,
+      "source": "gansu-baiyinmonth24-round25",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "全年累计，一、全区一般公共预算收支情况",
+      "budgetRevenueWan": 94421,
+      "taxRevenueWan": 71182,
+      "nonTaxRevenueWan": 23239,
+      "budgetExpenditureWan": 266158,
+      "taxGrowthPct": 10.37,
+      "note": "一般公共预算收入标为区本级。区统计公报报告全年收支及税收，按所刊精度与年末执行数一致。"
+    },
+    {
+      "code": 620421,
+      "year": 2024,
+      "source": "gansu-jingyuan24-round25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "全县财政，地方一般公共预算收入及税收、非税",
+      "budgetRevenueWan": 50364,
+      "taxRevenueWan": 33601,
+      "nonTaxRevenueWan": 16763,
+      "budgetExpenditureWan": 430508,
+      "taxGrowthPct": 9.37
+    },
+    {
+      "code": 620421,
+      "year": 2025,
+      "source": "gansu-jingyuan25-round25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "全县财政，地方一般公共预算收入及税收、非税",
+      "budgetRevenueWan": 57217,
+      "taxRevenueWan": 38844,
+      "nonTaxRevenueWan": 18373,
+      "budgetExpenditureWan": 500251,
+      "taxGrowthPct": 15.6
+    },
+    {
+      "code": 620422,
+      "year": 2025,
+      "source": "gansu-huining25-round25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "全县财政，地方一般公共预算收入及税收、非税",
+      "budgetRevenueWan": 23035,
+      "taxRevenueWan": 12526,
+      "nonTaxRevenueWan": 10509,
+      "budgetExpenditureWan": 472364,
+      "taxGrowthPct": -9.9
+    },
+    {
+      "code": 620700,
+      "year": 2023,
+      "source": "gansu-zybook24-round25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-1和12-2，2023年列，印刷第280—281页",
+      "budgetRevenueWan": 349019,
+      "taxRevenueWan": 150459,
+      "nonTaxRevenueWan": 198560,
+      "budgetExpenditureWan": 1967762
+    },
+    {
+      "code": 620700,
+      "year": 2024,
+      "source": "gansu-zybook24-round25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-1和12-2，2024年列，印刷第280—281页",
+      "budgetRevenueWan": 362895,
+      "taxRevenueWan": 171172,
+      "nonTaxRevenueWan": 191723,
+      "budgetExpenditureWan": 2060222,
+      "taxGrowthPct": 13.8
+    }
+  ]
+}

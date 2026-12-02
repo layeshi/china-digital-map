@@ -247,13 +247,7 @@ async function initializeCivil() {
   civil.loading = true;
   civil.error = false;
   try {
-    const embedded = byId('offline-civil').content.querySelector('script');
-    if (embedded) civil.data=JSON.parse(embedded.textContent);
-    else {
-      const response=await fetch('assets/civil.json?v=38');
-      if (!response.ok) throw new Error(`地图对象载入失败 ${response.status}`);
-      civil.data=await response.json();
-    }
+    civil.data=await loadWebData('civil');
     civil.points=[...civil.data.points].sort((a,b)=>{
       const priority={park:7,heritage:6,university:5,air:4,port:3,station:2,power:1};
       return priority[b.kind]-priority[a.kind] || b.weight-a.weight;

@@ -1,0 +1,226 @@
+{
+  "sources": {
+    "guangxi-youjiang-decisions-2024-round33": {
+      "title": "百色市右江区人民政府关于2024年右江区本级财政决算草案的报告",
+      "publisher": "百色市右江区财政局",
+      "url": "http://www.bsyj.gov.cn/xxgk/zfxxgk/fdzdgknr/zdlr/yjsgkpt/zfyjs/zfjs/2025/t26044953.shtml"
+    },
+    "guangxi-tianyang-decisions-2024-round33": {
+      "title": "百色市田阳区2024年财政决算草案报告",
+      "publisher": "百色市田阳区财政局",
+      "url": "http://www.gxty.gov.cn/zfxxgk/fdzdgknr_1_1_1/czjs/zfjs/zfjs_2025/t26179233.shtml"
+    },
+    "guangxi-tiandong-decisions-2024-round33": {
+      "title": "田东县2024年财政决算报告",
+      "publisher": "田东县财政局",
+      "url": "http://www.gxtd.gov.cn/xxgk/fdzdgknr/czxx/zfjs/zfjs2025/t26073372.shtml"
+    },
+    "guangxi-debao-decisions-2024-round33": {
+      "title": "关于德保县2024年财政决算草案的报告",
+      "publisher": "德保县财政局",
+      "url": "http://www.debao.gov.cn/xxgk/fdzdgknr/dbxyjsgkpt/zfjs/zfjs2025/t26117037.shtml"
+    },
+    "guangxi-napo-decisions-2024-round33": {
+      "title": "那坡县人民政府关于2024年财政决算的报告（草案）",
+      "publisher": "那坡县财政局",
+      "url": "http://www.napo.gov.cn/zfxxgkzl/fdzdgknr/czxx/xzfjs/t26091725.shtml"
+    },
+    "guangxi-lingyun-decisions-2024-round33": {
+      "title": "2024年度县本级财政决算草案的报告",
+      "publisher": "凌云县财政局",
+      "url": "http://www.lingyun.gov.cn/zwgk/zdlyxxgk/czyjs/zfjs/t26010628.shtml"
+    },
+    "guangxi-leye-decisions-2024-round33": {
+      "title": "乐业县2024年财政决算草案报告",
+      "publisher": "乐业县财政局",
+      "url": "http://www.leye.gov.cn/xxgk/czxx/lyzfjs/t27056957.shtml"
+    },
+    "guangxi-tianlin-decisions-2024-round33": {
+      "title": "关于田林县2024年财政决算草案的报告",
+      "publisher": "田林县财政局",
+      "url": "http://www.tianlin.gov.cn/xxgk/zfxxgkzl/fdzdgknr/zdxx/czyjs/zfjs/t25951478.shtml"
+    },
+    "guangxi-xilin-decisions-2024-round33": {
+      "title": "西林县2024年决算报告",
+      "publisher": "西林县财政局",
+      "url": "http://www.gxxl.gov.cn/xxgk/zdlyxxgk/xlxyjsgkpt/xzfjs/2024/t27088375.shtml"
+    },
+    "guangxi-longlin-decisions-2024-round33": {
+      "title": "2024隆林各族自治县财政决算草案报告",
+      "publisher": "隆林各族自治县财政局",
+      "url": "http://www.gxll.gov.cn/xxgk/zdlyxxgk/czyjs/zfjs/2025/t26170007.shtml"
+    },
+    "guangxi-jingxi-decisions-2024-round33": {
+      "title": "关于2024年靖西市本级决算报告",
+      "publisher": "靖西市财政局",
+      "url": "http://www.jingxi.gov.cn/xxgk/fdzdgkmr/jcxxgk/czxx/zfjsgk/t26043673.shtml"
+    },
+    "guangxi-pingguo-decisions-2024-round33": {
+      "title": "关于平果市2024年财政决算草案的报告",
+      "publisher": "平果市财政局",
+      "url": "http://www.pingguo.gov.cn/xxgk/fdzdgknr/czyjs/zfjs/t26148376.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 451002,
+      "year": 2024,
+      "source": "guangxi-youjiang-decisions-2024-round33",
+      "locator": "决算工作簿表一第4、20、29行、表二、三，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 68661,
+      "taxRevenueWan": 42815,
+      "nonTaxRevenueWan": 25846,
+      "budgetExpenditureWan": 292313,
+      "taxGrowthPct": 2.58,
+      "note": "右江区自身财政决算。百东新区开发范围涉及右江、田阳，财政事权另有安排。"
+    },
+    {
+      "code": 451003,
+      "year": 2024,
+      "source": "guangxi-tianyang-decisions-2024-round33",
+      "locator": "决算工作簿表一第5行、表二第7、22行、表三，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 57658,
+      "taxRevenueWan": 35650,
+      "nonTaxRevenueWan": 22008,
+      "budgetExpenditureWan": 296260,
+      "taxGrowthPct": 16.95,
+      "note": "田阳区自身财政决算。百东新区开发范围涉及右江、田阳，财政事权另有安排。"
+    },
+    {
+      "code": 451022,
+      "year": 2024,
+      "source": "guangxi-tiandong-decisions-2024-round33",
+      "locator": "决算工作簿表一、二、三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 138264,
+      "taxRevenueWan": 55954,
+      "nonTaxRevenueWan": 82310,
+      "budgetExpenditureWan": 365905,
+      "taxGrowthPct": 39.67
+    },
+    {
+      "code": 451024,
+      "year": 2024,
+      "source": "guangxi-debao-decisions-2024-round33",
+      "locator": "报告一及决算工作簿表一至三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 106452,
+      "taxRevenueWan": 48414,
+      "nonTaxRevenueWan": 58038,
+      "budgetExpenditureWan": 346440,
+      "taxGrowthPct": 27.53
+    },
+    {
+      "code": 451026,
+      "year": 2024,
+      "source": "guangxi-napo-decisions-2024-round33",
+      "locator": "决算工作簿表一至三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 38769,
+      "taxRevenueWan": 14314,
+      "nonTaxRevenueWan": 24455,
+      "budgetExpenditureWan": 294340,
+      "note": "报告列全县预算收支总额。收入分项直接采年度财政收支决算工作簿。"
+    },
+    {
+      "code": 451027,
+      "year": 2024,
+      "source": "guangxi-lingyun-decisions-2024-round33",
+      "locator": "决算工作簿L01第5、6、123行及L02第5行，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 18424,
+      "taxRevenueWan": 6720,
+      "nonTaxRevenueWan": 11704,
+      "budgetExpenditureWan": 225386,
+      "taxGrowthPct": 4.17,
+      "note": "非税金额采决算工作簿，报告正文所列比附表多1万元。录入19表的乡镇税收和非税均为零。"
+    },
+    {
+      "code": 451028,
+      "year": 2024,
+      "source": "guangxi-leye-decisions-2024-round33",
+      "locator": "决算工作簿决算01、04、08表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 26172,
+      "taxRevenueWan": 9618,
+      "nonTaxRevenueWan": 16554,
+      "budgetExpenditureWan": 191156,
+      "note": "正文税收9619万元、非税16553万元。采用工作簿总表、明细表和分级表一致的分项。"
+    },
+    {
+      "code": 451029,
+      "year": 2024,
+      "source": "guangxi-tianlin-decisions-2024-round33",
+      "locator": "决算工作簿表一第6、24、34行、表二、三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 57803,
+      "taxRevenueWan": 16546,
+      "nonTaxRevenueWan": 41257,
+      "budgetExpenditureWan": 277864,
+      "taxGrowthPct": 1.37,
+      "note": "正式支出决算较自治区年鉴初步数多590万元，报告明确说明年终决算较早前执行数增加590万元。"
+    },
+    {
+      "code": 451030,
+      "year": 2024,
+      "source": "guangxi-xilin-decisions-2024-round33",
+      "locator": "决算工作簿一般公共预算收支决算总表、收入决算表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 41989,
+      "taxRevenueWan": 9692,
+      "nonTaxRevenueWan": 32297,
+      "budgetExpenditureWan": 218073,
+      "taxGrowthPct": -24.28
+    },
+    {
+      "code": 451031,
+      "year": 2024,
+      "source": "guangxi-longlin-decisions-2024-round33",
+      "locator": "决算报告第一部分一般公共预算收入及支出决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 52705,
+      "taxRevenueWan": 22879,
+      "nonTaxRevenueWan": 29826,
+      "budgetExpenditureWan": 335020,
+      "taxGrowthPct": 17.01
+    },
+    {
+      "code": 451081,
+      "year": 2024,
+      "source": "guangxi-jingxi-decisions-2024-round33",
+      "locator": "决算工作簿一般公共预算收支决算总表与收支决算表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 157586,
+      "taxRevenueWan": 109827,
+      "nonTaxRevenueWan": 47759,
+      "budgetExpenditureWan": 578356,
+      "taxGrowthPct": 34.84
+    },
+    {
+      "code": 451082,
+      "year": 2024,
+      "source": "guangxi-pingguo-decisions-2024-round33",
+      "locator": "决算报表PDF表一至三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 228249,
+      "taxRevenueWan": 118594,
+      "nonTaxRevenueWan": 109655,
+      "budgetExpenditureWan": 442498,
+      "taxGrowthPct": 4.6
+    }
+  ]
+}

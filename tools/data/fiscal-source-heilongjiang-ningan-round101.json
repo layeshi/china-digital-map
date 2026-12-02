@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round101-ningan": {
+      "title": "宁安市2024年政府决算",
+      "publisher": "宁安市财政局",
+      "url": "http://cz.ningan.gov.cn/detail?id=3767"
+    }
+  },
+  "rows": [
+    {
+      "code": 231084,
+      "year": 2024,
+      "source": "heilongjiang-round101-ningan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件表2.3、2.4，PDF第16、17页，决算数列",
+      "budgetRevenueWan": 54330,
+      "taxRevenueWan": 17442,
+      "nonTaxRevenueWan": 36888,
+      "budgetExpenditureWan": 415714,
+      "note": "报告称本级，表2.1另列全市相同收支；收入同比栏-93.8%与总表-25.8%不一致，该比例未采纳。"
+    }
+  ]
+}

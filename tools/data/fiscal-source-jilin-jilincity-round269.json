@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "jilin-round269-cy24": {
+      "url": "http://xxgk.jlscy.gov.cn/gzbm/czj_1/xbgkml/202510/t20251010_1290157.html",
+      "publisher": "吉林市昌邑区人民政府",
+      "title": "2024年吉林市昌邑区政府财政决算"
+    },
+    "jilin-round269-cy25": {
+      "url": "http://xxgk.jlscy.gov.cn/gzbm/czj_1/xbgkml/202609/t20260909_1335613.html",
+      "publisher": "吉林市昌邑区人民政府",
+      "title": "2025年吉林市昌邑区政府财政决算"
+    },
+    "jilin-round269-lt23": {
+      "url": "http://xxgk.longtan.gov.cn/gzbm/cyqmzj/xxgkml/202409/t20240918_1226831.html",
+      "publisher": "吉林市龙潭区人民政府",
+      "title": "2023年吉林市龙潭区政府财政决算"
+    },
+    "jilin-round269-lt24": {
+      "url": "http://xxgk.longtan.gov.cn/gzbm/cyqmzj/xxgkml/202509/t20250923_1288281.html",
+      "publisher": "吉林市龙潭区人民政府",
+      "title": "2024年吉林市龙潭区政府财政决算"
+    },
+    "jilin-round269-lt25": {
+      "url": "http://xxgk.longtan.gov.cn/gzbm/cyqmzj/xxgkml/202609/t20260914_1336310.html",
+      "publisher": "吉林市龙潭区人民政府",
+      "title": "2025年吉林市龙潭区政府财政决算"
+    },
+    "jilin-round269-cv23": {
+      "url": "http://xxgk.jlcy.gov.cn/gzbm/cyqczj/xxgkml/202408/t20240826_1223227.html",
+      "publisher": "吉林市船营区人民政府",
+      "title": "2023年吉林市船营区政府财政决算"
+    },
+    "jilin-round269-cv24": {
+      "url": "http://xxgk.jlcy.gov.cn/gzbm/cyqczj/xxgkml/202511/t20251104_1293736.html",
+      "publisher": "吉林市船营区人民政府",
+      "title": "2024年吉林市船营区政府财政决算"
+    },
+    "jilin-round269-cv25": {
+      "url": "http://www.jlcy.gov.cn/tzgg/202609/t20260923_1338133.html",
+      "publisher": "吉林市船营区人民政府",
+      "title": "2025年吉林市船营区政府财政决算"
+    },
+    "jilin-round269-fm24": {
+      "url": "http://xxgk.jlfm.gov.cn/gzbm/cyqrsj/xxgkml/202508/t20250829_1283237.html",
+      "publisher": "吉林市丰满区人民政府",
+      "title": "2024年吉林市丰满区政府财政决算"
+    },
+    "jilin-round269-fm25": {
+      "url": "http://xxgk.jlfm.gov.cn/gzbm/cyqrsj/xxgkml/202608/t20260814_1332204.html",
+      "publisher": "吉林市丰满区人民政府",
+      "title": "2025年吉林市丰满区政府财政决算"
+    },
+    "jilin-round269-fm23": {
+      "url": "http://xxgk.jlfm.gov.cn/gzbm/cyqrsj/xxgkml/202409/t20240927_1228442.html",
+      "publisher": "吉林市丰满区人民政府",
+      "title": "2023年吉林市丰满区政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 220202,
+      "year": 2024,
+      "source": "jilin-round269-cy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府区本级决算报告第一部分第1至2页，及财政总决算报表决算01和04表",
+      "note": "区本级。收支和收入结构在区人大报告与财政总决算报表一致。",
+      "budgetRevenueWan": 23109,
+      "taxRevenueWan": 18467,
+      "nonTaxRevenueWan": 4642,
+      "budgetExpenditureWan": 165078
+    },
+    {
+      "code": 220202,
+      "year": 2025,
+      "source": "jilin-round269-cy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿J01、J01-2及政府区本级决算报告第一部分",
+      "note": "区本级，收入及支出实际金额从工作簿和正文交叉核对。",
+      "budgetRevenueWan": 30059,
+      "taxRevenueWan": 20452,
+      "nonTaxRevenueWan": 9607,
+      "budgetExpenditureWan": 207933
+    },
+    {
+      "code": 220203,
+      "year": 2023,
+      "source": "jilin-round269-lt23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区财政总决算附件第07至09项，决算数列",
+      "note": "附件正文为2022年报告，财政原表标题及数据为2023年。2024年报告列出增减额复核2023年收入及支出。区级体制留用口径。",
+      "budgetRevenueWan": 84485,
+      "taxRevenueWan": 69853,
+      "nonTaxRevenueWan": 14632,
+      "budgetExpenditureWan": 144050
+    },
+    {
+      "code": 220203,
+      "year": 2024,
+      "source": "jilin-round269-lt24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区财政总决算附件第07至09项，决算数列及政府报告第一部分",
+      "note": "采用区级体制留用口径。收入表未列税收小计，科目101下直接列示的款级税收合计55203万元，亦等于同表收入减非税。",
+      "budgetRevenueWan": 73819,
+      "taxRevenueWan": 55203,
+      "nonTaxRevenueWan": 18616,
+      "budgetExpenditureWan": 167516
+    },
+    {
+      "code": 220203,
+      "year": 2025,
+      "source": "jilin-round269-lt25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区财政总决算附件第07至09项，决算数列及政府报告第一部分",
+      "note": "区级体制留用收入，决算表及政府报告列同范围数据。",
+      "budgetRevenueWan": 99838,
+      "taxRevenueWan": 59842,
+      "nonTaxRevenueWan": 39996,
+      "budgetExpenditureWan": 205997
+    },
+    {
+      "code": 220204,
+      "year": 2023,
+      "source": "jilin-round269-cv23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级政府决算附件第1、7至10项",
+      "note": "区本级政府财政，在2023年预算执行审计报告中核对同额收入和支出。",
+      "budgetRevenueWan": 25277,
+      "taxRevenueWan": 22062,
+      "nonTaxRevenueWan": 3215,
+      "budgetExpenditureWan": 153301
+    },
+    {
+      "code": 220204,
+      "year": 2024,
+      "source": "jilin-round269-cv24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级政府决算附件第1、7至10项和一般公共预算本级基本支出经济分类录入表",
+      "note": "区本级。两张功能分类明细表的总计沿用上年153301万元，政府决算报告和经济分类录入总项同列当年187904万元，且报告收支总计与审计报告相符。",
+      "budgetRevenueWan": 26631,
+      "taxRevenueWan": 22066,
+      "nonTaxRevenueWan": 4565,
+      "budgetExpenditureWan": 187904
+    },
+    {
+      "code": 220204,
+      "year": 2025,
+      "source": "jilin-round269-cv25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区本级政府决算附件第1、7至10项",
+      "note": "区本级。报告另列全口径与地方级收入，区本级税收、非税、收入及支出同范围。",
+      "budgetRevenueWan": 35857,
+      "taxRevenueWan": 18430,
+      "nonTaxRevenueWan": 17427,
+      "budgetExpenditureWan": 198842
+    },
+    {
+      "code": 220211,
+      "year": 2024,
+      "source": "jilin-round269-fm24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算公开附件PDF第4页报告和第15至18页一般公共预算收入及支出决算表",
+      "note": "区政府财政范围。原表财政支出包含区级执行的上级补助支出，报告另列可用本级资金支出约12.42亿元，按地方一般公共预算决算支出记录。核对扫描原图税收25531万元。",
+      "budgetRevenueWan": 36121,
+      "taxRevenueWan": 25531,
+      "nonTaxRevenueWan": 10590,
+      "budgetExpenditureWan": 217803
+    },
+    {
+      "code": 220211,
+      "year": 2025,
+      "source": "jilin-round269-fm25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算公开附件PDF第4页报告和第15至18页一般公共预算收入及支出决算表",
+      "note": "区政府财政范围。区本级税收和非税来自决算表，区级地方一般公共预算支出与同表及政府报告一致。正文另列本级资金支出113562万元。",
+      "budgetRevenueWan": 73523,
+      "taxRevenueWan": 29711,
+      "nonTaxRevenueWan": 43812,
+      "budgetExpenditureWan": 168792
+    },
+    {
+      "code": 220211,
+      "year": 2023,
+      "source": "jilin-round269-fm23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算公开附件PDF第4页报告和第15至18页一般公共预算收入及支出决算表",
+      "note": "区政府财政范围，扫描原件的一般公共预算收入、支出表及本级表金额同额。以万元原表为准。",
+      "budgetRevenueWan": 38464,
+      "taxRevenueWan": 23984,
+      "nonTaxRevenueWan": 14480,
+      "budgetExpenditureWan": 186923
+    }
+  ]
+}

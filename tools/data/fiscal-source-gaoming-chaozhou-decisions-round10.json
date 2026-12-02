@@ -1,0 +1,197 @@
+{
+  "sources": {
+    "gd-440608-final-2023": {
+      "title": "2023年度佛山市高明区政府决算",
+      "publisher": "佛山市高明区财政局",
+      "url": "https://www.gaoming.gov.cn/zwgk/zdlyxxgkzl/czysjshsgjfgk/czyjs/content/post_6150630.html"
+    },
+    "gd-440608-final-2024": {
+      "title": "2024年度佛山市高明区政府决算",
+      "publisher": "佛山市高明区财政局",
+      "url": "https://www.gaoming.gov.cn/zwgk/zdlyxxgkzl/czysjshsgjfgk/czyjs/content/post_6809494.html"
+    },
+    "gd-440608-final-2025": {
+      "title": "2025年度佛山市高明区政府决算",
+      "publisher": "佛山市高明区财政局",
+      "url": "https://www.gaoming.gov.cn/zwgk/zdlyxxgkzl/czysjshsgjfgk/czyjs/content/post_7340841.html"
+    },
+    "gd-445102-final-2023": {
+      "title": "2023年度潮州市湘桥区政府决算",
+      "publisher": "潮州市湘桥区财政局",
+      "url": "https://www.xiangqiao.gov.cn/zwgk/zdlyxx/czxx/czyjs/czjs/content/post_3919572.html"
+    },
+    "gd-445102-final-2024": {
+      "title": "2024年度潮州市湘桥区政府决算",
+      "publisher": "潮州市湘桥区财政局",
+      "url": "https://www.xiangqiao.gov.cn/zwgk/zdlyxx/czxx/czyjs/czjs/content/post_3968602.html"
+    },
+    "gd-445102-final-2025": {
+      "title": "2025年度潮州市湘桥区政府决算",
+      "publisher": "潮州市湘桥区财政局",
+      "url": "https://www.xiangqiao.gov.cn/zwgk/zdlyxx/czxx/czyjs/czjs/content/post_4009375.html"
+    },
+    "gd-445122-final-2023": {
+      "title": "2023年度饶平县政府决算",
+      "publisher": "饶平县财政局",
+      "url": "https://www.raoping.gov.cn/zwgk/czxx/czyjs/content/post_3917533.html"
+    },
+    "gd-445122-final-2024": {
+      "title": "2024年度饶平县政府决算",
+      "publisher": "饶平县财政局",
+      "url": "https://www.raoping.gov.cn/zwgk/czxx/czyjs/content/post_3965541.html"
+    },
+    "gd-445122-final-2025": {
+      "title": "2025年度饶平县政府决算",
+      "publisher": "饶平县财政局",
+      "url": "https://www.raoping.gov.cn/zwgk/czxx/czyjs/content/post_4007274.html"
+    },
+    "gd-445103-execution-2023": {
+      "title": "2024年潮安区政府预算公开",
+      "publisher": "潮州市潮安区财政局",
+      "url": "https://www.chaoan.gov.cn/attachment/0/542/542477/3897049.pdf"
+    },
+    "gd-445103-execution-2024": {
+      "title": "2025年潮安区政府预算公开",
+      "publisher": "潮州市潮安区财政局",
+      "url": "https://www.chaoan.gov.cn/attachment/0/555/555418/3943150.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 440608,
+      "year": 2023,
+      "source": "gd-440608-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第15、16页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 393483,
+      "taxRevenueWan": 185514,
+      "nonTaxRevenueWan": 207969,
+      "budgetExpenditureWan": 555535,
+      "note": "采用全区财政汇总的决算数，按市区税收分库后的区财政口径。"
+    },
+    {
+      "code": 440608,
+      "year": 2024,
+      "source": "gd-440608-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第16、17页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 375252,
+      "taxRevenueWan": 165888,
+      "nonTaxRevenueWan": 209364,
+      "budgetExpenditureWan": 486550,
+      "note": "采用全区财政汇总的决算数，按市区税收分库后的区财政口径。"
+    },
+    {
+      "code": 440608,
+      "year": 2025,
+      "source": "gd-440608-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第14、15页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 381886,
+      "taxRevenueWan": 198929,
+      "nonTaxRevenueWan": 182957,
+      "budgetExpenditureWan": 486440,
+      "note": "采用全区财政汇总的决算数，按市区税收分库后的区财政口径。"
+    },
+    {
+      "code": 445102,
+      "year": 2023,
+      "source": "gd-445102-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第14、16页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 61620,
+      "taxRevenueWan": 40704,
+      "nonTaxRevenueWan": 20916,
+      "budgetExpenditureWan": 235715
+    },
+    {
+      "code": 445102,
+      "year": 2024,
+      "source": "gd-445102-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第15、17页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 67267,
+      "taxRevenueWan": 42140,
+      "nonTaxRevenueWan": 25127,
+      "budgetExpenditureWan": 250919
+    },
+    {
+      "code": 445102,
+      "year": 2025,
+      "source": "gd-445102-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第15、16页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 89392,
+      "taxRevenueWan": 61558,
+      "nonTaxRevenueWan": 27834,
+      "budgetExpenditureWan": 274196
+    },
+    {
+      "code": 445103,
+      "year": 2023,
+      "source": "gd-445103-execution-2023",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算报告第1页，上一年度实际执行的区级一般公共预算收支",
+      "budgetRevenueWan": 140791,
+      "taxRevenueWan": 85145,
+      "nonTaxRevenueWan": 55646,
+      "budgetExpenditureWan": 614989,
+      "note": "枫溪镇财政并入使跨年范围存在差异，采用当年原表实际值。"
+    },
+    {
+      "code": 445103,
+      "year": 2024,
+      "source": "gd-445103-execution-2024",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "预算报告第1页，上一年度实际执行的区级一般公共预算收支",
+      "budgetRevenueWan": 177184,
+      "taxRevenueWan": 107952,
+      "nonTaxRevenueWan": 69232,
+      "budgetExpenditureWan": 693506
+    },
+    {
+      "code": 445122,
+      "year": 2023,
+      "source": "gd-445122-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第10、11页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 98748,
+      "taxRevenueWan": 49535,
+      "nonTaxRevenueWan": 49213,
+      "budgetExpenditureWan": 643179
+    },
+    {
+      "code": 445122,
+      "year": 2024,
+      "source": "gd-445122-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第10、11页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 107797,
+      "taxRevenueWan": 49988,
+      "nonTaxRevenueWan": 57809,
+      "budgetExpenditureWan": 698971
+    },
+    {
+      "code": 445122,
+      "year": 2025,
+      "source": "gd-445122-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件 PDF 第10、11页，一般公共预算收入和支出决算表",
+      "budgetRevenueWan": 133932,
+      "taxRevenueWan": 75695,
+      "nonTaxRevenueWan": 58237,
+      "budgetExpenditureWan": 682623
+    }
+  ]
+}

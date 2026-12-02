@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "zhejiang-round137-shengsi-handbook": {
+      "title": "2024嵊泗统计手册",
+      "publisher": "嵊泗县发展和改革局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2518/site/attach/0/45bff06bcf2b4abaad87825b3a4bdc51.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330902,
+      "year": 2024,
+      "source": "zhejiang-round137-shengsi-handbook",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "横向比较：定海区主要指标情况，PDF第48页（印刷第44页）",
+      "budgetRevenueWan": 324000,
+      "taxRevenueWan": 263000,
+      "roundingWan": 500,
+      "note": "手册横向比较表原值精度为0.1亿元（约1000万元），一般公共预算收入和地方税收收入均直接按原值换算，税收占比仅为近似；尚待政府决算原表及开发区财政范围核实。"
+    },
+    {
+      "code": 330921,
+      "year": 2024,
+      "source": "zhejiang-round137-shengsi-handbook",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "横向比较：岱山县主要指标情况，PDF第50页（印刷第46页）",
+      "budgetRevenueWan": 242000,
+      "taxRevenueWan": 139000,
+      "roundingWan": 500,
+      "note": "手册横向比较表原值精度为0.1亿元（约1000万元），一般公共预算收入和地方税收收入均直接按原值换算，税收占比仅为近似；尚待政府决算原表及开发区财政范围核实。"
+    },
+    {
+      "code": 330922,
+      "year": 2024,
+      "source": "zhejiang-round137-shengsi-handbook",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政金融表，PDF第41页（印刷第37页），2024年列",
+      "budgetRevenueWan": 95166,
+      "taxRevenueWan": 59072,
+      "budgetExpenditureWan": 389289,
+      "nonTaxRevenueWan": 36094,
+      "note": "手册财政金融表同年同一县财政范围，非税收入由一般公共预算收入减税收收入得出；洋山区等财税范围和行政全辖对应关系待核，未叠加上海财政转移收入。"
+    },
+    {
+      "code": 330922,
+      "year": 2023,
+      "source": "zhejiang-round137-shengsi-handbook",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政金融表，PDF第41页（印刷第37页），2023年列",
+      "budgetRevenueWan": 124076,
+      "taxRevenueWan": 54954,
+      "budgetExpenditureWan": 452568,
+      "nonTaxRevenueWan": 69122,
+      "note": "手册财政金融表同年同一县财政范围，非税收入由一般公共预算收入减税收收入得出；洋山区等财税范围和行政全辖对应关系待核，未叠加上海财政转移收入。"
+    }
+  ]
+}

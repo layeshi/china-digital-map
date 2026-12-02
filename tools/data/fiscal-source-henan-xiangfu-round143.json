@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "henan-round143-xiangfu": {
+      "title": "开封市祥符区2024年政府决算公开表",
+      "publisher": "开封市祥符区财政局",
+      "url": "https://www.xiangfuqu.gov.cn/kfsxfqwz/c00208/1992829724904898560/eCNDPE5k.xlsx"
+    }
+  },
+  "rows": [
+    {
+      "code": 410212,
+      "year": 2024,
+      "source": "henan-round143-xiangfu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿决算01表：收入D5、D21；续表本年收入B5、本年支出D5；决算10表第8行",
+      "budgetRevenueWan": 97882,
+      "taxRevenueWan": 66133,
+      "nonTaxRevenueWan": 31749,
+      "budgetExpenditureWan": 403080,
+      "note": "工作簿表头明确标为2024年度“原祥符区”，按原祥符区财政范围记录；与图志现行行政全辖及示范区财政治理范围关系待核，不直接视作全辖。"
+    }
+  ]
+}

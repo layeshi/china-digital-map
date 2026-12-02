@@ -1,0 +1,171 @@
+{
+  "sources": {
+    "zunyi-fenggang-fiscal2023": {
+      "title": "凤冈县2023年财政决算（草案）报告",
+      "publisher": "凤冈县财政局",
+      "url": "https://www.gzfenggang.gov.cn/jgsz/zfbm/czj/zfxxgk/fdzdgknr/czyjshsgjf/202408/t20240823_85462267.html"
+    },
+    "zunyi-fenggang-fiscal2024": {
+      "title": "凤冈县2024年全县财政决算（草案）的报告",
+      "publisher": "凤冈县财政局",
+      "url": "https://www.gzfenggang.gov.cn/jgsz/zfbm/czj/zfxxgk/fdzdgknr/czyjshsgjf/202508/t20250819_88489100.html"
+    },
+    "zunyi-fenggang-fiscal2025": {
+      "title": "凤冈县2025年财政决算（草案）报告",
+      "publisher": "凤冈县财政局",
+      "url": "https://www.gzfenggang.gov.cn/jgsz/zfbm/czj/zfxxgk/fdzdgknr/czyjshsgjf/202608/t20260814_90733460.html"
+    },
+    "zunyi-wuchuan-fiscal2024": {
+      "title": "务川自治县人民政府关于务川自治县2024年财政决算情况的报告",
+      "publisher": "务川自治县财政局",
+      "url": "https://www.gzwuchuan.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202509/t20250905_88570456.html"
+    },
+    "zunyi-wuchuan-fiscal2025": {
+      "title": "2025年务川自治县政府决算公开",
+      "publisher": "务川自治县财政局",
+      "url": "https://www.gzwuchuan.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202609/t20260907_90825095.html"
+    },
+    "zunyi-huichuan-final2024": {
+      "title": "汇川区2024年财政总决算公开",
+      "publisher": "汇川区财政局",
+      "url": "https://www.zyhc.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202507/t20250708_88247903.html"
+    },
+    "zunyi-bozhou-fiscal2023": {
+      "title": "2023年遵义市播州区财政决算",
+      "publisher": "播州区财政局",
+      "url": "https://www.zybz.gov.cn/zfbm/czj/zfxxgk_5668134/fdzdgknr_5668137/czyjs_5668143/202409/t20240923_85745563.html"
+    },
+    "zunyi-bozhou-fiscal2024": {
+      "title": "2024年遵义市播州区财政决算",
+      "publisher": "播州区财政局",
+      "url": "https://www.zybz.gov.cn/zfbm/czj/zfxxgk_5668134/fdzdgknr_5668137/czyjs_5668143/202507/t20250715_88288270.html"
+    },
+    "zunyi-bozhou-fiscal2025": {
+      "title": "遵义市播州区2025年预算执行情况与2026年预算（草案）的报告",
+      "publisher": "播州区财政局",
+      "url": "https://www.zybz.gov.cn/zfbm/czj/zfxxgk_5668134/fdzdgknr_5668137/czyjs_5668143/202602/t20260202_89365171.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 520327,
+      "year": 2023,
+      "source": "zunyi-fenggang-fiscal2023",
+      "locator": "报告附表工作簿，一般公共预算收入决算对比表及支出功能分类表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35029,
+      "taxRevenueWan": 22542,
+      "nonTaxRevenueWan": 12487,
+      "budgetExpenditureWan": 314607
+    },
+    {
+      "code": 520327,
+      "year": 2024,
+      "source": "zunyi-fenggang-fiscal2024",
+      "locator": "报告附表工作簿，一般公共预算收入决算对比表及支出功能分类表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 38319,
+      "taxRevenueWan": 22683,
+      "nonTaxRevenueWan": 15636,
+      "budgetExpenditureWan": 328117
+    },
+    {
+      "code": 520327,
+      "year": 2025,
+      "source": "zunyi-fenggang-fiscal2025",
+      "locator": "报告附表工作簿，一般公共预算收入决算对比表及支出功能分类表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39610,
+      "taxRevenueWan": 25179,
+      "nonTaxRevenueWan": 14431,
+      "budgetExpenditureWan": 303215
+    },
+    {
+      "code": 520326,
+      "year": 2024,
+      "source": "zunyi-wuchuan-fiscal2024",
+      "locator": "政府决算公开表工作簿，决算01表及决算04表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 47719,
+      "taxRevenueWan": 31687,
+      "nonTaxRevenueWan": 16032,
+      "budgetExpenditureWan": 338133
+    },
+    {
+      "code": 520326,
+      "year": 2025,
+      "source": "zunyi-wuchuan-fiscal2025",
+      "locator": "政府决算公开表工作簿，决算01表及决算04表，决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48396,
+      "taxRevenueWan": 30686,
+      "nonTaxRevenueWan": 17710,
+      "budgetExpenditureWan": 365590
+    },
+    {
+      "code": 520303,
+      "year": 2024,
+      "source": "zunyi-huichuan-final2024",
+      "locator": "总预算决算公开压缩包，区级财政决算（草案）的报告第一部分（一）及附表1、2",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 197117,
+      "taxRevenueWan": 150541,
+      "note": "财政报告明确为区本级；2024年收支与遵义统计年鉴分区县汇总一致。",
+      "nonTaxRevenueWan": 46576,
+      "budgetExpenditureWan": 444909
+    },
+    {
+      "code": 520303,
+      "year": 2023,
+      "source": "zunyi-huichuan-final2024",
+      "locator": "区级财政决算（草案）报告附表2，上年决算数列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 187809,
+      "taxRevenueWan": 164454,
+      "nonTaxRevenueWan": 23355
+    },
+    {
+      "code": 520304,
+      "year": 2023,
+      "source": "zunyi-bozhou-fiscal2023",
+      "locator": "附件2、3一般公共预算收入及支出决算表，第1页决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 136518,
+      "taxRevenueWan": 90700,
+      "nonTaxRevenueWan": 45818,
+      "budgetExpenditureWan": 519870
+    },
+    {
+      "code": 520304,
+      "year": 2024,
+      "source": "zunyi-bozhou-fiscal2024",
+      "locator": "附件2、3一般公共预算收入及支出决算表，第1页决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 140374,
+      "taxRevenueWan": 103690,
+      "nonTaxRevenueWan": 36684,
+      "budgetExpenditureWan": 548643
+    },
+    {
+      "code": 520304,
+      "year": 2025,
+      "source": "zunyi-bozhou-fiscal2025",
+      "locator": "报告第一部分全区一般公共预算收支及附件1《一般公共预算部分》表1、2，2025完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 145394,
+      "taxRevenueWan": 112154,
+      "nonTaxRevenueWan": 33240,
+      "budgetExpenditureWan": 570727
+    }
+  ]
+}

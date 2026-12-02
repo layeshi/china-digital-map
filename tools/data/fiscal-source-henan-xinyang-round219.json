@@ -1,0 +1,492 @@
+{
+  "sources": {
+    "henan-round219-sh23": {
+      "url": "https://www.shihe.gov.cn/2024/11-26/458556.html",
+      "publisher": "浉河区财政局",
+      "title": "浉河区2023年政府财政决算"
+    },
+    "henan-round219-sh24": {
+      "url": "https://www.shihe.gov.cn/2025/09-13/731596.html",
+      "publisher": "浉河区财政局",
+      "title": "浉河区2024年政府财政决算"
+    },
+    "henan-round219-sh25": {
+      "url": "https://www.shihe.gov.cn/2026/09-14/806701.html",
+      "publisher": "浉河区财政局",
+      "title": "浉河区2025年政府财政决算"
+    },
+    "henan-round219-pq23": {
+      "url": "https://www.xypingqiao.gov.cn/2024/09-10/486864.html",
+      "publisher": "平桥区财政局",
+      "title": "平桥区2023年政府财政决算"
+    },
+    "henan-round219-pq24": {
+      "url": "https://www.xypingqiao.gov.cn/2025/09-10/695000.html",
+      "publisher": "平桥区财政局",
+      "title": "平桥区2024年政府财政决算"
+    },
+    "henan-round219-ls23": {
+      "url": "https://www.luoshan.gov.cn/2024/09-23/315725.html",
+      "publisher": "罗山县财政局",
+      "title": "罗山县2023年政府财政决算"
+    },
+    "henan-round219-ls24": {
+      "url": "https://www.luoshan.gov.cn/2025/09-19/696272.html",
+      "publisher": "罗山县财政局",
+      "title": "罗山县2024年政府财政决算"
+    },
+    "henan-round219-ls25": {
+      "url": "https://www.luoshan.gov.cn/2026/09-20/804190.html",
+      "publisher": "罗山县财政局",
+      "title": "罗山县2025年政府财政决算"
+    },
+    "henan-round219-gs24": {
+      "url": "https://www.guangshan.gov.cn/2025/09-28/697989.html",
+      "publisher": "光山县财政局",
+      "title": "光山县2024年政府财政决算"
+    },
+    "henan-round219-gs25e": {
+      "url": "https://www.guangshan.gov.cn/2026/03-02/778238.html",
+      "publisher": "光山县财政局",
+      "title": "光山县2025年预算执行情况和2026年政府预算"
+    },
+    "henan-round219-xn23": {
+      "url": "https://www.hnxx.gov.cn/2024/09-12/340035.html",
+      "publisher": "新县财政局",
+      "title": "新县2023年政府财政决算"
+    },
+    "henan-round219-xn24": {
+      "url": "https://www.hnxx.gov.cn/2025/11-10/724627.html",
+      "publisher": "新县财政局",
+      "title": "新县2024年政府财政决算"
+    },
+    "henan-round219-xn25": {
+      "url": "https://www.hnxx.gov.cn/2026/09-01/803082.html",
+      "publisher": "新县财政局",
+      "title": "新县2025年政府财政决算"
+    },
+    "henan-round219-sc23": {
+      "url": "https://www.hnsc.gov.cn/2024/10-10/79889.html",
+      "publisher": "商城县财政局",
+      "title": "商城县2023年政府财政决算"
+    },
+    "henan-round219-sc24": {
+      "url": "https://www.hnsc.gov.cn/2025/09-23/696889.html",
+      "publisher": "商城县财政局",
+      "title": "商城县2024年政府财政决算"
+    },
+    "henan-round219-sc25": {
+      "url": "https://www.hnsc.gov.cn/2026/09-07/811162.html",
+      "publisher": "商城县财政局",
+      "title": "商城县2025年政府财政决算"
+    },
+    "henan-round219-gu23": {
+      "url": "https://www.gushi.gov.cn/2025/01-08/767030.html",
+      "publisher": "固始县财政局",
+      "title": "固始县2023年政府财政决算"
+    },
+    "henan-round219-gu24": {
+      "url": "https://www.gushi.gov.cn/2025/12-02/767033.html",
+      "publisher": "固始县财政局",
+      "title": "固始县2024年政府财政决算"
+    },
+    "henan-round219-gu25b": {
+      "url": "https://www.gushi.gov.cn/2026/02-25/778546.html",
+      "publisher": "固始县财政局",
+      "title": "固始县2025年预算执行情况和2026年政府预算"
+    },
+    "henan-round219-hc23": {
+      "url": "https://www.huangchuan.gov.cn/2025/01-10/418276.html",
+      "publisher": "潢川县财政局",
+      "title": "潢川县2023年政府财政决算"
+    },
+    "henan-round219-hc24": {
+      "url": "https://www.huangchuan.gov.cn/2025/03-05/748636.html",
+      "publisher": "潢川县财政局",
+      "title": "潢川县2024年政府财政决算"
+    },
+    "henan-round219-hc25e": {
+      "url": "https://www.huangchuan.gov.cn/2026/03-05/805318.html",
+      "publisher": "潢川县财政局",
+      "title": "潢川县2025年预算执行情况和2026年政府预算"
+    },
+    "henan-round219-hb23": {
+      "url": "https://www.huaibin.gov.cn/2024/09-27/679608.html",
+      "publisher": "淮滨县财政局",
+      "title": "淮滨县2023年政府财政决算"
+    },
+    "henan-round219-hb24": {
+      "url": "https://www.huaibin.gov.cn/2025/10-15/700847.html",
+      "publisher": "淮滨县财政局",
+      "title": "淮滨县2024年政府财政决算"
+    },
+    "henan-round219-hb25": {
+      "url": "https://www.huaibin.gov.cn/2026/10-08/806589.html",
+      "publisher": "淮滨县财政局",
+      "title": "淮滨县2025年政府财政决算"
+    },
+    "henan-round219-xx23": {
+      "url": "https://www.xixian.gov.cn/2024/10-12/350082.html",
+      "publisher": "息县财政局",
+      "title": "息县2023年政府财政决算"
+    },
+    "henan-round219-xx24": {
+      "url": "https://www.xixian.gov.cn/2025/10-15/700880.html",
+      "publisher": "息县财政局",
+      "title": "息县2024年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 411502,
+      "year": 2023,
+      "source": "henan-round219-sh23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件工作簿附表1–3，完成数",
+      "note": "采用区财政汇总。区统计公报区分行政区划与管理范围，南湾、鸡公山及双井、新申等跨口径部分仍待财政分表核对。",
+      "budgetRevenueWan": 133055,
+      "taxRevenueWan": 112640,
+      "nonTaxRevenueWan": 20415,
+      "budgetExpenditureWan": 372115
+    },
+    {
+      "code": 411502,
+      "year": 2024,
+      "source": "henan-round219-sh24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算ZIP内《2024年财政总决算报表》，附表1–3，完成数",
+      "note": "采用区财政汇总。区统计公报区分行政区划与管理范围，南湾、鸡公山及双井、新申等跨口径部分仍待财政分表核对。",
+      "budgetRevenueWan": 126797,
+      "taxRevenueWan": 102978,
+      "nonTaxRevenueWan": 23819,
+      "budgetExpenditureWan": 410063
+    },
+    {
+      "code": 411502,
+      "year": 2025,
+      "source": "henan-round219-sh25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "总决算ZIP内《2025年财政总决算》，表（1）–（3），决算数",
+      "note": "采用区财政汇总。区统计公报区分行政区划与管理范围，南湾、鸡公山及双井、新申等跨口径部分仍待财政分表核对。",
+      "budgetRevenueWan": 120717,
+      "taxRevenueWan": 101128,
+      "nonTaxRevenueWan": 19589,
+      "budgetExpenditureWan": 342170
+    },
+    {
+      "code": 411503,
+      "year": 2023,
+      "source": "henan-round219-pq23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府总决算工作簿 L01、L02，决算数",
+      "note": "采用区财政合计，羊山新区、高新区和上天梯管理区单列。2023年公报收支为102123、373038，决算数分别为102121、369972。",
+      "budgetRevenueWan": 102121,
+      "taxRevenueWan": 87926,
+      "nonTaxRevenueWan": 14195,
+      "budgetExpenditureWan": 369972
+    },
+    {
+      "code": 411503,
+      "year": 2024,
+      "source": "henan-round219-pq24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府总决算工作簿 L01、L02，决算数",
+      "note": "采用区财政合计，羊山新区、高新区和上天梯管理区单列。",
+      "budgetRevenueWan": 95057,
+      "taxRevenueWan": 79973,
+      "nonTaxRevenueWan": 15084,
+      "budgetExpenditureWan": 391900
+    },
+    {
+      "code": 411521,
+      "year": 2023,
+      "source": "henan-round219-ls23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算RAR内《罗山县决算公开表》，一般公共预算收入、支出决算表的本年合计",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 100400,
+      "taxRevenueWan": 67286,
+      "nonTaxRevenueWan": 33114,
+      "budgetExpenditureWan": 448221
+    },
+    {
+      "code": 411521,
+      "year": 2024,
+      "source": "henan-round219-ls24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算RAR内《罗山县决算公开表》，一般公共预算收入、支出决算表的本年合计",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 86360,
+      "taxRevenueWan": 54560,
+      "nonTaxRevenueWan": 31800,
+      "budgetExpenditureWan": 480381
+    },
+    {
+      "code": 411521,
+      "year": 2025,
+      "source": "henan-round219-ls25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算RAR内《罗山县决算公开表》，一般公共预算收入、支出决算表的本年合计",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 84487,
+      "taxRevenueWan": 52705,
+      "nonTaxRevenueWan": 31782,
+      "budgetExpenditureWan": 427969
+    },
+    {
+      "code": 411522,
+      "year": 2024,
+      "source": "henan-round219-gs24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算工作簿录入01表、录入02表",
+      "note": "全县财政汇总，与全年执行表相同。",
+      "budgetRevenueWan": 75503,
+      "taxRevenueWan": 51617,
+      "nonTaxRevenueWan": 23886,
+      "budgetExpenditureWan": 560256
+    },
+    {
+      "code": 411522,
+      "year": 2025,
+      "source": "henan-round219-gs25e",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2025年预算执行情况及2026年预算（草案）附件 PDF 第1、2页，执行数列",
+      "note": "全县全年执行。",
+      "budgetRevenueWan": 77488,
+      "taxRevenueWan": 52013,
+      "nonTaxRevenueWan": 25475,
+      "budgetExpenditureWan": 519446
+    },
+    {
+      "code": 411523,
+      "year": 2023,
+      "source": "henan-round219-xn23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "公开附表6-1、6-2，2023年决算数",
+      "note": "报告所述全县地方收支，表中称本级收支；采用对应本年收入及功能支出科目，剔除转移、债务等平衡项目。",
+      "budgetRevenueWan": 85748,
+      "taxRevenueWan": 56116,
+      "nonTaxRevenueWan": 29632,
+      "budgetExpenditureWan": 350375
+    },
+    {
+      "code": 411523,
+      "year": 2024,
+      "source": "henan-round219-xn24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "公开附表5-1、5-2，2024年决算数",
+      "note": "报告所述全县地方收支，表中称本级收支；采用对应本年收入及功能支出科目，剔除转移、债务等平衡项目。",
+      "budgetRevenueWan": 80310,
+      "taxRevenueWan": 53865,
+      "nonTaxRevenueWan": 26445,
+      "budgetExpenditureWan": 356423
+    },
+    {
+      "code": 411523,
+      "year": 2025,
+      "source": "henan-round219-xn25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "公开附表5-1、5-2，2025年决算数",
+      "note": "报告所述全县地方收支，表中称本级收支；采用对应本年收入及功能支出科目，剔除转移、债务等平衡项目。",
+      "budgetRevenueWan": 80501,
+      "taxRevenueWan": 53541,
+      "nonTaxRevenueWan": 26960,
+      "budgetExpenditureWan": 347379
+    },
+    {
+      "code": 411524,
+      "year": 2023,
+      "source": "henan-round219-sc23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算ZIP内附件2《总决算报表》，录入01、02表",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 91259,
+      "taxRevenueWan": 62820,
+      "nonTaxRevenueWan": 28439,
+      "budgetExpenditureWan": 476001
+    },
+    {
+      "code": 411524,
+      "year": 2024,
+      "source": "henan-round219-sc24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算RAR内附件2《总决算报表》，录入01、02表",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 81290,
+      "taxRevenueWan": 52989,
+      "nonTaxRevenueWan": 28301,
+      "budgetExpenditureWan": 496596
+    },
+    {
+      "code": 411524,
+      "year": 2025,
+      "source": "henan-round219-sc25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算ZIP内附件7《一般公共预算收支决算表》，录入01、02表",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 74433,
+      "taxRevenueWan": 49949,
+      "nonTaxRevenueWan": 24484,
+      "budgetExpenditureWan": 471230
+    },
+    {
+      "code": 411525,
+      "year": 2023,
+      "source": "henan-round219-gu23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件8《一般公共预算决算表》，录入01、02表",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 217871,
+      "taxRevenueWan": 158091,
+      "nonTaxRevenueWan": 59780,
+      "budgetExpenditureWan": 777911
+    },
+    {
+      "code": 411525,
+      "year": 2024,
+      "source": "henan-round219-gu24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《固始县2024年一般公共预算决算表》决算01表，决算数列",
+      "note": "全县决算。非税调整预算数45685，采用决算数45684。",
+      "budgetRevenueWan": 167959,
+      "taxRevenueWan": 122275,
+      "nonTaxRevenueWan": 45684,
+      "budgetExpenditureWan": 747614
+    },
+    {
+      "code": 411525,
+      "year": 2025,
+      "source": "henan-round219-gu25b",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2026年政府预算公开附件，预算执行报告PDF第2–3页",
+      "note": "全县全年预算执行数。",
+      "budgetRevenueWan": 150843,
+      "taxRevenueWan": 105162,
+      "nonTaxRevenueWan": 45681,
+      "budgetExpenditureWan": 653444
+    },
+    {
+      "code": 411526,
+      "year": 2023,
+      "source": "henan-round219-hc23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算公开工作簿，一般公共预算收支决算总表及J01-2",
+      "note": "县财政汇总。潢川经济开发区和豫东南高新区的财政归属及全行政区范围仍待核。",
+      "budgetRevenueWan": 107996,
+      "taxRevenueWan": 75622,
+      "nonTaxRevenueWan": 32374,
+      "budgetExpenditureWan": 540589
+    },
+    {
+      "code": 411526,
+      "year": 2024,
+      "source": "henan-round219-hc24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算公开工作簿，一般公共预算收支决算总表及J01-2",
+      "note": "县财政汇总。潢川经济开发区和豫东南高新区的财政归属及全行政区范围仍待核。",
+      "budgetRevenueWan": 102950,
+      "taxRevenueWan": 72186,
+      "nonTaxRevenueWan": 30764,
+      "budgetExpenditureWan": 565325
+    },
+    {
+      "code": 411526,
+      "year": 2025,
+      "source": "henan-round219-hc25e",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2026年政府预算公开表首两张工作表，2025年执行情况表实际数及公开说明",
+      "note": "县财政全年执行。潢川经济开发区和豫东南高新区的财政边界待核。",
+      "budgetRevenueWan": 101074,
+      "taxRevenueWan": 71336,
+      "nonTaxRevenueWan": 29738,
+      "budgetExpenditureWan": 557666
+    },
+    {
+      "code": 411527,
+      "year": 2023,
+      "source": "henan-round219-hb23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告第一部分（一）一般公共预算及附件表二、表三",
+      "note": "采用全县同口径决算。",
+      "budgetRevenueWan": 120156,
+      "taxRevenueWan": 74842,
+      "nonTaxRevenueWan": 45314,
+      "budgetExpenditureWan": 480324
+    },
+    {
+      "code": 411527,
+      "year": 2024,
+      "source": "henan-round219-hb24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告第一部分（一）一般公共预算及附件表二、表三",
+      "note": "采用全县同口径决算。",
+      "budgetRevenueWan": 116962,
+      "taxRevenueWan": 79832,
+      "nonTaxRevenueWan": 37130,
+      "budgetExpenditureWan": 495099
+    },
+    {
+      "code": 411527,
+      "year": 2025,
+      "source": "henan-round219-hb25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告第一部分（一）一般公共预算及附件表二、表三",
+      "note": "采用全县同口径决算。",
+      "budgetRevenueWan": 100272,
+      "taxRevenueWan": 75514,
+      "nonTaxRevenueWan": 24758,
+      "budgetExpenditureWan": 423363
+    },
+    {
+      "code": 411528,
+      "year": 2023,
+      "source": "henan-round219-xx23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算公开工作簿一般公共预算收入和支出决算表；报告第一部分",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 106698,
+      "taxRevenueWan": 66432,
+      "nonTaxRevenueWan": 40266,
+      "budgetExpenditureWan": 565982
+    },
+    {
+      "code": 411528,
+      "year": 2024,
+      "source": "henan-round219-xx24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算工作簿一般公共预算收入、支出决算08表，决算数合计列",
+      "note": "收入表县级列同额；全县支出包含乡镇92496万元，采用决算数合计。",
+      "budgetRevenueWan": 96684,
+      "taxRevenueWan": 59191,
+      "nonTaxRevenueWan": 37493,
+      "budgetExpenditureWan": 613445
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "sources": {
+    "gongliu-fiscal-source-2024": {
+      "title": "巩留县 2024 年财政收支资料",
+      "publisher": "巩留县财政局",
+      "url": "https://www.xjgl.gov.cn/xjgl/c118831/202508/6f1d23c1a06c45ac9e4bb96306845848/files/%E6%96%B0%E7%96%86%E4%BC%8A%E7%8A%81%E5%B7%9E%E5%B7%A9%E7%95%99%E5%8E%BF2024%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "huocheng-fiscal-source-2024": {
+      "title": "霍城县 2024 年财政收支资料",
+      "publisher": "霍城县财政局",
+      "url": "https://www.xjhc.gov.cn/xjhc/c113386/202508/2fe3a902dee046549c56ba0bd4bf205b/files/2024%E5%B9%B4%E5%BA%A6%E9%9C%8D%E5%9F%8E%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "dazi-fiscal-source-2024": {
+      "title": "达孜区 2024 年财政收支资料",
+      "publisher": "拉萨市达孜区财政局",
+      "url": "https://www.dzq.gov.cn/dzqzf/czjs/202512/680faa5ed0f146c48737dc7e802aedb8/files/487c4d6a3046405ca431cb53c89b105e.pdf"
+    },
+    "lasa-jurisdiction-fiscal-source-2024": {
+      "title": "拉萨市 2024 年财政收支资料",
+      "publisher": "拉萨市财政局",
+      "url": "https://czj.lasa.gov.cn/czj/czjs/202509/88feb7dca1e549edb2a144dab65e8adf/files/b048b425192e44989f04a9b2f17189ae.pdf"
+    },
+    "lasa-government-level-fiscal-source-2024": {
+      "title": "拉萨市 2024 年财政收支资料",
+      "publisher": "拉萨市财政局",
+      "url": "https://czj.lasa.gov.cn/czj/czjs/202509/88feb7dca1e549edb2a144dab65e8adf/files/d8fe37b8ac09418499dcd61c36d77544.pdf"
+    },
+    "pingan-fiscal-source-2024": {
+      "title": "平安区 2024 年财政收支资料",
+      "publisher": "海东市平安区财政局",
+      "url": "https://pinganqu.gov.cn/uploads/file/20250903/1c22c51fdde16fee9af283f036aa1c91.pdf"
+    },
+    "dangxiong-final-fiscal-source-2024": {
+      "title": "当雄县 2024 年财政收支资料",
+      "publisher": "当雄县财政局",
+      "url": "https://www.dxx.gov.cn/dxxrmzf/czyjs/202510/6ff3638cd0c9406a852c9c1ff4cf0e1d/files/59baa5015e08463a83af93a5ea8a97e8.pdf"
+    },
+    "qushui-final-fiscal-source-2024": {
+      "title": "曲水县 2024 年财政收支资料",
+      "publisher": "曲水县财政局",
+      "url": "https://www.qushuixian.gov.cn/qsx/czyjs/202508/c15a158aabcd48869cb4ac3fe1b3bd3b/files/a402b6da49bf469eb78cb857345ce379.pdf"
+    },
+    "nimu-published-fiscal-source-2024": {
+      "title": "尼木县 2024 年财政收支资料",
+      "publisher": "尼木县统计局",
+      "url": "https://www.nmx.gov.cn/nmx/tjxx/202507/f3d1595db564435f8fc9fa56e2adaaab.shtml"
+    },
+    "xj-654002-fiscal-source-2024": {
+      "title": "伊宁市 2024 年财政收支资料",
+      "publisher": "伊宁市财政局",
+      "url": "https://www.yining.gov.cn/yining/czjyjs/202510/61e72eedf7e64cab8587b3303e7008fa/files/%E4%BC%8A%E5%AE%81%E5%B8%822024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%8F%8A%E2%80%9C%E4%B8%89%E5%85%AC%E2%80%9D%E7%BB%8F%E8%B4%B9%E5%85%AC%E5%BC%80%E6%83%85%E5%86%B5.pdf"
+    },
+    "xj-653101-fiscal-source-2024": {
+      "title": "喀什市 2024 年财政收支资料",
+      "publisher": "喀什市财政局",
+      "url": "http://www.xjks.gov.cn/kss/c109332/202509/3eb40a1bf1554a84a513c4c2fe5523ae/files/2024%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-653126-fiscal-source-2024": {
+      "title": "叶城县 2024 年财政收支资料",
+      "publisher": "叶城县财政局",
+      "url": "http://www.xjyc.gov.cn/ycx/c107356/202510/fbce48e4e7e24f0ba1af5822af2f82fc/files/2.%E5%8F%B6%E5%9F%8E%E5%8E%BF2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80%E6%8A%A5%E5%91%8A.pdf"
+    },
+    "xj-653128-fiscal-source-2024": {
+      "title": "岳普湖县 2024 年财政收支资料",
+      "publisher": "岳普湖县财政局",
+      "url": "http://www.yph.gov.cn/yphx/c108229/202509/b3be405f071442babd713eb631594cb2/files/%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%9A%E4%B8%80%E8%88%AC%E5%85%AC%E5%85%B1%E9%A2%84%E7%AE%97%E5%86%B3%E7%AE%97%E6%83%85%E5%86%B5.pdf"
+    },
+    "xj-653131-fiscal-source-2024": {
+      "title": "塔什库尔干塔吉克自治县 2024 年财政收支资料",
+      "publisher": "塔什库尔干塔吉克自治县财政局",
+      "url": "http://www.tskeg.gov.cn/tskeg/jsgk/202508/d02add4f72bb4af5ab26bfdaccb17b31/files/2024%E5%B9%B4%E5%BA%A6%E5%A1%94%E4%BB%80%E5%BA%93%E5%B0%94%E5%B9%B2%E5%A1%94%E5%90%89%E5%85%8B%E8%87%AA%E6%B2%BB%E5%8E%BF%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-653001-fiscal-source-2024": {
+      "title": "阿图什市 2024 年财政收支资料",
+      "publisher": "阿图什市财政局",
+      "url": "https://www.xjats.gov.cn/xjats/c124860/202509/2be146d86c9449cdb7adaeea43444f22/files/%E9%98%BF%E5%9B%BE%E4%BB%80%E5%B8%822024%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-653022-fiscal-source-2024": {
+      "title": "阿克陶县 2024 年财政收支资料",
+      "publisher": "阿克陶县财政局",
+      "url": "https://www.xjakt.gov.cn/xjakt/c125560/202508/c7c9a4f16a8446d59651c67f517f4009/files/2024%E5%B9%B4%E5%BA%A6%E9%98%BF%E5%85%8B%E9%99%B6%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-652801-fiscal-source-2024": {
+      "title": "库尔勒市 2024 年财政收支资料",
+      "publisher": "库尔勒市财政局",
+      "url": "https://www.xjkel.gov.cn/xjkrls/c125618/202509/19b87c2f13f74e2390a52f99fd511bff/files/2024%E5%B9%B4%E5%BA%93%E5%B0%94%E5%8B%92%E5%B8%82%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-652822-fiscal-source-2024": {
+      "title": "轮台县 2024 年财政收支资料",
+      "publisher": "轮台县财政局",
+      "url": "http://www.xjlt.gov.cn/xjltx/c1104329/202509/f04d6dd8abd54d76b736e60fb66914c3/files/2024%E5%B9%B4%E5%BA%A6%E8%BD%AE%E5%8F%B0%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-652825-fiscal-source-2024": {
+      "title": "且末县 2024 年财政收支资料",
+      "publisher": "且末县财政局",
+      "url": "https://www.xjqmx.gov.cn/xjqmx/2024s/202508/45f6e970c087461e9f68de089beec83f/files/%E4%B8%94%E6%9C%AB%E5%8E%BF2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80%EF%BC%88%E5%AE%9A%EF%BC%89.pdf"
+    },
+    "xj-652827-fiscal-source-2024": {
+      "title": "和静县 2024 年财政收支资料",
+      "publisher": "和静县财政局",
+      "url": "http://www.xjhj.gov.cn/xjhjx/c127698/202509/ccbbcd27d6c14ad39a3d99fe072dd1cd/files/2024%E5%B9%B4%E5%BA%A6%E5%92%8C%E9%9D%99%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-650402-fiscal-source-2024": {
+      "title": "高昌区 2024 年财政收支资料",
+      "publisher": "高昌区财政局",
+      "url": "http://gcq.tlf.gov.cn/gcq/c116643/202510/9d81c3bb2f98426f8bb126aa7aa1ee03/files/681f3accc0b84fbdb8b4773b0c185316.pdf"
+    },
+    "xj-650105-fiscal-source-2024": {
+      "title": "水磨沟区 2024 年财政收支资料",
+      "publisher": "水磨沟区财政局",
+      "url": "http://img.xjsmgq.gov.cn/CMSxjsmgq/202511/202511180407045.pdf"
+    },
+    "xj-653221-fiscal-source-2024": {
+      "title": "和田县 2024 年财政收支资料",
+      "publisher": "和田县财政局",
+      "url": "http://www.htx.gov.cn/htx/c114570/202509/8557adf2945e43ffb815ed44198ab3bc/files/2024%E5%B9%B4%E5%92%8C%E7%94%B0%E5%8E%BF%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80-20260817182957372.pdf"
+    },
+    "xj-650104-fiscal-source-2024": {
+      "title": "新市区 2024 年财政收支资料",
+      "publisher": "新市区财政局",
+      "url": "http://www.uhdz.gov.cn/upload/main/infopublicity/publicinformation/file/2026/10/16/%E9%AB%98%E6%96%B0%E5%8C%BA%EF%BC%88%E6%96%B0%E5%B8%82%E5%8C%BA%EF%BC%892024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xj-653129-fiscal-source-2024": {
+      "title": "伽师县 2024 年财政收支资料",
+      "publisher": "伽师县财政局",
+      "url": "http://www.xjjsx.gov.cn/jsx/c112263/202510/7839a8be113f4d2da581568ee3f0e4af/files/1%E3%80%812024%E5%B9%B4%E4%BC%BD%E5%B8%88%E5%8E%BF%E4%B8%80%E8%88%AC%E5%85%AC%E5%85%B1%E9%A2%84%E7%AE%97%E6%94%B6%E5%85%A5%E5%86%B3%E7%AE%97%E8%A1%A8.pdf"
+    },
+    "xj-654221-fiscal-source-2024": {
+      "title": "额敏县 2024 年财政收支资料",
+      "publisher": "额敏县财政局",
+      "url": "http://www.xjem.gov.cn/xjem/czyjs/202509/9be2493f3cde438fad82037dcbd45c57/files/%E9%A2%9D%E6%95%8F%E5%8E%BF2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80-20260826185822537.zip"
+    },
+    "xj-654223-fiscal-source-2024": {
+      "title": "沙湾市 2024 年财政收支资料",
+      "publisher": "沙湾市财政局",
+      "url": "https://www.xjsw.gov.cn/upload/main/infopublicity/publicinformation/file/2026/11/11/202611111828151179/2024%E5%B9%B4%E5%BA%A6%E6%B2%99%E6%B9%BE%E5%B8%82%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.zip"
+    },
+    "xj-653130-fiscal-source-2024": {
+      "title": "巴楚县 2024 年财政收支资料",
+      "publisher": "巴楚县财政局",
+      "url": "http://www.bachu.gov.cn/bcx/c107049/202510/0c9b67012df34ab0968d80774ab25791/files/%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%EF%BC%9A%E4%B8%80%E8%88%AC%E5%85%AC%E5%85%B1%E9%A2%84%E7%AE%97%E5%86%B3%E7%AE%97%E6%83%85%E5%86%B5.zip"
+    },
+    "xj-653121-fiscal-source-2024": {
+      "title": "疏附县 2024 年财政收支资料",
+      "publisher": "疏附县财政局",
+      "url": "http://www.xjsf.gov.cn/xfx/c106793/202511/34204f8cffac484e9705256147a7a5fc/files/2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.rar"
+    },
+    "xj-650205-fiscal-source-2024": {
+      "title": "乌尔禾区 2024 年财政收支资料",
+      "publisher": "乌尔禾区财政局",
+      "url": "http://www.weh.gov.cn/weh/wehqrmzfp/202509/1deeead58465487986cd8a2efd8c9e21/files/%E4%B9%8C%E5%B0%94%E7%A6%BE%E5%8C%BA2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80-20250910121547874.doc"
+    },
+    "xj-653227-fiscal-source-2024": {
+      "title": "民丰县 2024 年财政收支资料",
+      "publisher": "民丰县财政局",
+      "url": "https://www.mfx.gov.cn/file/upload/202511/17/170516763.zip"
+    },
+    "shache-fiscal-source-2024": {
+      "title": "莎车县 2024 年财政收支资料",
+      "publisher": "莎车县财政局",
+      "url": "https://www.shache.gov.cn/scx/c108026/202511/6dd0fca5ea7541ab8065186897fda82d.shtml"
+    },
+    "nanxian-fiscal-source-2024": {
+      "title": "南县 2024 年财政收支资料",
+      "publisher": "南县财政局",
+      "url": "http://nxjw.nanxian.gov.cn/uploadfiles/202610/2026102817282126843.xlsx"
+    },
+    "jianghua-fiscal-source-2024": {
+      "title": "江华瑶族自治县 2024 年财政收支资料",
+      "publisher": "江华瑶族自治县财政局",
+      "url": "https://www.jh.gov.cn/jh/czyjs/202512/a79b528a897e4d17ba3d414ce9cf7907/files/8374fd99ee294a2bb126fe8566321276.xlsx"
+    },
+    "zhaosu-fiscal-source-2024": {
+      "title": "昭苏县 2024 年财政收支资料",
+      "publisher": "昭苏县财政局",
+      "url": "https://www.zhaosu.gov.cn/zsx/c113856/202508/369eeb0ed2274270b48c34873cb7d0c9/files/%E6%96%B0%E7%96%86%E4%BC%8A%E7%8A%81%E5%B7%9E%E6%98%AD%E8%8B%8F%E5%8E%BF2024%E5%B9%B4%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "jinshi-fiscal-source-2024": {
+      "title": "津市市 2024 年财政收支资料",
+      "publisher": "津市市财政局",
+      "url": "https://www.jinshishi.gov.cn/group1/M00/04/9D/ClADFGiQH2KATYzwAACUmt54-pg98.xlsx"
+    },
+    "anhua-fiscal-source-2024": {
+      "title": "安化县 2024 年财政收支资料",
+      "publisher": "安化县财政局",
+      "url": "http://anhua.gov.cn/uploadfiles/202509/2025090915160448533.xlsx"
+    },
+    "hongkou-fiscal-source-2024": {
+      "title": "虹口区 2024 年财政收支资料",
+      "publisher": "上海市虹口区财政局",
+      "url": "https://www.shhk.gov.cn/shhk-zwgk/rest/frame/base/attach/attachAction/getContent?isCommondto=true&attachGuid=d754b18e-91ed-437c-a29d-6a09def24412"
+    },
+    "fengxian-2023-fiscal-source-2024": {
+      "title": "奉贤区 2024 年财政收支资料",
+      "publisher": "上海市奉贤区人民代表大会常务委员会",
+      "url": "https://fxrd.fengxian.gov.cn/UploadPath/20526044-8195-4b89-9264-0632e9a7a1ca.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 654024,
+      "year": 2023,
+      "source": "gongliu-fiscal-source-2024",
+      "locator": "决算报告第 4–5 页及一般公共预算决算表，2023 年对照按报告列示的同比增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40067,
+      "taxRevenueWan": 26254,
+      "nonTaxRevenueWan": 13813,
+      "budgetExpenditureWan": 306030
+    },
+    {
+      "code": 654024,
+      "year": 2024,
+      "source": "gongliu-fiscal-source-2024",
+      "locator": "决算报告第 4–5 页及一般公共预算决算表，2023 年对照按报告列示的同比增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 46274,
+      "taxRevenueWan": 33490,
+      "nonTaxRevenueWan": 12784,
+      "budgetExpenditureWan": 337625
+    },
+    {
+      "code": 654023,
+      "year": 2024,
+      "source": "huocheng-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，税收、非税收入和本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 67040,
+      "taxRevenueWan": 50930,
+      "nonTaxRevenueWan": 16110,
+      "budgetExpenditureWan": 385180
+    },
+    {
+      "code": 540104,
+      "year": 2024,
+      "source": "dazi-fiscal-source-2024",
+      "locator": "决算01表，全区一般公共预算收支决算总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74042,
+      "taxRevenueWan": 66468,
+      "nonTaxRevenueWan": 7574,
+      "budgetExpenditureWan": 234310
+    },
+    {
+      "code": 540100,
+      "year": 2024,
+      "source": "lasa-jurisdiction-fiscal-source-2024",
+      "locator": "决算01表，全辖一般公共预算收支决算总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1206387,
+      "taxRevenueWan": 1013673,
+      "nonTaxRevenueWan": 192714,
+      "budgetExpenditureWan": 4653495
+    },
+    {
+      "code": 540100,
+      "year": 2024,
+      "source": "lasa-government-level-fiscal-source-2024",
+      "locator": "决算01表，市本级一般公共预算收支决算总表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 745065,
+      "taxRevenueWan": 641019,
+      "nonTaxRevenueWan": 104046,
+      "budgetExpenditureWan": 2263460
+    },
+    {
+      "code": 630203,
+      "year": 2024,
+      "source": "pingan-fiscal-source-2024",
+      "locator": "第 1 页，全区一般公共预算收支决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 26153,
+      "taxRevenueWan": 20198,
+      "nonTaxRevenueWan": 5955,
+      "budgetExpenditureWan": 229785
+    },
+    {
+      "code": 540122,
+      "year": 2024,
+      "source": "dangxiong-final-fiscal-source-2024",
+      "locator": "决算01表，一般公共预算收支决算总表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 11017,
+      "taxRevenueWan": 6651,
+      "nonTaxRevenueWan": 4366,
+      "budgetExpenditureWan": 188898
+    },
+    {
+      "code": 540124,
+      "year": 2024,
+      "source": "qushui-final-fiscal-source-2024",
+      "locator": "2024 年财政收支决算分析报告，全县一般公共预算收支决算情况",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33104,
+      "taxRevenueWan": 30437,
+      "nonTaxRevenueWan": 2667,
+      "budgetExpenditureWan": 230903
+    },
+    {
+      "code": 540123,
+      "year": 2024,
+      "source": "nimu-published-fiscal-source-2024",
+      "locator": "2024 年统计公报，财政收支，原表以亿元公布",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 10100,
+      "budgetExpenditureWan": 179000
+    },
+    {
+      "code": 654002,
+      "year": 2024,
+      "source": "xj-654002-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 380107,
+      "taxRevenueWan": 318989,
+      "nonTaxRevenueWan": 61118,
+      "budgetExpenditureWan": 804872
+    },
+    {
+      "code": 653101,
+      "year": 2024,
+      "source": "xj-653101-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 278655,
+      "taxRevenueWan": 189180,
+      "nonTaxRevenueWan": 89475,
+      "budgetExpenditureWan": 855237
+    },
+    {
+      "code": 653126,
+      "year": 2024,
+      "source": "xj-653126-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74836,
+      "taxRevenueWan": 36856,
+      "nonTaxRevenueWan": 37980,
+      "budgetExpenditureWan": 806921
+    },
+    {
+      "code": 653128,
+      "year": 2024,
+      "source": "xj-653128-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 30556,
+      "taxRevenueWan": 12347,
+      "nonTaxRevenueWan": 18209,
+      "budgetExpenditureWan": 366978
+    },
+    {
+      "code": 653131,
+      "year": 2024,
+      "source": "xj-653131-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 23593,
+      "taxRevenueWan": 8641,
+      "nonTaxRevenueWan": 14952,
+      "budgetExpenditureWan": 264893
+    },
+    {
+      "code": 653001,
+      "year": 2024,
+      "source": "xj-653001-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 64107,
+      "taxRevenueWan": 42221,
+      "nonTaxRevenueWan": 21886,
+      "budgetExpenditureWan": 496547
+    },
+    {
+      "code": 653022,
+      "year": 2024,
+      "source": "xj-653022-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 71924,
+      "taxRevenueWan": 37748,
+      "nonTaxRevenueWan": 34176,
+      "budgetExpenditureWan": 543674
+    },
+    {
+      "code": 652801,
+      "year": 2024,
+      "source": "xj-652801-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 353922,
+      "taxRevenueWan": 303074,
+      "nonTaxRevenueWan": 50848,
+      "budgetExpenditureWan": 608024
+    },
+    {
+      "code": 652822,
+      "year": 2024,
+      "source": "xj-652822-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 143288,
+      "taxRevenueWan": 103420,
+      "nonTaxRevenueWan": 39868,
+      "budgetExpenditureWan": 359471
+    },
+    {
+      "code": 652825,
+      "year": 2024,
+      "source": "xj-652825-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33261,
+      "taxRevenueWan": 19644,
+      "nonTaxRevenueWan": 13617,
+      "budgetExpenditureWan": 206389
+    },
+    {
+      "code": 652827,
+      "year": 2024,
+      "source": "xj-652827-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 91671,
+      "taxRevenueWan": 75296,
+      "nonTaxRevenueWan": 16375,
+      "budgetExpenditureWan": 386820
+    },
+    {
+      "code": 650402,
+      "year": 2024,
+      "source": "xj-650402-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 154172,
+      "taxRevenueWan": 81975,
+      "nonTaxRevenueWan": 72197,
+      "budgetExpenditureWan": 350249
+    },
+    {
+      "code": 650105,
+      "year": 2024,
+      "source": "xj-650105-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 325712,
+      "taxRevenueWan": 296715,
+      "nonTaxRevenueWan": 28997,
+      "budgetExpenditureWan": 288052
+    },
+    {
+      "code": 653221,
+      "year": 2024,
+      "source": "xj-653221-fiscal-source-2024",
+      "locator": "本级决算报告及一般公共预算收入和支出决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 63638,
+      "taxRevenueWan": 44936,
+      "nonTaxRevenueWan": 18702,
+      "budgetExpenditureWan": 542602
+    },
+    {
+      "code": 650104,
+      "year": 2024,
+      "source": "xj-650104-fiscal-source-2024",
+      "locator": "一般公共预算收入及支出决算表，本年收支合计",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 513690,
+      "taxRevenueWan": 405999,
+      "nonTaxRevenueWan": 107691,
+      "budgetExpenditureWan": 496233,
+      "note": "按高新区（新市区）政府决算保留合署财政范围。"
+    },
+    {
+      "code": 653129,
+      "year": 2024,
+      "source": "xj-653129-fiscal-source-2024",
+      "locator": "一般公共预算收入决算表、本年收入合计与支出原表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 64205,
+      "taxRevenueWan": 23375,
+      "nonTaxRevenueWan": 40830,
+      "budgetExpenditureWan": 728441,
+      "note": "支出原表 http://www.xjjsx.gov.cn/jsx/c112263/202510/7839a8be113f4d2da581568ee3f0e4af/files/2、2024年伽师县一般公共预算支出决算表.pdf"
+    },
+    {
+      "code": 654221,
+      "year": 2024,
+      "source": "xj-654221-fiscal-source-2024",
+      "locator": "额敏县政府决算档案，第二部分一般公共预算收入及支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 52927,
+      "taxRevenueWan": 29527,
+      "nonTaxRevenueWan": 23400,
+      "budgetExpenditureWan": 336264
+    },
+    {
+      "code": 654223,
+      "year": 2024,
+      "source": "xj-654223-fiscal-source-2024",
+      "locator": "沙湾市政府决算档案，第二部分一般公共预算收入及支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 123471,
+      "taxRevenueWan": 57922,
+      "nonTaxRevenueWan": 65549,
+      "budgetExpenditureWan": 424490
+    },
+    {
+      "code": 653130,
+      "year": 2024,
+      "source": "xj-653130-fiscal-source-2024",
+      "locator": "巴楚县政府决算档案，第二部分表 1、2，一般公共预算收入和支出",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56129,
+      "taxRevenueWan": 28508,
+      "nonTaxRevenueWan": 27621,
+      "budgetExpenditureWan": 700195
+    },
+    {
+      "code": 653121,
+      "year": 2023,
+      "source": "xj-653121-fiscal-source-2024",
+      "locator": "疏附县政府决算档案，第二部分一般公共预算收入、支出；上年数按报告列示的增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33229,
+      "taxRevenueWan": 17017,
+      "nonTaxRevenueWan": 16212,
+      "budgetExpenditureWan": 407452
+    },
+    {
+      "code": 653121,
+      "year": 2024,
+      "source": "xj-653121-fiscal-source-2024",
+      "locator": "疏附县政府决算档案，第二部分一般公共预算收入、支出；上年数按报告列示的增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 38909,
+      "taxRevenueWan": 19352,
+      "nonTaxRevenueWan": 19557,
+      "budgetExpenditureWan": 456205
+    },
+    {
+      "code": 650205,
+      "year": 2023,
+      "source": "xj-650205-fiscal-source-2024",
+      "locator": "乌尔禾区 2024 年决算报告及一般公共预算决算表，2023 年对照按报告列示的增减金额核对",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 16481,
+      "taxRevenueWan": 1249,
+      "nonTaxRevenueWan": 15232,
+      "budgetExpenditureWan": 70309
+    },
+    {
+      "code": 650205,
+      "year": 2024,
+      "source": "xj-650205-fiscal-source-2024",
+      "locator": "乌尔禾区 2024 年决算报告及一般公共预算决算表，2023 年对照按报告列示的增减金额核对",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 22843,
+      "taxRevenueWan": 12285,
+      "nonTaxRevenueWan": 10558,
+      "budgetExpenditureWan": 87364
+    },
+    {
+      "code": 653227,
+      "year": 2023,
+      "source": "xj-653227-fiscal-source-2024",
+      "locator": "民丰县政府决算压缩包，政府决算正文第 18 页收入及第 34 页起支出表，2023 年对照按报告的增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 12420,
+      "taxRevenueWan": 9098,
+      "nonTaxRevenueWan": 3322,
+      "budgetExpenditureWan": 161086
+    },
+    {
+      "code": 653227,
+      "year": 2024,
+      "source": "xj-653227-fiscal-source-2024",
+      "locator": "民丰县政府决算压缩包，政府决算正文第 18 页收入及第 34 页起支出表，2023 年对照按报告的增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 19458,
+      "taxRevenueWan": 10458,
+      "nonTaxRevenueWan": 9000,
+      "budgetExpenditureWan": 171040
+    },
+    {
+      "code": 653125,
+      "year": 2024,
+      "source": "shache-fiscal-source-2024",
+      "locator": "网页扫描版第 42、50、58、89 页，逐项核对税收、非税、收入和支出合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 87929,
+      "taxRevenueWan": 45357,
+      "nonTaxRevenueWan": 42572,
+      "budgetExpenditureWan": 1022916
+    },
+    {
+      "code": 430921,
+      "year": 2024,
+      "source": "nanxian-fiscal-source-2024",
+      "locator": "表 2、表 7，全辖地方一般公共预算收入、支出决算，保留同口径税收",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 88777,
+      "taxRevenueWan": 70438,
+      "nonTaxRevenueWan": 18339,
+      "budgetExpenditureWan": 515015
+    },
+    {
+      "code": 431129,
+      "year": 2024,
+      "source": "jianghua-fiscal-source-2024",
+      "locator": "附表一至三，一般公共预算收入明细及本年支出决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 126777,
+      "taxRevenueWan": 89846,
+      "nonTaxRevenueWan": 36931,
+      "budgetExpenditureWan": 436895
+    },
+    {
+      "code": 654026,
+      "year": 2023,
+      "source": "zhaosu-fiscal-source-2024",
+      "locator": "政府决算报告，一般公共预算收支决算情况，第 4–6 页，2023 年对照按报告的同比增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 24053,
+      "taxRevenueWan": 12874,
+      "nonTaxRevenueWan": 11179,
+      "budgetExpenditureWan": 312116
+    },
+    {
+      "code": 654026,
+      "year": 2024,
+      "source": "zhaosu-fiscal-source-2024",
+      "locator": "政府决算报告，一般公共预算收支决算情况，第 4–6 页，2023 年对照按报告的同比增减金额核对",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 28066,
+      "taxRevenueWan": 22535,
+      "nonTaxRevenueWan": 5531,
+      "budgetExpenditureWan": 346468
+    },
+    {
+      "code": 430781,
+      "year": 2023,
+      "source": "jinshi-fiscal-source-2024",
+      "locator": "附表 1、2、3，市级地方一般公共预算决算数两年列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 104059,
+      "taxRevenueWan": 31159,
+      "nonTaxRevenueWan": 72900,
+      "budgetExpenditureWan": 287114
+    },
+    {
+      "code": 430781,
+      "year": 2024,
+      "source": "jinshi-fiscal-source-2024",
+      "locator": "附表 1、2、3，市级地方一般公共预算决算数两年列",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 59359,
+      "taxRevenueWan": 29352,
+      "nonTaxRevenueWan": 30007,
+      "budgetExpenditureWan": 273052
+    },
+    {
+      "code": 430923,
+      "year": 2024,
+      "source": "anhua-fiscal-source-2024",
+      "locator": "表 1、2、5，全辖一般公共预算收支决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 119900,
+      "taxRevenueWan": 87106,
+      "nonTaxRevenueWan": 32794,
+      "budgetExpenditureWan": 710658
+    },
+    {
+      "code": 310109,
+      "year": 2024,
+      "source": "hongkou-fiscal-source-2024",
+      "locator": "表一、表二，区本级一般公共预算收入及支出决算",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 2088207,
+      "taxRevenueWan": 1643877,
+      "nonTaxRevenueWan": 444330,
+      "budgetExpenditureWan": 2815350
+    },
+    {
+      "code": 310120,
+      "year": 2023,
+      "source": "fengxian-2023-fiscal-source-2024",
+      "locator": "常委会公报第 36 页，2023 年区级一般公共预算收支决算情况",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 2312276.9,
+      "taxRevenueWan": 2020645.18,
+      "nonTaxRevenueWan": 291631.72,
+      "budgetExpenditureWan": 2907640.11
+    }
+  ]
+}

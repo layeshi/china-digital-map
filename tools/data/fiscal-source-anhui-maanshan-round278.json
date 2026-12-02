@@ -1,0 +1,39 @@
+{
+  "sources": {
+    "anhui-round278-hs24stat": {
+      "url": "https://www.mashsq.gov.cn/xxgk/openness/detail/content/67ab09a6886688cb668b456a.html",
+      "publisher": "马鞍山市花山区统计局",
+      "title": "花山区2024年国民经济和社会发展统计公报"
+    },
+    "anhui-round278-hs25final": {
+      "url": "https://www.mashsq.gov.cn/xxgk/openness/detail/content/6aaa0340886688a46d8b4571.html",
+      "publisher": "马鞍山市花山区财政局",
+      "title": "花山区2025年区级政府决算公开表及说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 340503,
+      "year": 2024,
+      "source": "anhui-round278-hs24stat",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "第13节，一般公共预算收入（亿元）",
+      "note": "公报全年完成18.05亿元，精度0.01亿元。次年决算报告分列行政范围及区级收入，区级188,968万元、同比增长4.69%，与公报金额相符。2024年税额仍待决算核实。",
+      "budgetRevenueWan": 180500
+    },
+    {
+      "code": 340503,
+      "year": 2025,
+      "source": "anhui-round278-hs25final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第1、6页，表一、表三，2025年决算数",
+      "note": "区级决算，报告另列全区行政范围收入37.03亿元。支出取功能分类支出合计。",
+      "taxRevenueWan": 94864,
+      "nonTaxRevenueWan": 94104,
+      "budgetRevenueWan": 188968,
+      "budgetExpenditureWan": 223923
+    }
+  ]
+}

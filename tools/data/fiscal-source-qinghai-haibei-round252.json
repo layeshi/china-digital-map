@@ -1,0 +1,222 @@
+{
+  "sources": {
+    "qinghai-round252-my23": {
+      "url": "https://www.menyuan.gov.cn/public/6617041/9313831.html",
+      "publisher": "门源回族自治县人民政府",
+      "title": "2023年度门源回族自治县政府财政决算公开"
+    },
+    "qinghai-round252-my24": {
+      "url": "https://www.menyuan.gov.cn/public/6617041/9415541.html",
+      "publisher": "门源回族自治县人民政府",
+      "title": "2024年度门源回族自治县政府财政决算公开"
+    },
+    "qinghai-round252-my25": {
+      "url": "https://www.menyuan.gov.cn/public/6617041/9467741.html",
+      "publisher": "门源回族自治县人民政府",
+      "title": "2025年度门源回族自治县政府财政决算公开"
+    },
+    "qinghai-round252-ql23": {
+      "url": "https://www.qilian.gov.cn/public/6617001/9387331.html",
+      "publisher": "祁连县人民政府",
+      "title": "2023年度祁连县政府财政决算公开"
+    },
+    "qinghai-round252-ql24": {
+      "url": "https://www.qilian.gov.cn/public/6617001/9386131.html",
+      "publisher": "祁连县人民政府",
+      "title": "2024年度祁连县政府财政决算公开"
+    },
+    "qinghai-round252-ql25": {
+      "url": "https://www.qilian.gov.cn/public/6617001/9464911.html",
+      "publisher": "祁连县人民政府",
+      "title": "2025年度祁连县政府财政决算公开"
+    },
+    "qinghai-round252-hy23": {
+      "url": "https://www.haiyanxian.gov.cn/public/6617021/9301881.html",
+      "publisher": "海晏县人民政府",
+      "title": "2023年度海晏县政府财政决算公开"
+    },
+    "qinghai-round252-hy24": {
+      "url": "https://www.haiyanxian.gov.cn/public/6617021/9400311.html",
+      "publisher": "海晏县人民政府",
+      "title": "2024年度海晏县政府财政决算公开"
+    },
+    "qinghai-round252-hy25": {
+      "url": "https://www.haiyanxian.gov.cn/public/6617021/9471601.html",
+      "publisher": "海晏县人民政府",
+      "title": "2025年度海晏县政府财政决算公开"
+    },
+    "qinghai-round252-gc23": {
+      "url": "https://www.gangcha.gov.cn/Detailed-document/files/202411051606312184.pdf",
+      "publisher": "刚察县人民政府",
+      "title": "2023年度刚察县政府财政决算公开"
+    },
+    "qinghai-round252-gc24": {
+      "url": "https://www.gangcha.gov.cn/html/5005/328557.html",
+      "publisher": "刚察县人民政府",
+      "title": "2024年度刚察县政府财政决算公开"
+    },
+    "qinghai-round252-gc25": {
+      "url": "https://www.gangcha.gov.cn/html/5005/331013.html",
+      "publisher": "刚察县人民政府",
+      "title": "2025年度刚察县政府财政决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 632221,
+      "year": 2023,
+      "source": "qinghai-round252-my23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算正文扫描图第2、3张，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 22725,
+      "taxRevenueWan": 10383,
+      "nonTaxRevenueWan": 12342,
+      "budgetExpenditureWan": 345716
+    },
+    {
+      "code": 632221,
+      "year": 2024,
+      "source": "qinghai-round252-my24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "网页嵌入的财政总决算公开PDF，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 23852,
+      "taxRevenueWan": 9507,
+      "nonTaxRevenueWan": 14345,
+      "budgetExpenditureWan": 316149
+    },
+    {
+      "code": 632221,
+      "year": 2025,
+      "source": "qinghai-round252-my25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算正文扫描图第2、3张，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 15481,
+      "taxRevenueWan": 7968,
+      "nonTaxRevenueWan": 7513,
+      "budgetExpenditureWan": 294187
+    },
+    {
+      "code": 632222,
+      "year": 2023,
+      "source": "qinghai-round252-ql23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算正文扫描图第9、10张，表1-1、1-2",
+      "note": "县年度政府总决算公开的收支数。",
+      "budgetRevenueWan": 11359,
+      "taxRevenueWan": 5390,
+      "nonTaxRevenueWan": 5969,
+      "budgetExpenditureWan": 220270
+    },
+    {
+      "code": 632222,
+      "year": 2024,
+      "source": "qinghai-round252-ql24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算正文扫描图第8、9张，表1-1、1-2，当年报告第2、3张",
+      "note": "同页政府报告明确列出全县收入与支出，并与原表决算数相符。",
+      "budgetRevenueWan": 12679,
+      "taxRevenueWan": 6293,
+      "nonTaxRevenueWan": 6386,
+      "budgetExpenditureWan": 189411
+    },
+    {
+      "code": 632222,
+      "year": 2025,
+      "source": "qinghai-round252-ql25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算正文扫描图第10、11张，表1-1、1-2",
+      "note": "县年度政府总决算公开的收支数。",
+      "budgetRevenueWan": 8754,
+      "taxRevenueWan": 2908,
+      "nonTaxRevenueWan": 5846,
+      "budgetExpenditureWan": 203534
+    },
+    {
+      "code": 632223,
+      "year": 2023,
+      "source": "qinghai-round252-hy23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算正文扫描图第9、10张，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 11624,
+      "taxRevenueWan": 7228,
+      "nonTaxRevenueWan": 4396,
+      "budgetExpenditureWan": 169673
+    },
+    {
+      "code": 632223,
+      "year": 2024,
+      "source": "qinghai-round252-hy24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算正文扫描图第8、9张，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。红河湾园区和州驻地财税归属待核。",
+      "budgetRevenueWan": 13154,
+      "taxRevenueWan": 7162,
+      "nonTaxRevenueWan": 5992,
+      "budgetExpenditureWan": 139160
+    },
+    {
+      "code": 632223,
+      "year": 2025,
+      "source": "qinghai-round252-hy25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算正文扫描图第11、12张，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 8851,
+      "taxRevenueWan": 5020,
+      "nonTaxRevenueWan": 3831,
+      "budgetExpenditureWan": 152617
+    },
+    {
+      "code": 632224,
+      "year": 2023,
+      "source": "qinghai-round252-gc23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算公开报表表1-1、1-2，决算数列",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 19195,
+      "taxRevenueWan": 13708,
+      "nonTaxRevenueWan": 5487,
+      "budgetExpenditureWan": 222368
+    },
+    {
+      "code": 632224,
+      "year": 2024,
+      "source": "qinghai-round252-gc24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2财政总决算公开报表，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。热水煤炭产业园财税归属待核。",
+      "budgetRevenueWan": 20019,
+      "taxRevenueWan": 13479,
+      "nonTaxRevenueWan": 6540,
+      "budgetExpenditureWan": 187778
+    },
+    {
+      "code": 632224,
+      "year": 2025,
+      "source": "qinghai-round252-gc25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2县本级财政总决算公开报表，表1-1、1-2",
+      "note": "各项来自同年度政府财政总决算；按公开表的县本级范围。",
+      "budgetRevenueWan": 12212,
+      "taxRevenueWan": 4821,
+      "nonTaxRevenueWan": 7391,
+      "budgetExpenditureWan": 176426
+    }
+  ]
+}

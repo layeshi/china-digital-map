@@ -1,0 +1,188 @@
+{
+  "sources": {
+    "huizhou-2025-yearbook-8-3": {
+      "title": "惠州统计年鉴—2025，表8-3 分县区地方一般公共财政预算收支基本情况",
+      "publisher": "惠州市统计局、国家统计局惠州调查队",
+      "url": "https://www.huizhou.gov.cn/attachment/0/360/360379/5697778.pdf#page=241"
+    },
+    "huizhou-2024-yearbook-8-3": {
+      "title": "惠州统计年鉴—2024，表8-3 分县区地方一般公共财政预算收支基本情况",
+      "publisher": "惠州市统计局、国家统计局惠州调查队",
+      "url": "https://www.huizhou.gov.cn/attachment/0/315/315016/5468481.pdf#page=241"
+    }
+  },
+  "rows": [
+    {
+      "code": 441300,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，全市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 4732959,
+      "taxRevenueWan": 2825659,
+      "nonTaxRevenueWan": 1907300,
+      "budgetExpenditureWan": 7267335
+    },
+    {
+      "code": 441300,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，市直列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 1096213,
+      "taxRevenueWan": 789055,
+      "nonTaxRevenueWan": 307158,
+      "budgetExpenditureWan": 1483511
+    },
+    {
+      "code": 441300,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，全市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 4761184,
+      "taxRevenueWan": 2515440,
+      "nonTaxRevenueWan": 2245744,
+      "budgetExpenditureWan": 7033555
+    },
+    {
+      "code": 441300,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，市直列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 1044246,
+      "taxRevenueWan": 706147,
+      "nonTaxRevenueWan": 338099,
+      "budgetExpenditureWan": 1472180
+    },
+    {
+      "code": 441302,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，惠城区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 441919,
+      "taxRevenueWan": 286555,
+      "nonTaxRevenueWan": 155364,
+      "budgetExpenditureWan": 856659,
+      "note": "按年鉴行政区财政列；大亚湾区、仲恺区另单列，未并入。"
+    },
+    {
+      "code": 441302,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，惠城区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 500765,
+      "taxRevenueWan": 237781,
+      "nonTaxRevenueWan": 262984,
+      "budgetExpenditureWan": 866438,
+      "note": "按年鉴行政区财政列；大亚湾区、仲恺区另单列，未并入。"
+    },
+    {
+      "code": 441303,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，惠阳区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 645599,
+      "taxRevenueWan": 470734,
+      "nonTaxRevenueWan": 174865,
+      "budgetExpenditureWan": 851106,
+      "note": "按年鉴行政区财政列；大亚湾区、仲恺区另单列，未并入。"
+    },
+    {
+      "code": 441303,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，惠阳区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 620076,
+      "taxRevenueWan": 376866,
+      "nonTaxRevenueWan": 243210,
+      "budgetExpenditureWan": 759250,
+      "note": "按年鉴行政区财政列；大亚湾区、仲恺区另单列，未并入。"
+    },
+    {
+      "code": 441322,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，博罗县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 776439,
+      "taxRevenueWan": 402561,
+      "nonTaxRevenueWan": 373878,
+      "budgetExpenditureWan": 1145320
+    },
+    {
+      "code": 441322,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，博罗县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 780156,
+      "taxRevenueWan": 353963,
+      "nonTaxRevenueWan": 426193,
+      "budgetExpenditureWan": 1084656
+    },
+    {
+      "code": 441323,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，惠东县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 462724,
+      "taxRevenueWan": 155783,
+      "nonTaxRevenueWan": 306941,
+      "budgetExpenditureWan": 872287
+    },
+    {
+      "code": 441323,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，惠东县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 501128,
+      "taxRevenueWan": 154322,
+      "nonTaxRevenueWan": 346806,
+      "budgetExpenditureWan": 989658
+    },
+    {
+      "code": 441324,
+      "year": 2023,
+      "source": "huizhou-2024-yearbook-8-3",
+      "locator": "表8-3，印刷页232，龙门县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 226997,
+      "taxRevenueWan": 57877,
+      "nonTaxRevenueWan": 169120,
+      "budgetExpenditureWan": 514002
+    },
+    {
+      "code": 441324,
+      "year": 2024,
+      "source": "huizhou-2025-yearbook-8-3",
+      "locator": "表8-3，印刷页232，龙门县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 191344,
+      "taxRevenueWan": 47879,
+      "nonTaxRevenueWan": 143465,
+      "budgetExpenditureWan": 487986
+    }
+  ]
+}

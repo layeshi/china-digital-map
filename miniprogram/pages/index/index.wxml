@@ -859,7 +859,7 @@
                 <view class="catalog-detail" wx:if="{{catalogItem.id === item.id}}">
                   <view class="body-copy">{{catalogItem.scope}}</view><view class="body-copy">{{catalogItem.notes}}</view>
                   <view class="caption">{{catalogItem.source}} · {{catalogItem.publisher}}</view>
-                  <button class="button text-link" data-id="{{item.id}}" data-field="source" bindtap="copyCatalogSource">复制来源网址</button>
+                  <button wx:if="{{catalogItem.hasSourceUrl}}" class="button text-link" data-id="{{item.id}}" data-field="source" bindtap="copyCatalogSource">复制来源网址</button>
                   <view wx:if="{{catalogItem.license}}" class="body-copy">{{catalogItem.license}}
                     <button class="button text-link" data-id="{{item.id}}" data-field="license" bindtap="copyCatalogSource">复制许可网址</button>
                   </view>

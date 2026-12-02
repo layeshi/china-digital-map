@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "henan-round144-tongxu": {
+      "title": "2024年通许县财政决算公开报表",
+      "publisher": "通许县财政局",
+      "url": "https://www.txzf.gov.cn/kfstxxwz/c02007/1996129017560547328/bg2s5zR1.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 410222,
+      "year": 2024,
+      "source": "henan-round144-tongxu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收入决算表（2）PDF第7页、支出决算表（3）PDF第9页，决算数列",
+      "budgetRevenueWan": 56370,
+      "taxRevenueWan": 37544,
+      "nonTaxRevenueWan": 18826,
+      "budgetExpenditureWan": 363380,
+      "note": "全县2024年财政决算表，与县政府财政决算草案报告中的全县收支一致。"
+    },
+    {
+      "code": 410222,
+      "year": 2023,
+      "source": "henan-round144-tongxu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "一般公共预算收入决算表（2）PDF第7页、支出决算表（3）PDF第9页，去年同期列",
+      "budgetRevenueWan": 101878,
+      "taxRevenueWan": 80628,
+      "nonTaxRevenueWan": 21250,
+      "budgetExpenditureWan": 328940,
+      "note": "全县去年同期对照，收入表明确标注同口径；历史财政体制调整影响需核实后方可跨口径比较。"
+    }
+  ]
+}

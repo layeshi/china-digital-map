@@ -1,0 +1,344 @@
+{
+  "sources": {
+    "heilongjiang-round259-dd23": {
+      "url": "https://www.didaoqu.gov.cn/ddq/68ab00b8de28443bae5d11be92b3dc2a/202409/c06_308133.shtml",
+      "publisher": "滴道区人民政府",
+      "title": "滴道区2023年政府财政决算公开"
+    },
+    "heilongjiang-round259-dd24": {
+      "url": "https://www.didaoqu.gov.cn/ddq/68ab00b8de28443bae5d11be92b3dc2a/202509/c06_341481.shtml",
+      "publisher": "滴道区人民政府",
+      "title": "滴道区2024年政府财政决算公开"
+    },
+    "heilongjiang-round259-dd25": {
+      "url": "https://www.didaoqu.gov.cn/ddq/68ab00b8de28443bae5d11be92b3dc2a/202611/c06_380143.shtml",
+      "publisher": "滴道区人民政府",
+      "title": "滴道区2025年政府财政决算公开"
+    },
+    "heilongjiang-round259-jd23": {
+      "url": "https://www.jidong.gov.cn/jdx/bc2627d6c2e34850ba04cc58b17fff2c/202409/c06_309660.shtml",
+      "publisher": "鸡东县人民政府",
+      "title": "鸡东县2023年政府财政决算公开"
+    },
+    "heilongjiang-round259-jd24": {
+      "url": "https://www.jidong.gov.cn/jdx/bc2627d6c2e34850ba04cc58b17fff2c/202509/c06_341056.shtml",
+      "publisher": "鸡东县人民政府",
+      "title": "鸡东县2024年政府财政决算公开"
+    },
+    "heilongjiang-round259-jd25": {
+      "url": "https://www.jidong.gov.cn/jdx/bc2627d6c2e34850ba04cc58b17fff2c/202611/c06_380066.shtml",
+      "publisher": "鸡东县人民政府",
+      "title": "鸡东县2025年政府财政决算公开"
+    },
+    "heilongjiang-round259-ls23": {
+      "url": "https://jixilishu.gov.cn/lsq/86e48ac0e7bd494fa04ab060c397651f/202410/c06_309959.shtml",
+      "publisher": "梨树区人民政府",
+      "title": "梨树区2023年政府财政决算公开"
+    },
+    "heilongjiang-round259-ls24": {
+      "url": "https://jixilishu.gov.cn/lsq/86e48ac0e7bd494fa04ab060c397651f/202511/c06_346074.shtml",
+      "publisher": "梨树区人民政府",
+      "title": "梨树区2024年政府财政决算公开"
+    },
+    "heilongjiang-round259-ls25": {
+      "url": "https://jixilishu.gov.cn/lsq/86e48ac0e7bd494fa04ab060c397651f/202610/c06_379042.shtml",
+      "publisher": "梨树区人民政府",
+      "title": "梨树区2025年政府财政决算公开"
+    },
+    "heilongjiang-round259-ms23": {
+      "url": "https://jiximashan.gov.cn/msq/d97eb17da89c42fdb4a2f4f65d698497/202408/c06_304641.shtml",
+      "publisher": "麻山区人民政府",
+      "title": "麻山区2023年政府财政决算公开"
+    },
+    "heilongjiang-round259-ms24": {
+      "url": "https://jiximashan.gov.cn/msq/d97eb17da89c42fdb4a2f4f65d698497/202511/c06_346341.shtml",
+      "publisher": "麻山区人民政府",
+      "title": "麻山区2024年政府财政决算公开"
+    },
+    "heilongjiang-round259-czh23": {
+      "url": "https://www.czh.gov.cn/czh/b436f849a7174abb8047de59a2b2a396/202409/c06_306518.shtml",
+      "publisher": "城子河区人民政府",
+      "title": "城子河区2023年政府财政决算公开"
+    },
+    "heilongjiang-round259-czh24": {
+      "url": "https://www.czh.gov.cn/czh/b436f849a7174abb8047de59a2b2a396/202510/c06_344115.shtml",
+      "publisher": "城子河区人民政府",
+      "title": "城子河区2024年政府财政决算公开"
+    },
+    "heilongjiang-round259-czh25": {
+      "url": "https://www.czh.gov.cn/czh/b436f849a7174abb8047de59a2b2a396/202610/c06_378722.shtml",
+      "publisher": "城子河区人民政府",
+      "title": "城子河区2025年政府财政决算公开"
+    },
+    "heilongjiang-round259-jg23": {
+      "url": "https://jgq.gov.cn/jgq/c101144/202409/c06_308953.shtml",
+      "publisher": "鸡冠区人民政府",
+      "title": "鸡冠区2023年政府财政决算公开"
+    },
+    "heilongjiang-round259-jg24": {
+      "url": "https://jgq.gov.cn/jgq/c101144/202511/c06_345295.shtml",
+      "publisher": "鸡冠区人民政府",
+      "title": "鸡冠区2024年政府财政决算公开"
+    },
+    "heilongjiang-round259-jg25": {
+      "url": "https://jgq.gov.cn/jgq/c101144/202609/c06_373096.shtml",
+      "publisher": "鸡冠区人民政府",
+      "title": "鸡冠区2025年政府财政决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 230304,
+      "year": 2023,
+      "source": "heilongjiang-round259-dd23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，收入及支出决算数",
+      "note": "全区一般公共预算决算。表2.5列区本级支出金额与全区一致。",
+      "budgetRevenueWan": 10560,
+      "taxRevenueWan": 5274,
+      "nonTaxRevenueWan": 5286,
+      "budgetExpenditureWan": 61630
+    },
+    {
+      "code": 230304,
+      "year": 2024,
+      "source": "heilongjiang-round259-dd24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，收入及支出决算数",
+      "note": "全区一般公共预算决算，与决算报告第一部分收入及支出一致。表2.5列区本级支出金额与全区一致。",
+      "budgetRevenueWan": 7653,
+      "taxRevenueWan": 3962,
+      "nonTaxRevenueWan": 3691,
+      "budgetExpenditureWan": 57760
+    },
+    {
+      "code": 230304,
+      "year": 2025,
+      "source": "heilongjiang-round259-dd25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开简表工作簿表2.2至2.5，决算数列",
+      "note": "全区一般公共预算决算，表2.5所列区本级支出金额一致。",
+      "budgetRevenueWan": 7293,
+      "taxRevenueWan": 3731,
+      "nonTaxRevenueWan": 3562,
+      "budgetExpenditureWan": 60831
+    },
+    {
+      "code": 230321,
+      "year": 2023,
+      "source": "heilongjiang-round259-jd23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，收入及支出决算数",
+      "note": "按全县地方一般公共预算决算。县本级另列。",
+      "budgetRevenueWan": 48772,
+      "taxRevenueWan": 23600,
+      "nonTaxRevenueWan": 25172,
+      "budgetExpenditureWan": 324596
+    },
+    {
+      "code": 230321,
+      "year": 2023,
+      "source": "heilongjiang-round259-jd23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算报告第4至5页，县本级",
+      "note": "县本级收入与支出。未单列县本级收入结构。",
+      "budgetRevenueWan": 43772,
+      "budgetExpenditureWan": 309902
+    },
+    {
+      "code": 230321,
+      "year": 2024,
+      "source": "heilongjiang-round259-jd24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，收入及支出决算数及报告第4至5页",
+      "note": "全县地方一般公共预算。表2.2收入栏沿用上年48772万元，表2.1、2.3和报告均支持本年56182万元。",
+      "budgetRevenueWan": 56182,
+      "taxRevenueWan": 22172,
+      "nonTaxRevenueWan": 34010,
+      "budgetExpenditureWan": 418248
+    },
+    {
+      "code": 230321,
+      "year": 2024,
+      "source": "heilongjiang-round259-jd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算报告第4至5页，县本级",
+      "note": "正文县本级支出400645万元与乡镇17603万元相加符合全县418248万元。表2.5标题称本级但数值同全县。县本级税收分项待核。",
+      "budgetRevenueWan": 56182,
+      "budgetExpenditureWan": 400645
+    },
+    {
+      "code": 230321,
+      "year": 2025,
+      "source": "heilongjiang-round259-jd25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.3、2.4，收入及支出决算数及报告第4至5页",
+      "note": "全县地方一般公共预算决算。报告本级和乡镇的支出合计等于含上解和还本等的全部支出，未收录县本级支出。",
+      "budgetRevenueWan": 75199,
+      "taxRevenueWan": 22179,
+      "nonTaxRevenueWan": 53020,
+      "budgetExpenditureWan": 355980
+    },
+    {
+      "code": 230321,
+      "year": 2025,
+      "source": "heilongjiang-round259-jd25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算报告第5页，县本级",
+      "note": "正文明确县本级地方一般公共预算收入。表2.5本级支出金额与全县相同，和正文县本级支出不一致。",
+      "budgetRevenueWan": 75199
+    },
+    {
+      "code": 230305,
+      "year": 2023,
+      "source": "heilongjiang-round259-ls23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告附表1、2，决算总表2.1、2.2",
+      "note": "采用与政府报告及总表相符的全区决算。表2.3各金额的预算数和决算数重复，合计与总表不符。",
+      "budgetRevenueWan": 9556,
+      "taxRevenueWan": 5037,
+      "nonTaxRevenueWan": 4519,
+      "budgetExpenditureWan": 41319
+    },
+    {
+      "code": 230305,
+      "year": 2024,
+      "source": "heilongjiang-round259-ls24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告附表1、2，决算总表2.1、2.2",
+      "note": "采用与全区报告、总表及次年同比相符的附表。表2.3各金额的预算数和决算数重复，合计与总表不符。",
+      "budgetRevenueWan": 10235,
+      "taxRevenueWan": 3825,
+      "nonTaxRevenueWan": 6410,
+      "budgetExpenditureWan": 48993
+    },
+    {
+      "code": 230305,
+      "year": 2025,
+      "source": "heilongjiang-round259-ls25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告附表1、2，决算表2.3、2.4",
+      "note": "全区地方一般公共预算决算。报告附表与详细决算表相符。",
+      "budgetRevenueWan": 7242,
+      "taxRevenueWan": 4467,
+      "nonTaxRevenueWan": 2775,
+      "budgetExpenditureWan": 45896
+    },
+    {
+      "code": 230307,
+      "year": 2023,
+      "source": "heilongjiang-round259-ms23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算附件表1.1至1.4，决算数列",
+      "note": "区政府决算收支。表1.4所列区本级支出与全区相同。",
+      "budgetRevenueWan": 4367,
+      "taxRevenueWan": 2298,
+      "nonTaxRevenueWan": 2069,
+      "budgetExpenditureWan": 25076
+    },
+    {
+      "code": 230307,
+      "year": 2024,
+      "source": "heilongjiang-round259-ms24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算附件表1.1至1.4，决算数列",
+      "note": "区政府决算收支。表1.4所列区本级支出与全区相同。",
+      "budgetRevenueWan": 2776,
+      "taxRevenueWan": 1723,
+      "nonTaxRevenueWan": 1053,
+      "budgetExpenditureWan": 33728
+    },
+    {
+      "code": 230306,
+      "year": 2023,
+      "source": "heilongjiang-round259-czh23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开简表附件3，表2.1至2.5，2023年决算数",
+      "note": "页面标题为预算执行报告，附件3为正式2023年决算简表，且2024年决算明确对照。",
+      "budgetRevenueWan": 9002,
+      "taxRevenueWan": 4696,
+      "nonTaxRevenueWan": 4306,
+      "budgetExpenditureWan": 53107
+    },
+    {
+      "code": 230306,
+      "year": 2024,
+      "source": "heilongjiang-round259-czh24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开简表附件3，表2.1至2.5及报告第2页",
+      "note": "全区决算及其上年对照。区本级支出表同额。",
+      "budgetRevenueWan": 9426,
+      "taxRevenueWan": 3764,
+      "nonTaxRevenueWan": 5662,
+      "budgetExpenditureWan": 59940
+    },
+    {
+      "code": 230306,
+      "year": 2025,
+      "source": "heilongjiang-round259-czh25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算公开简表附件3，表2.1至2.5及报告第2页",
+      "note": "全区决算，与政府报告一致。区本级支出表同额。",
+      "budgetRevenueWan": 6047,
+      "taxRevenueWan": 3361,
+      "nonTaxRevenueWan": 2686,
+      "budgetExpenditureWan": 56617
+    },
+    {
+      "code": 230302,
+      "year": 2023,
+      "source": "heilongjiang-round259-jg23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算报告第2页，2023年财政收支决算情况",
+      "note": "全区。增值税18683、企业所得税7244及其他税收36042相加为61969万元；加非税与一般公共预算收入一致。",
+      "budgetRevenueWan": 77730,
+      "taxRevenueWan": 61969,
+      "nonTaxRevenueWan": 15761,
+      "budgetExpenditureWan": 106718
+    },
+    {
+      "code": 230302,
+      "year": 2024,
+      "source": "heilongjiang-round259-jg24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5及决算报告",
+      "note": "全区。表2.4标题误作2023年，金额与表2.1的2024年列、表2.2及政府报告一致，本级支出表同额。",
+      "budgetRevenueWan": 63375,
+      "taxRevenueWan": 48581,
+      "nonTaxRevenueWan": 14794,
+      "budgetExpenditureWan": 79629
+    },
+    {
+      "code": 230302,
+      "year": 2025,
+      "source": "heilongjiang-round259-jg25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政决算附件表2.1至2.5及决算报告",
+      "note": "全区。表2.3同比列沿用上年比例，以原表决算金额及报告为准。",
+      "budgetRevenueWan": 51943,
+      "taxRevenueWan": 42401,
+      "nonTaxRevenueWan": 9542,
+      "budgetExpenditureWan": 90137
+    }
+  ]
+}

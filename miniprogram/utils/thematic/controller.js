@@ -230,6 +230,7 @@ function createThematicController(engine, options = {}) {
       if (item.group) append(item.group,id,item.title);
       else if (!added.has(id)) {
         const topic = item.topic;
+        if (topic?.scope === 710000 && topic.defaultKey !== id) continue;
         const label = pointFamilyNames[topic?.assetFamily ?? topic?.family] ?? '公共服务';
         const spec = registry.indicatorSpecs[id];
         append(label,id,spec.name,registry.indicatorYear(spec,store.level) ?? topic?.period ?? '');

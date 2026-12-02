@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "xinjiang-round189-kuitun-2023": {
+      "title": "奎屯市2023年政府决算公开",
+      "publisher": "奎屯市财政局",
+      "url": "https://www.xjkuitun.gov.cn/xjkuitun/c115986/202408/779e427315db4a64abe79dfa6c2c40cb.shtml"
+    },
+    "xinjiang-round189-kuitun-2024": {
+      "title": "奎屯市2024年政府决算公开",
+      "publisher": "奎屯市财政局",
+      "url": "https://www.xjkuitun.gov.cn/xjkuitun/c115986/202508/3d834f283bd04f498057ab660daa426d.shtml"
+    },
+    "xinjiang-round189-kuitun-2025": {
+      "title": "奎屯市2025年政府决算公开",
+      "publisher": "奎屯市财政局",
+      "url": "https://www.xjkuitun.gov.cn/xjkuitun/c115986/202608/c52299b4249c40429595e3b882f692c1.shtml"
+    },
+    "xinjiang-round189-huoerguosi-2023": {
+      "title": "霍尔果斯市2023年政府决算公开",
+      "publisher": "霍尔果斯市财政局",
+      "url": "http://www.xjhegs.gov.cn/xjhegs/c114477/202412/066bd36bfeef48cbb24337a717897183.shtml"
+    },
+    "xinjiang-round189-huoerguosi-2024": {
+      "title": "霍尔果斯市2024年政府决算公开",
+      "publisher": "霍尔果斯市财政局",
+      "url": "http://www.xjhegs.gov.cn/xjhegs/c114477/202508/7d4db8c49daf4b79a3afd4e2376edb69.shtml"
+    },
+    "xinjiang-round189-huoerguosi-2025": {
+      "title": "霍尔果斯市2025年政府决算公开",
+      "publisher": "霍尔果斯市财政局",
+      "url": "http://www.xjhegs.gov.cn/xjhegs/c114477/202608/86d95f8b6b4c4115b0897fa3bf47672d.shtml"
+    },
+    "xinjiang-round189-xinyuan-2023": {
+      "title": "新源县2023年政府决算公开",
+      "publisher": "新源县财政局",
+      "url": "https://www.xinyuan.gov.cn/xinyuan/c113954/202411/8d362be944c64982a2154831896127ea.shtml"
+    },
+    "xinjiang-round189-xinyuan-exec-2024": {
+      "title": "新源县2024年财政预算执行情况和2025年财政预算（草案）的报告",
+      "publisher": "新源县财政局",
+      "url": "https://www.xinyuan.gov.cn/xinyuan/c113953/202503/9aac677daf96435ea4e7fe86fef7c665.shtml"
+    },
+    "xinjiang-round189-xinyuan-2025": {
+      "title": "新源县2025年政府决算公开",
+      "publisher": "新源县财政局",
+      "url": "https://www.xinyuan.gov.cn/xinyuan/c113954/202608/957a7bb969964d83bb9bf0986fe90a8b.shtml"
+    },
+    "xinjiang-round189-tekesi-2024": {
+      "title": "特克斯县2024年政府决算公开",
+      "publisher": "特克斯县财政局",
+      "url": "http://www.zgtks.gov.cn/zgtks/tksczyjs/202509/fa23c053875544b0b95d9133e1313af6.shtml"
+    },
+    "xinjiang-round189-tekesi-2025": {
+      "title": "特克斯县2025年政府决算公开",
+      "publisher": "特克斯县财政局",
+      "url": "http://www.zgtks.gov.cn/zgtks/tksczyjs/202610/0c2aa58a81ad494ab7331ebdf0e11987.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 654003,
+      "year": 2023,
+      "source": "xinjiang-round189-kuitun-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算图版印刷第5页",
+      "note": "按市财政决算范围。",
+      "budgetRevenueWan": 186444,
+      "taxRevenueWan": 137055,
+      "nonTaxRevenueWan": 49389,
+      "budgetExpenditureWan": 433444
+    },
+    {
+      "code": 654003,
+      "year": 2024,
+      "source": "xinjiang-round189-kuitun-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算图版印刷第5、11、75页",
+      "note": "按市财政决算范围，报告与一般公共预算原表一致。开发区与兵团财政边界待核。",
+      "budgetRevenueWan": 199805,
+      "taxRevenueWan": 147084,
+      "nonTaxRevenueWan": 52721,
+      "budgetExpenditureWan": 424317
+    },
+    {
+      "code": 654003,
+      "year": 2025,
+      "source": "xinjiang-round189-kuitun-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算图版印刷第5页",
+      "note": "按剔除财政体制改革上级分享因素后的当年市级决算实数。",
+      "budgetRevenueWan": 136615,
+      "taxRevenueWan": 92307,
+      "nonTaxRevenueWan": 44308,
+      "budgetExpenditureWan": 373028
+    },
+    {
+      "code": 654004,
+      "year": 2023,
+      "source": "xinjiang-round189-huoerguosi-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第16、25、34、73页",
+      "note": "取政府决算县市财政范围，经开区合署范围按公开件记录。",
+      "budgetRevenueWan": 450342,
+      "taxRevenueWan": 287094,
+      "nonTaxRevenueWan": 163248,
+      "budgetExpenditureWan": 585185
+    },
+    {
+      "code": 654004,
+      "year": 2024,
+      "source": "xinjiang-round189-huoerguosi-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第5、15、27、38、83页",
+      "note": "报告明确为霍尔果斯经济开发区（市）财政范围，按原表录入。",
+      "budgetRevenueWan": 333146,
+      "taxRevenueWan": 248439,
+      "nonTaxRevenueWan": 84707,
+      "budgetExpenditureWan": 402292
+    },
+    {
+      "code": 654004,
+      "year": 2025,
+      "source": "xinjiang-round189-huoerguosi-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第5、15、27、38、83页",
+      "note": "采用经开区（市）当年决算口径，报告另列按改革前口径的可比数。",
+      "budgetRevenueWan": 252055,
+      "taxRevenueWan": 182379,
+      "nonTaxRevenueWan": 69676,
+      "budgetExpenditureWan": 478782
+    },
+    {
+      "code": 654025,
+      "year": 2023,
+      "source": "xinjiang-round189-xinyuan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "ZIP第2部分第1、2项，收入表PDF第1、6、16页，支出表第33页",
+      "note": "取新源县政府决算原表。",
+      "budgetRevenueWan": 82109,
+      "taxRevenueWan": 62926,
+      "nonTaxRevenueWan": 19183,
+      "budgetExpenditureWan": 359964
+    },
+    {
+      "code": 654025,
+      "year": 2024,
+      "source": "xinjiang-round189-xinyuan-exec-2024",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "预算报告图版印刷第3–4页，2024年全年预算执行情况",
+      "note": "取县本级2024全年实际执行数。2025年9月归档所附文件为2023年决算，2024年决算原件待定位。",
+      "budgetRevenueWan": 94327,
+      "taxRevenueWan": 70628,
+      "nonTaxRevenueWan": 23699,
+      "budgetExpenditureWan": 456465
+    },
+    {
+      "code": 654025,
+      "year": 2025,
+      "source": "xinjiang-round189-xinyuan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算图版印刷第4–5页",
+      "note": "采用2025年本级决算当年金额。次年同比口径与2024年全年执行额不同。",
+      "budgetRevenueWan": 75370,
+      "taxRevenueWan": 50383,
+      "nonTaxRevenueWan": 24987,
+      "budgetExpenditureWan": 430750
+    },
+    {
+      "code": 654027,
+      "year": 2024,
+      "source": "xinjiang-round189-tekesi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP内决算PDF第11、20、29、63页",
+      "note": "县级一般公共预算决算原表。",
+      "budgetRevenueWan": 40764,
+      "taxRevenueWan": 22659,
+      "nonTaxRevenueWan": 18105,
+      "budgetExpenditureWan": 292161
+    },
+    {
+      "code": 654027,
+      "year": 2025,
+      "source": "xinjiang-round189-tekesi-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第11、17、24、58页",
+      "note": "采用县级当年一般公共预算收支决算原表。",
+      "budgetRevenueWan": 35285,
+      "taxRevenueWan": 16611,
+      "nonTaxRevenueWan": 18674,
+      "budgetExpenditureWan": 289978
+    }
+  ]
+}

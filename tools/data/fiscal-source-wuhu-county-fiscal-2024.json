@@ -1,0 +1,115 @@
+{
+  "sources": {
+    "wuhu-yearbook-2025-7-6-7": {
+      "title": "《芜湖统计年鉴2025》县区一般公共预算收支",
+      "publisher": "芜湖市统计局",
+      "url": "https://tjj.wuhu.gov.cn/zhsj/tjnj/%E8%8A%9C%E6%B9%96%E7%BB%9F%E8%AE%A1%E5%B9%B4%E9%89%B42025/files/2-7.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 340200,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 4267593,
+      "note": "原表扫描件核对，保留万元原值。",
+      "budgetExpenditureWan": 6318813,
+      "taxRevenueWan": 2956197,
+      "nonTaxRevenueWan": 1311396
+    },
+    {
+      "code": 340202,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 388968,
+      "note": "原表扫描件核对，保留万元原值。",
+      "budgetExpenditureWan": 403561,
+      "taxRevenueWan": 295126,
+      "nonTaxRevenueWan": 93842
+    },
+    {
+      "code": 340207,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 378586,
+      "note": "原表扫描件核对，保留万元原值。经济技术开发区与三山经济开发区财政行另列，原区财政保留。",
+      "budgetExpenditureWan": 493909,
+      "taxRevenueWan": 263533,
+      "nonTaxRevenueWan": 115053
+    },
+    {
+      "code": 340209,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 424482,
+      "note": "原表扫描件核对，保留万元原值。经济技术开发区与三山经济开发区财政行另列，原区财政保留。",
+      "budgetExpenditureWan": 461029,
+      "taxRevenueWan": 309499,
+      "nonTaxRevenueWan": 114983
+    },
+    {
+      "code": 340210,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 425759,
+      "note": "原表扫描件核对，保留万元原值。",
+      "budgetExpenditureWan": 687268,
+      "taxRevenueWan": 355574,
+      "nonTaxRevenueWan": 70185
+    },
+    {
+      "code": 340211,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 372333,
+      "note": "原表扫描件核对，保留万元原值。",
+      "budgetExpenditureWan": 531715,
+      "taxRevenueWan": 237457,
+      "nonTaxRevenueWan": 134876
+    },
+    {
+      "code": 340223,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 263074,
+      "note": "原表扫描件核对，保留万元原值。",
+      "budgetExpenditureWan": 471584,
+      "taxRevenueWan": 168157,
+      "nonTaxRevenueWan": 94917
+    },
+    {
+      "code": 340281,
+      "year": 2024,
+      "source": "wuhu-yearbook-2025-7-6-7",
+      "locator": "表7-6、7-7，印刷第112及113页（章节PDF第6及7页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 350608,
+      "note": "原表扫描件核对，保留万元原值。",
+      "budgetExpenditureWan": 767801,
+      "taxRevenueWan": 230458,
+      "nonTaxRevenueWan": 120150
+    }
+  ]
+}

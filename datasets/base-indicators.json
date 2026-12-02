@@ -1,0 +1,1023 @@
+{
+  "groups": {
+    "population": {
+      "name": "人口",
+      "icon": "users",
+      "colors": [
+        "#344747",
+        "#476455",
+        "#63865e",
+        "#96a769",
+        "#ced691"
+      ]
+    },
+    "education": {
+      "name": "教育",
+      "icon": "book",
+      "colors": [
+        "#403e55",
+        "#585478",
+        "#746791",
+        "#9f85a3",
+        "#d0b5cc"
+      ]
+    },
+    "economy": {
+      "name": "经济与就业",
+      "icon": "coins",
+      "colors": [
+        "#514641",
+        "#786048",
+        "#9c754d",
+        "#c3935d",
+        "#ebba76"
+      ]
+    },
+    "living": {
+      "name": "住房与公共服务",
+      "icon": "building",
+      "colors": [
+        "#30464c",
+        "#3b6068",
+        "#517f84",
+        "#79aca8",
+        "#a9d1bd"
+      ]
+    },
+    "land": {
+      "name": "地形与土地覆盖",
+      "icon": "mountain",
+      "colors": [
+        "#343e39",
+        "#4e5b43",
+        "#718050",
+        "#a3995e",
+        "#d6c18a"
+      ]
+    }
+  },
+  "sources": {
+    "censusNotes": {
+      "name": "《中国人口普查年鉴—2020》编辑说明",
+      "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/note.htm",
+      "owner": "国家统计局"
+    },
+    "censusMobility": {
+      "name": "第七次全国人口普查人口城乡及流动情况公报",
+      "url": "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/fu03g.pdf",
+      "owner": "国家统计局"
+    },
+    "census": {
+      "name": "《中国人口普查分县资料—2020》电子数据",
+      "url": "https://github.com/leiii/census/tree/main/data/census",
+      "owner": "董磊等整理，原始数据为第七次全国人口普查"
+    },
+    "provincialPopulation": {
+      "name": "第七次全国人口普查公报（第三号）",
+      "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202105/t20210511_1817198.html",
+      "owner": "国家统计局"
+    },
+    "provincialGDP": {
+      "name": "《中国统计年鉴 2025》表 3-9",
+      "url": "https://www.stats.gov.cn/sj/ndsj/2025/html/C03-09.jpg",
+      "owner": "国家统计局"
+    },
+    "cityEconomy": {
+      "name": "《中国城市统计年鉴 2023》整理表",
+      "url": "https://github.com/Cause-114/CityEdu-Eco/blob/main/data/DATA_NOTES.md",
+      "owner": "原始年鉴由国家统计局编制；城市公开整理表"
+    },
+    "beijingGDP": {
+      "name": "北京城六区生产总值",
+      "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202309/P020230908532430154505.pdf",
+      "owner": "北京市人民政府网站"
+    },
+    "shenzhenGDP": {
+      "name": "深圳市 2022 年统计公报表 1",
+      "url": "https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_10577661.html",
+      "owner": "深圳市统计局、国家统计局深圳调查队"
+    },
+    "chongqingGDP": {
+      "name": "《重庆统计年鉴 2023》表 20.2",
+      "url": "https://tjj.cq.gov.cn/cslm/tjsjzl/202409/P020240913359957568424.pdf",
+      "owner": "重庆市统计局"
+    },
+    "beds": {
+      "name": "县域社会经济数据",
+      "url": "https://doi.org/10.6084/m9.figshare.21541719.v1",
+      "owner": "陈雅涵整理，CC BY 4.0"
+    },
+    "elevation": {
+      "name": "地形瓦片公开数据",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "owner": "Mapzen"
+    },
+    "land": {
+      "name": "卫星土地覆盖分类",
+      "url": "https://cds.climate.copernicus.eu/datasets/satellite-land-cover",
+      "owner": "哥白尼气候变化服务"
+    },
+    "worldpop": {
+      "name": "WorldPop 2020 · 联合国人口总量校准系列",
+      "url": "https://doi.org/10.5258/SOTON/WP00671",
+      "owner": "WorldPop / University of Southampton · CC BY 4.0"
+    },
+    "mapspam": {
+      "name": "MapSPAM 2020 v2.0 Release 2",
+      "url": "https://doi.org/10.7910/DVN/SWPENT",
+      "owner": "国际食物政策研究所 IFPRI · 派生数据 CC BY-SA 4.0"
+    },
+    "mapspam2010": {
+      "name": "MapSPAM 2010 V2r0",
+      "url": "https://doi.org/10.7910/DVN/PRFF8V",
+      "owner": "国际食物政策研究所 IFPRI · CC BY 4.0"
+    },
+    "mining": {
+      "name": "Global-scale mining polygons (Version 2)",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.942325",
+      "owner": "Maus 等 · 派生数据 CC BY-SA 4.0"
+    },
+    "universities": {
+      "name": "全国高等学校名单",
+      "url": "https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html",
+      "owner": "教育部，2026 年 6 月 17 日"
+    },
+    "boundaries": {
+      "name": "DataV.GeoAtlas 地理小工具",
+      "url": "https://datav.aliyun.com/portal/school/atlas/area_selector",
+      "owner": "阿里云"
+    },
+    "taiwanBoundaries": {
+      "name": "台澎县市边界资料",
+      "url": "https://github.com/ronnywang/twgeojson",
+      "owner": "原始边界由台湾地区测绘部门发布"
+    },
+    "nationalFinalGDP": {
+      "name": "国家统计局 GDP 最终核实公告",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251226_1962144.html",
+      "owner": "国家统计局"
+    }
+  },
+  "indicators": [
+    {
+      "id": "population",
+      "group": "population",
+      "name": "常住人口",
+      "unit": "人",
+      "period": "2020 年七普",
+      "breaks": {
+        "province": [
+          20000000,
+          40000000,
+          65000000,
+          90000000
+        ],
+        "city": [
+          750000,
+          2000000,
+          4000000,
+          8000000
+        ],
+        "county": [
+          100000,
+          250000,
+          500000,
+          1000000
+        ]
+      },
+      "field": "pop",
+      "note": "常住人口为 2020 年 11 月 1 日零时普查数；区划代码和名称与现有地图能匹配时才展示。",
+      "sourceRule": {
+        "byLevel": {
+          "province": [
+            "provincialPopulation"
+          ],
+          "city": [
+            "census"
+          ],
+          "county": [
+            "census"
+          ]
+        }
+      }
+    },
+    {
+      "id": "population2022",
+      "group": "population",
+      "name": "年末常住人口",
+      "unit": "人",
+      "period": {
+        "province": "2022 年末 · 部分省份",
+        "city": "2022 年末 · 部分地市",
+        "county": "2022 年末 · 部分区县"
+      },
+      "breaks": {
+        "province": [
+          20000000,
+          40000000,
+          65000000,
+          90000000
+        ],
+        "city": [
+          750000,
+          2000000,
+          4000000,
+          8000000
+        ],
+        "county": [
+          100000,
+          250000,
+          500000,
+          1000000
+        ]
+      },
+      "note": "采用地方统计年鉴或公报发布的 2022 年末常住人口。以万人公布的数值换算为人，原表精度维持。",
+      "sourceRule": {}
+    },
+    {
+      "id": "outOfProvinceHukouPct",
+      "group": "population",
+      "name": "省外户籍人口比重",
+      "unit": "%",
+      "period": "2020 年七普",
+      "breaks": [
+        1,
+        3,
+        8,
+        20
+      ],
+      "note": "七普常住人口中，户口登记地在本省以外的人数占比。分子按原表户籍登记地分类，分母为本地全部常住人口。表示普查时点的人口构成。",
+      "sourceRule": [
+        "census",
+        "censusMobility"
+      ]
+    },
+    {
+      "id": "density",
+      "group": "population",
+      "name": "人口密度",
+      "unit": "人/平方公里",
+      "period": "2020 年七普",
+      "breaks": [
+        50,
+        150,
+        400,
+        1000
+      ],
+      "note": "2020 年常住人口除以地图中该区划的近似面积，单位为人/平方公里。",
+      "sourceRule": {
+        "byLevel": {
+          "province": [
+            "provincialPopulation",
+            "boundaries",
+            "taiwanBoundaries"
+          ],
+          "city": [
+            "census",
+            "boundaries",
+            "taiwanBoundaries"
+          ],
+          "county": [
+            "census",
+            "boundaries",
+            "taiwanBoundaries"
+          ]
+        }
+      }
+    },
+    {
+      "id": "urban",
+      "group": "population",
+      "name": "城镇人口比重",
+      "unit": "%",
+      "period": "2020 年七普",
+      "breaks": [
+        35,
+        50,
+        65,
+        80
+      ],
+      "note": "城镇人口除以常住人口，采用普查的城乡分类口径。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "urbanization2022",
+      "group": "population",
+      "name": "常住人口城镇化率",
+      "unit": "%",
+      "period": {
+        "province": "2022 年 · 部分省份",
+        "city": "2022 年 · 部分地市",
+        "county": "2022 年 · 部分区县"
+      },
+      "breaks": [
+        35,
+        50,
+        65,
+        80
+      ],
+      "note": "采用地方公布的 2022 年城镇化率。同一地方年鉴同时给出年末城镇和全部常住人口时，可据这两项计算。",
+      "sourceRule": {}
+    },
+    {
+      "id": "child",
+      "group": "population",
+      "name": "0–14 岁人口比重",
+      "unit": "%",
+      "period": "2020 年七普",
+      "breaks": [
+        12,
+        16,
+        20,
+        24
+      ],
+      "note": "0–14 岁人口占总人口的比重，按普查年龄组汇总。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "senior",
+      "group": "population",
+      "name": "65 岁及以上人口比重",
+      "unit": "%",
+      "period": "2020 年七普",
+      "breaks": [
+        8,
+        12,
+        16,
+        20
+      ],
+      "note": "65 岁及以上人口占总人口的比重，按普查年龄组汇总。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "gender",
+      "group": "population",
+      "name": "人口性别比（女=100）",
+      "unit": "",
+      "period": "2020 年七普",
+      "breaks": [
+        95,
+        100,
+        105,
+        115
+      ],
+      "note": "每 100 位女性对应的男性人数。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "household",
+      "group": "population",
+      "name": "平均家庭户规模",
+      "unit": "人/户",
+      "period": "2020 年七普",
+      "breaks": [
+        2.25,
+        2.55,
+        2.85,
+        3.15
+      ],
+      "note": "家庭户人口的平均每户人数，采用普查的家庭户口径。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "schooling",
+      "group": "education",
+      "name": "平均受教育年限",
+      "unit": "年",
+      "period": "2020 年七普",
+      "breaks": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "普查分县资料所列的平均受教育年限，使用两性合计值。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "higher",
+      "group": "education",
+      "name": "大专及以上人口比重",
+      "unit": "%",
+      "period": "2020 年七普",
+      "breaks": [
+        6,
+        10,
+        16,
+        24
+      ],
+      "note": "大专及以上人口数除以常住人口，统计范围包含大学专科、本科及以上。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "universities",
+      "group": "education",
+      "name": "普通高等学校",
+      "unit": "所",
+      "period": "2026 年 6 月 17 日 · 教育部名录",
+      "breaks": {
+        "province": [
+          30,
+          65,
+          100,
+          145
+        ],
+        "city": [
+          2,
+          5,
+          12,
+          30
+        ],
+        "county": [
+          1,
+          2,
+          4,
+          8
+        ]
+      },
+      "note": "按普通高校名录的所在地汇总，含普通本科和高职（专科）院校。一所学校计一个机构。区县仅保留名录中可直接匹配的所在地。",
+      "sourceRule": [
+        "universities"
+      ]
+    },
+    {
+      "id": "economy",
+      "group": "economy",
+      "name": "地区生产总值",
+      "unit": "亿元",
+      "period": {
+        "province": "2024 年 · 初步核算",
+        "city": "2022 年",
+        "county": "2022 年 · 部分区县"
+      },
+      "breaks": {
+        "province": [
+          15000,
+          30000,
+          50000,
+          85000
+        ],
+        "city": [
+          500,
+          1500,
+          3500,
+          10000
+        ],
+        "county": [
+          100,
+          300,
+          800,
+          2000
+        ]
+      },
+      "field": "gdp",
+      "note": "按现价计。省级采用初步核算数，地市采用全市或全地区口径，区县取已核对的地方公开表。比较时请查看层级及年份。",
+      "sourceRule": {
+        "byLevel": {
+          "province": [
+            "provincialGDP"
+          ],
+          "city": {
+            "fallback": "cityEconomy"
+          },
+          "county": {
+            "byCodePrefix": {
+              "1101": "beijingGDP",
+              "4403": "shenzhenGDP",
+              "5001": "chongqingGDP",
+              "5002": "chongqingGDP"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "gdpPerCapita",
+      "group": "economy",
+      "name": "人均地区生产总值",
+      "unit": "元",
+      "period": "2022 年 · 部分市县",
+      "breaks": [
+        50000,
+        80000,
+        120000,
+        180000
+      ],
+      "note": "地方统计年鉴公布的 2022 年人均地区生产总值，采用年鉴原值。",
+      "sourceRule": {}
+    },
+    {
+      "id": "gdpGrowth",
+      "group": "economy",
+      "name": "地区生产总值实际增速",
+      "unit": "%",
+      "period": "2022 年 · 部分市县",
+      "breaks": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "note": "地方统计年鉴公布的 2022 年地区生产总值同比增速，按可比价格计算。年鉴使用上年等于 100 的指数时，以指数减 100 换算。",
+      "sourceRule": {}
+    },
+    {
+      "id": "industry",
+      "group": "economy",
+      "name": "第二产业增加值比重",
+      "unit": "%",
+      "period": "2022 年 · 部分市县",
+      "breaks": [
+        25,
+        35,
+        45,
+        55
+      ],
+      "note": "第二产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。",
+      "sourceRule": {
+        "byLevel": {
+          "province": {},
+          "city": {
+            "fallback": "cityEconomy"
+          },
+          "county": {}
+        }
+      }
+    },
+    {
+      "id": "services",
+      "group": "economy",
+      "name": "第三产业增加值比重",
+      "unit": "%",
+      "period": "2022 年 · 部分市县",
+      "breaks": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "note": "第三产业增加值除以地区生产总值。使用全市、全地区或区县范围的同年统计。",
+      "sourceRule": {
+        "byLevel": {
+          "province": {},
+          "city": {
+            "fallback": "cityEconomy"
+          },
+          "county": {}
+        }
+      }
+    },
+    {
+      "id": "retail",
+      "group": "economy",
+      "name": "社会消费品零售总额",
+      "unit": "亿元",
+      "period": "2022 年 · 部分市县",
+      "breaks": {
+        "province": [
+          5000,
+          10000,
+          20000,
+          40000
+        ],
+        "city": [
+          300,
+          1000,
+          3000,
+          7000
+        ],
+        "county": [
+          40,
+          100,
+          250,
+          550
+        ]
+      },
+      "note": "地方统计年鉴报告的社会消费品零售总额，统一换算为亿元。",
+      "sourceRule": {}
+    },
+    {
+      "id": "budgetRevenue",
+      "group": "economy",
+      "name": "一般公共预算收入",
+      "unit": "亿元",
+      "period": "2022 年 · 部分市县",
+      "breaks": {
+        "province": [
+          800,
+          2500,
+          5000,
+          9000
+        ],
+        "city": [
+          70,
+          150,
+          400,
+          1000
+        ],
+        "county": [
+          8,
+          25,
+          60,
+          130
+        ]
+      },
+      "note": "地方统计年鉴报告的一般公共预算收入，统一换算为亿元。",
+      "sourceRule": {}
+    },
+    {
+      "id": "budgetExpenditure",
+      "group": "economy",
+      "name": "一般公共预算支出",
+      "unit": "亿元",
+      "period": "2022 年 · 部分市县",
+      "breaks": {
+        "province": [
+          2000,
+          4000,
+          6500,
+          10000
+        ],
+        "city": [
+          100,
+          250,
+          500,
+          1200
+        ],
+        "county": [
+          20,
+          40,
+          70,
+          150
+        ]
+      },
+      "note": "地方统计年鉴报告的一般公共预算支出，统一换算为亿元，按原表行政口径。",
+      "sourceRule": {}
+    },
+    {
+      "id": "agricultureJobs",
+      "group": "economy",
+      "name": "农林牧渔就业占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        5,
+        15,
+        30,
+        50
+      ],
+      "note": "农林牧渔业就业人数除以七普长表有行业记录的就业人数。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "knowledgeJobs",
+      "group": "economy",
+      "name": "知识服务就业占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        4,
+        7,
+        10,
+        15
+      ],
+      "note": "信息传输、软件和信息技术服务业，科学研究和技术服务业，以及教育三项就业人数之和，除以七普长表有行业记录的就业人数。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "group": "economy",
+      "name": "制造业就业占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        5,
+        12,
+        20,
+        30
+      ],
+      "note": "制造业就业人数占普查长表中有行业记录的就业人数的比重。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "information",
+      "group": "economy",
+      "name": "信息技术行业就业占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "note": "信息传输、软件和信息技术服务业就业人数占普查长表中有行业记录的就业人数的比重。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "healthcare",
+      "group": "living",
+      "name": "卫生和社会工作就业占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "note": "卫生和社会工作就业人数占普查长表中有行业记录的就业人数的比重。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "housing",
+      "group": "living",
+      "name": "人均住房建筑面积",
+      "unit": "平方米",
+      "period": "2020 年七普长表",
+      "breaks": [
+        30,
+        35,
+        40,
+        50
+      ],
+      "note": "采用人口普查分县资料报告的人均住房建筑面积，以普查长表所列口径为准。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "rentalHousingPct",
+      "group": "living",
+      "name": "租赁住房家庭户比重",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        3,
+        8,
+        15,
+        28
+      ],
+      "note": "住房来源为租赁的家庭户占七普长表家庭户的比重。长表抽取约 10% 住户，分母采用原表家庭户数。",
+      "sourceRule": [
+        "census",
+        "censusNotes"
+      ]
+    },
+    {
+      "id": "ownerSourceHousingPct",
+      "group": "living",
+      "name": "自建、购买或继承赠予住房比重",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        55,
+        70,
+        83,
+        93
+      ],
+      "note": "住房来源登记为自建、购买、继承或赠予的家庭户合计，占七普长表家庭户数的比重。仅在五类住房来源分项完整且与家庭户数核对一致时计算。指标描述住房来源。",
+      "sourceRule": [
+        "census",
+        "censusNotes"
+      ]
+    },
+    {
+      "id": "tapwater",
+      "group": "living",
+      "name": "住房有管道自来水家庭占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        60,
+        75,
+        90,
+        97
+      ],
+      "note": "住房内有管道自来水的家庭户数占普查长表家庭户数的比重。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "cars",
+      "group": "living",
+      "name": "拥有家用汽车家庭占比",
+      "unit": "%",
+      "period": "2020 年七普长表",
+      "breaks": [
+        20,
+        30,
+        40,
+        55
+      ],
+      "note": "拥有家用汽车的家庭户数占普查长表家庭户数的比重。",
+      "sourceRule": [
+        "census"
+      ]
+    },
+    {
+      "id": "beds",
+      "group": "living",
+      "name": "卫生机构床位",
+      "unit": "张",
+      "period": "2019 年 · 部分区县",
+      "breaks": [
+        300,
+        800,
+        1500,
+        3500
+      ],
+      "note": "采用县域统计资料中卫生机构床位的绝对数量，仅展示有匹配记录的区县。",
+      "sourceRule": [
+        "beds"
+      ]
+    },
+    {
+      "id": "incomeAll",
+      "group": "living",
+      "name": "全体居民人均可支配收入",
+      "unit": "元",
+      "period": "2022 年",
+      "breaks": [
+        28000,
+        36000,
+        46000,
+        60000
+      ],
+      "note": "统计年鉴报告的全体居民人均可支配收入，采用当年名义值。",
+      "sourceRule": {}
+    },
+    {
+      "id": "incomeUrban",
+      "group": "living",
+      "name": "城镇居民人均可支配收入",
+      "unit": "元",
+      "period": "2022 年",
+      "breaks": [
+        36000,
+        44000,
+        55000,
+        68000
+      ],
+      "note": "统计年鉴报告的城镇居民人均可支配收入，采用当年名义值。",
+      "sourceRule": {}
+    },
+    {
+      "id": "incomeRural",
+      "group": "living",
+      "name": "农村居民人均可支配收入",
+      "unit": "元",
+      "period": "2022 年",
+      "breaks": [
+        17000,
+        23000,
+        31000,
+        40000
+      ],
+      "note": "统计年鉴报告的农村居民人均可支配收入，采用当年名义值。",
+      "sourceRule": {}
+    },
+    {
+      "id": "area",
+      "group": "land",
+      "name": "行政区面积",
+      "unit": "平方公里",
+      "period": "按图上边界估算",
+      "breaks": {
+        "province": [
+          50000,
+          130000,
+          220000,
+          500000
+        ],
+        "city": [
+          1500,
+          5000,
+          10000,
+          25000
+        ],
+        "county": [
+          100,
+          500,
+          1300,
+          3000
+        ]
+      },
+      "note": "按地图边界进行等面积投影后计算多边形面积。结果会受边界和水域画法影响。",
+      "sourceRule": [
+        "boundaries",
+        "taiwanBoundaries"
+      ]
+    },
+    {
+      "id": "elevation",
+      "group": "land",
+      "name": "平均海拔",
+      "unit": "米",
+      "period": "格网高程估算",
+      "breaks": [
+        200,
+        600,
+        1500,
+        3500
+      ],
+      "note": "按区划内高程格网做面积加权；区划没有落入格网样本时以代表点高程估算。",
+      "sourceRule": [
+        "elevation"
+      ]
+    },
+    {
+      "id": "forest",
+      "group": "land",
+      "name": "林地覆盖比重",
+      "unit": "%",
+      "period": "2020 年遥感估算",
+      "breaks": [
+        5,
+        20,
+        40,
+        65
+      ],
+      "note": "林地为选定的 CCI 树木覆盖、混合树木覆盖及部分淹水森林分类。按区划内有效分类像元的面积加权。",
+      "sourceRule": [
+        "land"
+      ]
+    },
+    {
+      "id": "cropland",
+      "group": "land",
+      "name": "耕地覆盖比重",
+      "unit": "%",
+      "period": "2020 年遥感估算",
+      "breaks": [
+        5,
+        20,
+        40,
+        65
+      ],
+      "note": "选定的雨养、灌溉及耕地占优势的混合分类。按区划内有效分类像元的面积加权。",
+      "sourceRule": [
+        "land"
+      ]
+    },
+    {
+      "id": "built",
+      "group": "land",
+      "name": "城市用地覆盖比重",
+      "unit": "%",
+      "period": "2020 年遥感估算",
+      "breaks": [
+        1,
+        3,
+        10,
+        25
+      ],
+      "note": "选取 CCI 城市用地分类（190）。按区划内有效分类像元的面积加权。",
+      "sourceRule": [
+        "land"
+      ]
+    },
+    {
+      "id": "watercover",
+      "group": "land",
+      "name": "水面覆盖比重",
+      "unit": "%",
+      "period": "2020 年遥感估算",
+      "breaks": [
+        0.5,
+        2,
+        5,
+        15
+      ],
+      "note": "选取 CCI 水体分类（210）。按区划内有效分类像元的面积加权，海岸地区会受到区划水域范围影响。",
+      "sourceRule": [
+        "land"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "heilongjiang-round84-yian": {
+      "title": "2024年依安县政府财政决算公开",
+      "publisher": "依安县人民政府",
+      "url": "https://www.hljyian.gov.cn/yian/c101503/202512/c02_592275.shtml"
+    },
+    "heilongjiang-round84-nehe": {
+      "title": "2024年讷河市政府财政决算公开",
+      "publisher": "讷河市人民政府",
+      "url": "https://www.nehe.gov.cn/nehe/c100528/202508/c02_570654.shtml"
+    },
+    "heilongjiang-round84-keshan": {
+      "title": "2024年克山县政府财政决算公开",
+      "publisher": "克山县人民政府",
+      "url": "https://www.keshan.gov.cn/keshan/c100394/202510/c02_582495.shtml"
+    },
+    "heilongjiang-round84-fulaerji": {
+      "title": "2024年富拉尔基区政府财政决算公开",
+      "publisher": "富拉尔基区人民政府",
+      "url": "https://www.flej.gov.cn/flej/c101938/202511/c02_589670.shtml"
+    },
+    "heilongjiang-round84-aax": {
+      "title": "2024年昂昂溪区政府财政决算公开",
+      "publisher": "昂昂溪区人民政府",
+      "url": "https://www.aax.gov.cn/aax/c102308/202512/c02_592565.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230223,
+      "year": 2024,
+      "source": "heilongjiang-round84-yian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算附件 ZIP 内政府公开 PDF 表2.3、2.4，决算数列，第17、18页",
+      "budgetRevenueWan": 53666,
+      "taxRevenueWan": 13435,
+      "nonTaxRevenueWan": 40231,
+      "budgetExpenditureWan": 469844,
+      "note": "按县政府公布财政范围保守收录。"
+    },
+    {
+      "code": 230281,
+      "year": 2024,
+      "source": "heilongjiang-round84-nehe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "市本级财政决算 PDF 表2.3、2.4，决算数列，第15、16页",
+      "budgetRevenueWan": 72622,
+      "taxRevenueWan": 26569,
+      "nonTaxRevenueWan": 46053,
+      "budgetExpenditureWan": 605614,
+      "note": "按市本级财政范围收录；不使用统计公报全口径税收。"
+    },
+    {
+      "code": 230229,
+      "year": 2024,
+      "source": "heilongjiang-round84-keshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算 PDF 表2.3第11页、表2.4第12–13页，决算数列",
+      "budgetRevenueWan": 49520,
+      "taxRevenueWan": 11416,
+      "nonTaxRevenueWan": 38104,
+      "budgetExpenditureWan": 481333,
+      "note": "收入及支出与同附件财政决算报告一致，按县政府财政范围保守收录。"
+    },
+    {
+      "code": 230206,
+      "year": 2024,
+      "source": "heilongjiang-round84-fulaerji",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算 PDF 表2.3第13–14页、表2.4第15–16页，决算数列",
+      "budgetRevenueWan": 16287,
+      "taxRevenueWan": 12320,
+      "nonTaxRevenueWan": 3967,
+      "budgetExpenditureWan": 201296,
+      "note": "按区政府财政范围保守收录。"
+    },
+    {
+      "code": 230205,
+      "year": 2024,
+      "source": "heilongjiang-round84-aax",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算 PDF 表2.3、2.4，决算数列，第13、14页",
+      "budgetRevenueWan": 5570,
+      "taxRevenueWan": 4619,
+      "nonTaxRevenueWan": 951,
+      "budgetExpenditureWan": 75046,
+      "note": "按区本级财政范围收录。"
+    }
+  ]
+}

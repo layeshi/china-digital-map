@@ -1,0 +1,214 @@
+{
+  "sources": {
+    "yuhang-overview-2025-regional-budgets": {
+      "title": "《余杭概览2025》省内部分县（市、区）国民经济主要统计指标",
+      "publisher": "杭州市余杭区人民政府网站",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/54e4e355b8b74cf4834db237bdc6cff9.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330109,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 3226100,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 3343600,
+      "roundingWan": 100
+    },
+    {
+      "code": 330110,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 4292800,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 3675600,
+      "roundingWan": 100
+    },
+    {
+      "code": 330111,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1009800,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。支出原格为横线。",
+      "roundingWan": 100
+    },
+    {
+      "code": 330212,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 3026100,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 2751300,
+      "roundingWan": 100
+    },
+    {
+      "code": 330281,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1377300,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1624600,
+      "roundingWan": 100
+    },
+    {
+      "code": 330282,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 2273500,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 2542800,
+      "roundingWan": 100
+    },
+    {
+      "code": 330381,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 805200,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1441800,
+      "roundingWan": 100
+    },
+    {
+      "code": 330382,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1001000,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。原统计汇总与当地人大公布的精确执行数略有差异，保留原表观测。",
+      "budgetExpenditureWan": 1285200,
+      "roundingWan": 100
+    },
+    {
+      "code": 330481,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1021000,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1294000,
+      "roundingWan": 100
+    },
+    {
+      "code": 330482,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 951100,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1156500,
+      "roundingWan": 100
+    },
+    {
+      "code": 330483,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1021000,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1401200,
+      "roundingWan": 100
+    },
+    {
+      "code": 330603,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1435900,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1373100,
+      "roundingWan": 100
+    },
+    {
+      "code": 330604,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 980300,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1224100,
+      "roundingWan": 100
+    },
+    {
+      "code": 330681,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1000000,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1316000,
+      "roundingWan": 100
+    },
+    {
+      "code": 330782,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1501100,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1699600,
+      "roundingWan": 100
+    },
+    {
+      "code": 330784,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 752700,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 996300,
+      "roundingWan": 100
+    },
+    {
+      "code": 331081,
+      "year": 2024,
+      "source": "yuhang-overview-2025-regional-budgets",
+      "locator": "数据篇，省内部分县（市、区）国民经济主要统计指标（四、五）（PDF第2及3页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 855700,
+      "note": "原表指标标题为地方一般公共预算收入及公共财政预算支出，未列同口径税收或非税。",
+      "budgetExpenditureWan": 1196500,
+      "roundingWan": 100
+    }
+  ]
+}

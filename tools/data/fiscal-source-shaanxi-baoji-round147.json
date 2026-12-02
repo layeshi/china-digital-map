@@ -1,0 +1,167 @@
+{
+  "sources": {
+    "shaanxi-round147-baoji-yearbook-2025": {
+      "title": "宝鸡统计年鉴2025：全市及各县（区）财政收入、支出情况",
+      "publisher": "宝鸡市统计局",
+      "url": "https://tjj.baoji.gov.cn/zzzb/tjnj/202604/P020260429564143619173.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 610302,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），渭滨区栏",
+      "budgetRevenueWan": 72071,
+      "taxRevenueWan": 56959,
+      "nonTaxRevenueWan": 15112,
+      "budgetExpenditureWan": 252157,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。同表将高新区列在市级，区级与地理全辖不必然一致，按区级口径收录。市年鉴支出252157万元，省年鉴表8-3为270673万元，范围或统计差异待核。"
+    },
+    {
+      "code": 610303,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），金台区栏",
+      "budgetRevenueWan": 58287,
+      "taxRevenueWan": 48176,
+      "nonTaxRevenueWan": 10111,
+      "budgetExpenditureWan": 239047,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。同表将高新区列在市级，区级与地理全辖不必然一致，按区级口径收录。"
+    },
+    {
+      "code": 610304,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），陈仓区栏",
+      "budgetRevenueWan": 31111,
+      "taxRevenueWan": 22434,
+      "nonTaxRevenueWan": 8677,
+      "budgetExpenditureWan": 283898,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。同表将高新区列在市级，区级与地理全辖不必然一致，按区级口径收录。市年鉴支出283898万元，省年鉴表8-3为321843万元，范围或统计差异待核。"
+    },
+    {
+      "code": 610322,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），凤翔区栏",
+      "budgetRevenueWan": 73058,
+      "taxRevenueWan": 48146,
+      "nonTaxRevenueWan": 24912,
+      "budgetExpenditureWan": 337159,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。年鉴收入表写凤翔区、支出表沿用凤翔县；与图志历史代码610322对应。"
+    },
+    {
+      "code": 610323,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），岐山县栏",
+      "budgetRevenueWan": 50917,
+      "taxRevenueWan": 34017,
+      "nonTaxRevenueWan": 16900,
+      "budgetExpenditureWan": 332870,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610324,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），扶风县栏",
+      "budgetRevenueWan": 31821,
+      "taxRevenueWan": 15905,
+      "nonTaxRevenueWan": 15916,
+      "budgetExpenditureWan": 266381,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610326,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），眉县栏",
+      "budgetRevenueWan": 48030,
+      "taxRevenueWan": 25177,
+      "nonTaxRevenueWan": 22853,
+      "budgetExpenditureWan": 272426,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610327,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），陇县栏",
+      "budgetRevenueWan": 18395,
+      "taxRevenueWan": 11159,
+      "nonTaxRevenueWan": 7236,
+      "budgetExpenditureWan": 266817,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610328,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），千阳县栏",
+      "budgetRevenueWan": 10508,
+      "taxRevenueWan": 5199,
+      "nonTaxRevenueWan": 5309,
+      "budgetExpenditureWan": 157076,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610329,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），麟游县栏",
+      "budgetRevenueWan": 64229,
+      "taxRevenueWan": 50177,
+      "nonTaxRevenueWan": 14052,
+      "budgetExpenditureWan": 209797,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610330,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），凤县栏",
+      "budgetRevenueWan": 24385,
+      "taxRevenueWan": 12808,
+      "nonTaxRevenueWan": 11577,
+      "budgetExpenditureWan": 185024,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    },
+    {
+      "code": 610331,
+      "year": 2024,
+      "source": "shaanxi-round147-baoji-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政收入表、支出表，印刷页272–275（PDF第286–289页），太白县栏",
+      "budgetRevenueWan": 7656,
+      "taxRevenueWan": 4452,
+      "nonTaxRevenueWan": 3204,
+      "budgetExpenditureWan": 134678,
+      "note": "2024年区县地方财政收入、税收、非税与财政支出；收入与税收和非税加总一致，项目为一般公共预算科目。"
+    }
+  ]
+}

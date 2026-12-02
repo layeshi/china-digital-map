@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round106-jiayin": {
+      "title": "2024年嘉荫县财政决算公开",
+      "publisher": "嘉荫县财政局",
+      "url": "https://www.jyx.gov.cn/jyxrmzf/c104337/202510/413411.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230722,
+      "year": 2024,
+      "source": "heilongjiang-round106-jiayin",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算扫描附件表2.3、2.4，PDF第14、15页，决算数列；县人大批准决议第8页",
+      "budgetRevenueWan": 51126,
+      "taxRevenueWan": 4910,
+      "nonTaxRevenueWan": 46216,
+      "budgetExpenditureWan": 205137,
+      "note": "扫描表逐项视核；收入和支出与同份财政报告一致，附件含县人大批准财政决算的决议，按县政府财政范围保守收录。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "hebei-round62-cixian": {
+      "title": "磁县2024年决算公开文本",
+      "publisher": "磁县财政局",
+      "url": "http://www.cixian.gov.cn/index.php?m=content&c=index&a=show&catid=762&id=2280"
+    },
+    "hebei-round62-chengan": {
+      "title": "成安县2024年政府决算公开",
+      "publisher": "成安县财政局",
+      "url": "https://www.chengan.gov.cn/main/viewDetail.jsp?newsid=132772&subjectid=10388"
+    }
+  },
+  "rows": [
+    {
+      "code": 130427,
+      "year": 2024,
+      "source": "hebei-round62-cixian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《磁县2024年度财政总决算公开文本》§1、§2，决算数列，扫描PDF第10–11页",
+      "budgetRevenueWan": 133756,
+      "taxRevenueWan": 74524,
+      "nonTaxRevenueWan": 59232,
+      "budgetExpenditureWan": 352958,
+      "note": "收入表明确本级；扫描表目视核对，收入与支出均与省统计年鉴县行一致。"
+    },
+    {
+      "code": 130424,
+      "year": 2024,
+      "source": "hebei-round62-chengan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《成安县2024年政府决算公开》表1本级一般公共预算收入决算，决算数列，PDF第5页",
+      "budgetRevenueWan": 173631,
+      "taxRevenueWan": 113188,
+      "nonTaxRevenueWan": 60443,
+      "note": "本级收入表取同一决算数列；表2支出合计338936万元、表3功能分类合计338939万元，两者相差3万元，支出暂不录入本记录。"
+    }
+  ]
+}

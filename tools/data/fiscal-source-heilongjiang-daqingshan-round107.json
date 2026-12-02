@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round107-daqingshan": {
+      "title": "2024年度大箐山县财政总决算公开",
+      "publisher": "大箐山县财政局",
+      "url": "https://www.ycdqs.gov.cn/dqsxrmzf/c103962/202510/413575.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230725,
+      "year": 2024,
+      "source": "heilongjiang-round107-daqingshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府公开页第15、16张原表图，表2.3、2.4，决算数列，逐项视核",
+      "budgetRevenueWan": 3507,
+      "taxRevenueWan": 1771,
+      "nonTaxRevenueWan": 1736,
+      "budgetExpenditureWan": 117566,
+      "note": "公开页为逐页图片；报告称县本级财政决算，收入与支出和表格一致。"
+    }
+  ]
+}

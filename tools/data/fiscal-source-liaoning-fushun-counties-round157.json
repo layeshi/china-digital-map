@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "liaoning-round157-fushunxian": {
+      "title": "2024年抚顺县财政决算报表及说明",
+      "publisher": "抚顺县财政局",
+      "url": "http://lnfsx.gov.cn/uf/Attachments/20250716/17526297283110853.pdf"
+    },
+    "liaoning-round157-qingyuan": {
+      "title": "清原满族自治县2024年政府决算公开",
+      "publisher": "清原满族自治县财政局",
+      "url": "http://www.qingyuan.gov.cn/uf/Attachments/20260707/17834084857483274.zip"
+    }
+  },
+  "rows": [
+    {
+      "code": 210421,
+      "year": 2024,
+      "source": "liaoning-round157-fushunxian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第3—4页，全县收入和支出决算表",
+      "budgetRevenueWan": 50925,
+      "taxRevenueWan": 29556,
+      "nonTaxRevenueWan": 21369,
+      "budgetExpenditureWan": 155992,
+      "note": "全县财政决算，公开报告明确全县。"
+    },
+    {
+      "code": 210421,
+      "year": 2024,
+      "source": "liaoning-round157-fushunxian",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第12—13页，县本级收入和支出决算表",
+      "budgetRevenueWan": 31027,
+      "taxRevenueWan": 10792,
+      "nonTaxRevenueWan": 20235,
+      "budgetExpenditureWan": 135667,
+      "note": "县本级决算，与全县分列。"
+    },
+    {
+      "code": 210423,
+      "year": 2024,
+      "source": "liaoning-round157-qingyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "压缩包“清原县2024年财政决算公开.xlsx”表1收入、表2支出",
+      "budgetRevenueWan": 64971,
+      "taxRevenueWan": 40290,
+      "nonTaxRevenueWan": 24681,
+      "budgetExpenditureWan": 262978,
+      "note": "全县决算，收支平衡表核对一致。"
+    },
+    {
+      "code": 210423,
+      "year": 2024,
+      "source": "liaoning-round157-qingyuan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿表6本级收入B4、B5、B7；表8的2024年本级收支平衡表D4",
+      "budgetRevenueWan": 44088,
+      "taxRevenueWan": 20663,
+      "nonTaxRevenueWan": 23425,
+      "budgetExpenditureWan": 236882,
+      "note": "本级收入表明确2024；本级支出表标题误写2023但与2024年本级平衡表236882一致，暂以2024平衡表支出为准；本级平衡表收入44090与收入表44088相差2万元，待核。"
+    }
+  ]
+}

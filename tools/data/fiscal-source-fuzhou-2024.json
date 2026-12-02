@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "fuzhou-yearbook-2025-11-04": {
+      "title": "《福州统计年鉴2025》按县（市）区分财政收支主要指标",
+      "publisher": "福州市统计局",
+      "url": "https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-04.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 350100,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，福州市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 7504953,
+      "taxRevenueWan": 4743093,
+      "nonTaxRevenueWan": 2761860,
+      "budgetExpenditureWan": 10254841,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350102,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，鼓楼区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 363955,
+      "taxRevenueWan": 301520,
+      "nonTaxRevenueWan": 62435,
+      "budgetExpenditureWan": 385362,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350103,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，台江区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 155445,
+      "taxRevenueWan": 124202,
+      "nonTaxRevenueWan": 31243,
+      "budgetExpenditureWan": 209175,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350104,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，仓山区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 246914,
+      "taxRevenueWan": 196633,
+      "nonTaxRevenueWan": 50281,
+      "budgetExpenditureWan": 371323,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350105,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，马尾区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 272832,
+      "taxRevenueWan": 175299,
+      "nonTaxRevenueWan": 97533,
+      "budgetExpenditureWan": 431513,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls。原表注明马尾区统计口径包含琅岐经济区及保税区。"
+    },
+    {
+      "code": 350111,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，晋安区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 207032,
+      "taxRevenueWan": 170690,
+      "nonTaxRevenueWan": 36342,
+      "budgetExpenditureWan": 355966,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350112,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，长乐区列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 662611,
+      "taxRevenueWan": 387259,
+      "nonTaxRevenueWan": 275352,
+      "budgetExpenditureWan": 742906,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350121,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，闽侯县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 882719,
+      "taxRevenueWan": 584558,
+      "nonTaxRevenueWan": 298161,
+      "budgetExpenditureWan": 1052409,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350122,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，连江县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 316543,
+      "taxRevenueWan": 174131,
+      "nonTaxRevenueWan": 142412,
+      "budgetExpenditureWan": 619629,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350123,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，罗源县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 170925,
+      "taxRevenueWan": 86664,
+      "nonTaxRevenueWan": 84261,
+      "budgetExpenditureWan": 353128,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350124,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，闽清县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 199346,
+      "taxRevenueWan": 133185,
+      "nonTaxRevenueWan": 66161,
+      "budgetExpenditureWan": 382972,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350125,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，永泰县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 136763,
+      "taxRevenueWan": 72454,
+      "nonTaxRevenueWan": 64309,
+      "budgetExpenditureWan": 347096,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350128,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，平潭县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 248823,
+      "taxRevenueWan": 147038,
+      "nonTaxRevenueWan": 101785,
+      "budgetExpenditureWan": 690003,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    },
+    {
+      "code": 350181,
+      "year": 2024,
+      "source": "fuzhou-yearbook-2025-11-04",
+      "locator": "表11-4、表11-5，福清市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1315936,
+      "taxRevenueWan": 770392,
+      "nonTaxRevenueWan": 545544,
+      "budgetExpenditureWan": 1668639,
+      "note": "支出见表11-5：https://www.fuzhou.gov.cn/book/fztjnj/2025tjnj/zk/html/11-05.xls"
+    }
+  ]
+}

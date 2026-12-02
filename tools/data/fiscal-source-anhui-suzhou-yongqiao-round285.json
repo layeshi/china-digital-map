@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "anhui-round285-yq2023": {
+      "url": "https://www.szyq.gov.cn/grassroots/6623401/161472311.html",
+      "publisher": "宿州市埇桥区财政局",
+      "title": "埇桥区2023年政府决算表及说明"
+    },
+    "anhui-round285-yq2024": {
+      "url": "https://www.szyq.gov.cn/grassroots/6623401/162825871.html",
+      "publisher": "宿州市埇桥区财政局",
+      "title": "埇桥区2024年政府决算表及说明"
+    },
+    "anhui-round285-yq2025": {
+      "url": "https://www.szyq.gov.cn/grassroots/6623401/164083151.html",
+      "publisher": "宿州市埇桥区财政局",
+      "title": "埇桥区2025年度政府决算公开说明及表格"
+    }
+  },
+  "rows": [
+    {
+      "code": 341302,
+      "year": 2023,
+      "source": "anhui-round285-yq2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表PDF第2、12页，区本级一般公共预算收入、支出决算表",
+      "note": "取区财政本级决算。乡镇未设金库，区本级一般公共预算收入与决算材料所称全区收入同额，支出按本级列示。市级开发区和原埇桥经开区并入的市高新区财政范围另行核实。",
+      "taxRevenueWan": 207510,
+      "nonTaxRevenueWan": 174030,
+      "budgetRevenueWan": 381540,
+      "budgetExpenditureWan": 861640
+    },
+    {
+      "code": 341302,
+      "year": 2024,
+      "source": "anhui-round285-yq2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "页面第2、11张原图，区本级一般公共预算收入、支出决算表",
+      "note": "取区财政本级决算。乡镇未设金库，区本级一般公共预算收入与决算材料所称全区收入同额，支出按本级列示。市级开发区和原埇桥经开区并入的市高新区财政范围另行核实。",
+      "taxRevenueWan": 203139,
+      "nonTaxRevenueWan": 201829,
+      "budgetRevenueWan": 404968,
+      "budgetExpenditureWan": 855517
+    },
+    {
+      "code": 341302,
+      "year": 2025,
+      "source": "anhui-round285-yq2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、8，区本级一般公共预算收入、支出决算表",
+      "note": "取区财政本级决算。乡镇未设金库，区本级一般公共预算收入与决算材料所称全区收入同额，支出按本级列示。市级开发区和原埇桥经开区并入的市高新区财政范围另行核实。",
+      "taxRevenueWan": 178255,
+      "nonTaxRevenueWan": 162501,
+      "budgetRevenueWan": 340756,
+      "budgetExpenditureWan": 788958
+    }
+  ]
+}

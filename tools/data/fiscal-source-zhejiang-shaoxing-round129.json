@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "zhejiang-round129-yuecheng": {
+      "title": "关于越城区2024年预算执行情况与2025年预算草案的报告",
+      "publisher": "绍兴市越城区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3090/site/attach/0/93b809b4ab3b4ab9aa1b1f897760ffad.pdf"
+    },
+    "zhejiang-round129-keqiao": {
+      "title": "绍兴市柯桥区2025年一般公共预算收支表",
+      "publisher": "绍兴市柯桥区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2944/site/attach/0/a2d293a4817b48c4ac9c80d7ab058f16.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330602,
+      "year": 2024,
+      "source": "zhejiang-round129-yuecheng",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附表2-1、2-2，PDF第84–85页，2024年完成数列",
+      "budgetRevenueWan": 525995,
+      "taxRevenueWan": 446433,
+      "nonTaxRevenueWan": 79562,
+      "budgetExpenditureWan": 958622,
+      "note": "越城区财政单列，滨海新区另列；越城区承担部分新区社会职能并有区域间转移收入，不能直接拼接认作行政全辖。2024年是三区体制调整后首年。"
+    },
+    {
+      "code": 330603,
+      "year": 2024,
+      "source": "zhejiang-round129-keqiao",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "表1-1、1-2，PDF第1、3页，2024年执行数列",
+      "budgetRevenueWan": 1435866,
+      "taxRevenueWan": 1089661,
+      "nonTaxRevenueWan": 346205,
+      "budgetExpenditureWan": 1373072,
+      "note": "柯桥区一般公共预算表，本级收入和支出合计对应；保守标为财政口径，行政全辖归属待进一步核对。"
+    }
+  ]
+}

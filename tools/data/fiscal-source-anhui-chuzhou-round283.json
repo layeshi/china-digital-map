@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "anhui-round283-cz2023": {
+      "url": "https://tjj.chuzhou.gov.cn/sjfb/tjnj/1104411244.html",
+      "publisher": "滁州市统计局",
+      "title": "2024年滁州统计年鉴"
+    },
+    "anhui-round283-cz2024": {
+      "url": "https://tjj.chuzhou.gov.cn/sjfb/tjnj/1104469016.html",
+      "publisher": "滁州市统计局",
+      "title": "2025年滁州统计年鉴"
+    }
+  },
+  "rows": [
+    {
+      "code": 341102,
+      "year": 2023,
+      "source": "anhui-round283-cz2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表8—3、8—4，印刷第137、139页，PDF第77、78页，琅琊区列",
+      "note": "取地方一般公共预算收入下的税收和非税小计，支出取同列一般公共预算支出合计。年鉴财政收支来自市财政局决算表，市经开区和苏滁高新区并入市本级。",
+      "taxRevenueWan": 86286,
+      "nonTaxRevenueWan": 39401,
+      "budgetRevenueWan": 125687,
+      "budgetExpenditureWan": 210106
+    },
+    {
+      "code": 341103,
+      "year": 2023,
+      "source": "anhui-round283-cz2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表8—3、8—4，印刷第137、139页，PDF第77、78页，南谯区列",
+      "note": "取地方一般公共预算收入下的税收和非税小计，支出取同列一般公共预算支出合计。年鉴财政收支来自市财政局决算表，市经开区和苏滁高新区并入市本级。",
+      "taxRevenueWan": 110863,
+      "nonTaxRevenueWan": 99401,
+      "budgetRevenueWan": 210264,
+      "budgetExpenditureWan": 359293
+    },
+    {
+      "code": 341102,
+      "year": 2024,
+      "source": "anhui-round283-cz2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表8—3、8—4，印刷第139、141页，PDF第79、80页，琅琊区列",
+      "note": "取地方一般公共预算收入下的税收和非税小计，支出取同列一般公共预算支出合计。年鉴财政收支来自市财政局决算表，市经开区和苏滁高新区并入市本级。",
+      "taxRevenueWan": 89807,
+      "nonTaxRevenueWan": 30325,
+      "budgetRevenueWan": 120132,
+      "budgetExpenditureWan": 197568
+    },
+    {
+      "code": 341103,
+      "year": 2024,
+      "source": "anhui-round283-cz2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表8—3、8—4，印刷第139、141页，PDF第79、80页，南谯区列",
+      "note": "取地方一般公共预算收入下的税收和非税小计，支出取同列一般公共预算支出合计。年鉴财政收支来自市财政局决算表，市经开区和苏滁高新区并入市本级。",
+      "taxRevenueWan": 104976,
+      "nonTaxRevenueWan": 107629,
+      "budgetRevenueWan": 212605,
+      "budgetExpenditureWan": 348649
+    }
+  ]
+}

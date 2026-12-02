@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "sichuan-round117-qingbaijiang": {
+      "title": "2024年成都市青白江区一般公共预算收入和支出执行表",
+      "publisher": "成都市青白江区财政局",
+      "url": "http://www.qbj.gov.cn/qbjq/c154686/2025-10/10/5a36284451784553ae13f17d828e0d42/files/6e0b8d297f82475f9f89525bcb2b157c.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 510113,
+      "year": 2024,
+      "source": "sichuan-round117-qingbaijiang",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "区政府财政预算公开附件表1收入、表2支出及表3平衡表，PDF第1–3页；搜索收录原表摘录",
+      "budgetRevenueWan": 518209,
+      "taxRevenueWan": 314347,
+      "nonTaxRevenueWan": 203862,
+      "budgetExpenditureWan": 953969,
+      "note": "区级年度执行数由官方PDF搜索收录摘录核实；收入与支出同成都统计年鉴2025表15-28、15-29青白江区行一致。政府站点本次返回HTTP 412，完整原表待站点恢复后复核。年鉴：https://cdstats.chengdu.gov.cn/cdstjj/c181531/2025-12/31/db74e2d3be5d4814b9bd78761ecb5d35/files/95fdcb1360574e13998e013999acbd2d.pdf"
+    }
+  ]
+}

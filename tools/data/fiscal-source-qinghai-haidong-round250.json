@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "qinghai-round250-ld23": {
+      "url": "https://www.ledu.gov.cn/html/caizheng/18435.html",
+      "publisher": "乐都区人民政府",
+      "title": "2023年度乐都区政府决算公开"
+    },
+    "qinghai-round250-ld24": {
+      "url": "https://www.ledu.gov.cn/html/caizheng/18980.html",
+      "publisher": "乐都区人民政府",
+      "title": "2024年度乐都区政府决算公开"
+    },
+    "qinghai-round250-ld25": {
+      "url": "https://www.ledu.gov.cn/html/caizheng/19237.html",
+      "publisher": "乐都区人民政府",
+      "title": "2025年度乐都区政府决算公开"
+    },
+    "qinghai-round250-mh23": {
+      "url": "https://www.minhe.gov.cn/html/10574/415101.html",
+      "publisher": "民和回族土族自治县人民政府",
+      "title": "2023年度民和回族土族自治县政府决算公开"
+    },
+    "qinghai-round250-mh24": {
+      "url": "https://www.minhe.gov.cn/html/10574/417985.html",
+      "publisher": "民和回族土族自治县人民政府",
+      "title": "2024年度民和回族土族自治县政府决算公开"
+    },
+    "qinghai-round250-mh25": {
+      "url": "https://www.minhe.gov.cn/html/10574/418071.html",
+      "publisher": "民和回族土族自治县人民政府",
+      "title": "2025年度民和回族土族自治县政府决算公开"
+    },
+    "qinghai-round250-hz23": {
+      "url": "https://www.huzhu.gov.cn/info/1056/65588.htm",
+      "publisher": "互助土族自治县人民政府",
+      "title": "2023年度互助土族自治县政府决算公开"
+    },
+    "qinghai-round250-hz24": {
+      "url": "https://www.huzhu.gov.cn/info/1056/77583.htm",
+      "publisher": "互助土族自治县人民政府",
+      "title": "2024年度互助土族自治县政府决算公开"
+    },
+    "qinghai-round250-hz25": {
+      "url": "https://www.huzhu.gov.cn/info/1056/91325.htm",
+      "publisher": "互助土族自治县人民政府",
+      "title": "2025年度互助土族自治县政府决算公开"
+    },
+    "qinghai-round250-hl23": {
+      "url": "https://www.hualongxian.gov.cn/detail.html?id=9870",
+      "publisher": "化隆回族自治县人民政府",
+      "title": "2023年度化隆回族自治县政府决算公开"
+    },
+    "qinghai-round250-hl24": {
+      "url": "https://www.hualongxian.gov.cn/detail.html?id=10713",
+      "publisher": "化隆回族自治县人民政府",
+      "title": "2024年度化隆回族自治县政府决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 630202,
+      "year": 2023,
+      "source": "qinghai-round250-ld23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "区政府总决算，采用全区地方一般公共预算收支。",
+      "budgetRevenueWan": 39788,
+      "taxRevenueWan": 27383,
+      "nonTaxRevenueWan": 12405,
+      "budgetExpenditureWan": 353005
+    },
+    {
+      "code": 630202,
+      "year": 2024,
+      "source": "qinghai-round250-ld24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "区政府总决算表与该年决算报告的全区收支一致。",
+      "budgetRevenueWan": 25020,
+      "taxRevenueWan": 21569,
+      "nonTaxRevenueWan": 3451,
+      "budgetExpenditureWan": 333842
+    },
+    {
+      "code": 630202,
+      "year": 2025,
+      "source": "qinghai-round250-ld25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "按当年财政决算范围，海东市调整分税体制自2025年起执行。",
+      "budgetRevenueWan": 19199,
+      "taxRevenueWan": 14618,
+      "nonTaxRevenueWan": 4581,
+      "budgetExpenditureWan": 380386
+    },
+    {
+      "code": 630222,
+      "year": 2023,
+      "source": "qinghai-round250-mh23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "县政府财政总决算，取地方一般公共预算收入及本年支出合计。",
+      "budgetRevenueWan": 130768,
+      "taxRevenueWan": 52678,
+      "nonTaxRevenueWan": 78090,
+      "budgetExpenditureWan": 533145
+    },
+    {
+      "code": 630222,
+      "year": 2024,
+      "source": "qinghai-round250-mh24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "县级决算表，政府决算报告第一部分列全县同口径数，年度决算与次年半年执行分列。",
+      "budgetRevenueWan": 82660,
+      "taxRevenueWan": 49702,
+      "nonTaxRevenueWan": 32958,
+      "budgetExpenditureWan": 740809
+    },
+    {
+      "code": 630222,
+      "year": 2025,
+      "source": "qinghai-round250-mh25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "县政府决算数。跨县水电税收按当年分成缴入本县。",
+      "budgetRevenueWan": 53977,
+      "taxRevenueWan": 40222,
+      "nonTaxRevenueWan": 13755,
+      "budgetExpenditureWan": 507146
+    },
+    {
+      "code": 630223,
+      "year": 2023,
+      "source": "qinghai-round250-hz23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "按县财政决算范围。高寨街道部分区域纳入河湟新区规划，海东工业园区（河湟新区）财政单列。",
+      "budgetRevenueWan": 39961,
+      "taxRevenueWan": 30021,
+      "nonTaxRevenueWan": 9940,
+      "budgetExpenditureWan": 504203
+    },
+    {
+      "code": 630223,
+      "year": 2024,
+      "source": "qinghai-round250-hz24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "按县财政决算范围。高寨街道部分区域纳入河湟新区规划，海东工业园区（河湟新区）财政单列。同年份决算报告第5—6页收入及支出相符。",
+      "budgetRevenueWan": 44268,
+      "taxRevenueWan": 31548,
+      "nonTaxRevenueWan": 12720,
+      "budgetExpenditureWan": 496452
+    },
+    {
+      "code": 630223,
+      "year": 2025,
+      "source": "qinghai-round250-hz25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "按县财政决算范围。高寨街道部分区域纳入河湟新区规划，海东工业园区（河湟新区）财政单列。",
+      "budgetRevenueWan": 36631,
+      "taxRevenueWan": 25565,
+      "nonTaxRevenueWan": 11066,
+      "budgetExpenditureWan": 544038
+    },
+    {
+      "code": 630224,
+      "year": 2023,
+      "source": "qinghai-round250-hl23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府财政总决算公开报表，表1-1和表1-2，决算数列",
+      "note": "县政府财政总决算，取地方一般公共预算收入及本年支出合计。",
+      "budgetRevenueWan": 24062,
+      "taxRevenueWan": 17191,
+      "nonTaxRevenueWan": 6871,
+      "budgetExpenditureWan": 331938
+    },
+    {
+      "code": 630224,
+      "year": 2024,
+      "source": "qinghai-round250-hl24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报表表1-1、1-2及表2一般公共预算收入决算明细表",
+      "note": "表1-1当年税收、非税汇总格空白，表2列精确金额，合计与整额及正文一致。正文总支出含上解及还本，地方一般公共预算支出取表1-1。",
+      "budgetRevenueWan": 44625,
+      "taxRevenueWan": 19060,
+      "nonTaxRevenueWan": 25565,
+      "budgetExpenditureWan": 363479
+    }
+  ]
+}

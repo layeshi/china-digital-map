@@ -1,0 +1,258 @@
+{
+  "sources": {
+    "hebei-round230-jx23": {
+      "url": "https://www.jingxiu.gov.cn/news/18456",
+      "publisher": "竞秀区财政局",
+      "title": "竞秀区2023年政府财政决算"
+    },
+    "hebei-round230-jx24": {
+      "url": "https://www.jingxiu.gov.cn/news/19205",
+      "publisher": "竞秀区财政局",
+      "title": "竞秀区2024年政府财政决算"
+    },
+    "hebei-round230-lc23": {
+      "url": "https://www.lianchi.gov.cn/index/show/cateid/107/id/13248",
+      "publisher": "莲池区财政局",
+      "title": "莲池区2023年政府财政决算"
+    },
+    "hebei-round230-lc24": {
+      "url": "https://www.lianchi.gov.cn/index/show/cateid/107/id/16046",
+      "publisher": "莲池区财政局",
+      "title": "莲池区2024年政府财政决算"
+    },
+    "hebei-round230-lc25b": {
+      "url": "https://www.lianchi.gov.cn/index/show/cateid/107/id/16228",
+      "publisher": "莲池区财政局",
+      "title": "莲池区2025年预算执行情况及次年预算草案"
+    },
+    "hebei-round230-fp23": {
+      "url": "https://www.bdfuping.gov.cn/lvyouDetail/19997.html",
+      "publisher": "阜平县财政局",
+      "title": "阜平县2023年政府财政决算"
+    },
+    "hebei-round230-fp24": {
+      "url": "https://www.bdfuping.gov.cn/newsDetail/21242.html",
+      "publisher": "阜平县财政局",
+      "title": "阜平县2024年政府财政决算"
+    },
+    "hebei-round230-fp25": {
+      "url": "https://www.bdfuping.gov.cn/newsDetail/22615.html",
+      "publisher": "阜平县财政局",
+      "title": "阜平县2025年政府财政决算"
+    },
+    "hebei-round230-zz23": {
+      "url": "https://www.zhuozhou.gov.cn/zzgxportal/caizhengyscontent.jsp?contentsid=1736001309906&datatype=new&title=2023%25E5%25B9%25B4%25E6%25B6%25BF%25E5%25B7%259E%25E5%2586%25B3%25E7%25AE%2597%25E6%258A%25A5%25E5%2591%258A%25E6%2589%25B9%25E5%25A4%258D%25E5%258F%258A%25E5%2585%25AC%25E5%25BC%2580&createtime=2024-11-01",
+      "publisher": "涿州市财政局",
+      "title": "涿州市2023年政府财政决算"
+    },
+    "hebei-round230-zz24": {
+      "url": "https://www.zhuozhou.gov.cn/zzgxportal/caizhengyscontent.jsp?contentsid=1765032008760&datatype=new&title=2024%25E5%25B9%25B4%25E6%25B6%25BF%25E5%25B7%259E%25E5%2586%25B3%25E7%25AE%2597%25E6%258A%25A5%25E5%2591%258A%25E6%2589%25B9%25E5%25A4%258D%25E5%258F%258A%25E5%2585%25AC%25E5%25BC%2580&createtime=2025-12-11",
+      "publisher": "涿州市财政局",
+      "title": "涿州市2024年政府财政决算"
+    },
+    "hebei-round230-zz25": {
+      "url": "https://www.zhuozhou.gov.cn/zzgxportal/caizhengyscontent.jsp?contentsid=1794062027096&datatype=new&title=2025%25E5%25B9%25B4%25E6%25B6%25BF%25E5%25B7%259E%25E5%2586%25B3%25E7%25AE%2597%25E6%258A%25A5%25E5%2591%258A%25E6%2589%25B9%25E5%25A4%258D%25E5%258F%258A%25E5%2585%25AC%25E5%25BC%2580&createtime=2026-11-09",
+      "publisher": "涿州市财政局",
+      "title": "涿州市2025年政府财政决算"
+    },
+    "hebei-round230-ag23b": {
+      "url": "https://www.anguo.gov.cn/userfiles/file/20240402/6384767428148166393840913.pdf",
+      "publisher": "安国市财政局",
+      "title": "安国市2023年预算执行情况及次年预算草案"
+    },
+    "hebei-round230-ag24": {
+      "url": "https://anguo.gov.cn/info.html?lmid=65&nid=25934",
+      "publisher": "安国市财政局",
+      "title": "安国市2024年政府财政决算"
+    },
+    "hebei-round230-ag25": {
+      "url": "https://anguo.gov.cn/info.html?lmid=65&nid=28876",
+      "publisher": "安国市财政局",
+      "title": "安国市2025年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 130602,
+      "year": 2023,
+      "source": "hebei-round230-jx23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《竞秀区财政总决算公开》PDF第4、5页，§1、§2",
+      "note": "区级财政决算范围，市属高新区等行政区与财政边界待核。",
+      "budgetRevenueWan": 162066,
+      "taxRevenueWan": 146061,
+      "nonTaxRevenueWan": 16005,
+      "budgetExpenditureWan": 278918
+    },
+    {
+      "code": 130602,
+      "year": 2024,
+      "source": "hebei-round230-jx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《竞秀区财政总决算公开》PDF第4、5页，§1、§2",
+      "note": "区级财政决算范围，市属高新区等行政区与财政边界待核。",
+      "budgetRevenueWan": 159328,
+      "taxRevenueWan": 149729,
+      "nonTaxRevenueWan": 9599,
+      "budgetExpenditureWan": 239721
+    },
+    {
+      "code": 130606,
+      "year": 2023,
+      "source": "hebei-round230-lc23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《莲池区政府财政决算公开》PDF第4–6页，§1、§2",
+      "note": "区财政决算范围，区内开发区项目在原表列示，市级单列的功能区财政边界待核。",
+      "budgetRevenueWan": 320888,
+      "taxRevenueWan": 293516,
+      "nonTaxRevenueWan": 27372,
+      "budgetExpenditureWan": 326832
+    },
+    {
+      "code": 130606,
+      "year": 2024,
+      "source": "hebei-round230-lc24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《莲池区政府财政决算公开》PDF第4–6页，§1、§2",
+      "note": "区财政决算范围，区内开发区项目在原表列示，市级单列的功能区财政边界待核。",
+      "budgetRevenueWan": 328027,
+      "taxRevenueWan": 294243,
+      "nonTaxRevenueWan": 33784,
+      "budgetExpenditureWan": 367807
+    },
+    {
+      "code": 130606,
+      "year": 2025,
+      "source": "hebei-round230-lc25b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《2025年预算执行情况和2026年预算的报告》附件表《2025年一般公共预算收入完成情况表》《2025年一般公共预算支出完成情况表》",
+      "note": "区财政决算范围，区内开发区项目在原表列示，市级单列的功能区财政边界待核。取全年完成数。",
+      "budgetRevenueWan": 371231,
+      "taxRevenueWan": 359997,
+      "nonTaxRevenueWan": 11234,
+      "budgetExpenditureWan": 323465
+    },
+    {
+      "code": 130624,
+      "year": 2023,
+      "source": "hebei-round230-fp23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《阜平县财政决算》PDF第5、6页，§1、§2",
+      "note": "财政决算报告所列全县市汇总范围。",
+      "budgetRevenueWan": 135130,
+      "taxRevenueWan": 15712,
+      "nonTaxRevenueWan": 119418,
+      "budgetExpenditureWan": 337738
+    },
+    {
+      "code": 130624,
+      "year": 2024,
+      "source": "hebei-round230-fp24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《阜平县财政决算》PDF第5、6页，§1、§2",
+      "note": "财政决算报告所列全县市汇总范围。",
+      "budgetRevenueWan": 90003,
+      "taxRevenueWan": 16156,
+      "nonTaxRevenueWan": 73847,
+      "budgetExpenditureWan": 498615
+    },
+    {
+      "code": 130624,
+      "year": 2025,
+      "source": "hebei-round230-fp25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《阜平县财政决算》PDF第5、6页，§1、§2",
+      "note": "财政决算报告所列全县市汇总范围。",
+      "budgetRevenueWan": 93346,
+      "taxRevenueWan": 16215,
+      "nonTaxRevenueWan": 77131,
+      "budgetExpenditureWan": 390902
+    },
+    {
+      "code": 130681,
+      "year": 2023,
+      "source": "hebei-round230-zz23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《涿州市财政决算公开表》PDF第4–6页，§1、§2",
+      "note": "财政决算报告所列全县市汇总范围。",
+      "budgetRevenueWan": 293325,
+      "taxRevenueWan": 134203,
+      "nonTaxRevenueWan": 159122,
+      "budgetExpenditureWan": 714565
+    },
+    {
+      "code": 130681,
+      "year": 2024,
+      "source": "hebei-round230-zz24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《涿州市财政决算公开表》PDF第4–6页，§1、§2",
+      "note": "财政决算报告所列全县市汇总范围。",
+      "budgetRevenueWan": 344126,
+      "taxRevenueWan": 142198,
+      "nonTaxRevenueWan": 201928,
+      "budgetExpenditureWan": 1362482
+    },
+    {
+      "code": 130681,
+      "year": 2025,
+      "source": "hebei-round230-zz25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《涿州市财政决算公开表》PDF第4–6页，§1、§2",
+      "note": "财政决算报告所列全县市汇总范围。",
+      "budgetRevenueWan": 264384,
+      "taxRevenueWan": 160986,
+      "nonTaxRevenueWan": 103398,
+      "budgetExpenditureWan": 815000
+    },
+    {
+      "code": 130683,
+      "year": 2023,
+      "source": "hebei-round230-ag23b",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《关于安国市2023年财政预算执行情况和2024年财政预算草案的报告》PDF第7、16、18页",
+      "note": "政府向市人大报告的市本级预算执行范围。取全年预算执行。",
+      "budgetRevenueWan": 87591,
+      "taxRevenueWan": 63298,
+      "nonTaxRevenueWan": 24293,
+      "budgetExpenditureWan": 251550
+    },
+    {
+      "code": 130683,
+      "year": 2024,
+      "source": "hebei-round230-ag24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年安国市人大决算报告 PDF第1、2、14、15页，附表2、3",
+      "note": "财政决算报告所列全县市汇总范围。采用省财政厅批复后向市人大提交的报告及附表，四项同源。另份公开表税额同为68,463，收支差异已记录。",
+      "budgetRevenueWan": 100039,
+      "taxRevenueWan": 68463,
+      "nonTaxRevenueWan": 31576,
+      "budgetExpenditureWan": 288913
+    },
+    {
+      "code": 130683,
+      "year": 2025,
+      "source": "hebei-round230-ag25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2025年安国市人大决算报告 PDF第1、2、11、12页，附表2、3",
+      "note": "财政决算报告所列全县市汇总范围。政府公开决算表同额。",
+      "budgetRevenueWan": 101692,
+      "taxRevenueWan": 72060,
+      "nonTaxRevenueWan": 29632,
+      "budgetExpenditureWan": 290551
+    }
+  ]
+}

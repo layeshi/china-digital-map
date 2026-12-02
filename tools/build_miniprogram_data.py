@@ -10,6 +10,8 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from data_resources import manifest
+
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "dist/assets"
@@ -23,19 +25,6 @@ REGION_DIGITS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-
 SVG_TOKEN = re.compile(r"[MLZ]|[+-]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][+-]?\d+)?")
 SVG_SEPARATOR = re.compile(r"[,\s]*")
 
-INDICATOR_SCRIPTS = """
-air-quality-indicators commuting-indicators county-economy-indicators
-freight-city-indicators knowledge-indicators local-service-indicators
-monitoring-indicators public-service-indicators transport-indicators
-urban-epochs urban-wup-index freight-road-index
-""".split()
-THEMATIC = """
-civil catalog mining-footprints air-quality air-routes local-services
-water-stations water-sync water-gloria water-poyang water-poyang-flood
-crop-admin crop-admin-2010 county-economy rail-links transport freight-city
-public-services surface-water commuting university-research knowledge
-air-monitoring energy city-climate disaster-archive disaster-cases disaster-loss
-""".split()
 URBAN_FIELDS = """
 id sourceId sourceEpochId name sourceName sourceTag sourceCountryId
 provinceId cityId countyId population area elevation point bounds parts
@@ -70,60 +59,20 @@ def gzip_bytes(data):
     return min(candidates, key=len)
 
 
-def read_indicator_bundles():
-    # Acorn ships inside Node. Parse declaration patterns, then read the actual
-    # bindings from each isolated VM context, including lexical bindings.
+def read_indicator_bundles(source):
     script = r"""
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const vm = require('node:vm');
-const { parse } = require('internal/deps/acorn/acorn/dist/acorn');
-const [directory, ...scripts] = process.argv.slice(1);
-const bundle = Object.create(null);
-
-function bindings(pattern) {
-  switch (pattern.type) {
-    case 'Identifier': return [pattern.name];
-    case 'ObjectPattern':
-      return pattern.properties.flatMap(prop => bindings(prop.value || prop.argument));
-    case 'ArrayPattern': return pattern.elements.filter(Boolean).flatMap(bindings);
-    case 'RestElement': return bindings(pattern.argument);
-    case 'AssignmentPattern': return bindings(pattern.left);
-    default: throw new Error('Unknown declaration pattern: ' + pattern.type);
-  }
-}
-
-for (const name of scripts) {
-  const filename = join(directory, name + '.js');
-  const code = readFileSync(filename, 'utf8');
-  const program = parse(code, { ecmaVersion: 'latest' });
-  const names = program.body
-    .filter(node => node.type === 'VariableDeclaration')
-    .flatMap(node => node.declarations.flatMap(decl => bindings(decl.id)));
-  if (!names.length) throw new Error('No bindings in ' + filename);
-  const context = vm.createContext(Object.create(null), {
-    codeGeneration: { strings: false, wasm: false }
-  });
-  vm.runInContext(code, context, { filename, timeout: 5000 });
-  for (const key of names) {
-    if (Object.hasOwn(bundle, key)) throw new Error('Duplicate indicator binding: ' + key);
-    bundle[key] = vm.runInContext(key, context, { filename, timeout: 1000 });
-  }
-}
-
-process.stdout.write(JSON.stringify(bundle, (key, value) => {
-  if (value === undefined || typeof value === 'function' ||
-      (typeof value === 'number' && !Number.isFinite(value))) {
-    throw new Error('Non-JSON indicator value: ' + key);
-  }
-  return value;
-}));
+const directory = process.argv[1];
+const registered = JSON.parse(readFileSync(join(directory, 'datasets/indicators.json'), 'utf8'));
+const context = vm.createContext(registered);
+vm.runInContext(readFileSync(join(directory, 'indicators.js'), 'utf8'), context, { timeout: 5000 });
+const ids = vm.runInContext('indicatorRows.map(row => row[0])', context);
+if (new Set(ids).size !== ids.length) throw new Error('Duplicate public indicator ID');
 """
-    return subprocess.run(
-        ["node", "--expose-internals", "-e", script, str(SOURCE), *INDICATOR_SCRIPTS],
-        stdout=subprocess.PIPE,
-        check=True,
-    ).stdout
+    subprocess.run(["node", "-e", script, str(source)], check=True)
+    return json.loads((source / "datasets/indicators.json").read_bytes())
 
 
 def format_keys(bundle):
@@ -306,13 +255,6 @@ def compact(data, urban):
     return encoded
 
 
-def source_files(directory, pattern, count):
-    names = sorted(path.stem for path in directory.glob("*.bin") if re.fullmatch(pattern, path.stem))
-    if len(names) != count:
-        raise ValueError(f"Expected {count} matching {pattern}, found {len(names)}")
-    return names
-
-
 def package_bins(entries):
     """First-fit decreasing, with a stable key order for size ties."""
     packages = []
@@ -331,7 +273,8 @@ def package_bins(entries):
     return [assets for _, assets in packages]
 
 
-def build_files():
+def build_files(source=SOURCE):
+    inventory = manifest()["assets"]
     files = {}
     assets = {}
     subpackages = []
@@ -342,10 +285,9 @@ def build_files():
         files[path] = data
         assets[key] = {"subpackage": package, "path": path, "codec": codec}
 
-    def entry(key, codec="json"):
-        suffix = ".json" if key in ("civil", "catalog") else ".bin"
-        original = (SOURCE / f"{key}{suffix}").read_bytes()
-        data = gzip.decompress(original) if suffix == ".bin" else original
+    def entry(key, path, format, codec="json"):
+        original = (source / path).read_bytes()
+        data = gzip.decompress(original) if format == "gzip-json" else original
         if codec == "region-compact":
             data = json_bytes(compact_regions(json.loads(data)))
         elif codec != "json":
@@ -354,7 +296,7 @@ def build_files():
         elif key in ("hex-crops", "hex-crops-2010"):
             data = normalize_json_numbers(data)
         compressed = gzip_bytes(data)
-        if suffix == ".bin" and codec == "json" and len(original) < len(compressed):
+        if format == "gzip-json" and codec == "json" and len(original) < len(compressed):
             compressed = original
         return key, compressed, codec
 
@@ -370,31 +312,42 @@ def build_files():
             for key, contents, codec in package_entries:
                 add_asset(key, contents, codec, root)
 
-    files["assets/relief.webp"] = (SOURCE / "relief.webp").read_bytes()
-    add_asset("atlas", gzip_bytes((SOURCE / "atlas.json").read_bytes()))
-    add_asset("regions-index", (SOURCE / "regions-index.bin").read_bytes())
-    bundles = read_indicator_bundles()
-    add_asset("indicator-bundles", gzip_bytes(bundles))
+    for key, item in inventory.items():
+        if item.get("group") != "base":
+            continue
+        raw = (source / item["file"]).read_bytes()
+        if item["format"] == "image":
+            files[f"assets/{item['file']}"] = raw
+        else:
+            add_asset(key, gzip_bytes(raw) if item["format"] == "json" else raw)
+
+    bundles = read_indicator_bundles(source)
+    # The default registry is synchronous and must work before the first asset load.
+    core = bundles.pop("regionalCore")
+    files["utils/regional-core.js"] = (b"// Generated by tools/build_miniprogram_data.py.\nmodule.exports = "
+                                       + json_bytes(core) + b";\n")
+    files["utils/region-sources.js"] = (source / "region-sources.js").read_bytes()
+    add_asset("indicator-bundles", gzip_bytes(json_bytes(bundles)))
     files["utils/indicator-format-keys.js"] = (
         b"// Generated by tools/build_miniprogram_data.py.\n"
-        b"module.exports = " + json_bytes(format_keys(json.loads(bundles))) + b";\n"
+        b"module.exports = " + json_bytes(format_keys(bundles)) + b";\n"
     )
 
-    regions = source_files(SOURCE / "region-data", r".+", 61)
-    add_group("regions", [entry(f"region-data/{name}", "region-compact") for name in regions],
-              numbered=True)
-    add_group("hex-base", [entry(key) for key in ("hex-terrain", "hex-population")])
-    add_group("hex-crops", [entry(key) for key in ("hex-crops", "hex-crops-2010")])
-    add_group("thematic", [entry(key) for key in THEMATIC], numbered=True)
-    add_group("hazards", [entry(key) for key in ("cyclones", "earthquakes")])
-
-    urban = source_files(SOURCE, r"urban-epoch-\d{4}", 12)
-    urban += source_files(SOURCE, r"urban-wup-\d{4}", 26)
-    add_group("urban", [entry("urban-centres"), entry("urban-wup-backcast")] +
-              [entry(key, "urban-compact") for key in urban], numbered=True)
-    freight = source_files(SOURCE, r"freight-road-\d{6}", 29)
-    add_group("freight", [entry("freight-road-overview"), entry("freight-roads")] +
-              [entry(key, "freight-compact") for key in freight], numbered=True)
+    groups = {}
+    for key, item in inventory.items():
+        group = item.get("group")
+        if group in {None, "base"}:
+            continue
+        entries = groups.setdefault(group, [])
+        path = item["file"]
+        codec = item.get("codec", "json")
+        if "{block}" in path:
+            for part in sorted((source / Path(path).parent).glob("*.bin")):
+                entries.append(entry(f"{key}/{part.stem}", part.relative_to(source), item["format"], codec))
+        else:
+            entries.append(entry(key, path, item["format"], codec))
+    for group, entries in groups.items():
+        add_group(group, entries, numbered=group in {"regions", "thematic", "urban", "freight"})
 
     app = json.loads((MINIPROGRAM / "app.json").read_bytes())
     app.pop("subPackages", None)

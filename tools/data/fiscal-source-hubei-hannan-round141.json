@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hubei-round141-hannan24": {
+      "title": "武汉经开区（汉南区）2025年财政预算执行及2026年预算附表",
+      "publisher": "武汉经济技术开发区（汉南区）财政局",
+      "url": "https://www.whkfq.gov.cn/xxgk/fdzdgk/ysjs/sgjf/kfqsgjfqbj/202601/P020260109420977976570.pdf"
+    },
+    "hubei-round141-hannan23": {
+      "title": "武汉经开区（汉南区）2024年财政预算执行及2025年预算附表",
+      "publisher": "武汉经济技术开发区（汉南区）财政局",
+      "url": "https://www.whkfq.gov.cn/xxgk/fdzdgk/ysjs/sgjf/kfqsgjfqbj/202501/P020250117570128664836.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 420113,
+      "year": 2024,
+      "source": "hubei-round141-hannan24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1、附件3，PDF第1、4页，上年决算数列",
+      "budgetRevenueWan": 1610384,
+      "taxRevenueWan": 1174143,
+      "nonTaxRevenueWan": 436241,
+      "budgetExpenditureWan": 1699489,
+      "note": "武汉经济技术开发区（汉南区）合并财政范围；开发区与行政区边界对应尚需核实，不宣称为汉南行政全辖。采用次年附表的上年决算数，不采用当年报告中的预计完成数。"
+    },
+    {
+      "code": 420113,
+      "year": 2023,
+      "source": "hubei-round141-hannan23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1、附件3，PDF第1、4页，上年决算数列",
+      "budgetRevenueWan": 1440273,
+      "taxRevenueWan": 1293561,
+      "nonTaxRevenueWan": 146712,
+      "budgetExpenditureWan": 1635203,
+      "note": "武汉经济技术开发区（汉南区）合并财政范围；开发区与行政区边界对应尚需核实，不宣称为汉南行政全辖。采用次年附表的上年决算数，不采用当年报告中的预计完成数。"
+    }
+  ]
+}

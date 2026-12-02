@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "gansu-pingchuan-fiscal-final-2024": {
+      "title": "白银市平川区2024年度政府总决算数据公开",
+      "publisher": "平川区人民政府",
+      "url": "https://www.bypc.gov.cn/zfxxgk/bmdwxzjd/bmdw/qczj/fdzdgknr/ysjs/art/2025/art_ed7c2e599b304dd7ad05b48d48a8fbfe.html"
+    },
+    "gansu-huining-fiscal-final-2024": {
+      "title": "会宁县2024年度县级政府决算公开",
+      "publisher": "会宁县人民政府",
+      "url": "https://www.huining.gov.cn/xxgk/bmxxgk/czj/fdzdgknr/ysjs/czysjsjsgjf/art/2026/art_c2a9ade12dac4437afb80439ccfc2fbc.html"
+    },
+    "gansu-jingtai-fiscal-final-2024": {
+      "title": "景泰县2024年财政总决算",
+      "publisher": "景泰县人民政府",
+      "url": "https://www.jingtai.gov.cn/zfxxgk/fdzdgknr/ysjs/xczyjs/art/2025/art_7b2b1d1fe30f4b40ada10db940979722.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620403,
+      "year": 2024,
+      "source": "gansu-pingchuan-fiscal-final-2024",
+      "locator": "2024年度政府决算公开-平川区.xlsx，附表1-1全区收入决算 C5、C20、C29 和 E5，附表1-2全区支出决算 C5",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56566,
+      "taxRevenueWan": 34871,
+      "nonTaxRevenueWan": 21695,
+      "budgetExpenditureWan": 261809,
+      "taxGrowthPct": -0.17,
+      "note": "税收和非税按决算附表科目分类。决算报告正文按税务部门和财政部门分别披露组织收入。"
+    },
+    {
+      "code": 620422,
+      "year": 2024,
+      "source": "gansu-huining-fiscal-final-2024",
+      "locator": "会宁县2024年县级决算.zip，2024年一般公共预算收入决算表附表1-1 C5、C26、C35，支出决算表附表1-2 C1332；收入决算说明为全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 27879,
+      "taxRevenueWan": 13905,
+      "nonTaxRevenueWan": 13974,
+      "budgetExpenditureWan": 507829
+    },
+    {
+      "code": 620423,
+      "year": 2024,
+      "source": "gansu-jingtai-fiscal-final-2024",
+      "locator": "一般公共预算收入决算附表1-1 C5、C20、C29 和 E5，支出决算附表1-2 C207；决算报告第一部分（一）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56477,
+      "taxRevenueWan": 28255,
+      "nonTaxRevenueWan": 28222,
+      "budgetExpenditureWan": 379116,
+      "taxGrowthPct": 0.76
+    }
+  ]
+}

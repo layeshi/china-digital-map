@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "shanghai-putuo-final-2024": {
+      "title": "普陀区 2024 年财政决算报表",
+      "publisher": "上海市普陀区财政局",
+      "url": "https://www.shpt.gov.cn/zhengwu/jsbg-qzf/2025/204/197413/2f1a0bd718f44f7a8c3dde10076e5b36.pdf"
+    },
+    "shanghai-chongming-final-2024": {
+      "title": "2024 年上海市崇明区政府决算公开",
+      "publisher": "上海市崇明区财政局",
+      "url": "https://www.shcm.gov.cn/shcm/161dbc89-59d1-4cdb-b485-0c6acb8d9e16/5bef61c3-937a-489d-9531-62e78ff4789b/2024%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "shanghai-minhang-government-final-2024": {
+      "title": "关于 2024 年闵行区区本级决算和 2025 年上半年预算执行情况的报告",
+      "publisher": "上海市闵行区财政局",
+      "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_czj_ywxx_czxx_zfyjs/content/ec34dd45-db53-440a-9bd6-26912272f7ea.htm"
+    },
+    "shanghai-xuhui-final-2024": {
+      "title": "上海市徐汇区 2024 年财政决算附表及说明",
+      "publisher": "上海市徐汇区财政局",
+      "url": "https://www.xuhui.gov.cn/xxgk/portal/article/detail?id=8a4c0c06982a9c1001987e38d7a502e5&menuCode=xhxxgk_czj_yw_czyjsbk"
+    },
+    "shanghai-qingpu-final-2024": {
+      "title": "青浦区 2024 年财政决算",
+      "publisher": "上海市青浦区财政局",
+      "url": "https://www.shqp.gov.cn/zhengwu/zwgk/ggzj/czyjs/sm/2026/233/968129.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 310107,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "shanghai-putuo-final-2024",
+      "locator": "表 1–2，一般公共预算收入及支出决算表",
+      "budgetRevenueWan": 1667894,
+      "taxRevenueWan": 1335914,
+      "taxGrowthPct": 9.69,
+      "nonTaxRevenueWan": 331980,
+      "budgetExpenditureWan": 2457470
+    },
+    {
+      "code": 310151,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "shanghai-chongming-final-2024",
+      "locator": "全区一般公共预算收支决算情况表，PDF 第 1、3 页",
+      "budgetRevenueWan": 945138.26,
+      "taxRevenueWan": 877729.24,
+      "taxGrowthPct": -8.96,
+      "nonTaxRevenueWan": 67409.02,
+      "budgetExpenditureWan": 2755609.02
+    },
+    {
+      "code": 310112,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "final",
+      "source": "shanghai-minhang-government-final-2024",
+      "locator": "区本级一般公共预算收入",
+      "budgetRevenueWan": 1962000,
+      "taxRevenueWan": 1684000,
+      "roundingWan": 1000,
+      "taxGrowthPct": 4.3,
+      "nonTaxRevenueWan": 278000
+    },
+    {
+      "code": 310104,
+      "year": 2024,
+      "source": "shanghai-xuhui-final-2024",
+      "locator": "附件「附表及说明」第 1–2 表，财政说明确认收入为全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2818747,
+      "taxRevenueWan": 2627173,
+      "nonTaxRevenueWan": 191575,
+      "budgetExpenditureWan": 3333609,
+      "roundingWan": 1
+    },
+    {
+      "code": 310118,
+      "year": 2024,
+      "source": "shanghai-qingpu-final-2024",
+      "locator": "附件 1_1、1_2，全区一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 2163623,
+      "taxRevenueWan": 1778910,
+      "nonTaxRevenueWan": 384713,
+      "budgetExpenditureWan": 3897719,
+      "taxGrowthPct": -2.3
+    }
+  ]
+}

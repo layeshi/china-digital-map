@@ -1,0 +1,175 @@
+{
+  "sources": {
+    "liaoning-round172-changhai": {
+      "title": "长海县2024年财政决算公开",
+      "publisher": "长海县财政局",
+      "url": "https://www.dlch.gov.cn/prod-api/preview/test1122/resources/file/2025/11/14/741246857670725.pdf"
+    },
+    "liaoning-round172-ganjingzi": {
+      "title": "甘井子区2024年财政决算公开",
+      "publisher": "甘井子区财政局",
+      "url": "https://www.dlgjz.gov.cn/art/2025/9/5/art_11272_2463226.html"
+    },
+    "liaoning-round172-lvshunkou": {
+      "title": "旅顺口区2024年财政决算公开",
+      "publisher": "旅顺口区财政局",
+      "url": "http://www.dllsk.gov.cn/zfxxgk/detail.asp?newsID=117524&classid=6"
+    },
+    "liaoning-round172-ganjingzi-2023": {
+      "title": "甘井子区2023年财政决算公开",
+      "publisher": "甘井子区财政局",
+      "url": "https://www.dlgjz.gov.cn/art/2024/8/30/art_11272_2403813.html"
+    },
+    "liaoning-round172-ganjingzi-2025": {
+      "title": "甘井子区2025年财政决算公开",
+      "publisher": "甘井子区财政局",
+      "url": "https://www.dlgjz.gov.cn/art/2026/9/4/art_11272_2536117.html"
+    },
+    "liaoning-round172-lvshunkou-2023": {
+      "title": "旅顺口区2023年财政决算公开",
+      "publisher": "旅顺口区财政局",
+      "url": "http://www.dllsk.gov.cn/zfxxgk/detail.asp?newsID=113650&classid=6"
+    },
+    "liaoning-round172-lvshunkou-2025": {
+      "title": "旅顺口区2025年财政决算公开",
+      "publisher": "旅顺口区财政局",
+      "url": "http://www.dllsk.gov.cn/zfxxgk/detail.asp?newsID=122364&classid=6"
+    },
+    "liaoning-round172-changhai-2025": {
+      "title": "长海县2025年财政决算公开",
+      "publisher": "长海县财政局",
+      "url": "https://www.dlch.gov.cn/prod-api/preview/test1122/resources/file/2026/11/03/866500813828165.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 210224,
+      "year": 2024,
+      "source": "liaoning-round172-changhai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第19、20页，表9、10决算数列",
+      "note": "全县数。附表县本级支出与决算报告有差异，单独保留待核。",
+      "budgetRevenueWan": 53268,
+      "taxRevenueWan": 5630,
+      "nonTaxRevenueWan": 47638,
+      "budgetExpenditureWan": 133809
+    },
+    {
+      "code": 210224,
+      "year": 2023,
+      "source": "liaoning-round172-changhai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第19、20页，表9、10上年决算数列",
+      "note": "全县上年决算对照。",
+      "budgetRevenueWan": 51474,
+      "taxRevenueWan": 5387,
+      "nonTaxRevenueWan": 46087,
+      "budgetExpenditureWan": 140850
+    },
+    {
+      "code": 210224,
+      "year": 2024,
+      "source": "liaoning-round172-changhai",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第4页表2；县本级决算报告正文一（一）",
+      "note": "8月乡镇金库撤销后各镇收入纳入县本级。报告和附表的县本级支出分别为131388和121918万元，暂不录本级支出。",
+      "budgetRevenueWan": 50847,
+      "taxRevenueWan": 3387,
+      "nonTaxRevenueWan": 47460
+    },
+    {
+      "code": 210211,
+      "year": 2024,
+      "source": "liaoning-round172-ganjingzi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第1、2页，2024年财政决算情况一（一）",
+      "note": "区财政报告决算数。大连高新区代管甘井子区部分街道，地理全辖税额待核。",
+      "budgetRevenueWan": 283791,
+      "taxRevenueWan": 251061,
+      "nonTaxRevenueWan": 32730,
+      "budgetExpenditureWan": 383968
+    },
+    {
+      "code": 210212,
+      "year": 2024,
+      "source": "liaoning-round172-lvshunkou",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第19、20页表9、10，与全区说明对应",
+      "note": "区财政范围；地理辖内的龙王塘由大连高新区管理，跨区财政归属待核。",
+      "budgetRevenueWan": 232053,
+      "taxRevenueWan": 132876,
+      "nonTaxRevenueWan": 99177,
+      "budgetExpenditureWan": 294978
+    },
+    {
+      "code": 210211,
+      "year": 2023,
+      "source": "liaoning-round172-ganjingzi-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第1、2页决算报告",
+      "note": "区财政范围，高新区代管街道待核。",
+      "budgetRevenueWan": 321636,
+      "taxRevenueWan": 303253,
+      "nonTaxRevenueWan": 18383,
+      "budgetExpenditureWan": 373927
+    },
+    {
+      "code": 210211,
+      "year": 2025,
+      "source": "liaoning-round172-ganjingzi-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第1、2页决算报告",
+      "note": "区财政范围，高新区代管街道待核。",
+      "budgetRevenueWan": 345709,
+      "taxRevenueWan": 309482,
+      "nonTaxRevenueWan": 36227,
+      "budgetExpenditureWan": 390281
+    },
+    {
+      "code": 210212,
+      "year": 2023,
+      "source": "liaoning-round172-lvshunkou-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件表1、2决算数列",
+      "note": "区财政范围；龙王塘由高新区管理。",
+      "budgetRevenueWan": 206124,
+      "taxRevenueWan": 128708,
+      "nonTaxRevenueWan": 77416,
+      "budgetExpenditureWan": 250291
+    },
+    {
+      "code": 210212,
+      "year": 2025,
+      "source": "liaoning-round172-lvshunkou-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件PDF第20、21页，表9、10",
+      "note": "区财政范围；龙王塘由高新区管理。",
+      "budgetRevenueWan": 203205,
+      "taxRevenueWan": 140711,
+      "nonTaxRevenueWan": 62494,
+      "budgetExpenditureWan": 260205
+    },
+    {
+      "code": 210224,
+      "year": 2025,
+      "source": "liaoning-round172-changhai-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表一B6、B7、B21，表二B6",
+      "note": "原表标题为县本级。2024对照列等于同年全县决算，需核乡镇撤库后2025年本级是否等同全县。",
+      "budgetRevenueWan": 55158,
+      "taxRevenueWan": 7004,
+      "nonTaxRevenueWan": 48154,
+      "budgetExpenditureWan": 133424
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "sources": {
+    "yunnan-round34-wenshan-yearbook": {
+      "title": "2025年文山统计年鉴",
+      "publisher": "文山州统计局",
+      "url": "https://www.ynws.gov.cn/wszzf/tjsj/pc/content/content_2086750808347807744.html"
+    },
+    "yunnan-round34-wenshan-city-final": {
+      "title": "文山市2024年地方财政决算报告及公开表",
+      "publisher": "文山市财政局",
+      "url": "https://www.ynwss.gov.cn/wssrmzf/zfyjs/pc/content/content_1963411201896865792.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 532600,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 694307,
+      "taxRevenueWan": 483371,
+      "nonTaxRevenueWan": 210936,
+      "budgetExpenditureWan": 3885256
+    },
+    {
+      "code": 532601,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 237499,
+      "taxRevenueWan": 167757,
+      "nonTaxRevenueWan": 69742,
+      "budgetExpenditureWan": 538987
+    },
+    {
+      "code": 532622,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 96926,
+      "taxRevenueWan": 82664,
+      "nonTaxRevenueWan": 14262,
+      "budgetExpenditureWan": 422925
+    },
+    {
+      "code": 532623,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 29745,
+      "taxRevenueWan": 11963,
+      "nonTaxRevenueWan": 17782,
+      "budgetExpenditureWan": 243314
+    },
+    {
+      "code": 532624,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 35546,
+      "taxRevenueWan": 25389,
+      "nonTaxRevenueWan": 10157,
+      "budgetExpenditureWan": 331304
+    },
+    {
+      "code": 532625,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 65397,
+      "taxRevenueWan": 57927,
+      "nonTaxRevenueWan": 7470,
+      "budgetExpenditureWan": 386295
+    },
+    {
+      "code": 532626,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 57501,
+      "taxRevenueWan": 35613,
+      "nonTaxRevenueWan": 21888,
+      "budgetExpenditureWan": 411731
+    },
+    {
+      "code": 532627,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 57577,
+      "taxRevenueWan": 40201,
+      "nonTaxRevenueWan": 17376,
+      "budgetExpenditureWan": 638483
+    },
+    {
+      "code": 532628,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表12-2各县市地方一般公共预算收入、表12-3各县市地方一般公共预算支出；印刷页214–217，PDF第116–117页",
+      "budgetRevenueWan": 66000,
+      "taxRevenueWan": 53217,
+      "nonTaxRevenueWan": 12783,
+      "budgetExpenditureWan": 433036
+    },
+    {
+      "code": 532601,
+      "year": 2024,
+      "source": "yunnan-round34-wenshan-city-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1、表2，决算数列",
+      "budgetRevenueWan": 237499,
+      "taxRevenueWan": 167757,
+      "nonTaxRevenueWan": 69742,
+      "budgetExpenditureWan": 538987
+    },
+    {
+      "code": 532601,
+      "year": 2023,
+      "source": "yunnan-round34-wenshan-city-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1，上年决算数列",
+      "budgetRevenueWan": 217828,
+      "taxRevenueWan": 158498,
+      "nonTaxRevenueWan": 59330
+    }
+  ]
+}

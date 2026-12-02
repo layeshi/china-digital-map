@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round114-xiangyang": {
+      "title": "2024年佳木斯市向阳区政府财政决算公开",
+      "publisher": "佳木斯市向阳区财政局",
+      "url": "https://xyq.gov.cn/xyq/c100059/202509/c04_161375.shtml"
+    },
+    "heilongjiang-round114-tongjiang": {
+      "title": "2024年同江市政府财政决算公开",
+      "publisher": "同江市财政局",
+      "url": "https://www.tongjiang.gov.cn/tjs/c100038/202512/c04_273235.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230803,
+      "year": 2024,
+      "source": "heilongjiang-round114-xiangyang",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府决算表2.3第16–17页、表2.4第18页，决算数列",
+      "budgetRevenueWan": 19512,
+      "taxRevenueWan": 17097,
+      "nonTaxRevenueWan": 2415,
+      "budgetExpenditureWan": 59068,
+      "note": "报告称政府决算草案，税、非税及收支与表格一致；最终批复待核。"
+    },
+    {
+      "code": 230881,
+      "year": 2024,
+      "source": "heilongjiang-round114-tongjiang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3、2.4，PDF第18、19页，决算数列",
+      "budgetRevenueWan": 48913,
+      "taxRevenueWan": 15754,
+      "nonTaxRevenueWan": 33159,
+      "budgetExpenditureWan": 370736,
+      "note": "收入和支出与同份财政报告一致。"
+    }
+  ]
+}

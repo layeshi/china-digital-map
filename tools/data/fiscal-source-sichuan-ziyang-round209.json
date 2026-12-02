@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "sichuan-round209-yanjiang-aggregate-2023": {
+      "url": "https://www.yanjiang.gov.cn/yjqrmzf/qjczyjs/pc/content/1972223237799878656/content_1972223237799878656.html",
+      "title": "雁江区2023年政府财政决算",
+      "publisher": "雁江区财政局"
+    },
+    "sichuan-round209-yanjiang-direct-2023": {
+      "url": "https://www.yanjiang.gov.cn/yjqrmzf/qjczyjs/pc/content/1972223237799878656/content_1972223237799878656.html",
+      "title": "雁江区2023年政府财政决算区本级",
+      "publisher": "雁江区财政局"
+    },
+    "sichuan-round209-yanjiang-aggregate-2025": {
+      "url": "https://www.yanjiang.gov.cn/yjqrmzf/qjczyjs/pc/content/2084806121358028800/content_2084806121358028800.html",
+      "title": "雁江区2025年政府财政决算",
+      "publisher": "雁江区财政局"
+    },
+    "sichuan-round209-yanjiang-direct-2025": {
+      "url": "https://www.yanjiang.gov.cn/yjqrmzf/qjczyjs/pc/content/2084806121358028800/content_2084806121358028800.html",
+      "title": "雁江区2025年政府财政决算区本级",
+      "publisher": "雁江区财政局"
+    },
+    "sichuan-round209-ziyang-yearbook-2025": {
+      "url": "https://www.ziyang.gov.cn/zysrmzf/tjnj/pc/content/content_2010873046438178816.html",
+      "title": "资阳统计年鉴2025",
+      "publisher": "资阳市统计局"
+    },
+    "sichuan-round209-anyue-county-2023": {
+      "url": "https://www.aysc.gov.cn/ayxrmzf/ysjs/pc/content/content_1826149271358992384.html",
+      "title": "安岳县2023年财政预算执行情况和2024年财政预算草案的报告",
+      "publisher": "安岳县财政局"
+    },
+    "sichuan-round209-anyue-direct-2023": {
+      "url": "https://www.aysc.gov.cn/ayxrmzf/ysjs/pc/content/content_1826149271358992384.html",
+      "title": "安岳县2023年财政预算执行情况和2024年财政预算草案的报告",
+      "publisher": "安岳县财政局"
+    },
+    "sichuan-round209-lezhi-2023": {
+      "url": "https://www.lezhi.gov.cn/lzxrmzf/ysjs/pc/content/content_1859826345282416640.html",
+      "title": "关于乐至县2023年财政收支决算情况的报告",
+      "publisher": "乐至县财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 512002,
+      "year": 2023,
+      "source": "sichuan-round209-yanjiang-aggregate-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第一部分（一）全区收支",
+      "note": "高新区与临空经济区归市级财政，雁江区财政决算范围不含两园区。采用区财政合并镇级口径。",
+      "budgetRevenueWan": 201401,
+      "taxRevenueWan": 118080,
+      "nonTaxRevenueWan": 83321,
+      "budgetExpenditureWan": 533075
+    },
+    {
+      "code": 512002,
+      "year": 2023,
+      "source": "sichuan-round209-yanjiang-direct-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第一部分（二）区本级收支",
+      "note": "高新区与临空经济区归市级财政，雁江区财政决算范围不含两园区。采用区本级预算支出。",
+      "budgetRevenueWan": 201401,
+      "taxRevenueWan": 118080,
+      "nonTaxRevenueWan": 83321,
+      "budgetExpenditureWan": 487545
+    },
+    {
+      "code": 512002,
+      "year": 2024,
+      "source": "sichuan-round209-yanjiang-aggregate-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2025年政府决算附表表1、2，G列上年决算金额",
+      "note": "高新区与临空经济区归市级财政，雁江区财政决算范围不含两园区。采用区财政合并镇级口径。",
+      "budgetRevenueWan": 201061,
+      "taxRevenueWan": 101006,
+      "nonTaxRevenueWan": 100055,
+      "budgetExpenditureWan": 521982
+    },
+    {
+      "code": 512002,
+      "year": 2024,
+      "source": "sichuan-round209-yanjiang-direct-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2025年政府决算附表表4、5，G列上年决算金额",
+      "note": "高新区与临空经济区归市级财政，雁江区财政决算范围不含两园区。采用区本级预算支出。",
+      "budgetRevenueWan": 201061,
+      "taxRevenueWan": 101006,
+      "nonTaxRevenueWan": 100055,
+      "budgetExpenditureWan": 477564
+    },
+    {
+      "code": 512002,
+      "year": 2025,
+      "source": "sichuan-round209-yanjiang-aggregate-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2025年政府决算附表表1、2，D列决算金额",
+      "note": "高新区与临空经济区归市级财政，雁江区财政决算范围不含两园区。采用区财政合并镇级口径。",
+      "budgetRevenueWan": 200252,
+      "taxRevenueWan": 80610,
+      "nonTaxRevenueWan": 119642,
+      "budgetExpenditureWan": 547343
+    },
+    {
+      "code": 512002,
+      "year": 2025,
+      "source": "sichuan-round209-yanjiang-direct-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2025年政府决算附表表4、5，D列决算金额",
+      "note": "高新区与临空经济区归市级财政，雁江区财政决算范围不含两园区。采用区本级预算支出。",
+      "budgetRevenueWan": 200252,
+      "taxRevenueWan": 80610,
+      "nonTaxRevenueWan": 119642,
+      "budgetExpenditureWan": 500031
+    },
+    {
+      "code": 512021,
+      "year": 2024,
+      "source": "sichuan-round209-ziyang-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表13-1、13-2，印刷页178至179（PDF第199至200页）安岳县列",
+      "note": "采用同年全县地方一般公共预算收支，非税为收入扣各项税收合计，与表中非税分项相加一致。",
+      "budgetRevenueWan": 201737,
+      "taxRevenueWan": 110198,
+      "nonTaxRevenueWan": 91539,
+      "budgetExpenditureWan": 613483
+    },
+    {
+      "code": 512022,
+      "year": 2024,
+      "source": "sichuan-round209-ziyang-yearbook-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表13-1、13-2，印刷页178至179（PDF第199至200页）乐至县列",
+      "note": "采用同年全县地方一般公共预算收支，非税为收入扣各项税收合计，与表中非税分项相加一致。",
+      "budgetRevenueWan": 88452,
+      "taxRevenueWan": 36911,
+      "nonTaxRevenueWan": 51541,
+      "budgetExpenditureWan": 431163
+    },
+    {
+      "code": 512021,
+      "year": 2023,
+      "source": "sichuan-round209-anyue-county-2023",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第一部分（一）1.全县一般公共预算执行情况",
+      "note": "采用同一执行报告同一财政范围的收入与支出。",
+      "budgetRevenueWan": 150119,
+      "taxRevenueWan": 106815,
+      "nonTaxRevenueWan": 43304,
+      "budgetExpenditureWan": 644765
+    },
+    {
+      "code": 512021,
+      "year": 2023,
+      "source": "sichuan-round209-anyue-direct-2023",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "第一部分（一）2.县级一般公共预算执行情况",
+      "note": "采用同一执行报告同一财政范围的收入与支出。",
+      "budgetRevenueWan": 150119,
+      "taxRevenueWan": 106815,
+      "nonTaxRevenueWan": 43304,
+      "budgetExpenditureWan": 564719
+    },
+    {
+      "code": 512022,
+      "year": 2023,
+      "source": "sichuan-round209-lezhi-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算公开工作簿表1、2",
+      "note": "全县收支原表与决算报告全县段一致。",
+      "budgetRevenueWan": 86579,
+      "taxRevenueWan": 40894,
+      "nonTaxRevenueWan": 45685,
+      "budgetExpenditureWan": 406402
+    }
+  ]
+}

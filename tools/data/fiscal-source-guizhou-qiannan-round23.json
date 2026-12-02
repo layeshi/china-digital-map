@@ -1,0 +1,253 @@
+{
+  "sources": {
+    "qiannan-duyun-fiscal-final-2024": {
+      "title": "都匀市人民政府关于都匀市2024年度财政决算（草案）的报告",
+      "publisher": "都匀市财政局",
+      "url": "https://www.duyun.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202507/t20250711_88273540.html"
+    },
+    "qiannan-fuquan-fiscal-final-2024": {
+      "title": "福泉市2024年度财政决算公开信息",
+      "publisher": "福泉市财政局",
+      "url": "https://www.gzfuquan.gov.cn/zwgk/zdlygk/czzj/czyjsjsgjf/202509/t20250923_88642655.html"
+    },
+    "qiannan-libo-fiscal-execution-2024": {
+      "title": "荔波县2024年财政预算执行情况和2025年财政预算草案的报告",
+      "publisher": "荔波县财政局",
+      "url": "http://www.libo.gov.cn/zwgk/xxgkml/zdlyxx/czzj/czysgk/202502/t20250227_86956087.html"
+    },
+    "qiannan-guiding-fiscal-final-2024": {
+      "title": "贵定县人民政府 关于2024年县级财政决算（草案）的报告",
+      "publisher": "贵定县财政局",
+      "url": "https://www.guiding.gov.cn/zwgk/xxgkml/zdlyxx/czzj/gdxczzjxxgkzl/gdxbjczyjsjsgjf/202507/t20250715_88289268.html"
+    },
+    "qiannan-wengan-fiscal-final-2024": {
+      "title": "瓮安县2024年度财政总决算公开情况",
+      "publisher": "瓮安县财政局",
+      "url": "http://www.wengan.gov.cn/gk/zdlyxx/czzj/czyjsjsgjf/202508/t20250805_88397938.html"
+    },
+    "qiannan-dushan-fiscal-final-2024": {
+      "title": "独山县人民政府关于2024年财政决算（草案）的报告",
+      "publisher": "独山县财政局",
+      "url": "http://www.dushan.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202508/t20250818_88485869.html"
+    },
+    "qiannan-pingtang-fiscal-execution-2024": {
+      "title": "平塘县2024年1-12月财政收支情况",
+      "publisher": "平塘县财政局",
+      "url": "http://www.gzpt.gov.cn/zwgk_500411/zfxxgkml/zdlyxx/czzj/202501/t20250127_86696603.html"
+    },
+    "qiannan-luodian-fiscal-final-2024": {
+      "title": "罗甸县人民政府关于2024年县本级财政决算（草案）的报告",
+      "publisher": "罗甸县财政局",
+      "url": "http://www.gzluodian.gov.cn/zwgk/xxgkml/jcxxgk/czzj/xbjczyjs/202507/t20250708_88246608.html"
+    },
+    "qiannan-changshun-fiscal-final-2024": {
+      "title": "长顺县人民政府 关于2024年财政决算（草案） 和2025年上半年财政预算执行情况的报告",
+      "publisher": "长顺县财政局",
+      "url": "https://www.gzcsx.gov.cn/zwgk/zdlyxx/czzj/czyjsjsgjf/202509/t20250912_88606902.html"
+    },
+    "qiannan-longli-fiscal-final-2024": {
+      "title": "龙里县人民政府关于2024年财政决算（草案）情况的报告",
+      "publisher": "龙里县人民政府",
+      "url": "https://www.longli.gov.cn/ztzl/rdzt/llxczzjxxgkzl/llxbjczyjsjsgjf/202507/t20250710_88266282.html"
+    },
+    "qiannan-huishui-fiscal-final-2024": {
+      "title": "惠水县2024年财政决算（草案）的报告",
+      "publisher": "惠水县财政局",
+      "url": "http://www.gzhs.gov.cn/zwgk/xxgkml/zdlyxx/czzj/czyjs/202508/t20250829_88538175.html"
+    },
+    "qiannan-sandu-fiscal-final-2024": {
+      "title": "三都水族自治县人民政府关于2024年财政决算（草案）的报告",
+      "publisher": "三都水族自治县财政局",
+      "url": "https://www.sandu.gov.cn/zwgk/xxgkml/zdlyxx/czzj/czyjs/202509/t20250923_88643316.html"
+    },
+    "qiannan-statistical-yearbook-2025-fiscal-levels": {
+      "title": "2025年黔南统计年鉴",
+      "publisher": "黔南州统计局",
+      "url": "https://www.qiannan.gov.cn/zwgk/zfsj/tjxx/tjnj/202512/P020260106333206839195.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 522700,
+      "year": 2024,
+      "source": "qiannan-statistical-yearbook-2025-fiscal-levels",
+      "locator": "表5-3、5-4（印刷页55、56，PDF第66、67页）合计列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 1283852,
+      "taxRevenueWan": 637667,
+      "nonTaxRevenueWan": 646185,
+      "budgetExpenditureWan": 5030083
+    },
+    {
+      "code": 522700,
+      "year": 2024,
+      "source": "qiannan-statistical-yearbook-2025-fiscal-levels",
+      "locator": "表5-3、5-4（印刷页55、56，PDF第66、67页）州本级列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 247983,
+      "taxRevenueWan": 141464,
+      "nonTaxRevenueWan": 106519,
+      "budgetExpenditureWan": 881715
+    },
+    {
+      "code": 522701,
+      "year": 2024,
+      "source": "qiannan-duyun-fiscal-final-2024",
+      "locator": "报告第一部分及附件表1、2决算数，市本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 160039,
+      "taxRevenueWan": 64653,
+      "nonTaxRevenueWan": 95386,
+      "budgetExpenditureWan": 425824,
+      "taxGrowthPct": 10.38,
+      "note": "都匀经济开发区由州委托都匀市管理，财政单列。"
+    },
+    {
+      "code": 522702,
+      "year": 2024,
+      "source": "qiannan-fuquan-fiscal-final-2024",
+      "locator": "附件2《福泉市2024年度财政决算表》表1、2，2024年决算列，全市",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 170448,
+      "taxRevenueWan": 111417,
+      "nonTaxRevenueWan": 59031,
+      "budgetExpenditureWan": 382879,
+      "taxGrowthPct": 7.04
+    },
+    {
+      "code": 522722,
+      "year": 2024,
+      "source": "qiannan-libo-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）项，全县2024年实际执行",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 58760,
+      "taxRevenueWan": 20049,
+      "nonTaxRevenueWan": 38711,
+      "budgetExpenditureWan": 299328,
+      "taxGrowthPct": 28.77
+    },
+    {
+      "code": 522723,
+      "year": 2024,
+      "source": "qiannan-guiding-fiscal-final-2024",
+      "locator": "正文第一部分第（二）项及附表1、2，县级决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 80634,
+      "taxRevenueWan": 32556,
+      "nonTaxRevenueWan": 48078,
+      "budgetExpenditureWan": 259870,
+      "taxGrowthPct": 8.2
+    },
+    {
+      "code": 522725,
+      "year": 2024,
+      "source": "qiannan-wengan-fiscal-final-2024",
+      "locator": "总决算正文第一部分，一般公共预算收支，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 92840,
+      "taxRevenueWan": 66514,
+      "nonTaxRevenueWan": 26326,
+      "budgetExpenditureWan": 402457,
+      "taxGrowthPct": 9.38
+    },
+    {
+      "code": 522726,
+      "year": 2024,
+      "source": "qiannan-dushan-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，附表1全县收入决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 53778,
+      "taxRevenueWan": 21106,
+      "nonTaxRevenueWan": 32672,
+      "budgetExpenditureWan": 323554,
+      "taxGrowthPct": 13.04
+    },
+    {
+      "code": 522727,
+      "year": 2024,
+      "source": "qiannan-pingtang-fiscal-execution-2024",
+      "locator": "正文第一部分第（一）、（二）项，2024年12月累计",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 39033,
+      "taxRevenueWan": 17313,
+      "nonTaxRevenueWan": 21720,
+      "budgetExpenditureWan": 297078
+    },
+    {
+      "code": 522728,
+      "year": 2024,
+      "source": "qiannan-luodian-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项及决算附件表二、四，县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 52221,
+      "taxRevenueWan": 18904,
+      "nonTaxRevenueWan": 33317,
+      "budgetExpenditureWan": 359674,
+      "taxGrowthPct": 4.08,
+      "note": "同一决算表列2023年税收18163万元，支持正文增幅。年初发布的执行报告把同比方向写作下降。"
+    },
+    {
+      "code": 522729,
+      "year": 2024,
+      "source": "qiannan-changshun-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项和决算表1、3，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 41213,
+      "taxRevenueWan": 14080,
+      "nonTaxRevenueWan": 27133,
+      "budgetExpenditureWan": 268676,
+      "taxGrowthPct": -3.16,
+      "note": "决算较早期执行数重新列示税收和非税，分项各差1万元。"
+    },
+    {
+      "code": 522730,
+      "year": 2024,
+      "source": "qiannan-longli-fiscal-final-2024",
+      "locator": "正文第一部分第（一）项，一般公共预算收支决算，县本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 139565,
+      "taxRevenueWan": 58995,
+      "nonTaxRevenueWan": 80570,
+      "budgetExpenditureWan": 367380,
+      "note": "县级财政报告口径不含双龙龙里托管区，全县年鉴的预算收入为153445万元。"
+    },
+    {
+      "code": 522731,
+      "year": 2024,
+      "source": "qiannan-huishui-fiscal-final-2024",
+      "locator": "附件表1全县一般公共预算收入决算表、表3支出决算表，决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74346,
+      "taxRevenueWan": 31230,
+      "nonTaxRevenueWan": 43116,
+      "budgetExpenditureWan": 376603,
+      "taxGrowthPct": 2.43
+    },
+    {
+      "code": 522732,
+      "year": 2024,
+      "source": "qiannan-sandu-fiscal-final-2024",
+      "locator": "财政决算情况报告附表1、3、7，2024年决算数，全县",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40616,
+      "taxRevenueWan": 16334,
+      "nonTaxRevenueWan": 24282,
+      "budgetExpenditureWan": 329103,
+      "taxGrowthPct": 30.07
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "sources": {
+    "henan-round224-yh23": {
+      "url": "https://www.yuanhui.gov.cn/zwgk/fdzdgknr/czgk/qzfjs/content_197824",
+      "publisher": "源汇区财政局",
+      "title": "源汇区2023年政府财政决算"
+    },
+    "henan-round224-yh24": {
+      "url": "https://www.yuanhui.gov.cn/zwgk/fdzdgknr/czgk/qzfjs/content_208260",
+      "publisher": "源汇区财政局",
+      "title": "源汇区2024年政府财政决算"
+    },
+    "henan-round224-yh25": {
+      "url": "https://www.yuanhui.gov.cn/zwgk/fdzdgknr/czgk/qzfjs/content_218759",
+      "publisher": "源汇区财政局",
+      "title": "源汇区2025年政府财政决算"
+    },
+    "henan-round224-yh24-level": {
+      "url": "https://www.yuanhui.gov.cn/zwgk/fdzdgknr/czgk/qzfjs/content_208260",
+      "publisher": "源汇区财政局",
+      "title": "源汇区2024年政府财政决算（本级分表）"
+    },
+    "henan-round224-yh25-level": {
+      "url": "https://www.yuanhui.gov.cn/zwgk/fdzdgknr/czgk/qzfjs/content_218759",
+      "publisher": "源汇区财政局",
+      "title": "源汇区2025年政府财政决算（本级分表）"
+    },
+    "henan-round224-yc23": {
+      "url": "https://www.lhyc.gov.cn/zwgk/fdzdgknr/zdly/czzj/czyjs/content_53724",
+      "publisher": "郾城区财政局",
+      "title": "郾城区2023年政府财政决算"
+    },
+    "henan-round224-yc24": {
+      "url": "https://www.lhyc.gov.cn/zwgk/fdzdgknr/zdly/czzj/czyjs/content_205696",
+      "publisher": "郾城区财政局",
+      "title": "郾城区2024年政府财政决算"
+    },
+    "henan-round224-yc25": {
+      "url": "https://www.lhyc.gov.cn/zwgk/fdzdgknr/zdly/czzj/czyjs/content_218966",
+      "publisher": "郾城区财政局",
+      "title": "郾城区2025年政府财政决算"
+    },
+    "henan-round224-zl23": {
+      "url": "https://www.lhsl.gov.cn/zwgk/fdzdgknr/czzj/czyjs1/content_50697",
+      "publisher": "召陵区财政局",
+      "title": "召陵区2023年政府财政决算"
+    },
+    "henan-round224-zl23-level": {
+      "url": "https://www.lhsl.gov.cn/zwgk/fdzdgknr/czzj/czyjs1/content_50697",
+      "publisher": "召陵区财政局",
+      "title": "召陵区2023年政府财政决算（本级分表）"
+    },
+    "henan-round224-zl24": {
+      "url": "https://www.lhsl.gov.cn/zwgk/fdzdgknr/czzj/czyjs1/content_206306",
+      "publisher": "召陵区财政局",
+      "title": "召陵区2024年政府财政决算"
+    },
+    "henan-round224-zl24-level": {
+      "url": "https://www.lhsl.gov.cn/zwgk/fdzdgknr/czzj/czyjs1/content_206306",
+      "publisher": "召陵区财政局",
+      "title": "召陵区2024年政府财政决算（本级分表）"
+    },
+    "henan-round224-zl25": {
+      "url": "https://www.lhsl.gov.cn/zwgk/fdzdgknr/czzj/czyjs1/content_218955",
+      "publisher": "召陵区财政局",
+      "title": "召陵区2025年政府财政决算"
+    },
+    "henan-round224-zl25-level": {
+      "url": "https://www.lhsl.gov.cn/zwgk/fdzdgknr/czzj/czyjs1/content_218955",
+      "publisher": "召陵区财政局",
+      "title": "召陵区2025年政府财政决算（本级分表）"
+    },
+    "henan-round224-wy23": {
+      "url": "https://www.wuyang.gov.cn/zwgk/fdzdgknr/czzj/yjsgk/zfjs/20234/content_925080",
+      "publisher": "舞阳县财政局",
+      "title": "舞阳县2023年政府财政决算"
+    },
+    "henan-round224-wy23-level": {
+      "url": "https://www.wuyang.gov.cn/zwgk/fdzdgknr/czzj/yjsgk/zfjs/20234/content_925080",
+      "publisher": "舞阳县财政局",
+      "title": "舞阳县2023年政府财政决算（本级分表）"
+    },
+    "henan-round224-wy24": {
+      "url": "https://www.wuyang.gov.cn/zwgk/fdzdgknr/czzj/yjsgk/zfjs/20244/content_1032204",
+      "publisher": "舞阳县财政局",
+      "title": "舞阳县2024年政府财政决算"
+    },
+    "henan-round224-wy24-level": {
+      "url": "https://www.wuyang.gov.cn/zwgk/fdzdgknr/czzj/yjsgk/zfjs/20244/content_1032204",
+      "publisher": "舞阳县财政局",
+      "title": "舞阳县2024年政府财政决算（本级分表）"
+    },
+    "henan-round224-wy25": {
+      "url": "https://www.wuyang.gov.cn/zwgk/fdzdgknr/czzj/yjsgk/zfjs/js2025/content_1068558",
+      "publisher": "舞阳县财政局",
+      "title": "舞阳县2025年政府财政决算"
+    },
+    "henan-round224-wy25-level": {
+      "url": "https://www.wuyang.gov.cn/zwgk/fdzdgknr/czzj/yjsgk/zfjs/js2025/content_1068558",
+      "publisher": "舞阳县财政局",
+      "title": "舞阳县2025年政府财政决算（本级分表）"
+    },
+    "henan-round224-ly23": {
+      "url": "https://www.linying.gov.cn/zwgk/fdzdgknr/czxxgk/content_173250",
+      "publisher": "临颍县财政局",
+      "title": "临颍县2023年政府财政决算"
+    },
+    "henan-round224-ly23-level": {
+      "url": "https://www.linying.gov.cn/zwgk/fdzdgknr/czxxgk/content_173250",
+      "publisher": "临颍县财政局",
+      "title": "临颍县2023年政府财政决算（本级分表）"
+    },
+    "henan-round224-ly24": {
+      "url": "https://www.linying.gov.cn/zwgk/fdzdgknr/czxxgk/content_207767",
+      "publisher": "临颍县财政局",
+      "title": "临颍县2024年政府财政决算"
+    },
+    "henan-round224-ly24-level": {
+      "url": "https://www.linying.gov.cn/zwgk/fdzdgknr/czxxgk/content_207767",
+      "publisher": "临颍县财政局",
+      "title": "临颍县2024年政府财政决算（本级分表）"
+    },
+    "henan-round224-ly25": {
+      "url": "https://www.linying.gov.cn/zwgk/fdzdgknr/czxxgk/content_220292",
+      "publisher": "临颍县财政局",
+      "title": "临颍县2025年政府财政决算"
+    },
+    "henan-round224-ly25-level": {
+      "url": "https://www.linying.gov.cn/zwgk/fdzdgknr/czxxgk/content_220292",
+      "publisher": "临颍县财政局",
+      "title": "临颍县2025年政府财政决算（本级分表）"
+    }
+  },
+  "rows": [
+    {
+      "code": 411102,
+      "year": 2023,
+      "source": "henan-round224-yh23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政决算公开表格》一般公共预算表（1）–（3）",
+      "note": "源汇区财政合计。西城区现代服务业开发区由市单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 113043,
+      "taxRevenueWan": 73141,
+      "nonTaxRevenueWan": 39902,
+      "budgetExpenditureWan": 220101
+    },
+    {
+      "code": 411102,
+      "year": 2024,
+      "source": "henan-round224-yh24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政决算公开表格》一般公共预算表（1）–（3）",
+      "note": "源汇区财政合计。西城区现代服务业开发区由市单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 121083,
+      "taxRevenueWan": 77780,
+      "nonTaxRevenueWan": 43303,
+      "budgetExpenditureWan": 224670
+    },
+    {
+      "code": 411102,
+      "year": 2024,
+      "source": "henan-round224-yh24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政决算公开表格》一般公共预算表（4）、（5）",
+      "note": "狭义区本级财政。收支总表与决算公开说明同额。",
+      "budgetRevenueWan": 6035,
+      "taxRevenueWan": 969,
+      "nonTaxRevenueWan": 5066,
+      "budgetExpenditureWan": 143287
+    },
+    {
+      "code": 411102,
+      "year": 2025,
+      "source": "henan-round224-yh25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政决算公开表格》一般公共预算表（1）–（3）",
+      "note": "源汇区财政合计。西城区现代服务业开发区由市单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 128416,
+      "taxRevenueWan": 85100,
+      "nonTaxRevenueWan": 43316,
+      "budgetExpenditureWan": 236281
+    },
+    {
+      "code": 411102,
+      "year": 2025,
+      "source": "henan-round224-yh25-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政决算公开表格》一般公共预算表（4）、（5）",
+      "note": "狭义区本级财政。收支总表与决算公开说明同额。",
+      "budgetRevenueWan": 5920,
+      "taxRevenueWan": 1738,
+      "nonTaxRevenueWan": 4182,
+      "budgetExpenditureWan": 149705
+    },
+    {
+      "code": 411103,
+      "year": 2023,
+      "source": "henan-round224-yc23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算草案报告 PDF 第1、2页，一般公共预算决算",
+      "note": "郾城区财政合计。市城乡一体化示范区单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 109488,
+      "taxRevenueWan": 58292,
+      "nonTaxRevenueWan": 51196,
+      "budgetExpenditureWan": 280993
+    },
+    {
+      "code": 411103,
+      "year": 2024,
+      "source": "henan-round224-yc24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》录入01表和录入02表，均取决算列",
+      "note": "郾城区财政合计。市城乡一体化示范区单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 118032,
+      "taxRevenueWan": 62098,
+      "nonTaxRevenueWan": 55934,
+      "budgetExpenditureWan": 284990
+    },
+    {
+      "code": 411103,
+      "year": 2025,
+      "source": "henan-round224-yc25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《财政总决算报表》录入01表和录入02表，均取决算列",
+      "note": "郾城区财政合计。市城乡一体化示范区单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 124916,
+      "taxRevenueWan": 58398,
+      "nonTaxRevenueWan": 66518,
+      "budgetExpenditureWan": 289008
+    },
+    {
+      "code": 411104,
+      "year": 2023,
+      "source": "henan-round224-zl23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府财政决算完成情况表》决算08表，一般公共预算收支分级表合计列",
+      "note": "召陵区财政合计。市经开区和城乡一体化示范区另有单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 95681,
+      "taxRevenueWan": 63440,
+      "nonTaxRevenueWan": 32241,
+      "budgetExpenditureWan": 291652
+    },
+    {
+      "code": 411104,
+      "year": 2023,
+      "source": "henan-round224-zl23-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府财政决算完成情况表》决算08表，一般公共预算收支分级表县级列",
+      "note": "狭义区本级财政。",
+      "budgetRevenueWan": 65267,
+      "taxRevenueWan": 35998,
+      "nonTaxRevenueWan": 29269,
+      "budgetExpenditureWan": 251800
+    },
+    {
+      "code": 411104,
+      "year": 2024,
+      "source": "henan-round224-zl24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府财政决算完成情况表》PDF第104、105页，决算08表，一般公共预算收支分级表合计列",
+      "note": "召陵区财政合计。市经开区和城乡一体化示范区另有单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 103365,
+      "taxRevenueWan": 66528,
+      "nonTaxRevenueWan": 36837,
+      "budgetExpenditureWan": 301408
+    },
+    {
+      "code": 411104,
+      "year": 2024,
+      "source": "henan-round224-zl24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府财政决算完成情况表》PDF第104、105页，决算08表，一般公共预算收支分级表县级列",
+      "note": "狭义区本级财政。",
+      "budgetRevenueWan": 72591,
+      "taxRevenueWan": 40813,
+      "nonTaxRevenueWan": 31778,
+      "budgetExpenditureWan": 219169
+    },
+    {
+      "code": 411104,
+      "year": 2025,
+      "source": "henan-round224-zl25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府财政决算完成情况表》PDF第39页，决算08表，一般公共预算收支分级表合计列",
+      "note": "召陵区财政合计。市经开区和城乡一体化示范区另有单列，完整行政区财政边界待核。",
+      "budgetRevenueWan": 108887,
+      "taxRevenueWan": 65110,
+      "nonTaxRevenueWan": 43777,
+      "budgetExpenditureWan": 275948
+    },
+    {
+      "code": 411104,
+      "year": 2025,
+      "source": "henan-round224-zl25-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府财政决算完成情况表》PDF第39页，决算08表，一般公共预算收支分级表县级列",
+      "note": "狭义区本级财政。",
+      "budgetRevenueWan": 74100,
+      "taxRevenueWan": 39344,
+      "nonTaxRevenueWan": 34756,
+      "budgetExpenditureWan": 211093
+    },
+    {
+      "code": 411121,
+      "year": 2023,
+      "source": "henan-round224-wy23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《政府决算公开》PDF第358、363页，全县一般公共预算收支执行表",
+      "note": "政府决算附件，取全年完成数。全县范围。",
+      "budgetRevenueWan": 200526,
+      "taxRevenueWan": 153400,
+      "nonTaxRevenueWan": 47126,
+      "budgetExpenditureWan": 390588
+    },
+    {
+      "code": 411121,
+      "year": 2023,
+      "source": "henan-round224-wy23-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府决算公开》PDF第371、376页，县本级一般公共预算收支执行表",
+      "note": "政府决算附件，取全年完成数。县本级范围。",
+      "budgetRevenueWan": 150431,
+      "taxRevenueWan": 104189,
+      "nonTaxRevenueWan": 46242,
+      "budgetExpenditureWan": 336982
+    },
+    {
+      "code": 411121,
+      "year": 2024,
+      "source": "henan-round224-wy24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《政府决算公开》PDF第211、216页，全县一般公共预算收支执行表",
+      "note": "政府决算附件，取全年完成数。全县范围。",
+      "budgetRevenueWan": 216027,
+      "taxRevenueWan": 173268,
+      "nonTaxRevenueWan": 42759,
+      "budgetExpenditureWan": 404409
+    },
+    {
+      "code": 411121,
+      "year": 2024,
+      "source": "henan-round224-wy24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府决算公开》PDF第224、229页，县本级一般公共预算收支执行表",
+      "note": "政府决算附件，取全年完成数。县本级范围。",
+      "budgetRevenueWan": 161718,
+      "taxRevenueWan": 122024,
+      "nonTaxRevenueWan": 39694,
+      "budgetExpenditureWan": 349684
+    },
+    {
+      "code": 411121,
+      "year": 2025,
+      "source": "henan-round224-wy25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《政府决算公开》PDF第288、292页，全县一般公共预算收支执行表",
+      "note": "政府决算附件，取全年完成数。全县范围。",
+      "budgetRevenueWan": 229275,
+      "taxRevenueWan": 177651,
+      "nonTaxRevenueWan": 51624,
+      "budgetExpenditureWan": 404727
+    },
+    {
+      "code": 411121,
+      "year": 2025,
+      "source": "henan-round224-wy25-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《政府决算公开》PDF第304、309页，县本级一般公共预算收支执行表",
+      "note": "政府决算附件，取全年完成数。县本级范围。",
+      "budgetRevenueWan": 141916,
+      "taxRevenueWan": 95737,
+      "nonTaxRevenueWan": 46179,
+      "budgetExpenditureWan": 332543
+    },
+    {
+      "code": 411122,
+      "year": 2023,
+      "source": "henan-round224-ly23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《临颍县政府财政决算完成情况表》第1、2个工作表，一般公共预算收支决算",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 254591,
+      "taxRevenueWan": 155933,
+      "nonTaxRevenueWan": 98658,
+      "budgetExpenditureWan": 549871
+    },
+    {
+      "code": 411122,
+      "year": 2023,
+      "source": "henan-round224-ly23-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《临颍县政府财政决算完成情况表》第3、4个工作表，本级一般公共预算收支决算",
+      "note": "县本级财政决算。",
+      "budgetRevenueWan": 185118,
+      "taxRevenueWan": 93329,
+      "nonTaxRevenueWan": 91789,
+      "budgetExpenditureWan": 499085
+    },
+    {
+      "code": 411122,
+      "year": 2024,
+      "source": "henan-round224-ly24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《临颍县政府财政决算完成情况表》第1、2个工作表，一般公共预算收支决算",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 272693,
+      "taxRevenueWan": 245959,
+      "nonTaxRevenueWan": 26734,
+      "budgetExpenditureWan": 551000
+    },
+    {
+      "code": 411122,
+      "year": 2024,
+      "source": "henan-round224-ly24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《临颍县政府财政决算完成情况表》第3、4个工作表，本级一般公共预算收支决算",
+      "note": "县本级财政决算。",
+      "budgetRevenueWan": 213571,
+      "taxRevenueWan": 188108,
+      "nonTaxRevenueWan": 25463,
+      "budgetExpenditureWan": 498088
+    },
+    {
+      "code": 411122,
+      "year": 2025,
+      "source": "henan-round224-ly25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《临颍县政府财政决算完成情况表》第1、2个工作表，一般公共预算收支决算",
+      "note": "全县财政决算。",
+      "budgetRevenueWan": 315191,
+      "taxRevenueWan": 294469,
+      "nonTaxRevenueWan": 20722,
+      "budgetExpenditureWan": 594044
+    },
+    {
+      "code": 411122,
+      "year": 2025,
+      "source": "henan-round224-ly25-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《临颍县政府财政决算完成情况表》第3、4个工作表，本级一般公共预算收支决算",
+      "note": "县本级财政决算。",
+      "budgetRevenueWan": 260549,
+      "taxRevenueWan": 241460,
+      "nonTaxRevenueWan": 19089,
+      "budgetExpenditureWan": 570722
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "yunnan-round43-fuyuan": {
+      "title": "富源县2024年地方财政决算（草案）的报告",
+      "publisher": "富源县财政局",
+      "url": "https://www.qjfy.gov.cn/article/public/description/156351.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 530325,
+      "year": 2024,
+      "source": "yunnan-round43-fuyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算公开表1一般公共预算收入及表2支出，决算数列",
+      "budgetRevenueWan": 184481,
+      "taxRevenueWan": 126180,
+      "nonTaxRevenueWan": 58301,
+      "budgetExpenditureWan": 510465
+    },
+    {
+      "code": 530325,
+      "year": 2023,
+      "source": "yunnan-round43-fuyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件财政决算公开表1一般公共预算收入及表2支出，上年决算数列",
+      "budgetRevenueWan": 190103,
+      "taxRevenueWan": 128116,
+      "nonTaxRevenueWan": 61987,
+      "budgetExpenditureWan": 510896
+    }
+  ]
+}

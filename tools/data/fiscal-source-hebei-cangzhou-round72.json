@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hebei-round72-yanshan": {
+      "title": "盐山县2024年政府决算公开",
+      "publisher": "盐山县财政局",
+      "url": "https://chinayanshan.gov.cn/chinayanshan/c117633/202509/a5ece8556b6241bc8c4692b3c8cffdc9.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 130925,
+      "year": 2024,
+      "source": "hebei-round72-yanshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年盐山县财政决算公开报表及有关情况的说明》§1收入PDF第5–6页、§2支出第7页，决算数列",
+      "budgetRevenueWan": 90398,
+      "taxRevenueWan": 54494,
+      "nonTaxRevenueWan": 35904,
+      "budgetExpenditureWan": 333255,
+      "note": "按县政府财政决算公布范围保守收录；收入及支出与省统计年鉴对应县行一致。"
+    }
+  ]
+}

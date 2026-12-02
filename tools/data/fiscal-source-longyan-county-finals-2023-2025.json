@@ -1,0 +1,122 @@
+{
+  "sources": {
+    "shanghang-2023-final": {
+      "title": "上杭县 2023 年度决算公开数据表",
+      "publisher": "上杭县财政局",
+      "url": "https://www.shanghang.gov.cn/zwgk/zwgkzdgz/czzj/xjyjs/zfjsgk/202409/P020240914334636977005.xlsx"
+    },
+    "shanghang-2024-final": {
+      "title": "上杭县 2024 年度决算公开数据表",
+      "publisher": "上杭县财政局",
+      "url": "https://www.shanghang.gov.cn/zwgk/zwgkzdgz/czzj/xjyjs/zfjsgk/202509/P020251015588879242030.xlsx"
+    },
+    "shanghang-2025-final": {
+      "title": "上杭县 2025 年度决算公开数据表",
+      "publisher": "上杭县财政局",
+      "url": "https://www.shanghang.gov.cn/zwgk/zwgkzdgz/czzj/xjyjs/zfjsgk/202609/P020260914338770335275.xlsx"
+    },
+    "yongding-2024-final": {
+      "title": "龙岩市永定区 2024 年度决算收支表",
+      "publisher": "龙岩市永定区财政局",
+      "url": "https://www.yongding.gov.cn/xxgk/zdxxgk/czzj/qjyjs/zfjsgk/202509/P020250930615588526261.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 350823,
+      "year": 2023,
+      "source": "shanghang-2023-final",
+      "locator": "附表 4-1、4-2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 378917,
+      "taxRevenueWan": 193284,
+      "nonTaxRevenueWan": 185633,
+      "budgetExpenditureWan": 612772
+    },
+    {
+      "code": 350823,
+      "year": 2023,
+      "source": "shanghang-2023-final",
+      "locator": "附表 4-3、4-4",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 344202,
+      "taxRevenueWan": 168303,
+      "nonTaxRevenueWan": 175899,
+      "budgetExpenditureWan": 559413
+    },
+    {
+      "code": 350823,
+      "year": 2024,
+      "source": "shanghang-2024-final",
+      "locator": "附表 4-1、4-2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 381885,
+      "taxRevenueWan": 182648,
+      "nonTaxRevenueWan": 199237,
+      "budgetExpenditureWan": 607695
+    },
+    {
+      "code": 350823,
+      "year": 2024,
+      "source": "shanghang-2024-final",
+      "locator": "附表 4-3、4-4",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 353775,
+      "taxRevenueWan": 165452,
+      "nonTaxRevenueWan": 188323,
+      "budgetExpenditureWan": 554946
+    },
+    {
+      "code": 350823,
+      "year": 2025,
+      "source": "shanghang-2025-final",
+      "locator": "附表 4-1、4-2",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 439190,
+      "taxRevenueWan": 201572,
+      "nonTaxRevenueWan": 237618,
+      "budgetExpenditureWan": 637163
+    },
+    {
+      "code": 350823,
+      "year": 2025,
+      "source": "shanghang-2025-final",
+      "locator": "附表 4-3、4-4",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 403637,
+      "taxRevenueWan": 180381,
+      "nonTaxRevenueWan": 223256,
+      "budgetExpenditureWan": 584857
+    },
+    {
+      "code": 350803,
+      "year": 2024,
+      "source": "yongding-2024-final",
+      "locator": "一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 100112,
+      "taxRevenueWan": 65467,
+      "nonTaxRevenueWan": 34645,
+      "budgetExpenditureWan": 399506
+    },
+    {
+      "code": 350803,
+      "year": 2024,
+      "source": "yongding-2024-final",
+      "locator": "本级一般公共预算收入、支出决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 100112,
+      "taxRevenueWan": 65467,
+      "nonTaxRevenueWan": 34645,
+      "budgetExpenditureWan": 379550
+    }
+  ]
+}

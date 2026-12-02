@@ -14,7 +14,7 @@ const hexPopulationPalette=[
 function activateHexPopulation({quiet=false}={}) {
   if (hexView.population || hexView.populationLoading) return;
   hexView.populationError=false;
-  hexView.populationLoading=loadGzipData('offline-hex-population','assets/hex-population.bin?v=38').then(data=>{
+  hexView.populationLoading=loadWebData('hex-population').then(data=>{
     if (data.version!==1 || data.year!==2020) throw new Error('未知人口格网格式');
     hexView.population=data;
     for (const level of data.levels) {
@@ -52,7 +52,7 @@ function populationDensity(entry) {
 
 function activateHex() {
   if (hexView.load) return;
-  hexView.load=loadGzipData('offline-hex','assets/hex-terrain.bin').then(data=>{
+  hexView.load=loadWebData('hex-terrain').then(data=>{
     if (data.version!==1) throw new Error('未知地形数据格式');
     hexView.data=data;
     hexView.levels=data.levels.map(level=>{

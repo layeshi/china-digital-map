@@ -1,0 +1,111 @@
+{
+  "sources": {
+    "weihai-budget-report-2024-table9": {
+      "title": "2024 年威海市各区市一般公共预算收支执行情况表",
+      "publisher": "威海市财政局",
+      "url": "https://www.weihai.gov.cn/attach/0/802ca7d56ba7429a857ea67d2f0124d3.pdf"
+    },
+    "weihai-yearbook-2025-table13-2": {
+      "title": "《威海统计年鉴 2025》",
+      "publisher": "威海市统计局",
+      "url": "https://tjj.weihai.gov.cn/attach/0/86b9b75a22e04be6a51d7e46ed34adad.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 371000,
+      "year": 2024,
+      "source": "weihai-yearbook-2025-table13-2",
+      "scope": "jurisdiction",
+      "locator": "表 13-2，第 355 页，威海市",
+      "status": "published_actual",
+      "budgetRevenueWan": 2497454,
+      "taxRevenueWan": 1693369,
+      "nonTaxRevenueWan": 804085,
+      "taxGrowthPct": 0.1,
+      "budgetExpenditureWan": 4804571
+    },
+    {
+      "code": 371002,
+      "year": 2023,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "government_level",
+      "locator": "表 9，环翠区",
+      "status": "final",
+      "budgetRevenueWan": 406331,
+      "budgetExpenditureWan": 388240,
+      "note": "表内将高区、经区、临港区单列，环翠区行保留原表财政范围。"
+    },
+    {
+      "code": 371002,
+      "year": 2024,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "government_level",
+      "locator": "表 9，环翠区",
+      "status": "execution",
+      "budgetRevenueWan": 431053,
+      "budgetExpenditureWan": 455655,
+      "note": "表内将高区、经区、临港区单列，环翠区行保留原表财政范围。"
+    },
+    {
+      "code": 371003,
+      "year": 2023,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "jurisdiction",
+      "locator": "表 9，文登区",
+      "status": "final",
+      "budgetRevenueWan": 412861,
+      "budgetExpenditureWan": 765591
+    },
+    {
+      "code": 371003,
+      "year": 2024,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "jurisdiction",
+      "locator": "表 9，文登区",
+      "status": "execution",
+      "budgetRevenueWan": 428755,
+      "budgetExpenditureWan": 732374
+    },
+    {
+      "code": 371082,
+      "year": 2023,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "jurisdiction",
+      "locator": "表 9，荣成市",
+      "status": "final",
+      "budgetRevenueWan": 560015,
+      "budgetExpenditureWan": 1252525
+    },
+    {
+      "code": 371082,
+      "year": 2024,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "jurisdiction",
+      "locator": "表 9，荣成市",
+      "status": "execution",
+      "budgetRevenueWan": 590818,
+      "budgetExpenditureWan": 1381151
+    },
+    {
+      "code": 371083,
+      "year": 2023,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "jurisdiction",
+      "locator": "表 9，乳山市",
+      "status": "final",
+      "budgetRevenueWan": 221971,
+      "budgetExpenditureWan": 396247
+    },
+    {
+      "code": 371083,
+      "year": 2024,
+      "source": "weihai-budget-report-2024-table9",
+      "scope": "jurisdiction",
+      "locator": "表 9，乳山市",
+      "status": "execution",
+      "budgetRevenueWan": 226491,
+      "budgetExpenditureWan": 418741
+    }
+  ]
+}

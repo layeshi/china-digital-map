@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hubei-xisaishan-fiscal-final-2024": {
+      "title": "西塞山区2024年政府决算公开",
+      "publisher": "西塞山区人民政府",
+      "url": "https://www.xisaishan.gov.cn/xxgk/fdzdgknr/czyjs/zfbjczyjsgk/202509/t20250912_1260938.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 420203,
+      "year": 2024,
+      "source": "hubei-xisaishan-fiscal-final-2024",
+      "locator": "2024年西塞山政府决算公开表.xlsx，表1一般公共预算收入决算数C4、C5、C352，表2一般公共预算支出决算数B4",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 72905,
+      "taxRevenueWan": 47565,
+      "nonTaxRevenueWan": 25340,
+      "budgetExpenditureWan": 153314,
+      "note": "收入及税收、非税均按同一决算附表列示。同期决算报告正文公布收入82325万元，未给出对应税收拆分或说明与附表的差额。"
+    }
+  ]
+}

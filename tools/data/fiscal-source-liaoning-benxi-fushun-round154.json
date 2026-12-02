@@ -1,0 +1,135 @@
+{
+  "sources": {
+    "liaoning-round154-pingshan": {
+      "title": "2024年平山区政府决算",
+      "publisher": "本溪市平山区财政局",
+      "url": "http://www.pingshan.gov.cn/publicity/qzfxx/czyjs/zfjs/133742"
+    },
+    "liaoning-round154-xihu": {
+      "title": "2024年度溪湖区一般公共预算决算公开表",
+      "publisher": "本溪市溪湖区财政局",
+      "url": "https://xh.benxi.gov.cn/Upload/xh/InfoPublicity/PublicInformation/File/2025/08/13/2-附表2024年度溪湖区一般公共预算决算公开表.xlsx"
+    },
+    "liaoning-round154-mingshan": {
+      "title": "明山区2024年决算报告附表",
+      "publisher": "本溪市明山区财政局",
+      "url": "http://mingshan.gov.cn/Upload/ms/InfoPublicity/PublicInformation/File/2025/09/29/明山区2024年决算报告附表.xls"
+    },
+    "liaoning-round154-huanren": {
+      "title": "2024年度桓仁县一般公共预算收支决算情况",
+      "publisher": "桓仁满族自治县财政局",
+      "url": "https://hr.benxi.gov.cn/publicity/xzfxx/czyjs/zfjs/131877"
+    },
+    "liaoning-round154-shuncheng": {
+      "title": "顺城区2024年决算附表",
+      "publisher": "抚顺市顺城区财政局",
+      "url": "http://fssc.gov.cn/uf/attachment/202604101444172450.xlsx"
+    }
+  },
+  "rows": [
+    {
+      "code": 210502,
+      "year": 2024,
+      "source": "liaoning-round154-pingshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告一（一）收入、支出完成情况表，2024年完成数列",
+      "budgetRevenueWan": 87459,
+      "taxRevenueWan": 37105,
+      "nonTaxRevenueWan": 50354,
+      "budgetExpenditureWan": 99259,
+      "note": "政府报告明示全区一般公共预算；附2023年决算列。"
+    },
+    {
+      "code": 210502,
+      "year": 2023,
+      "source": "liaoning-round154-pingshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告收入、支出完成情况表，2023年决算列",
+      "budgetRevenueWan": 42674,
+      "taxRevenueWan": 36838,
+      "nonTaxRevenueWan": 5836,
+      "budgetExpenditureWan": 81561,
+      "note": "2024年决算报告所载2023年上年决算对照，跨年财政体制变化需留意。"
+    },
+    {
+      "code": 210503,
+      "year": 2024,
+      "source": "liaoning-round154-xihu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "工作簿“2收入决算表”B5、B26、B35，“3支出决算表”B4；本级表同数",
+      "budgetRevenueWan": 109422,
+      "taxRevenueWan": 65944,
+      "nonTaxRevenueWan": 43478,
+      "budgetExpenditureWan": 103947,
+      "note": "总表与本级表数值相同；本溪高新区财政单列，地理财政范围待核，按区级财政口径。"
+    },
+    {
+      "code": 210504,
+      "year": 2024,
+      "source": "liaoning-round154-mingshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "工作簿表一“收入表”C5、C6、C21，表二“支出表”C5",
+      "budgetRevenueWan": 101748,
+      "taxRevenueWan": 81269,
+      "nonTaxRevenueWan": 20479,
+      "budgetExpenditureWan": 139712,
+      "note": "全区决算。报告称2024年市级新下划29户企业，跨年口径变化需注意。"
+    },
+    {
+      "code": 210504,
+      "year": 2023,
+      "source": "liaoning-round154-mingshan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "工作簿表一“收入表”B5、B6、B21，表二“支出表”B5",
+      "budgetRevenueWan": 81858,
+      "taxRevenueWan": 76148,
+      "nonTaxRevenueWan": 5710,
+      "budgetExpenditureWan": 114138,
+      "note": "2024决算表上年决算列；次年财政体制调整，新下划29户企业，增长可比性待核。"
+    },
+    {
+      "code": 210522,
+      "year": 2024,
+      "source": "liaoning-round154-huanren",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "“2024年度桓仁县一般公共预算收入决算表（全县）”第1页及支出表第1页",
+      "budgetRevenueWan": 61881,
+      "taxRevenueWan": 45010,
+      "nonTaxRevenueWan": 16871,
+      "budgetExpenditureWan": 294825,
+      "note": "全县决算表；链接为附件目录，收入与支出取全县同范围。"
+    },
+    {
+      "code": 210522,
+      "year": 2024,
+      "source": "liaoning-round154-huanren",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "“2024年度桓仁县本级一般公共预算收入决算表（县本级）”及支出表第1页",
+      "budgetRevenueWan": 52310,
+      "taxRevenueWan": 37025,
+      "nonTaxRevenueWan": 15285,
+      "budgetExpenditureWan": 271472,
+      "note": "县本级决算，区别全县。"
+    },
+    {
+      "code": 210411,
+      "year": 2024,
+      "source": "liaoning-round154-shuncheng",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "工作簿IB、录入01表C5、C6、C353，录入02表C5",
+      "budgetRevenueWan": 69914,
+      "taxRevenueWan": 61707,
+      "nonTaxRevenueWan": 8207,
+      "budgetExpenditureWan": 151154,
+      "note": "工作簿单位全称为顺城区，与区本级汇总分开；采用决算数。"
+    }
+  ]
+}

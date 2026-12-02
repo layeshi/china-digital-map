@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "anhui-round282-tx2023": {
+      "url": "https://www.ahtxq.gov.cn/group1/M00/1B/0B/wKiM92e0AeSALkiPADTZVTuvbD4828.pdf",
+      "publisher": "黄山市屯溪区人民政府",
+      "title": "2024年屯溪统计年鉴"
+    }
+  },
+  "rows": [
+    {
+      "code": 341002,
+      "year": 2023,
+      "source": "anhui-round282-tx2023",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "印刷第161—162页，PDF第185—186页，表13—1、13—2的2023年列",
+      "note": "年鉴注明2018年起财政收入不含新潭镇。税收、非税及一般公共预算收入均取表13—1，支出取同章全区财政支出表的一般公共预算行。按区财政范围记录。",
+      "taxRevenueWan": 64474,
+      "nonTaxRevenueWan": 39230,
+      "budgetRevenueWan": 103704,
+      "budgetExpenditureWan": 171951
+    }
+  ]
+}

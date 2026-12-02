@@ -1,0 +1,192 @@
+{
+  "sources": {
+    "shandong-fiscal-shizhong-2024": {
+      "title": "2024年市中区政府决算表",
+      "publisher": "枣庄市市中区财政局",
+      "url": "http://www.zzszq.gov.cn/zw/gkml/qzbm/czj/202510/t20251024_2177743.html"
+    },
+    "shandong-fiscal-xuecheng-2024": {
+      "title": "2024年薛城区政府决算",
+      "publisher": "枣庄市薛城区财政局",
+      "url": "http://www.xuecheng.gov.cn/zwgk/qjbm/qczj/202512/t20251205_2209378.html"
+    },
+    "shandong-fiscal-shanting-2024": {
+      "title": "山亭区2024年财政决算报告和政府决算情况表",
+      "publisher": "枣庄市山亭区财政局",
+      "url": "http://www.shanting.gov.cn/zwgk/xxgkml/qzbm/qczj/202507/t20250731_2127846.html"
+    },
+    "shandong-fiscal-yicheng-2024": {
+      "title": "2024年峄城区政府决算",
+      "publisher": "枣庄市峄城区财政局",
+      "url": "http://yicheng.czyjsgk.cn:99/js/2024/370404/detail/0328f7e5aa684699a6389c6094f3b024?zhengfu=1&noauto=1"
+    },
+    "shandong-fiscal-taierzhuang-2024": {
+      "title": "枣庄市台儿庄区2024年政府决算表",
+      "publisher": "枣庄市台儿庄区财政局",
+      "url": "http://taierzhuang.czyjsgk.cn:99/js/2024/370405/detail/c869dea719554f0b8d72257d367ea2bc?zhengfu=1&noauto=1"
+    },
+    "shandong-fiscal-tengzhou-2024": {
+      "title": "滕州市2024年政府决算",
+      "publisher": "滕州市财政局",
+      "url": "http://tengzhou.czyjsgk.cn:99/governmentaccounts?year=2024&noauto=1"
+    }
+  },
+  "rows": [
+    {
+      "code": 370402,
+      "year": 2024,
+      "source": "shandong-fiscal-shizhong-2024",
+      "locator": "表1、2（PDF第4、5页），2024年执行数，全区",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 312857,
+      "nonTaxRevenueWan": 112814,
+      "budgetExpenditureWan": 339259,
+      "taxRevenueWan": 200043,
+      "taxGrowthPct": -1.2
+    },
+    {
+      "code": 370402,
+      "year": 2024,
+      "source": "shandong-fiscal-shizhong-2024",
+      "locator": "表3、4（PDF第6、7页），2024年执行数，区本级",
+      "scope": "government_level",
+      "status": "execution",
+      "budgetRevenueWan": 269301,
+      "nonTaxRevenueWan": 111939,
+      "budgetExpenditureWan": 302116,
+      "taxRevenueWan": 157362,
+      "taxGrowthPct": 9.47
+    },
+    {
+      "code": 370403,
+      "year": 2024,
+      "source": "shandong-fiscal-xuecheng-2024",
+      "locator": "工作簿表1全区收入、表2全区支出，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 276029,
+      "nonTaxRevenueWan": 103052,
+      "budgetExpenditureWan": 336517,
+      "taxRevenueWan": 172977,
+      "taxGrowthPct": 4.0
+    },
+    {
+      "code": 370403,
+      "year": 2024,
+      "source": "shandong-fiscal-xuecheng-2024",
+      "locator": "工作簿表3本级收入、表4本级支出，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 249867,
+      "nonTaxRevenueWan": 103052,
+      "budgetExpenditureWan": 305120,
+      "taxRevenueWan": 146815,
+      "taxGrowthPct": 94.7
+    },
+    {
+      "code": 370406,
+      "year": 2024,
+      "source": "shandong-fiscal-shanting-2024",
+      "locator": "附表1、2（PDF第7、8页），全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 100283,
+      "nonTaxRevenueWan": 46953,
+      "budgetExpenditureWan": 277205,
+      "taxRevenueWan": 53330,
+      "taxGrowthPct": 2.5
+    },
+    {
+      "code": 370406,
+      "year": 2024,
+      "source": "shandong-fiscal-shanting-2024",
+      "locator": "附表3、4（PDF第9、10页），区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 73974,
+      "nonTaxRevenueWan": 43927,
+      "budgetExpenditureWan": 256847,
+      "taxRevenueWan": 30047,
+      "taxGrowthPct": -5.0
+    },
+    {
+      "code": 370404,
+      "year": 2024,
+      "source": "shandong-fiscal-yicheng-2024",
+      "locator": "表1、2（PDF第4、6页），全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 132724,
+      "nonTaxRevenueWan": 50084,
+      "budgetExpenditureWan": 254909,
+      "taxRevenueWan": 82640,
+      "taxGrowthPct": 4.6
+    },
+    {
+      "code": 370404,
+      "year": 2024,
+      "source": "shandong-fiscal-yicheng-2024",
+      "locator": "表3、4（PDF第7、8页），区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 103096,
+      "nonTaxRevenueWan": 50084,
+      "budgetExpenditureWan": 227660,
+      "taxRevenueWan": 53012,
+      "taxGrowthPct": 32.3
+    },
+    {
+      "code": 370405,
+      "year": 2024,
+      "source": "shandong-fiscal-taierzhuang-2024",
+      "locator": "表1、2（PDF第3、4页），全区",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 116909,
+      "nonTaxRevenueWan": 46705,
+      "budgetExpenditureWan": 287702,
+      "taxRevenueWan": 70204,
+      "taxGrowthPct": 2.1
+    },
+    {
+      "code": 370405,
+      "year": 2024,
+      "source": "shandong-fiscal-taierzhuang-2024",
+      "locator": "表3、4（PDF第5、6页），区本级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 98872,
+      "nonTaxRevenueWan": 46705,
+      "budgetExpenditureWan": 269793,
+      "taxRevenueWan": 52167,
+      "taxGrowthPct": 18.9
+    },
+    {
+      "code": 370481,
+      "year": 2024,
+      "source": "shandong-fiscal-tengzhou-2024",
+      "locator": "报表部分，一般公共预算报表，表1、2，全市",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 714808,
+      "nonTaxRevenueWan": 230309,
+      "budgetExpenditureWan": 1129970,
+      "taxRevenueWan": 484499,
+      "taxGrowthPct": -1.3
+    },
+    {
+      "code": 370481,
+      "year": 2024,
+      "source": "shandong-fiscal-tengzhou-2024",
+      "locator": "报表部分，一般公共预算报表，表3、4，市级",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 484860,
+      "nonTaxRevenueWan": 205385,
+      "budgetExpenditureWan": 972600,
+      "taxRevenueWan": 279475,
+      "taxGrowthPct": -3.2
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "xinjiang-round175-yiwu23": {
+      "title": "伊吾县2023年政府决算",
+      "publisher": "伊吾县财政局",
+      "url": "https://www.xjyiwu.gov.cn/xjyiwu/c119626/202410/fa220e9689aa410d9ca58bce4c403e00.shtml"
+    },
+    "xinjiang-round175-yiwu24": {
+      "title": "伊吾县2024年政府决算",
+      "publisher": "伊吾县财政局",
+      "url": "https://www.xjyiwu.gov.cn/xjyiwu/c119626/202510/669147a9e4bf439eb08223086f16daef/files/%E4%BC%8A%E5%90%BE%E5%8E%BF2024%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xinjiang-round175-yiwu25": {
+      "title": "伊吾县2025年政府决算",
+      "publisher": "伊吾县财政局",
+      "url": "https://www.xjyiwu.gov.cn/xjyiwu/c119626/202610/80619b2d5c37489eb088d0cac28d486c.shtml"
+    },
+    "xinjiang-round175-balikun23": {
+      "title": "巴里坤哈萨克自治县2023年政府决算",
+      "publisher": "巴里坤哈萨克自治县财政局",
+      "url": "http://www.xjblk.gov.cn/xjblk/c119763/202409/301eb793b2824534b9016b2403c3bee7.shtml"
+    },
+    "xinjiang-round175-balikun24": {
+      "title": "巴里坤哈萨克自治县2024年政府决算",
+      "publisher": "巴里坤哈萨克自治县财政局",
+      "url": "http://www.xjblk.gov.cn/xjblk/c119763/202509/4ac2aae1e19f408c9b861b0018d645ae.shtml"
+    },
+    "xinjiang-round175-balikun25": {
+      "title": "巴里坤哈萨克自治县2025年政府决算",
+      "publisher": "巴里坤哈萨克自治县财政局",
+      "url": "http://www.xjblk.gov.cn/xjblk/c119763/202608/94239b4ee0b84954b3583d3867cb302c.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 650522,
+      "year": 2023,
+      "source": "xinjiang-round175-yiwu23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "RAR中第2部分第1、2项，一般公共预算收入、支出决算表",
+      "note": "取县级决算数。",
+      "budgetRevenueWan": 354268,
+      "taxRevenueWan": 325424,
+      "nonTaxRevenueWan": 28844,
+      "budgetExpenditureWan": 253654
+    },
+    {
+      "code": 650522,
+      "year": 2024,
+      "source": "xinjiang-round175-yiwu24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第16、25、35、68页",
+      "note": "县级表列实际数，另设本级分表注明空表公开。",
+      "budgetRevenueWan": 381286,
+      "taxRevenueWan": 348446,
+      "nonTaxRevenueWan": 32840,
+      "budgetExpenditureWan": 331031
+    },
+    {
+      "code": 650522,
+      "year": 2025,
+      "source": "xinjiang-round175-yiwu25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第16、24、34、78页",
+      "note": "收入及分项为实际入地方库口径。正文另报35.60亿元，含自治区和哈密市分享的7.53亿元；不计入县级收入。财政体制变化影响跨年比较。",
+      "budgetRevenueWan": 280714,
+      "taxRevenueWan": 175074,
+      "nonTaxRevenueWan": 105640,
+      "budgetExpenditureWan": 421082
+    },
+    {
+      "code": 650521,
+      "year": 2023,
+      "source": "xinjiang-round175-balikun23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第17、26、35、70页",
+      "note": "原表税收、非税与正文分别相差1万元，取表。",
+      "budgetRevenueWan": 221727,
+      "taxRevenueWan": 197474,
+      "nonTaxRevenueWan": 24253,
+      "budgetExpenditureWan": 369603
+    },
+    {
+      "code": 650521,
+      "year": 2024,
+      "source": "xinjiang-round175-balikun24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算DOCX第二部分一、二，一般公共预算收入、支出决算表",
+      "note": "县级表，另设本级分表为空表。",
+      "budgetRevenueWan": 262431,
+      "taxRevenueWan": 230661,
+      "nonTaxRevenueWan": 31770,
+      "budgetExpenditureWan": 346391
+    },
+    {
+      "code": 650521,
+      "year": 2025,
+      "source": "xinjiang-round175-balikun25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第18、27、36、72页",
+      "note": "本年落实财政体制改革，上划省市收入57722万元。",
+      "budgetRevenueWan": 231429,
+      "taxRevenueWan": 141532,
+      "nonTaxRevenueWan": 89897,
+      "budgetExpenditureWan": 388558
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "zhejiang-round134-kaihua": {
+      "title": "开化县2024年一般公共预算收入及支出执行情况表",
+      "publisher": "开化县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2681/site/attach/0/0874a5438a1946bd8c08e01a86f04de4.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330824,
+      "year": 2024,
+      "source": "zhejiang-round134-kaihua",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2024年一般公共预算收入及支出执行情况表，PDF第1–2页，2024年执行数列",
+      "budgetRevenueWan": 167576,
+      "taxRevenueWan": 116957,
+      "nonTaxRevenueWan": 50619,
+      "budgetExpenditureWan": 717164,
+      "note": "政府预算执行报告称县级财政收入，支出表同一预算范围；暂按县级财政口径收录，乡镇等全辖范围待核。"
+    }
+  ]
+}

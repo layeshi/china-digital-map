@@ -1,0 +1,115 @@
+{
+  "sources": {
+    "gansu-anding-fiscal-final-2024": {
+      "title": "2024年安定区财政决算公开",
+      "publisher": "定西市安定区财政局",
+      "url": "https://www.anding.gov.cn/art/2025/9/30/art_7280_1859628.html"
+    },
+    "gansu-tongwei-statistical-bulletin-2024": {
+      "title": "通渭县2024年国民经济和社会发展统计公报",
+      "publisher": "通渭县统计局",
+      "url": "http://www.tongwei.gov.cn/art/2025/11/28/art_14061_1867743.html"
+    },
+    "gansu-longxi-yearbook-fiscal-2024": {
+      "title": "《陇西年鉴2025》财政篇",
+      "publisher": "陇西县地方志编纂委员会办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/dxs_307/lxnjj/202511/P020251104420209659911.pdf#page=93"
+    },
+    "gansu-weiyuan-statistical-bulletin-2024": {
+      "title": "2024年渭源县国民经济和社会发展统计公报",
+      "publisher": "渭源县统计局",
+      "url": "http://www.cnwy.gov.cn/art/2025/4/18/art_950_1827253.html"
+    },
+    "gansu-lintao-fiscal-final-2024": {
+      "title": "临洮县2024年财政总决算公开",
+      "publisher": "临洮县财政局",
+      "url": "http://www.lintao.gov.cn/art/2025/8/20/art_6989_1866211.html"
+    },
+    "gansu-minxian-fiscal-execution-2024": {
+      "title": "2024年1-12月份全县财政收支情况",
+      "publisher": "岷县财政局",
+      "url": "http://www.minxian.gov.cn/art/2025/1/10/art_8463_1797067.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 621102,
+      "year": 2024,
+      "source": "gansu-anding-fiscal-final-2024",
+      "locator": "附件3一般公共预算收入决算表的决算数和与上年比较列；附件1全区决算报告一（一）",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 57904,
+      "taxRevenueWan": 30403,
+      "nonTaxRevenueWan": 27501,
+      "budgetExpenditureWan": 488163,
+      "taxGrowthPct": 26.64,
+      "note": "税收增速按决算表与上年决算数比较。"
+    },
+    {
+      "code": 621121,
+      "year": 2024,
+      "source": "gansu-tongwei-statistical-bulletin-2024",
+      "locator": "统计公报PDF印刷第10至11页，七、财政金融，全年全县数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 29292,
+      "taxRevenueWan": 9601,
+      "nonTaxRevenueWan": 19691,
+      "budgetExpenditureWan": 461364,
+      "taxGrowthPct": -16.3
+    },
+    {
+      "code": 621122,
+      "year": 2024,
+      "source": "gansu-longxi-yearbook-fiscal-2024",
+      "locator": "年鉴印刷第154页财政收入、财政支出及预算执行；第244页统计公报税收同比",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 54631,
+      "taxRevenueWan": 37622,
+      "nonTaxRevenueWan": 17009,
+      "budgetExpenditureWan": 444237,
+      "taxGrowthPct": -11.5
+    },
+    {
+      "code": 621123,
+      "year": 2024,
+      "source": "gansu-weiyuan-statistical-bulletin-2024",
+      "locator": "统计公报图片第9页，第七节财政金融",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 24069,
+      "taxRevenueWan": 11548,
+      "nonTaxRevenueWan": 12521,
+      "budgetExpenditureWan": 355005,
+      "taxGrowthPct": 10.55
+    },
+    {
+      "code": 621124,
+      "year": 2024,
+      "source": "gansu-lintao-fiscal-final-2024",
+      "locator": "附件2全县一般公共预算收入决算表和附件7全县一般公共预算支出决算表的决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 52034,
+      "taxRevenueWan": 33784,
+      "nonTaxRevenueWan": 18250,
+      "budgetExpenditureWan": 430251,
+      "taxGrowthPct": -2.56
+    },
+    {
+      "code": 621126,
+      "year": 2024,
+      "source": "gansu-minxian-fiscal-execution-2024",
+      "locator": "公开附件《2024年1-12月份全县财政收支情况》第一部分（一）（二）",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 37993,
+      "taxRevenueWan": 18687,
+      "nonTaxRevenueWan": 19306,
+      "budgetExpenditureWan": 453373,
+      "taxGrowthPct": 1.06
+    }
+  ]
+}

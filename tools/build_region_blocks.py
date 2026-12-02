@@ -5,7 +5,8 @@ import gzip
 from hashlib import sha256
 import json
 from pathlib import Path
-import re
+
+from regional_datasets import apply_registry
 
 
 ASSETS = Path(__file__).resolve().parents[1] / "dist/assets"
@@ -17,29 +18,27 @@ def write_gzip(path, data):
     path.write_bytes(gzip.compress(payload, mtime=0))
 
 
-def point_metrics():
+def point_metrics(bindings):
     """Collect just the metrics used by nationwide point layers."""
     by_region = defaultdict(set)
-    for script in sorted(ASSETS.glob("*-indicators.js")):
-        # Topic declarations in the exported indicator files are JSON objects.
-        match = re.search(r"^const \w+Topics\s*=\s*(\{.+\});$", script.read_text(), re.MULTILINE)
-        if not match:
-            continue
-        for topic in json.loads(match[1]).values():
-            if topic.get("points"):
-                for region in topic["regions"]:
-                    by_region[region].update(topic["keys"])
+    for name, topics in bindings.items():
+        if name.endswith("Topics"):
+            for topic in topics.values():
+                if topic.get("points"):
+                    for region in topic["regions"]:
+                        by_region[region].update(topic["keys"])
     return by_region
 
 
-def main():
-    compressed = (ASSETS / "regions.bin").read_bytes()
+def main(assets=ASSETS):
+    compressed = (assets / "regions.bin").read_bytes()
     data = json.loads(gzip.decompress(compressed))
+    apply_registry(data, assets)
     by_id = {region["id"]: region for region in data["regions"]}
     blocks = defaultdict(list)
     coverage = defaultdict(Counter)
-    points = point_metrics()
-    atlas = json.loads((ASSETS / "atlas.json").read_bytes())
+    points = point_metrics(json.loads((assets / "datasets/indicators.json").read_bytes()))
+    atlas = json.loads((assets / "atlas.json").read_bytes())
     marker_names = {
         (city["region"], city["name"] + suffix)
         for city in atlas["cities"] for suffix in ("", "市", "县", "区")
@@ -72,9 +71,9 @@ def main():
         blocks[block].append({"id": region["id"], **fields})
         index.append({**row, "block": block})
 
-    folder = ASSETS / "region-data"
+    folder = assets / "region-data"
     folder.mkdir(exist_ok=True)
-    revision = sha256(compressed)
+    revision = sha256((assets / "regions.bin").read_bytes())
     for name, rows in sorted(blocks.items()):
         path = folder / (name + ".bin")
         write_gzip(path, rows)
@@ -82,7 +81,7 @@ def main():
     for path in folder.glob("*.bin"):
         if path.stem not in blocks:
             path.unlink()
-    write_gzip(ASSETS / "regions-index.bin", {
+    write_gzip(assets / "regions-index.bin", {
         **data,
         "regions": index,
         "coverage": coverage,
@@ -91,4 +90,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    from build_registered_data import build_lock, publish
+    with build_lock():
+        publish()

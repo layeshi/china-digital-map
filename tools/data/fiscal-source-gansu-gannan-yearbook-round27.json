@@ -1,0 +1,143 @@
+{
+  "sources": {
+    "gannan-2024-yearbook-round27": {
+      "title": "2024年甘南统计年鉴",
+      "publisher": "甘南州统计局、国家统计局甘南调查队",
+      "url": "http://www.gnzrmzf.gov.cn/info/2454/80345.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 623000,
+      "year": 2023,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，2023年全州列",
+      "budgetRevenueWan": 144254,
+      "taxRevenueWan": 59052,
+      "nonTaxRevenueWan": 85202,
+      "budgetExpenditureWan": 2373229
+    },
+    {
+      "code": 623000,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，2024年全州列",
+      "budgetRevenueWan": 146474,
+      "taxRevenueWan": 65227,
+      "nonTaxRevenueWan": 81247,
+      "budgetExpenditureWan": 2252451
+    },
+    {
+      "code": 623000,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，州级列",
+      "budgetRevenueWan": 47344,
+      "taxRevenueWan": 8771,
+      "nonTaxRevenueWan": 38573,
+      "budgetExpenditureWan": 326613
+    },
+    {
+      "code": 623001,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，合作市列",
+      "budgetRevenueWan": 31588,
+      "taxRevenueWan": 15347,
+      "nonTaxRevenueWan": 16241,
+      "budgetExpenditureWan": 225436
+    },
+    {
+      "code": 623021,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，临潭县列",
+      "budgetRevenueWan": 9025,
+      "taxRevenueWan": 5122,
+      "nonTaxRevenueWan": 3903,
+      "budgetExpenditureWan": 305092
+    },
+    {
+      "code": 623022,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，卓尼县列",
+      "budgetRevenueWan": 12658,
+      "taxRevenueWan": 8385,
+      "nonTaxRevenueWan": 4273,
+      "budgetExpenditureWan": 250785
+    },
+    {
+      "code": 623023,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，舟曲县列",
+      "budgetRevenueWan": 10118,
+      "taxRevenueWan": 5654,
+      "nonTaxRevenueWan": 4464,
+      "budgetExpenditureWan": 294074
+    },
+    {
+      "code": 623024,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，迭部县列",
+      "budgetRevenueWan": 8785,
+      "taxRevenueWan": 6237,
+      "nonTaxRevenueWan": 2548,
+      "budgetExpenditureWan": 190255
+    },
+    {
+      "code": 623025,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，玛曲县列",
+      "budgetRevenueWan": 5063,
+      "taxRevenueWan": 3049,
+      "nonTaxRevenueWan": 2014,
+      "budgetExpenditureWan": 229290
+    },
+    {
+      "code": 623026,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，碌曲县列",
+      "budgetRevenueWan": 9515,
+      "taxRevenueWan": 4799,
+      "nonTaxRevenueWan": 4716,
+      "budgetExpenditureWan": 180161
+    },
+    {
+      "code": 623027,
+      "year": 2024,
+      "source": "gannan-2024-yearbook-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融篇《财政收入情况》《财政支出情况》，印刷第304—307页，夏河县列",
+      "budgetRevenueWan": 12378,
+      "taxRevenueWan": 7863,
+      "nonTaxRevenueWan": 4515,
+      "budgetExpenditureWan": 250745
+    }
+  ]
+}

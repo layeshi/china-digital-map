@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "longzihu-2024-final-accounts": {
+      "title": "龙子湖区2024年政府决算公开目录及决算原表",
+      "publisher": "蚌埠市龙子湖区财政局",
+      "url": "https://www.bblzh.gov.cn/zfxxgk/public/29571/52624777.html"
+    },
+    "yuhui-2024-final-accounts": {
+      "title": "关于蚌埠市禹会区2024年财政决算的报告",
+      "publisher": "蚌埠市禹会区财政局",
+      "url": "https://www.yuhui.gov.cn/zfxxgk/public/29601/52643071.html"
+    },
+    "huaishang-2024-final-accounts": {
+      "title": "淮上区2024年区级决算表及说明",
+      "publisher": "蚌埠市淮上区财政局",
+      "url": "https://www.huaishang.gov.cn/zfxxgk/public/29611/52669405.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 340302,
+      "year": 2023,
+      "source": "longzihu-2024-final-accounts",
+      "locator": "报告首页“一般公共预算收支决算情况”及目录第2项收入表“上年决算数”",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 129802,
+      "taxRevenueWan": 90285,
+      "nonTaxRevenueWan": 39517,
+      "budgetExpenditureWan": 148788,
+      "note": "全区财政决算。一般公共预算收支分别采用区级收支决算表或区级报告列示的全区金额。"
+    },
+    {
+      "code": 340302,
+      "year": 2024,
+      "source": "longzihu-2024-final-accounts",
+      "locator": "目录第2、第5项一般公共预算收支决算表，2024年决算数及报告首页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 130455,
+      "taxRevenueWan": 90031,
+      "nonTaxRevenueWan": 40424,
+      "budgetExpenditureWan": 133359,
+      "note": "全区财政决算。一般公共预算收支分别采用区级收支决算表或区级报告列示的全区金额。"
+    },
+    {
+      "code": 340304,
+      "year": 2024,
+      "source": "yuhui-2024-final-accounts",
+      "locator": "报告第1页第一节“一般公共预算收支决算情况”",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 148853,
+      "taxRevenueWan": 116921,
+      "nonTaxRevenueWan": 31932,
+      "budgetExpenditureWan": 182995,
+      "note": "全区财政决算。一般公共预算收支分别采用区级收支决算表或区级报告列示的全区金额。"
+    },
+    {
+      "code": 340311,
+      "year": 2024,
+      "source": "huaishang-2024-final-accounts",
+      "locator": "附件1及附件4一般公共预算收支表，2024年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 123456,
+      "taxRevenueWan": 75319,
+      "nonTaxRevenueWan": 48137,
+      "budgetExpenditureWan": 205913,
+      "note": "全区财政决算。一般公共预算收支分别采用区级收支决算表或区级报告列示的全区金额。"
+    }
+  ]
+}

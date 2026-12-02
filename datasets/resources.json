@@ -1,0 +1,881 @@
+{
+  "version": 1,
+  "assets": {
+    "air-monitoring": {
+      "file": "air-monitoring.bin",
+      "source": "datasets/resources/air-monitoring.bin",
+      "format": "gzip-json",
+      "offline": "air-monitoring",
+      "group": "thematic"
+    },
+    "air-quality": {
+      "file": "air-quality.bin",
+      "source": "datasets/resources/air-quality.bin",
+      "format": "gzip-json",
+      "offline": "air-quality",
+      "group": "thematic"
+    },
+    "air-routes": {
+      "file": "air-routes.bin",
+      "source": "datasets/resources/air-routes.bin",
+      "format": "gzip-json",
+      "offline": "air-routes",
+      "group": "thematic"
+    },
+    "atlas": {
+      "file": "atlas.json",
+      "source": "datasets/resources/atlas.json",
+      "format": "json",
+      "offline": "data",
+      "group": "base",
+      "preload": true
+    },
+    "brand": {
+      "file": "brand.svg",
+      "source": "datasets/resources/brand.svg",
+      "format": "image"
+    },
+    "catalog": {
+      "file": "catalog.json",
+      "source": "datasets/resources/catalog.json",
+      "format": "json",
+      "offline": "catalog",
+      "group": "thematic"
+    },
+    "city-climate": {
+      "file": "city-climate.bin",
+      "source": "datasets/resources/city-climate.bin",
+      "format": "gzip-json",
+      "offline": "climate",
+      "group": "thematic"
+    },
+    "city-housing": {
+      "file": "city-housing.json",
+      "source": "datasets/resources/city-housing.json",
+      "format": "json",
+      "offline": "city-housing"
+    },
+    "city-municipal": {
+      "file": "city-municipal.json",
+      "source": "datasets/resources/city-municipal.json",
+      "format": "json",
+      "offline": "city-municipal"
+    },
+    "civil": {
+      "file": "civil.json",
+      "source": "datasets/resources/civil.json",
+      "format": "json",
+      "offline": "civil",
+      "group": "thematic"
+    },
+    "commuting": {
+      "file": "commuting.bin",
+      "source": "datasets/resources/commuting.bin",
+      "format": "gzip-json",
+      "offline": "commuting",
+      "group": "thematic"
+    },
+    "county-economy": {
+      "file": "county-economy.bin",
+      "format": "gzip-json",
+      "offline": "county-economy",
+      "group": "thematic"
+    },
+    "crop-admin-2010": {
+      "file": "crop-admin-2010.bin",
+      "source": "datasets/resources/crop-admin-2010.bin",
+      "format": "gzip-json",
+      "offline": "crop-admin-2010",
+      "group": "thematic"
+    },
+    "crop-admin": {
+      "file": "crop-admin.bin",
+      "source": "datasets/resources/crop-admin.bin",
+      "format": "gzip-json",
+      "offline": "crop-admin",
+      "group": "thematic"
+    },
+    "cyclones": {
+      "file": "cyclones.bin",
+      "source": "datasets/resources/cyclones.bin",
+      "format": "gzip-json",
+      "offline": "cyclones",
+      "group": "hazards"
+    },
+    "disaster-archive": {
+      "file": "disaster-archive.bin",
+      "source": "datasets/resources/disaster-archive.bin",
+      "format": "gzip-json",
+      "offline": "disaster-archive",
+      "group": "thematic"
+    },
+    "disaster-cases-2025": {
+      "file": "disaster-cases-2025.json",
+      "source": "datasets/resources/disaster-cases-2025.json",
+      "format": "json",
+      "offline": "disaster-cases-2025"
+    },
+    "disaster-cases": {
+      "file": "disaster-cases.bin",
+      "source": "datasets/resources/disaster-cases.bin",
+      "format": "gzip-json",
+      "offline": "disaster-cases",
+      "group": "thematic"
+    },
+    "disaster-loss": {
+      "file": "disaster-loss.bin",
+      "format": "gzip-json",
+      "offline": "disaster-loss",
+      "group": "thematic"
+    },
+    "earthquakes": {
+      "file": "earthquakes.bin",
+      "source": "datasets/resources/earthquakes.bin",
+      "format": "gzip-json",
+      "offline": "earthquakes",
+      "group": "hazards"
+    },
+    "energy": {
+      "file": "energy.bin",
+      "format": "gzip-json",
+      "offline": "energy",
+      "group": "thematic"
+    },
+    "freight-city": {
+      "file": "freight-city.bin",
+      "source": "datasets/resources/freight-city.bin",
+      "format": "gzip-json",
+      "offline": "freight-city",
+      "group": "thematic"
+    },
+    "freight-road-110000": {
+      "file": "freight-road-110000.bin",
+      "source": "datasets/resources/freight-road-110000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-110000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-120000": {
+      "file": "freight-road-120000.bin",
+      "source": "datasets/resources/freight-road-120000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-120000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-130000": {
+      "file": "freight-road-130000.bin",
+      "source": "datasets/resources/freight-road-130000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-130000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-140000": {
+      "file": "freight-road-140000.bin",
+      "source": "datasets/resources/freight-road-140000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-140000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-150000": {
+      "file": "freight-road-150000.bin",
+      "source": "datasets/resources/freight-road-150000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-150000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-210000": {
+      "file": "freight-road-210000.bin",
+      "source": "datasets/resources/freight-road-210000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-210000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-220000": {
+      "file": "freight-road-220000.bin",
+      "source": "datasets/resources/freight-road-220000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-220000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-230000": {
+      "file": "freight-road-230000.bin",
+      "source": "datasets/resources/freight-road-230000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-230000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-310000": {
+      "file": "freight-road-310000.bin",
+      "source": "datasets/resources/freight-road-310000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-310000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-320000": {
+      "file": "freight-road-320000.bin",
+      "source": "datasets/resources/freight-road-320000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-320000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-330000": {
+      "file": "freight-road-330000.bin",
+      "source": "datasets/resources/freight-road-330000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-330000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-340000": {
+      "file": "freight-road-340000.bin",
+      "source": "datasets/resources/freight-road-340000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-340000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-350000": {
+      "file": "freight-road-350000.bin",
+      "source": "datasets/resources/freight-road-350000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-350000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-360000": {
+      "file": "freight-road-360000.bin",
+      "source": "datasets/resources/freight-road-360000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-360000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-370000": {
+      "file": "freight-road-370000.bin",
+      "source": "datasets/resources/freight-road-370000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-370000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-410000": {
+      "file": "freight-road-410000.bin",
+      "source": "datasets/resources/freight-road-410000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-410000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-420000": {
+      "file": "freight-road-420000.bin",
+      "source": "datasets/resources/freight-road-420000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-420000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-430000": {
+      "file": "freight-road-430000.bin",
+      "source": "datasets/resources/freight-road-430000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-430000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-440000": {
+      "file": "freight-road-440000.bin",
+      "source": "datasets/resources/freight-road-440000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-440000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-450000": {
+      "file": "freight-road-450000.bin",
+      "source": "datasets/resources/freight-road-450000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-450000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-500000": {
+      "file": "freight-road-500000.bin",
+      "source": "datasets/resources/freight-road-500000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-500000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-510000": {
+      "file": "freight-road-510000.bin",
+      "source": "datasets/resources/freight-road-510000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-510000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-520000": {
+      "file": "freight-road-520000.bin",
+      "source": "datasets/resources/freight-road-520000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-520000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-530000": {
+      "file": "freight-road-530000.bin",
+      "source": "datasets/resources/freight-road-530000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-530000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-610000": {
+      "file": "freight-road-610000.bin",
+      "source": "datasets/resources/freight-road-610000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-610000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-620000": {
+      "file": "freight-road-620000.bin",
+      "source": "datasets/resources/freight-road-620000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-620000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-630000": {
+      "file": "freight-road-630000.bin",
+      "source": "datasets/resources/freight-road-630000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-630000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-640000": {
+      "file": "freight-road-640000.bin",
+      "source": "datasets/resources/freight-road-640000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-640000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-650000": {
+      "file": "freight-road-650000.bin",
+      "source": "datasets/resources/freight-road-650000.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-650000",
+      "group": "freight",
+      "codec": "freight-compact"
+    },
+    "freight-road-overview": {
+      "file": "freight-road-overview.bin",
+      "source": "datasets/resources/freight-road-overview.bin",
+      "format": "gzip-json",
+      "offline": "freight-road-overview",
+      "group": "freight"
+    },
+    "freight-roads": {
+      "file": "freight-roads.bin",
+      "source": "datasets/resources/freight-roads.bin",
+      "format": "gzip-json",
+      "offline": "freight-roads",
+      "group": "freight"
+    },
+    "hex-crops-2010": {
+      "file": "hex-crops-2010.bin",
+      "source": "datasets/resources/hex-crops-2010.bin",
+      "format": "gzip-json",
+      "offline": "crops-2010",
+      "group": "hex-crops"
+    },
+    "hex-crops": {
+      "file": "hex-crops.bin",
+      "source": "datasets/resources/hex-crops.bin",
+      "format": "gzip-json",
+      "offline": "crops",
+      "group": "hex-crops"
+    },
+    "hex-population": {
+      "file": "hex-population.bin",
+      "source": "datasets/resources/hex-population.bin",
+      "format": "gzip-json",
+      "offline": "hex-population",
+      "group": "hex-base"
+    },
+    "hex-terrain": {
+      "file": "hex-terrain.bin",
+      "source": "datasets/resources/hex-terrain.bin",
+      "format": "gzip-json",
+      "offline": "hex",
+      "group": "hex-base",
+      "preload": true
+    },
+    "knowledge": {
+      "file": "knowledge.bin",
+      "source": "datasets/resources/knowledge.bin",
+      "format": "gzip-json",
+      "offline": "knowledge",
+      "group": "thematic"
+    },
+    "local-services": {
+      "file": "local-services.bin",
+      "source": "datasets/resources/local-services.bin",
+      "format": "gzip-json",
+      "offline": "local-services",
+      "group": "thematic"
+    },
+    "mining-footprints": {
+      "file": "mining-footprints.bin",
+      "source": "datasets/resources/mining-footprints.bin",
+      "format": "gzip-json",
+      "offline": "mining",
+      "group": "thematic"
+    },
+    "public-services": {
+      "file": "public-services.bin",
+      "source": "datasets/resources/public-services.bin",
+      "format": "gzip-json",
+      "offline": "public-services",
+      "group": "thematic"
+    },
+    "rail-links": {
+      "file": "rail-links.bin",
+      "source": "datasets/resources/rail-links.bin",
+      "format": "gzip-json",
+      "offline": "rail",
+      "group": "thematic"
+    },
+    "regions-index": {
+      "file": "regions-index.bin",
+      "format": "gzip-json",
+      "offline": "regions",
+      "group": "base",
+      "preload": true
+    },
+    "regions": {
+      "file": "regions.bin",
+      "source": "datasets/resources/regions.bin",
+      "format": "gzip-json"
+    },
+    "relief": {
+      "file": "relief.webp",
+      "source": "datasets/resources/relief.webp",
+      "format": "image",
+      "group": "base",
+      "offline": "relief",
+      "preload": true
+    },
+    "surface-water": {
+      "file": "surface-water.bin",
+      "source": "datasets/resources/surface-water.bin",
+      "format": "gzip-json",
+      "offline": "surface-water",
+      "group": "thematic"
+    },
+    "transport": {
+      "file": "transport.bin",
+      "source": "datasets/resources/transport.bin",
+      "format": "gzip-json",
+      "offline": "transport",
+      "group": "thematic"
+    },
+    "university-research": {
+      "file": "university-research.bin",
+      "source": "datasets/resources/university-research.bin",
+      "format": "gzip-json",
+      "offline": "university-research",
+      "group": "thematic"
+    },
+    "urban-centres": {
+      "file": "urban-centres.bin",
+      "source": "datasets/resources/urban-centres.bin",
+      "format": "gzip-json",
+      "offline": "urban-centres",
+      "group": "urban"
+    },
+    "urban-epoch-1975": {
+      "file": "urban-epoch-1975.bin",
+      "source": "datasets/resources/urban-epoch-1975.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-1975",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-1980": {
+      "file": "urban-epoch-1980.bin",
+      "source": "datasets/resources/urban-epoch-1980.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-1980",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-1985": {
+      "file": "urban-epoch-1985.bin",
+      "source": "datasets/resources/urban-epoch-1985.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-1985",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-1990": {
+      "file": "urban-epoch-1990.bin",
+      "source": "datasets/resources/urban-epoch-1990.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-1990",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-1995": {
+      "file": "urban-epoch-1995.bin",
+      "source": "datasets/resources/urban-epoch-1995.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-1995",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2000": {
+      "file": "urban-epoch-2000.bin",
+      "source": "datasets/resources/urban-epoch-2000.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2000",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2005": {
+      "file": "urban-epoch-2005.bin",
+      "source": "datasets/resources/urban-epoch-2005.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2005",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2010": {
+      "file": "urban-epoch-2010.bin",
+      "source": "datasets/resources/urban-epoch-2010.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2010",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2015": {
+      "file": "urban-epoch-2015.bin",
+      "source": "datasets/resources/urban-epoch-2015.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2015",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2020": {
+      "file": "urban-epoch-2020.bin",
+      "source": "datasets/resources/urban-epoch-2020.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2020",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2025": {
+      "file": "urban-epoch-2025.bin",
+      "source": "datasets/resources/urban-epoch-2025.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2025",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-epoch-2030": {
+      "file": "urban-epoch-2030.bin",
+      "source": "datasets/resources/urban-epoch-2030.bin",
+      "format": "gzip-json",
+      "offline": "urban-epoch-2030",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-1975": {
+      "file": "urban-wup-1975.bin",
+      "source": "datasets/resources/urban-wup-1975.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-1975",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-1980": {
+      "file": "urban-wup-1980.bin",
+      "source": "datasets/resources/urban-wup-1980.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-1980",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-1985": {
+      "file": "urban-wup-1985.bin",
+      "source": "datasets/resources/urban-wup-1985.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-1985",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-1990": {
+      "file": "urban-wup-1990.bin",
+      "source": "datasets/resources/urban-wup-1990.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-1990",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-1995": {
+      "file": "urban-wup-1995.bin",
+      "source": "datasets/resources/urban-wup-1995.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-1995",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2000": {
+      "file": "urban-wup-2000.bin",
+      "source": "datasets/resources/urban-wup-2000.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2000",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2005": {
+      "file": "urban-wup-2005.bin",
+      "source": "datasets/resources/urban-wup-2005.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2005",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2010": {
+      "file": "urban-wup-2010.bin",
+      "source": "datasets/resources/urban-wup-2010.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2010",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2015": {
+      "file": "urban-wup-2015.bin",
+      "source": "datasets/resources/urban-wup-2015.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2015",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2020": {
+      "file": "urban-wup-2020.bin",
+      "source": "datasets/resources/urban-wup-2020.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2020",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2025": {
+      "file": "urban-wup-2025.bin",
+      "source": "datasets/resources/urban-wup-2025.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2025",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2030": {
+      "file": "urban-wup-2030.bin",
+      "source": "datasets/resources/urban-wup-2030.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2030",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2035": {
+      "file": "urban-wup-2035.bin",
+      "source": "datasets/resources/urban-wup-2035.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2035",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2040": {
+      "file": "urban-wup-2040.bin",
+      "source": "datasets/resources/urban-wup-2040.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2040",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2045": {
+      "file": "urban-wup-2045.bin",
+      "source": "datasets/resources/urban-wup-2045.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2045",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2050": {
+      "file": "urban-wup-2050.bin",
+      "source": "datasets/resources/urban-wup-2050.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2050",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2055": {
+      "file": "urban-wup-2055.bin",
+      "source": "datasets/resources/urban-wup-2055.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2055",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2060": {
+      "file": "urban-wup-2060.bin",
+      "source": "datasets/resources/urban-wup-2060.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2060",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2065": {
+      "file": "urban-wup-2065.bin",
+      "source": "datasets/resources/urban-wup-2065.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2065",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2070": {
+      "file": "urban-wup-2070.bin",
+      "source": "datasets/resources/urban-wup-2070.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2070",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2075": {
+      "file": "urban-wup-2075.bin",
+      "source": "datasets/resources/urban-wup-2075.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2075",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2080": {
+      "file": "urban-wup-2080.bin",
+      "source": "datasets/resources/urban-wup-2080.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2080",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2085": {
+      "file": "urban-wup-2085.bin",
+      "source": "datasets/resources/urban-wup-2085.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2085",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2090": {
+      "file": "urban-wup-2090.bin",
+      "source": "datasets/resources/urban-wup-2090.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2090",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2095": {
+      "file": "urban-wup-2095.bin",
+      "source": "datasets/resources/urban-wup-2095.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2095",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-2100": {
+      "file": "urban-wup-2100.bin",
+      "source": "datasets/resources/urban-wup-2100.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-2100",
+      "group": "urban",
+      "codec": "urban-compact"
+    },
+    "urban-wup-backcast": {
+      "file": "urban-wup-backcast.bin",
+      "source": "datasets/resources/urban-wup-backcast.bin",
+      "format": "gzip-json",
+      "offline": "urban-wup-backcast",
+      "group": "urban"
+    },
+    "water-gloria": {
+      "file": "water-gloria.bin",
+      "source": "datasets/resources/water-gloria.bin",
+      "format": "gzip-json",
+      "offline": "water-gloria",
+      "group": "thematic"
+    },
+    "water-poyang-flood": {
+      "file": "water-poyang-flood.bin",
+      "source": "datasets/resources/water-poyang-flood.bin",
+      "format": "gzip-json",
+      "offline": "water-poyang-flood",
+      "group": "thematic"
+    },
+    "water-poyang": {
+      "file": "water-poyang.bin",
+      "source": "datasets/resources/water-poyang.bin",
+      "format": "gzip-json",
+      "offline": "water-poyang",
+      "group": "thematic"
+    },
+    "water-stations": {
+      "file": "water-stations.bin",
+      "source": "datasets/resources/water-stations.bin",
+      "format": "gzip-json",
+      "offline": "water-stations",
+      "group": "thematic"
+    },
+    "water-sync": {
+      "file": "water-sync.bin",
+      "source": "datasets/resources/water-sync.bin",
+      "format": "gzip-json",
+      "offline": "water-sync",
+      "group": "thematic"
+    },
+    "region-data": {
+      "file": "region-data/{block}.bin",
+      "format": "gzip-json",
+      "group": "regions",
+      "codec": "region-compact"
+    },
+    "fiscal": {
+      "file": "datasets/fiscal.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_fiscal"
+    }
+  },
+  "definitions": {
+    "knowledge-indicators": "datasets/definitions/knowledge-indicators.json",
+    "public-service-indicators": "datasets/definitions/public-service-indicators.json",
+    "transport-indicators": "datasets/definitions/transport-indicators.json",
+    "air-quality-indicators": "datasets/definitions/air-quality-indicators.json",
+    "monitoring-indicators": "datasets/definitions/monitoring-indicators.json",
+    "commuting-indicators": "datasets/definitions/commuting-indicators.json",
+    "freight-city-indicators": "datasets/definitions/freight-city-indicators.json",
+    "local-service-indicators": "datasets/definitions/local-service-indicators.json",
+    "urban-epochs": "datasets/definitions/urban-epochs.json",
+    "urban-wup-index": "datasets/definitions/urban-wup-index.json",
+    "freight-road-index": "datasets/definitions/freight-road-index.json",
+    "national-headlines": "datasets/definitions/national-headlines.json"
+  }
+}

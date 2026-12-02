@@ -1,0 +1,211 @@
+{
+  "sources": {
+    "longyan-yearbook-2024-1603": {
+      "title": "《龙岩统计年鉴 2024》",
+      "publisher": "龙岩市统计局",
+      "url": "https://lytjj.longyan.gov.cn/tjnj/2024/cn/html/1603.htm"
+    },
+    "longyan-yearbook-2025-1603": {
+      "title": "《龙岩统计年鉴 2025》",
+      "publisher": "龙岩市统计局",
+      "url": "https://lytjj.longyan.gov.cn/tjnj/2025/cn/html/1603.htm"
+    },
+    "longyan-yearbook-2025-0702": {
+      "title": "《龙岩统计年鉴 2025》",
+      "publisher": "龙岩市统计局",
+      "url": "https://lytjj.longyan.gov.cn/tjnj/2025/cn/html/0702.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 350802,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，新罗区",
+      "status": "published_actual",
+      "scope": "government_level",
+      "budgetRevenueWan": 230485,
+      "budgetExpenditureWan": 436684,
+      "note": "市本级含高新区，按原表同名区财政范围收录。"
+    },
+    {
+      "code": 350803,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，永定区",
+      "status": "published_actual",
+      "scope": "government_level",
+      "budgetRevenueWan": 115302,
+      "budgetExpenditureWan": 366666,
+      "note": "市本级含高新区，按原表同名区财政范围收录。"
+    },
+    {
+      "code": 350881,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，漳平市",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 111637,
+      "budgetExpenditureWan": 293683
+    },
+    {
+      "code": 350821,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，长汀县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 119481,
+      "budgetExpenditureWan": 452443
+    },
+    {
+      "code": 350823,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，上杭县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 378917,
+      "budgetExpenditureWan": 612772
+    },
+    {
+      "code": 350824,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，武平县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 93364,
+      "budgetExpenditureWan": 343021
+    },
+    {
+      "code": 350825,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03，连城县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 96625,
+      "budgetExpenditureWan": 307483
+    },
+    {
+      "code": 350800,
+      "year": 2023,
+      "source": "longyan-yearbook-2024-1603",
+      "locator": "表 16-03 表注，市本级含高新区",
+      "status": "published_actual",
+      "scope": "government_level",
+      "budgetRevenueWan": 581164,
+      "budgetExpenditureWan": 953773
+    },
+    {
+      "code": 350802,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，新罗区",
+      "status": "published_actual",
+      "scope": "government_level",
+      "budgetRevenueWan": 216757,
+      "budgetExpenditureWan": 454922,
+      "note": "市本级含高新区，按原表同名区财政范围收录。"
+    },
+    {
+      "code": 350803,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，永定区",
+      "status": "published_actual",
+      "scope": "government_level",
+      "budgetRevenueWan": 100112,
+      "budgetExpenditureWan": 399506,
+      "note": "市本级含高新区，按原表同名区财政范围收录。"
+    },
+    {
+      "code": 350881,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，漳平市",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 92807,
+      "budgetExpenditureWan": 313146
+    },
+    {
+      "code": 350821,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，长汀县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 123620,
+      "budgetExpenditureWan": 417610
+    },
+    {
+      "code": 350823,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，上杭县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 381885,
+      "budgetExpenditureWan": 607695
+    },
+    {
+      "code": 350824,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，武平县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 80041,
+      "budgetExpenditureWan": 355888
+    },
+    {
+      "code": 350825,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03，连城县",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 75599,
+      "budgetExpenditureWan": 341170
+    },
+    {
+      "code": 350800,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-1603",
+      "locator": "表 16-03 表注，市本级含高新区",
+      "status": "published_actual",
+      "scope": "government_level",
+      "budgetRevenueWan": 633275,
+      "budgetExpenditureWan": 972625
+    },
+    {
+      "code": 350800,
+      "year": 2023,
+      "source": "longyan-yearbook-2025-0702",
+      "locator": "表 7-2，全市",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 1726975,
+      "budgetExpenditureWan": 3766525,
+      "taxRevenueWan": 1095666,
+      "nonTaxRevenueWan": 631309,
+      "note": "税收收入按原表全部税收科目相加，税收与非税合计等于预算收入。"
+    },
+    {
+      "code": 350800,
+      "year": 2024,
+      "source": "longyan-yearbook-2025-0702",
+      "locator": "表 7-2，全市",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "budgetRevenueWan": 1704096,
+      "budgetExpenditureWan": 3862562,
+      "taxRevenueWan": 1042169,
+      "nonTaxRevenueWan": 661927,
+      "note": "税收收入按原表全部税收科目相加，税收与非税合计等于预算收入。"
+    }
+  ]
+}

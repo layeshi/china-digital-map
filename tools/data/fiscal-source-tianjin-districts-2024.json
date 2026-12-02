@@ -1,0 +1,159 @@
+{
+  "sources": {
+    "tianjin-ninghe-yearbook-2024": {
+      "title": "《宁河区统计年鉴 2024》",
+      "publisher": "天津市宁河区统计局",
+      "url": "https://www.tjnh.gov.cn/zwgk/sjfb/tjnj/202512/W020251218324218782184.pdf"
+    },
+    "tianjin-beichen-yearbook-2024": {
+      "title": "《北辰区统计年鉴》2024 年数据",
+      "publisher": "天津市北辰区统计局",
+      "url": "https://www.tjbc.gov.cn/zwgk/zfxxgk/xxgk_wbj/zjyq_xxgk_tjj/xxgk_fdzdgk_tjj/xxgk_tjxx_tjj/202512/P020251226358159249676.pdf"
+    },
+    "tianjin-nankai-yearbook-2024": {
+      "title": "《南开区统计年鉴 2024》",
+      "publisher": "天津市南开区统计局",
+      "url": "https://www.tjnk.gov.cn/NKQZF/ZWGK5712/zfxxgkqwbj/qtjj1/fdzdgknr20/tjxx20/202512/W020251203629492392680.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 120110,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 621600,
+      "taxRevenueWan": 414200,
+      "roundingWan": 100,
+      "taxGrowthPct": -4.0
+    },
+    {
+      "code": 120111,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 740800,
+      "taxRevenueWan": 506200,
+      "roundingWan": 100,
+      "taxGrowthPct": -6.3
+    },
+    {
+      "code": 120112,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 566800,
+      "taxRevenueWan": 333300,
+      "roundingWan": 100,
+      "taxGrowthPct": 2.6
+    },
+    {
+      "code": 120113,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 672900,
+      "taxRevenueWan": 424500,
+      "roundingWan": 100,
+      "taxGrowthPct": 4.5
+    },
+    {
+      "code": 120114,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 1083700,
+      "taxRevenueWan": 610400,
+      "roundingWan": 100,
+      "taxGrowthPct": 0.8,
+      "budgetExpenditureWan": 2151500
+    },
+    {
+      "code": 120115,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 387300,
+      "taxRevenueWan": 214200,
+      "roundingWan": 100,
+      "taxGrowthPct": 6.8,
+      "budgetExpenditureWan": 1276600
+    },
+    {
+      "code": 120117,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 329600,
+      "taxRevenueWan": 112000,
+      "roundingWan": 100,
+      "taxGrowthPct": 8.1,
+      "budgetExpenditureWan": 819000
+    },
+    {
+      "code": 120118,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 489400,
+      "taxRevenueWan": 285600,
+      "roundingWan": 100,
+      "taxGrowthPct": 4.1,
+      "budgetExpenditureWan": 1481500
+    },
+    {
+      "code": 120119,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-ninghe-yearbook-2024",
+      "locator": "农口九区国民经济主要指标，第 20–23 页；支出参照五区表第 16–17 页",
+      "budgetRevenueWan": 153900,
+      "taxRevenueWan": 95400,
+      "roundingWan": 100,
+      "taxGrowthPct": -2.7,
+      "budgetExpenditureWan": 742000
+    },
+    {
+      "code": 120113,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "tianjin-beichen-yearbook-2024",
+      "locator": "地方财政收入表，决算数列",
+      "budgetRevenueWan": 672935,
+      "taxRevenueWan": 424478,
+      "nonTaxRevenueWan": 248457
+    },
+    {
+      "code": 120104,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "tianjin-nankai-yearbook-2024",
+      "locator": "财政收入、支出情况，第 9–10 页",
+      "budgetRevenueWan": 434555,
+      "taxRevenueWan": 354810,
+      "roundingWan": 1,
+      "taxGrowthPct": 10.5,
+      "nonTaxRevenueWan": 79746,
+      "budgetExpenditureWan": 732457
+    }
+  ]
+}

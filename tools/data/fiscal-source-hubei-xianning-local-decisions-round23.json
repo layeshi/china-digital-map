@@ -1,0 +1,90 @@
+{
+  "sources": {
+    "xianning-jiayu24-final": {
+      "title": "嘉鱼县2024年政府决算",
+      "publisher": "嘉鱼县财政局",
+      "url": "http://www.jiayu.gov.cn/xxgk/xxgkmls/czzj_12210/zfjs_12212/202509/t20250924_4071293.shtml"
+    },
+    "xianning-chongyang24-final": {
+      "title": "2024年度崇阳县政府决算公开",
+      "publisher": "崇阳县财政局",
+      "url": "http://www.chongyang.gov.cn/xxgk/xxgkml/czzjxx/zfjs/202509/t20250904_4057659.shtml"
+    },
+    "xianning-tongshan24-final": {
+      "title": "2024年度总决算和2025年上半年预算执行情况报告",
+      "publisher": "通山县财政局",
+      "url": "http://www.tongshan.gov.cn/zc/xxgkml/czzxzc/czyjs/zfjs/202510/t20251016_4084087.shtml"
+    },
+    "xianning-chibi24-final": {
+      "title": "关于赤壁市2024年财政决算和2025年上半年财政预算执行情况的报告",
+      "publisher": "赤壁市财政局",
+      "url": "http://www.chibi.gov.cn/xxgk/xxgkml/czzj/zfys/202509/t20250916_4065426.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 421221,
+      "year": 2024,
+      "source": "xianning-jiayu24-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报告附表一，本级公共预算收支决算表，第10—11页",
+      "taxRevenueWan": 123521,
+      "taxRevenueMethod": "sum_of_published_local_tax_categories",
+      "note": "原表按征收部门列示。税额由全部税种决算值加总，另以税务部门130069万元扣除其非税6548万元复核。",
+      "budgetRevenueWan": 168380,
+      "nonTaxRevenueWan": 44859,
+      "budgetExpenditureWan": 382740
+    },
+    {
+      "code": 421223,
+      "year": 2024,
+      "source": "xianning-chongyang24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《崇阳县2024年政府决算报告及相关事项说明》全县一般公共预算收支",
+      "taxRevenueWan": 62664,
+      "taxGrowthPct": 9.3,
+      "budgetRevenueWan": 96858,
+      "nonTaxRevenueWan": 34194,
+      "budgetExpenditureWan": 513338
+    },
+    {
+      "code": 421224,
+      "year": 2024,
+      "source": "xianning-tongshan24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算报告第一部分全县一般公共预算",
+      "taxRevenueWan": 53385,
+      "taxGrowthPct": 13.2,
+      "budgetRevenueWan": 74051,
+      "nonTaxRevenueWan": 20666,
+      "budgetExpenditureWan": 449080
+    },
+    {
+      "code": 421281,
+      "year": 2024,
+      "source": "xianning-chibi24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件决算报告及附表1、2地方一般公共预算收支",
+      "taxRevenueWan": 197422,
+      "taxGrowthPct": 7.8,
+      "budgetRevenueWan": 260582,
+      "nonTaxRevenueWan": 63160,
+      "budgetExpenditureWan": 596981
+    },
+    {
+      "code": 421223,
+      "year": 2023,
+      "source": "xianning-chongyang24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告第一部分，明确列出的上年度收入分项",
+      "taxRevenueWan": 57324,
+      "budgetRevenueWan": 89640,
+      "nonTaxRevenueWan": 32316
+    }
+  ]
+}

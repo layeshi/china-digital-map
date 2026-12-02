@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "sichuan-round203-suining-yearbook2025-2024": {
+      "title": "遂宁统计年鉴2025",
+      "publisher": "遂宁市统计局",
+      "url": "https://www.suining.gov.cn/gongkai/show/77d0fa549bdcb9f300db7db63c368b07.html"
+    },
+    "sichuan-round203-chuanshan-2023": {
+      "title": "船山区2023年财政决算公开",
+      "publisher": "船山区财政局",
+      "url": "https://www.chuanshan.gov.cn/gongkai/show/3320205519255065cc0e4eedc00feb46.html"
+    },
+    "sichuan-round203-chuanshan-2024": {
+      "title": "船山区2024年财政决算公开",
+      "publisher": "船山区财政局",
+      "url": "https://www.chuanshan.gov.cn/gongkai/show/8e317f5ad2a263b6be2c1e76f3db6cce.html"
+    },
+    "sichuan-round203-anju-2023": {
+      "title": "安居区2023年财政决算公开",
+      "publisher": "安居区财政局",
+      "url": "https://www.scanju.gov.cn/gongkai/show/b1c9228372997b6eba1c9f879be98be3.html"
+    },
+    "sichuan-round203-anju-2024": {
+      "title": "安居区2024年财政决算公开",
+      "publisher": "安居区财政局",
+      "url": "https://www.scanju.gov.cn/gongkai/show/4d5b5c46981fed67bb1c4af4d645a479.html"
+    },
+    "sichuan-round203-pengxi-2023": {
+      "title": "蓬溪县2023年财政决算公开",
+      "publisher": "蓬溪县财政局",
+      "url": "https://www.pengxi.gov.cn/gongkai/show/df6f7a6da0ecf20b76edcf6b4315840f.html"
+    },
+    "sichuan-round203-pengxi-2024": {
+      "title": "蓬溪县2024年财政决算公开",
+      "publisher": "蓬溪县财政局",
+      "url": "https://www.pengxi.gov.cn/gongkai/show/9e0ccd3a1d088f649ac338e8d26b1669.html"
+    },
+    "sichuan-round203-pengxi-2025": {
+      "title": "蓬溪县2025年财政决算公开",
+      "publisher": "蓬溪县财政局",
+      "url": "https://www.pengxi.gov.cn/gongkai/show/b21d3c2b8cd60639c6378e6ba86c4649.html"
+    },
+    "sichuan-round203-daying-2023": {
+      "title": "大英县2023年财政决算公开",
+      "publisher": "大英县财政局",
+      "url": "https://www.daying.gov.cn/gongkai/show/72fb338360566af9f7696d15edae7de9.html"
+    },
+    "sichuan-round203-daying-2024": {
+      "title": "大英县2024年财政决算公开",
+      "publisher": "大英县财政局",
+      "url": "https://www.daying.gov.cn/gongkai/show/de98c4fb4ac6d0380b3d7383663548bb.html"
+    },
+    "sichuan-round203-shehong-2024": {
+      "title": "射洪市2024年财政决算公开",
+      "publisher": "射洪市财政局",
+      "url": "https://www.shehong.gov.cn/gongkai/show/b89c3a023b37df3937e5074138581739.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 510903,
+      "year": 2024,
+      "source": "sichuan-round203-suining-yearbook2025-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "年鉴表5-1、5-2印刷页129、130（PDF第149、150页）",
+      "note": "年鉴明确船山区含区直属及三个园区，采用同表全辖收支；区财政决算另录。",
+      "budgetRevenueWan": 231746,
+      "taxRevenueWan": 126122,
+      "nonTaxRevenueWan": 105624,
+      "budgetExpenditureWan": 729649
+    },
+    {
+      "code": 510903,
+      "year": 2023,
+      "source": "sichuan-round203-chuanshan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿附件2 D5、D21、D30及附件4第5行",
+      "note": "按区财政决算收支；三个园区财政单列。2023年取当年原表。",
+      "budgetRevenueWan": 48635,
+      "taxRevenueWan": 25473,
+      "nonTaxRevenueWan": 23162,
+      "budgetExpenditureWan": 280528
+    },
+    {
+      "code": 510903,
+      "year": 2024,
+      "source": "sichuan-round203-chuanshan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算工作簿附件2 D5、D21、D30及附件4第5行",
+      "note": "按区财政决算收支；三个园区财政单列。2023年取当年原表。",
+      "budgetRevenueWan": 45069,
+      "taxRevenueWan": 28456,
+      "nonTaxRevenueWan": 16613,
+      "budgetExpenditureWan": 356808
+    },
+    {
+      "code": 510904,
+      "year": 2023,
+      "source": "sichuan-round203-anju-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算压缩包附件2、4",
+      "note": "全区一般公共预算，区本级平衡表金额相同。",
+      "budgetRevenueWan": 125716,
+      "taxRevenueWan": 75469,
+      "nonTaxRevenueWan": 50247,
+      "budgetExpenditureWan": 439110
+    },
+    {
+      "code": 510904,
+      "year": 2024,
+      "source": "sichuan-round203-anju-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算压缩包附件2、4",
+      "note": "全区一般公共预算，区本级平衡表金额相同。",
+      "budgetRevenueWan": 100267,
+      "taxRevenueWan": 70008,
+      "nonTaxRevenueWan": 30259,
+      "budgetExpenditureWan": 453706
+    },
+    {
+      "code": 510921,
+      "year": 2023,
+      "source": "sichuan-round203-pengxi-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算工作簿本地区一般收入 D5、D22、D30及本地区一般平衡第5行",
+      "note": "全部采用全县实际决算；县本级收入和支出与全县值相同。",
+      "budgetRevenueWan": 81275,
+      "taxRevenueWan": 46839,
+      "nonTaxRevenueWan": 34436,
+      "budgetExpenditureWan": 427541
+    },
+    {
+      "code": 510921,
+      "year": 2024,
+      "source": "sichuan-round203-pengxi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算工作簿本地区一般收入 D5、D22、D30及本地区一般平衡第5行",
+      "note": "全部采用全县实际决算；县本级收入和支出与全县值相同。",
+      "budgetRevenueWan": 69699,
+      "taxRevenueWan": 35188,
+      "nonTaxRevenueWan": 34511,
+      "budgetExpenditureWan": 450022
+    },
+    {
+      "code": 510921,
+      "year": 2025,
+      "source": "sichuan-round203-pengxi-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算工作簿本地区一般收入 D5、D22、D30及本地区一般平衡第5行",
+      "note": "全部采用全县实际决算；县本级收入和支出与全县值相同。",
+      "budgetRevenueWan": 71516,
+      "taxRevenueWan": 36990,
+      "nonTaxRevenueWan": 34526,
+      "budgetExpenditureWan": 425498
+    },
+    {
+      "code": 510923,
+      "year": 2023,
+      "source": "sichuan-round203-daying-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算压缩包工作簿附件2 D4、D21、D31及附件3支出合计",
+      "note": "按全县一般公共预算决算。",
+      "budgetRevenueWan": 100169,
+      "taxRevenueWan": 43809,
+      "nonTaxRevenueWan": 56360,
+      "budgetExpenditureWan": 315887
+    },
+    {
+      "code": 510923,
+      "year": 2024,
+      "source": "sichuan-round203-daying-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算压缩包工作簿附件2 D4、D21、D31及附件3支出合计",
+      "note": "按全县一般公共预算决算。",
+      "budgetRevenueWan": 80144,
+      "taxRevenueWan": 36916,
+      "nonTaxRevenueWan": 43228,
+      "budgetExpenditureWan": 320949
+    },
+    {
+      "code": 510981,
+      "year": 2024,
+      "source": "sichuan-round203-shehong-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算公开报表附件1、2、3",
+      "note": "全市一般公共预算决算，市级表的四项合计与全市一致。",
+      "budgetRevenueWan": 343696,
+      "taxRevenueWan": 114899,
+      "nonTaxRevenueWan": 228797,
+      "budgetExpenditureWan": 707602
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "sources": {
+    "qingyang-xifeng-round28": {
+      "title": "西峰年鉴2025",
+      "publisher": "甘肃省地方史志办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/qys_306/xfnj/202602/P020260205430208802605.pdf"
+    },
+    "qingyang-qingcheng24-round28": {
+      "title": "庆城县2024年政府决算公开情况及说明",
+      "publisher": "庆城县财政局",
+      "url": "https://www.chinaqingcheng.gov.cn/zwgk/xxgkml/ysjs/czysjs/content_109274"
+    },
+    "qingyang-huanxian24-round28": {
+      "title": "2024年环县政府决算公开",
+      "publisher": "环县财政局",
+      "url": "https://www.huanxian.gov.cn/zwgk/fdzdgknr/ysjs/xjczyjshsgjfszxx/content_35866"
+    },
+    "qingyang-heshui24-round28": {
+      "title": "2024年合水县财政决算公开",
+      "publisher": "合水县财政局",
+      "url": "https://www.hsxzf.gov.cn/xxgk/fdzdgknr/czgk/jsgk__xxgk/fdzdgknr/czgk/jsgk/content_26212"
+    },
+    "qingyang-zhengning24-round28": {
+      "title": "2024年正宁县政府决算公开",
+      "publisher": "正宁县财政局",
+      "url": "https://www.zninfo.gov.cn/zwgk/fdzdgknr/czzj/xjczyshsgjf/content_55668"
+    },
+    "qingyang-ningxian-round28": {
+      "title": "宁县年鉴2025",
+      "publisher": "甘肃省地方史志办公室",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/qys_306/nxnj/202510/P020251024439512339867.pdf"
+    },
+    "qingyang-zhenyuan24-round28": {
+      "title": "镇原县2024年度决算公开",
+      "publisher": "镇原县财政局",
+      "url": "https://www.gszy.gov.cn/xxgk/fdzdgknr/ysjy/xjczysjshsgjf/xjysjy2024/content_41060"
+    }
+  },
+  "rows": [
+    {
+      "code": 621002,
+      "year": 2024,
+      "source": "qingyang-xifeng-round28",
+      "locator": "县情概览经济社会发展【财税】，印刷第43页",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 106000,
+      "taxRevenueWan": 88000,
+      "nonTaxRevenueWan": 18000,
+      "roundingWan": 1000,
+      "taxGrowthPct": 3.9,
+      "note": "采用原文区级税收8.8亿元，保留年鉴公布的0.1亿元精度。"
+    },
+    {
+      "code": 621021,
+      "year": 2024,
+      "source": "qingyang-qingcheng24-round28",
+      "locator": "附件1财政收支和附件7一般公共预算收入决算表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 55913,
+      "taxRevenueWan": 29662,
+      "nonTaxRevenueWan": 26251,
+      "budgetExpenditureWan": 258296
+    },
+    {
+      "code": 621021,
+      "year": 2023,
+      "source": "qingyang-qingcheng24-round28",
+      "locator": "附件7一般公共预算收入决算表，2023年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48150,
+      "taxRevenueWan": 29449,
+      "nonTaxRevenueWan": 18701
+    },
+    {
+      "code": 621022,
+      "year": 2024,
+      "source": "qingyang-huanxian24-round28",
+      "locator": "2024年环县一般公共预算收入决算表、支出决算功能分类明细表本年合计",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 73153,
+      "taxRevenueWan": 42435,
+      "nonTaxRevenueWan": 30718,
+      "budgetExpenditureWan": 570720,
+      "note": "年鉴税务篇另列税务部门组织的一般公共预算收入51188万元及税收42894万元；采用财政决算完整收入口径。"
+    },
+    {
+      "code": 621024,
+      "year": 2024,
+      "source": "qingyang-heshui24-round28",
+      "locator": "附件1决算报告第一部分及附件4、7决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 33970,
+      "taxRevenueWan": 16802,
+      "nonTaxRevenueWan": 17168,
+      "budgetExpenditureWan": 232460,
+      "taxGrowthPct": 29.45,
+      "note": "收支及收入分项在所刊精度内与县统计公报相符。"
+    },
+    {
+      "code": 621024,
+      "year": 2023,
+      "source": "qingyang-heshui24-round28",
+      "locator": "附件1决算报告第一部分，报告直接列出的上年决算比较值",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 25317,
+      "taxRevenueWan": 12980,
+      "nonTaxRevenueWan": 12337,
+      "budgetExpenditureWan": 218398
+    },
+    {
+      "code": 621025,
+      "year": 2024,
+      "source": "qingyang-zhengning24-round28",
+      "locator": "附件3和附件5一般公共预算收入和支出决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 30093,
+      "taxRevenueWan": 23606,
+      "nonTaxRevenueWan": 6487,
+      "budgetExpenditureWan": 211503,
+      "taxGrowthPct": 1.82
+    },
+    {
+      "code": 621026,
+      "year": 2024,
+      "source": "qingyang-ningxian-round28",
+      "locator": "年鉴财政篇宁县财政局所列一般公共预算收支决算及附录统计公报，2024年列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 64766,
+      "taxRevenueWan": 16037,
+      "nonTaxRevenueWan": 48729,
+      "budgetExpenditureWan": 364123,
+      "taxGrowthPct": 5.91
+    },
+    {
+      "code": 621027,
+      "year": 2024,
+      "source": "qingyang-zhenyuan24-round28",
+      "locator": "附件6、7一般公共预算收入、支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35085,
+      "taxRevenueWan": 14130,
+      "nonTaxRevenueWan": 20955,
+      "budgetExpenditureWan": 506710,
+      "note": "采用县财政局决算。县年鉴较早年度统计收支为33900和506680万元。"
+    }
+  ]
+}

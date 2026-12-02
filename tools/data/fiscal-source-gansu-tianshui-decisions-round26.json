@@ -1,0 +1,62 @@
+{
+  "sources": {
+    "gansu-maiji-fiscal-final-2024": {
+      "title": "天水市麦积区2024年财政决算公开目录",
+      "publisher": "麦积区财政局",
+      "url": "https://www.maiji.gov.cn/info/19252/565332.htm"
+    },
+    "gansu-qinan-fiscal-execution-2024": {
+      "title": "关于2024年秦安县预算执行情况和2025年预算编制情况的报告",
+      "publisher": "秦安县财政局",
+      "url": "https://www.qinan.gov.cn/info/10892/1257692.htm"
+    },
+    "gansu-zhangjiachuan-fiscal-final-2024": {
+      "title": "2024年张家川县财政决算公开目录",
+      "publisher": "张家川回族自治县财政局",
+      "url": "https://www.zjc.gov.cn/info/1691/1263072.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 620503,
+      "year": 2024,
+      "source": "gansu-maiji-fiscal-final-2024",
+      "locator": "全区收支决算说明；收入附表1-1 C5、C21、C28、E5，支出附表1-2 D5",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 63296,
+      "taxRevenueWan": 49598,
+      "nonTaxRevenueWan": 13698,
+      "budgetExpenditureWan": 459092,
+      "taxGrowthPct": 8.09
+    },
+    {
+      "code": 620522,
+      "year": 2024,
+      "source": "gansu-qinan-fiscal-execution-2024",
+      "locator": "报告第一部分（一）全年完成数，附表一2024年收入执行统计表和附表二支出执行统计表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 26627,
+      "taxRevenueWan": 9717,
+      "nonTaxRevenueWan": 16910,
+      "budgetExpenditureWan": 378383,
+      "taxGrowthPct": -15.24,
+      "note": "收入表将同一全年收入合计标为县本级；其余数值与报告全县收支及省内分县附录四舍五入数一致。"
+    },
+    {
+      "code": 620525,
+      "year": 2024,
+      "source": "gansu-zhangjiachuan-fiscal-final-2024",
+      "locator": "县级一般公共预算收入决算说明第1页，财政决算报告第1至2页和财政收入稳步增长节",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 20015,
+      "taxRevenueWan": 10403,
+      "nonTaxRevenueWan": 9612,
+      "budgetExpenditureWan": 357369,
+      "taxGrowthPct": 9.75,
+      "note": "财政决算报告按县级总账反映全县财政收支，直接披露本地税收和非税科目。"
+    }
+  ]
+}

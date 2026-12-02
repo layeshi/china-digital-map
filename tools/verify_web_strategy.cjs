@@ -152,6 +152,37 @@ async function datasets(page) {
   assert.match(await page.locator('#public-service-content').innerText(),/86,062/);
 }
 
+async function legacyCountyLink(page,url) {
+  // Captured with sharedViewURL() on the pre-migration atlas.
+  const link='#map=1&level=county&scope=330000&layer=incomeAll2024&publicServiceFocus=330105&region=330000&at=756.845%2C475.964%2C52.5724&panel=publicServices';
+  await page.goto('about:blank');
+  await ready(page,url+link);
+  await page.waitForFunction(()=>layer==='incomeAll2024' && getRegion(330105)?.metrics.incomeAll2024===86062);
+  await page.locator('#public-service-indicator').waitFor();
+  assert.equal(await page.locator('#public-service-indicator').inputValue(),'incomeAll2024');
+  const county=page.locator('[data-public-service-region="330105"]');
+  assert.equal(await county.getAttribute('aria-pressed'),'true');
+  await county.click();
+  await page.locator('#public-service-content').getByText(/86,062/).first().waitFor();
+  await page.keyboard.press('Escape');
+}
+
+async function registeredFiscal(page,url) {
+  await ready(page,url);
+  const key='ds_fiscal_taxRevenueWan_2024_government_level';
+  await theme(page,key);
+  await hash(page,'level','county');
+  await search(page,'迎江区');
+  const source=page.locator(`[data-metric-source="${key}"][data-metric-region="340802"]`);
+  await page.waitForFunction(key => getRegion(340802)?.metrics[key] === 216027,key);
+  assert.match(await source.locator('..').innerText(),/216,027/);
+  await source.click();
+  const panel=page.locator('#indicator-source[open]');
+  assert.match(await panel.innerText(),/安庆统计年鉴2025/);
+  assert.match(await panel.innerText(),/迎江区列/);
+  await page.keyboard.press('Escape');
+}
+
 async function missingHex(page,url) {
   await ready(page,url);
   await page.locator('[data-layer="hex"]').click();
@@ -211,6 +242,8 @@ async function measure(browser,url) {
     await strategy(desktop,base);
     await metricsAndSharing(desktop);
     await datasets(desktop);
+    await legacyCountyLink(desktop,base);
+    await registeredFiscal(desktop,base);
     await missingHex(desktop,base);
     assert.deepEqual(errors,[]);
     await desktop.close();
@@ -221,6 +254,8 @@ async function measure(browser,url) {
     const offline=await browser.newPage({viewport:{width:1440,height:900}});
     await offline.route(/^https?:/,route=>route.abort());
     await strategy(offline,pathToFileURL(offlinePath).href);
+    await legacyCountyLink(offline,pathToFileURL(offlinePath).href);
+    await registeredFiscal(offline,pathToFileURL(offlinePath).href);
     await offline.close();
     if (baseline) {
       const samples=[[],[]];

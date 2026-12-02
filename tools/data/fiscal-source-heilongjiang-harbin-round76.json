@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round76-daoli": {
+      "title": "2024年道里区财政决算",
+      "publisher": "哈尔滨市道里区财政局",
+      "url": "http://hrbdl.gov.cn/hebdlq/col42/202510/c01_1086120.shtml"
+    },
+    "heilongjiang-round76-hulan": {
+      "title": "2024年哈尔滨市呼兰区政府决算公开",
+      "publisher": "哈尔滨市呼兰区财政局",
+      "url": "https://www.hulan.gov.cn/hebhlq/zfjsgk/202509/c01_1079110.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230102,
+      "year": 2024,
+      "source": "heilongjiang-round76-daoli",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3收入PDF第20–21页、2.4支出第22–23页，决算数列",
+      "budgetRevenueWan": 232138,
+      "taxRevenueWan": 200557,
+      "nonTaxRevenueWan": 31581,
+      "budgetExpenditureWan": 462551,
+      "note": "政府决算区财政范围；支出功能分类表标为区本级。"
+    },
+    {
+      "code": 230111,
+      "year": 2024,
+      "source": "heilongjiang-round76-hulan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政决算表2.3收入PDF第13页、2.4支出第14页，决算数列",
+      "budgetRevenueWan": 25034,
+      "taxRevenueWan": 12908,
+      "nonTaxRevenueWan": 12126,
+      "budgetExpenditureWan": 425421,
+      "note": "区政府财政决算公布范围；哈尔滨新区江北一体发展区涉及呼兰区利民区域，本条不擅自叠加新区财政数据。"
+    }
+  ]
+}

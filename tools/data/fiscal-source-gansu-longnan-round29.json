@@ -1,0 +1,281 @@
+{
+  "sources": {
+    "longnan-city-2024-final": {
+      "title": "2024年全市及市级决算公开目录",
+      "publisher": "陇南市财政局",
+      "url": "https://www.longnan.gov.cn/zfxxgk/public/4455693/148061506.html"
+    },
+    "longnan-wudu-2024-final": {
+      "title": "陇南市武都区2024年区级财政决算公开目录",
+      "publisher": "武都区财政局",
+      "url": "https://www.gslnwd.gov.cn/zfxxgk/public/32128564/148056646.html"
+    },
+    "longnan-chengxian-2024-final": {
+      "title": "成县人民政府2024年财政总决算公开",
+      "publisher": "成县财政局",
+      "url": "https://www.gscx.gov.cn/zfxxgk/public/32128278/148062523.html"
+    },
+    "longnan-wenxian-2024-final": {
+      "title": "2024年文县县级政府决算公开",
+      "publisher": "文县财政局",
+      "url": "https://www.lnwx.gov.cn/zfxxgk/public/32129968/148058731.html"
+    },
+    "longnan-dangchang-2024-final": {
+      "title": "宕昌县2024年政府决算公开目录",
+      "publisher": "宕昌县财政局",
+      "url": "https://www.tanchang.gov.cn/zfxxgk/public/32128972/148073350.html"
+    },
+    "longnan-kangxian-2024-final": {
+      "title": "2024年县级决算公开目录",
+      "publisher": "康县财政局",
+      "url": "https://www.gskx.gov.cn/zfxxgk/public/32128038/148070062.html"
+    },
+    "longnan-xihe-2024-final": {
+      "title": "西和县2024年县级财政决算公开目录",
+      "publisher": "西和县财政局",
+      "url": "https://www.xihe.gov.cn/zfxxgk/public/5664072/148069894.html"
+    },
+    "longnan-lixian-2024-final": {
+      "title": "礼县2024年财政决算草案和2025年上半年财政预算执行情况的报告",
+      "publisher": "礼县财政局",
+      "url": "https://www.gslx.gov.cn/zfxxgk/public/32129652/148064044.html"
+    },
+    "longnan-lixian-2025-final": {
+      "title": "关于礼县2025年财政决算（草案）和2026年上半年财政预算执行情况的报告",
+      "publisher": "礼县财政局",
+      "url": "https://www.longnan.gov.cn/zfxxgk/public/content/148205650"
+    },
+    "longnan-huixian-2024-final": {
+      "title": "2024年徽县财政决算公开目录",
+      "publisher": "徽县财政局",
+      "url": "https://www.gshxzf.gov.cn/zfxxgk/public/32129284/148068706.html"
+    },
+    "longnan-huixian-2025-final": {
+      "title": "2025年徽县财政决算公开目录",
+      "publisher": "徽县财政局",
+      "url": "https://www.gshxzf.gov.cn/zfxxgk/public/32129284/148195357.html"
+    },
+    "longnan-liangdang-2024-final": {
+      "title": "两当县2024年政府决算公开目录",
+      "publisher": "两当县财政局",
+      "url": "https://www.ldxzf.gov.cn/zfxxgk/public/4663977/148071484.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 621200,
+      "year": 2024,
+      "source": "longnan-city-2024-final",
+      "locator": "第1项全市一般公共预算收入决算表及第5项全市一般公共预算支出决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 326855,
+      "taxRevenueWan": 201133,
+      "nonTaxRevenueWan": 125722,
+      "budgetExpenditureWan": 3474683,
+      "taxGrowthPct": 5.32
+    },
+    {
+      "code": 621200,
+      "year": 2024,
+      "source": "longnan-city-2024-final",
+      "locator": "第3项市级一般公共预算收入决算表及第7项市级一般公共预算支出决算表",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 46116,
+      "taxRevenueWan": 9753,
+      "nonTaxRevenueWan": 36363,
+      "budgetExpenditureWan": 446856,
+      "taxGrowthPct": 0.38
+    },
+    {
+      "code": 621202,
+      "year": 2024,
+      "source": "longnan-wudu-2024-final",
+      "locator": "第2项《2024年总决算公开表格》表一、表二；第1项全区决算报告第一部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 62072,
+      "taxRevenueWan": 43211,
+      "nonTaxRevenueWan": 18861,
+      "budgetExpenditureWan": 567375,
+      "taxGrowthPct": 1.98,
+      "note": "收入合计与市决算分区表及区统计公报同口径。使用区决算表的税收科目。"
+    },
+    {
+      "code": 621221,
+      "year": 2024,
+      "source": "longnan-chengxian-2024-final",
+      "locator": "2024年财政总决算公开套表的一般公共预算收入和支出决算表，本年决算列；决算报告第一部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48816,
+      "taxRevenueWan": 35585,
+      "nonTaxRevenueWan": 13231,
+      "budgetExpenditureWan": 302161
+    },
+    {
+      "code": 621221,
+      "year": 2023,
+      "source": "longnan-chengxian-2024-final",
+      "locator": "2024年财政总决算公开套表的一般公共预算收入和支出决算表，上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 48369,
+      "taxRevenueWan": 32464,
+      "nonTaxRevenueWan": 15905,
+      "budgetExpenditureWan": 312723
+    },
+    {
+      "code": 621222,
+      "year": 2024,
+      "source": "longnan-wenxian-2024-final",
+      "locator": "政府决算公开总表附表1-1、附表1-2，本年决算列及收入和支出说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 18502,
+      "taxRevenueWan": 14363,
+      "nonTaxRevenueWan": 4139,
+      "budgetExpenditureWan": 286498,
+      "note": "决算收入为18502万元。县年鉴的统计公报为1.85亿元、税收1.45亿元，财政篇另载不同阶段数。"
+    },
+    {
+      "code": 621222,
+      "year": 2023,
+      "source": "longnan-wenxian-2024-final",
+      "locator": "政府决算公开总表附表1-1、附表1-2，上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 24016,
+      "taxRevenueWan": 19414,
+      "nonTaxRevenueWan": 4602,
+      "budgetExpenditureWan": 303576
+    },
+    {
+      "code": 621223,
+      "year": 2024,
+      "source": "longnan-dangchang-2024-final",
+      "locator": "第2项政府决算公开表附表1-1、附表1-2及第4、5项收入支出说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 20860,
+      "taxRevenueWan": 10417,
+      "nonTaxRevenueWan": 10443,
+      "budgetExpenditureWan": 356560,
+      "taxGrowthPct": 14.41,
+      "note": "县年鉴财政篇的税收曾列10453万元，采用财政决算原表。"
+    },
+    {
+      "code": 621224,
+      "year": 2024,
+      "source": "longnan-kangxian-2024-final",
+      "locator": "附件1决算总表中的L01收入决算、L02支出决算，及全县财政决算报告第一部分",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 13362,
+      "taxRevenueWan": 7671,
+      "nonTaxRevenueWan": 5691,
+      "budgetExpenditureWan": 241342
+    },
+    {
+      "code": 621225,
+      "year": 2024,
+      "source": "longnan-xihe-2024-final",
+      "locator": "第3项一般公共预算收入决算表、第4项一般公共预算支出决算表，本年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 28000,
+      "taxRevenueWan": 15870,
+      "nonTaxRevenueWan": 12130,
+      "budgetExpenditureWan": 407813,
+      "note": "市决算分县区表与次年决算对照列均核实收入28000万元。县年鉴财政篇的收入多1万元，支出少10万元。"
+    },
+    {
+      "code": 621225,
+      "year": 2023,
+      "source": "longnan-xihe-2024-final",
+      "locator": "第3项一般公共预算收入决算表、第4项一般公共预算支出决算表，上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 26104,
+      "taxRevenueWan": 14452,
+      "nonTaxRevenueWan": 11652,
+      "budgetExpenditureWan": 409473
+    },
+    {
+      "code": 621226,
+      "year": 2024,
+      "source": "longnan-lixian-2024-final",
+      "locator": "第2项一般公共预算收入决算表、第4项一般公共预算支出决算表，本年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 35340,
+      "taxRevenueWan": 24152,
+      "nonTaxRevenueWan": 11188,
+      "budgetExpenditureWan": 472195,
+      "note": "2024年说明与决算表对税收、非税各有1万元尾差，采用当年和次年表均列示的值。"
+    },
+    {
+      "code": 621226,
+      "year": 2023,
+      "source": "longnan-lixian-2024-final",
+      "locator": "第2项一般公共预算收入决算表、第4项一般公共预算支出决算表，上年决算列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 29732,
+      "taxRevenueWan": 19262,
+      "nonTaxRevenueWan": 10470,
+      "budgetExpenditureWan": 498766
+    },
+    {
+      "code": 621226,
+      "year": 2025,
+      "source": "longnan-lixian-2025-final",
+      "locator": "第2项一般公共预算收入决算表、第4项一般公共预算支出决算表，本年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 56041,
+      "taxRevenueWan": 27585,
+      "nonTaxRevenueWan": 28456,
+      "budgetExpenditureWan": 488506,
+      "taxGrowthPct": 14.21
+    },
+    {
+      "code": 621227,
+      "year": 2024,
+      "source": "longnan-huixian-2024-final",
+      "locator": "附件三徽县政府决算公开表第1、4张表，本年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 47587,
+      "taxRevenueWan": 37110,
+      "nonTaxRevenueWan": 10477,
+      "budgetExpenditureWan": 263506
+    },
+    {
+      "code": 621227,
+      "year": 2025,
+      "source": "longnan-huixian-2025-final",
+      "locator": "附件三徽县政府决算公开表第1、4张表，本年决算数列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 51296,
+      "taxRevenueWan": 40382,
+      "nonTaxRevenueWan": 10914,
+      "budgetExpenditureWan": 247076
+    },
+    {
+      "code": 621228,
+      "year": 2024,
+      "source": "longnan-liangdang-2024-final",
+      "locator": "第7项附表PDF第7页，两当县2024年财政收入决算表分级次的县级列；第3-1项收支决算说明",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 6200,
+      "taxRevenueWan": 3002,
+      "nonTaxRevenueWan": 3198,
+      "budgetExpenditureWan": 130377,
+      "note": "税费入库全口径税收7197万元，按财政级次选择县级税收3002万元。"
+    }
+  ]
+}

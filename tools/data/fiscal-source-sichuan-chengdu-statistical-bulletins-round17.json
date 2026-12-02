@@ -1,0 +1,62 @@
+{
+  "sources": {
+    "chengdu-longquanyi-2024-statistical-bulletin": {
+      "title": "龙泉驿区2024年国民经济和社会发展统计公报",
+      "publisher": "龙泉驿区统计局",
+      "url": "https://www.longquanyi.gov.cn/gkml/uploadfiles/1607625546567626774/13779598831769354242024%E5%B9%B4%E6%88%90%E9%83%BD%E5%B8%82%E9%BE%99%E6%B3%89%E9%A9%BF%E5%8C%BA%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf"
+    },
+    "chengdu-pidu-2024-statistical-bulletin": {
+      "title": "郫都区2024年国民经济和社会发展统计公报",
+      "publisher": "郫都区统计局",
+      "url": "https://www.pidu.gov.cn/gkml/uploadfiles/1607625547167412242/14780643288075468802024%E5%B9%B4%E6%88%90%E9%83%BD%E5%B8%82%E9%83%AB%E9%83%BD%E5%8C%BA%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf"
+    },
+    "chengdu-dayi-2024-statistical-bulletin": {
+      "title": "大邑县2024年国民经济和社会发展统计公报",
+      "publisher": "大邑县统计局",
+      "url": "https://www.day.gov.cn/day/c138388/2025-07/18/eb2058f467ed4db8b29c914e622b9d0a/files/c0f9ca3f63684edc9d3db0e70bf56ad5.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 510112,
+      "year": 2024,
+      "source": "chengdu-longquanyi-2024-statistical-bulletin",
+      "locator": "公报第2页“（二）财政税收”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 1086000,
+      "taxRevenueWan": 591000,
+      "budgetExpenditureWan": 1447000,
+      "note": "保留统计公报原始金额精度。地方预算收支与四川省年鉴同区县四舍五入后对应金额一致。"
+    },
+    {
+      "code": 510117,
+      "year": 2024,
+      "source": "chengdu-pidu-2024-statistical-bulletin",
+      "locator": "第八节“财政、金融、保险”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 643000,
+      "taxRevenueWan": 396000,
+      "budgetExpenditureWan": 883000,
+      "note": "保留统计公报原始金额精度。地方预算收支与四川省年鉴同区县四舍五入后对应金额一致。",
+      "taxGrowthPct": -6.9
+    },
+    {
+      "code": 510129,
+      "year": 2024,
+      "source": "chengdu-dayi-2024-statistical-bulletin",
+      "locator": "第一节分项“（三）财政税收”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 100,
+      "budgetRevenueWan": 255400,
+      "taxRevenueWan": 119100,
+      "budgetExpenditureWan": 533000,
+      "note": "保留统计公报原始金额精度。地方预算收支与四川省年鉴同区县四舍五入后对应金额一致。",
+      "taxGrowthPct": 2.2
+    }
+  ]
+}

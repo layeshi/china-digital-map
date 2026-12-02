@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round110-huma2024": {
+      "title": "2024年呼玛县政府决算公开",
+      "publisher": "呼玛县财政局",
+      "url": "https://www.huma.gov.cn/huma/c100696/202509/c13_319032.shtml"
+    },
+    "heilongjiang-round110-huma2025": {
+      "title": "2025年呼玛县政府决算公开",
+      "publisher": "呼玛县财政局",
+      "url": "https://www.huma.gov.cn/huma/c100696/202609/c13_345344.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 232721,
+      "year": 2024,
+      "source": "heilongjiang-round110-huma2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3 PDF第15–16页、2.4第16–17页，决算数列",
+      "budgetRevenueWan": 19257,
+      "taxRevenueWan": 4120,
+      "nonTaxRevenueWan": 15137,
+      "budgetExpenditureWan": 190903,
+      "note": "同年收入、税收、非税及支出与同一政府决算报告一致；按县政府财政范围保守收录。"
+    },
+    {
+      "code": 232721,
+      "year": 2025,
+      "source": "heilongjiang-round110-huma2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3 PDF第15–16页、2.4第16–17页，决算数列",
+      "budgetRevenueWan": 21471,
+      "taxRevenueWan": 5811,
+      "nonTaxRevenueWan": 15660,
+      "budgetExpenditureWan": 222014,
+      "note": "同年收入、税收、非税及支出与同一政府决算报告一致；按县政府财政范围保守收录。"
+    }
+  ]
+}

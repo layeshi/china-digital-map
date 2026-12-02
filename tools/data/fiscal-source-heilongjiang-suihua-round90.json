@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "heilongjiang-round90-anda": {
+      "title": "2024年安达市政府财政决算公开",
+      "publisher": "安达市人民政府",
+      "url": "https://www.hlanda.gov.cn/ad/c100052/202511/c12_220785.shtml"
+    },
+    "heilongjiang-round90-hailun": {
+      "title": "2024年海伦市政府财政决算公开",
+      "publisher": "海伦市人民政府",
+      "url": "https://www.hailun.gov.cn/hl/c100406/202510/c12_219214.shtml"
+    },
+    "heilongjiang-round90-mingshui": {
+      "title": "2024年明水县政府财政决算公开",
+      "publisher": "明水县人民政府",
+      "url": "https://www.mingshui.gov.cn/ms/zfyjsgk/202509/c12_216658.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231281,
+      "year": 2024,
+      "source": "heilongjiang-round90-anda",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件表2.3、2.4，决算数列，PDF第20、21页",
+      "budgetRevenueWan": 166142,
+      "taxRevenueWan": 45303,
+      "nonTaxRevenueWan": 120839,
+      "budgetExpenditureWan": 549281,
+      "note": "按市政府公布财政范围保守收录。"
+    },
+    {
+      "code": 231283,
+      "year": 2024,
+      "source": "heilongjiang-round90-hailun",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件表2.3 PDF第18–19页、表2.4第20页，决算数列",
+      "budgetRevenueWan": 67652,
+      "taxRevenueWan": 21660,
+      "nonTaxRevenueWan": 45992,
+      "budgetExpenditureWan": 726352,
+      "note": "收入及支出与同份报告的2024年公共财政预算收支一致；按市政府财政范围保守收录。"
+    },
+    {
+      "code": 231225,
+      "year": 2024,
+      "source": "heilongjiang-round90-mingshui",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算附件表2.3 PDF第11–12页、表2.4第13–14页，决算数列",
+      "budgetRevenueWan": 32135,
+      "taxRevenueWan": 9893,
+      "nonTaxRevenueWan": 22242,
+      "budgetExpenditureWan": 373066,
+      "note": "收入32135与决算总表及政府统计公报一致，税种明细和为9893；正文列32210（与表2.1的2023收入合计相同，和2024总表不一致），非税子项缺212万元、同比百分比异常，故标记原表瑕疵。统计公报：https://www.mingshui.gov.cn/ms/tjxx/202508/c12_214565.shtml"
+    }
+  ]
+}

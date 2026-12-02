@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round74-bazhou": {
+      "title": "霸州市2024年度政府决算公开",
+      "publisher": "霸州市财政局",
+      "url": "http://xxgk.bazhou.gov.cn/index.do?templet=content_czyjs&id=%7BDCC17F8A-0000-0000-1172-DF2000000989%7D&cid=31%20552"
+    },
+    "hebei-round74-dachang": {
+      "title": "2024年大厂回族自治县财政总决算",
+      "publisher": "大厂回族自治县财政局",
+      "url": "http://www.lfdc.gov.cn:8080/getfile.do?id=%7B0A332222-0000-0000-7204-6212000002E5%7D&filename=2024%E5%B9%B4%E5%A4%A7%E5%8E%82%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF%E8%B4%A2%E6%94%BF%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80%E6%8A%A5%E8%A1%A8%E5%8F%8A%E6%9C%89%E5%85%B3%E6%83%85%E5%86%B5%E7%9A%84%E8%AF%B4%E6%98%8E.pdf&type=db"
+    }
+  },
+  "rows": [
+    {
+      "code": 131081,
+      "year": 2024,
+      "source": "hebei-round74-bazhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年度政府决算报表及有关情况的说明》§1收入PDF第5–6页、§2支出第7–8页",
+      "budgetRevenueWan": 254231,
+      "taxRevenueWan": 198137,
+      "nonTaxRevenueWan": 56094,
+      "budgetExpenditureWan": 712275,
+      "note": "政府全市决算报告同值，收入及支出与省统计年鉴对应市行一致。"
+    },
+    {
+      "code": 131028,
+      "year": 2024,
+      "source": "hebei-round74-dachang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算公开报表§1、§2，决算数列",
+      "budgetRevenueWan": 181427,
+      "taxRevenueWan": 100414,
+      "nonTaxRevenueWan": 81013,
+      "budgetExpenditureWan": 287868,
+      "note": "政府网站本次直接下载返回HTTP 558，采用搜索引擎收录的官方决算表摘录；原表封面年份显示2024年11月，文件时间标注待核；收入及支出与省统计年鉴县行一致，站点恢复后复核完整原表。"
+    }
+  ]
+}

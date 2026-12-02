@@ -1,0 +1,108 @@
+{
+  "sources": {
+    "jiangsu-county-decisions-320305-2025": {
+      "title": "江苏省徐州市贾汪区2025年决算草案",
+      "publisher": "江苏省预决算公开平台·贾汪区",
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=853705&classinfoid=19&year=2025"
+    },
+    "jiangsu-county-decisions-320311-2025": {
+      "title": "江苏省徐州市泉山区2025年决算草案",
+      "publisher": "江苏省预决算公开平台·泉山区",
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=866593&classinfoid=19&year=2025"
+    },
+    "jiangsu-county-decisions-320322-2025": {
+      "title": "江苏省徐州市沛县2025年决算草案",
+      "publisher": "江苏省预决算公开平台·沛县",
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=907207&classinfoid=19&year=2025"
+    },
+    "jiangsu-county-decisions-320902-2025": {
+      "title": "江苏省盐城市亭湖区2025年决算草案",
+      "publisher": "江苏省预决算公开平台·亭湖区",
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=941101&classinfoid=19&year=2025"
+    },
+    "jiangsu-county-decisions-320904-2025": {
+      "title": "江苏省盐城市大丰区2025年决算草案",
+      "publisher": "江苏省预决算公开平台·大丰区",
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=899219&classinfoid=19&year=2025"
+    },
+    "jiangsu-county-decisions-321204-2025": {
+      "title": "江苏省泰州市姜堰区2025年决算草案",
+      "publisher": "江苏省预决算公开平台·姜堰区",
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=915803&classinfoid=19&year=2025"
+    }
+  },
+  "rows": [
+    {
+      "code": 320305,
+      "year": 2024,
+      "source": "jiangsu-county-decisions-320305-2025",
+      "locator": "2025年财政决算公开表.pdf，PDF 第 52 页，一般公共预算收入决算表，2024 年决算数对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 264025,
+      "taxRevenueWan": 186743,
+      "nonTaxRevenueWan": 77282,
+      "note": "使用全区/全辖决算原表的上年同表数据。"
+    },
+    {
+      "code": 320311,
+      "year": 2024,
+      "source": "jiangsu-county-decisions-320311-2025",
+      "locator": "江苏省徐州市泉山区2025年决算草案.pdf，PDF 第 57 页，一般公共预算收入决算表，2024 年决算数对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 304408,
+      "taxRevenueWan": 269641,
+      "nonTaxRevenueWan": 34767,
+      "note": "使用全区/全辖决算原表的上年同表数据。"
+    },
+    {
+      "code": 320322,
+      "year": 2024,
+      "source": "jiangsu-county-decisions-320322-2025",
+      "locator": "江苏省徐州市沛县2025年决算草案.pdf，PDF 第 94 页至 95 页，一般公共预算收入决算表，2024 年决算数对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 541224,
+      "taxRevenueWan": 379788,
+      "nonTaxRevenueWan": 161436,
+      "note": "使用全区/全辖决算原表的上年同表数据。"
+    },
+    {
+      "code": 320902,
+      "year": 2024,
+      "source": "jiangsu-county-decisions-320902-2025",
+      "locator": "江苏省盐城市亭湖区2025年决算草案.pdf，PDF 第 47 页，一般公共预算收入决算表，2024 年决算数对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 457085,
+      "taxRevenueWan": 322515,
+      "nonTaxRevenueWan": 134570,
+      "note": "使用全区/全辖决算原表的上年同表数据。"
+    },
+    {
+      "code": 320904,
+      "year": 2024,
+      "source": "jiangsu-county-decisions-320904-2025",
+      "locator": "江苏省盐城市大丰区2025年决算草案.pdf，PDF 第 45 页，一般公共预算收入决算表，2024 年决算数对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 651137,
+      "taxRevenueWan": 480928,
+      "nonTaxRevenueWan": 170209,
+      "note": "使用全区/全辖决算原表的上年同表数据。"
+    },
+    {
+      "code": 321204,
+      "year": 2024,
+      "source": "jiangsu-county-decisions-321204-2025",
+      "locator": "江苏省泰州市姜堰区2025年决算草案.pdf，PDF 第 79 页，一般公共预算收入决算表，2024 年决算数对照列",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 460041,
+      "taxRevenueWan": 316817,
+      "nonTaxRevenueWan": 143224,
+      "note": "使用全区/全辖决算原表的上年同表数据。"
+    }
+  ]
+}

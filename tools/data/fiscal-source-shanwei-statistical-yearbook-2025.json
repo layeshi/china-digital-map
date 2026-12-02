@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "shanwei-2025-yearbook-1-28": {
+      "title": "汕尾统计年鉴2025，表1-28 各地财政收支（2024年）",
+      "publisher": "汕尾市统计局、国家统计局汕尾调查队",
+      "url": "https://www.shanwei.gov.cn/attachment/0/83/83058/1232150.pdf#page=60"
+    }
+  },
+  "rows": [
+    {
+      "code": 441500,
+      "year": 2024,
+      "source": "shanwei-2025-yearbook-1-28",
+      "locator": "表1-28，印刷页45，全市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 742713,
+      "taxRevenueWan": 295312,
+      "budgetExpenditureWan": 2829694,
+      "note": "汕尾市财政收支不包含深汕特别合作区。"
+    },
+    {
+      "code": 441500,
+      "year": 2024,
+      "source": "shanwei-2025-yearbook-1-28",
+      "locator": "表1-28，印刷页45，市直列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 261128,
+      "taxRevenueWan": 83328,
+      "budgetExpenditureWan": 571673
+    },
+    {
+      "code": 441502,
+      "year": 2024,
+      "source": "shanwei-2025-yearbook-1-28",
+      "locator": "表1-28，印刷页45，市城区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 93301,
+      "taxRevenueWan": 43821,
+      "budgetExpenditureWan": 334567,
+      "note": "红海湾在原表另列。"
+    },
+    {
+      "code": 441521,
+      "year": 2024,
+      "source": "shanwei-2025-yearbook-1-28",
+      "locator": "表1-28，印刷页45，海丰县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 173016,
+      "taxRevenueWan": 80011,
+      "budgetExpenditureWan": 631301
+    },
+    {
+      "code": 441523,
+      "year": 2024,
+      "source": "shanwei-2025-yearbook-1-28",
+      "locator": "表1-28，印刷页45，陆河县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 53307,
+      "taxRevenueWan": 27928,
+      "budgetExpenditureWan": 294617
+    },
+    {
+      "code": 441581,
+      "year": 2024,
+      "source": "shanwei-2025-yearbook-1-28",
+      "locator": "表1-28，印刷页45，陆丰市列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 146186,
+      "taxRevenueWan": 51612,
+      "budgetExpenditureWan": 912013,
+      "note": "华侨管理区在原表另列。"
+    }
+  ]
+}

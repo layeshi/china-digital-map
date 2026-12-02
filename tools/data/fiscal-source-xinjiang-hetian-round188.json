@@ -1,0 +1,224 @@
+{
+  "sources": {
+    "xinjiang-round188-hetian-2023": {
+      "title": "和田市2023年政府决算公开",
+      "publisher": "和田市财政局",
+      "url": "https://www.hts.gov.cn/xinxigongkai/zhengfuyujuesuan/3/content_12394.html"
+    },
+    "xinjiang-round188-hetian-2024": {
+      "title": "和田市2024年政府决算公开",
+      "publisher": "和田市财政局",
+      "url": "https://www.hts.gov.cn/xinxigongkai/zhengfuyujuesuan/3/content_12393.html"
+    },
+    "xinjiang-round188-hetian-2025": {
+      "title": "和田市2025年政府决算公开",
+      "publisher": "和田市财政局",
+      "url": "https://www.hts.gov.cn/xinxigongkai/zhengfuyujuesuan/4/content_15331.html"
+    },
+    "xinjiang-round188-moyu-2025": {
+      "title": "墨玉县2025年政府决算公开",
+      "publisher": "墨玉县财政局",
+      "url": "https://www.myx.gov.cn/myxrmzf/c123739/202608/fc432878541b4d8aabe0b6e7abe54be5.shtml"
+    },
+    "xinjiang-round188-pishan-2024": {
+      "title": "皮山县2024年政府决算公开",
+      "publisher": "皮山县财政局",
+      "url": "http://ps.gov.cn/psx/yjs/202511/d9352d807b304fa9b3ebc373810f07ce.shtml"
+    },
+    "xinjiang-round188-pishan-2025": {
+      "title": "皮山县2025年政府决算公开",
+      "publisher": "皮山县财政局",
+      "url": "http://ps.gov.cn/psx/yjs/202608/14db366c4fbc437bb296222f0aa89bf6.shtml"
+    },
+    "xinjiang-round188-luopu-2024": {
+      "title": "洛浦县2024年政府决算公开",
+      "publisher": "洛浦县财政局",
+      "url": "https://www.xjlpx.gov.cn/xinxigongkai/zhengfuyujuesuan/3/content_11366.html"
+    },
+    "xinjiang-round188-luopu-2025": {
+      "title": "洛浦县2025年政府决算公开",
+      "publisher": "洛浦县财政局",
+      "url": "https://www.xjlpx.gov.cn/xinxigongkai/zhengfuyujuesuan/3/content_12335.html"
+    },
+    "xinjiang-round188-yutian-2024": {
+      "title": "于田县2024年政府决算公开",
+      "publisher": "于田县财政局",
+      "url": "https://www.xjyt.gov.cn/zfgk/yjsgk/2025-10-23/11956.html"
+    },
+    "xinjiang-round188-yutian-2025": {
+      "title": "于田县2025年政府决算公开",
+      "publisher": "于田县财政局",
+      "url": "https://www.xjyt.gov.cn/zfgk/yjsgk/2026-09-17/13335.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 653201,
+      "year": 2023,
+      "source": "xinjiang-round188-hetian-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第12、18、25、58页",
+      "note": "取市级财政决算原值，和田市园区财政边界待核。",
+      "budgetRevenueWan": 141560,
+      "taxRevenueWan": 92984,
+      "nonTaxRevenueWan": 48576,
+      "budgetExpenditureWan": 596938
+    },
+    {
+      "code": 653201,
+      "year": 2024,
+      "source": "xinjiang-round188-hetian-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第12、19、27、62页",
+      "note": "取市级财政决算原值，和田市园区财政边界待核。",
+      "budgetRevenueWan": 152526,
+      "taxRevenueWan": 91539,
+      "nonTaxRevenueWan": 60987,
+      "budgetExpenditureWan": 551401
+    },
+    {
+      "code": 653201,
+      "year": 2025,
+      "source": "xinjiang-round188-hetian-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算PDF第4–5、14、30、107页",
+      "note": "取市级财政决算原值，和田市园区财政边界待核。采用财政体制改革后市本级实际收入，报告另列可比口径收入140515万元、税收103042万元。",
+      "budgetRevenueWan": 104077,
+      "taxRevenueWan": 73109,
+      "nonTaxRevenueWan": 30968,
+      "budgetExpenditureWan": 546240
+    },
+    {
+      "code": 653222,
+      "year": 2024,
+      "source": "xinjiang-round188-moyu-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算DOCX第一部分，政府决算报告一（一）第1项上年同期金额",
+      "note": "2025年决算报告按2024年分成口径还原本年比较值，并明确列示2024年原财政体制同期金额。2024年支出及县级原表待核。",
+      "budgetRevenueWan": 78533,
+      "taxRevenueWan": 30610,
+      "nonTaxRevenueWan": 47923
+    },
+    {
+      "code": 653222,
+      "year": 2025,
+      "source": "xinjiang-round188-moyu-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算DOCX第一、二部分一般公共预算收支",
+      "note": "采用当年本级实缴收入和支出，报告另列宽口径收入88173万元、税收34594万元。",
+      "budgetRevenueWan": 64832,
+      "taxRevenueWan": 21976,
+      "nonTaxRevenueWan": 42856,
+      "budgetExpenditureWan": 808701
+    },
+    {
+      "code": 653223,
+      "year": 2024,
+      "source": "xinjiang-round188-pishan-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版第4、18、28页",
+      "note": "税收、非税取一般公共预算决算图版，收支取同一全县决算报告。各乡镇作为县预算单位。",
+      "budgetRevenueWan": 31269,
+      "taxRevenueWan": 17723,
+      "nonTaxRevenueWan": 13546,
+      "budgetExpenditureWan": 484438
+    },
+    {
+      "code": 653223,
+      "year": 2025,
+      "source": "xinjiang-round188-pishan-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算图版第4、18页",
+      "note": "税收取全县收入表，收入和支出取全县报告，非税由同口径收入减税收。",
+      "budgetRevenueWan": 25633,
+      "taxRevenueWan": 12649,
+      "nonTaxRevenueWan": 12984,
+      "budgetExpenditureWan": 479398
+    },
+    {
+      "code": 653224,
+      "year": 2023,
+      "source": "xinjiang-round188-luopu-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第4–5、7、9页，决算报告一（一）上年同期原数",
+      "note": "取报告列示上年同期收入、税收、非税及支出。",
+      "budgetRevenueWan": 60418,
+      "taxRevenueWan": 27125,
+      "nonTaxRevenueWan": 33293,
+      "budgetExpenditureWan": 488223
+    },
+    {
+      "code": 653224,
+      "year": 2024,
+      "source": "xinjiang-round188-luopu-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第18、41、86页及政府决算报告第7页",
+      "note": "取县级决算原表和报告。",
+      "budgetRevenueWan": 70337,
+      "taxRevenueWan": 32461,
+      "nonTaxRevenueWan": 37876,
+      "budgetExpenditureWan": 484057
+    },
+    {
+      "code": 653224,
+      "year": 2025,
+      "source": "xinjiang-round188-luopu-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "DOCX第二部分第1、2项收支决算表",
+      "note": "采用改革后当年决算，报告另列旧口径还原数。",
+      "budgetRevenueWan": 54578,
+      "taxRevenueWan": 20182,
+      "nonTaxRevenueWan": 34396,
+      "budgetExpenditureWan": 480530
+    },
+    {
+      "code": 653226,
+      "year": 2023,
+      "source": "xinjiang-round188-yutian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第4–5页政府决算报告同比金额",
+      "note": "按报告当年完成额和较上年增收、增支金额还原。",
+      "budgetRevenueWan": 45623,
+      "taxRevenueWan": 23213,
+      "nonTaxRevenueWan": 22410,
+      "budgetExpenditureWan": 480739
+    },
+    {
+      "code": 653226,
+      "year": 2024,
+      "source": "xinjiang-round188-yutian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第15、24、34、70页",
+      "note": "取县级一般公共预算收入、支出决算原表。",
+      "budgetRevenueWan": 51938,
+      "taxRevenueWan": 23402,
+      "nonTaxRevenueWan": 28536,
+      "budgetExpenditureWan": 535089
+    },
+    {
+      "code": 653226,
+      "year": 2025,
+      "source": "xinjiang-round188-yutian-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算PDF第15、25、34、71页",
+      "note": "取县级一般公共预算决算原表。",
+      "budgetRevenueWan": 43987,
+      "taxRevenueWan": 15690,
+      "nonTaxRevenueWan": 28297,
+      "budgetExpenditureWan": 467637
+    }
+  ]
+}

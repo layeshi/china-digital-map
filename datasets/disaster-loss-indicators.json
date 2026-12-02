@@ -1,0 +1,218 @@
+{
+  "groups": {
+    "impact": {
+      "name": "省级自然灾害影响",
+      "icon": "map",
+      "colors": [
+        "#4d4e44",
+        "#6d6049",
+        "#917750",
+        "#bd8b5d",
+        "#ecad77"
+      ]
+    }
+  },
+  "sources": {},
+  "indicators": [
+    {
+      "id": "impactCropAffected",
+      "group": "impact",
+      "name": "农作物受灾面积",
+      "unit": "千公顷",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        50,
+        150,
+        300,
+        600
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "cropAffected"
+    },
+    {
+      "id": "impactDroughtCrop",
+      "group": "impact",
+      "name": "旱灾农作物受灾面积",
+      "unit": "千公顷",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        5,
+        25,
+        100,
+        200
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "droughtCrop"
+    },
+    {
+      "id": "impactFloodLandslideCrop",
+      "group": "impact",
+      "name": "洪涝和地质灾害农作物受灾面积",
+      "unit": "千公顷",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        10,
+        50,
+        150,
+        400
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "floodLandslideCrop"
+    },
+    {
+      "id": "impactTyphoonCrop",
+      "group": "impact",
+      "name": "台风农作物受灾面积",
+      "unit": "千公顷",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        2,
+        20,
+        60,
+        140
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "typhoonCrop"
+    },
+    {
+      "id": "impactWindHailCrop",
+      "group": "impact",
+      "name": "风雹农作物受灾面积",
+      "unit": "千公顷",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        2,
+        20,
+        75,
+        150
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "windHailCrop"
+    },
+    {
+      "id": "impactColdSnowCrop",
+      "group": "impact",
+      "name": "低温冷冻和雪灾农作物受灾面积",
+      "unit": "千公顷",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        2,
+        20,
+        75,
+        200
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "coldSnowCrop"
+    },
+    {
+      "id": "impactAffectedPopulation",
+      "group": "impact",
+      "name": "受灾人口",
+      "unit": "万人次",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        50,
+        150,
+        400,
+        700
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "affectedPopulation"
+    },
+    {
+      "id": "impactDeadMissing",
+      "group": "impact",
+      "name": "死亡失踪人口",
+      "unit": "人",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        5,
+        15,
+        40,
+        75
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "deadMissing"
+    },
+    {
+      "id": "impactCollapsedRooms",
+      "group": "impact",
+      "name": "倒塌房屋间数",
+      "unit": "万间",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        0.1,
+        0.3,
+        0.6,
+        1.2
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "collapsedRooms"
+    },
+    {
+      "id": "impactDirectLoss",
+      "group": "impact",
+      "name": "自然灾害直接经济损失",
+      "unit": "亿元",
+      "period": {
+        "province": "2024 年 · 省级统计",
+        "city": "仅发布省级统计",
+        "county": "仅发布省级统计"
+      },
+      "breaks": [
+        25,
+        60,
+        120,
+        250
+      ],
+      "sourceRule": {},
+      "note": "沿用原表公布的省级及全国统计值和单位。空白记为缺失，保留印刷的零。各项损失统计口径见原表。",
+      "column": "directLoss"
+    }
+  ]
+}

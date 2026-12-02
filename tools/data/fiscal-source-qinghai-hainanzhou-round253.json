@@ -1,0 +1,236 @@
+{
+  "sources": {
+    "qinghai-round253-yb23": {
+      "url": "https://www.hainanzhou.gov.cn/zwgk/fdzdgknr/tjxx/tjnj/content_400011823",
+      "publisher": "海南州统计局",
+      "title": "海南统计年鉴2023，公共财政收入与支出完成情况表"
+    },
+    "qinghai-round253-yb24": {
+      "url": "https://www.hainanzhou.gov.cn/zwgk/fdzdgknr/tjxx/tjnj/content_400015744",
+      "publisher": "海南州统计局",
+      "title": "海南统计年鉴2024，公共财政收入与支出完成情况表"
+    },
+    "qinghai-round253-gd24": {
+      "url": "https://www.guide.gov.cn/zwgk/fdzdgknr/ysjs/content_400014979",
+      "publisher": "贵德县人民政府",
+      "title": "贵德县2024年财政决算的报告及决算报表"
+    },
+    "qinghai-round253-xh24": {
+      "url": "https://www.xinghai.gov.cn/upload/xhxrmzf/infopublicity/publicinformation/file/2025/06/12/202506121419203984.pdf",
+      "publisher": "兴海县统计局",
+      "title": "兴海县2024年国民经济和社会发展统计公报"
+    },
+    "qinghai-round253-gn24": {
+      "url": "https://www.guinan.gov.cn/upload/gnxrmzf/infopublicity/publicinformation/file/2025/09/10/202509101521585074.pdf",
+      "publisher": "贵南县人民政府",
+      "title": "贵南县人民政府关于贵南县二〇二四年财政决算的报告"
+    },
+    "qinghai-round253-yb25": {
+      "url": "https://www.hainanzhou.gov.cn/zwgk/fdzdgknr/tjxx/tjnj/content_400019894",
+      "publisher": "海南州统计局",
+      "title": "海南统计年鉴2025，公共财政收入与支出完成情况表"
+    },
+    "qinghai-round253-gn25": {
+      "url": "https://www.guinan.gov.cn/upload/gnxrmzf/infopublicity/publicinformation/file/2026/09/23/202609231001571779.pdf",
+      "publisher": "贵南县人民政府",
+      "title": "贵南县2025年财政决算报告及公开报表"
+    }
+  },
+  "rows": [
+    {
+      "code": 632521,
+      "year": 2023,
+      "source": "qinghai-round253-yb23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2023公共财政收入及支出表，印刷页147、148",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。",
+      "budgetRevenueWan": 85237,
+      "taxRevenueWan": 69761,
+      "nonTaxRevenueWan": 15476,
+      "budgetExpenditureWan": 370540
+    },
+    {
+      "code": 632521,
+      "year": 2024,
+      "source": "qinghai-round253-yb24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2024表11-1、11-2，印刷页143、144",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。县政府年度运行分析四项一致，决算说明列本年收入和支出同额。",
+      "budgetRevenueWan": 93607,
+      "taxRevenueWan": 73255,
+      "nonTaxRevenueWan": 20352,
+      "budgetExpenditureWan": 424074
+    },
+    {
+      "code": 632521,
+      "year": 2025,
+      "source": "qinghai-round253-yb25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2025表11-1、11-2，印刷页139、140",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。地方收入及税收与县政府年决算报告公开索引相符。",
+      "budgetRevenueWan": 51567,
+      "taxRevenueWan": 40030,
+      "nonTaxRevenueWan": 11537,
+      "budgetExpenditureWan": 445478
+    },
+    {
+      "code": 632522,
+      "year": 2023,
+      "source": "qinghai-round253-yb23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2023公共财政收入及支出表，印刷页147、148",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。",
+      "budgetRevenueWan": 10530,
+      "taxRevenueWan": 8024,
+      "nonTaxRevenueWan": 2506,
+      "budgetExpenditureWan": 202835
+    },
+    {
+      "code": 632522,
+      "year": 2024,
+      "source": "qinghai-round253-yb24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2024表11-1、11-2，印刷页143、144",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。县年度运行分析收入和支出同额，支出采用同期分县表。",
+      "budgetRevenueWan": 10389,
+      "taxRevenueWan": 8093,
+      "nonTaxRevenueWan": 2296,
+      "budgetExpenditureWan": 185990
+    },
+    {
+      "code": 632522,
+      "year": 2025,
+      "source": "qinghai-round253-yb25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2025表11-1、11-2，印刷页139、140",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。",
+      "budgetRevenueWan": 5216,
+      "taxRevenueWan": 3556,
+      "nonTaxRevenueWan": 1660,
+      "budgetExpenditureWan": 190905
+    },
+    {
+      "code": 632523,
+      "year": 2023,
+      "source": "qinghai-round253-yb23",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2023公共财政收入及支出表，印刷页147、148",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。沿用同表次年与县本级决算相符的财政范围。",
+      "budgetRevenueWan": 28879,
+      "taxRevenueWan": 15500,
+      "nonTaxRevenueWan": 13379,
+      "budgetExpenditureWan": 256857
+    },
+    {
+      "code": 632523,
+      "year": 2024,
+      "source": "qinghai-round253-gd24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2本级财政总决算公开目录及报表，表1-1、1-2",
+      "note": "同年度地方一般公共预算县本级，四项合计与州统计年鉴分县表一致。",
+      "budgetRevenueWan": 33876,
+      "taxRevenueWan": 13786,
+      "nonTaxRevenueWan": 20090,
+      "budgetExpenditureWan": 247297
+    },
+    {
+      "code": 632523,
+      "year": 2025,
+      "source": "qinghai-round253-yb25",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2025表11-1、11-2，印刷页139、140",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。2024年同表与县本级决算范围相符。",
+      "budgetRevenueWan": 20175,
+      "taxRevenueWan": 12349,
+      "nonTaxRevenueWan": 7826,
+      "budgetExpenditureWan": 241515
+    },
+    {
+      "code": 632524,
+      "year": 2023,
+      "source": "qinghai-round253-yb23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2023公共财政收入及支出表，印刷页147、148",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。",
+      "budgetRevenueWan": 13503,
+      "taxRevenueWan": 8731,
+      "nonTaxRevenueWan": 4772,
+      "budgetExpenditureWan": 214043
+    },
+    {
+      "code": 632524,
+      "year": 2024,
+      "source": "qinghai-round253-xh24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "《兴海县2024年国民经济和社会发展统计公报》第9页财政和金融、表6",
+      "note": "县统计局公报明列全年全县收支及税收，四项与州统计年鉴同额。",
+      "budgetRevenueWan": 15970,
+      "taxRevenueWan": 13304,
+      "nonTaxRevenueWan": 2666,
+      "budgetExpenditureWan": 214116
+    },
+    {
+      "code": 632524,
+      "year": 2025,
+      "source": "qinghai-round253-yb25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "海南统计年鉴2025表11-1、11-2，印刷页139、140",
+      "note": "州统计局年鉴分县表，数据来源州财政局，州本级另列。",
+      "budgetRevenueWan": 15437,
+      "taxRevenueWan": 7448,
+      "nonTaxRevenueWan": 7989,
+      "budgetExpenditureWan": 224780
+    },
+    {
+      "code": 632525,
+      "year": 2023,
+      "source": "qinghai-round253-gn24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年县财政决算报告第一部分及附件1，2023年决算对照",
+      "note": "同报告明确列出上年地方一般公共预算收入、税收、非税和支出的全县决算数。",
+      "budgetRevenueWan": 5746,
+      "taxRevenueWan": 3646,
+      "nonTaxRevenueWan": 2100,
+      "budgetExpenditureWan": 227095
+    },
+    {
+      "code": 632525,
+      "year": 2024,
+      "source": "qinghai-round253-gn24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "县政府财政决算报告第一部分、附件1地方一般公共预算收入完成表",
+      "note": "全县一般公共预算收入、税收、非税及支出，与年鉴分县表一致。",
+      "budgetRevenueWan": 6667,
+      "taxRevenueWan": 4630,
+      "nonTaxRevenueWan": 2037,
+      "budgetExpenditureWan": 228487
+    },
+    {
+      "code": 632525,
+      "year": 2025,
+      "source": "qinghai-round253-gn25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "本级财政总决算公开目录及报表，表1-1、1-2",
+      "note": "政府决算报表与州统计年鉴分县四项数据相符。",
+      "budgetRevenueWan": 17597,
+      "taxRevenueWan": 10539,
+      "nonTaxRevenueWan": 7058,
+      "budgetExpenditureWan": 238215
+    }
+  ]
+}

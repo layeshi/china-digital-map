@@ -1,0 +1,207 @@
+{
+  "sources": {
+    "zhejiang-331004-budget-2024": {
+      "title": "2024年全区财政决算（草案）",
+      "publisher": "台州市路桥区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3235/site/attach/0/dce5bfbf34b04d8a94b5a339c66957cc.pdf"
+    },
+    "zhejiang-331024-budget-2024": {
+      "title": "关于仙居县2024年财政决算草案的报告",
+      "publisher": "仙居县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3114/site/attach/0/ca58e336ce4b4f3fa2ce31ecc07b14d6.pdf"
+    },
+    "zhejiang-331023-budget-2024": {
+      "title": "关于天台县2024年财政决算和2025年上半年财政预算执行情况的报告",
+      "publisher": "天台县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3221/site/attach/0/3d1d97cfde3043879d4df1fdcd74f7d3.pdf"
+    },
+    "zhejiang-331022-budget-2024": {
+      "title": "2024年财政预算执行情况及2025年财政预算草案",
+      "publisher": "三门县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3037/site/attach/0/921f83448b6c487282edb7234cc6570f.pdf"
+    },
+    "zhejiang-331003-budget-2024": {
+      "title": "黄岩区2024年政府决算公开",
+      "publisher": "台州市黄岩区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3068/site/attach/0/f5107f392b2741419df7bb19fa56e000.pdf"
+    },
+    "zhejiang-330726-budget-2024": {
+      "title": "关于浦江县2024年财政预算执行情况和2025年财政预算草案的报告",
+      "publisher": "浦江县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3609/site/attach/0/43cb705b1e8048c1ba1696d40ca5f10f.pdf"
+    },
+    "zhejiang-330624-budget-2024": {
+      "title": "关于新昌县2024年财政预算执行情况和2025年财政预算草案的报告",
+      "publisher": "新昌县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2761/site/attach/0/c335cd4ae1a945d88635be2c76878500.pdf"
+    },
+    "zhejiang-330600-budget-2024": {
+      "title": "2024年全市和市级一般公共预算执行情况及2025年全市和市级一般公共预算",
+      "publisher": "绍兴市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2959/site/attach/0/a0eca5d82b074c2db1ac06a874ad5fd5.pdf"
+    },
+    "zhejiang-331000-budget-2024": {
+      "title": "关于台州市2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "台州市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2787/site/attach/0/b49cc0874e5f4cd89c0dd0a0e007972e.pdf"
+    },
+    "zhejiang-331083-budget-2024": {
+      "title": "2024年一般公共预算执行情况及2025年一般公共预算（草案）",
+      "publisher": "玉环市财政局",
+      "url": "https://www.yuhuan.gov.cn/module/download/downfile.jsp?classid=0&filename=4f4883827444416a9153a84262c4e662.pdf"
+    },
+    "zhejiang-330382-budget-2024": {
+      "title": "关于乐清市2024年预算执行情况及2025年预算草案的报告",
+      "publisher": "乐清市财政局",
+      "url": "https://www.yqsrd.gov.cn/art/2025/2/28/art_1229851076_58920809.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 330382,
+      "year": 2024,
+      "source": "zhejiang-330382-budget-2024",
+      "locator": "附件表1-1和1-2，2024年执行数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 1000660,
+      "taxRevenueWan": 857286,
+      "nonTaxRevenueWan": 143374,
+      "budgetExpenditureWan": 1289157,
+      "taxGrowthPct": 3.2
+    },
+    {
+      "code": 330600,
+      "year": 2024,
+      "source": "zhejiang-330600-budget-2024",
+      "locator": "全市一般公共预算收入和支出执行表，PDF第79和81页",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 5888843,
+      "taxRevenueWan": 4482750,
+      "nonTaxRevenueWan": 1406093,
+      "budgetExpenditureWan": 8300439,
+      "taxGrowthPct": -0.3
+    },
+    {
+      "code": 330624,
+      "year": 2024,
+      "source": "zhejiang-330624-budget-2024",
+      "locator": "附表1、2，PDF第13及15页",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 500004,
+      "taxRevenueWan": 365419,
+      "nonTaxRevenueWan": 134585,
+      "budgetExpenditureWan": 785461,
+      "taxGrowthPct": 3.3
+    },
+    {
+      "code": 330726,
+      "year": 2024,
+      "source": "zhejiang-330726-budget-2024",
+      "locator": "报告印刷第1至2页、附表一",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 266137,
+      "taxRevenueWan": 198109,
+      "nonTaxRevenueWan": 68028,
+      "budgetExpenditureWan": 615277,
+      "taxGrowthPct": 0
+    },
+    {
+      "code": 331000,
+      "year": 2024,
+      "source": "zhejiang-331000-budget-2024",
+      "locator": "报告第2至3页（全市）",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 5029800,
+      "taxRevenueWan": 4097300,
+      "nonTaxRevenueWan": 932500,
+      "budgetExpenditureWan": 8452300,
+      "taxGrowthPct": 0.1,
+      "note": "报告金额按亿元保留两位小数。",
+      "roundingWan": 100
+    },
+    {
+      "code": 331003,
+      "year": 2024,
+      "source": "zhejiang-331003-budget-2024",
+      "locator": "一般公共预算收入决算表印刷第15页、一般公共预算支出决算表印刷第17页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 513899,
+      "taxRevenueWan": 430860,
+      "nonTaxRevenueWan": 83039,
+      "budgetExpenditureWan": 706963,
+      "taxGrowthPct": -1.3,
+      "note": "扫描表格校对2024年决算数列。"
+    },
+    {
+      "code": 331004,
+      "year": 2024,
+      "source": "zhejiang-331004-budget-2024",
+      "locator": "报告第1至2页、一般公共预算收入决算表PDF第9页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 509474,
+      "taxRevenueWan": 445023,
+      "nonTaxRevenueWan": 64451,
+      "budgetExpenditureWan": 537208,
+      "taxGrowthPct": -1.66
+    },
+    {
+      "code": 331022,
+      "year": 2024,
+      "source": "zhejiang-331022-budget-2024",
+      "locator": "表1 PDF第34页及表2 PDF第37页",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 347000,
+      "taxRevenueWan": 212723,
+      "nonTaxRevenueWan": 134277,
+      "budgetExpenditureWan": 707153,
+      "taxGrowthPct": 5.4,
+      "note": "原表标明2024年预计执行数。"
+    },
+    {
+      "code": 331023,
+      "year": 2024,
+      "source": "zhejiang-331023-budget-2024",
+      "locator": "报告印刷第1页、PDF第18和20页决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 234418,
+      "taxRevenueWan": 194453,
+      "nonTaxRevenueWan": 39965,
+      "budgetExpenditureWan": 717470,
+      "taxGrowthPct": -12.82
+    },
+    {
+      "code": 331024,
+      "year": 2024,
+      "source": "zhejiang-331024-budget-2024",
+      "locator": "报告印刷第1页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 294791,
+      "taxRevenueWan": 177460,
+      "nonTaxRevenueWan": 117331,
+      "budgetExpenditureWan": 716311,
+      "taxGrowthPct": -1.2
+    },
+    {
+      "code": 331083,
+      "year": 2024,
+      "source": "zhejiang-331083-budget-2024",
+      "locator": "PDF第13页，2024年收入执行表",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 584619,
+      "taxRevenueWan": 513378,
+      "nonTaxRevenueWan": 71241,
+      "taxGrowthPct": 6.5
+    }
+  ]
+}

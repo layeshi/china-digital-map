@@ -1,0 +1,330 @@
+{
+  "sources": {
+    "sichuan-round204-yucheng-2024": {
+      "title": "雨城区2024年财政决算公开",
+      "publisher": "雨城区财政局",
+      "url": "http://www.yayc.gov.cn/gongkai/show/f8aadf7a09ef978084c0f00c84146601.html"
+    },
+    "sichuan-round204-mingshan-2023": {
+      "title": "名山区2023年财政决算公开",
+      "publisher": "名山区财政局",
+      "url": "http://www.scms.gov.cn/gongkai/show/db81ca4a60c3446aa77a0ccc0bf65fd6.html"
+    },
+    "sichuan-round204-mingshan-2024": {
+      "title": "名山区2024年财政决算公开",
+      "publisher": "名山区财政局",
+      "url": "http://www.scms.gov.cn/gongkai/show/9e52c942ceca44615fa46026841a6253.html"
+    },
+    "sichuan-round204-mingshan-2025": {
+      "title": "名山区2025年财政决算公开",
+      "publisher": "名山区财政局",
+      "url": "http://www.scms.gov.cn/gongkai/show/d2224d6fe2b37ffc26bf7a2025854678.html"
+    },
+    "sichuan-round204-yingjing-2024": {
+      "title": "荥经县2024年财政决算公开",
+      "publisher": "荥经县财政局",
+      "url": "http://www.yingjing.gov.cn/gongkai/show/ba086630c13377b4a933f9f6b6f0bc78.html"
+    },
+    "sichuan-round204-yingjing-2025": {
+      "title": "荥经县2025年预算执行",
+      "publisher": "荥经县财政局",
+      "url": "http://www.yingjing.gov.cn/gongkai/show/c37e80f866bbedfe85bbc9eea762f33f.html"
+    },
+    "sichuan-round204-hanyuan-yearbook2025-2025": {
+      "title": "2025年雅安统计年鉴",
+      "publisher": "雅安市统计局",
+      "url": "https://www.yaan.gov.cn/yasrmzf/zfxxgk/tjnj/pc/content/2089434953103482880/content_2089434953103482880.html"
+    },
+    "sichuan-round204-shimian-2023": {
+      "title": "石棉县2023年财政决算公开",
+      "publisher": "石棉县财政局",
+      "url": "http://www.shimian.gov.cn/gongkai/show/def5f323903a3946035648af1743e9cb.html"
+    },
+    "sichuan-round204-shimian-2024": {
+      "title": "石棉县2024年财政决算公开",
+      "publisher": "石棉县财政局",
+      "url": "http://www.shimian.gov.cn/gongkai/show/b019003f6955f92fa9b99d777b446ca3.html"
+    },
+    "sichuan-round204-tianquan-2023": {
+      "title": "天全县2023年财政决算公开",
+      "publisher": "天全县财政局",
+      "url": "http://www.tqx.gov.cn/gongkai/show/d63db92a102b565b428f4df6e824408f.html"
+    },
+    "sichuan-round204-tianquan-2024": {
+      "title": "天全县2024年财政决算公开",
+      "publisher": "天全县财政局",
+      "url": "http://www.tqx.gov.cn/gongkai/show/f253e2c69dcb9e1e99e55bf0d2101770.html"
+    },
+    "sichuan-round204-lushan-2023": {
+      "title": "芦山县2023年财政决算公开",
+      "publisher": "芦山县财政局",
+      "url": "http://www.yals.gov.cn/gongkai/show/09ef6f8538078e3e913a0be2351daa8c.html"
+    },
+    "sichuan-round204-lushan-2024": {
+      "title": "芦山县2024年财政决算公开",
+      "publisher": "芦山县财政局",
+      "url": "http://www.yals.gov.cn/gongkai/show/51eecad47f762a8b37eedc619125ef12.html"
+    },
+    "sichuan-round204-baoxing-2023": {
+      "title": "宝兴县2023年财政决算公开",
+      "publisher": "宝兴县财政局",
+      "url": "http://www.baoxing.gov.cn/gongkai/show/2f9cfdbb7ffcf85a647b51cebee19071.html"
+    },
+    "sichuan-round204-baoxing-2024": {
+      "title": "宝兴县2024年财政决算公开",
+      "publisher": "宝兴县财政局",
+      "url": "http://www.baoxing.gov.cn/gongkai/show/7c6e8fe0b9c666416d94a251a9181d85.html"
+    },
+    "sichuan-round204-baoxing-2025": {
+      "title": "宝兴县2025年财政决算公开",
+      "publisher": "宝兴县财政局",
+      "url": "http://www.baoxing.gov.cn/gongkai/show/92a7389021f0a0d82cf3c86b1d6fa367.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 511802,
+      "year": 2023,
+      "source": "sichuan-round204-yucheng-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件2工作簿表1、2的2023年决算列",
+      "note": "取雨城区财政范围，经开区地理辖区另核。",
+      "budgetRevenueWan": 76869,
+      "taxRevenueWan": 54687,
+      "budgetExpenditureWan": 258902,
+      "nonTaxRevenueWan": 22182
+    },
+    {
+      "code": 511802,
+      "year": 2024,
+      "source": "sichuan-round204-yucheng-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附件2工作簿表1、2的2024年决算列",
+      "note": "取雨城区财政范围，经开区地理辖区另核。",
+      "budgetRevenueWan": 80584,
+      "taxRevenueWan": 40164,
+      "budgetExpenditureWan": 252414,
+      "nonTaxRevenueWan": 40420
+    },
+    {
+      "code": 511803,
+      "year": 2023,
+      "source": "sichuan-round204-mingshan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算信息公开表本地区一般收入D5、D26、D35及本地区一般平衡第5行",
+      "note": "取名山区财政范围，经开区地理辖区另核。",
+      "budgetRevenueWan": 57438,
+      "taxRevenueWan": 24887,
+      "budgetExpenditureWan": 193177,
+      "nonTaxRevenueWan": 32551
+    },
+    {
+      "code": 511803,
+      "year": 2024,
+      "source": "sichuan-round204-mingshan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算信息公开表本地区一般收入D5、D26、D35及本地区一般平衡第5行",
+      "note": "取名山区财政范围，经开区地理辖区另核。",
+      "budgetRevenueWan": 68326,
+      "taxRevenueWan": 35306,
+      "budgetExpenditureWan": 261415,
+      "nonTaxRevenueWan": 33020
+    },
+    {
+      "code": 511803,
+      "year": 2025,
+      "source": "sichuan-round204-mingshan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算信息公开表本地区一般收入D5、D26、D35及本地区一般平衡第5行",
+      "note": "取名山区财政范围，经开区地理辖区另核。",
+      "budgetRevenueWan": 72533,
+      "taxRevenueWan": 30899,
+      "budgetExpenditureWan": 238347,
+      "nonTaxRevenueWan": 41634
+    },
+    {
+      "code": 511822,
+      "year": 2023,
+      "source": "sichuan-round204-yingjing-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1《荥经县2024年财政决算情况（草案）》一般公共预算收支表2023年列",
+      "note": "公开栏目名称沿用三公经费，附件为县政府财政决算原表。",
+      "budgetRevenueWan": 80111,
+      "taxRevenueWan": 36195,
+      "budgetExpenditureWan": 201429,
+      "nonTaxRevenueWan": 43916
+    },
+    {
+      "code": 511822,
+      "year": 2024,
+      "source": "sichuan-round204-yingjing-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1《荥经县2024年财政决算情况（草案）》一般公共预算收支表2024年列",
+      "note": "公开栏目名称沿用三公经费，附件为县政府财政决算原表。",
+      "budgetRevenueWan": 81236,
+      "taxRevenueWan": 34615,
+      "budgetExpenditureWan": 227688,
+      "nonTaxRevenueWan": 46621
+    },
+    {
+      "code": 511822,
+      "year": 2025,
+      "source": "sichuan-round204-yingjing-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "人大报告表2025年一般公共预算收入、支出执行表",
+      "note": "采用全县全年执行数。",
+      "budgetRevenueWan": 81422,
+      "taxRevenueWan": 38094,
+      "budgetExpenditureWan": 230103,
+      "nonTaxRevenueWan": 43328
+    },
+    {
+      "code": 511823,
+      "year": 2023,
+      "source": "sichuan-round204-hanyuan-yearbook2025-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "市年鉴表7-1、《续表3》印刷页71、72（PDF第97、98页）2023年汉源县列值",
+      "note": "同一市统计局年鉴表内的县级收支，非税按表中一般预算收入扣税收。县财政决算原表待核。",
+      "budgetRevenueWan": 125864,
+      "taxRevenueWan": 81365,
+      "budgetExpenditureWan": 217220
+    },
+    {
+      "code": 511823,
+      "year": 2024,
+      "source": "sichuan-round204-hanyuan-yearbook2025-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "市年鉴表7-1、《续表3》印刷页71、72（PDF第97、98页）2024年汉源县列值",
+      "note": "同一市统计局年鉴表内的县级收支，非税按表中一般预算收入扣税收。县财政决算原表待核。",
+      "budgetRevenueWan": 127643,
+      "taxRevenueWan": 72826,
+      "budgetExpenditureWan": 316534
+    },
+    {
+      "code": 511824,
+      "year": 2023,
+      "source": "sichuan-round204-shimian-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件2工作簿表1、3及财政决算报告一般公共预算部分",
+      "note": "采用全县决算；附表县级收支与全县金额一致。",
+      "budgetRevenueWan": 102038,
+      "taxRevenueWan": 74416,
+      "budgetExpenditureWan": 253047,
+      "nonTaxRevenueWan": 27622
+    },
+    {
+      "code": 511824,
+      "year": 2024,
+      "source": "sichuan-round204-shimian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算附件2工作簿表1、3及财政决算报告一般公共预算部分",
+      "note": "采用全县决算；附表县级收支与全县金额一致。",
+      "budgetRevenueWan": 110170,
+      "taxRevenueWan": 66572,
+      "budgetExpenditureWan": 300871,
+      "nonTaxRevenueWan": 43598
+    },
+    {
+      "code": 511825,
+      "year": 2023,
+      "source": "sichuan-round204-tianquan-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算附件2、3，全县一般公共预算收支决算表",
+      "note": "取全县支出，县级或基本支出另表。",
+      "budgetRevenueWan": 47130,
+      "taxRevenueWan": 19753,
+      "budgetExpenditureWan": 189978,
+      "nonTaxRevenueWan": 27377
+    },
+    {
+      "code": 511825,
+      "year": 2024,
+      "source": "sichuan-round204-tianquan-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算附件2、3，全县一般公共预算收支决算表",
+      "note": "取全县支出，县级或基本支出另表。",
+      "budgetRevenueWan": 51529,
+      "taxRevenueWan": 22133,
+      "budgetExpenditureWan": 204546,
+      "nonTaxRevenueWan": 29396
+    },
+    {
+      "code": 511826,
+      "year": 2023,
+      "source": "sichuan-round204-lushan-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "县级决算报告第一部分（一）及财政收入完成情况段",
+      "note": "采用全县一般预算；2024年非税由同份报告收入扣税额。",
+      "budgetRevenueWan": 36277,
+      "taxRevenueWan": 17981,
+      "budgetExpenditureWan": 144947,
+      "nonTaxRevenueWan": 18296
+    },
+    {
+      "code": 511826,
+      "year": 2024,
+      "source": "sichuan-round204-lushan-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "县级决算报告第一部分（一）及财政收入完成情况段",
+      "note": "采用全县一般预算；2024年非税由同份报告收入扣税额。",
+      "budgetRevenueWan": 39371,
+      "taxRevenueWan": 20210,
+      "budgetExpenditureWan": 173445
+    },
+    {
+      "code": 511827,
+      "year": 2023,
+      "source": "sichuan-round204-baoxing-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表附件2一般公共预算收入、支出表",
+      "note": "按全县决算，2023年取附表一般公共预算支出合计，汇总范围与省年鉴一致。",
+      "budgetRevenueWan": 86476,
+      "taxRevenueWan": 55687,
+      "budgetExpenditureWan": 166212,
+      "nonTaxRevenueWan": 30789
+    },
+    {
+      "code": 511827,
+      "year": 2024,
+      "source": "sichuan-round204-baoxing-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表附件2一般公共预算收入、支出表",
+      "note": "按全县决算，2023年取附表一般公共预算支出合计，汇总范围与省年鉴一致。",
+      "budgetRevenueWan": 93610,
+      "taxRevenueWan": 68571,
+      "budgetExpenditureWan": 260295,
+      "nonTaxRevenueWan": 25039
+    },
+    {
+      "code": 511827,
+      "year": 2025,
+      "source": "sichuan-round204-baoxing-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告第1、2页一般公共预算收支",
+      "note": "按全县决算，2023年取附表一般公共预算支出合计，汇总范围与省年鉴一致。",
+      "budgetRevenueWan": 100213,
+      "taxRevenueWan": 77321,
+      "budgetExpenditureWan": 260470,
+      "nonTaxRevenueWan": 22892
+    }
+  ]
+}

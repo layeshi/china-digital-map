@@ -1,0 +1,132 @@
+{
+  "sources": {
+    "jining-yearbook-2024-8-3": {
+      "title": "《济宁统计年鉴二○二四》县市区财政收支完成情况",
+      "publisher": "济宁市统计局、国家统计局济宁调查队",
+      "url": "https://www.jining.gov.cn/attach/0/3fd948ae60ea47b4b42f650e04cc90df.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 370811,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 777118,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。三个市级功能区另列。所属部分街道由济宁高新区、太白湖新区管理。区划来源：https://zgjnds.jining.gov.cn/art/2025/5/15/art_62658_2683639.html",
+      "budgetExpenditureWan": 708721
+    },
+    {
+      "code": 370812,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 570631,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。三个市级功能区另列。所属部分街道由济宁高新区管理。区划来源：https://zgjnds.jining.gov.cn/art/2025/5/15/art_62658_2683639.html",
+      "budgetExpenditureWan": 675350
+    },
+    {
+      "code": 370826,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 332930,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 544966
+    },
+    {
+      "code": 370827,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 157209,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 352521
+    },
+    {
+      "code": 370828,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 232555,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 488518
+    },
+    {
+      "code": 370829,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 208588,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。三个市级功能区另列。所属马集镇和疃里镇由济宁经济技术开发区管理。区划来源：https://zgjnds.jining.gov.cn/art/2025/5/15/art_62658_2683639.html",
+      "budgetExpenditureWan": 533049
+    },
+    {
+      "code": 370830,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 213633,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 513026
+    },
+    {
+      "code": 370831,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 152561,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 435034
+    },
+    {
+      "code": 370832,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 188254,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 484809
+    },
+    {
+      "code": 370881,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 255275,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 466033
+    },
+    {
+      "code": 370883,
+      "year": 2024,
+      "source": "jining-yearbook-2024-8-3",
+      "locator": "表8-3，印刷第152页（PDF第162页）",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 963120,
+      "note": "以2024年原表收支实绩为准。表8-5为国内税收征收口径，表8-3未列同口径税收或非税。",
+      "budgetExpenditureWan": 901135
+    }
+  ]
+}

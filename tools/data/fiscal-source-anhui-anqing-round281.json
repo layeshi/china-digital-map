@@ -1,0 +1,94 @@
+{
+  "sources": {
+    "anhui-round281-aq2024": {
+      "url": "https://tjj.anqing.gov.cn/tjsj/tjnj/2004031301.html",
+      "publisher": "安庆市统计局",
+      "title": "安庆统计年鉴2024"
+    },
+    "anhui-round281-aq2025": {
+      "url": "https://tjj.anqing.gov.cn/tjsj/tjnj/2004181560.html",
+      "publisher": "安庆市统计局",
+      "title": "安庆统计年鉴2025"
+    }
+  },
+  "rows": [
+    {
+      "code": 340802,
+      "year": 2023,
+      "source": "anhui-round281-aq2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表7—5、7—6，印刷第99—100页，PDF第107—108页，迎江区列",
+      "note": "年鉴财政数据来源于市财政局财政决算。非税为专项、行政事业性收费、罚没、国有资本经营、国有资源资产有偿使用及其他收入六项合计，空白按无列示金额，税额为收入合计减非税。表中市直、开发区和高新区各自单列。",
+      "taxRevenueWan": 185146,
+      "nonTaxRevenueWan": 18190,
+      "budgetRevenueWan": 203336,
+      "budgetExpenditureWan": 285050
+    },
+    {
+      "code": 340803,
+      "year": 2023,
+      "source": "anhui-round281-aq2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表7—5、7—6，印刷第99—100页，PDF第107—108页，大观区列",
+      "note": "年鉴财政数据来源于市财政局财政决算。非税为专项、行政事业性收费、罚没、国有资本经营、国有资源资产有偿使用及其他收入六项合计，空白按无列示金额，税额为收入合计减非税。表中市直、开发区和高新区各自单列。",
+      "taxRevenueWan": 72906,
+      "nonTaxRevenueWan": 10516,
+      "budgetRevenueWan": 83422,
+      "budgetExpenditureWan": 124045
+    },
+    {
+      "code": 340811,
+      "year": 2023,
+      "source": "anhui-round281-aq2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表7—5、7—6，印刷第99—100页，PDF第107—108页，宜秀区列",
+      "note": "年鉴财政数据来源于市财政局财政决算。非税为专项、行政事业性收费、罚没、国有资本经营、国有资源资产有偿使用及其他收入六项合计，空白按无列示金额，税额为收入合计减非税。表中市直、开发区和高新区各自单列。",
+      "taxRevenueWan": 110827,
+      "nonTaxRevenueWan": 12024,
+      "budgetRevenueWan": 122851,
+      "budgetExpenditureWan": 151352
+    },
+    {
+      "code": 340802,
+      "year": 2024,
+      "source": "anhui-round281-aq2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表7—5、7—6，印刷第99—100页，PDF第108—109页，迎江区列",
+      "note": "年鉴财政数据来源于市财政局财政决算。非税为专项、行政事业性收费、罚没、国有资本经营、国有资源资产有偿使用及其他收入六项合计，空白按无列示金额，税额为收入合计减非税。表中市直、开发区和高新区各自单列。",
+      "taxRevenueWan": 216027,
+      "nonTaxRevenueWan": 19503,
+      "budgetRevenueWan": 235530,
+      "budgetExpenditureWan": 322263
+    },
+    {
+      "code": 340803,
+      "year": 2024,
+      "source": "anhui-round281-aq2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表7—5、7—6，印刷第99—100页，PDF第108—109页，大观区列",
+      "note": "年鉴财政数据来源于市财政局财政决算。非税为专项、行政事业性收费、罚没、国有资本经营、国有资源资产有偿使用及其他收入六项合计，空白按无列示金额，税额为收入合计减非税。表中市直、开发区和高新区各自单列。",
+      "taxRevenueWan": 70928,
+      "nonTaxRevenueWan": 22521,
+      "budgetRevenueWan": 93449,
+      "budgetExpenditureWan": 185159
+    },
+    {
+      "code": 340811,
+      "year": 2024,
+      "source": "anhui-round281-aq2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表7—5、7—6，印刷第99—100页，PDF第108—109页，宜秀区列",
+      "note": "年鉴财政数据来源于市财政局财政决算。非税为专项、行政事业性收费、罚没、国有资本经营、国有资源资产有偿使用及其他收入六项合计，空白按无列示金额，税额为收入合计减非税。表中市直、开发区和高新区各自单列。支出表部分明细呈连续编号状，支出合计与同年全年考核表约16.4亿元及同比8.2%相符。",
+      "taxRevenueWan": 131283,
+      "nonTaxRevenueWan": 9247,
+      "budgetRevenueWan": 140530,
+      "budgetExpenditureWan": 163767
+    }
+  ]
+}

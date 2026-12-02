@@ -163,7 +163,10 @@ async function verifyLayers() {
   }
 
   const keys = controller.getThemePickerSections().flatMap(group => group.indicators.map(item => item.id));
-  for (const key of Object.keys(store.registry.indicatorSpecs)) assert(keys.includes(key),'theme picker includes '+key);
+  for (const key of Object.keys(store.registry.indicatorSpecs)) {
+    const topic = store.registry.statisticTopic(key);
+    assert.equal(keys.includes(key),topic?.scope !== 710000 || topic.defaultKey === key,'theme picker entry '+key);
+  }
   assert.equal(new Set(keys).size,keys.length);
   const steps = [];
   const unplug = engine.registerOverlay(Object.fromEntries(['drawUnderWater','drawUnderBorders','drawOverBorders',
@@ -395,6 +398,16 @@ async function verifyLayers() {
     if (topic.points) { render(); hitDrawn(); }
     assert(read.has(family));
     assert(controller.buildCSV().includes('区划代码'));
+    if (mode === 'taiwanRegistered') {
+      assert.equal(store.parent.id,710000);
+      assert.match(controller.buildCSV(),/TW-63000.*2025 年底.*2439507/);
+      const year = panel().controls.find(item => item.label === '统计年份');
+      assert.deepEqual(year.options.map(item => item.label),['2025 年底 · 民国 114 年','2024 年底 · 民国 113 年']);
+      await activate('taiwanRegisteredSeniorShare2024');
+      const taipei = controller.handleAction('row',{id:'TW-63000'});
+      assert(taipei.lines.some(item => item.value === '23.06%'));
+      assert.match(JSON.stringify(taipei),/data\.gov\.tw\/dataset\/6326/);
+    }
     if (mode === 'hkHouseholds') {
       const view = panel();
       const years = view.controls.find(item => item.label === '统计年份');
@@ -574,6 +587,22 @@ async function verifyPage() {
   assert.equal(restored.data.activeLayer,'climate');
   assert.equal(restored.store.selectedRegion().name,'成都市');
   restored.onUnload();
+  const countyShare = createPage({ layer:'incomeAll2024',level:'county',region:'330105',panel:'ranking' });
+  await countyShare.onReady();
+  await countyShare.store.syncRegionView();
+  assert.equal(countyShare.data.activeLayer,'incomeAll2024');
+  assert.equal(countyShare.store.rankingLayer,'incomeAll2024');
+  assert.equal(countyShare.store.selectedRegion().metrics.incomeAll2024,86062);
+  assert.equal(countyShare.registry.statisticTopic('incomeAll2024').defaultKey,'gdp2024');
+  countyShare.onUnload();
+  for (const [layer,value] of [['pvTotal',251.4],['energyWindUse',98.4],['impactDirectLoss',0.5]]) {
+    const provinceShare = createPage({layer,level:'province',region:'110000',panel:'thematic'});
+    await provinceShare.onReady();
+    assert.equal(provinceShare.data.activeLayer,layer);
+    assert.equal(provinceShare.store.selectedRegion().metrics[layer],value);
+    assert.equal(provinceShare.data.panel,'thematic');
+    provinceShare.onUnload();
+  }
   console.log('PASS page layer controls, objects, Explorer scatter and CSV, PNG album/preview and offline share restoration');
 }
 

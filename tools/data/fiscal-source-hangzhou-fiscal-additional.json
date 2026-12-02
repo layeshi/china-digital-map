@@ -1,0 +1,66 @@
+{
+  "sources": {
+    "linping-2024-fiscal-decisions": {
+      "title": "临平区 2024 年财政决算表",
+      "publisher": "杭州市临平区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3765/site/attach/0/34b94f0bbf8b467c83f44679916d6b3e.pdf"
+    },
+    "binjiang-2024-execution": {
+      "title": "滨江区 2024 年一般公共预算执行情况及 2025 年预算草案",
+      "publisher": "杭州市滨江区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2945/site/attach/0/ee0d4783684e4549b1c129381c1bc902.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330113,
+      "year": 2024,
+      "source": "linping-2024-fiscal-decisions",
+      "locator": "表一、表二",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 1458550,
+      "taxRevenueWan": 1312841,
+      "nonTaxRevenueWan": 145709,
+      "budgetExpenditureWan": 1699353,
+      "note": "将地方一般公共预算内全部税种和其他税收相加，并与一般公共预算收入扣除非税项目的差额核对。"
+    },
+    {
+      "code": 330113,
+      "year": 2024,
+      "source": "linping-2024-fiscal-decisions",
+      "locator": "表三、表四",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 1404798,
+      "taxRevenueWan": 1259089,
+      "nonTaxRevenueWan": 145709,
+      "budgetExpenditureWan": 1668604,
+      "note": "将地方一般公共预算内全部税种和其他税收相加，并与一般公共预算收入扣除非税项目的差额核对。"
+    },
+    {
+      "code": 330108,
+      "year": 2023,
+      "source": "binjiang-2024-execution",
+      "locator": "附表一、附表二，2023 年实绩数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 2421441,
+      "taxRevenueWan": 2290707,
+      "nonTaxRevenueWan": 130734,
+      "budgetExpenditureWan": 1818823
+    },
+    {
+      "code": 330108,
+      "year": 2024,
+      "source": "binjiang-2024-execution",
+      "locator": "附表一、附表二，2024 年实绩数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 2619906,
+      "taxRevenueWan": 2472857,
+      "nonTaxRevenueWan": 147049,
+      "budgetExpenditureWan": 1918832
+    }
+  ]
+}

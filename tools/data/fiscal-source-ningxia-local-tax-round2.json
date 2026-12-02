@@ -1,0 +1,276 @@
+{
+  "sources": {
+    "ningxia-yinchuan-yearbook-2025": {
+      "title": "《银川统计年鉴 2025》",
+      "publisher": "银川市统计局",
+      "url": "https://tjj.yinchuan.gov.cn/tjsj/ndsj/202601/P020260130644464722128.pdf"
+    },
+    "ningxia-jinfeng-final-2024": {
+      "title": "2024 年金凤区本级财政决算草案和 2025 年上半年预算执行情况报告",
+      "publisher": "金凤区财政局",
+      "url": "https://www.ycjinfeng.gov.cn/xxgk/zfxxgkml/czyjsjsgjf/zfjs/2024_75839/202509/W020250905629804397550.pdf"
+    },
+    "ningxia-dawukou-execution-2024": {
+      "title": "关于大武口区 2024 年预算执行情况和 2025 年预算草案的报告",
+      "publisher": "大武口区财政局",
+      "url": "https://www.dwk.gov.cn/xxgk/zfxxgkml/czyjs/zfys/2025nianduzhengfuyusuan/ndys2024/202501/W020250124541170933945.pdf"
+    },
+    "ningxia-huinong-final-2024": {
+      "title": "惠农区 2024 年财政总决算",
+      "publisher": "惠农区财政局",
+      "url": "https://www.huinong.gov.cn/zwgk/fdzdgknr/jsxxgk/zfjsxxgk/202508/P020250814351513564211.pdf"
+    },
+    "ningxia-hongsibu-final-2024": {
+      "title": "红寺堡区 2024 年财政决算",
+      "publisher": "红寺堡区财政局",
+      "url": "https://www.hongsibu.gov.cn/xxgk/zfxxgkml/yjsgk/zfjs/2024/202509/W020250909428493357392.pdf"
+    },
+    "ningxia-tongxin-final-2024": {
+      "title": "关于同心县 2024 年财政决算和 2025 年财政预算执行情况的报告",
+      "publisher": "同心县财政局",
+      "url": "https://www.tongxin.gov.cn/zwgk/zfxxgkml/czzj_47146/zfjs/2021_75779/202509/W020250916352958967705.pdf"
+    },
+    "ningxia-yuanzhou-final-2024": {
+      "title": "关于 2024 年区本级财政决算草案和 2025 年上半年预算执行情况的报告",
+      "publisher": "原州区财政局",
+      "url": "https://www.yzh.gov.cn/xxgk_13314/zfxxgkml/czzj/zfjs/2024/202509/W020250911569960829529.pdf"
+    },
+    "ningxia-guyuan-commun-2024": {
+      "title": "固原市 2024 年国民经济和社会发展统计公报",
+      "publisher": "固原市统计局",
+      "url": "https://www.nxgy.gov.cn/zwgk/zfxxgkml/tjxx/tjfx/202507/t20250701_4949688.html"
+    },
+    "ningxia-budget-execution-2025": {
+      "title": "宁夏 2025 年全区及区本级预算执行情况和 2026 年预算草案",
+      "publisher": "宁夏回族自治区财政厅",
+      "url": "https://czt.nx.gov.cn/zwgk/zfxxgkml/yjsgk/czys/202602/P020260317328811421398.pdf"
+    },
+    "ningxia-shizuishan-yearbook-2025": {
+      "title": "《石嘴山统计年鉴 2025》",
+      "publisher": "石嘴山市统计局",
+      "url": "https://www.shizuishan.gov.cn/zwgk/zfxxgkml/tjsj/suiefncviubc88/202512/P020260813403395809889.pdf"
+    },
+    "ningxia-xiji-final-2024": {
+      "title": "西吉县 2024 年财政决算报表",
+      "publisher": "西吉县财政局",
+      "url": "https://www.nxxj.gov.cn/xxgk_13648/zfxxgkml/czzjc/zfjs/202508/W020251009556623464425.xls"
+    },
+    "ningxia-jingyuan-execution-2024": {
+      "title": "泾源县 2024 年财政预算执行分析",
+      "publisher": "泾源县财政局",
+      "url": "https://www.nxjy.gov.cn/xxgk_13518/zfxxgkml/yjsgk/zfczjs/202510/t20251024_5062788.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 640100,
+      "year": 2024,
+      "locator": "表 10-2 地方财政收入，合计",
+      "budgetRevenueWan": 2084427,
+      "taxRevenueWan": 1461652,
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "source": "ningxia-yinchuan-yearbook-2025",
+      "nonTaxRevenueWan": 622775
+    },
+    {
+      "code": 640121,
+      "year": 2024,
+      "locator": "表 10-2 地方财政收入，永宁县列",
+      "budgetRevenueWan": 105851,
+      "taxRevenueWan": 61654,
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "source": "ningxia-yinchuan-yearbook-2025",
+      "nonTaxRevenueWan": 44197
+    },
+    {
+      "code": 640122,
+      "year": 2024,
+      "locator": "表 10-2 地方财政收入，贺兰县列",
+      "budgetRevenueWan": 135380,
+      "taxRevenueWan": 91266,
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "source": "ningxia-yinchuan-yearbook-2025",
+      "nonTaxRevenueWan": 44114
+    },
+    {
+      "code": 640181,
+      "year": 2024,
+      "locator": "表 10-2 地方财政收入，灵武市列",
+      "budgetRevenueWan": 529721,
+      "taxRevenueWan": 450290,
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "source": "ningxia-yinchuan-yearbook-2025",
+      "note": "含宁东管委会。",
+      "nonTaxRevenueWan": 79431
+    },
+    {
+      "code": 640106,
+      "year": 2024,
+      "locator": "附件 1，金凤区 2024 年一般公共预算收入、支出决算表",
+      "budgetRevenueWan": 113763,
+      "taxRevenueWan": 67977,
+      "status": "final",
+      "scope": "government_level",
+      "source": "ningxia-jinfeng-final-2024",
+      "nonTaxRevenueWan": 45786,
+      "budgetExpenditureWan": 327124,
+      "taxGrowthPct": 4.86
+    },
+    {
+      "code": 640202,
+      "year": 2024,
+      "locator": "附表 1、2，2024 年完成数",
+      "budgetRevenueWan": 34552,
+      "taxRevenueWan": 25362,
+      "status": "execution",
+      "scope": "jurisdiction",
+      "source": "ningxia-dawukou-execution-2024",
+      "taxGrowthPct": -4.02,
+      "nonTaxRevenueWan": 9190,
+      "budgetExpenditureWan": 218459
+    },
+    {
+      "code": 640202,
+      "year": 2023,
+      "locator": "附表 1、2，2023 年决算列",
+      "budgetRevenueWan": 32469,
+      "taxRevenueWan": 26425,
+      "status": "final",
+      "scope": "jurisdiction",
+      "source": "ningxia-dawukou-execution-2024",
+      "nonTaxRevenueWan": 6044,
+      "budgetExpenditureWan": 215673
+    },
+    {
+      "code": 640205,
+      "year": 2024,
+      "locator": "一般公共预算收入决算表",
+      "budgetRevenueWan": 23857,
+      "taxRevenueWan": 18786,
+      "status": "final",
+      "scope": "jurisdiction",
+      "source": "ningxia-huinong-final-2024",
+      "taxGrowthPct": 0.63
+    },
+    {
+      "code": 640303,
+      "year": 2024,
+      "locator": "报表 01，一般公共预算收入决算表",
+      "budgetRevenueWan": 34709,
+      "taxRevenueWan": 24669,
+      "status": "final",
+      "scope": "jurisdiction",
+      "source": "ningxia-hongsibu-final-2024"
+    },
+    {
+      "code": 640324,
+      "year": 2024,
+      "locator": "2024 年一般公共预算收入决算段",
+      "budgetRevenueWan": 45730,
+      "taxRevenueWan": 32897,
+      "status": "final",
+      "scope": "jurisdiction",
+      "source": "ningxia-tongxin-final-2024"
+    },
+    {
+      "code": 640402,
+      "year": 2024,
+      "locator": "一般公共预算收支情况",
+      "budgetRevenueWan": 19692,
+      "taxRevenueWan": 11728,
+      "status": "final",
+      "scope": "government_level",
+      "source": "ningxia-yuanzhou-final-2024",
+      "taxGrowthPct": -6.15,
+      "nonTaxRevenueWan": 7964,
+      "budgetExpenditureWan": 577533
+    },
+    {
+      "code": 640400,
+      "year": 2024,
+      "locator": "财政金融段",
+      "budgetRevenueWan": 159700,
+      "taxRevenueWan": 107400,
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "source": "ningxia-guyuan-commun-2024",
+      "roundingWan": 100,
+      "taxGrowthPct": 3.7
+    },
+    {
+      "code": 640000,
+      "year": 2024,
+      "locator": "全区地方一般公共预算收入表，2024 年决算列",
+      "budgetRevenueWan": 5165863,
+      "taxRevenueWan": 3589402,
+      "status": "final",
+      "scope": "jurisdiction",
+      "source": "ningxia-budget-execution-2025",
+      "nonTaxRevenueWan": 1576461
+    },
+    {
+      "code": 640000,
+      "year": 2025,
+      "locator": "全区地方一般公共预算收入表，2025 年完成列",
+      "budgetRevenueWan": 5405747,
+      "taxRevenueWan": 3874029,
+      "status": "execution",
+      "scope": "jurisdiction",
+      "source": "ningxia-budget-execution-2025",
+      "taxGrowthPct": 7.9,
+      "nonTaxRevenueWan": 1531718
+    },
+    {
+      "code": 640200,
+      "year": 2024,
+      "source": "ningxia-shizuishan-yearbook-2025",
+      "locator": "表 8-2、8-4，2024 年预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 283471,
+      "taxRevenueWan": 196819,
+      "nonTaxRevenueWan": 86652,
+      "budgetExpenditureWan": 1236000
+    },
+    {
+      "code": 640221,
+      "year": 2024,
+      "source": "ningxia-shizuishan-yearbook-2025",
+      "locator": "表 8-2、8-4，2024 年预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 87430,
+      "taxRevenueWan": 63928,
+      "nonTaxRevenueWan": 23502,
+      "budgetExpenditureWan": 425455
+    },
+    {
+      "code": 640422,
+      "year": 2024,
+      "source": "ningxia-xiji-final-2024",
+      "locator": "表二、表三，收入和支出决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 22948,
+      "taxRevenueWan": 13073,
+      "nonTaxRevenueWan": 9875,
+      "budgetExpenditureWan": 682496
+    },
+    {
+      "code": 640424,
+      "year": 2024,
+      "source": "ningxia-jingyuan-execution-2024",
+      "locator": "地方公共财政预算收入、支出",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 9748,
+      "taxRevenueWan": 5366,
+      "nonTaxRevenueWan": 4382,
+      "budgetExpenditureWan": 232353
+    }
+  ]
+}

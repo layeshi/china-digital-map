@@ -1,0 +1,103 @@
+{
+  "sources": {
+    "suizhou-suixian24-final": {
+      "title": "随县2024年财政决算报告及附表",
+      "publisher": "随县财政局",
+      "url": "http://www.zgsuixian.gov.cn/zwgk/xxgkml/sxczzj/yjsgk/2025nyjs_73985/sxrmzf_2414/2024njs_2414/202510/t20251028_1376370.shtml"
+    },
+    "suizhou-guangshui24-final": {
+      "title": "广水市2024年财政决算信息公开",
+      "publisher": "广水市财政局",
+      "url": "http://www.guangshui.gov.cn/zwgk/xxgkml/czzj/czyjs/czyjsxb/2025yjs/gssrmzf/js2024/202510/t20251010_1370046.shtml"
+    },
+    "suizhou-zengdu-statistics-2023": {
+      "title": "曾都区2023年国民经济和社会发展统计公报",
+      "publisher": "曾都区统计局",
+      "url": "http://www.zengdu.gov.cn/zwgk/fdzdgknr/tjxx_14128/tjgb/202406/t20240603_1229125.shtml"
+    },
+    "suizhou-zengdu-statistics-2024": {
+      "title": "曾都区2024年国民经济和社会发展统计公报",
+      "publisher": "曾都区统计局",
+      "url": "http://www.zengdu.gov.cn/zwgk/fdzdgknr/tjxx_14128/tjgb/202506/t20250603_1336461.shtml"
+    },
+    "suizhou-zengdu-statistics-2025": {
+      "title": "曾都区2025年国民经济和社会发展统计公报",
+      "publisher": "曾都区统计局",
+      "url": "http://www.zengdu.gov.cn/zwgk/fdzdgknr/tjxx_14128/tjgb/202605/t20260525_1428396.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 421321,
+      "year": 2024,
+      "source": "suizhou-suixian24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年决算草案》一般公共预算收入决算表、一般公共预算支出决算表",
+      "taxRevenueWan": 70053,
+      "budgetRevenueWan": 138107,
+      "nonTaxRevenueWan": 68054,
+      "budgetExpenditureWan": 591712
+    },
+    {
+      "code": 421381,
+      "year": 2024,
+      "source": "suizhou-guangshui24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "正文全市一般公共预算收入、附件一般公共预算收入决算表",
+      "taxRevenueWan": 122681,
+      "budgetRevenueWan": 185008,
+      "nonTaxRevenueWan": 62327
+    },
+    {
+      "code": 421381,
+      "year": 2024,
+      "source": "suizhou-guangshui24-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "正文第一部分本级预算收支、附件一般公共预算本级支出决算表",
+      "taxRevenueWan": 122681,
+      "note": "报告本级收入小节列示的税收与全市一般公共预算收入表相同。支出采用报告明确标注的市本级。",
+      "budgetRevenueWan": 185008,
+      "nonTaxRevenueWan": 62327,
+      "budgetExpenditureWan": 726377
+    },
+    {
+      "code": 421303,
+      "year": 2023,
+      "source": "suizhou-zengdu-statistics-2023",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报财政章节，全年区属地方一般公共预算收入及税收、非税分项",
+      "taxRevenueWan": 65430,
+      "taxGrowthPct": 24.4,
+      "budgetRevenueWan": 79639,
+      "nonTaxRevenueWan": 14209
+    },
+    {
+      "code": 421303,
+      "year": 2024,
+      "source": "suizhou-zengdu-statistics-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报财政章节，全年区属地方一般公共预算收入及税收、非税分项",
+      "taxRevenueWan": 66012,
+      "taxGrowthPct": 0.9,
+      "budgetRevenueWan": 83551,
+      "nonTaxRevenueWan": 17539
+    },
+    {
+      "code": 421303,
+      "year": 2025,
+      "source": "suizhou-zengdu-statistics-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报财政章节，全年区属地方一般公共预算收入及税收、非税分项",
+      "taxRevenueWan": 70891,
+      "taxGrowthPct": 7.4,
+      "budgetRevenueWan": 96495,
+      "nonTaxRevenueWan": 25604
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "sources": {
+    "yunnan-round39-yuxi-yearbook": {
+      "title": "玉溪统计年鉴2024",
+      "publisher": "玉溪市统计局",
+      "url": "https://www.yuxi.gov.cn/u/cms/yxszfxxgk/202601/05181012stvh.pdf"
+    },
+    "yunnan-round39-hongta": {
+      "title": "红塔区2024年地方财政决算公开",
+      "publisher": "红塔区财政局",
+      "url": "https://www.hongta.gov.cn/htqzfxxgk/zfyjs3792/20251110/1633077.html"
+    },
+    "yunnan-round39-jiangchuan": {
+      "title": "玉溪市江川区2024年财政总决算公开",
+      "publisher": "玉溪市江川区财政局",
+      "url": "https://www.ynjc.gov.cn/jcqzfxxgk/zfyjs123/20250909/1621662.html"
+    },
+    "yunnan-round39-tonghai": {
+      "title": "2024年通海县地方财政决算公开",
+      "publisher": "通海县财政局",
+      "url": "https://www.tonghai.gov.cn/thxzfxxgk/czyjsgk6871/20250919/1623799.html"
+    },
+    "yunnan-round39-huaning": {
+      "title": "华宁县2024年地方财政决算（草案）的报告",
+      "publisher": "华宁县财政局",
+      "url": "https://huaning.gov.cn/hn/zfyjsgk3254/20250910/1621853.html"
+    },
+    "yunnan-round39-yimen": {
+      "title": "易门县2024年地方财政决算（草案）的报告及公开报表",
+      "publisher": "易门县财政局",
+      "url": "https://www.ym.gov.cn/ymxzfxxgk/yjsgk/20250910/1621910.html"
+    },
+    "yunnan-round39-xinping": {
+      "title": "新平彝族傣族自治县2024年政府决算公开",
+      "publisher": "新平彝族傣族自治县财政局",
+      "url": "https://www.xinping.gov.cn/xpxzfxxgk/zfyjs/20251031/1631610.html"
+    },
+    "yunnan-round39-chengjiang": {
+      "title": "澄江市2024年地方财政决算情况的报告及公开表格",
+      "publisher": "澄江市财政局",
+      "url": "https://www.yncj.gov.cn/cjxzfxxgk/zfyjs7668556/20250911/1622104.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 530402,
+      "year": 2024,
+      "source": "yunnan-round39-hongta",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，决算数列",
+      "budgetRevenueWan": 191374,
+      "taxRevenueWan": 108988,
+      "nonTaxRevenueWan": 82386,
+      "budgetExpenditureWan": 349615,
+      "note": "玉溪高新区横跨红塔区及峨山县并单列市级财政，园区税额按行政区拆分尚未核实。"
+    },
+    {
+      "code": 530402,
+      "year": 2023,
+      "source": "yunnan-round39-hongta",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，上年决算数列",
+      "budgetRevenueWan": 172158,
+      "taxRevenueWan": 131742,
+      "nonTaxRevenueWan": 40416,
+      "budgetExpenditureWan": 321733,
+      "note": "玉溪高新区横跨红塔区及峨山县并单列市级财政，园区税额按行政区拆分尚未核实。"
+    },
+    {
+      "code": 530403,
+      "year": 2024,
+      "source": "yunnan-round39-jiangchuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，决算数列",
+      "budgetRevenueWan": 62136,
+      "taxRevenueWan": 34081,
+      "nonTaxRevenueWan": 28055,
+      "budgetExpenditureWan": 215286
+    },
+    {
+      "code": 530423,
+      "year": 2024,
+      "source": "yunnan-round39-tonghai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，决算数列",
+      "budgetRevenueWan": 60026,
+      "taxRevenueWan": 29802,
+      "nonTaxRevenueWan": 30224,
+      "budgetExpenditureWan": 187174
+    },
+    {
+      "code": 530423,
+      "year": 2023,
+      "source": "yunnan-round39-tonghai",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，上年决算数列",
+      "budgetRevenueWan": 45253,
+      "taxRevenueWan": 29450,
+      "nonTaxRevenueWan": 15803,
+      "budgetExpenditureWan": 155504
+    },
+    {
+      "code": 530424,
+      "year": 2024,
+      "source": "yunnan-round39-huaning",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告一、一般公共预算决算情况",
+      "budgetRevenueWan": 57124,
+      "taxRevenueWan": 34957,
+      "nonTaxRevenueWan": 22167,
+      "budgetExpenditureWan": 144290
+    },
+    {
+      "code": 530425,
+      "year": 2024,
+      "source": "yunnan-round39-yimen",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，决算数列",
+      "budgetRevenueWan": 67490,
+      "taxRevenueWan": 38767,
+      "nonTaxRevenueWan": 28723,
+      "budgetExpenditureWan": 198197
+    },
+    {
+      "code": 530425,
+      "year": 2023,
+      "source": "yunnan-round39-yimen",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，上年决算数列",
+      "budgetRevenueWan": 45144,
+      "taxRevenueWan": 37872,
+      "nonTaxRevenueWan": 7272,
+      "budgetExpenditureWan": 159602
+    },
+    {
+      "code": 530426,
+      "year": 2024,
+      "source": "yunnan-round39-yuxi-yearbook",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7-2地方财政收入（二）及续一、表7-3地方财政支出（二），PDF第185、187页",
+      "budgetRevenueWan": 57156,
+      "taxRevenueWan": 24090,
+      "nonTaxRevenueWan": 33066,
+      "budgetExpenditureWan": 181690,
+      "note": "玉溪高新区横跨红塔区及峨山县并单列市级财政，园区税额按行政区拆分尚未核实。"
+    },
+    {
+      "code": 530427,
+      "year": 2024,
+      "source": "yunnan-round39-xinping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，决算数列",
+      "budgetRevenueWan": 166570,
+      "taxRevenueWan": 85611,
+      "nonTaxRevenueWan": 80959,
+      "budgetExpenditureWan": 300134
+    },
+    {
+      "code": 530427,
+      "year": 2023,
+      "source": "yunnan-round39-xinping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，上年决算数列",
+      "budgetRevenueWan": 124579,
+      "taxRevenueWan": 94816,
+      "nonTaxRevenueWan": 29763,
+      "budgetExpenditureWan": 283043
+    },
+    {
+      "code": 530481,
+      "year": 2024,
+      "source": "yunnan-round39-chengjiang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，决算数列",
+      "budgetRevenueWan": 78228,
+      "taxRevenueWan": 37401,
+      "nonTaxRevenueWan": 40827,
+      "budgetExpenditureWan": 218431
+    },
+    {
+      "code": 530481,
+      "year": 2023,
+      "source": "yunnan-round39-chengjiang",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算公开表一般公共预算收入表和支出表，上年决算数列",
+      "budgetRevenueWan": 58161,
+      "taxRevenueWan": 34619,
+      "nonTaxRevenueWan": 23542,
+      "budgetExpenditureWan": 212395
+    },
+    {
+      "code": 530428,
+      "year": 2024,
+      "source": "yunnan-round39-yuxi-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表7-2地方财政收入（二）及续一、表7-3地方财政支出（二），PDF第185、187页",
+      "budgetRevenueWan": 72942,
+      "taxRevenueWan": 23596,
+      "nonTaxRevenueWan": 49346,
+      "budgetExpenditureWan": 215404
+    }
+  ]
+}

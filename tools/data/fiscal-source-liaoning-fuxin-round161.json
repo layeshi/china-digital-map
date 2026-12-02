@@ -1,0 +1,210 @@
+{
+  "sources": {
+    "liaoning-round161-fmx": {
+      "title": "关于阜新蒙古族自治县本级2024年财政决算草案的报告",
+      "publisher": "阜新蒙古族自治县财政局",
+      "url": "https://www.fmx.gov.cn/content/2025/1000366.html"
+    },
+    "liaoning-round161-zhangwu": {
+      "title": "关于彰武县2024年县本级财政决算草案的报告",
+      "publisher": "彰武县财政局",
+      "url": "https://www.zhangwu.gov.cn/content/2025/1010757.html"
+    },
+    "liaoning-round161-haizhou": {
+      "title": "海州区2024年财政总决算公开目录",
+      "publisher": "阜新市海州区财政局",
+      "url": "https://www.fxhz.gov.cn/content/2025/1011118.html"
+    },
+    "liaoning-round161-xinqiu": {
+      "title": "关于新邱区本级2024年决算（草案）的报告",
+      "publisher": "阜新市新邱区财政局",
+      "url": "https://www.fxxq.gov.cn/content/2025/999311.html"
+    },
+    "liaoning-round161-taiping": {
+      "title": "关于太平区本级2024年财政决算及2025年上半年财政预算执行情况的报告",
+      "publisher": "阜新市太平区财政局",
+      "url": "https://www.fxtp.gov.cn/content/2025/1001969.html"
+    },
+    "liaoning-round161-xihe": {
+      "title": "2024年细河区本级决算收支情况表",
+      "publisher": "阜新市细河区财政局",
+      "url": "https://www.fxxh.gov.cn/content/clientDf.do?id=814818"
+    },
+    "liaoning-round161-qhm": {
+      "title": "阜新市清河门区2024年政府决算公开目录",
+      "publisher": "阜新市清河门区财政局",
+      "url": "https://www.fxqhm.gov.cn/content/2025/997601.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 210921,
+      "year": 2024,
+      "source": "liaoning-round161-fmx",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）1，全县一般公共预算收支及平衡情况",
+      "budgetRevenueWan": 88406,
+      "taxRevenueWan": 62770,
+      "nonTaxRevenueWan": 25636,
+      "budgetExpenditureWan": 484123,
+      "note": "2023年底撤销乡镇金库，2024全县收入均入县本级；全县和本级支出不同。"
+    },
+    {
+      "code": 210921,
+      "year": 2024,
+      "source": "liaoning-round161-fmx",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一（二）1，县本级一般公共预算收支及平衡情况",
+      "budgetRevenueWan": 88406,
+      "taxRevenueWan": 62770,
+      "nonTaxRevenueWan": 25636,
+      "budgetExpenditureWan": 383549,
+      "note": "报告明确乡镇收入全部记入县本级；本级支出与全县不同。"
+    },
+    {
+      "code": 210922,
+      "year": 2024,
+      "source": "liaoning-round161-zhangwu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）全县收支、一（二）县本级收入情况",
+      "budgetRevenueWan": 75277,
+      "taxRevenueWan": 47092,
+      "nonTaxRevenueWan": 28185,
+      "budgetExpenditureWan": 357219,
+      "note": "报告称2024乡镇金库取消、收入统一进入县库，全县与县本级收入一致；支出取全县。"
+    },
+    {
+      "code": 210922,
+      "year": 2024,
+      "source": "liaoning-round161-zhangwu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一（二）县本级一般公共预算收支完成及平衡情况",
+      "budgetRevenueWan": 75277,
+      "taxRevenueWan": 47092,
+      "nonTaxRevenueWan": 28185,
+      "budgetExpenditureWan": 284695,
+      "note": "乡镇金库取消，收入统一进入县库；支出取县本级。"
+    },
+    {
+      "code": 210902,
+      "year": 2024,
+      "source": "liaoning-round161-haizhou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1收入表B5、B6、B18；附件3支出表B5",
+      "budgetRevenueWan": 50755,
+      "taxRevenueWan": 45131,
+      "nonTaxRevenueWan": 5624,
+      "budgetExpenditureWan": 89708,
+      "note": "全区收入和支出表；政府财政决算报告称全区。"
+    },
+    {
+      "code": 210902,
+      "year": 2024,
+      "source": "liaoning-round161-haizhou",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2本级收入表B5、B6、B18；附件4本级支出表B5",
+      "budgetRevenueWan": 49089,
+      "taxRevenueWan": 43589,
+      "nonTaxRevenueWan": 5500,
+      "budgetExpenditureWan": 84251,
+      "note": "区本级收入与支出表，与全区分列。"
+    },
+    {
+      "code": 210903,
+      "year": 2024,
+      "source": "liaoning-round161-xinqiu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一（一）1、2，2024年区本级财政决算",
+      "budgetRevenueWan": 14007,
+      "taxRevenueWan": 11923,
+      "nonTaxRevenueWan": 2084,
+      "budgetExpenditureWan": 40039,
+      "note": "报告明确区本级范围。"
+    },
+    {
+      "code": 210903,
+      "year": 2023,
+      "source": "liaoning-round161-xinqiu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一（一）1、2，2023年同比上年列",
+      "budgetRevenueWan": 11341,
+      "taxRevenueWan": 10453,
+      "nonTaxRevenueWan": 888,
+      "budgetExpenditureWan": 41951,
+      "note": "2024年本级决算报告明列2023年同项数据；跨年财政体制可比性待核。"
+    },
+    {
+      "code": 210904,
+      "year": 2024,
+      "source": "liaoning-round161-taiping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）全区一般公共预算收支执行及平衡情况",
+      "budgetRevenueWan": 23008,
+      "taxRevenueWan": 19635,
+      "nonTaxRevenueWan": 3373,
+      "budgetExpenditureWan": 70547,
+      "note": "报告明示全区一般公共预算收支。"
+    },
+    {
+      "code": 210911,
+      "year": 2024,
+      "source": "liaoning-round161-xihe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表1-1 C6、C7、C25，附表1-2 C5；附表1-3地区列",
+      "budgetRevenueWan": 52394,
+      "taxRevenueWan": 43460,
+      "nonTaxRevenueWan": 8934,
+      "budgetExpenditureWan": 78560,
+      "note": "报告称全区，附表标题写本级但平衡表地区数为52394/78560、本级另为49665/73970；高新区财政单列，暂按细河财政范围，不认定地理全辖。"
+    },
+    {
+      "code": 210911,
+      "year": 2023,
+      "source": "liaoning-round161-xihe",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表1-1 D6、D7、D25，附表1-2 D5",
+      "budgetRevenueWan": 53104,
+      "taxRevenueWan": 42156,
+      "nonTaxRevenueWan": 10948,
+      "budgetExpenditureWan": 85440,
+      "note": "2024年附表的2023完成数；与2024财政范围一致性及高新区归属待核。"
+    },
+    {
+      "code": 210905,
+      "year": 2024,
+      "source": "liaoning-round161-qhm",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1税收及非税合计；附件3支出表B4；财政决算报告一（一）（二）",
+      "budgetRevenueWan": 7714,
+      "taxRevenueWan": 5779,
+      "nonTaxRevenueWan": 1935,
+      "budgetExpenditureWan": 53590,
+      "note": "财政决算报告全区收入7714、支出53590，附件3支出表标题误写2023，报告确认2024；收入表本年收入合计86184含上级补助、结余等，不能作为预算收入。"
+    },
+    {
+      "code": 210905,
+      "year": 2024,
+      "source": "liaoning-round161-qhm",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2本级收入表税收及非税合计；附件4本级支出表B4",
+      "budgetRevenueWan": 7576,
+      "taxRevenueWan": 5641,
+      "nonTaxRevenueWan": 1935,
+      "budgetExpenditureWan": 50220,
+      "note": "本级收入表税收5641加非税1935；表内收入总计82744包含上级补助等。"
+    }
+  ]
+}

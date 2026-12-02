@@ -1,0 +1,101 @@
+{
+  "sources": {
+    "heilongjiang-local-fiscal-230381-2024": {
+      "title": "虎林市2024年财政决算",
+      "publisher": "虎林市财政局",
+      "url": "https://www.hljhulin.gov.cn/hls/c100885/202511/345488/files/2024%E5%B9%B4%E8%99%8E%E6%9E%97%E5%B8%82%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "heilongjiang-local-fiscal-230382-2024": {
+      "title": "密山市2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "密山市财政局",
+      "url": "https://www.hljms.gov.cn/mss/c101245/202501/321505/files/%E5%AF%86%E5%B1%B1%E5%B8%822025%E5%B9%B4%E6%94%BF%E5%BA%9C%E9%A2%84%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "heilongjiang-local-fiscal-230522-2024": {
+      "title": "友谊县2024年财政决算",
+      "publisher": "友谊县财政局",
+      "url": "https://www.hljyy.gov.cn/yy/zfjs2024/202509/235369/files/2024%E5%B9%B4%E5%8F%8B%E8%B0%8A%E5%8E%BF%E8%B4%A2%E6%94%BF%E5%86%B3%E7%AE%97.pdf"
+    },
+    "heilongjiang-local-fiscal-230882-2024": {
+      "title": "富锦市2024年财政决算",
+      "publisher": "富锦市财政局",
+      "url": "https://www.fujin.gov.cn/fjs/c101590/202511/252540/files/1762915440415041381.pdf"
+    },
+    "heilongjiang-local-fiscal-230828-2024": {
+      "title": "汤原县2024年财政决算",
+      "publisher": "汤原县财政局",
+      "url": "https://www.tangyuan.gov.cn/tyx/c101935/202508/265542/files/2024%E5%B9%B4%E6%B1%A4%E5%8E%9F%E5%8E%BF%E8%B4%A2%E6%94%BF%E5%86%B3%E7%AE%97.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 230381,
+      "year": 2024,
+      "source": "heilongjiang-local-fiscal-230381-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告第4页，一般公共预算收支",
+      "note": "按政府公布的当年一般公共预算收入、税收、非税及支出原值。",
+      "budgetRevenueWan": 50930,
+      "taxRevenueWan": 36733,
+      "nonTaxRevenueWan": 14197,
+      "budgetExpenditureWan": 393262,
+      "taxGrowthPct": 18.7
+    },
+    {
+      "code": 230382,
+      "year": 2024,
+      "source": "heilongjiang-local-fiscal-230382-2024",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "预算执行报告第1页，文件PDF第6页",
+      "note": "采用预算执行报告明确列出的2024年市本级实际快报数，税收和非税同口径。",
+      "budgetRevenueWan": 67064,
+      "taxRevenueWan": 28862,
+      "nonTaxRevenueWan": 38202,
+      "budgetExpenditureWan": 587883,
+      "taxGrowthPct": 15.2
+    },
+    {
+      "code": 230522,
+      "year": 2024,
+      "source": "heilongjiang-local-fiscal-230522-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第5页和表2.3，PDF第5及15页",
+      "note": "财政报告称县级财政，按政府财政范围保守收录，不推断为全辖；原税收、非税和支出与决算表一致。",
+      "budgetRevenueWan": 17539,
+      "taxRevenueWan": 7846,
+      "nonTaxRevenueWan": 9693,
+      "budgetExpenditureWan": 131658,
+      "taxGrowthPct": 2.8
+    },
+    {
+      "code": 230882,
+      "year": 2024,
+      "source": "heilongjiang-local-fiscal-230882-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算报告PDF第5、6页及表2.3、2.4",
+      "note": "按政府公布的当年一般公共预算收入、税收、非税及支出原值。",
+      "budgetRevenueWan": 113511,
+      "taxRevenueWan": 34393,
+      "nonTaxRevenueWan": 79118,
+      "budgetExpenditureWan": 656034,
+      "taxGrowthPct": 0.93
+    },
+    {
+      "code": 230828,
+      "year": 2024,
+      "source": "heilongjiang-local-fiscal-230828-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告第6页，2024年全县一般公共预算收支",
+      "note": "按财政报告原值；同一附件决算表2.3税收18964、非税47185万元，与报告各差1万元，收入合计一致，另有表格来源记录。",
+      "budgetRevenueWan": 66149,
+      "taxRevenueWan": 18965,
+      "nonTaxRevenueWan": 47184,
+      "budgetExpenditureWan": 476926,
+      "taxGrowthPct": 3.4
+    }
+  ]
+}

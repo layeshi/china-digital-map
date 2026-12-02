@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round95-qingan": {
+      "title": "2024年庆安县政府决算公开",
+      "publisher": "庆安县财政局",
+      "url": "https://www.hljqingan.gov.cn/qa/zfjs/202509/c12_217306.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231224,
+      "year": 2024,
+      "source": "heilongjiang-round95-qingan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算扫描附件表2.3、2.4，PDF第14、15页，决算数列，逐项视核",
+      "budgetRevenueWan": 60587,
+      "taxRevenueWan": 16702,
+      "nonTaxRevenueWan": 43885,
+      "budgetExpenditureWan": 524573,
+      "note": "扫描表逐项视核，收入、支出与同附件报告一致，税收与统计公报转载内容一致。政府网站证书验证失败，本次通过关闭该连接证书验证获取附件。"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "tongguan-2024-government-final-accounts": {
+      "title": "铜官区2024年区级政府决算（收入表及可比年支出表）",
+      "publisher": "铜陵市铜官区财政局",
+      "url": "https://www.tltg.gov.cn/openness/OpennessContent/show/1119995.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 340705,
+      "year": 2023,
+      "source": "tongguan-2024-government-final-accounts",
+      "locator": "目录第1、4项《区级一般公共预算收入决算表》《区级一般公共预算支出决算表》，2023年决算数列，收入及支出合计行",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 175788,
+      "taxRevenueWan": 129753,
+      "nonTaxRevenueWan": 46035,
+      "budgetExpenditureWan": 260643,
+      "note": "区级财政决算。支出用一般公共预算支出合计，不计上解、还本及调出资金等。"
+    },
+    {
+      "code": 340705,
+      "year": 2024,
+      "source": "tongguan-2024-government-final-accounts",
+      "locator": "目录第1、4项《区级一般公共预算收入决算表》《区级一般公共预算支出决算表》，2024年决算数列，收入及支出合计行",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 189383,
+      "taxRevenueWan": 140820,
+      "nonTaxRevenueWan": 48563,
+      "budgetExpenditureWan": 273298,
+      "note": "区级财政决算。支出用一般公共预算支出合计，不计上解、还本及调出资金等。"
+    }
+  ]
+}

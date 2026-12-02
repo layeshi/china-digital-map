@@ -1,0 +1,91 @@
+{
+  "sources": {
+    "zhuzhou-liling-final-2023": {
+      "title": "关于醴陵市2023年财政决算草案的报告",
+      "publisher": "醴陵市财政局",
+      "url": "https://www.liling.gov.cn/c1066/20250417/i2348473.html"
+    },
+    "zhuzhou-liling-final-2024": {
+      "title": "关于醴陵市2024年财政决算草案的报告",
+      "publisher": "醴陵市财政局",
+      "url": "https://www.liling.gov.cn/c1066/20251030/i2440322.html"
+    },
+    "zhuzhou-liling-final-2025": {
+      "title": "关于醴陵市2025年财政决算草案的报告",
+      "publisher": "醴陵市财政局",
+      "url": "https://www.liling.gov.cn/c1066/20261027/i2537752.html"
+    },
+    "zhuzhou-yanling-final-2023": {
+      "title": "炎陵县2023年度政府决算公开",
+      "publisher": "炎陵县财政局",
+      "url": "https://www.hnyanling.gov.cn/c26221/20240909/i2240889.html"
+    },
+    "zhuzhou-yanling-final-2024": {
+      "title": "炎陵县2024年度政府决算公开",
+      "publisher": "炎陵县财政局",
+      "url": "https://www.hnyanling.gov.cn/c26985/20251106/i2442852.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 430281,
+      "year": 2023,
+      "source": "zhuzhou-liling-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开表格，表一至表三的决算数列",
+      "taxRevenueWan": 235359,
+      "budgetRevenueWan": 327102,
+      "nonTaxRevenueWan": 91743,
+      "budgetExpenditureWan": 859973
+    },
+    {
+      "code": 430281,
+      "year": 2024,
+      "source": "zhuzhou-liling-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开表格，表一至表三的决算数列",
+      "taxRevenueWan": 182752,
+      "budgetRevenueWan": 309077,
+      "nonTaxRevenueWan": 126325,
+      "budgetExpenditureWan": 871598
+    },
+    {
+      "code": 430281,
+      "year": 2025,
+      "source": "zhuzhou-liling-final-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算公开表格，表一至表三的决算数列",
+      "taxRevenueWan": 188878,
+      "budgetRevenueWan": 310337,
+      "nonTaxRevenueWan": 121459,
+      "budgetExpenditureWan": 700656
+    },
+    {
+      "code": 430225,
+      "year": 2023,
+      "source": "zhuzhou-yanling-final-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件政府决算公开表，表1、表3及表8全县地方收支",
+      "taxRevenueWan": 30617,
+      "budgetRevenueWan": 48674,
+      "nonTaxRevenueWan": 18057,
+      "budgetExpenditureWan": 165355
+    },
+    {
+      "code": 430225,
+      "year": 2024,
+      "source": "zhuzhou-yanling-final-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件政府决算公开表，表1、表3及表8全县地方收支",
+      "taxRevenueWan": 26761,
+      "budgetRevenueWan": 48873,
+      "nonTaxRevenueWan": 22112,
+      "budgetExpenditureWan": 199843
+    }
+  ]
+}

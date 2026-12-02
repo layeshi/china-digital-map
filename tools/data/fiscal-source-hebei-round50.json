@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "hebei-round50-anxin": {
+      "title": "安新县2024年财政决算",
+      "publisher": "安新县财政局",
+      "url": "http://xxgk.anxin.gov.cn/news_show.aspx?pid=12&cid=80&id=8179"
+    },
+    "hebei-round50-qiaoxi": {
+      "title": "2024年桥西区决算公开及有关情况的说明",
+      "publisher": "石家庄市桥西区财政局",
+      "url": "https://www.sjzqx.gov.cn/columns/5491db50-a267-4f3b-89c0-ad402d3ad06c/202509/25/611ddfb2-0bd3-4e3c-9805-b9a45037b615.html"
+    },
+    "hebei-round50-xinhua": {
+      "title": "石家庄市新华区2024年度总决算公开报表",
+      "publisher": "石家庄市新华区财政局",
+      "url": "https://www.xhqsjz.gov.cn/columns/2af32ec7-6b5d-406d-8c41-1c5f1f262f0c/202608/18/43efa9c3-8eb4-49cd-a7c1-210c27ba645d.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130632,
+      "year": 2024,
+      "source": "hebei-round50-anxin",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2《安新县2024年财政决算》§1、§2，决算数列，PDF第5–6页；附件1决算报告第4页",
+      "budgetRevenueWan": 35275,
+      "taxRevenueWan": 31380,
+      "nonTaxRevenueWan": 3895,
+      "budgetExpenditureWan": 511112,
+      "note": "按安新县财政决算公布范围保守收录；雄安新区另有独立财政，不叠加新区收入。"
+    },
+    {
+      "code": 130104,
+      "year": 2024,
+      "source": "hebei-round50-qiaoxi",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年桥西区决算公开及有关情况的说明》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 634766,
+      "taxRevenueWan": 577109,
+      "nonTaxRevenueWan": 57657,
+      "budgetExpenditureWan": 445460,
+      "note": "区财政决算表注释称契税为市级专享，未在区决算中直接反映；收支与省年鉴区独立行一致。"
+    },
+    {
+      "code": 130105,
+      "year": 2024,
+      "source": "hebei-round50-xinhua",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年新华区财政决算公开目录及情况说明》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 368745,
+      "taxRevenueWan": 280291,
+      "nonTaxRevenueWan": 88454,
+      "budgetExpenditureWan": 314485,
+      "note": "区级财政决算收入含市划拨契税及其他收入；区决算收入较省年鉴区行336776万元多31969万元，恰等于决算表契税额，尚需核实两来源编报口径，不与年鉴收入拼接。"
+    }
+  ]
+}

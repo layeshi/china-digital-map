@@ -1,0 +1,309 @@
+{
+  "sources": {
+    "yunnan-round34-honghe-gejiu": {
+      "title": "个旧市2024年地方财政决算公开",
+      "publisher": "个旧市人民政府",
+      "url": "https://www.hhgj.gov.cn/info/88211/617621.htm"
+    },
+    "yunnan-round34-honghe-kaiyuan": {
+      "title": "开远市2024年地方财政决算公开",
+      "publisher": "开远市人民政府",
+      "url": "https://www.hhky.gov.cn/info/6131/748482.htm"
+    },
+    "yunnan-round34-honghe-mengzi": {
+      "title": "蒙自市2024年地方财政决算公开",
+      "publisher": "蒙自市人民政府",
+      "url": "https://www.hhmz.gov.cn/info/10651/597441.htm"
+    },
+    "yunnan-round34-honghe-mile": {
+      "title": "弥勒市2024年地方财政决算公开",
+      "publisher": "弥勒市人民政府",
+      "url": "https://www.hhml.gov.cn/info/3231/866692.htm"
+    },
+    "yunnan-round34-honghe-pingbian": {
+      "title": "屏边县2024年地方财政决算公开",
+      "publisher": "屏边县人民政府",
+      "url": "https://www.hhpb.gov.cn/info/5551/523641.htm"
+    },
+    "yunnan-round34-honghe-jianshui": {
+      "title": "建水县2024年地方财政决算公开",
+      "publisher": "建水县人民政府",
+      "url": "https://www.hhjs.gov.cn/info/2371/434761.htm"
+    },
+    "yunnan-round34-honghe-shiping": {
+      "title": "石屏县2024年地方财政决算公开",
+      "publisher": "石屏县人民政府",
+      "url": "https://www.hhsp.gov.cn/info/58471/504341.htm"
+    },
+    "yunnan-round34-honghe-luxi": {
+      "title": "泸西县2024年地方财政决算公开",
+      "publisher": "泸西县人民政府",
+      "url": "https://www.hhlx.gov.cn/info/3041/449991.htm"
+    },
+    "yunnan-round34-honghe-honghe": {
+      "title": "红河县2024年地方财政决算公开",
+      "publisher": "红河县人民政府",
+      "url": "https://www.hhx.gov.cn/info/15251/421651.htm"
+    },
+    "yunnan-round34-honghe-jinping": {
+      "title": "金平县2024年地方财政决算公开",
+      "publisher": "金平县人民政府",
+      "url": "https://www.hhjp.gov.cn/info/7711/375241.htm"
+    },
+    "yunnan-round34-honghe-lvchun": {
+      "title": "绿春县2024年地方财政决算公开",
+      "publisher": "绿春县人民政府",
+      "url": "https://www.hhlc.gov.cn/info/3441/294821.htm"
+    },
+    "yunnan-round34-honghe-hekou": {
+      "title": "河口县2024年地方财政决算公开",
+      "publisher": "河口县人民政府",
+      "url": "https://www.hhhk.gov.cn/info/55241/380001.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 532501,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-gejiu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况",
+      "budgetRevenueWan": 134092,
+      "taxRevenueWan": 90058,
+      "nonTaxRevenueWan": 44034,
+      "budgetExpenditureWan": 321069
+    },
+    {
+      "code": 532502,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-kaiyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 173634,
+      "taxRevenueWan": 104043,
+      "nonTaxRevenueWan": 69591,
+      "budgetExpenditureWan": 380002
+    },
+    {
+      "code": 532502,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-kaiyuan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 141676,
+      "taxRevenueWan": 103632,
+      "nonTaxRevenueWan": 38044
+    },
+    {
+      "code": 532503,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-mengzi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 109808,
+      "taxRevenueWan": 78668,
+      "nonTaxRevenueWan": 31140,
+      "budgetExpenditureWan": 322448
+    },
+    {
+      "code": 532503,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-mengzi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 118021,
+      "taxRevenueWan": 87525,
+      "nonTaxRevenueWan": 30496
+    },
+    {
+      "code": 532504,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-mile",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 210852,
+      "taxRevenueWan": 109009,
+      "nonTaxRevenueWan": 101843,
+      "budgetExpenditureWan": 487732
+    },
+    {
+      "code": 532504,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-mile",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 166633,
+      "taxRevenueWan": 96340,
+      "nonTaxRevenueWan": 70293
+    },
+    {
+      "code": 532523,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-pingbian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 20046,
+      "taxRevenueWan": 7168,
+      "nonTaxRevenueWan": 12878,
+      "budgetExpenditureWan": 178570
+    },
+    {
+      "code": 532523,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-pingbian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 19241,
+      "taxRevenueWan": 8226,
+      "nonTaxRevenueWan": 11015
+    },
+    {
+      "code": 532524,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-jianshui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 137228,
+      "taxRevenueWan": 71121,
+      "nonTaxRevenueWan": 66107,
+      "budgetExpenditureWan": 328031
+    },
+    {
+      "code": 532524,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-jianshui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 119012,
+      "taxRevenueWan": 75477,
+      "nonTaxRevenueWan": 43535
+    },
+    {
+      "code": 532525,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-shiping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况",
+      "budgetRevenueWan": 72336,
+      "taxRevenueWan": 29734,
+      "nonTaxRevenueWan": 42602,
+      "budgetExpenditureWan": 290133
+    },
+    {
+      "code": 532527,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-luxi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 97775,
+      "taxRevenueWan": 60039,
+      "nonTaxRevenueWan": 37736,
+      "budgetExpenditureWan": 295070
+    },
+    {
+      "code": 532527,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-luxi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 86095,
+      "taxRevenueWan": 52314,
+      "nonTaxRevenueWan": 33781
+    },
+    {
+      "code": 532529,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-honghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 17782,
+      "taxRevenueWan": 5091,
+      "nonTaxRevenueWan": 12691,
+      "budgetExpenditureWan": 259754
+    },
+    {
+      "code": 532529,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-honghe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 17106,
+      "taxRevenueWan": 5087,
+      "nonTaxRevenueWan": 12019
+    },
+    {
+      "code": 532530,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-jinping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 21293,
+      "taxRevenueWan": 10853,
+      "nonTaxRevenueWan": 10440,
+      "budgetExpenditureWan": 264825
+    },
+    {
+      "code": 532530,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-jinping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 20497,
+      "taxRevenueWan": 10396,
+      "nonTaxRevenueWan": 10101
+    },
+    {
+      "code": 532531,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-lvchun",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况；附件表1一般公共预算收入决算表",
+      "budgetRevenueWan": 15473,
+      "taxRevenueWan": 4611,
+      "nonTaxRevenueWan": 10862,
+      "budgetExpenditureWan": 198948
+    },
+    {
+      "code": 532531,
+      "year": 2023,
+      "source": "yunnan-round34-honghe-lvchun",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件表1一般公共预算收入决算表，上年决算数列",
+      "budgetRevenueWan": 13559,
+      "taxRevenueWan": 4644,
+      "nonTaxRevenueWan": 8915
+    },
+    {
+      "code": 532532,
+      "year": 2024,
+      "source": "yunnan-round34-honghe-hekou",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告：2024年全市（县）一般公共预算收支决算情况",
+      "budgetRevenueWan": 30071,
+      "taxRevenueWan": 12239,
+      "nonTaxRevenueWan": 17832,
+      "budgetExpenditureWan": 210457
+    }
+  ]
+}

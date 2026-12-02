@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "heilongjiang-round92-sunwu": {
+      "title": "2024年孙吴县政府财政决算公开",
+      "publisher": "孙吴县财政局",
+      "url": "https://www.hljsunwu.gov.cn/swx/zfyjsc/202509/c11_338380.shtml"
+    },
+    "heilongjiang-round92-aihui": {
+      "title": "2024年爱辉区政府财政决算公开",
+      "publisher": "爱辉区财政局",
+      "url": "https://www.aihui.gov.cn/ahq/c100783/202512/c11_344478.shtml"
+    },
+    "heilongjiang-round92-muling": {
+      "title": "2024年穆棱市政府财政决算公开",
+      "publisher": "穆棱市财政局",
+      "url": "https://muling.gov.cn/mdjmlsrmzf/c103587/202508/c03_1014983.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 231124,
+      "year": 2024,
+      "source": "heilongjiang-round92-sunwu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算 PDF 表2.3、2.4，决算数列，第18、19页",
+      "budgetRevenueWan": 21731,
+      "taxRevenueWan": 4166,
+      "nonTaxRevenueWan": 17565,
+      "budgetExpenditureWan": 242100,
+      "note": "按政府公布财政范围保守收录。"
+    },
+    {
+      "code": 231102,
+      "year": 2024,
+      "source": "heilongjiang-round92-aihui",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算 PDF 表2.3、2.4，决算数列，第19、20页",
+      "budgetRevenueWan": 47352,
+      "taxRevenueWan": 16181,
+      "nonTaxRevenueWan": 31171,
+      "budgetExpenditureWan": 329197,
+      "note": "按政府公布财政范围保守收录。"
+    },
+    {
+      "code": 231085,
+      "year": 2024,
+      "source": "heilongjiang-round92-muling",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算 PDF 表2.3 第14–15页、表2.4 第15–16页，决算数列",
+      "budgetRevenueWan": 58464,
+      "taxRevenueWan": 34596,
+      "nonTaxRevenueWan": 23868,
+      "budgetExpenditureWan": 409380,
+      "note": "按政府公布财政范围保守收录。"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "sources": {
+    "hengyang-monthly-2024-december": {
+      "title": "衡阳市2024年1-12月统计月报",
+      "publisher": "衡阳市统计局",
+      "url": "https://www.hengyang.gov.cn/DFS/file/2025/02/17/2025021714381222515rtr9.pdf"
+    },
+    "hengyang-nanyue-final-2024": {
+      "title": "南岳区2024年政府决算公开",
+      "publisher": "南岳区财政局",
+      "url": "https://www.nanyue.gov.cn/nyczj/czysgk/yszxqk/20251027/i3805123.html"
+    },
+    "hengyang-shigu-final-2024": {
+      "title": "关于石鼓区2024年度决算（草案）的报告",
+      "publisher": "石鼓区财政局",
+      "url": "https://www.hysgq.gov.cn/xxgk/czxx/qbjyjsgk/20250929/i3793014.html"
+    },
+    "hengyang-zhuhui-execution-2024": {
+      "title": "2024年预算执行情况和2025年预算（草案）",
+      "publisher": "珠晖区财政局",
+      "url": "https://www.hyzhq.gov.cn/zwgk/qzfxxgkml/czxx/2025czyjs/bjyjsgk/20250704/i3740843.html"
+    },
+    "hengyang-yanfeng-stat-2024": {
+      "title": "雁峰区2024年国民经济和社会发展统计公报",
+      "publisher": "雁峰区统计局",
+      "url": "https://www.hengyang.gov.cn/hystjj/tjgb/20250402/i3623484.html"
+    },
+    "hengyang-zhengxiang-stat-2025": {
+      "title": "蒸湘区2025年国民经济和社会发展统计公报",
+      "publisher": "蒸湘区统计局",
+      "url": "https://www.zhengxiang.gov.cn/zwgk/sjfb/tjgb/20260514/i3901497.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 430421,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 148500,
+      "taxRevenueWan": 104700,
+      "roundingWan": 100,
+      "taxGrowthPct": 10.8,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430422,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 182200,
+      "taxRevenueWan": 130000,
+      "roundingWan": 100,
+      "taxGrowthPct": 11.3,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430423,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 109600,
+      "taxRevenueWan": 77200,
+      "roundingWan": 100,
+      "taxGrowthPct": 9.8,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430424,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 129700,
+      "taxRevenueWan": 91700,
+      "roundingWan": 100,
+      "taxGrowthPct": 9.7,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430426,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 150200,
+      "taxRevenueWan": 106300,
+      "roundingWan": 100,
+      "taxGrowthPct": 10.0,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430481,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 201000,
+      "taxRevenueWan": 141500,
+      "roundingWan": 100,
+      "taxGrowthPct": 0.2,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430482,
+      "year": 2024,
+      "source": "hengyang-monthly-2024-december",
+      "locator": "各县市区主要经济指标（四）（五），第21—22页，1—12月完成数",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 178400,
+      "taxRevenueWan": 126500,
+      "roundingWan": 100,
+      "taxGrowthPct": 7.2,
+      "note": "月报市区两级税收合列的注记适用于城区及园区。"
+    },
+    {
+      "code": 430412,
+      "year": 2024,
+      "source": "hengyang-nanyue-final-2024",
+      "locator": "第一部分（一），全区地方预算收支决算",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 59830,
+      "taxRevenueWan": 25320,
+      "nonTaxRevenueWan": 34510,
+      "budgetExpenditureWan": 127237
+    },
+    {
+      "code": 430407,
+      "year": 2024,
+      "source": "hengyang-shigu-final-2024",
+      "locator": "第一部分（一），区级一般公共预算收支决算",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 33593,
+      "taxRevenueWan": 21946,
+      "nonTaxRevenueWan": 11647,
+      "budgetExpenditureWan": 119505
+    },
+    {
+      "code": 430405,
+      "year": 2024,
+      "source": "hengyang-zhuhui-execution-2024",
+      "locator": "报告第一部分（一）第1项，地方一般公共预算执行数据",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 30524,
+      "taxRevenueWan": 22109,
+      "note": "预算报告列实际已完成数，为决算前财政快报。",
+      "nonTaxRevenueWan": 8415,
+      "budgetExpenditureWan": 132636
+    },
+    {
+      "code": 430406,
+      "year": 2024,
+      "source": "hengyang-yanfeng-stat-2024",
+      "locator": "第七节财政，区级预算收入和区级税收全年完成数",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 32833,
+      "taxRevenueWan": 26547,
+      "taxGrowthPct": 1.5
+    },
+    {
+      "code": 430408,
+      "year": 2025,
+      "source": "hengyang-zhengxiang-stat-2025",
+      "locator": "第七节财政，区级地方一般公共预算收入和税收收入",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 42300,
+      "taxRevenueWan": 31400,
+      "roundingWan": 100,
+      "taxGrowthPct": -4.7
+    }
+  ]
+}

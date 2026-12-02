@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "liaoning-round160-yixian": {
+      "title": "关于义县2024年县本级财政决算（草案）编制的报告",
+      "publisher": "义县财政局",
+      "url": "http://www.lnyx.gov.cn/info/1454/24410.htm"
+    }
+  },
+  "rows": [
+    {
+      "code": 210727,
+      "year": 2024,
+      "source": "liaoning-round160-yixian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一（一）一般公共预算决算，1、全县收支总体情况",
+      "budgetRevenueWan": 84500,
+      "taxRevenueWan": 51500,
+      "nonTaxRevenueWan": 33000,
+      "budgetExpenditureWan": 324400,
+      "roundingWan": 50,
+      "note": "报告全县决算正文以亿元保留两位小数（税收5.15亿元等），各金额精度为100万元；本级含义州、城关街道及七里河经开区，勿将本级收入与全县税额混用。一般公共预算原表附件需验证码，待进一步核验精确值。"
+    }
+  ]
+}

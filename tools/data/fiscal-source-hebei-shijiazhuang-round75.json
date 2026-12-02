@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hebei-round75-zanhuang": {
+      "title": "赞皇县人民政府关于2024年度县本级决算（草案）情况的报告",
+      "publisher": "赞皇县财政局",
+      "url": "http://www.zanhuang.gov.cn/attachments/1/202509/28/2024%E5%B9%B4%E8%B5%9E%E7%9A%87%E5%8E%BF%E6%80%BB%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80%E6%8A%A5%E5%91%8A20250928155637254.pdf?sid=06042a10-0afb-4f55-905f-2c5b8b05b004"
+    }
+  },
+  "rows": [
+    {
+      "code": 130129,
+      "year": 2024,
+      "source": "hebei-round75-zanhuang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "县本级决算报告及附件一般公共预算收支决算表",
+      "budgetRevenueWan": 77397,
+      "taxRevenueWan": 39589,
+      "nonTaxRevenueWan": 37808,
+      "budgetExpenditureWan": 291528,
+      "note": "政府网站本次返回HTTP 403，采用搜索引擎收录的政府决算报告与决算表摘录交叉核对；收入及支出与河北统计年鉴县行一致，站点恢复后复核完整附件。"
+    }
+  ]
+}

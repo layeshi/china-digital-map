@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "zhejiang-round120-beilun": {
+      "title": "关于北仑区（开发区）2024年财政决算草案的报告及附件",
+      "publisher": "宁波市北仑区财政局",
+      "url": "http://yjs.czj.ningbo.gov.cn/gkxxzl/nbcs/budget/detail?FBXH=1000000000173685&XZQH=330206"
+    }
+  },
+  "rows": [
+    {
+      "code": 330206,
+      "year": 2024,
+      "source": "zhejiang-round120-beilun",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "《2024年决算附表》表1、表2，PDF第1–2页，决算数列",
+      "budgetRevenueWan": 4040621,
+      "taxRevenueWan": 3490578,
+      "nonTaxRevenueWan": 550043,
+      "budgetExpenditureWan": 3837165,
+      "note": "区及宁波经济技术开发区合并财政口径，报告称全区（北仑区、开发区，下同）；开发区和行政辖区边界对应关系仍待核，保守记录为财政口径。公开决算草案数，最终批准状态待核。"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "gansu-huachi-yearbook-2025-local-fiscal": {
+      "title": "《华池统计年鉴2025》华池县一般公共预算收支",
+      "publisher": "华池县统计局（数据来自华池县财政局）",
+      "url": "https://www.hcx.gov.cn/Upload/main/InfoPublicity/PublicInformation/File/2026/01/05/2025%E5%B9%B4%E7%BB%9F%E8%AE%A1%E5%B9%B4%E9%89%B4.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 621023,
+      "year": 2023,
+      "source": "gansu-huachi-yearbook-2025-local-fiscal",
+      "locator": "印刷第178及179页，县一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 43412,
+      "note": "华池县财政局填报，万元原值。",
+      "budgetExpenditureWan": 280730,
+      "taxRevenueWan": 20537,
+      "nonTaxRevenueWan": 22875
+    },
+    {
+      "code": 621023,
+      "year": 2024,
+      "source": "gansu-huachi-yearbook-2025-local-fiscal",
+      "locator": "印刷第178及179页，县一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 55409,
+      "note": "华池县财政局填报，万元原值。",
+      "budgetExpenditureWan": 260388,
+      "taxRevenueWan": 18872,
+      "nonTaxRevenueWan": 36537
+    }
+  ]
+}

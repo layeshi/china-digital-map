@@ -1,0 +1,232 @@
+{
+  "sources": {
+    "shantou-2025-yearbook-10-1": {
+      "title": "汕头统计年鉴—2025，表10-1 历年财政收支情况",
+      "publisher": "汕头市统计局、国家统计局汕头调查队",
+      "url": "https://www.shantou.gov.cn/ststjj/attachment/0/150/150169/2520719.pdf#page=3"
+    },
+    "shantou-2025-yearbook-10-4": {
+      "title": "汕头统计年鉴—2025，表10-4 各区县财政收支基本情况",
+      "publisher": "汕头市统计局、国家统计局汕头调查队",
+      "url": "https://www.shantou.gov.cn/ststjj/attachment/0/150/150169/2520719.pdf#page=7"
+    }
+  },
+  "rows": [
+    {
+      "code": 440500,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-1",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-1，印刷页169，2023年行",
+      "budgetRevenueWan": 1330666,
+      "taxRevenueWan": 837516,
+      "nonTaxRevenueWan": 493150,
+      "budgetExpenditureWan": 3724613
+    },
+    {
+      "code": 440500,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，市直属2023年列",
+      "budgetRevenueWan": 509159,
+      "taxRevenueWan": 314847,
+      "nonTaxRevenueWan": 194312,
+      "budgetExpenditureWan": 1028633
+    },
+    {
+      "code": 440500,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-1",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-1，印刷页169，2024年行",
+      "budgetRevenueWan": 1399408,
+      "taxRevenueWan": 789030,
+      "nonTaxRevenueWan": 610378,
+      "budgetExpenditureWan": 3851396
+    },
+    {
+      "code": 440500,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，市直属2024年列",
+      "budgetRevenueWan": 499179,
+      "taxRevenueWan": 272287,
+      "nonTaxRevenueWan": 226892,
+      "budgetExpenditureWan": 1001221
+    },
+    {
+      "code": 440507,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，龙湖区2023年列",
+      "budgetRevenueWan": 146164,
+      "taxRevenueWan": 115875,
+      "nonTaxRevenueWan": 30289,
+      "budgetExpenditureWan": 283548
+    },
+    {
+      "code": 440507,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，龙湖区2024年列",
+      "budgetRevenueWan": 155603,
+      "taxRevenueWan": 107172,
+      "nonTaxRevenueWan": 48431,
+      "budgetExpenditureWan": 328991
+    },
+    {
+      "code": 440511,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，金平区2023年列",
+      "budgetRevenueWan": 104096,
+      "taxRevenueWan": 70864,
+      "nonTaxRevenueWan": 33232,
+      "budgetExpenditureWan": 319587
+    },
+    {
+      "code": 440511,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，金平区2024年列",
+      "budgetRevenueWan": 108314,
+      "taxRevenueWan": 61085,
+      "nonTaxRevenueWan": 47229,
+      "budgetExpenditureWan": 365873
+    },
+    {
+      "code": 440512,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，濠江区2023年列",
+      "budgetRevenueWan": 66475,
+      "taxRevenueWan": 31801,
+      "nonTaxRevenueWan": 34674,
+      "budgetExpenditureWan": 209111
+    },
+    {
+      "code": 440512,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，濠江区2024年列",
+      "budgetRevenueWan": 74127,
+      "taxRevenueWan": 29630,
+      "nonTaxRevenueWan": 44497,
+      "budgetExpenditureWan": 235968
+    },
+    {
+      "code": 440513,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，潮阳区2023年列",
+      "budgetRevenueWan": 206118,
+      "taxRevenueWan": 112431,
+      "nonTaxRevenueWan": 93687,
+      "budgetExpenditureWan": 733748
+    },
+    {
+      "code": 440513,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，潮阳区2024年列",
+      "budgetRevenueWan": 193314,
+      "taxRevenueWan": 114845,
+      "nonTaxRevenueWan": 78469,
+      "budgetExpenditureWan": 756066
+    },
+    {
+      "code": 440514,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，潮南区2023年列",
+      "budgetRevenueWan": 118706,
+      "taxRevenueWan": 66546,
+      "nonTaxRevenueWan": 52160,
+      "budgetExpenditureWan": 605122
+    },
+    {
+      "code": 440514,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，潮南区2024年列",
+      "budgetRevenueWan": 158472,
+      "taxRevenueWan": 70817,
+      "nonTaxRevenueWan": 87655,
+      "budgetExpenditureWan": 585029
+    },
+    {
+      "code": 440515,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，澄海区2023年列",
+      "budgetRevenueWan": 165639,
+      "taxRevenueWan": 116040,
+      "nonTaxRevenueWan": 49599,
+      "budgetExpenditureWan": 422431
+    },
+    {
+      "code": 440515,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页173，澄海区2024年列",
+      "budgetRevenueWan": 195680,
+      "taxRevenueWan": 123055,
+      "nonTaxRevenueWan": 72625,
+      "budgetExpenditureWan": 466849
+    },
+    {
+      "code": 440523,
+      "year": 2023,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，南澳县2023年列",
+      "budgetRevenueWan": 14309,
+      "taxRevenueWan": 9112,
+      "nonTaxRevenueWan": 5197,
+      "budgetExpenditureWan": 122433
+    },
+    {
+      "code": 440523,
+      "year": 2024,
+      "source": "shantou-2025-yearbook-10-4",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表10-4，印刷页174，南澳县2024年列",
+      "budgetRevenueWan": 14719,
+      "taxRevenueWan": 10139,
+      "nonTaxRevenueWan": 4580,
+      "budgetExpenditureWan": 111399
+    }
+  ]
+}

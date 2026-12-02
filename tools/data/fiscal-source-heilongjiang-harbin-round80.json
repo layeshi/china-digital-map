@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round80-fangzheng": {
+      "title": "2024年方正县财政决算",
+      "publisher": "方正县财政局",
+      "url": "http://hrbfz.gov.cn/fzx/c109823/202510/c01_1085163.shtml"
+    },
+    "heilongjiang-round80-bayan": {
+      "title": "哈尔滨市巴彦县2024年度财政总决算公开",
+      "publisher": "巴彦县财政局",
+      "url": "https://www.bayan.gov.cn/hebbyx/c104959g/202511/c01_1092524.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230124,
+      "year": 2024,
+      "source": "heilongjiang-round80-fangzheng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算表2.3、2.4，决算数列，PDF第20–21页",
+      "budgetRevenueWan": 29242,
+      "taxRevenueWan": 11451,
+      "nonTaxRevenueWan": 17791,
+      "budgetExpenditureWan": 257093,
+      "note": "按县政府公布财政决算范围保守收录。"
+    },
+    {
+      "code": 230126,
+      "year": 2024,
+      "source": "heilongjiang-round80-bayan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政总决算表2.3、2.4，决算数列，PDF第32–33页",
+      "budgetRevenueWan": 39264,
+      "taxRevenueWan": 14274,
+      "nonTaxRevenueWan": 24990,
+      "budgetExpenditureWan": 571167,
+      "note": "按县政府公布财政决算范围保守收录。"
+    }
+  ]
+}

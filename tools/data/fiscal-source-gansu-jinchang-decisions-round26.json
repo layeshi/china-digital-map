@@ -1,0 +1,67 @@
+{
+  "sources": {
+    "jinchuan-2024-final": {
+      "title": "金川区2024年财政总决算公开",
+      "publisher": "金川区财政局",
+      "url": "http://www.jinchuan.gov.cn/zfxxgk/fdzdgknr/ys/js/sjzfczyjsjsgjf/2024n/art/2025/art_a8c975558fb045aba2e4ff1f9aae1c94.html"
+    },
+    "yongchang-2025-final": {
+      "title": "永昌县2025年财政决算公开",
+      "publisher": "永昌县财政局",
+      "url": "https://www.yongchang.gov.cn/zwgk/fdzdgk/xysjs/xczysjsjsgjf/art/2026/art_8781e8ce1bf6410b901d739a0e60476f.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 620302,
+      "year": 2024,
+      "source": "jinchuan-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1全区及区级财政决算报告第一部分，附件2、6的全区收入和支出决算",
+      "budgetRevenueWan": 46830,
+      "taxRevenueWan": 36759,
+      "nonTaxRevenueWan": 10071,
+      "budgetExpenditureWan": 238406,
+      "note": "全区决算收入与本区统计公报一致。省统计提要收入为4.74亿元。"
+    },
+    {
+      "code": 620302,
+      "year": 2024,
+      "source": "jinchuan-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1报告第一部分，附件4、8的区本级决算",
+      "budgetRevenueWan": 46830,
+      "taxRevenueWan": 36759,
+      "nonTaxRevenueWan": 10071,
+      "budgetExpenditureWan": 219500,
+      "note": "原件的收入与全区同值，支出单列。"
+    },
+    {
+      "code": 620321,
+      "year": 2024,
+      "source": "yongchang-2025-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2025年一般公共预算收入、支出决算附件2、5的上年决算数",
+      "budgetRevenueWan": 46509,
+      "taxRevenueWan": 30930,
+      "nonTaxRevenueWan": 15579,
+      "budgetExpenditureWan": 428945,
+      "note": "与2024年县统计公报在公布精度内一致。"
+    },
+    {
+      "code": 620321,
+      "year": 2025,
+      "source": "yongchang-2025-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2025年一般公共预算收入、支出决算附件2、5的本年决算数",
+      "budgetRevenueWan": 79119,
+      "taxRevenueWan": 38541,
+      "nonTaxRevenueWan": 40578,
+      "budgetExpenditureWan": 340287
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "sources": {
+    "shiyan-maojian24-final": {
+      "title": "2024年茅箭区政府决算公开目录",
+      "publisher": "茅箭区财政局",
+      "url": "http://maojian.shiyan.gov.cn/xxgk/fdzdgk/czzj/czzxzj/202509/t20250910_4815922.shtml"
+    },
+    "shiyan-zhangwan24-final": {
+      "title": "2024年张湾区政府决算公开目录",
+      "publisher": "张湾区财政局",
+      "url": "http://www.zhangwan.gov.cn/xxgk/fdzdgk/czzj/czzxzj/202510/t20251020_4836113.shtml"
+    },
+    "shiyan-yunyangreport24-final": {
+      "title": "关于十堰市郧阳区2024年度财政决算的报告",
+      "publisher": "郧阳区财政局",
+      "url": "http://yunyang.shiyan.gov.cn/xxgkxi/fdzdgk/czzj/czzxzj/202510/t20251029_4841515.shtml"
+    },
+    "shiyan-yunxi24-final": {
+      "title": "郧西县2024年财政决算公开",
+      "publisher": "郧西县财政局",
+      "url": "http://www.yunxi.gov.cn/xxgk/fdzdgk/czzj/zfyjs/202510/t20251027_4840206.shtml"
+    },
+    "shiyan-zhushan24-final": {
+      "title": "2024年竹山县财政决算目录",
+      "publisher": "竹山县财政局",
+      "url": "http://www.zhushan.gov.cn/xxgkxi/fdzdgk/czzj/zfyjs/202509/t20250918_4821123.shtml"
+    },
+    "shiyan-zhuxi24-final": {
+      "title": "竹溪县2024年政府总决算公开目录",
+      "publisher": "竹溪县财政局",
+      "url": "http://www.zhuxi.gov.cn/xxgkxi/fdzdgk/czzj/czzxzj/202511/t20251110_4851872.shtml"
+    },
+    "shiyan-fangxian24-final": {
+      "title": "2024年房县政府决算目录",
+      "publisher": "房县财政局",
+      "url": "https://www.fangxian.gov.cn/xxgk/fdzdgknr/czzj/zfyjs/202511/t20251111_4852747.shtml"
+    },
+    "shiyan-djktables24-final": {
+      "title": "2024年丹江口市政府决算公开表",
+      "publisher": "丹江口市财政局",
+      "url": "http://www.djk.gov.cn/xxgk/fdzdgk/czzj/czjs/202510/t20251029_4841705.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 420302,
+      "year": 2024,
+      "source": "shiyan-maojian24-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2024年茅箭区政府决算公开表，表一至三",
+      "taxRevenueWan": 137617,
+      "note": "财政报告为区级。十堰经济技术开发区在市统计年鉴单列。",
+      "budgetRevenueWan": 185186,
+      "nonTaxRevenueWan": 47569,
+      "budgetExpenditureWan": 255725
+    },
+    {
+      "code": 420303,
+      "year": 2024,
+      "source": "shiyan-zhangwan24-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件区级财政决算报告第一部分，地方一般公共预算收入和支出",
+      "taxRevenueWan": 138941,
+      "budgetRevenueWan": 170167,
+      "nonTaxRevenueWan": 31226,
+      "budgetExpenditureWan": 267170
+    },
+    {
+      "code": 420304,
+      "year": 2024,
+      "source": "shiyan-yunyangreport24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1—2，2024年度一般公共预算收支决算表",
+      "taxRevenueWan": 126246,
+      "note": "正文税收与非税分别为126245和53950万元，采用附件1决算表及其分项，合计一致。",
+      "budgetRevenueWan": 180195,
+      "nonTaxRevenueWan": 53949,
+      "budgetExpenditureWan": 690417
+    },
+    {
+      "code": 420322,
+      "year": 2024,
+      "source": "shiyan-yunxi24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告和公开表的一般公共预算收支决算表",
+      "taxRevenueWan": 55274,
+      "taxGrowthPct": 2.6,
+      "note": "支出采用公开决算表516033万元，与正文县本级支出一致。正文开头另列含上级补助和一般债券资金的588642万元。",
+      "budgetRevenueWan": 80129,
+      "nonTaxRevenueWan": 24855,
+      "budgetExpenditureWan": 516033
+    },
+    {
+      "code": 420323,
+      "year": 2024,
+      "source": "shiyan-zhushan24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年竹山县政府决算公开表》一般公共预算收支决算",
+      "taxRevenueWan": 70566,
+      "budgetRevenueWan": 104742,
+      "nonTaxRevenueWan": 34176,
+      "budgetExpenditureWan": 572010
+    },
+    {
+      "code": 420324,
+      "year": 2024,
+      "source": "shiyan-zhuxi24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2《竹溪县2024年总决算报表》一般公共预算收入、支出决算表",
+      "taxRevenueWan": 41510,
+      "budgetRevenueWan": 72765,
+      "nonTaxRevenueWan": 31255,
+      "budgetExpenditureWan": 422826
+    },
+    {
+      "code": 420325,
+      "year": 2024,
+      "source": "shiyan-fangxian24-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《政府财政决算报告》第一部分地方收入、支出决算",
+      "taxRevenueWan": 155832.7,
+      "taxGrowthPct": 7.4,
+      "note": "收入分项采用正文0.1万元精度，工作簿按万元取整。",
+      "budgetRevenueWan": 195177,
+      "nonTaxRevenueWan": 39344.3,
+      "budgetExpenditureWan": 671496
+    },
+    {
+      "code": 420381,
+      "year": 2024,
+      "source": "shiyan-djktables24-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入、支出决算表",
+      "taxRevenueWan": 128515,
+      "note": "丹江口市本级，不含武当山特区。税收收入等于完整分税种合计。表列收入185027万元与税收128515万元加非税52012万元存在4500万元差异。",
+      "budgetExpenditureWan": 566538
+    }
+  ]
+}

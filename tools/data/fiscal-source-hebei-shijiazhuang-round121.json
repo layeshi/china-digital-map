@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hebei-round121-changan": {
+      "title": "石家庄市长安区人民政府关于2024年财政决算情况的报告",
+      "publisher": "石家庄市长安区财政局",
+      "url": "https://www.sjzca.gov.cn/attachments/1/202512/31/2024%E5%B9%B4%E5%86%B3%E7%AE%97%E6%8A%A5%E5%91%8A20251231143025268.pdf?sid=682afbd8-920d-4aaa-ac57-3b9354bb22b1"
+    }
+  },
+  "rows": [
+    {
+      "code": 130102,
+      "year": 2024,
+      "source": "hebei-round121-changan",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "报告附表1、表2，PDF第7–8页，决算数列",
+      "budgetRevenueWan": 682351,
+      "taxRevenueWan": 483285,
+      "nonTaxRevenueWan": 199066,
+      "budgetExpenditureWan": 467487,
+      "note": "区政府决算报告，原表未明确是否涵盖所有辖区财政主体，保守记录为财政口径。报告提交审议，最终批准状态待核；非税分项含负数。"
+    }
+  ]
+}

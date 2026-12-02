@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "heilongjiang-round116-saertu": {
+      "title": "2024年大庆市萨尔图区政府财政决算公开",
+      "publisher": "萨尔图区财政局",
+      "url": "https://www.saertu.gov.cn/saertu/zfxxgk1211/202509/c05_389464.shtml"
+    },
+    "heilongjiang-round116-honggang": {
+      "title": "2024年大庆市红岗区政府财政决算公开",
+      "publisher": "红岗区财政局",
+      "url": "https://www.honggang.gov.cn/honggang/zfxxgk12/202509/c05_390913.shtml"
+    },
+    "heilongjiang-round116-longfeng": {
+      "title": "2024年大庆市龙凤区政府财政决算公开",
+      "publisher": "龙凤区财政局",
+      "url": "https://www.dqlf.gov.cn/longfeng/g711/202507/c05_383635.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230602,
+      "year": 2024,
+      "source": "heilongjiang-round116-saertu",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表1.3、1.4，PDF第9、10页，决算数列",
+      "budgetRevenueWan": 61489,
+      "taxRevenueWan": 51240,
+      "nonTaxRevenueWan": 10249,
+      "budgetExpenditureWan": 181639,
+      "note": "税种明细加总与税收合计一致；按政府财政范围保守收录，不采用表内异常同比列。"
+    },
+    {
+      "code": 230605,
+      "year": 2024,
+      "source": "heilongjiang-round116-honggang",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "政府财政决算表2.3、2.4，PDF第15、16页，决算数列",
+      "budgetRevenueWan": 21189,
+      "taxRevenueWan": 17886,
+      "nonTaxRevenueWan": 3303,
+      "budgetExpenditureWan": 74701,
+      "note": "报告称区本级草案，税收、非税及收支与决算表一致，最终批复待核。"
+    },
+    {
+      "code": 230603,
+      "year": 2024,
+      "source": "heilongjiang-round116-longfeng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府财政决算表2.3第17–18页、表2.4第18–19页，决算数列",
+      "budgetRevenueWan": 85140,
+      "taxRevenueWan": 67961,
+      "nonTaxRevenueWan": 17179,
+      "budgetExpenditureWan": 152988,
+      "note": "区本级财政公开，税收、非税、收入和支出与报告一致。"
+    }
+  ]
+}

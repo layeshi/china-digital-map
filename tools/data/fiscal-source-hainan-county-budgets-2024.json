@@ -1,0 +1,176 @@
+{
+  "sources": {
+    "hainan-statistical-monthly-december-2024": {
+      "title": "《海南统计月报》2024年12月 分市县财政收支",
+      "publisher": "海南省统计局",
+      "url": "https://stats.hainan.gov.cn/tjj/tjsu/jdsj/2024/202501/P020250127360656758872.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 469001,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 25474,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 299029
+    },
+    {
+      "code": 469002,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 136414,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 681994
+    },
+    {
+      "code": 469005,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 170492,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 852890
+    },
+    {
+      "code": 469006,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 205250,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 718274
+    },
+    {
+      "code": 469007,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 120724,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 548645
+    },
+    {
+      "code": 469021,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 73565,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 431507
+    },
+    {
+      "code": 469022,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 30077,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 330869
+    },
+    {
+      "code": 469023,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 551926,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 1035888
+    },
+    {
+      "code": 469024,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 76166,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 606572
+    },
+    {
+      "code": 469025,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 22072,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 309502
+    },
+    {
+      "code": 469026,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 101623,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 363885
+    },
+    {
+      "code": 469027,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 77238,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 553471
+    },
+    {
+      "code": 469028,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 341882,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 793972
+    },
+    {
+      "code": 469029,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 53095,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 374752
+    },
+    {
+      "code": 469030,
+      "year": 2024,
+      "source": "hainan-statistical-monthly-december-2024",
+      "locator": "第37及38页，分市县财政收支",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "budgetRevenueWan": 37400,
+      "note": "统计期为2024年1—12月累计；原表只列地方一般公共预算收入和支出，未单列税收或非税总额。",
+      "budgetExpenditureWan": 388822
+    }
+  ]
+}

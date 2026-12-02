@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "hebei-round54-lunan": {
+      "title": "2024年政府总决算公开",
+      "publisher": "唐山市路南区财政局",
+      "url": "http://www.lunan.gov.cn/lunanqu/lnqbjjs/20250707/1211603811.html"
+    },
+    "hebei-round54-guye": {
+      "title": "2024年古冶区政府决算公开",
+      "publisher": "唐山市古冶区财政局",
+      "url": "http://www.guye.gov.cn/guye/gyqbjjs/20251225/1211615941.html"
+    },
+    "hebei-round54-qianan": {
+      "title": "2024年迁安市政府决算公开",
+      "publisher": "迁安市财政局",
+      "url": "http://www.qianan.gov.cn/content/content_xxgk.jsp?contentId=133046"
+    },
+    "hebei-round54-luanzhou": {
+      "title": "滦州市2024年度财政总决算",
+      "publisher": "滦州市财政局",
+      "url": "http://www.luanxian.gov.cn/uploadfile/2025/0901/20250901052704489.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 130202,
+      "year": 2024,
+      "source": "hebei-round54-lunan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年政府总决算及说明》§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 256587,
+      "taxRevenueWan": 206851,
+      "nonTaxRevenueWan": 49736,
+      "budgetExpenditureWan": 425106,
+      "note": "收入和支出与河北统计年鉴对应地区行一致。政府公开目录或决算表目录标明本级，保留本级财政范围。"
+    },
+    {
+      "code": 130204,
+      "year": 2024,
+      "source": "hebei-round54-guye",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年政府决算公开表》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 130880,
+      "taxRevenueWan": 101209,
+      "nonTaxRevenueWan": 29671,
+      "budgetExpenditureWan": 264956,
+      "note": "收入和支出与河北统计年鉴对应地区行一致。政府公开目录或决算表目录标明本级，保留本级财政范围。"
+    },
+    {
+      "code": 130283,
+      "year": 2024,
+      "source": "hebei-round54-qianan",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年迁安市政府决算公开》§1、§2，决算数列，PDF第5–6页",
+      "budgetRevenueWan": 670822,
+      "taxRevenueWan": 264498,
+      "nonTaxRevenueWan": 406324,
+      "budgetExpenditureWan": 1003193,
+      "note": "收入和支出与河北统计年鉴对应地区行一致。"
+    },
+    {
+      "code": 130284,
+      "year": 2024,
+      "source": "hebei-round54-luanzhou",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算§1、§2，决算数列，PDF第6–7页",
+      "budgetRevenueWan": 266141,
+      "taxRevenueWan": 174504,
+      "nonTaxRevenueWan": 91637,
+      "budgetExpenditureWan": 470224,
+      "note": "收入和支出与河北统计年鉴对应地区行一致。政府公开目录或决算表目录标明本级，保留本级财政范围。"
+    }
+  ]
+}

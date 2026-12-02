@@ -901,6 +901,22 @@ dialog::backdrop{background:#07121fc7}
 .cv-metric strong{font:750 17px/1.18 var(--serif);color:#f5dfaf;font-variant-numeric:tabular-nums}
 .cv-metric .cv-above{color:#b8d49b}
 .cv-metric .cv-below{color:#edb197}
+.cv-statistics{margin:10px 0 12px}
+.cv-statistics a{color:#e4cb8e}
+.cv-statistics .cv-compare th,.cv-statistics .cv-compare td{font-variant-numeric:tabular-nums}
+.cv-housing-chart{margin:5px 0 8px;padding:5px 7px;border:1px solid var(--line);border-radius:5px;background:#16283a}
+.cv-housing-chart svg{display:block;width:100%;height:auto}
+.cv-housing-chart text{fill:#d7d6c5;font:11px var(--sans)}
+.cv-housing-chart path,.cv-housing-chart polyline{fill:none}
+.cv-housing-grid{stroke:#526174;stroke-width:1}
+.cv-housing-base{stroke:#a9b0b8;stroke-width:1;stroke-dasharray:4 3}
+.cv-housing-new,.cv-housing-resale{stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cv-housing-new{stroke:#f0c17c}
+.cv-housing-resale{stroke:#90d0c4}
+.cv-housing-chart figcaption{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:11px;color:#e6d7b9}
+.cv-housing-chart figcaption small{font-size:inherit;color:#c5c7c6}
+.cv-housing-chart figcaption span::before{content:"";display:inline-block;width:11px;margin:0 4px 3px 0;border-top:2px solid #f0c17c}
+.cv-housing-chart figcaption span:nth-child(2)::before{border-color:#90d0c4}
 .cv-standout{display:flex;align-items:center;gap:8px;padding:6px 8px;margin:0 0 7px;
   border:1px solid #caa56a6e;border-left:3px solid #d6a85c;border-radius:5px;background:linear-gradient(115deg,#34465a,#1e3244)}
 .cv-standout>svg{width:22px;height:22px;color:#f6cd84}

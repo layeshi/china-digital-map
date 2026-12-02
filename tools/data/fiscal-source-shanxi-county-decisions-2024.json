@@ -1,0 +1,2221 @@
+{
+  "sources": {
+    "shanxi-fiscal-final-140122-78365439": {
+      "title": "02 阳曲县2024年财政决算表（草案）",
+      "publisher": "阳曲县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6079936805324eee8a8dcf2087eed507/db200054-62bb-4c80-a0ed-c9bdcccb83cd.rar"
+    },
+    "shanxi-fiscal-final-140524-38abd10e": {
+      "title": "陵川县2024年度财政决算报告",
+      "publisher": "陵川县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6981d9e7acf444edaf5c6eb6e00d62d8/0705d4f2-be63-4743-9b8d-d1f152a4340e.pdf"
+    },
+    "shanxi-fiscal-final-140931-4571e58f": {
+      "title": "1.关于保德县2024年财政决算及2025年上半年财政预算执行情况的报告",
+      "publisher": "保德县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/9fdb8fdc62414668b354367428a149e6/bf4fa97f-0bd7-4e80-98fa-06d979097120.pdf"
+    },
+    "shanxi-fiscal-final-140109-7d191b72": {
+      "title": "2.万柏林区2024年总决算草案报表",
+      "publisher": "万柏林区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/f0c1cb00eaec4b9a93667726e790600c/9c77e10f-beca-4473-8c78-5bba196c02f5.pdf"
+    },
+    "shanxi-fiscal-final-140226-bf0d16b2": {
+      "title": "关于左云县2024年财政决算(草案)的汇报（上人大常委会）",
+      "publisher": "左云县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/4d57ccfd9f444f0791fe2611f278fe07/2866f682-3df2-4e5f-b214-8db8318012c4.pdf"
+    },
+    "shanxi-fiscal-final-140502-3ef1b825": {
+      "title": "2024年决算报告和2025年1-9月执行情况",
+      "publisher": "城区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/64b576d473b14a7fba9e8a0302e360f7/91c081ee-b6d5-4150-b064-1d2c95020f51.pdf"
+    },
+    "shanxi-fiscal-final-140621-5376a16a": {
+      "title": "2024年山阴县政府总决算公开表",
+      "publisher": "山阴县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/dcffd9bce3fb493984a9055e2f237261/1c1fde2d-4eaa-4be1-a938-c49a95f4d075.pdf"
+    },
+    "shanxi-fiscal-final-140623-abece656": {
+      "title": "1、关于右玉县2024年财政决算情况的报告",
+      "publisher": "右玉县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/dd9f8fada2ac40ee830f5694c2690a1a/a4020e9e-f67c-4f78-b0c2-a263c91875df.pdf"
+    },
+    "shanxi-fiscal-final-140822-5dd7fbdd": {
+      "title": "3、万荣县2024年政府财政决算公开表",
+      "publisher": "万荣县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/851037290b644a9aac35db678e41804f/2c1f410a-c66f-477e-a730-ae31ad027f6c.pdf"
+    },
+    "shanxi-fiscal-final-140902-749eb5c4": {
+      "title": "2024忻府区财政决算公开相关报表",
+      "publisher": "忻府区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e43a1edb04c94751a2e894d735987f7d/6bccd6a8-5197-4ad6-b03f-2645d213c15e.pdf"
+    },
+    "shanxi-fiscal-final-140925-7ec33335": {
+      "title": "2、宁武县2024年财政决算和2025年上半年财政预算执行情况报告",
+      "publisher": "宁武县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/74dfc85647fb474285dd102dae171222/b9e248f6-c483-4b6c-b646-cd1cc59241d8.pdf"
+    },
+    "shanxi-fiscal-final-141130-4bd22ecc": {
+      "title": "2.交口县2024年财政决算及2025年上半年预算执行情况报告",
+      "publisher": "交口县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/35d518869ced4416a53281ea4ef61230/053e0010-892e-44e9-92f0-3f0e75d958e5.pdf"
+    },
+    "shanxi-fiscal-final-140431-county-workbook": {
+      "title": "沁源县2024年财政总决算公开报表",
+      "publisher": "沁源县财政局",
+      "url": "https://www.qinyuan.gov.cn/qyxxgk/zfxxgk/bmxxgk/xzfgzbm/czj/qzqd_225397/zwgksx_221022/zfjs01/202509/P020250902344510372947.xlsx"
+    },
+    "shanxi-fiscal-execution-140727-83e5acc1": {
+      "title": "祁县2025年政府预算草案表",
+      "publisher": "祁县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA11/2025/1ecd186bf346476585659908ed566d60/418dad22-4bcd-4a25-bd03-d4464647f563.pdf"
+    },
+    "shanxi-fiscal-execution-140930-d7dd83b4": {
+      "title": "2025年河曲县政府预算报表公开(11)",
+      "publisher": "河曲县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA11/2025/2c02cd5f020e42c6918cbc9d703b50cb/8f6eb84c-de9d-4801-8e82-a7395a0f9145.pdf"
+    },
+    "shanxi-fiscal-final-140105-be09d94a": {
+      "title": "（公开）关于小店区2024年财政决算草案和2025年上半年财政预算执行情况的报告",
+      "publisher": "小店区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/35185edbc5ae4342b130e9d781aeafa4/d4437f79-b752-4145-907f-7bbc139faace.pdf"
+    },
+    "shanxi-fiscal-final-140106-a6fa5f31": {
+      "title": "2.2024年决算草案报表",
+      "publisher": "迎泽区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/41b98796f3c745c9ae67f80ce17a0a44/3d9484c9-32cc-4eef-97a6-b8b3d7bea9c6.pdf"
+    },
+    "shanxi-fiscal-final-140107-8b35a56e": {
+      "title": "2024年太原市杏花岭区财政决算附表",
+      "publisher": "杏花岭区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/2328b52d1dfa45cc8e1f2a5f3f6af9e8/07b8bc96-7600-4f64-9302-6904d692c4ec.pdf"
+    },
+    "shanxi-fiscal-final-140108-f515b7cc": {
+      "title": "2024年本级财政决算和2025年上半年财政预算执行的报告",
+      "publisher": "尖草坪区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/f92f609fd59745b681aeb627b4a7f84f/758efdb2-759a-424b-9e89-80950475b83f.pdf"
+    },
+    "shanxi-fiscal-final-140110-2d6ada1c": {
+      "title": "2024年财政决算及2025年上半年财政预算执行情况的报告",
+      "publisher": "晋源区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/2e84343ea7ba4f65ac6f90407518a2cf/2576c66c-f771-4990-abe9-dc78d6500cfc.pdf"
+    },
+    "shanxi-fiscal-final-140121-9df3ccd7": {
+      "title": "2024年决算公开表",
+      "publisher": "清徐县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/21db3570cc49491088d64951b5e9e378/c18bcdd5-9d72-4f22-a2a8-06a61da71ae4.pdf"
+    },
+    "shanxi-fiscal-final-140123-d9838a21": {
+      "title": "2024年财政决算（草案）及2025年上半年财政预算执行情况报告",
+      "publisher": "娄烦县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ad734df16978455fb13dea8551d52092/ef04fd40-04d4-4abb-9016-a69f4e5fbbde.pdf"
+    },
+    "shanxi-fiscal-final-140123-696fe707": {
+      "title": "娄烦县2024年财政总决算公开表",
+      "publisher": "娄烦县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ad734df16978455fb13dea8551d52092/f80e2c6d-de2b-451b-a941-11aceb6be5f8.pdf"
+    },
+    "shanxi-fiscal-final-140181-7c7a3999": {
+      "title": "2024年决算公开",
+      "publisher": "古交市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/5eff562418ce47f6b51a6e4e1e5c824e/a6a8c453-ef2c-4b10-929d-0dfff7b60438.pdf"
+    },
+    "shanxi-fiscal-final-140212-081e74a2": {
+      "title": "送审2-正文部分-2024年财政总决算报表 ",
+      "publisher": "新荣区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6578666f275c4686a360dcaa3cf15849/f7c3a6c8-82d0-4152-a536-5da3d2b8bb3b.pdf"
+    },
+    "shanxi-fiscal-final-140213-1b0c847d": {
+      "title": "2024平城区财政总决算报表",
+      "publisher": "平城区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e8a6275fc84f4bb0a1d2260ffc492b10/ae4fed4c-5bd2-49bf-be85-75c83abc46a5.pdf"
+    },
+    "shanxi-fiscal-final-140214-4df18c3e": {
+      "title": "10、2024年大同市云冈区决算公开表",
+      "publisher": "云冈区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/69d0cf700ccd4c869688731f61d70885/32f1c885-e928-47e1-ab08-f7fd4768b2a1.pdf"
+    },
+    "shanxi-fiscal-final-140215-82736d7e": {
+      "title": "2024年财政总决算生成表",
+      "publisher": "云州区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/5adfd73bf49d48009fa1a606dba61c65/285d4d3a-83c9-4cbc-81ec-6e84da5ff88b.pdf"
+    },
+    "shanxi-fiscal-final-140221-f274e219": {
+      "title": "2024年决算生成表",
+      "publisher": "阳高县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/b6023a42601b4627876a2956b3992230/08c66ce6-0449-415f-85df-51236217fac1.pdf"
+    },
+    "shanxi-fiscal-final-140222-eb118839": {
+      "title": "天镇县政府决算公开-2024年合并PDF",
+      "publisher": "天镇县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/423804dedcbb4551b023f362665c4115/84f9809d-d1f4-4be9-ace5-95e59e582955.pdf"
+    },
+    "shanxi-fiscal-final-140223-1c060b6a": {
+      "title": "广灵县2024年政府决算公开报表-定稿",
+      "publisher": "广灵县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/71bf669bf2534c76b4ae1403cc73c510/a65a1bcf-954b-4d4c-8210-c6737e3e0eed.pdf"
+    },
+    "shanxi-fiscal-final-140224-5015a6bc": {
+      "title": "2024年灵丘县政府决算公开表",
+      "publisher": "灵丘县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/9eb6c0d32a374ded8bb5b6529d1be3eb/402ee43e-eda1-4aa3-8ac6-e558acb37b0c.pdf"
+    },
+    "shanxi-fiscal-final-140225-f7a585e0": {
+      "title": "2.浑源县2024年政府决算公开表",
+      "publisher": "浑源县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/98b2e32f67ec4affb358e9d49829d625/75b63625-844b-45bc-bc23-7597a0b45a59.pdf"
+    },
+    "shanxi-fiscal-final-140302-cbb8a52c": {
+      "title": "2024年度阳泉城区一般公共预算收入决算表",
+      "publisher": "城区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/c3f4218fbafa4764976f958509561ad6/a8de59ac-8a9c-4abe-88e4-8f1ea11e5c56.pdf"
+    },
+    "shanxi-fiscal-final-140303-1b62cd5a": {
+      "title": "五、2024年度阳泉矿区一般公共预算收入决算表",
+      "publisher": "矿区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/3238dcc01785471daab7720151450cc1/d7780296-56ef-46c4-b9fa-13d4930800ff.pdf"
+    },
+    "shanxi-fiscal-final-140311-0867d8b5": {
+      "title": "2024年度阳泉郊区一般公共预算收入决算录入表",
+      "publisher": "郊区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6e4d9ee3a61c4761bde740699b244918/2832c679-1e4c-4916-a67c-0ea43b1a47cc.pdf"
+    },
+    "shanxi-fiscal-final-140321-3232011e": {
+      "title": "平定县二○二四年度财政总决算报表",
+      "publisher": "平定县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/c7d08a982d3746c085d51f32a51c2878/34ab04b8-b5a2-4155-abcd-5e8e7a2fd9a1.pdf"
+    },
+    "shanxi-fiscal-final-140322-5e6ad97f": {
+      "title": "2024年财政总决算报表",
+      "publisher": "盂县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/485d7bb7d78b46ea9d94b3e0fc37d6b0/255f9eae-e113-4f20-b55f-a2d9d2058047.pdf"
+    },
+    "shanxi-fiscal-final-140403-88f2dea5": {
+      "title": "9、2024年度长治市潞州区财政总决算报表",
+      "publisher": "潞州区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/40130aab0d334d0ab31afb066d62d729/9b8e9279-3e81-48a8-b4a4-721ba06652bc.pdf"
+    },
+    "shanxi-fiscal-final-140404-2bda1178": {
+      "title": "2024年度财政总决算公开报表",
+      "publisher": "上党区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/a258f1a451774e39a79d3ccc51de9e49/eecbb626-8665-410d-8173-d034b2e3ecb2.pdf"
+    },
+    "shanxi-fiscal-final-140405-2d6f482a": {
+      "title": "2024年度长治市屯留区总决算报表",
+      "publisher": "屯留区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e9260ea178e04ba9a3ed5b29c3557562/8fdae16d-2acf-4215-9208-a66a7a0affb5.pdf"
+    },
+    "shanxi-fiscal-final-140406-cd729798": {
+      "title": "6.长治市潞城区2024年度财政总决算报表",
+      "publisher": "潞城区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/4a9618da0ad146e08a199a142a5440ea/5ca706b6-ddea-4a77-b754-1be5403725cd.pdf"
+    },
+    "shanxi-fiscal-final-140423-a2e40a78": {
+      "title": "襄垣县2024年政府决算公开表",
+      "publisher": "襄垣县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/0975fca085aa4a228465adbde81bc869/217e7d7d-c34c-4a02-bbc1-fe8efc1f8053.pdf"
+    },
+    "shanxi-fiscal-final-140425-61822a6f": {
+      "title": "平顺县人民政府关于2024年财政收支决算情况的报告",
+      "publisher": "平顺县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/670dc82192d341f092e21d5efa181f03/1dd6f970-a095-47a3-827f-0599f811bfd4.pdf"
+    },
+    "shanxi-fiscal-final-140427-5e6899e7": {
+      "title": "2024年壶关县财政总决算报表",
+      "publisher": "壶关县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ff1df8254ce64ca1b24c095607856e5b/1d3e6b43-6778-4cdf-b8f0-7197d133c0d0.pdf"
+    },
+    "shanxi-fiscal-final-140428-c88a82ea": {
+      "title": "长子县2024年政府决算表",
+      "publisher": "长子县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/eaf9ef95d7a74117a269d3ddafed409a/cb636ea6-9fd5-4e47-a4dc-ddb55ba4e49a.pdf"
+    },
+    "shanxi-fiscal-final-140429-a2d02094": {
+      "title": "2024年总决算生成表",
+      "publisher": "武乡县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/31b5e0130e64433b9b4c414e47f2f65d/feb19de5-de48-4932-bdc9-6d86ba73748f.pdf"
+    },
+    "shanxi-fiscal-final-140430-cb8c6967": {
+      "title": "2024年沁县财政总决算报表",
+      "publisher": "沁县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/b81b7f5f7a45417e9c08ec5127c5e343/74030f68-3cd0-4208-8d8a-5dbd8bd869fa.pdf"
+    },
+    "shanxi-fiscal-final-140521-915acd9d": {
+      "title": "2024年度沁水县政府决算公开表",
+      "publisher": "沁水县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/868af867e1d54950aad8f992060218ab/8665d15b-6e97-4acd-892f-0cdf4787e35e.pdf"
+    },
+    "shanxi-fiscal-final-140522-679a9a37": {
+      "title": "阳城县2024年财政决算报表",
+      "publisher": "阳城县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/a0287a89aef6422daf128fbf471454b6/2bf50232-3531-4c10-8d90-37b5b367f6b8.pdf"
+    },
+    "shanxi-fiscal-final-140525-bb640e36": {
+      "title": "2024年决算附表(1) ",
+      "publisher": "泽州县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/dfcc64c68ed44b7c8747f972b5078e20/aad9c3da-60e8-4212-94c2-d58cf34eb1ee.pdf"
+    },
+    "shanxi-fiscal-final-140581-0fa93e16": {
+      "title": "2024年财政总决算报表",
+      "publisher": "高平市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/181248de091f402d860f77075b144687/a8b2709a-3613-498e-b942-3361abe7d2a5.pdf"
+    },
+    "shanxi-fiscal-final-140603-b021672c": {
+      "title": "2024年平鲁区财政总决算表",
+      "publisher": "平鲁区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/9601067b1d434ea494ef33fbd012d6a5/f587ed32-79dd-4168-b8d0-1269567d4dd4.pdf"
+    },
+    "shanxi-fiscal-final-140622-c5b9ca8e": {
+      "title": "1.2024年财政决算情况和2025年1-6月预算执行情况的报告（人大）",
+      "publisher": "应县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/19ff865e297442fb988a331e72e7bfeb/6d580f39-54ce-42b8-a455-a1d78c031298.pdf"
+    },
+    "shanxi-fiscal-final-140623-7201a8d3": {
+      "title": "2、2024年右玉县政府决算公开表",
+      "publisher": "右玉县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/dd9f8fada2ac40ee830f5694c2690a1a/ed0092e6-34d9-45e3-bd9d-91cb187976a0.pdf"
+    },
+    "shanxi-fiscal-final-140681-51851afa": {
+      "title": "2.怀仁市2024年度财政决算表",
+      "publisher": "怀仁市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6f1f1da28f684851ab36b9e55aced6d7/7427425a-cc5d-4a9f-a785-f5fc866b1f8b.pdf"
+    },
+    "shanxi-fiscal-final-140702-91f5131e": {
+      "title": "6.榆次区2024年政府决算公开表",
+      "publisher": "榆次区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/5476887f864e47f4b3c35a8ff6b35391/4a580781-320d-4f7e-8096-ed75ff6c7f9e.pdf"
+    },
+    "shanxi-fiscal-final-140703-65c508fa": {
+      "title": "附件1：2024年财政总决算报表_生成表",
+      "publisher": "太谷区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/79a9f4fb51c047119926ed232da165ea/79564ab1-6a56-4eaa-b4bf-cbfb4b9b1b05.pdf"
+    },
+    "shanxi-fiscal-final-140721-9dea371d": {
+      "title": "07.榆社县2024年度政府决算公开表",
+      "publisher": "榆社县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/bba531a1ef794412851a4cfbeeffc1c5/b3edb128-39e5-4bb2-876a-0ea67e1e03c6.pdf"
+    },
+    "shanxi-fiscal-final-140722-7bdc9dc3": {
+      "title": "7、左权县2024年财政决算收支情况表",
+      "publisher": "左权县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6b48e177d8b3421eaa2163513c1d4485/f0feb2e3-1bfa-4f3f-9086-74ae4c92ec1c.pdf"
+    },
+    "shanxi-fiscal-final-140723-863b2afb": {
+      "title": "2024年和顺县财政决算公开表",
+      "publisher": "和顺县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/84449e08625e4b85a2faab6a6456df8f/d7978294-ec91-45d9-91fe-7bb54214795a.pdf"
+    },
+    "shanxi-fiscal-final-140723-30352992": {
+      "title": "关于和顺县2024年财政决算报告",
+      "publisher": "和顺县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/84449e08625e4b85a2faab6a6456df8f/bf9382c5-c548-47ff-ad0d-f43b3bd05c05.pdf"
+    },
+    "shanxi-fiscal-final-140724-98e41bc9": {
+      "title": "附件1、2024年政府总决算公开表",
+      "publisher": "昔阳县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e1c1f38b4a964fefb915ba656fcd3b87/bb6ef229-e9f5-49fd-9059-2a420c15c6e7.pdf"
+    },
+    "shanxi-fiscal-final-140725-eafb2d63": {
+      "title": "5-寿阳县一般公共预算收入决算表",
+      "publisher": "寿阳县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/7a5ff3f8e33d45ef84c604361399f536/d80a7b17-6bdb-49c3-96d7-018b49568ab5.pdf"
+    },
+    "shanxi-fiscal-final-140728-0959a1d8": {
+      "title": "2024年平遥县财政决算相关报表",
+      "publisher": "平遥县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/04ad9aaeda1b414e881a553017fcc4b3/ecc8f568-7a5d-4734-a6af-9112129aa0bd.pdf"
+    },
+    "shanxi-fiscal-final-140729-44a6a6b7": {
+      "title": "2024年县级财政决算情况报告",
+      "publisher": "灵石县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/0da02511965c42fc9e043f1680b90a5d/50fd32ce-11ee-4740-a846-89ef48b90f99.pdf"
+    },
+    "shanxi-fiscal-final-140781-38929b4b": {
+      "title": "关于介休市2024年财政决算（草案）及2025年上半年财政预算执行情况的报告",
+      "publisher": "介休市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/70601f9539f54ac1a344929b3e971636/b49f8a08-eff5-46a4-960f-f6de2367e1da.pdf"
+    },
+    "shanxi-fiscal-final-140802-a0497c58": {
+      "title": "2024年盐湖区政府决算报告",
+      "publisher": "盐湖区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/8b982d1f5c424a9188f5386a0850765d/962f056a-0a0e-4b43-af44-b67846726dae.pdf"
+    },
+    "shanxi-fiscal-final-140821-584d43d2": {
+      "title": "3.2024年临猗县本级总决算报表",
+      "publisher": "临猗县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/1d4999a1e6674176aedfdb35741dd549/8e0a867e-c41f-4f86-ad9c-4f25815b34fa.pdf"
+    },
+    "shanxi-fiscal-final-140823-ab7e463a": {
+      "title": "2 闻喜县2024年总决算报表",
+      "publisher": "闻喜县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/eb68410ef2a24d1a986e601d83708af5/2ee6716b-e486-4065-95ed-f9894ac9f74a.pdf"
+    },
+    "shanxi-fiscal-final-140824-84891dd5": {
+      "title": "政府决算公开-2024年 2.2024年决算表",
+      "publisher": "稷山县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/42b69169983d4b68b6771acde9407a2f/b60f8d49-5e40-4057-ac41-435788a014a2.pdf"
+    },
+    "shanxi-fiscal-final-140825-f4885f5f": {
+      "title": "2024年新绛县政府决算收支情况表",
+      "publisher": "新绛县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/b25668573ec348e1918dacb40f81fd2e/6c11a415-c371-4f79-8a9c-5ed93ce18ec8.pdf"
+    },
+    "shanxi-fiscal-final-140826-d2eec39a": {
+      "title": "绛县2024年决算报告及2025年1-7月预算执行",
+      "publisher": "绛县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6639c2e8f3d0434190aa5e651d418eb7/70a5b4b8-f2ab-42ff-8d1e-47475205111e.pdf"
+    },
+    "shanxi-fiscal-final-140827-d33fc025": {
+      "title": "7-2024年总决算导出生成表",
+      "publisher": "垣曲县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/eb53fb0c722245fea6beb0d50b332918/8be356b1-d4ad-460d-825d-8d8e6d4d5c0d.pdf"
+    },
+    "shanxi-fiscal-final-140828-5f8d417c": {
+      "title": "夏县2024年总决算报表总表",
+      "publisher": "夏县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/bf21d853b6234932bc8ae7c2a5f2f207/bc9b4cd9-1ab2-463d-9be5-55a78e93aa65.pdf"
+    },
+    "shanxi-fiscal-final-140829-80f028c9": {
+      "title": "2024年平陆县政府决算公开-3.平陆县2024年财政总决算报表 ",
+      "publisher": "平陆县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/8112e23f61e24f96bbf0809ddecf7090/6e4a6d25-1458-4c1f-9083-81b7754aee6f.pdf"
+    },
+    "shanxi-fiscal-final-140830-2cdc17f8": {
+      "title": "芮城县2024年度政府决算",
+      "publisher": "芮城县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6882682d04ca46609d9ea3a4b0bfa0ce/4cd40a57-663a-4a30-b286-47a8d73bc0e3.pdf"
+    },
+    "shanxi-fiscal-final-140881-7f11e9f0": {
+      "title": "3.永济市2024年决算公开明细表",
+      "publisher": "永济市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/529fb0432b044af1bd25cf350721f858/dc6dc2bc-aa82-4317-ab3f-d185e87389af.pdf"
+    },
+    "shanxi-fiscal-final-140882-5f91b56f": {
+      "title": "2024年河津市财政总决算报表",
+      "publisher": "河津市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/4d3d003c9cb94a5a82ebaa20b9dfcbb1/8f9bbb95-3a3f-42f0-b018-30a7a9d4b427.pdf"
+    },
+    "shanxi-fiscal-final-140921-f6df8bd1": {
+      "title": "2.2024年定襄县财政总决算报表",
+      "publisher": "定襄县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e59392ca632844d7a7244f4fe29781c6/94d7fbb7-e880-4e84-9fbd-bdd5534b39c2.pdf"
+    },
+    "shanxi-fiscal-final-140922-6556d8b2": {
+      "title": "2024年度五台县财政总决算说明",
+      "publisher": "五台县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/1c7ea6938bdd4d88b84d1f27fe7d810a/02034091-d140-47fc-8d1e-25f18a1b06c4.pdf"
+    },
+    "shanxi-fiscal-final-140923-c197cc69": {
+      "title": "3、代县2024年总决算报表",
+      "publisher": "代县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/a27a56e805574fea8081f45320b5e8b8/77139d11-40b0-4a56-8bd5-ee1b9206add3.pdf"
+    },
+    "shanxi-fiscal-final-140924-5b1cb8e4": {
+      "title": "2.繁峙县2024年总决算表",
+      "publisher": "繁峙县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/44b4daa06114436aafd537d123c8d913/0d2311b3-695c-417f-aa6a-37a6aa5bdc08.pdf"
+    },
+    "shanxi-fiscal-final-140926-6b5264fd": {
+      "title": "2、2024年静乐县财政总决算表",
+      "publisher": "静乐县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/b6ef20c050b045c3a8cf960d067cea1c/63e1b3e2-aee3-4bdc-b6ad-139b8106fe77.pdf"
+    },
+    "shanxi-fiscal-final-140927-20d08401": {
+      "title": "财政总决算报表_2024年_神池县_2025-02-06 15_48_14",
+      "publisher": "神池县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e393b16151c647648f829b667ac0cfc0/a5471f58-2950-443a-8fad-239f56b0a566.pdf"
+    },
+    "shanxi-fiscal-final-140929-ec7ca63a": {
+      "title": "2、2024年岢岚县财政总决算表",
+      "publisher": "岢岚县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/31038a1611324765af7d5eebc5937e8d/11aed00b-3364-4fda-9d9f-e84632087ee6.pdf"
+    },
+    "shanxi-fiscal-final-140932-5ffa7e44": {
+      "title": "2.2024年偏关县财政总决算表",
+      "publisher": "偏关县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/2d651f24226943b7869c8081e054889b/2ba1127c-0ac8-4713-b4bc-e2bcd4cfd05f.pdf"
+    },
+    "shanxi-fiscal-final-140981-ed0a2646": {
+      "title": "8、2024年原平市财政决算公开表",
+      "publisher": "原平市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ea8bdc735b5a4822a1b96f2d479117b6/18332016-3807-42cf-aff4-fc2482761301.pdf"
+    },
+    "shanxi-fiscal-final-140981-6401f9ee": {
+      "title": "7、2024年原平市本级财政决算公开表",
+      "publisher": "原平市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ea8bdc735b5a4822a1b96f2d479117b6/b5a1226d-2e9b-4bcb-8538-68b9adf4dfa7.pdf"
+    },
+    "shanxi-fiscal-final-141002-6f90a151": {
+      "title": "2024年决算生成表",
+      "publisher": "尧都区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/557b89edca0a493aadfb3da8f1274681/a7d135d3-5f5a-41b9-86f8-0bd4e56d0f63.pdf"
+    },
+    "shanxi-fiscal-final-141021-650c7f72": {
+      "title": "关于曲沃县2024年财政决算及2025年上半年财政预算执行、预算调整情况的报告",
+      "publisher": "曲沃县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/f4920f3186ac4fdab4704dc2c5a51a15/f4de6045-e45a-401f-950b-a5841057af36.pdf"
+    },
+    "shanxi-fiscal-final-141022-a4a39c7d": {
+      "title": "2-2024年决算公开用表（翼城县）",
+      "publisher": "翼城县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/3ece527742cd437685aba1f4f673aa42/2340a04e-024b-4799-b922-b681ae059687.pdf"
+    },
+    "shanxi-fiscal-final-141023-2b623253": {
+      "title": "3.2024年财政总决算报表",
+      "publisher": "襄汾县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ab3221223b1a405fa4a7f80a012b2cca/e41c58db-61d6-4d8c-9166-acf8b1d28b2d.pdf"
+    },
+    "shanxi-fiscal-final-141024-711f7ded": {
+      "title": "（3）2024年政府决算表",
+      "publisher": "洪洞县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/0b07323c25664894bcb971493a36f54e/655ae925-4294-4344-9edd-5dd023007d5b.pdf"
+    },
+    "shanxi-fiscal-final-141025-39aaaedc": {
+      "title": "2.2024年古县财政决算表",
+      "publisher": "古县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/fd807c88bae345d081e78cd12191603d/00d71210-da4c-4720-bfbd-ef86181817b3.pdf"
+    },
+    "shanxi-fiscal-final-141026-cc68e8e3": {
+      "title": "1.安泽县2024年财政决算及2025年1—6月份财政预算执行情况的报告",
+      "publisher": "安泽县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/25e5b7fd0ffa4aa5819864918d83353f/74e06f07-aa5a-400b-8ed3-7cf7efc51382.pdf"
+    },
+    "shanxi-fiscal-final-141027-83a6133d": {
+      "title": "关于2024年县级财政决算和2025年上半年财政预算执行情况的报告",
+      "publisher": "浮山县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/f98cebcf1c024645a1d034d2a86f26b2/e1e2d052-3f89-45ca-bff5-4f6e3521de46.pdf"
+    },
+    "shanxi-fiscal-final-141028-3143dc39": {
+      "title": "2.2024年吉县财政决算公开表",
+      "publisher": "吉县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6664e4fe18e14f56b3915d398cd8b2b3/495c95d2-d7d5-4329-8fce-585ee7449262.pdf"
+    },
+    "shanxi-fiscal-final-141028-4b8f8682": {
+      "title": "1.关于吉县2024年财政决算（草案）和2025年1-7月财政预算执行情况的报告",
+      "publisher": "吉县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/6664e4fe18e14f56b3915d398cd8b2b3/893deb78-a53a-4915-9ef3-c52b395d0223.pdf"
+    },
+    "shanxi-fiscal-final-141029-48becd92": {
+      "title": "2.2024年财政总决算报表",
+      "publisher": "乡宁县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/ed51b21bd69342dc99d7e6705cf97fa5/a9056fa9-41c0-4cb3-b381-218430bb8c31.pdf"
+    },
+    "shanxi-fiscal-final-141030-f261435a": {
+      "title": "2、大宁县2024年财政总决算报表",
+      "publisher": "大宁县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/5cabebb233c447eba1a0992f64378882/3edd72b3-fe07-41a5-9ea0-6b29c4655604.pdf"
+    },
+    "shanxi-fiscal-final-141031-9b337b86": {
+      "title": "2.隰县2024年财政总决算报表",
+      "publisher": "隰县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/fefc6f8e32a041019bf2bb738ace5aa0/b1174180-9609-4ffb-ad51-3c430254da04.pdf"
+    },
+    "shanxi-fiscal-final-141031-77429464": {
+      "title": "1.隰县2024年财政决算及2025年上半年财政预算执行情况的报告",
+      "publisher": "隰县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/fefc6f8e32a041019bf2bb738ace5aa0/ab7f75e6-3be3-4e49-ba0f-703f0faf8cae.pdf"
+    },
+    "shanxi-fiscal-final-141032-6125bf1e": {
+      "title": "2.2024年县级政府决算表",
+      "publisher": "永和县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/a00d54ea1103449282ba0609088ed563/c9800a8f-f0a7-4497-bc96-2b70fc133dc2.pdf"
+    },
+    "shanxi-fiscal-final-141033-929a030d": {
+      "title": "蒲县2024年度财政总决算报表",
+      "publisher": "蒲县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/48f16ed070a7407ca532204da879b5dc/25557fbc-0fd9-4a09-ab2e-14a63b08b152.pdf"
+    },
+    "shanxi-fiscal-final-141034-345f9691": {
+      "title": "2.汾西县2024年决算表",
+      "publisher": "汾西县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/1a75c3d069ef4fb4b5a85481a9ba40dd/cf96b0dc-acb8-4d3f-9f44-11a4c7932233.pdf"
+    },
+    "shanxi-fiscal-final-141081-3684f836": {
+      "title": "侯马市2024年决算与2025年上半年执行报告",
+      "publisher": "侯马市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/21dab4d4b6e241e2b91fab329204867a/bfccc433-0866-40ae-b9dd-9f111c62c9e5.pdf"
+    },
+    "shanxi-fiscal-final-141082-82e737e9": {
+      "title": "2024年霍州市财政总决算报表",
+      "publisher": "霍州市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/62a5e8e56b7e44dda3300baa8da072ee/889af98e-67ee-4f65-965a-5e8d2a6b164c.pdf"
+    },
+    "shanxi-fiscal-final-141102-b943eb0a": {
+      "title": "关于离石区2024年财政决算（草案）和2025年上半年财政预算执行情况的报告",
+      "publisher": "离石区财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/b5a1e4881f5c4db9a80f5d5bc5fe2a4d/b3302ff4-8267-4ccc-94dd-d53762f65af7.pdf"
+    },
+    "shanxi-fiscal-final-141121-a7d2c660": {
+      "title": "文水县2024年政府决算公开表",
+      "publisher": "文水县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/51a6544b744f4c25a32bcc79ea7bb33f/ce601b30-a605-4147-85d6-f3e11e5a909d.pdf"
+    },
+    "shanxi-fiscal-final-141122-761d48bf": {
+      "title": "11、关于交城县2024年财政决算草案的情况报告（常委会议）(1)",
+      "publisher": "交城县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/2390856f7b05455eb43bffbfb037d9b6/31bbb55d-138c-45c5-8636-be096a4cf13a.pdf"
+    },
+    "shanxi-fiscal-final-141123-1a05e9b2": {
+      "title": "财政总决算报表_2024年_兴县_2025-07-02 10_37_05",
+      "publisher": "兴县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/84a0d4c53a744bc7a129bed10e1adb4b/956fc1b4-70b3-4265-81e6-50f00b1a5a0b.pdf"
+    },
+    "shanxi-fiscal-final-141124-22fb6025": {
+      "title": "临县2024年政府财政决算公开表",
+      "publisher": "临县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/83134b3cf7904667baf9fe9d352cd1e1/48f000b4-dc4c-412f-b031-e88672a63bd1.pdf"
+    },
+    "shanxi-fiscal-final-141125-675a9c04": {
+      "title": "1.2024年财政决算和2025年1-6月预算执行报告",
+      "publisher": "柳林县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/24c80074596c4766b5315488414de7a3/2160c268-306d-4b11-b906-beeef8c6637a.pdf"
+    },
+    "shanxi-fiscal-final-141126-5d6133d1": {
+      "title": "2024年财政总决算报表",
+      "publisher": "石楼县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/08b2665e2057415a9049a34ff1f6076f/e19ba6b1-fc7e-4e83-a13a-88e6444be470.pdf"
+    },
+    "shanxi-fiscal-final-141127-797dbcf3": {
+      "title": "2024年决算公开",
+      "publisher": "岚县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/03a04cb175ba41d5b94dc399449b2ee6/6aae6ec3-5bf6-4068-8c79-3885969c03e1.pdf"
+    },
+    "shanxi-fiscal-final-141128-c57b6fa2": {
+      "title": "财政决算公开.PDF",
+      "publisher": "方山县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/9c7629b7bc494138b9c16f85c336044f/07e60f65-d002-4440-8331-ec73baf562d3.pdf"
+    },
+    "shanxi-fiscal-final-141129-b2c714b3": {
+      "title": "中阳县2024年政府决算报表",
+      "publisher": "中阳县财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/8dac68e00e184f68ae6c50c69c47dae2/d9061815-65be-43d2-b65f-45484f4cc779.pdf"
+    },
+    "shanxi-fiscal-final-141181-2e4463ad": {
+      "title": "关于孝义市2024年财政决算（草案）和2025年上半年预算执行情况的报告",
+      "publisher": "孝义市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/df4d0a60d1b140bfb80097f157b1b439/82322968-b34c-4659-85f7-6a44950480d9.pdf"
+    },
+    "shanxi-fiscal-final-141182-76286401": {
+      "title": "财政关于汾阳市2024年财政决算（草案）和2025年上半年预算执行情况的报告",
+      "publisher": "汾阳市财政局",
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/a77cafdd86854d2480be56e66519b726/b2afab6b-1ca5-435f-8fae-4d65a904cbc4.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 140122,
+      "year": 2023,
+      "source": "shanxi-fiscal-final-140122-78365439",
+      "locator": "RAR内XLS表一B5、B6、B21，表二B5，2023年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 74601,
+      "taxRevenueWan": 46125,
+      "nonTaxRevenueWan": 28476,
+      "budgetExpenditureWan": 246843,
+      "note": "同一原表2023年决算数。"
+    },
+    {
+      "code": 140181,
+      "year": 2023,
+      "source": "shanxi-fiscal-final-140181-7c7a3999",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "taxRevenueWan": 197615,
+      "nonTaxRevenueWan": 23681,
+      "budgetRevenueWan": 221296
+    },
+    {
+      "code": 140623,
+      "year": 2023,
+      "source": "shanxi-fiscal-final-140623-7201a8d3",
+      "locator": "PDF第8页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 78346,
+      "taxRevenueWan": 71451,
+      "nonTaxRevenueWan": 6895,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140681,
+      "year": 2023,
+      "source": "shanxi-fiscal-final-140681-51851afa",
+      "locator": "PDF第8页一般公共预算收入决算表至PDF第9页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第10页。",
+      "budgetRevenueWan": 225698,
+      "taxRevenueWan": 193928,
+      "nonTaxRevenueWan": 31770,
+      "budgetExpenditureWan": 442334
+    },
+    {
+      "code": 140105,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140105-be09d94a",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 237060,
+      "nonTaxRevenueWan": 38302,
+      "budgetRevenueWan": 275362,
+      "budgetExpenditureWan": 628123
+    },
+    {
+      "code": 140106,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140106-a6fa5f31",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第19页。",
+      "budgetRevenueWan": 184546,
+      "taxRevenueWan": 150952,
+      "nonTaxRevenueWan": 33594,
+      "budgetExpenditureWan": 267717
+    },
+    {
+      "code": 140107,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140107-8b35a56e",
+      "locator": "PDF第6页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第2页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/2328b52d1dfa45cc8e1f2a5f3f6af9e8/6f4a53ee-2034-401f-bd32-f759109222b3.pdf",
+      "budgetRevenueWan": 145455,
+      "taxRevenueWan": 125454,
+      "nonTaxRevenueWan": 20001,
+      "budgetExpenditureWan": 376378,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140108,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140108-f515b7cc",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 49719,
+      "taxRevenueWan": 43082,
+      "nonTaxRevenueWan": 6637,
+      "budgetExpenditureWan": 218799
+    },
+    {
+      "code": 140109,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140109-7d191b72",
+      "locator": "表二与表三，PDF第7、8、17页",
+      "scope": "government_level",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 206363,
+      "taxRevenueWan": 185515,
+      "nonTaxRevenueWan": 20848,
+      "budgetExpenditureWan": 400122
+    },
+    {
+      "code": 140110,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140110-2d6ada1c",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 66634,
+      "nonTaxRevenueWan": 7197,
+      "budgetRevenueWan": 73831,
+      "budgetExpenditureWan": 192488
+    },
+    {
+      "code": 140121,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140121-9df3ccd7",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 166206,
+      "taxRevenueWan": 136085,
+      "nonTaxRevenueWan": 30121
+    },
+    {
+      "code": 140122,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140122-78365439",
+      "locator": "RAR内XLS表一D5、D6、D21，表二D5，2024年执行数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 77943,
+      "taxRevenueWan": 32080,
+      "nonTaxRevenueWan": 45863,
+      "budgetExpenditureWan": 275886
+    },
+    {
+      "code": 140123,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140123-696fe707",
+      "locator": "PDF第7页一般公共预算收入决算表",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第11页。",
+      "taxRevenueWan": 50763,
+      "nonTaxRevenueWan": 15281,
+      "budgetRevenueWan": 66044,
+      "budgetExpenditureWan": 221014
+    },
+    {
+      "code": 140123,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140123-d9838a21",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 50763,
+      "nonTaxRevenueWan": 15281,
+      "budgetRevenueWan": 66044,
+      "budgetExpenditureWan": 221014
+    },
+    {
+      "code": 140181,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140181-7c7a3999",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 207843,
+      "taxRevenueWan": 169803,
+      "nonTaxRevenueWan": 38040
+    },
+    {
+      "code": 140212,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140212-081e74a2",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 30627,
+      "taxRevenueWan": 23630,
+      "nonTaxRevenueWan": 6997,
+      "budgetExpenditureWan": 147674
+    },
+    {
+      "code": 140213,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140213-1b0c847d",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 82905,
+      "taxRevenueWan": 53259,
+      "nonTaxRevenueWan": 29646,
+      "budgetExpenditureWan": 255770
+    },
+    {
+      "code": 140214,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140214-4df18c3e",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第3页。",
+      "taxRevenueWan": 142524,
+      "nonTaxRevenueWan": 55666,
+      "budgetRevenueWan": 198190,
+      "budgetExpenditureWan": 365985
+    },
+    {
+      "code": 140215,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140215-82736d7e",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 47452,
+      "taxRevenueWan": 18195,
+      "nonTaxRevenueWan": 29257,
+      "budgetExpenditureWan": 263270
+    },
+    {
+      "code": 140221,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140221-f274e219",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 20411,
+      "taxRevenueWan": 13024,
+      "nonTaxRevenueWan": 7387,
+      "budgetExpenditureWan": 304372
+    },
+    {
+      "code": 140222,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140222-eb118839",
+      "locator": "PDF第18页一般公共预算收入决算表至PDF第25页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第1页。",
+      "budgetRevenueWan": 23889,
+      "taxRevenueWan": 11853,
+      "nonTaxRevenueWan": 12036,
+      "budgetExpenditureWan": 311154
+    },
+    {
+      "code": 140223,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140223-1c060b6a",
+      "locator": "PDF第8页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第15页。",
+      "taxRevenueWan": 14019,
+      "nonTaxRevenueWan": 7154,
+      "budgetRevenueWan": 21173,
+      "budgetExpenditureWan": 278783
+    },
+    {
+      "code": 140224,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140224-5015a6bc",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 34168,
+      "taxRevenueWan": 22662,
+      "nonTaxRevenueWan": 11506
+    },
+    {
+      "code": 140225,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140225-f7a585e0",
+      "locator": "PDF第7页一般公共预算收入决算表至PDF第8页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第2页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/98b2e32f67ec4affb358e9d49829d625/7d1d88f4-9b8c-4e81-bace-e828c0eff9e6.pdf",
+      "budgetRevenueWan": 28776,
+      "taxRevenueWan": 10633,
+      "nonTaxRevenueWan": 18143,
+      "budgetExpenditureWan": 342238
+    },
+    {
+      "code": 140226,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140226-bf0d16b2",
+      "locator": "报告印刷第1及2页，一般公共预算本级收入",
+      "scope": "government_level",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 141922,
+      "taxRevenueWan": 120722,
+      "nonTaxRevenueWan": 21200
+    },
+    {
+      "code": 140302,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140302-cbb8a52c",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 30707,
+      "taxRevenueWan": 26961,
+      "nonTaxRevenueWan": 3746,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140303,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140303-1b62cd5a",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 20356,
+      "taxRevenueWan": 16727,
+      "nonTaxRevenueWan": 3629,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140311,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140311-0867d8b5",
+      "locator": "PDF第1页一般公共预算收入决算表及后续页的科目编码101、103",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。按两大类小计，用省年鉴一般公共预算收入校验。",
+      "budgetRevenueWan": 64145,
+      "taxRevenueWan": 40225,
+      "nonTaxRevenueWan": 23920
+    },
+    {
+      "code": 140321,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140321-3232011e",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 91319,
+      "taxRevenueWan": 52005,
+      "nonTaxRevenueWan": 39314,
+      "budgetExpenditureWan": 320129
+    },
+    {
+      "code": 140322,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140322-5e6ad97f",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第1页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/485d7bb7d78b46ea9d94b3e0fc37d6b0/1aa3c461-794c-4ee8-b99c-2e57ce35ec8e.pdf",
+      "budgetRevenueWan": 121044,
+      "taxRevenueWan": 94560,
+      "nonTaxRevenueWan": 26484,
+      "budgetExpenditureWan": 359494,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140403,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140403-88f2dea5",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 147852,
+      "taxRevenueWan": 117343,
+      "nonTaxRevenueWan": 30509,
+      "budgetExpenditureWan": 348098
+    },
+    {
+      "code": 140404,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140404-2bda1178",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第14页。",
+      "budgetRevenueWan": 216193,
+      "taxRevenueWan": 105098,
+      "nonTaxRevenueWan": 111095,
+      "budgetExpenditureWan": 452181,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140405,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140405-2d6f482a",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 169889,
+      "taxRevenueWan": 103313,
+      "nonTaxRevenueWan": 66576,
+      "budgetExpenditureWan": 380887
+    },
+    {
+      "code": 140406,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140406-cd729798",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第7页。",
+      "budgetRevenueWan": 76667,
+      "taxRevenueWan": 40018,
+      "nonTaxRevenueWan": 36649,
+      "budgetExpenditureWan": 260846
+    },
+    {
+      "code": 140423,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140423-a2e40a78",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第1页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/0975fca085aa4a228465adbde81bc869/dc0cdf02-ddbb-4c10-8000-6acaf5441f5d.pdf",
+      "budgetRevenueWan": 356698,
+      "taxRevenueWan": 164532,
+      "nonTaxRevenueWan": 192166,
+      "budgetExpenditureWan": 394097,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140425,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140425-61822a6f",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 20579,
+      "taxRevenueWan": 10195,
+      "nonTaxRevenueWan": 10384,
+      "budgetExpenditureWan": 256264
+    },
+    {
+      "code": 140427,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140427-5e6899e7",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第7页。",
+      "budgetRevenueWan": 43274,
+      "taxRevenueWan": 26802,
+      "nonTaxRevenueWan": 16472,
+      "budgetExpenditureWan": 335121
+    },
+    {
+      "code": 140428,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140428-c88a82ea",
+      "locator": "PDF第2页一般公共预算收入决算表及后续页的科目编码101、103",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。按两大类小计，用省年鉴一般公共预算收入校验。支出见PDF第1页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/eaf9ef95d7a74117a269d3ddafed409a/cbec72ce-e220-4fec-9053-28b03f8ac3f3.pdf",
+      "budgetRevenueWan": 265192,
+      "taxRevenueWan": 184777,
+      "nonTaxRevenueWan": 80415,
+      "budgetExpenditureWan": 462485
+    },
+    {
+      "code": 140429,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140429-a2d02094",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第7页。",
+      "budgetRevenueWan": 197350,
+      "taxRevenueWan": 61586,
+      "nonTaxRevenueWan": 135764,
+      "budgetExpenditureWan": 400327
+    },
+    {
+      "code": 140430,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140430-cb8c6967",
+      "locator": "PDF第7页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第9页。",
+      "budgetRevenueWan": 13176,
+      "taxRevenueWan": 6781,
+      "nonTaxRevenueWan": 6395,
+      "budgetExpenditureWan": 213396
+    },
+    {
+      "code": 140431,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140431-county-workbook",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "L01 C5、C6、C353；L02 C5，决算数",
+      "note": "采用县财政局公布的原始XLSX。",
+      "budgetRevenueWan": 297112,
+      "taxRevenueWan": 193206,
+      "nonTaxRevenueWan": 103906,
+      "budgetExpenditureWan": 379295
+    },
+    {
+      "code": 140502,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140502-3ef1b825",
+      "locator": "报告印刷第1及2页，区本级财政决算一般公共预算收支",
+      "scope": "government_level",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 178438,
+      "taxRevenueWan": 91624,
+      "nonTaxRevenueWan": 86814,
+      "budgetExpenditureWan": 335421
+    },
+    {
+      "code": 140521,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140521-915acd9d",
+      "locator": "PDF第2页一般公共预算收入决算表至PDF第6页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 378562,
+      "taxRevenueWan": 213068,
+      "nonTaxRevenueWan": 165494,
+      "budgetExpenditureWan": 592445
+    },
+    {
+      "code": 140522,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140522-679a9a37",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 414118,
+      "taxRevenueWan": 135596,
+      "nonTaxRevenueWan": 278522,
+      "budgetExpenditureWan": 616127
+    },
+    {
+      "code": 140524,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140524-38abd10e",
+      "locator": "财政决算报告印刷第1至3页，收入和支出情况",
+      "scope": "government_level",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 40088,
+      "taxRevenueWan": 15930,
+      "nonTaxRevenueWan": 24158,
+      "budgetExpenditureWan": 338495
+    },
+    {
+      "code": 140525,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140525-bb640e36",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 400969,
+      "taxRevenueWan": 167116,
+      "nonTaxRevenueWan": 233853
+    },
+    {
+      "code": 140581,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140581-0fa93e16",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 458289,
+      "taxRevenueWan": 190298,
+      "nonTaxRevenueWan": 267991,
+      "budgetExpenditureWan": 644572
+    },
+    {
+      "code": 140603,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140603-b021672c",
+      "locator": "PDF第7页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第9页。",
+      "taxRevenueWan": 196086,
+      "nonTaxRevenueWan": 20536,
+      "budgetRevenueWan": 216622,
+      "budgetExpenditureWan": 342664
+    },
+    {
+      "code": 140621,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140621-5376a16a",
+      "locator": "一般公共预算收入及支出明细表，PDF第3、12、23页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 188337,
+      "taxRevenueWan": 164095,
+      "nonTaxRevenueWan": 24242,
+      "budgetExpenditureWan": 377951
+    },
+    {
+      "code": 140622,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140622-c5b9ca8e",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 19688,
+      "taxRevenueWan": 13917,
+      "nonTaxRevenueWan": 5771,
+      "budgetExpenditureWan": 293771
+    },
+    {
+      "code": 140623,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140623-abece656",
+      "locator": "报告PDF第1、2页，2024年一般公共预算收入、支出",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 74102,
+      "taxRevenueWan": 50966,
+      "nonTaxRevenueWan": 23136,
+      "budgetExpenditureWan": 218122
+    },
+    {
+      "code": 140681,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140681-51851afa",
+      "locator": "PDF第8页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第10页。",
+      "budgetRevenueWan": 170285,
+      "taxRevenueWan": 138177,
+      "nonTaxRevenueWan": 32108,
+      "budgetExpenditureWan": 388329,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140702,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140702-91f5131e",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 115441,
+      "taxRevenueWan": 68419,
+      "nonTaxRevenueWan": 47022,
+      "budgetExpenditureWan": 386579,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140703,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140703-65c508fa",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第7页。",
+      "budgetRevenueWan": 60186,
+      "taxRevenueWan": 38455,
+      "nonTaxRevenueWan": 21731,
+      "budgetExpenditureWan": 230750
+    },
+    {
+      "code": 140721,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140721-9dea371d",
+      "locator": "PDF第9页一般公共预算收入决算表至PDF第26页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第45页。",
+      "budgetRevenueWan": 26901,
+      "taxRevenueWan": 14384,
+      "nonTaxRevenueWan": 12517,
+      "budgetExpenditureWan": 223783
+    },
+    {
+      "code": 140722,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140722-7bdc9dc3",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "taxRevenueWan": 21080,
+      "nonTaxRevenueWan": 33910,
+      "budgetRevenueWan": 54990,
+      "budgetExpenditureWan": 259342
+    },
+    {
+      "code": 140723,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140723-30352992",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 46035,
+      "nonTaxRevenueWan": 37683,
+      "budgetRevenueWan": 83718,
+      "budgetExpenditureWan": 257051
+    },
+    {
+      "code": 140723,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140723-863b2afb",
+      "locator": "PDF第3页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 83718,
+      "taxRevenueWan": 46035,
+      "nonTaxRevenueWan": 37683,
+      "budgetExpenditureWan": 257051
+    },
+    {
+      "code": 140724,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140724-98e41bc9",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "taxRevenueWan": 93907,
+      "nonTaxRevenueWan": 32179,
+      "budgetRevenueWan": 126086
+    },
+    {
+      "code": 140725,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140725-eafb2d63",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 180764,
+      "taxRevenueWan": 101531,
+      "nonTaxRevenueWan": 79233
+    },
+    {
+      "code": 140727,
+      "year": 2024,
+      "source": "shanxi-fiscal-execution-140727-83e5acc1",
+      "locator": "2025年一般公共预算收入表PDF第1、2页，上年执行数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "note": "收入口径与随后县财政决算报告的49115万元一致。",
+      "budgetRevenueWan": 49115,
+      "taxRevenueWan": 35102,
+      "nonTaxRevenueWan": 14013
+    },
+    {
+      "code": 140728,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140728-0959a1d8",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 69313,
+      "taxRevenueWan": 41179,
+      "nonTaxRevenueWan": 28134,
+      "budgetExpenditureWan": 335732
+    },
+    {
+      "code": 140729,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140729-44a6a6b7",
+      "locator": "PDF第8页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第9页。",
+      "taxRevenueWan": 205086,
+      "nonTaxRevenueWan": 34239,
+      "budgetRevenueWan": 239325,
+      "budgetExpenditureWan": 363994
+    },
+    {
+      "code": 140781,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140781-38929b4b",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 248665,
+      "nonTaxRevenueWan": 61388,
+      "budgetRevenueWan": 310053,
+      "budgetExpenditureWan": 473534
+    },
+    {
+      "code": 140802,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140802-a0497c58",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 143923,
+      "taxRevenueWan": 108400,
+      "nonTaxRevenueWan": 35523,
+      "budgetExpenditureWan": 495666
+    },
+    {
+      "code": 140821,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140821-584d43d2",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 43375,
+      "taxRevenueWan": 25401,
+      "nonTaxRevenueWan": 17974,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140822,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140822-5dd7fbdd",
+      "locator": "表二、表四，PDF第8、9、15页",
+      "scope": "government_level",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 27399,
+      "taxRevenueWan": 19541,
+      "nonTaxRevenueWan": 7858,
+      "budgetExpenditureWan": 323498
+    },
+    {
+      "code": 140823,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140823-ab7e463a",
+      "locator": "PDF第1页一般公共预算收入决算表至PDF第12页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 57718,
+      "taxRevenueWan": 38276,
+      "nonTaxRevenueWan": 19442
+    },
+    {
+      "code": 140824,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140824-84891dd5",
+      "locator": "PDF第2页一般公共预算收入决算表至PDF第10页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第19页。",
+      "budgetRevenueWan": 31085,
+      "taxRevenueWan": 22084,
+      "nonTaxRevenueWan": 9001,
+      "budgetExpenditureWan": 296866
+    },
+    {
+      "code": 140825,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140825-f4885f5f",
+      "locator": "PDF第56页一般公共预算收入决算表",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 57123,
+      "taxRevenueWan": 34420,
+      "nonTaxRevenueWan": 22703,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140825,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140825-f4885f5f",
+      "locator": "PDF第2页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第21页。",
+      "budgetRevenueWan": 57123,
+      "taxRevenueWan": 34420,
+      "nonTaxRevenueWan": 22703,
+      "budgetExpenditureWan": 264249,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140826,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140826-d2eec39a",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 19197,
+      "nonTaxRevenueWan": 7349,
+      "budgetRevenueWan": 26546,
+      "budgetExpenditureWan": 276435
+    },
+    {
+      "code": 140827,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140827-d33fc025",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 61559,
+      "taxRevenueWan": 43621,
+      "nonTaxRevenueWan": 17938,
+      "budgetExpenditureWan": 252195
+    },
+    {
+      "code": 140828,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140828-5f8d417c",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 26812,
+      "taxRevenueWan": 11812,
+      "nonTaxRevenueWan": 15000,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140829,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140829-80f028c9",
+      "locator": "PDF第3页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第4页。",
+      "taxRevenueWan": 24715,
+      "nonTaxRevenueWan": 21890,
+      "budgetRevenueWan": 46605,
+      "budgetExpenditureWan": 331526
+    },
+    {
+      "code": 140830,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140830-2cdc17f8",
+      "locator": "PDF第33页一般公共预算收入决算表至PDF第42页",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第54页。",
+      "budgetRevenueWan": 45896,
+      "taxRevenueWan": 22077,
+      "nonTaxRevenueWan": 23819,
+      "budgetExpenditureWan": 387547
+    },
+    {
+      "code": 140881,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140881-7f11e9f0",
+      "locator": "PDF第2页一般公共预算收入决算表至PDF第11页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第22页。",
+      "budgetRevenueWan": 54746,
+      "taxRevenueWan": 38837,
+      "nonTaxRevenueWan": 15909,
+      "budgetExpenditureWan": 390964
+    },
+    {
+      "code": 140882,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140882-5f91b56f",
+      "locator": "PDF第6页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 195816,
+      "taxRevenueWan": 135682,
+      "nonTaxRevenueWan": 60134,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140902,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140902-749eb5c4",
+      "locator": "一般公共预算收入决算明细表，PDF第3、4、7页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 75084,
+      "taxRevenueWan": 62122,
+      "nonTaxRevenueWan": 12962
+    },
+    {
+      "code": 140921,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140921-f6df8bd1",
+      "locator": "PDF第4页一般公共预算收入决算表至PDF第12页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第2页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e59392ca632844d7a7244f4fe29781c6/30f538ae-1013-41f1-a5df-8934e6297fa0.pdf",
+      "budgetRevenueWan": 35560,
+      "taxRevenueWan": 19694,
+      "nonTaxRevenueWan": 15866,
+      "budgetExpenditureWan": 208429
+    },
+    {
+      "code": 140922,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140922-6556d8b2",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 57477,
+      "taxRevenueWan": 18489,
+      "nonTaxRevenueWan": 38988,
+      "budgetExpenditureWan": 329487
+    },
+    {
+      "code": 140923,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140923-c197cc69",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 25769,
+      "taxRevenueWan": 17609,
+      "nonTaxRevenueWan": 8160,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140924,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140924-5b1cb8e4",
+      "locator": "PDF第4页一般公共预算收入决算表至PDF第12页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第1页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/44b4daa06114436aafd537d123c8d913/6215a42d-1c7a-4651-ba9e-c7ca420d2ced.pdf",
+      "budgetRevenueWan": 43756,
+      "taxRevenueWan": 26975,
+      "nonTaxRevenueWan": 16781,
+      "budgetExpenditureWan": 324492
+    },
+    {
+      "code": 140925,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140925-7ec33335",
+      "locator": "财政决算报告PDF第1及2页，2024年全县一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 126290,
+      "taxRevenueWan": 106356,
+      "nonTaxRevenueWan": 19934,
+      "budgetExpenditureWan": 327628
+    },
+    {
+      "code": 140926,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140926-6b5264fd",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 36610,
+      "taxRevenueWan": 19923,
+      "nonTaxRevenueWan": 16687,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140927,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140927-20d08401",
+      "locator": "PDF第4页一般公共预算收入决算表至PDF第12页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 18516,
+      "taxRevenueWan": 9509,
+      "nonTaxRevenueWan": 9007
+    },
+    {
+      "code": 140929,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140929-ec7ca63a",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 17501,
+      "taxRevenueWan": 11612,
+      "nonTaxRevenueWan": 5889,
+      "budgetExpenditureWan": 183150
+    },
+    {
+      "code": 140930,
+      "year": 2024,
+      "source": "shanxi-fiscal-execution-140930-d7dd83b4",
+      "locator": "表二，PDF第7及8页，2024年完成数",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "note": "原表直接列2024年完成数；预算执行报告同值核对。",
+      "budgetRevenueWan": 172199,
+      "taxRevenueWan": 150925,
+      "nonTaxRevenueWan": 21274
+    },
+    {
+      "code": 140931,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140931-4571e58f",
+      "locator": "财政决算报告PDF第1及2页，2024年全县一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 124817,
+      "taxRevenueWan": 106143,
+      "nonTaxRevenueWan": 18674,
+      "budgetExpenditureWan": 283778
+    },
+    {
+      "code": 140932,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140932-5ffa7e44",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 13333,
+      "taxRevenueWan": 8105,
+      "nonTaxRevenueWan": 5228,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 140981,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140981-6401f9ee",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "taxRevenueWan": 100616,
+      "nonTaxRevenueWan": 24767,
+      "budgetRevenueWan": 125383
+    },
+    {
+      "code": 140981,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-140981-ed0a2646",
+      "locator": "PDF第3页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 131950,
+      "taxRevenueWan": 105357,
+      "nonTaxRevenueWan": 26593,
+      "budgetExpenditureWan": 418402
+    },
+    {
+      "code": 141002,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141002-6f90a151",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 192925,
+      "taxRevenueWan": 153834,
+      "nonTaxRevenueWan": 39091,
+      "budgetExpenditureWan": 498304
+    },
+    {
+      "code": 141021,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141021-650c7f72",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 41103,
+      "taxRevenueWan": 31333,
+      "nonTaxRevenueWan": 9770,
+      "budgetExpenditureWan": 216052
+    },
+    {
+      "code": 141022,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141022-a4a39c7d",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第63页。",
+      "taxRevenueWan": 20582,
+      "nonTaxRevenueWan": 11986,
+      "budgetRevenueWan": 32568,
+      "budgetExpenditureWan": 270814
+    },
+    {
+      "code": 141023,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141023-2b623253",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 41236,
+      "taxRevenueWan": 29531,
+      "nonTaxRevenueWan": 11705,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141024,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141024-711f7ded",
+      "locator": "PDF第2页一般公共预算收入决算表至PDF第19页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 115507,
+      "taxRevenueWan": 80590,
+      "nonTaxRevenueWan": 34917
+    },
+    {
+      "code": 141025,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141025-39aaaedc",
+      "locator": "PDF第6页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "taxRevenueWan": 40122,
+      "nonTaxRevenueWan": 15365,
+      "budgetRevenueWan": 55487
+    },
+    {
+      "code": 141026,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141026-cc68e8e3",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 156429,
+      "taxRevenueWan": 63383,
+      "nonTaxRevenueWan": 93046,
+      "budgetExpenditureWan": 185608
+    },
+    {
+      "code": 141027,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141027-83a6133d",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 5990,
+      "nonTaxRevenueWan": 8638,
+      "budgetRevenueWan": 14628
+    },
+    {
+      "code": 141027,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141027-83a6133d",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 14628,
+      "taxRevenueWan": 5990,
+      "nonTaxRevenueWan": 8638,
+      "budgetExpenditureWan": 167520
+    },
+    {
+      "code": 141028,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141028-4b8f8682",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 21308,
+      "taxRevenueWan": 14158,
+      "nonTaxRevenueWan": 7150,
+      "budgetExpenditureWan": 183239
+    },
+    {
+      "code": 141028,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141028-3143dc39",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。支出见PDF第7页。",
+      "budgetRevenueWan": 21308,
+      "taxRevenueWan": 14158,
+      "nonTaxRevenueWan": 7150,
+      "budgetExpenditureWan": 183239
+    },
+    {
+      "code": 141029,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141029-48becd92",
+      "locator": "PDF第2页一般公共预算收入决算表至PDF第18页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 211488,
+      "taxRevenueWan": 186222,
+      "nonTaxRevenueWan": 25266,
+      "budgetExpenditureWan": 454106
+    },
+    {
+      "code": 141030,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141030-f261435a",
+      "locator": "PDF第6页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 14563,
+      "taxRevenueWan": 6878,
+      "nonTaxRevenueWan": 7685,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141031,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141031-77429464",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 40454,
+      "taxRevenueWan": 4475,
+      "nonTaxRevenueWan": 35979,
+      "budgetExpenditureWan": 208237
+    },
+    {
+      "code": 141031,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141031-9b337b86",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 40454,
+      "taxRevenueWan": 4475,
+      "nonTaxRevenueWan": 35979,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141032,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141032-6125bf1e",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 21868,
+      "taxRevenueWan": 15318,
+      "nonTaxRevenueWan": 6550,
+      "budgetExpenditureWan": 159412
+    },
+    {
+      "code": 141033,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141033-929a030d",
+      "locator": "PDF第5页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 189559,
+      "taxRevenueWan": 160753,
+      "nonTaxRevenueWan": 28806,
+      "budgetExpenditureWan": 277739
+    },
+    {
+      "code": 141034,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141034-345f9691",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 14457,
+      "taxRevenueWan": 4287,
+      "nonTaxRevenueWan": 10170,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141081,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141081-3684f836",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 95666,
+      "taxRevenueWan": 44626,
+      "nonTaxRevenueWan": 51040,
+      "budgetExpenditureWan": 265692
+    },
+    {
+      "code": 141082,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141082-82e737e9",
+      "locator": "PDF第6页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第1页。https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/62a5e8e56b7e44dda3300baa8da072ee/22e3d729-6474-497b-b253-804313203e97.pdf",
+      "budgetRevenueWan": 56922,
+      "taxRevenueWan": 45100,
+      "nonTaxRevenueWan": 11822,
+      "budgetExpenditureWan": 237214,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141102,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141102-b943eb0a",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "taxRevenueWan": 220042,
+      "nonTaxRevenueWan": 29471,
+      "budgetRevenueWan": 249513,
+      "budgetExpenditureWan": 358431
+    },
+    {
+      "code": 141121,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141121-a7d2c660",
+      "locator": "PDF第1页一般公共预算收入决算表至PDF第3页",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 76120,
+      "taxRevenueWan": 44240,
+      "nonTaxRevenueWan": 31880
+    },
+    {
+      "code": 141122,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141122-761d48bf",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 63656,
+      "taxRevenueWan": 47007,
+      "nonTaxRevenueWan": 16649,
+      "budgetExpenditureWan": 247074
+    },
+    {
+      "code": 141123,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141123-1a05e9b2",
+      "locator": "PDF第6页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 360285,
+      "taxRevenueWan": 180239,
+      "nonTaxRevenueWan": 180046,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141124,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141124-22fb6025",
+      "locator": "PDF第1页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。",
+      "budgetRevenueWan": 148301,
+      "taxRevenueWan": 120525,
+      "nonTaxRevenueWan": 27776,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141125,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141125-675a9c04",
+      "locator": "PDF第1页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 336072,
+      "taxRevenueWan": 292725,
+      "nonTaxRevenueWan": 43347,
+      "budgetExpenditureWan": 543322
+    },
+    {
+      "code": 141126,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141126-5d6133d1",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 7316,
+      "taxRevenueWan": 4164,
+      "nonTaxRevenueWan": 3152,
+      "budgetExpenditureWan": 245779
+    },
+    {
+      "code": 141127,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141127-797dbcf3",
+      "locator": "PDF第56页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。非税收入由同表一般公共预算收入减税收收入。支出见PDF第2页。",
+      "budgetRevenueWan": 130446,
+      "taxRevenueWan": 88163,
+      "nonTaxRevenueWan": 42283,
+      "budgetExpenditureWan": 265756,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax"
+    },
+    {
+      "code": 141128,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141128-c57b6fa2",
+      "locator": "PDF第3页一般公共预算收入决算报告",
+      "scope": "government_level",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 36662,
+      "taxRevenueWan": 24301,
+      "nonTaxRevenueWan": 12361,
+      "budgetExpenditureWan": 225583
+    },
+    {
+      "code": 141129,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141129-b2c714b3",
+      "locator": "PDF第4页一般公共预算收入决算表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按山西省预决算统一公开平台文件原值。",
+      "budgetRevenueWan": 224086,
+      "taxRevenueWan": 156744,
+      "nonTaxRevenueWan": 67342,
+      "budgetExpenditureWan": 367658
+    },
+    {
+      "code": 141130,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141130-4bd22ecc",
+      "locator": "财政决算报告PDF第2及3页，2024年全县一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "逐页核对决算原表或报告，金额按万元保存。",
+      "budgetRevenueWan": 66112,
+      "taxRevenueWan": 46375,
+      "nonTaxRevenueWan": 19737,
+      "budgetExpenditureWan": 161603
+    },
+    {
+      "code": 141181,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141181-2e4463ad",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 460341,
+      "taxRevenueWan": 328171,
+      "nonTaxRevenueWan": 132170,
+      "budgetExpenditureWan": 546528
+    },
+    {
+      "code": 141182,
+      "year": 2024,
+      "source": "shanxi-fiscal-final-141182-76286401",
+      "locator": "PDF第2页一般公共预算收入决算报告",
+      "scope": "jurisdiction",
+      "status": "final",
+      "note": "按财政决算报告明确公布的当年一般公共预算收入口径。",
+      "budgetRevenueWan": 347880,
+      "taxRevenueWan": 293924,
+      "nonTaxRevenueWan": 53956,
+      "budgetExpenditureWan": 584757
+    }
+  ]
+}

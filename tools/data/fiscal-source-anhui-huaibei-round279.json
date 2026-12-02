@@ -1,0 +1,184 @@
+{
+  "sources": {
+    "anhui-round279-xs23": {
+      "url": "https://www.hbxs.gov.cn/zwgk/public/137/64509667.html",
+      "publisher": "淮北市相山区财政局",
+      "title": "相山区2023年区级决算表及说明"
+    },
+    "anhui-round279-xs24": {
+      "url": "https://www.hbxs.gov.cn/zwgk/public/137/64781967.html",
+      "publisher": "淮北市相山区财政局",
+      "title": "相山区2024年区级决算表及说明"
+    },
+    "anhui-round279-xs25": {
+      "url": "https://www.hbxs.gov.cn/zwgk/public/137/65054607.html",
+      "publisher": "淮北市相山区财政局",
+      "title": "相山区2025年区级决算表及说明"
+    },
+    "anhui-round279-dj24": {
+      "url": "https://www.hbdj.gov.cn/zwgk/public/166/64826439.html",
+      "publisher": "淮北市杜集区财政局",
+      "title": "杜集区2024年区级政府决算公开"
+    },
+    "anhui-round279-ls23": {
+      "url": "https://www.lieshan.gov.cn/zwgk/public/199/64539631.html",
+      "publisher": "淮北市烈山区财政局",
+      "title": "烈山区2023年区级一般公共预算收入决算表"
+    },
+    "anhui-round279-ls24": {
+      "url": "https://www.lieshan.gov.cn/zwgk/public/199/64810368.html",
+      "publisher": "淮北市烈山区财政局",
+      "title": "烈山区2024年区级政府决算公开"
+    },
+    "anhui-round279-ls25": {
+      "url": "https://www.lieshan.gov.cn/zwgk/public/199/65166012.html",
+      "publisher": "淮北市烈山区财政局",
+      "title": "烈山区2025年区级政府决算公开及情况说明"
+    },
+    "anhui-round279-ls23-out": {
+      "url": "https://www.lieshan.gov.cn/zwgk/public/199/64539149.html",
+      "publisher": "淮北市烈山区财政局",
+      "title": "烈山区2023年区级一般公共预算支出决算表"
+    }
+  },
+  "rows": [
+    {
+      "code": 340603,
+      "year": 2023,
+      "source": "anhui-round279-xs23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "页面图1收入决算表及图6支出决算说明",
+      "note": "区级自有收入及一般公共预算支出。2024年决算报告核对收入和支出可比基数。",
+      "taxRevenueWan": 60724,
+      "nonTaxRevenueWan": 38695,
+      "budgetRevenueWan": 99419,
+      "budgetExpenditureWan": 196383
+    },
+    {
+      "code": 340603,
+      "year": 2024,
+      "source": "anhui-round279-xs24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区级收入决算表、支出决算表及区对下税收返还和转移支付表附注",
+      "note": "原表注明区级即本级，无独立下级财政决算。支出取功能分类合计167875万元，含上级补助形成的区级支出；报告中剔除上级转移的142218万元为不同资金范围。市统计月报单列市高新区。",
+      "taxRevenueWan": 70680,
+      "nonTaxRevenueWan": 30340,
+      "budgetRevenueWan": 101020,
+      "budgetExpenditureWan": 167875
+    },
+    {
+      "code": 340603,
+      "year": 2025,
+      "source": "anhui-round279-xs25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "区级一般公共预算收入、支出决算表及区对下转移支付表附注",
+      "note": "区级即本级，支出取一般公共预算功能分类合计。",
+      "taxRevenueWan": 64914,
+      "nonTaxRevenueWan": 26637,
+      "budgetRevenueWan": 91551,
+      "budgetExpenditureWan": 201364
+    },
+    {
+      "code": 340602,
+      "year": 2023,
+      "source": "anhui-round279-dj24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件02全区一般公共预算收入决算表，2023年决算数列",
+      "note": "次年原表上年决算栏。2023年公开页列有全区收入表名称，其RAR未取得。",
+      "taxRevenueWan": 33764,
+      "nonTaxRevenueWan": 33946,
+      "budgetRevenueWan": 67710
+    },
+    {
+      "code": 340602,
+      "year": 2024,
+      "source": "anhui-round279-dj24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件01报告，附件02全区收入表及附件05区级支出表，第4列",
+      "note": "报告全区决算与市统计年鉴表1—9收支总额一致。本年支出189688万元，区本级171990万元另见报告，未和全区收入拼接。",
+      "taxRevenueWan": 36306,
+      "nonTaxRevenueWan": 32869,
+      "budgetRevenueWan": 69175,
+      "budgetExpenditureWan": 189688
+    },
+    {
+      "code": 340604,
+      "year": 2023,
+      "source": "anhui-round279-ls23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "页面收入决算表2023年决算数列，支出见同批区级支出原表64539149",
+      "note": "收入和支出原图均与2024年报告的全区直接增减额一致。",
+      "taxRevenueWan": 27648,
+      "nonTaxRevenueWan": 23629,
+      "budgetRevenueWan": 51277
+    },
+    {
+      "code": 340604,
+      "year": 2024,
+      "source": "anhui-round279-ls24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2、7，全区收入及支出决算数",
+      "note": "全区财政决算，报告另列区本级。",
+      "taxRevenueWan": 24438,
+      "nonTaxRevenueWan": 27790,
+      "budgetRevenueWan": 52228,
+      "budgetExpenditureWan": 171430
+    },
+    {
+      "code": 340604,
+      "year": 2024,
+      "source": "anhui-round279-ls24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、8，区本级收入及支出决算数",
+      "note": "区本级财政决算，镇办支出按区本级表列示。",
+      "taxRevenueWan": 12469,
+      "nonTaxRevenueWan": 25513,
+      "budgetRevenueWan": 37982,
+      "budgetExpenditureWan": 153193
+    },
+    {
+      "code": 340604,
+      "year": 2025,
+      "source": "anhui-round279-ls25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2、7，全区收入及支出决算数",
+      "note": "全区财政决算，报告另列区本级。 工作表标签沿用2024年，附件名、表内标题和报告均为2025年。",
+      "taxRevenueWan": 23291,
+      "nonTaxRevenueWan": 33003,
+      "budgetRevenueWan": 56294,
+      "budgetExpenditureWan": 190160
+    },
+    {
+      "code": 340604,
+      "year": 2025,
+      "source": "anhui-round279-ls25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、8，区本级收入及支出决算数",
+      "note": "区本级财政决算，镇办支出按区本级表列示。 工作表标签沿用2024年，附件名、表内标题和报告均为2025年。",
+      "taxRevenueWan": 13046,
+      "nonTaxRevenueWan": 30160,
+      "budgetRevenueWan": 43206,
+      "budgetExpenditureWan": 172867
+    },
+    {
+      "code": 340604,
+      "year": 2023,
+      "source": "anhui-round279-ls23-out",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "页面支出决算表2023年决算数列，本年支出小计",
+      "note": "区级表的198231万元与2024年报告的全区支出及绝对减支额相符。",
+      "budgetExpenditureWan": 198231
+    }
+  ]
+}

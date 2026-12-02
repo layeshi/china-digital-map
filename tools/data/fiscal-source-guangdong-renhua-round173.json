@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "guangdong-round173-renhua-2023": {
+      "title": "2023年仁化县政府决算公开",
+      "publisher": "仁化县财政局",
+      "url": "https://www.sgrh.gov.cn/zwgk/czyjs/xjczyjs/xjczjs/content/post_2673518.html"
+    },
+    "guangdong-round173-renhua-2024": {
+      "title": "2024年仁化县政府决算公开",
+      "publisher": "仁化县财政局",
+      "url": "https://www.sgrh.gov.cn/zwgk/czyjs/xjczyjs/xjczjs/content/post_2787178.html"
+    },
+    "guangdong-round173-renhua-2025": {
+      "title": "2025年仁化县政府决算公开",
+      "publisher": "仁化县财政局",
+      "url": "https://www.sgrh.gov.cn/zwgk/czyjs/xjczyjs/xjczjs/content/post_2887357.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 440224,
+      "year": 2023,
+      "source": "guangdong-round173-renhua-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第32、33页，表1、2县级决算",
+      "budgetRevenueWan": 49771,
+      "taxRevenueWan": 32452,
+      "nonTaxRevenueWan": 17319,
+      "budgetExpenditureWan": 292982,
+      "note": "县级决算总表，支出取县级合计，县本级支出另列于表3。"
+    },
+    {
+      "code": 440224,
+      "year": 2024,
+      "source": "guangdong-round173-renhua-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第33、34页，表1、2县级决算",
+      "budgetRevenueWan": 55150,
+      "taxRevenueWan": 37134,
+      "nonTaxRevenueWan": 18016,
+      "budgetExpenditureWan": 288538,
+      "note": "县级决算总表，支出取县级合计，县本级支出另列于表3。"
+    },
+    {
+      "code": 440224,
+      "year": 2025,
+      "source": "guangdong-round173-renhua-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算PDF第42、43页，表1、2县级决算",
+      "budgetRevenueWan": 74256,
+      "taxRevenueWan": 51664,
+      "nonTaxRevenueWan": 22592,
+      "budgetExpenditureWan": 278174,
+      "note": "县级决算总表，支出取县级合计，县本级支出另列于表3。"
+    }
+  ]
+}

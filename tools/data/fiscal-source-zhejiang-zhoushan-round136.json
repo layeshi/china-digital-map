@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "zhejiang-round136-putuo": {
+      "title": "舟山市普陀区2024年财政预算执行情况及2025年财政预算草案",
+      "publisher": "舟山市普陀区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2762/site/attach/0/203d04e7bd5e49909edc037a31298cb1.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330903,
+      "year": 2024,
+      "source": "zhejiang-round136-putuo",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2024年一般公共预算收入、支出执行表，PDF第2–3页，2024年执行数列",
+      "budgetRevenueWan": 339137,
+      "taxRevenueWan": 259274,
+      "nonTaxRevenueWan": 79863,
+      "budgetExpenditureWan": 753687,
+      "note": "舟山市普陀区财政执行表，收入列明区本级；支出使用同一报告一般公共预算支出合计，行政全辖与其他单列财政主体归属待核。"
+    },
+    {
+      "code": 330903,
+      "year": 2023,
+      "source": "zhejiang-round136-putuo",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2024年一般公共预算收入、支出执行表，PDF第2–3页，2023年执行数列",
+      "budgetRevenueWan": 325984,
+      "taxRevenueWan": 249200,
+      "nonTaxRevenueWan": 76784,
+      "budgetExpenditureWan": 667713,
+      "note": "舟山市普陀区财政执行表，收入列明区本级；支出使用同一报告一般公共预算支出合计，行政全辖与其他单列财政主体归属待核。"
+    }
+  ]
+}

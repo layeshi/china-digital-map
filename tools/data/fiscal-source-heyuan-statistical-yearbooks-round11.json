@@ -1,0 +1,214 @@
+{
+  "sources": {
+    "heyuan-yearbook-2024-fiscal": {
+      "title": "河源统计年鉴2024，地方一般公共预算收支情况",
+      "publisher": "河源市统计局、国家统计局河源调查队",
+      "url": "http://www.heyuan.gov.cn/attachment/0/93/93676/635779.xls"
+    },
+    "heyuan-yearbook-2025-fiscal": {
+      "title": "河源统计年鉴2025，地方一般公共预算收支情况",
+      "publisher": "河源市统计局、国家统计局河源调查队",
+      "url": "http://www.heyuan.gov.cn/attachment/0/110/110704/683868.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 441600,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共财政预算收支情况》，全市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 729086,
+      "taxRevenueWan": 381817,
+      "nonTaxRevenueWan": 347269,
+      "budgetExpenditureWan": 3336114
+    },
+    {
+      "code": 441600,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共财政预算收支情况》，市本级列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 237052,
+      "taxRevenueWan": 133953,
+      "nonTaxRevenueWan": 103099,
+      "budgetExpenditureWan": 627499,
+      "note": "市本级为年鉴汇总列，高新区和江东新区在该表另列其中项。"
+    },
+    {
+      "code": 441602,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共财政预算收支情况》，源城区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 82579,
+      "taxRevenueWan": 53893,
+      "nonTaxRevenueWan": 28686,
+      "budgetExpenditureWan": 271806,
+      "note": "源城区原表列，高新区、江东新区财政另列。"
+    },
+    {
+      "code": 441625,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，东源县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 138937,
+      "taxRevenueWan": 58211,
+      "nonTaxRevenueWan": 80726,
+      "budgetExpenditureWan": 547288
+    },
+    {
+      "code": 441624,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，和平县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 46764,
+      "taxRevenueWan": 19640,
+      "nonTaxRevenueWan": 27124,
+      "budgetExpenditureWan": 373138
+    },
+    {
+      "code": 441622,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，龙川县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 79871,
+      "taxRevenueWan": 42190,
+      "nonTaxRevenueWan": 37681,
+      "budgetExpenditureWan": 638866
+    },
+    {
+      "code": 441621,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，紫金县列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 86878,
+      "taxRevenueWan": 45207,
+      "nonTaxRevenueWan": 41671,
+      "budgetExpenditureWan": 520249,
+      "note": "紫金县原表列，涉及共有管理范围的江东新区财政另列。"
+    },
+    {
+      "code": 441623,
+      "year": 2023,
+      "source": "heyuan-yearbook-2024-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，连平县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 57005,
+      "taxRevenueWan": 28723,
+      "nonTaxRevenueWan": 28282,
+      "budgetExpenditureWan": 357268
+    },
+    {
+      "code": 441600,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共财政预算收支情况》，全市列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 760415,
+      "taxRevenueWan": 352444,
+      "nonTaxRevenueWan": 407971,
+      "budgetExpenditureWan": 3698596
+    },
+    {
+      "code": 441600,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共财政预算收支情况》，市本级列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 235558,
+      "taxRevenueWan": 133603,
+      "nonTaxRevenueWan": 101955,
+      "budgetExpenditureWan": 822091,
+      "note": "市本级为年鉴汇总列，高新区和江东新区在该表另列其中项。"
+    },
+    {
+      "code": 441602,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共财政预算收支情况》，源城区列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 88557,
+      "taxRevenueWan": 50328,
+      "nonTaxRevenueWan": 38229,
+      "budgetExpenditureWan": 349878,
+      "note": "源城区原表列，高新区、江东新区财政另列。"
+    },
+    {
+      "code": 441625,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，东源县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 153241,
+      "taxRevenueWan": 52603,
+      "nonTaxRevenueWan": 100638,
+      "budgetExpenditureWan": 556866
+    },
+    {
+      "code": 441624,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，和平县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 52406,
+      "taxRevenueWan": 19428,
+      "nonTaxRevenueWan": 32978,
+      "budgetExpenditureWan": 461894
+    },
+    {
+      "code": 441622,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，龙川县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 82469,
+      "taxRevenueWan": 39309,
+      "nonTaxRevenueWan": 43160,
+      "budgetExpenditureWan": 640711
+    },
+    {
+      "code": 441621,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，紫金县列",
+      "scope": "government_level",
+      "status": "published_actual",
+      "budgetRevenueWan": 88242,
+      "taxRevenueWan": 36993,
+      "nonTaxRevenueWan": 51249,
+      "budgetExpenditureWan": 529977,
+      "note": "紫金县原表列，涉及共有管理范围的江东新区财政另列。"
+    },
+    {
+      "code": 441623,
+      "year": 2024,
+      "source": "heyuan-yearbook-2025-fiscal",
+      "locator": "工作表《地方一般公共预算收支情况（续））》，连平县列",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 59942,
+      "taxRevenueWan": 20180,
+      "nonTaxRevenueWan": 39762,
+      "budgetExpenditureWan": 337179
+    }
+  ]
+}

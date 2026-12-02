@@ -1,0 +1,176 @@
+{
+  "sources": {
+    "yunnan-round42-lushui": {
+      "title": "2024年泸水市财政决算公开",
+      "publisher": "泸水市财政局",
+      "url": "https://www.ynls.gov.cn/xxgk/015281570/info/2025-269826.html"
+    },
+    "yunnan-round42-fugong": {
+      "title": "福贡县2024年度地方政府决算公开",
+      "publisher": "福贡县财政局",
+      "url": "https://www.fugong.gov.cn/xxgk/015282557/info/2025-269920.html"
+    },
+    "yunnan-round42-gongshan": {
+      "title": "贡山独龙族怒族自治县2024年地方政府决算公开",
+      "publisher": "贡山县财政局",
+      "url": "https://www.gongshan.gov.cn/xxgk/015283453/info/2025-269687.html"
+    },
+    "yunnan-round42-lanping": {
+      "title": "2024年兰坪县政府决算公开",
+      "publisher": "兰坪县财政局",
+      "url": "https://www.lanping.gov.cn/xxgk/015280447/info/2025-270995.html"
+    },
+    "yunnan-round42-xianggelila": {
+      "title": "关于香格里拉市2024年地方财政预算执行情况和2025年地方财政预算草案的报告",
+      "publisher": "香格里拉市财政局",
+      "url": "https://xianggelila.gov.cn/zfxxgk_xglls_czj/artview/76/49252.html"
+    },
+    "yunnan-round42-deqin": {
+      "title": "关于德钦县2024年地方财政预算执行情况和2025年地方财政预算草案的报告",
+      "publisher": "德钦县财政局",
+      "url": "https://www.deqin.gov.cn/zfxxgk_deqin/artview/76/68166.html"
+    },
+    "yunnan-round42-weixi": {
+      "title": "维西傈僳族自治县2024年国民经济与社会发展统计公报",
+      "publisher": "维西县统计局",
+      "url": "https://weixi.gov.cn/file/diqing/weixi_tjj/file/20251028/1761616694100007828.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 533301,
+      "year": 2024,
+      "source": "yunnan-round42-lushui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的决算数列",
+      "budgetRevenueWan": 23621,
+      "taxRevenueWan": 17036,
+      "budgetExpenditureWan": 309517,
+      "nonTaxRevenueWan": 6585
+    },
+    {
+      "code": 533301,
+      "year": 2023,
+      "source": "yunnan-round42-lushui",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的上年决算数列",
+      "budgetRevenueWan": 31233,
+      "taxRevenueWan": 22900,
+      "budgetExpenditureWan": 336752,
+      "nonTaxRevenueWan": 8333
+    },
+    {
+      "code": 533323,
+      "year": 2024,
+      "source": "yunnan-round42-fugong",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的决算数列",
+      "budgetRevenueWan": 9018,
+      "taxRevenueWan": 4598,
+      "budgetExpenditureWan": 220204,
+      "nonTaxRevenueWan": 4420
+    },
+    {
+      "code": 533323,
+      "year": 2023,
+      "source": "yunnan-round42-fugong",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的上年决算数列",
+      "budgetRevenueWan": 8722,
+      "taxRevenueWan": 4912,
+      "budgetExpenditureWan": 252905,
+      "nonTaxRevenueWan": 3810
+    },
+    {
+      "code": 533324,
+      "year": 2024,
+      "source": "yunnan-round42-gongshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的决算数列",
+      "budgetRevenueWan": 7280,
+      "taxRevenueWan": 4314,
+      "budgetExpenditureWan": 151545,
+      "nonTaxRevenueWan": 2966,
+      "note": "政府决算公开表1、2标题均标注县本级，按县本级收录。"
+    },
+    {
+      "code": 533324,
+      "year": 2023,
+      "source": "yunnan-round42-gongshan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的上年决算数列",
+      "budgetRevenueWan": 7797,
+      "taxRevenueWan": 4071,
+      "budgetExpenditureWan": 166925,
+      "nonTaxRevenueWan": 3726,
+      "note": "政府决算公开表1、2标题均标注县本级，按县本级收录。"
+    },
+    {
+      "code": 533325,
+      "year": 2024,
+      "source": "yunnan-round42-lanping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的决算数列",
+      "budgetRevenueWan": 53509,
+      "taxRevenueWan": 38886,
+      "budgetExpenditureWan": 376040,
+      "nonTaxRevenueWan": 14623
+    },
+    {
+      "code": 533325,
+      "year": 2023,
+      "source": "yunnan-round42-lanping",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件一般公共预算收入决算表1、支出决算表2的上年决算数列",
+      "budgetRevenueWan": 152150,
+      "taxRevenueWan": 35615,
+      "budgetExpenditureWan": 491112,
+      "nonTaxRevenueWan": 116535
+    },
+    {
+      "code": 533401,
+      "year": 2024,
+      "source": "yunnan-round42-xianggelila",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "地方财政预算执行报告，2024年一般公共预算收支执行情况",
+      "budgetRevenueWan": 79122,
+      "taxRevenueWan": 59834,
+      "budgetExpenditureWan": 486437,
+      "note": "非税收入未单列，由同一报告收入减税收得到；政府决算工作簿链接返回403，后续可复核。"
+    },
+    {
+      "code": 533422,
+      "year": 2024,
+      "source": "yunnan-round42-deqin",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "地方财政预算执行报告，2024年一般公共预算收支执行情况",
+      "budgetRevenueWan": 19806,
+      "taxRevenueWan": 12622,
+      "budgetExpenditureWan": 233447,
+      "nonTaxRevenueWan": 7184,
+      "note": "2024年叶枝镇、巴迪乡由维西划归德钦，预算执行报告涉及调整和财政基数核算；全年财政交接范围及是否与维西重复需核实，按县财政公布范围保留。"
+    },
+    {
+      "code": 533423,
+      "year": 2024,
+      "source": "yunnan-round42-weixi",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "统计公报PDF第12、19页，财政及区划口径注释",
+      "budgetRevenueWan": 43783,
+      "taxRevenueWan": 13930,
+      "budgetExpenditureWan": 328209,
+      "note": "公报注释明确2024年财政数据包含年内划归德钦的叶枝镇和巴迪乡，属调整前财政范围；非税由收入减税收得到，不与德钦简单合计。"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "zhejiang-round133-changshan": {
+      "title": "常山县2024年预算执行情况及2025年预算草案",
+      "publisher": "常山县财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2167/site/attach/0/3fb0af6c9bc946d39bfde9f61ce45168.pdf"
+    },
+    "zhejiang-round133-kecheng24": {
+      "title": "柯城区2024年一般公共预算执行情况及2025年一般公共预算安排说明",
+      "publisher": "衢州市柯城区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3017/site/attach/0/c71db844d4904d768736d2b7e8c53ff4.pdf"
+    },
+    "zhejiang-round133-kecheng23": {
+      "title": "柯城区2023年一般公共预算执行情况及2024年一般公共预算安排说明",
+      "publisher": "衢州市柯城区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3017/site/attach/0/84de8df2d63c4cbc947d242ba38b26c0.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330822,
+      "year": 2024,
+      "source": "zhejiang-round133-changshan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "收入、支出执行表，PDF第17–18页，2024年预计执行数列",
+      "budgetRevenueWan": 204370,
+      "taxRevenueWan": 134728,
+      "nonTaxRevenueWan": 69642,
+      "budgetExpenditureWan": 782073,
+      "note": "全县全年预计执行数，正文同样列示全年收支；最终决算数仍待核。"
+    },
+    {
+      "code": 330822,
+      "year": 2023,
+      "source": "zhejiang-round133-changshan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "收入、支出执行表，PDF第17–18页，2023年执行数列",
+      "budgetRevenueWan": 199265,
+      "taxRevenueWan": 134840,
+      "nonTaxRevenueWan": 64425,
+      "budgetExpenditureWan": 684665,
+      "note": "同一全县表中的上年执行对照数。"
+    },
+    {
+      "code": 330802,
+      "year": 2024,
+      "source": "zhejiang-round133-kecheng24",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "正文PDF第3–4页；收入表1第9–11页、支出表2第12页",
+      "budgetRevenueWan": 156781,
+      "taxRevenueWan": 105978,
+      "nonTaxRevenueWan": 50803,
+      "budgetExpenditureWan": 670987,
+      "note": "区财政执行口径，市直管智慧新城、智造新城涉及柯城行政区域但财政单列，不视为完整行政全辖。"
+    },
+    {
+      "code": 330802,
+      "year": 2023,
+      "source": "zhejiang-round133-kecheng23",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "正文PDF第3–4页，2023年全年执行数",
+      "budgetRevenueWan": 142666,
+      "taxRevenueWan": 104129,
+      "nonTaxRevenueWan": 38537,
+      "budgetExpenditureWan": 687971,
+      "note": "区财政执行口径；市直管园区财政单列，与2024区级口径分年记录。"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "sources": {
+    "guangyuan-stat-2025": {
+      "url": "https://stats.cngy.gov.cn/News/Detail/d45c78aae5454266b6e6b6d8c5ec0734",
+      "publisher": "广元市统计局、国家统计局广元调查队",
+      "title": "广元统计数据—2025"
+    },
+    "guangyuan-stat-2024": {
+      "url": "https://stats.cngy.gov.cn/News/Detail/d1f930ce016144d6b6f62e4a0b1da260",
+      "publisher": "广元市统计局、国家统计局广元调查队",
+      "title": "广元统计数据—2024"
+    }
+  },
+  "rows": [
+    {
+      "code": 510811,
+      "year": 2024,
+      "source": "guangyuan-stat-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页130至133（PDF第138至141页），昭化区列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。县区政府决算附件待取得。",
+      "budgetRevenueWan": 44187,
+      "taxRevenueWan": 13371,
+      "nonTaxRevenueWan": 30816,
+      "budgetExpenditureWan": 282367
+    },
+    {
+      "code": 510812,
+      "year": 2024,
+      "source": "guangyuan-stat-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页130至133（PDF第138至141页），朝天区列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。县区政府决算附件待取得。",
+      "budgetRevenueWan": 40385,
+      "taxRevenueWan": 14990,
+      "nonTaxRevenueWan": 25395,
+      "budgetExpenditureWan": 257256
+    },
+    {
+      "code": 510822,
+      "year": 2024,
+      "source": "guangyuan-stat-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页130至133（PDF第138至141页），青川县列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。县区政府决算附件待取得。",
+      "budgetRevenueWan": 64983,
+      "taxRevenueWan": 28858,
+      "nonTaxRevenueWan": 36125,
+      "budgetExpenditureWan": 350747
+    },
+    {
+      "code": 510823,
+      "year": 2024,
+      "source": "guangyuan-stat-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页130至133（PDF第138至141页），剑阁县列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。县区政府决算附件待取得。",
+      "budgetRevenueWan": 65579,
+      "taxRevenueWan": 29032,
+      "nonTaxRevenueWan": 36547,
+      "budgetExpenditureWan": 487002
+    },
+    {
+      "code": 510802,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），利州区列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。取利州区财政范围，广元经开区有代管利州区乡镇街道，园区未并入。",
+      "budgetRevenueWan": 95204,
+      "taxRevenueWan": 47785,
+      "nonTaxRevenueWan": 47419,
+      "budgetExpenditureWan": 361395
+    },
+    {
+      "code": 510811,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），昭化区列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。",
+      "budgetRevenueWan": 40029,
+      "taxRevenueWan": 15755,
+      "nonTaxRevenueWan": 24274,
+      "budgetExpenditureWan": 278866
+    },
+    {
+      "code": 510812,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），朝天区列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。",
+      "budgetRevenueWan": 37384,
+      "taxRevenueWan": 14291,
+      "nonTaxRevenueWan": 23093,
+      "budgetExpenditureWan": 218588
+    },
+    {
+      "code": 510821,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），旺苍县列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。取年鉴列示县财政范围，沿用2024年县财政来源的范围标记。",
+      "budgetRevenueWan": 62080,
+      "taxRevenueWan": 25033,
+      "nonTaxRevenueWan": 37047,
+      "budgetExpenditureWan": 394561
+    },
+    {
+      "code": 510822,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），青川县列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。",
+      "budgetRevenueWan": 57107,
+      "taxRevenueWan": 25979,
+      "nonTaxRevenueWan": 31128,
+      "budgetExpenditureWan": 282568
+    },
+    {
+      "code": 510823,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），剑阁县列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。",
+      "budgetRevenueWan": 60631,
+      "taxRevenueWan": 26849,
+      "nonTaxRevenueWan": 33782,
+      "budgetExpenditureWan": 459323
+    },
+    {
+      "code": 510824,
+      "year": 2023,
+      "source": "guangyuan-stat-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表8-2、8-3，印刷页128至131（PDF第136至139页），苍溪县列",
+      "note": "表8-2、8-3同年分县区实际数，表署数据来自市财政局。",
+      "budgetRevenueWan": 100143,
+      "taxRevenueWan": 59326,
+      "nonTaxRevenueWan": 40817,
+      "budgetExpenditureWan": 529668
+    }
+  ]
+}

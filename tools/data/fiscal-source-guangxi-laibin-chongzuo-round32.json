@@ -1,0 +1,267 @@
+{
+  "sources": {
+    "guangxi-qinbei-decisions-2024-round32": {
+      "title": "钦北区人民政府关于2024年钦北区决算草案的报告",
+      "publisher": "钦州市钦北区财政局",
+      "url": "http://www.qinbei.gov.cn/zfxxgk/fdzdgk/czyjs/zfjs/t21584124.shtml"
+    },
+    "guangxi-xinbin-decisions-2024-round32": {
+      "title": "来宾市兴宾区人民政府关于2024年来宾市兴宾区财政决算的报告",
+      "publisher": "来宾市兴宾区财政局",
+      "url": "http://www.xingbin.gov.cn/zfxxgk_1/fdzdgknr/zdlyxxgk/xbqyjsgkpt/zfjs/t26062995.shtml"
+    },
+    "guangxi-xincheng-decisions-2024-round32": {
+      "title": "关于忻城县2024年财政决算 （草案）的报告",
+      "publisher": "忻城县财政局",
+      "url": "http://www.gxxc.gov.cn/zfxxgk/fdzdgknr/czxx_1/zfjs/t26212098.shtml"
+    },
+    "guangxi-xiangzhou-decisions-2024-round32": {
+      "title": "关于2024年象州县本级决算的报告",
+      "publisher": "象州县财政局",
+      "url": "http://www.xiangzhou.gov.cn/zfxxgk/fdzdgknr/czxx/zfjs/t26049870.shtml"
+    },
+    "guangxi-wuxuan-decisions-2024-round32": {
+      "title": "关于2024年武宣县本级决算（草案）的报告",
+      "publisher": "武宣县财政局",
+      "url": "http://www.wuxuan.gov.cn/xxgk/czxx/zfjs/t26155553.shtml"
+    },
+    "guangxi-jinxiu-decisions-2024-round32": {
+      "title": "关于2024年金秀瑶族自治县决算的报告",
+      "publisher": "金秀瑶族自治县财政局",
+      "url": "http://www.jinxiu.gov.cn/xxgk/zfxxgk/fdzdgknr/czxx/zfjs/t26060676.shtml"
+    },
+    "guangxi-heshan-decisions-2024-round32": {
+      "title": "关于2024年合山市财政决算的报告",
+      "publisher": "合山市财政局",
+      "url": "http://www.heshanshi.gov.cn/xxgk/fdzhdgknr/zdlyxxgk/czxx/zfjs/t26045081.shtml"
+    },
+    "guangxi-jiangzhou-decisions-2024-round32": {
+      "title": "2024年江州区财政收支决算",
+      "publisher": "崇左市江州区财政局",
+      "url": "http://www.czsjzq.gov.cn/xxfb/zdxxgk/czxx/zfjs/2024zfjs/t26096246.shtml"
+    },
+    "guangxi-fusui-decisions-2024-round32": {
+      "title": "2024年扶绥县财政决算的报告（草案）",
+      "publisher": "扶绥县财政局",
+      "url": "http://www.fusui.gov.cn/xxgk/zdlyxxgk/czyjsgk/zfjs/t26049402.shtml"
+    },
+    "guangxi-ningming-decisions-2024-round32": {
+      "title": "关于2024年宁明县财政决算（草案）的报告",
+      "publisher": "宁明县财政局",
+      "url": "http://www.ningming.gov.cn/xxfbml/zfxxgkzl/fdzdgknr/czxx/zfjs12/2024zfjs/t26209918.shtml"
+    },
+    "guangxi-longzhou-decisions-2024-round32": {
+      "title": "关于2024年龙州县财政决算（草案）的报告",
+      "publisher": "龙州县财政局",
+      "url": "http://www.longzhou.gov.cn/xxgk/jcxxgk/czxx/zfjs/t25954371.shtml"
+    },
+    "guangxi-daxin-decisions-2024-round32": {
+      "title": "大新县人民政府关于2024年县本级决算 （草案）的报告",
+      "publisher": "大新县财政局",
+      "url": "http://www.daxin.gov.cn/xxgk/zdxxgk/czxx/dxxzfjs/2024js/t26104549.shtml"
+    },
+    "guangxi-tiandeng-decisions-2024-round32": {
+      "title": "2024年天等县决算（草案）的报告",
+      "publisher": "天等县财政局",
+      "url": "http://www.tiandeng.gov.cn/gkbz/zdlyxxgk/czyjs/zfjs/t26185230.shtml"
+    },
+    "guangxi-pingxiang-decisions-2024-round32": {
+      "title": "关于2024年凭祥市本级决算的报告",
+      "publisher": "凭祥市财政局",
+      "url": "http://www.pxszf.gov.cn/zwgk_1568/xxgkml/czxx/zfjs/t26037158.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 450703,
+      "year": 2024,
+      "source": "guangxi-qinbei-decisions-2024-round32",
+      "locator": "决算报告一（一）1及附件表一第4、5行、表二第4行，2024年决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 71766,
+      "taxRevenueWan": 45471,
+      "nonTaxRevenueWan": 26295,
+      "budgetExpenditureWan": 334431,
+      "taxGrowthPct": 5.62,
+      "note": "钦北区自身财政决算。自治区统计年鉴对应收支比区决算约多一个钦州市直财政账户的金额。"
+    },
+    {
+      "code": 451302,
+      "year": 2024,
+      "source": "guangxi-xinbin-decisions-2024-round32",
+      "locator": "财政决算报表一、二，PDF第2、7、14页，决算数",
+      "scope": "government_level",
+      "status": "final",
+      "budgetRevenueWan": 113481,
+      "taxRevenueWan": 68557,
+      "nonTaxRevenueWan": 44924,
+      "budgetExpenditureWan": 526751,
+      "taxGrowthPct": 25.1,
+      "note": "来宾市级决算对工业园区另列财政收支。区决算数与广西统计年鉴的兴宾区项目相同。"
+    },
+    {
+      "code": 451321,
+      "year": 2024,
+      "source": "guangxi-xincheng-decisions-2024-round32",
+      "locator": "报告一、二及附件1表1、2，决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39009,
+      "taxRevenueWan": 14589,
+      "nonTaxRevenueWan": 24420,
+      "budgetExpenditureWan": 283040,
+      "taxGrowthPct": 2.31,
+      "note": "县报告确认乡镇预算税收全部归入县本级，全县支出含乡镇。"
+    },
+    {
+      "code": 451322,
+      "year": 2024,
+      "source": "guangxi-xiangzhou-decisions-2024-round32",
+      "locator": "决算报告一（一）2、（二）1和附表一、二，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 67850,
+      "taxRevenueWan": 27330,
+      "nonTaxRevenueWan": 40520,
+      "budgetExpenditureWan": 270999,
+      "taxGrowthPct": 22.1,
+      "note": "税收归入县本级，支出使用报告所列全县数。"
+    },
+    {
+      "code": 451323,
+      "year": 2024,
+      "source": "guangxi-wuxuan-decisions-2024-round32",
+      "locator": "决算附件1表1、2，PDF第3、33页，决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 95354,
+      "taxRevenueWan": 53401,
+      "nonTaxRevenueWan": 41953,
+      "budgetExpenditureWan": 343521,
+      "taxGrowthPct": 14.4,
+      "note": "分级表中县本级与全县收入一致，支出采用全县汇总。"
+    },
+    {
+      "code": 451324,
+      "year": 2024,
+      "source": "guangxi-jinxiu-decisions-2024-round32",
+      "locator": "报告一（一）及决算工作簿表1、2、3",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 76926,
+      "taxRevenueWan": 15313,
+      "nonTaxRevenueWan": 61613,
+      "budgetExpenditureWan": 240163,
+      "taxGrowthPct": 20.15,
+      "note": "采用县财政报告与工作簿一致的支出，自治区统计年鉴初步数为240263万元。"
+    },
+    {
+      "code": 451381,
+      "year": 2024,
+      "source": "guangxi-heshan-decisions-2024-round32",
+      "locator": "报告一（一）及财政收支决算附件收入、支出表",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 21156,
+      "taxRevenueWan": 10065,
+      "nonTaxRevenueWan": 11091,
+      "budgetExpenditureWan": 123496,
+      "taxGrowthPct": -24.63
+    },
+    {
+      "code": 451402,
+      "year": 2024,
+      "source": "guangxi-jiangzhou-decisions-2024-round32",
+      "locator": "决算公开页一（一）1、2，2024年一般公共预算收支",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 64432,
+      "taxRevenueWan": 35071,
+      "nonTaxRevenueWan": 29361,
+      "budgetExpenditureWan": 278793,
+      "taxGrowthPct": -5.3,
+      "note": "区财政报告的区本级预算收入，区级收支与自治区统计年鉴一致。"
+    },
+    {
+      "code": 451421,
+      "year": 2024,
+      "source": "guangxi-fusui-decisions-2024-round32",
+      "locator": "报告一（一）及决算工作簿一般公共预算收支决算总表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 103832,
+      "taxRevenueWan": 64377,
+      "nonTaxRevenueWan": 39455,
+      "budgetExpenditureWan": 396759,
+      "taxGrowthPct": -4.06
+    },
+    {
+      "code": 451422,
+      "year": 2024,
+      "source": "guangxi-ningming-decisions-2024-round32",
+      "locator": "报告一（一）及附表收支决算总表，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 47586,
+      "taxRevenueWan": 26720,
+      "nonTaxRevenueWan": 20866,
+      "budgetExpenditureWan": 442361,
+      "taxGrowthPct": 6.29,
+      "note": "收入按县财政决算所列地方收入，支出用全县决算。"
+    },
+    {
+      "code": 451423,
+      "year": 2024,
+      "source": "guangxi-longzhou-decisions-2024-round32",
+      "locator": "决算表一、二，PDF第3、6页，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 36250,
+      "taxRevenueWan": 23382,
+      "nonTaxRevenueWan": 12868,
+      "budgetExpenditureWan": 298110,
+      "taxGrowthPct": -18.8
+    },
+    {
+      "code": 451424,
+      "year": 2024,
+      "source": "guangxi-daxin-decisions-2024-round32",
+      "locator": "报告一、二（一）和附表一、二、三，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 39718,
+      "taxRevenueWan": 26422,
+      "nonTaxRevenueWan": 13296,
+      "budgetExpenditureWan": 288982,
+      "taxGrowthPct": -7.31
+    },
+    {
+      "code": 451425,
+      "year": 2024,
+      "source": "guangxi-tiandeng-decisions-2024-round32",
+      "locator": "报告一（一）及决算工作簿表一（1），2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 40189,
+      "taxRevenueWan": 15555,
+      "nonTaxRevenueWan": 24634,
+      "budgetExpenditureWan": 332115,
+      "taxGrowthPct": 12.35
+    },
+    {
+      "code": 451481,
+      "year": 2024,
+      "source": "guangxi-pingxiang-decisions-2024-round32",
+      "locator": "决算工作簿表一、表二第29行、表五第5行，2024年决算数",
+      "scope": "jurisdiction",
+      "status": "final",
+      "budgetRevenueWan": 54481,
+      "taxRevenueWan": 38588,
+      "nonTaxRevenueWan": 15893,
+      "budgetExpenditureWan": 250671,
+      "taxGrowthPct": 13.16,
+      "note": "全市与市本级预算执行报告确认两级一般公共预算收入同值。全市支出采用决算附表，与自治区统计年鉴一致。"
+    }
+  ]
+}

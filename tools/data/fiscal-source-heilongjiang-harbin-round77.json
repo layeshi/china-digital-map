@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "heilongjiang-round77-nangang": {
+      "title": "哈尔滨市南岗区2024年本级财政总决算",
+      "publisher": "哈尔滨市南岗区财政局",
+      "url": "https://www.hrbng.gov.cn/hebngq/qzfyjs/202509/c01_1079211.shtml"
+    },
+    "heilongjiang-round77-binxian": {
+      "title": "2024宾县财政决算",
+      "publisher": "宾县财政局",
+      "url": "http://www.chinabx.gov.cn/hebbx/c106284/202508/c01_1074633.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230103,
+      "year": 2024,
+      "source": "heilongjiang-round77-nangang",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《南岗区2024年本级财政决算》表2.3、2.4，决算数列，PDF第18–19页",
+      "budgetRevenueWan": 184817,
+      "taxRevenueWan": 163984,
+      "nonTaxRevenueWan": 20833,
+      "budgetExpenditureWan": 563538,
+      "note": "区政府公开页明确本级财政总决算，收入税收非税与决算报告一致。"
+    },
+    {
+      "code": 230125,
+      "year": 2024,
+      "source": "heilongjiang-round77-binxian",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《2024年宾县财政决算公开》表2.3、2.4，决算数列，PDF第14–15页",
+      "budgetRevenueWan": 70213,
+      "taxRevenueWan": 31921,
+      "nonTaxRevenueWan": 38292,
+      "budgetExpenditureWan": 424539,
+      "note": "政府决算报告称全县一般公共预算收支，与附件收入及支出表数值一致。"
+    }
+  ]
+}

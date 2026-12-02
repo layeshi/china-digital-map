@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "xinjiang-round174-dushanzi": {
+      "title": "独山子区2024年政府决算公开",
+      "publisher": "独山子区财政局",
+      "url": "https://www.dsz.gov.cn/dsz/zfczyjs/202508/a3450e00147b4367aff871d8e8593339.shtml"
+    },
+    "xinjiang-round174-kelamayi": {
+      "title": "克拉玛依区2024年政府决算公开",
+      "publisher": "克拉玛依区财政局",
+      "url": "https://www.klmyq.gov.cn/klmyq/zfczjs/202507/c90c13205e36451d9141ad1c3279d1b6/files/2024%E5%B9%B4%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D%E5%8C%BA%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xinjiang-round174-baijiantan": {
+      "title": "白碱滩区2024年政府决算公开",
+      "publisher": "白碱滩区财政局",
+      "url": "https://www.bjtq.gov.cn/bjtq/js2025/202508/b7711291e725477aa6f507e06e8b2387/files/2024%E5%B9%B4%E5%BA%A6%E7%99%BD%E7%A2%B1%E6%BB%A9%E5%8C%BA%E6%94%BF%E5%BA%9C%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%80.pdf"
+    },
+    "xinjiang-round174-wuerhe": {
+      "title": "乌尔禾区2024年政府决算公开",
+      "publisher": "乌尔禾区财政局",
+      "url": "https://www.weh.gov.cn/weh/wehqrmzfp/202509/1deeead58465487986cd8a2efd8c9e21.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 650202,
+      "year": 2024,
+      "source": "xinjiang-round174-dushanzi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2-1第1–3页、附件2-2第31页",
+      "note": "区级收支；本级分表注明无下级财政区划而为空表。",
+      "budgetRevenueWan": 123504,
+      "taxRevenueWan": 80374,
+      "nonTaxRevenueWan": 43130,
+      "budgetExpenditureWan": 170777
+    },
+    {
+      "code": 650203,
+      "year": 2024,
+      "source": "xinjiang-round174-kelamayi",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第20、21页，第二部分区级一般公共预算收入和支出决算表",
+      "note": "区级收支；本级分表注明无下级财政区划而为空表。",
+      "budgetRevenueWan": 236224,
+      "taxRevenueWan": 160237,
+      "nonTaxRevenueWan": 75987,
+      "budgetExpenditureWan": 474472
+    },
+    {
+      "code": 650204,
+      "year": 2024,
+      "source": "xinjiang-round174-baijiantan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第17–18、30页，第二部分一般公共预算收入和支出决算表",
+      "note": "报告明确2024年高新区管委会预算管理层级调为市级，所涉支出未纳入区表，按区财政范围。",
+      "budgetRevenueWan": 76096,
+      "taxRevenueWan": 54920,
+      "nonTaxRevenueWan": 21176,
+      "budgetExpenditureWan": 175933
+    },
+    {
+      "code": 650205,
+      "year": 2024,
+      "source": "xinjiang-round174-wuerhe",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附件第二部分一、二，区级一般公共预算收入和支出决算表",
+      "note": "决算报告开头误写2023，报告正文和区级表均标2024，金额与区级表一致。",
+      "budgetRevenueWan": 22843,
+      "taxRevenueWan": 12285,
+      "nonTaxRevenueWan": 10558,
+      "budgetExpenditureWan": 87364
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "heilongjiang-round85-tiefeng": {
+      "title": "2024年铁锋区政府财政决算",
+      "publisher": "铁锋区人民政府",
+      "url": "https://www.tfqzf.gov.cn/tfq/c101799/202512/c02_592735.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 230204,
+      "year": 2024,
+      "source": "heilongjiang-round85-tiefeng",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "扫描版政府财政决算 PDF 表2.3、2.4 第13、14页，决算数列，逐项视核",
+      "budgetRevenueWan": 17583,
+      "taxRevenueWan": 14326,
+      "nonTaxRevenueWan": 3257,
+      "budgetExpenditureWan": 177734,
+      "note": "扫描表经逐项视核，收入支出合计与同一决算报告一致，按区政府财政范围保守收录。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "chengdu-qingyang-2025-statistical-yearbook": {
+      "title": "青羊区2025年统计年鉴",
+      "publisher": "成都市青羊区统计局",
+      "url": "https://www.cdqingyang.gov.cn/qytjj/xxgk/2026-10/15/0f8d74b77361462ab4f23bb3304c68c3/files/8d25f83f543d480c8a7a4eec9191cd76.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 510105,
+      "year": 2025,
+      "source": "chengdu-qingyang-2025-statistical-yearbook",
+      "locator": "PDF第14页，统计公报第九节“财政”",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "roundingWan": 1000,
+      "budgetRevenueWan": 1182000,
+      "taxRevenueWan": 1027000,
+      "nonTaxRevenueWan": 155000,
+      "budgetExpenditureWan": 804000,
+      "taxGrowthPct": -1.3,
+      "taxSharePct": 86.9,
+      "note": "税收、非税及收支按统计公报0.1亿元精度记录。收支与同册第19页原表的万元数四舍五入后相符。"
+    }
+  ]
+}

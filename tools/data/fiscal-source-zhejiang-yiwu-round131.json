@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "zhejiang-round131-yiwu": {
+      "title": "义乌市2024年预算执行情况及2025年预算草案附表",
+      "publisher": "义乌市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3549/site/attach/0/6a1518a9869b4527b8c726d97f43cf61.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330782,
+      "year": 2024,
+      "source": "zhejiang-round131-yiwu",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，PDF第1–2页，2024年执行数列",
+      "budgetRevenueWan": 1501142,
+      "taxRevenueWan": 1346009,
+      "nonTaxRevenueWan": 155133,
+      "budgetExpenditureWan": 1699612,
+      "note": "全市本级财政全年执行数；政府决算草案报告明确2024年本级收入与支出与此执行数一致，报告按亿元取整。"
+    },
+    {
+      "code": 330782,
+      "year": 2023,
+      "source": "zhejiang-round131-yiwu",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、2，PDF第1–2页，2023年决算数列",
+      "budgetRevenueWan": 1442803,
+      "taxRevenueWan": 1375839,
+      "nonTaxRevenueWan": 66964,
+      "budgetExpenditureWan": 1634354,
+      "note": "同一全市财政表的2023年决算对照列。"
+    }
+  ]
+}

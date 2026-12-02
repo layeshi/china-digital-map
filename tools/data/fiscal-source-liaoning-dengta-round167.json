@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "liaoning-round167-dengta-2024": {
+      "title": "灯塔市2024年财政总决算公开",
+      "publisher": "灯塔市财政局（灯塔新闻网公开）",
+      "url": "https://vcdn.dtsnews.cn/file/2025/%E7%81%AF%E5%A1%94%E5%B8%822024%E5%B9%B4%E8%B4%A2%E6%94%BF%E6%80%BB%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%802.pdf"
+    },
+    "liaoning-round167-dengta-2023": {
+      "title": "灯塔市2023年财政总决算公开",
+      "publisher": "灯塔市财政局（灯塔新闻网公开）",
+      "url": "https://vcdn.dtsnews.cn/file/2024/%E7%81%AF%E5%A1%94%E5%B8%822023%E5%B9%B4%E8%B4%A2%E6%94%BF%E6%80%BB%E5%86%B3%E7%AE%97%E5%85%AC%E5%BC%801.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 211081,
+      "year": 2024,
+      "source": "liaoning-round167-dengta-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第68页全市收入表、第74页全市支出表",
+      "budgetRevenueWan": 115588,
+      "taxRevenueWan": 92882,
+      "nonTaxRevenueWan": 22706,
+      "budgetExpenditureWan": 279116,
+      "note": "使用灯塔市财政总决算PDF原表中的全市口径，涵盖市本级及各乡镇。"
+    },
+    {
+      "code": 211081,
+      "year": 2023,
+      "source": "liaoning-round167-dengta-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第59页全市收入表、第65页全市支出表",
+      "budgetRevenueWan": 114746,
+      "taxRevenueWan": 94428,
+      "nonTaxRevenueWan": 20318,
+      "budgetExpenditureWan": 268498,
+      "note": "使用灯塔市财政总决算PDF原表中的全市口径，涵盖市本级及各乡镇。"
+    },
+    {
+      "code": 211081,
+      "year": 2024,
+      "source": "liaoning-round167-dengta-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、9页",
+      "budgetRevenueWan": 92874,
+      "taxRevenueWan": 70560,
+      "nonTaxRevenueWan": 22314,
+      "budgetExpenditureWan": 260259,
+      "note": "市本级一般公共预算决算，另有同年全市口径。"
+    },
+    {
+      "code": 211081,
+      "year": 2023,
+      "source": "liaoning-round167-dengta-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5页收入表、第24页平衡表",
+      "budgetRevenueWan": 73059,
+      "taxRevenueWan": 53658,
+      "nonTaxRevenueWan": 19401,
+      "budgetExpenditureWan": 252328,
+      "note": "市本级一般公共预算决算，另有同年全市口径。"
+    }
+  ]
+}

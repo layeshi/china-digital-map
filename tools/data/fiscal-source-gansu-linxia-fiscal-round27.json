@@ -1,0 +1,195 @@
+{
+  "sources": {
+    "linxia-lxz24-round27": {
+      "title": "2024年全州及州级财政决算公开",
+      "publisher": "临夏州财政局",
+      "url": "https://www.linxia.gov.cn/lxz/zwgk/bmxxgkpt/lxzczj/fdzdgknr/czyjs/zfjsgk/art/2025/art_9e983aba560746389d0c1039fb6f2989.html"
+    },
+    "linxia-lxs24-round27": {
+      "title": "2024年临夏市财政总决算公开",
+      "publisher": "临夏市财政局",
+      "url": "https://www.lxs.gov.cn/lxs/zwgk/zjdbmxx/bm/lxsczj/czyjs/art/2025/art_d2ef518b4fb2411ca768b8bfd67d79bd.html"
+    },
+    "linxia-annals-0-round27": {
+      "title": "临夏县年鉴2025",
+      "publisher": "临夏县地方史志编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lxhzzzz_309/lxxnj/202602/P020260205437321263914.pdf"
+    },
+    "linxia-klx24-round27": {
+      "title": "2024年康乐县国民经济和社会发展统计公报",
+      "publisher": "康乐县统计局",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/SJFB/art/2025/art_bd8c17b8afcb49c082c22b4a9f5c3b56.html"
+    },
+    "linxia-klx25-round27": {
+      "title": "2025年康乐县国民经济和社会发展统计公报",
+      "publisher": "康乐县统计局",
+      "url": "https://www.gskanglexian.gov.cn/klx/zfxxgk/fdzdgknr/SJFB/art/2026/art_274508cd768549aeaff1850856d6bf0c.html"
+    },
+    "linxia-annals-3-round27": {
+      "title": "永靖年鉴2025",
+      "publisher": "永靖年鉴编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lxhzzzz_309/yjnj/202602/P020260205438619117662.pdf"
+    },
+    "linxia-annals-2-round27": {
+      "title": "广河年鉴2025",
+      "publisher": "广河年鉴编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lxhzzzz_309/ghnj/202602/P020260205438164705956.pdf"
+    },
+    "linxia-annals-6-round27": {
+      "title": "和政年鉴2025",
+      "publisher": "和政年鉴编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lxhzzzz_309/hznj/202602/P020260205439466886715.pdf"
+    },
+    "linxia-annals-4-round27": {
+      "title": "东乡年鉴2025",
+      "publisher": "东乡年鉴编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lxhzzzz_309/dxnj/202602/P020260205439020399535.pdf"
+    },
+    "linxia-annals-1-round27": {
+      "title": "积石山年鉴2025",
+      "publisher": "积石山保安族东乡族撒拉族自治县年鉴编纂委员会",
+      "url": "https://www.gsdfszw.org.cn/gsxnj/lxhzzzz_309/jssnj/202602/P020260205437742208519.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 622900,
+      "year": 2024,
+      "source": "linxia-lxz24-round27",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全州一般公共预算收入、支出决算附件2、6",
+      "budgetRevenueWan": 234896,
+      "taxRevenueWan": 156322,
+      "nonTaxRevenueWan": 78574,
+      "budgetExpenditureWan": 3841699
+    },
+    {
+      "code": 622901,
+      "year": 2024,
+      "source": "linxia-lxs24-round27",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第一部分及一般公共预算收入、支出决算附件2、5",
+      "budgetRevenueWan": 66780,
+      "taxRevenueWan": 53690,
+      "nonTaxRevenueWan": 13090,
+      "budgetExpenditureWan": 297966,
+      "taxGrowthPct": 13.61,
+      "note": "采用县级临夏市决算的市级列。临夏州年度报告另有经济开发区财政专节。"
+    },
+    {
+      "code": 622921,
+      "year": 2024,
+      "source": "linxia-annals-0-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "县情概况财政收支及所载2024年统计公报，PDF第69页",
+      "budgetRevenueWan": 24637,
+      "taxRevenueWan": 13135,
+      "nonTaxRevenueWan": 11502,
+      "budgetExpenditureWan": 433703,
+      "taxGrowthPct": -12.15
+    },
+    {
+      "code": 622922,
+      "year": 2024,
+      "source": "linxia-klx24-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政金融，全年全县地方一般公共预算",
+      "budgetRevenueWan": 17540,
+      "taxRevenueWan": 10142,
+      "nonTaxRevenueWan": 7398,
+      "budgetExpenditureWan": 341400,
+      "taxGrowthPct": -0.65,
+      "roundingWan": 100,
+      "budgetRevenueMethod": "sum_of_published_tax_and_non_tax",
+      "note": "收入总额由公报的税收和非税万元值相加，与公报的1.75亿元相符；支出保留公报精度。"
+    },
+    {
+      "code": 622922,
+      "year": 2025,
+      "source": "linxia-klx25-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政金融，全年全县地方一般公共预算",
+      "budgetRevenueWan": 18837,
+      "taxRevenueWan": 13736,
+      "nonTaxRevenueWan": 5101,
+      "budgetExpenditureWan": 313600,
+      "taxGrowthPct": 35.44,
+      "roundingWan": 100,
+      "budgetRevenueMethod": "sum_of_published_tax_and_non_tax",
+      "note": "收入总额由公报的税收和非税万元值相加，与公报的1.88亿元相符；支出保留公报精度。"
+    },
+    {
+      "code": 622923,
+      "year": 2024,
+      "source": "linxia-annals-3-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "附录统计资料全年财政部分，PDF第385页",
+      "budgetRevenueWan": 39327,
+      "taxRevenueWan": 32334,
+      "nonTaxRevenueWan": 6993,
+      "budgetExpenditureWan": 355159,
+      "taxGrowthPct": 12.2
+    },
+    {
+      "code": 622924,
+      "year": 2024,
+      "source": "linxia-annals-2-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政局财政收支章节印刷第245页、县统计公报财政章节印刷第370页",
+      "budgetRevenueWan": 17437,
+      "taxRevenueWan": 9048,
+      "nonTaxRevenueWan": 8389,
+      "budgetExpenditureWan": 294649,
+      "taxGrowthPct": -20.3,
+      "note": "收支采用县财政局的万元精度；税收和非税取同年度县统计公报。"
+    },
+    {
+      "code": 622925,
+      "year": 2024,
+      "source": "linxia-annals-6-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "年鉴所载2024年和政县统计公报财政金融部分，PDF第202页",
+      "budgetRevenueWan": 15786,
+      "taxRevenueWan": 11777,
+      "nonTaxRevenueWan": 4009,
+      "budgetExpenditureWan": 310389,
+      "taxGrowthPct": 14.15,
+      "note": "同书财政篇所列非税为4007万元；采用统计公报同一口径的收入分项。"
+    },
+    {
+      "code": 622926,
+      "year": 2024,
+      "source": "linxia-annals-4-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政局供稿财政收支，印刷第150页、PDF第179页",
+      "budgetRevenueWan": 17791,
+      "taxRevenueWan": 7115,
+      "nonTaxRevenueWan": 10676,
+      "budgetExpenditureWan": 457500,
+      "roundingWan": 100,
+      "note": "预算支出按原件的45.75亿元精度收录。"
+    },
+    {
+      "code": 622927,
+      "year": 2024,
+      "source": "linxia-annals-1-round27",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "年鉴所载2024年县国民经济和社会发展统计公报财政章节，PDF第354页",
+      "budgetRevenueWan": 15967,
+      "taxRevenueWan": 11291,
+      "nonTaxRevenueWan": 4676,
+      "budgetExpenditureWan": 906771,
+      "note": "采用后发县统计公报明确的年度万元值；财政篇另有较早的预算执行数据。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "sources": {
+    "zhejiang-round139-linan": {
+      "title": "临安区2024年一般公共预算执行情况及2025年预算草案",
+      "publisher": "杭州市临安区财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2242/site/attach/0/5a38cc22aa25496aa3fedf0a8f216784.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330112,
+      "year": 2024,
+      "source": "zhejiang-round139-linan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "收入执行表第8页、支出执行表第10页，2024年全区列",
+      "budgetRevenueWan": 954902,
+      "taxRevenueWan": 736157,
+      "nonTaxRevenueWan": 218745,
+      "budgetExpenditureWan": 1090760,
+      "note": "全区财政执行口径；区本级另列。"
+    },
+    {
+      "code": 330112,
+      "year": 2024,
+      "source": "zhejiang-round139-linan",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "收入执行表第8页、支出执行表第10页，2024年区本级列",
+      "budgetRevenueWan": 892176,
+      "taxRevenueWan": 673431,
+      "nonTaxRevenueWan": 218745,
+      "budgetExpenditureWan": 985914,
+      "note": "区本级财政执行口径，与全区分开；非税相同但税收和支出不同。"
+    },
+    {
+      "code": 330112,
+      "year": 2023,
+      "source": "zhejiang-round139-linan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "收入执行表第8页、支出执行表第10页，2023年执行数列",
+      "budgetRevenueWan": 875951,
+      "taxRevenueWan": 781318,
+      "nonTaxRevenueWan": 94633,
+      "budgetExpenditureWan": 1056767,
+      "note": "同一全区表中的2023年执行对照。"
+    }
+  ]
+}

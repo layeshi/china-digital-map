@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "shandong-taian-gxq-monthly-statistics-2024-12": {
+      "title": "高新区统计月报（2024年12月）",
+      "publisher": "泰安高新区经济发展部",
+      "url": "https://gxq.taian.gov.cn/module/download/downfile.jsp?classid=0&filename=9826ee4a659e4c9caa48cea6345f124a.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 370911,
+      "year": 2024,
+      "source": "shandong-taian-gxq-monthly-statistics-2024-12",
+      "locator": "九、泰安市及各县市区主要指标，印刷第12页（PDF第15页），2024年1-12月一般公共预算收入及其中税收收入，岱岳区",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "budgetRevenueWan": 243000,
+      "taxRevenueWan": 213000,
+      "taxGrowthPct": 1.2,
+      "roundingWan": 1000,
+      "note": "按12月月报全年累计的财政预算口径收录，原表金额保留至0.1亿元。"
+    }
+  ]
+}
