@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "sichuan-round351-luojiang-2023-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/53324.html",
+      "publisher": "德阳市罗江区统计局",
+      "title": "德阳市罗江区2023年国民经济和社会发展统计公报（全图版转载）"
+    },
+    "sichuan-round351-luojiang-2024-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80345.html",
+      "publisher": "德阳市罗江区统计局",
+      "title": "德阳市罗江区2024年国民经济和社会发展统计公报（原PDF转载）"
+    },
+    "sichuan-round351-luojiang-2025-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80343.html",
+      "publisher": "德阳市罗江区统计局",
+      "title": "德阳市罗江区2025年国民经济和社会发展统计公报（原PDF转载）"
+    },
+    "sichuan-round351-naxi-2025-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/73472.html",
+      "publisher": "泸州市纳溪区统计局",
+      "title": "纳溪区2025年国民经济和社会发展统计公报（全图版转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 510604,
+      "year": 2023,
+      "source": "sichuan-round351-luojiang-2023-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报印刷第10页第七节财政、税收和金融",
+      "note": "按统计公报同段的预算收支及税收分项。后续信用报告另列预算收入9.30亿元，原表的版本差异待核。",
+      "budgetRevenueWan": 94000,
+      "taxRevenueWan": 35000,
+      "nonTaxRevenueWan": 59000,
+      "budgetExpenditureWan": 207700,
+      "roundingWan": 1000
+    },
+    {
+      "code": 510604,
+      "year": 2024,
+      "source": "sichuan-round351-luojiang-2024-stat",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报印刷第10页第七节财政、税收和金融；四川统计年鉴2025表12-9第57行",
+      "note": "统计公报明列一般公共预算中的区级税收4.7亿元、非税5.8亿元。同段列一般公共预算收入10.5亿元、支出25.0亿元，与四川统计年鉴同精度一致，收支取年鉴万元数。分项合计与精确收入相差133万元，属公报精度范围。全口径税收10.26亿元另列。",
+      "budgetRevenueWan": 105133,
+      "taxRevenueWan": 47000,
+      "nonTaxRevenueWan": 58000,
+      "budgetExpenditureWan": 250456,
+      "roundingWan": 1000
+    },
+    {
+      "code": 510604,
+      "year": 2025,
+      "source": "sichuan-round351-luojiang-2025-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报印刷第9页第九节财政金融",
+      "note": "同段公布全年一般公共预算收入10.5亿元、其中税收5.0亿元、支出24.8亿元，按0.1亿元原精度收录。",
+      "budgetRevenueWan": 105000,
+      "taxRevenueWan": 50000,
+      "budgetExpenditureWan": 248000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 510503,
+      "year": 2025,
+      "source": "sichuan-round351-naxi-2025-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报图版第八节财政，地方财政一般公共预算收支",
+      "note": "全年地方一般公共预算收入132340万元、支出344987万元。公报图版未列当年税收分项。",
+      "budgetRevenueWan": 132340,
+      "budgetExpenditureWan": 344987
+    }
+  ]
+}

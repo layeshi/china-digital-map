@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "xizang-round426-ali-2024-consolidation": {
+      "url": "https://cz.al.gov.cn/info/2593/25022.htm",
+      "publisher": "阿里地区财政局",
+      "title": "阿里地区本级及七县财政决算收入勾稽"
+    }
+  },
+  "rows": [
+    {
+      "code": 542500,
+      "year": 2024,
+      "source": "xizang-round426-ali-2024-consolidation",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "阿里地区本级决算01表及七县同年收入分项；自治区及其余六市三级加总复核；第426批分级复算表",
+      "budgetRevenueWan": 104508,
+      "taxRevenueWan": 42133,
+      "nonTaxRevenueWan": 62375,
+      "note": "依据地区本级和七县独立公布的预算收入、税收、非税加总。三个分项与自治区总决算减本级和其他六市余额一致。地区行政公署公布的全地区收入10.45亿元在精度内相符。改则同期支出待核，未录入支出。",
+      "budgetRevenueMethod": "same_scope_budget_sum",
+      "taxRevenueMethod": "same_scope_budget_sum",
+      "nonTaxRevenueMethod": "same_scope_budget_sum"
+    }
+  ]
+}

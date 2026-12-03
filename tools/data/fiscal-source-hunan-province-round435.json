@@ -1,0 +1,107 @@
+{
+  "sources": {
+    "hunan-round435-final24": {
+      "url": "https://czt.hunan.gov.cn/czt/ztzl/hnczysgk/ysjsbg/202508/33775971/files/84d9d8f8b7c346acb11c7067d60e52ab.pdf#page=6",
+      "publisher": "湖南省财政厅",
+      "title": "湖南省2024年决算"
+    },
+    "hunan-round435-final25": {
+      "url": "https://czt.hunan.gov.cn/czt/ztzl/hnczysgk/ysjsbg/202608/t20260812_34043809.html",
+      "publisher": "湖南省财政厅",
+      "title": "关于湖南省2025年省级决算草案和2026年上半年预算执行情况的报告"
+    },
+    "hunan-round435-stat25": {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/jjfzgb/202603/33940711/files/8902ed6d6e0846d0838bfe408dc09916.pdf#page=13",
+      "publisher": "湖南省统计局、国家统计局湖南调查总队",
+      "title": "湖南省2025年国民经济和社会发展统计公报"
+    },
+    "hunan-round435-execution25": {
+      "url": "https://czt.hunan.gov.cn/czt/ztzl/hnczysgk/ysjsbg/202602/33922264/files/135176e358914f70a871fa2627bd34dc.pdf#page=61",
+      "publisher": "湖南省财政厅",
+      "title": "湖南省2025年预算执行情况与2026年预算草案附表"
+    }
+  },
+  "rows": [
+    {
+      "code": 430000,
+      "year": 2024,
+      "source": "hunan-round435-final24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表2和表3，PDF第6—8页",
+      "budgetRevenueWan": 34493000,
+      "taxRevenueWan": 21431000,
+      "nonTaxRevenueWan": 13062000,
+      "budgetExpenditureWan": 95363000,
+      "roundingWan": 1000,
+      "note": "全省地方一般公共预算决算，保留原表0.1亿元精度。"
+    },
+    {
+      "code": 430000,
+      "year": 2024,
+      "source": "hunan-round435-final24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表6、表7，PDF第56—57页",
+      "budgetRevenueWan": 3891000,
+      "taxRevenueWan": 2666000,
+      "nonTaxRevenueWan": 1225000,
+      "budgetExpenditureWan": 13995000,
+      "roundingWan": 1000,
+      "note": "省级地方收入与省本级支出。表6注明2024年12月起水资源税全部为地方收入，省与市县按25∶75分享。"
+    },
+    {
+      "code": 430000,
+      "year": 2025,
+      "source": "hunan-round435-final25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "第一部分第（一）项第1节，一般公共预算全省段及收支项目说明",
+      "budgetRevenueWan": 35077000,
+      "taxRevenueWan": 20376000,
+      "nonTaxRevenueWan": 14701000,
+      "budgetExpenditureWan": 95310000,
+      "roundingWan": 1000,
+      "note": "全省决算。报告说明决算清理期入库零星税收使地方收入略高于此前执行数。"
+    },
+    {
+      "code": 430000,
+      "year": 2025,
+      "source": "hunan-round435-final25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "第一部分第（一）项第1节，一般公共预算省级段",
+      "budgetRevenueWan": 3999000,
+      "budgetExpenditureWan": 14037000,
+      "roundingWan": 1000,
+      "note": "省级决算收入、省本级决算支出。正式决算报告的省级正文无税收、非税分项，另存全年执行表。"
+    },
+    {
+      "code": 430000,
+      "year": 2025,
+      "source": "hunan-round435-stat25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八节和表6，PDF第12—13页",
+      "budgetRevenueWan": 35076000,
+      "taxRevenueWan": 20375000,
+      "nonTaxRevenueWan": 14701000,
+      "budgetExpenditureWan": 95311000,
+      "roundingWan": 1000,
+      "note": "同份全省统计公报初步数据，收支均保留原表精度。"
+    },
+    {
+      "code": 430000,
+      "year": 2025,
+      "source": "hunan-round435-execution25",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "表6，PDF第61页（印刷第56页），省级地方收入执行列",
+      "budgetRevenueWan": 3998000,
+      "taxRevenueWan": 2515000,
+      "nonTaxRevenueWan": 1483000,
+      "roundingWan": 1000,
+      "note": "省级全年执行数，保留原表0.1亿元精度。决算收入另录，不将执行税额与决算收支混配。"
+    }
+  ]
+}

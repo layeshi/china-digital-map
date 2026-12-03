@@ -1,0 +1,54 @@
+{
+  "sources": {
+    "sichuan-round398-naxi24-tax": {
+      "url": "https://www.scfzg.cn/scfzg/book/0cf9e9ab01f04fc0bf56bc990b970e07/116.pdf",
+      "publisher": "国家税务总局泸州市纳溪区税务局供稿，四川省数字方志馆公开",
+      "title": "纳溪年鉴（2025）·税务"
+    },
+    "sichuan-round398-naxi24-stat": {
+      "url": "https://www.scfzg.cn/scfzg/book/0cf9e9ab01f04fc0bf56bc990b970e07/253.pdf",
+      "publisher": "泸州市纳溪区统计局，四川省数字方志馆公开",
+      "title": "泸州市纳溪区2024年国民经济和社会发展统计公报"
+    },
+    "sichuan-round398-naxi23-stat": {
+      "url": "https://www.scfzg.cn/scfzg/book/21d2a8d1cc774fc88fa4ff58482570ca/188.pdf",
+      "publisher": "泸州市纳溪区统计局，四川省数字方志馆公开",
+      "title": "泸州市纳溪区2023年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 510503,
+      "year": 2023,
+      "source": "sichuan-round398-naxi23-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八节“财政和金融”，全区一般预算收支",
+      "budgetRevenueWan": 148011,
+      "budgetExpenditureWan": 327829,
+      "note": "公报只列地方一般预算收支。同期年鉴税务篇列7.38亿元，收入口径还原留抵退税因素，未作当年实际入库数使用。"
+    },
+    {
+      "code": 510503,
+      "year": 2024,
+      "source": "sichuan-round398-naxi24-tax",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "印刷第147—148页（分章PDF第1—2页），“税费收入”括注",
+      "taxRevenueWan": 65000,
+      "roundingWan": 100,
+      "note": "原文在全口径征管税收19.1亿元下单列区级税收6.50亿元。按区级收录，保留0.01亿元精度。区级税收与公报全区收支的财政边界尚未由区决算对照，非税留空。"
+    },
+    {
+      "code": 510503,
+      "year": 2024,
+      "source": "sichuan-round398-naxi24-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "印刷第322页（分章PDF第5页），“地方公共财政收入”",
+      "budgetRevenueWan": 156592,
+      "budgetExpenditureWan": 344951,
+      "note": "全区地方一般预算收支，公报收入比四川统计年鉴少2万元，支出同额。"
+    }
+  ]
+}

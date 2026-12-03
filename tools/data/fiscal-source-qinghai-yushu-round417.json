@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "qinghai-round417-yushu-2025-final": {
+      "url": "https://www.yushuzhou.gov.cn/images/2026102316102725031.pdf#page=2",
+      "publisher": "玉树州财政局",
+      "title": "2025年度玉树州本级财政总决算公开目录及报表"
+    },
+    "qinghai-round417-chengduo-2025-reconciliation": {
+      "url": "https://www.yushuzhou.gov.cn/images/2026022410521425471.pdf#page=19",
+      "publisher": "玉树州财政局",
+      "title": "玉树藏族自治州2025年财政预算执行情况和2026年财政预算草案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 632700,
+      "year": 2025,
+      "source": "qinghai-round417-yushu-2025-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第2页，表1-1决算数列",
+      "budgetRevenueWan": 7815,
+      "taxRevenueWan": 3663,
+      "nonTaxRevenueWan": 4152,
+      "budgetExpenditureWan": 262342,
+      "note": "玉树州本级本年收入与支出，不含转移性、结转与债务平衡项目。与同年执行附表一致。"
+    },
+    {
+      "code": 632723,
+      "year": 2025,
+      "source": "qinghai-round417-chengduo-2025-reconciliation",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全州预算执行报告PDF第19—22页；州本级决算表1-1；其余五县市同年收入和支出；称多县决算草案第一部分",
+      "budgetRevenueWan": 2373,
+      "budgetRevenueMethod": "same_scope_budget_residual",
+      "budgetExpenditureWan": 231969,
+      "budgetExpenditureMethod": "same_scope_budget_residual",
+      "note": "全州执行数扣除本级和其余五县市，余收入2373万元、支出231969万元，均与称多县2025年决算草案第一部分所列金额吻合。县报告仍称收入预算、支出安排，按分级财政余额记录，两项税、非税待县级执行或决算分表。县报告：http://www.chengduo.gov.cn/2126183911343022082.html"
+    }
+  ]
+}

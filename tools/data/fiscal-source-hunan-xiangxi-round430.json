@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "hunan-round430-xiangxi-2023-final": {
+      "url": "http://www.hnxxrd.gov.cn/cwhgb/shiwujiegongbao/202604/P020260420574827548740.pdf#page=127",
+      "publisher": "湘西州人大常委会",
+      "title": "关于2023年全州决算草案和2024年上半年预算执行情况的报告及批准决议"
+    }
+  },
+  "rows": [
+    {
+      "code": 433100,
+      "year": 2023,
+      "source": "hunan-round430-xiangxi-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "公报PDF第127、135页（原印第113、121页），一般公共预算决算段及批准决议",
+      "budgetRevenueWan": 798900,
+      "budgetExpenditureWan": 3701400,
+      "roundingWan": 100,
+      "note": "采用财政决算报告全州一般公共预算本年收支，不含收支平衡项目。全文未列税收及非税，年鉴分项为另一观测。"
+    },
+    {
+      "code": 433100,
+      "year": 2023,
+      "source": "hunan-round430-xiangxi-2023-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "公报PDF第127页（原印第113页），第一部分第（一）项",
+      "budgetRevenueWan": 192600,
+      "budgetExpenditureWan": 468000,
+      "roundingWan": 100,
+      "note": "州本级范围明确排除湘西高新区，财政决算收支取本年一般公共预算，税收和非税仍待本级明细表。"
+    }
+  ]
+}

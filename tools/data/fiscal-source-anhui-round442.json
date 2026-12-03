@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "anhui-round442-province2025-stat": {
+      "url": "https://api.app.anhuinews.com/pc/content/9164285.html",
+      "title": "安徽省2025年国民经济和社会发展统计公报",
+      "publisher": "安徽省统计局、国家统计局安徽调查总队，中安在线全文转载"
+    },
+    "anhui-round442-province2025-execution": {
+      "url": "https://resource.anhuiyun.anhuinews.com/ahtt/W0202602/W020260204/W020260204324513850854.jpg",
+      "title": "关于安徽省2025年预算执行情况和2026年预算草案的报告（图解）",
+      "publisher": "安徽省财政厅，中安在线发布"
+    }
+  },
+  "rows": [
+    {
+      "code": 340000,
+      "year": 2025,
+      "source": "anhui-round442-province2025-stat",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "九、财政金融，首段及注[11]",
+      "budgetRevenueWan": 41573000,
+      "taxRevenueWan": 26803000,
+      "nonTaxRevenueWan": 14770000,
+      "nonTaxRevenueMethod": "budget_revenue_minus_tax",
+      "budgetExpenditureWan": 91201000,
+      "roundingWan": 1000,
+      "note": "注[11]明示2025年为预算执行数。非税收入按同范围收入减税收计算。收支与省财政厅图解全省图一致。"
+    },
+    {
+      "code": 340000,
+      "year": 2025,
+      "source": "anhui-round442-province2025-execution",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "一、安徽省2025年预算执行情况，2025年省级财政收支情况图，一般公共预算栏",
+      "budgetRevenueWan": 3325000,
+      "budgetExpenditureWan": 10738000,
+      "roundingWan": 1000,
+      "note": "省级财政执行收入332.5亿元、支出1073.8亿元。图解未列省级税收和非税。"
+    }
+  ]
+}

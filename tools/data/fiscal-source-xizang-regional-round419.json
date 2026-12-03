@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "xizang-round419-2025-jurisdiction": {
+      "url": "https://www.xizang.gov.cn/zwgk/xxfb/gsgg_428/202608/W020260817670893081091.pdf#page=3",
+      "publisher": "西藏自治区财政厅",
+      "title": "西藏自治区2025年度财政总决算表"
+    },
+    "xizang-round419-2025-government_level": {
+      "url": "https://www.xizang.gov.cn/zwgk/xxfb/gsgg_428/202608/W020260817670893552910.pdf#page=3",
+      "publisher": "西藏自治区财政厅",
+      "title": "西藏自治区本级2025年度财政总决算表"
+    }
+  },
+  "rows": [
+    {
+      "code": 540000,
+      "year": 2025,
+      "source": "xizang-round419-2025-jurisdiction",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第3、4、21—22页，原表页码第1、2、19—20页；一般公共预算收支决算总表、收入决算明细表、收支决算分级表",
+      "budgetRevenueWan": 3179021,
+      "taxRevenueWan": 2100494,
+      "nonTaxRevenueWan": 1078527,
+      "budgetExpenditureWan": 31023196,
+      "note": "全区财政决算合计，含自治区直管县（市）。公开页：https://www.xizang.gov.cn/zwgk/xxfb/gsgg_428/202608/t20260817_554150.html"
+    },
+    {
+      "code": 540000,
+      "year": 2025,
+      "source": "xizang-round419-2025-government_level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第3、4、21—22页，原表页码第1、2、19—20页；一般公共预算收支决算总表、收入决算明细表、收支决算分级表",
+      "budgetRevenueWan": 504778,
+      "taxRevenueWan": 108276,
+      "nonTaxRevenueWan": 396502,
+      "budgetExpenditureWan": 7067489,
+      "note": "与全区分级表省级栏一致。自治区本级报告第2—3页说明直管县改革试点涉及自治区分享所得税、资源税等。公开页：https://www.xizang.gov.cn/zwgk/xxfb/gsgg_428/202608/t20260817_554150.html"
+    }
+  ]
+}

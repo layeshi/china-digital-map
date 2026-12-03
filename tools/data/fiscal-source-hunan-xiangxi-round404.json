@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "hunan-xiangxi-round404-execution24": {
+      "url": "https://xxgxq.xxz.gov.cn/zwgk/fdzdgknr/czxx/202505/t20250506_2253084.html",
+      "publisher": "湘西土家族苗族自治州人民政府，湘西高新区门户网站公开",
+      "title": "关于湘西州2024年预算执行情况和2025年预算草案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 433100,
+      "year": 2024,
+      "source": "hunan-xiangxi-round404-execution24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "第一部分，2024年预算执行情况，一般公共预算收支情况第2项“州本级”",
+      "budgetRevenueWan": 174600,
+      "budgetExpenditureWan": 522000,
+      "roundingWan": 1000,
+      "note": "州本级口径明确不含湘西高新区；报告未列本级税收和非税。支出52.2亿元，采用公布精度。"
+    }
+  ]
+}

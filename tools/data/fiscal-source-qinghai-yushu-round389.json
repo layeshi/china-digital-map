@@ -1,0 +1,175 @@
+{
+  "sources": {
+    "qinghai-round389-zd23": {
+      "url": "https://www.zaduo.gov.cn/detail.html?id=12849",
+      "publisher": "杂多县财政局",
+      "title": "2023年度杂多县本级财政总决算公开数据"
+    },
+    "qinghai-round389-zd24": {
+      "url": "https://www.zaduo.gov.cn/detail.html?id=12851",
+      "publisher": "杂多县财政局",
+      "title": "2024年度杂多县本级财政总决算公开数据"
+    },
+    "qinghai-round389-zd25": {
+      "url": "https://www.zaduo.gov.cn/detail.html?id=12853",
+      "publisher": "杂多县财政局",
+      "title": "2025年度杂多县本级财政总决算公开数据"
+    },
+    "qinghai-round389-zhi23": {
+      "url": "http://www.zhiduo.gov.cn/detail.html?id=14705",
+      "publisher": "治多县财政局",
+      "title": "2023年度治多县政府决算公开"
+    },
+    "qinghai-round389-zhi24": {
+      "url": "http://www.zhiduo.gov.cn/detail.html?id=14708",
+      "publisher": "治多县财政局",
+      "title": "第二部分 2024年度治多县政府财政决算公开"
+    },
+    "qinghai-round389-zhi25": {
+      "url": "http://www.zhiduo.gov.cn/detail.html?id=14715",
+      "publisher": "治多县财政局",
+      "title": "治多县2025年预算执行情况和2026年预算草案的报告"
+    },
+    "qinghai-round389-qml24": {
+      "url": "https://www.qumalai.gov.cn/detail.html?id=19171",
+      "publisher": "曲麻莱县财政局",
+      "title": "关于曲麻莱县2024年财政总决算(草案)报告的批复及报表"
+    },
+    "qinghai-round389-qml25": {
+      "url": "https://www.qumalai.gov.cn/detail.html?id=19177",
+      "publisher": "曲麻莱县财政局",
+      "title": "2025年财政预算执行情况和2026年财政预算（草案）的报告"
+    },
+    "qinghai-round389-yushushi25": {
+      "url": "http://www.yushushi.gov.cn/html/3528/626963.html",
+      "publisher": "玉树市财政局",
+      "title": "2026年玉树市政府预算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 632701,
+      "year": 2025,
+      "source": "qinghai-round389-yushushi25",
+      "status": "execution",
+      "locator": "预算执行报告PDF第6页（印刷第68页），第一部分一般公共预算执行",
+      "scope": "government_level",
+      "budgetRevenueWan": 12335,
+      "note": "报告中的市本级一般公共预算收入，未列税收和非税项目。"
+    },
+    {
+      "code": 632701,
+      "year": 2025,
+      "source": "qinghai-round389-yushushi25",
+      "status": "execution",
+      "locator": "预算执行报告PDF第6页（印刷第68页），第一部分一般公共预算执行",
+      "scope": "jurisdiction",
+      "budgetExpenditureWan": 312137,
+      "note": "报告中的全市一般公共预算支出，另列债务还本、上解等项目。"
+    },
+    {
+      "code": 632722,
+      "year": 2023,
+      "source": "qinghai-round389-zd23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《本级财政总决算公开数据》一般公共预算收支总表 PDF第2页；县政府决算正文第一部分",
+      "note": "决算报告明确全县，同年度收支总表的收入和支出与正文一致。",
+      "budgetRevenueWan": 2318,
+      "taxRevenueWan": 1539,
+      "nonTaxRevenueWan": 779,
+      "budgetExpenditureWan": 193460
+    },
+    {
+      "code": 632722,
+      "year": 2024,
+      "source": "qinghai-round389-zd24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《本级财政总决算公开数据》收支总表 PDF第2页；财政决算报告 PDF第1—2页",
+      "note": "同年决算报告明确全县，表与正文四项一致。",
+      "budgetRevenueWan": 3382,
+      "taxRevenueWan": 2079,
+      "nonTaxRevenueWan": 1303,
+      "budgetExpenditureWan": 181226
+    },
+    {
+      "code": 632722,
+      "year": 2025,
+      "source": "qinghai-round389-zd25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《本级财政总决算公开数据》收支总表 PDF第2页；县政府决算报告 PDF第1页",
+      "note": "同年决算报告和政府决算表四项一致，2025年政府附件在官方站点 /images/ 路径公开。",
+      "budgetRevenueWan": 2912,
+      "taxRevenueWan": 1436,
+      "nonTaxRevenueWan": 1476,
+      "budgetExpenditureWan": 197141
+    },
+    {
+      "code": 632724,
+      "year": 2023,
+      "source": "qinghai-round389-zhi23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "目录内《第二部分 2023年度治多县政府财政决算公开》一般公共预算收支总表 PDF第2页",
+      "note": "采用县公开决算表年度绝对额，2024年决算报告绝对增额复核上年支出。",
+      "budgetRevenueWan": 2352,
+      "taxRevenueWan": 1477,
+      "nonTaxRevenueWan": 875,
+      "budgetExpenditureWan": 198767
+    },
+    {
+      "code": 632724,
+      "year": 2024,
+      "source": "qinghai-round389-zhi24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收支总表 PDF第2页；同年度决算报告 PDF第1—2页",
+      "note": "县政府决算正文明确为全县，与次年执行收支表的2024年决算比较列一致。",
+      "budgetRevenueWan": 3358,
+      "taxRevenueWan": 1578,
+      "nonTaxRevenueWan": 1780,
+      "budgetExpenditureWan": 213073
+    },
+    {
+      "code": 632724,
+      "year": 2025,
+      "source": "qinghai-round389-zhi25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县政府全年执行报告 PDF第1—2页及附表1、2（PDF第13、16页）",
+      "note": "同报告全县全年执行四项与附表一致。",
+      "budgetRevenueWan": 2906,
+      "taxRevenueWan": 1341,
+      "nonTaxRevenueWan": 1565,
+      "budgetExpenditureWan": 182947
+    },
+    {
+      "code": 632726,
+      "year": 2024,
+      "source": "qinghai-round389-qml24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年曲麻莱县本级政府决算公开》录入01表 PDF第24、33页；录入02表 PDF第82页",
+      "note": "采用本级政府决算原表；公报中税收1556.46万元和非税380.55万元的统计范围无法与地方预算收入闭合。",
+      "budgetRevenueWan": 2566,
+      "taxRevenueWan": 1555,
+      "nonTaxRevenueWan": 1011,
+      "budgetExpenditureWan": 208931
+    },
+    {
+      "code": 632726,
+      "year": 2025,
+      "source": "qinghai-round389-qml25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "县政府全年预算执行报告 PDF第2页，第一部分（一）",
+      "note": "本年全县绝对额。2025年报告给出的2024年税收同比隐含基数1545万元与2024年原决算1555万元相差10万元，预算支出跨年增速也不相符，保留各年各自绝对额。",
+      "budgetRevenueWan": 2822,
+      "taxRevenueWan": 1500,
+      "nonTaxRevenueWan": 1322,
+      "budgetExpenditureWan": 189922
+    }
+  ]
+}

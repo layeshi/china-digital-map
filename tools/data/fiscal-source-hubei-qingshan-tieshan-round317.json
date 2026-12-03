@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "hubei-round317-qingshan-2023": {
+      "publisher": "武汉市青山区财政局",
+      "title": "武汉市青山区2023年政府决算信息公开",
+      "url": "https://www.qingshan.gov.cn/qzfbm/QiTa/qbj/czxx/zjxx/202410/P020260519569927931790.pdf"
+    },
+    "hubei-round317-qingshan-2024": {
+      "publisher": "武汉市青山区财政局",
+      "title": "武汉市青山区2024年政府决算信息公开",
+      "url": "https://www.qingshan.gov.cn/qzfbm/QiTa/qbj/czxx/zjxx/202510/P020251015616340329608.pdf"
+    },
+    "hubei-round317-qingshan-2025": {
+      "publisher": "武汉市青山区财政局",
+      "title": "武汉市青山区2025年政府决算信息公开",
+      "url": "https://www.qingshan.gov.cn/qzfbm/QiTa/qbj/czxx/zjxx/202610/t20261013_2860740.shtml"
+    },
+    "hubei-round317-tieshan-2023": {
+      "publisher": "黄石市铁山区财政局",
+      "title": "黄石市铁山区2023年政府决算公开表",
+      "url": "https://www.hsdz.gov.cn/xxgk/fdzdgknr/yjsgk/czyjs/202409/P020250212500419106711.xls"
+    },
+    "hubei-round317-tieshan-2024": {
+      "publisher": "黄石市铁山区财政局",
+      "title": "黄石市铁山区2024年政府决算公开表",
+      "url": "https://www.hsdz.gov.cn/xxgk/fdzdgknr/yjsgk/czyjs/202508/P020250821630539986590.xls"
+    },
+    "hubei-round317-tieshan-2025": {
+      "publisher": "黄石市铁山区财政局",
+      "title": "黄石市铁山区2025年政府决算公开表",
+      "url": "https://www.hsdz.gov.cn/xxgk/fdzdgknr/yjsgk/czyjs/202608/P020260811635406325891.xls"
+    }
+  },
+  "rows": [
+    {
+      "code": 420107,
+      "year": 2023,
+      "source": "hubei-round317-qingshan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收支决算表、收入决算表，PDF第15、16页",
+      "note": "青山财政管理范围含武汉化工区，涉及属洪山区行政区划的八吉府街，按区政府财政范围收录。2024版统计年鉴上年收入和税收各高1万元，以同年决算为准。",
+      "taxRevenueWan": 561270,
+      "nonTaxRevenueWan": 89767,
+      "budgetRevenueWan": 651037,
+      "budgetExpenditureWan": 600578
+    },
+    {
+      "code": 420107,
+      "year": 2024,
+      "source": "hubei-round317-qingshan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收支决算表、收入决算表，PDF第15、16页",
+      "note": "青山财政管理范围含武汉化工区，涉及属洪山区行政区划的八吉府街，按区政府财政范围收录。2024年区统计年鉴表6-1、6-2同值。",
+      "taxRevenueWan": 568530,
+      "nonTaxRevenueWan": 143254,
+      "budgetRevenueWan": 711784,
+      "budgetExpenditureWan": 639983
+    },
+    {
+      "code": 420107,
+      "year": 2025,
+      "source": "hubei-round317-qingshan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入决算表2、支出决算表3，各PDF第1页",
+      "note": "青山财政管理范围含武汉化工区，涉及属洪山区行政区划的八吉府街，按区政府财政范围收录。以表2、3万元决算数为准。",
+      "taxRevenueWan": 608602,
+      "nonTaxRevenueWan": 145632,
+      "budgetRevenueWan": 754234,
+      "budgetExpenditureWan": 635562
+    },
+    {
+      "code": 420205,
+      "year": 2023,
+      "source": "hubei-round317-tieshan-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入决算表第4、5、356行，支出决算表第4行",
+      "note": "铁山区单列财政金库范围，合署开发区另有决算。市年鉴列铁山1.06亿元，决算金库为1.0276亿元，差异待核。",
+      "taxRevenueWan": 9608,
+      "nonTaxRevenueWan": 668,
+      "budgetRevenueWan": 10276,
+      "budgetExpenditureWan": 17921
+    },
+    {
+      "code": 420205,
+      "year": 2024,
+      "source": "hubei-round317-tieshan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入决算表第4、5、356行，支出决算表第4行",
+      "note": "铁山区单列财政金库范围，合署开发区另有决算。与开发区单列决算相加，收入、支出分别和合并决算金库口径一致。税收和非税在合并报告各有1万元对向差。",
+      "taxRevenueWan": 8025,
+      "nonTaxRevenueWan": 7729,
+      "budgetRevenueWan": 15754,
+      "budgetExpenditureWan": 27825
+    },
+    {
+      "code": 420205,
+      "year": 2025,
+      "source": "hubei-round317-tieshan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入决算表第4、5、356行，支出决算表第4行",
+      "note": "铁山区单列财政金库范围，合署开发区另有决算。少数沿用的工作表标题写2024年。收入、支出与2025年开发区单列决算相加均和同期合并报告金库口径一致。",
+      "taxRevenueWan": 12011,
+      "nonTaxRevenueWan": 1799,
+      "budgetRevenueWan": 13810,
+      "budgetExpenditureWan": 22125
+    }
+  ]
+}

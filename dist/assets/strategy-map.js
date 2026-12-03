@@ -3,7 +3,7 @@
 const strategyCities = new Map();
 const strategyFlags = [];
 const strategyCityCores = [];
-const cityArchive = {region:null,focus:null,previous:null,returnView:null,open:new Set()};
+const cityArchive = {region:null,focus:null,previous:null,returnView:null,returnLabel:null,open:new Set()};
 let strategyCityOrder = [];
 let strategyCityHover = null;
 let strategyObstacles = [];

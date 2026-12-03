@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "zhejiang-round366-lishui-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3673/site/attach/0/b434460b1925480dabf2c3e465c8a669.pdf#page=1",
+      "publisher": "丽水市财政局",
+      "title": "丽水市2024年全市和市本级一般公共预算决算草案附表"
+    }
+  },
+  "rows": [
+    {
+      "code": 331127,
+      "year": 2024,
+      "source": "zhejiang-round366-lishui-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "丽水市财政决算附件1表一和表三（第1、3页）全市、市本级税收决算数，配合同年度八区县税额和县财政决算报告",
+      "budgetRevenueWan": 187666,
+      "taxRevenueWan": 157200,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "nonTaxRevenueWan": 30466,
+      "budgetExpenditureWan": 580899,
+      "roundingWan": 800,
+      "note": "税额为同年度决算全市税收1432096，扣市本级321058及其余8区县共953803万元后所得157235万元，考虑其他县市公开精度取约157200万元。收入和支出取景宁县政府决算草案全文转录第一部分（https://www.qianlima.com/bid-530333510.html），并经丽水统计局分县财政表核对。全市收入和支出回加市本级和九地后分别相差188和357万元，均在其余区县已刊精度内。非税为同口径差额估计。县级税收绝对额原表仍待核。"
+    }
+  ]
+}

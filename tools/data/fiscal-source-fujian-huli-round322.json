@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "fujian-round322-huli-2024": {
+      "url": "https://www.huli.gov.cn/zwgk/zfxxgkzl/zfxxgkml/tjsj/37696/202504/t20250416_1096714.htm",
+      "publisher": "厦门市湖里区统计局",
+      "title": "湖里区2024年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 350206,
+      "year": 2024,
+      "source": "fujian-round322-huli-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "七、财政和金融，区级一般公共预算收支段",
+      "note": "政府原链经公布时的网页快照定位，直接访问未取得正文，以两个署名一致的全文镜像核对。区级收入、支出与福建统计年鉴同精度一致。非税按同段区级收入减税收。自贸象屿、其他功能区分成边界和政府决算原表待核。",
+      "taxRevenueWan": 431000,
+      "nonTaxRevenueWan": 171200,
+      "budgetRevenueWan": 602200,
+      "budgetExpenditureWan": 816500,
+      "roundingWan": 100
+    }
+  ]
+}

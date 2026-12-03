@@ -1,0 +1,1009 @@
+{
+  "sources": {
+    "gd2025_01_08": {
+      "title": "广东统计年鉴2025 表1-8 各市法人和产业活动单位数（SHA-256前12位：f9ac5fc93187）",
+      "publisher": "广东省统计局",
+      "url": "https://stats.gd.gov.cn/gdtjnj/2025/zk/html/01-08.htm"
+    },
+    "hn2025_0110": {
+      "title": "1-10 各市按三次产业和机构类型分法人单位数(2023年)（SHA-256前12位：f094cf8f6069）",
+      "publisher": "河南省统计局",
+      "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0110.jpg"
+    },
+    "hn_ec5_7": {
+      "title": "湖南省第五次全国经济普查公报（第七号）表7-1（SHA-256前12位：302061f7aaab）",
+      "publisher": "湖南省统计局",
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/jjpcgb/202503/t20250314_33610891.html"
+    },
+    "sd2025_01_09": {
+      "title": "1-9 按地区分法人单位数（SHA-256前12位：d09e1094314d）",
+      "publisher": "山东省统计局",
+      "url": "http://tjj.shandong.gov.cn/tjnj/nj2025/zk/html/01-09.jpg"
+    },
+    "sx2025_0209": {
+      "title": "2-9 各市、县(市、区)法人单位数（SHA-256前12位：28a1fa6d9aaf）",
+      "publisher": "陕西省统计局",
+      "url": "https://tjj.shaanxi.gov.cn/upload/2025/zk/html/0209.jpg"
+    },
+    "xj_ec5_7": {
+      "title": "新疆维吾尔自治区第五次全国经济普查公报（第七号）表7-1（SHA-256前12位：cf12d11d8ecc）",
+      "publisher": "新疆维吾尔自治区统计局",
+      "url": "https://tjj.xinjiang.gov.cn/tjj/tjgb/202504/4fc2d2219ec246048debdba3c992c017.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 430100,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 316500,
+      "estabSecTert": 343600,
+      "note": "原表单位万个(31.65万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430200,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 63400,
+      "estabSecTert": 68600,
+      "note": "原表单位万个(6.34万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430300,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 41600,
+      "estabSecTert": 45700,
+      "note": "原表单位万个(4.16万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430400,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 79300,
+      "estabSecTert": 87300,
+      "note": "原表单位万个(7.93万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430500,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 69100,
+      "estabSecTert": 78800,
+      "note": "原表单位万个(6.91万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430600,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 73200,
+      "estabSecTert": 80600,
+      "note": "原表单位万个(7.32万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430700,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 82800,
+      "estabSecTert": 89700,
+      "note": "原表单位万个(8.28万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430800,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 19700,
+      "estabSecTert": 23100,
+      "note": "原表单位万个(1.97万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 430900,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 43500,
+      "estabSecTert": 48700,
+      "note": "原表单位万个(4.35万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 431000,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 58000,
+      "estabSecTert": 65400,
+      "note": "原表单位万个(5.8万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 431100,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 62000,
+      "estabSecTert": 69100,
+      "note": "原表单位万个(6.2万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 431200,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 40300,
+      "estabSecTert": 47900,
+      "note": "原表单位万个(4.03万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 431300,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 40900,
+      "estabSecTert": 46700,
+      "note": "原表单位万个(4.09万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 433100,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "hn_ec5_7",
+      "locator": "湖南五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 33100,
+      "estabSecTert": 37400,
+      "note": "原表单位万个(3.31万)，仅含二三产业，不含第一产业及铁路运输业"
+    },
+    {
+      "code": 650100,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 98000,
+      "estabSecTert": 108700,
+      "note": "原表单位万个(9.8万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 654000,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 31100,
+      "estabSecTert": 36500,
+      "note": "原表单位万个(3.11万)，仅含二三产业；不含兵团直辖县级市及铁路运输业；伊犁州仅含本级，不含塔城与阿勒泰地区"
+    },
+    {
+      "code": 654200,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 12300,
+      "estabSecTert": 15100,
+      "note": "原表单位万个(1.23万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 654300,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 8000,
+      "estabSecTert": 9800,
+      "note": "原表单位万个(0.8万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 650200,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 8900,
+      "estabSecTert": 10700,
+      "note": "原表单位万个(0.89万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 652700,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 7600,
+      "estabSecTert": 9800,
+      "note": "原表单位万个(0.76万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 652300,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 24200,
+      "estabSecTert": 29000,
+      "note": "原表单位万个(2.42万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 650500,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 14000,
+      "estabSecTert": 16500,
+      "note": "原表单位万个(1.4万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 650400,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 8000,
+      "estabSecTert": 9700,
+      "note": "原表单位万个(0.8万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 652800,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 28100,
+      "estabSecTert": 34300,
+      "note": "原表单位万个(2.81万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 652900,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 31800,
+      "estabSecTert": 37800,
+      "note": "原表单位万个(3.18万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 653000,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 6100,
+      "estabSecTert": 7400,
+      "note": "原表单位万个(0.61万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 653100,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 39800,
+      "estabSecTert": 48800,
+      "note": "原表单位万个(3.98万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 653200,
+      "year": 2023,
+      "scope": "ec5_sec_tert_only",
+      "status": "official_census",
+      "source": "xj_ec5_7",
+      "locator": "新疆五经普公报七号 表7-1",
+      "legalEntitiesSecTert": 19500,
+      "estabSecTert": 23500,
+      "note": "原表单位万个(1.95万)，仅含二三产业；不含兵团直辖县级市及铁路运输业"
+    },
+    {
+      "code": 440100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 1044472,
+      "estabTotal": 1101372
+    },
+    {
+      "code": 440300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 1303043,
+      "estabTotal": 1378774
+    },
+    {
+      "code": 440400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 119296,
+      "estabTotal": 128633
+    },
+    {
+      "code": 440500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 80787,
+      "estabTotal": 87975
+    },
+    {
+      "code": 440600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 469787,
+      "estabTotal": 494997
+    },
+    {
+      "code": 440200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 50698,
+      "estabTotal": 55833
+    },
+    {
+      "code": 441600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 40677,
+      "estabTotal": 45782
+    },
+    {
+      "code": 441400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 52017,
+      "estabTotal": 59299
+    },
+    {
+      "code": 441300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 214486,
+      "estabTotal": 231049
+    },
+    {
+      "code": 441500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 38616,
+      "estabTotal": 42962
+    },
+    {
+      "code": 441900,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 533169,
+      "estabTotal": 558207
+    },
+    {
+      "code": 442000,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 180883,
+      "estabTotal": 190453
+    },
+    {
+      "code": 440700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 101501,
+      "estabTotal": 110134
+    },
+    {
+      "code": 441700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 43056,
+      "estabTotal": 46337
+    },
+    {
+      "code": 440800,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 81495,
+      "estabTotal": 90745
+    },
+    {
+      "code": 440900,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 96658,
+      "estabTotal": 105575
+    },
+    {
+      "code": 441200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 68031,
+      "estabTotal": 75337
+    },
+    {
+      "code": 441800,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 67159,
+      "estabTotal": 74305
+    },
+    {
+      "code": 445100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 37256,
+      "estabTotal": 40357
+    },
+    {
+      "code": 445200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 51922,
+      "estabTotal": 57185
+    },
+    {
+      "code": 445300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "gd2025_01_08",
+      "locator": "广东年鉴2025 表1-8",
+      "legalEntitiesTotal": 33717,
+      "estabTotal": 36921
+    },
+    {
+      "code": 370100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 395244
+    },
+    {
+      "code": 370200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 548721
+    },
+    {
+      "code": 370300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 121729
+    },
+    {
+      "code": 370400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 82474
+    },
+    {
+      "code": 370500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 66133
+    },
+    {
+      "code": 370600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 204643
+    },
+    {
+      "code": 370700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 271854
+    },
+    {
+      "code": 370800,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 209400
+    },
+    {
+      "code": 370900,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 95289
+    },
+    {
+      "code": 371000,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 99333
+    },
+    {
+      "code": 371100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 72179
+    },
+    {
+      "code": 371300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 204424
+    },
+    {
+      "code": 371400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 122962
+    },
+    {
+      "code": 371500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 110416
+    },
+    {
+      "code": 371600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 112929
+    },
+    {
+      "code": 371700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sd2025_01_09",
+      "locator": "山东年鉴2025 表1-9",
+      "legalEntitiesTotal": 142887
+    },
+    {
+      "code": 410100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 572555,
+      "primaryLegal": 6482,
+      "secondaryLegal": 79645,
+      "tertiaryLegal": 486428,
+      "entLegalCount": 550474
+    },
+    {
+      "code": 410200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 112219,
+      "primaryLegal": 13807,
+      "secondaryLegal": 23871,
+      "tertiaryLegal": 74541,
+      "entLegalCount": 88882
+    },
+    {
+      "code": 410300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 160957,
+      "primaryLegal": 9174,
+      "secondaryLegal": 30733,
+      "tertiaryLegal": 121050,
+      "entLegalCount": 139376
+    },
+    {
+      "code": 410400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 90591,
+      "primaryLegal": 4952,
+      "secondaryLegal": 15721,
+      "tertiaryLegal": 69918,
+      "entLegalCount": 75250
+    },
+    {
+      "code": 410500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 95265,
+      "primaryLegal": 6725,
+      "secondaryLegal": 23781,
+      "tertiaryLegal": 64759,
+      "entLegalCount": 77501
+    },
+    {
+      "code": 410600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 38576,
+      "primaryLegal": 2766,
+      "secondaryLegal": 8787,
+      "tertiaryLegal": 27023,
+      "entLegalCount": 32678
+    },
+    {
+      "code": 410700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 140403,
+      "primaryLegal": 12042,
+      "secondaryLegal": 34657,
+      "tertiaryLegal": 93704,
+      "entLegalCount": 115161
+    },
+    {
+      "code": 410800,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 70342,
+      "primaryLegal": 5534,
+      "secondaryLegal": 16119,
+      "tertiaryLegal": 48689,
+      "entLegalCount": 57515
+    },
+    {
+      "code": 410900,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 74629,
+      "primaryLegal": 5723,
+      "secondaryLegal": 17576,
+      "tertiaryLegal": 51330,
+      "entLegalCount": 60112
+    },
+    {
+      "code": 411000,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 97756,
+      "primaryLegal": 5444,
+      "secondaryLegal": 23328,
+      "tertiaryLegal": 68984,
+      "entLegalCount": 84227
+    },
+    {
+      "code": 411100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 52374,
+      "primaryLegal": 3370,
+      "secondaryLegal": 9622,
+      "tertiaryLegal": 39382,
+      "entLegalCount": 43821
+    },
+    {
+      "code": 411200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 37263,
+      "primaryLegal": 3475,
+      "secondaryLegal": 6680,
+      "tertiaryLegal": 27108,
+      "entLegalCount": 29099
+    },
+    {
+      "code": 411300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 200276,
+      "primaryLegal": 21423,
+      "secondaryLegal": 38314,
+      "tertiaryLegal": 140539,
+      "entLegalCount": 160287
+    },
+    {
+      "code": 411400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 121425,
+      "primaryLegal": 11382,
+      "secondaryLegal": 24471,
+      "tertiaryLegal": 85572,
+      "entLegalCount": 94631
+    },
+    {
+      "code": 411500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 110023,
+      "primaryLegal": 7327,
+      "secondaryLegal": 22569,
+      "tertiaryLegal": 80127,
+      "entLegalCount": 82595
+    },
+    {
+      "code": 411600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 144100,
+      "primaryLegal": 15418,
+      "secondaryLegal": 26986,
+      "tertiaryLegal": 101696,
+      "entLegalCount": 109251
+    },
+    {
+      "code": 411700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "hn2025_0110",
+      "locator": "河南年鉴2025 表1-10",
+      "legalEntitiesTotal": 111686,
+      "primaryLegal": 13551,
+      "secondaryLegal": 21904,
+      "tertiaryLegal": 76231,
+      "entLegalCount": 82385
+    },
+    {
+      "code": 610100,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 476369
+    },
+    {
+      "code": 610300,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 61446
+    },
+    {
+      "code": 610400,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 58876
+    },
+    {
+      "code": 610500,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 71725
+    },
+    {
+      "code": 610600,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 45929
+    },
+    {
+      "code": 610700,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 51408
+    },
+    {
+      "code": 610800,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 86364
+    },
+    {
+      "code": 611000,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 24397
+    },
+    {
+      "code": 610200,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 19188
+    },
+    {
+      "code": 610900,
+      "year": 2023,
+      "scope": "city_all_legal_2023",
+      "status": "official_yearbook",
+      "source": "sx2025_0209",
+      "locator": "陕西年鉴2025 表2-9",
+      "legalEntitiesTotal": 43009
+    }
+  ]
+}

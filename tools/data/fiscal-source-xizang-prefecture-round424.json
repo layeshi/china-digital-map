@@ -1,0 +1,112 @@
+{
+  "sources": {
+    "xizang-round424-ali23": {
+      "url": "https://cz.al.gov.cn/info/2483/20532.htm",
+      "publisher": "阿里地区财政局",
+      "title": "阿里地区2023年度本级财政总决算报表"
+    },
+    "xizang-round424-sn24-full": {
+      "url": "https://czj.shannan.gov.cn/zwgk/zdlyxxgk/czzj/czjs/202511/P020251104605556940004.xlsx",
+      "publisher": "山南市财政局",
+      "title": "山南市2024年财政总决算报表（全辖）"
+    },
+    "xizang-round424-sn24-level": {
+      "url": "https://czj.shannan.gov.cn/zwgk/zdlyxxgk/czzj/czjs/202511/P020251104605557081247.xlsx",
+      "publisher": "山南市财政局",
+      "title": "山南市2024年度财政总决算报表（本级）"
+    },
+    "xizang-round424-lz24-full": {
+      "url": "https://czj.linzhi.gov.cn/lzczj/c106319/202509/a1a5a62127f74f83a0c9d8a5ebf38c9c.shtml",
+      "publisher": "林芝市财政局",
+      "title": "2024年度林芝市财政总决算报表（全辖）"
+    },
+    "xizang-round424-lz24-level": {
+      "url": "https://czj.linzhi.gov.cn/lzczj/c106319/202509/a1a5a62127f74f83a0c9d8a5ebf38c9c.shtml",
+      "publisher": "林芝市财政局",
+      "title": "2024年度林芝市财政总决算报表（本级）"
+    },
+    "xizang-round424-ali24-all-income": {
+      "url": "https://www.al.gov.cn/info/1035/159194.htm",
+      "publisher": "阿里地区行政公署",
+      "title": "西藏阿里：建设雪域高原“西部明珠”迈出坚实步伐"
+    }
+  },
+  "rows": [
+    {
+      "code": 542500,
+      "year": 2023,
+      "source": "xizang-round424-ali23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2决算01表第5、21、30行；决算02表第5行",
+      "budgetRevenueWan": 24132,
+      "taxRevenueWan": 9988,
+      "nonTaxRevenueWan": 14144,
+      "budgetExpenditureWan": 601395,
+      "note": "收入、税收、非税及支出均取本年一般公共预算数，其他平衡项另列。"
+    },
+    {
+      "code": 540500,
+      "year": 2024,
+      "source": "xizang-round424-sn24-full",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2一般公共预算收支决算总表第5行；总表2第5、21、40行决算数",
+      "budgetRevenueWan": 214022,
+      "taxRevenueWan": 145427,
+      "nonTaxRevenueWan": 68595,
+      "budgetExpenditureWan": 2845025,
+      "note": "收入、税收、非税及支出均取本年一般公共预算数，其他平衡项另列。"
+    },
+    {
+      "code": 540500,
+      "year": 2024,
+      "source": "xizang-round424-sn24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3一般公共预算收支决算总表第5行；总表2第5、21、40行决算数",
+      "budgetRevenueWan": 99705,
+      "taxRevenueWan": 72058,
+      "nonTaxRevenueWan": 27647,
+      "budgetExpenditureWan": 837325,
+      "note": "收入、税收、非税及支出均取本年一般公共预算数，其他平衡项另列。"
+    },
+    {
+      "code": 540400,
+      "year": 2024,
+      "source": "xizang-round424-lz24-full",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件3一般公共预算收支总表第5行；收入决算明细表第5、67、192行",
+      "budgetRevenueWan": 185148,
+      "taxRevenueWan": 109877,
+      "nonTaxRevenueWan": 75271,
+      "budgetExpenditureWan": 2464570,
+      "note": "收入、税收、非税及支出均取本年一般公共预算数，其他平衡项另列。"
+    },
+    {
+      "code": 540400,
+      "year": 2024,
+      "source": "xizang-round424-lz24-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2市本级一般公共预算收支总表第5行；本级收入表第5、67、192行",
+      "budgetRevenueWan": 65987,
+      "taxRevenueWan": 42012,
+      "nonTaxRevenueWan": 23975,
+      "budgetExpenditureWan": 759025,
+      "note": "收入、税收、非税及支出均取本年一般公共预算数，其他平衡项另列。"
+    },
+    {
+      "code": 542500,
+      "year": 2024,
+      "source": "xizang-round424-ali24-all-income",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "正文“发展迈上新台阶”2024年全地区指标",
+      "budgetRevenueWan": 104500,
+      "roundingWan": 100,
+      "note": "公布为10.45亿元。待全地区决算原表核对税收、非税及支出。"
+    }
+  ]
+}

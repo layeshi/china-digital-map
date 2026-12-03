@@ -12,13 +12,13 @@ let almanacChapter='about';
 
 function almanacAbout() {
   const controls=[
-    ['<kbd>W</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>Shift+A</kbd> / 方向键','平移地图，也可拖动地图'],
+    ['<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / 方向键','平移地图，也可拖动地图'],
     ['滚轮 / <kbd>+</kbd> <kbd>−</kbd> / 双击','缩放地图，触屏可用双指'],
     ['<kbd>0</kbd>','返回全国'],
     ['<kbd>/</kbd> / <kbd>⌘K</kbd> / <kbd>Ctrl+K</kbd>','搜索省、市、区县及区划代码'],
     ['<kbd>L</kbd> / <kbd>Shift+L</kbd>','向前 / 向后切换主图层'],
     ['<kbd>R</kbd>','显示或隐藏地图设施'],
-    ['<kbd>A</kbd>','打开或收起顾问内阁'],
+    ['<kbd>C</kbd> / <kbd>E</kbd>','打开或收起顾问内阁 / 数据探索'],
     ['<kbd>?</kbd> / <kbd>Esc</kbd>','百科开关 / 关闭当前弹窗、面板或城市视角']
   ];
   return `<p>九域图志是一份用策略地图呈现的中国地理图册。省级、地市、区县可以逐级下钻。地图、人口、经济和各类专题来自公开数据，格网与图表保留各自口径和覆盖范围。</p>

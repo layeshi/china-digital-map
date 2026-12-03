@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "xizang-round384-shannan-2024": {
+      "url": "https://czj.shannan.gov.cn/zwgk/zdlyxxgk/czzj/czjs/202511/t20251104_157765.html",
+      "publisher": "山南市财政局",
+      "title": "关于公开2024年山南市全辖及本级政府决算的公告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540530,
+      "year": 2024,
+      "source": "xizang-round384-shannan-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "附件2和3两份工作簿的一般公共预算收支决算总表2第5、40行；附件4分县（区、市）表核对各县级财政单位",
+      "budgetRevenueWan": 8070,
+      "budgetRevenueMethod": "same_scope_budget_residual",
+      "taxRevenueWan": 3560,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "nonTaxRevenueWan": 4510,
+      "budgetExpenditureWan": 222670,
+      "budgetExpenditureMethod": "same_scope_budget_residual",
+      "roundingWan": 50,
+      "note": "全市一般公共预算收入214022、税收145427、支出2845025万元，扣市本级99705、72058、837325万元及其余11地分别106248.57、69806.71、1785030万元，余8068.43、3562.29、222670万元。市对下结算名单为全部12县区市，错那单列。三项以约数入库，非税取同范围差额；错那市政府直接发布的2024年实绩附表仍待复核。"
+    }
+  ]
+}

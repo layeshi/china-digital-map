@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "qinghai-round371-yushushi-2024": {
+      "url": "https://cezhidao.com/reports/KNBG",
+      "publisher": "玉树市人民政府，策知道全文转载",
+      "title": "2025年玉树市政府工作报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 632701,
+      "year": 2024,
+      "source": "qinghai-round371-yushushi-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "政府工作报告2024年工作回顾首段，全市主要经济指标",
+      "budgetRevenueWan": 14200,
+      "budgetExpenditureWan": 312700,
+      "roundingWan": 100,
+      "note": "市政府工作报告2024年回顾列一般公共预算收入1.42亿元、支出31.27亿元。均按0.01亿元披露，税收和非税分项仍待市财政决算。"
+    }
+  ]
+}

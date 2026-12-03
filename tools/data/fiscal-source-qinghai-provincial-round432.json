@@ -1,0 +1,92 @@
+{
+  "sources": {
+    "qinghai-round432-2024-execution": {
+      "url": "https://czt.qinghai.gov.cn/static/media/20250207/20250207062854_635.pdf#page=7",
+      "publisher": "青海省财政厅",
+      "title": "青海省2024年预算执行情况和2025年预算草案"
+    },
+    "qinghai-round432-2024-final": {
+      "url": "https://www.qhrd.gov.cn/zyfb/cwhgb_4710/lncwhgb/2025n_5016/202605/P020260522397025333754.pdf#page=76",
+      "publisher": "青海省人大常委会",
+      "title": "关于2024年省级财政决算（草案）的报告及批准决议"
+    }
+  },
+  "rows": [
+    {
+      "code": 630000,
+      "year": 2023,
+      "source": "qinghai-round432-2024-execution",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1、2的2023年决算数列，PDF第7—8页",
+      "budgetRevenueWan": 3813364,
+      "taxRevenueWan": 2829675,
+      "nonTaxRevenueWan": 983689,
+      "budgetExpenditureWan": 21887227,
+      "note": "预算附件列本年一般公共预算收支。"
+    },
+    {
+      "code": 630000,
+      "year": 2023,
+      "source": "qinghai-round432-2024-execution",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表4、5的2023年决算数列，PDF第36—37页",
+      "budgetRevenueWan": 294363,
+      "taxRevenueWan": -56778,
+      "nonTaxRevenueWan": 351141,
+      "budgetExpenditureWan": 6396808,
+      "note": "预算附件列本年一般公共预算收支。省级负值税额据原表。"
+    },
+    {
+      "code": 630000,
+      "year": 2024,
+      "source": "qinghai-round432-2024-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "表1、2的2024年执行数列，PDF第7—8页",
+      "budgetRevenueWan": 3705354,
+      "taxRevenueWan": 2635333,
+      "nonTaxRevenueWan": 1070021,
+      "budgetExpenditureWan": 21649438,
+      "note": "预算附件列本年一般公共预算收支。"
+    },
+    {
+      "code": 630000,
+      "year": 2024,
+      "source": "qinghai-round432-2024-execution",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "表4、5的2024年执行数列，PDF第36—37页",
+      "budgetRevenueWan": 351531,
+      "taxRevenueWan": -34389,
+      "nonTaxRevenueWan": 385920,
+      "budgetExpenditureWan": 5922541,
+      "note": "预算附件列本年一般公共预算收支。省级负值税额据原表。"
+    },
+    {
+      "code": 630000,
+      "year": 2024,
+      "source": "qinghai-round432-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "公报PDF第75—76、80页，原印第70—71、75页，第一部分第（一）节",
+      "budgetRevenueWan": 3704000,
+      "budgetExpenditureWan": 21640000,
+      "roundingWan": 10000,
+      "note": "取批准决算的本年收入与支出小计，保留原精度。报告未列税收、非税分项。"
+    },
+    {
+      "code": 630000,
+      "year": 2024,
+      "source": "qinghai-round432-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "公报PDF第75—76、80页，原印第70—71、75页，第一部分第（一）节",
+      "budgetRevenueWan": 351000,
+      "budgetExpenditureWan": 5913000,
+      "roundingWan": 1000,
+      "note": "取批准决算的本年收入与支出小计，保留原精度。报告未列税收、非税分项。"
+    }
+  ]
+}

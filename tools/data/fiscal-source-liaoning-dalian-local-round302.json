@@ -1,0 +1,246 @@
+{
+  "sources": {
+    "liaoning-round302-210202-2023": {
+      "title": "大连市中山区2023年财政决算报表及说明",
+      "publisher": "大连市中山区财政局",
+      "url": "https://www.dlzs.gov.cn/upload/doc/20241008/917084d1-555b-4062-87ff-a90691d5a5bb.pdf"
+    },
+    "liaoning-round302-210202-2024": {
+      "title": "大连市中山区2024年财政决算报表及说明",
+      "publisher": "大连市中山区财政局",
+      "url": "https://www.dlzs.gov.cn/upload/doc/20251011/5b3809f9-b7e8-47e5-bd9b-fd5991679422.pdf"
+    },
+    "liaoning-round302-210202-2025": {
+      "title": "大连市中山区2025年财政决算报表及说明",
+      "publisher": "大连市中山区财政局",
+      "url": "https://www.dlzs.gov.cn/upload/doc/20261126/c22ffe45-3531-4df0-89e5-00ee60b70b68.pdf"
+    },
+    "liaoning-round302-210204-2023": {
+      "title": "2023年度沙河口区财政决算公开",
+      "publisher": "大连市沙河口区财政局",
+      "url": "http://www.dlshk.gov.cn/web/shk/information/detail?id=e1516be9c2bf4c2da45a2a6078065904"
+    },
+    "liaoning-round302-210204-2024": {
+      "title": "2024年度财政总决算公开",
+      "publisher": "大连市沙河口区财政局",
+      "url": "http://www.dlshk.gov.cn/web/shk/information/detail?id=b235d2a19f4142d3b2d243161ed64411"
+    },
+    "liaoning-round302-210204-2025": {
+      "title": "2025年度财政决算公开",
+      "publisher": "大连市沙河口区财政局",
+      "url": "http://www.dlshk.gov.cn/web/shk/information/detail?id=93314a2d442e4638a1aa156faf2da05a"
+    },
+    "liaoning-round302-210213-2023": {
+      "title": "大连金普新区2023年度财政决算公开",
+      "publisher": "大连金普新区财政局",
+      "url": "https://dljp.gov.cn/govxxgk/caizhengju/2024-09-20/60d640db-e5ac-4cbd-b052-b77ee16a5178"
+    },
+    "liaoning-round302-210213-2024": {
+      "title": "大连金普新区2024年度财政决算公开",
+      "publisher": "大连金普新区财政局",
+      "url": "https://dljp.gov.cn/govxxgk/caizhengju/2025-09-19/5874ce71-b2c5-4591-b6a7-5daa64697aaf"
+    },
+    "liaoning-round302-210213-2025": {
+      "title": "大连金普新区2025年度财政决算公开",
+      "publisher": "大连金普新区财政局",
+      "url": "https://dljp.gov.cn/govxxgk/caizhengju/2026-09-15/2099767028244992001"
+    }
+  },
+  "rows": [
+    {
+      "code": 210202,
+      "year": 2023,
+      "source": "liaoning-round302-210202-2023",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开表表2、3，PDF第4、5页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 128207,
+      "nonTaxRevenueWan": 60344,
+      "budgetRevenueWan": 188551,
+      "budgetExpenditureWan": 222995
+    },
+    {
+      "code": 210202,
+      "year": 2023,
+      "source": "liaoning-round302-210202-2023",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开表表9、10，PDF第28、29页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 128207,
+      "nonTaxRevenueWan": 60344,
+      "budgetRevenueWan": 188551,
+      "budgetExpenditureWan": 222995
+    },
+    {
+      "code": 210202,
+      "year": 2024,
+      "source": "liaoning-round302-210202-2024",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开表目录第9、10项，PDF第23、24页",
+      "note": "全区和区本级决算收入、支出表金额一致。目录注明中山区无下级财政部门。",
+      "taxRevenueWan": 130097,
+      "nonTaxRevenueWan": 40559,
+      "budgetRevenueWan": 170656,
+      "budgetExpenditureWan": 288387
+    },
+    {
+      "code": 210202,
+      "year": 2024,
+      "source": "liaoning-round302-210202-2024",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开表目录第2、3项，PDF第4、5页",
+      "note": "全区和区本级决算收入、支出表金额一致。目录注明中山区无下级财政部门。",
+      "taxRevenueWan": 130097,
+      "nonTaxRevenueWan": 40559,
+      "budgetRevenueWan": 170656,
+      "budgetExpenditureWan": 288387
+    },
+    {
+      "code": 210202,
+      "year": 2025,
+      "source": "liaoning-round302-210202-2025",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开表目录第9、10项，PDF第23、24页",
+      "note": "全区和区本级决算收入、支出表金额一致。目录注明中山区无下级财政部门。采用当年决算金额，部分上年比较比例沿用旧基数。",
+      "taxRevenueWan": 139461,
+      "nonTaxRevenueWan": 31737,
+      "budgetRevenueWan": 171198,
+      "budgetExpenditureWan": 211227
+    },
+    {
+      "code": 210202,
+      "year": 2025,
+      "source": "liaoning-round302-210202-2025",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开表目录第2、3项，PDF第4、5页",
+      "note": "全区和区本级决算收入、支出表金额一致。目录注明中山区无下级财政部门。采用当年决算金额，部分上年比较比例沿用旧基数。",
+      "taxRevenueWan": 139461,
+      "nonTaxRevenueWan": 31737,
+      "budgetRevenueWan": 171198,
+      "budgetExpenditureWan": 211227
+    },
+    {
+      "code": 210204,
+      "year": 2023,
+      "source": "liaoning-round302-210204-2023",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开表目录第9、10项，PDF第17、18页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 88796,
+      "nonTaxRevenueWan": 15184,
+      "budgetRevenueWan": 103980,
+      "budgetExpenditureWan": 169245
+    },
+    {
+      "code": 210204,
+      "year": 2023,
+      "source": "liaoning-round302-210204-2023",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开表目录第2、3项，PDF第4、5页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 88796,
+      "nonTaxRevenueWan": 15184,
+      "budgetRevenueWan": 103980,
+      "budgetExpenditureWan": 169245
+    },
+    {
+      "code": 210204,
+      "year": 2024,
+      "source": "liaoning-round302-210204-2024",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开表目录第9、10项，PDF第15、16页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 88703,
+      "nonTaxRevenueWan": 15483,
+      "budgetRevenueWan": 104186,
+      "budgetExpenditureWan": 151003
+    },
+    {
+      "code": 210204,
+      "year": 2024,
+      "source": "liaoning-round302-210204-2024",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开表目录第2、3项，PDF第4、5页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 88703,
+      "nonTaxRevenueWan": 15483,
+      "budgetRevenueWan": 104186,
+      "budgetExpenditureWan": 151003
+    },
+    {
+      "code": 210204,
+      "year": 2025,
+      "source": "liaoning-round302-210204-2025",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政决算公开表目录第9、10项，PDF第17、18页",
+      "note": "全区和区本级决算收入、支出表金额一致。表10表头写区级，按目录和全区决算说明核对。",
+      "taxRevenueWan": 87119,
+      "nonTaxRevenueWan": 19057,
+      "budgetRevenueWan": 106176,
+      "budgetExpenditureWan": 168357
+    },
+    {
+      "code": 210204,
+      "year": 2025,
+      "source": "liaoning-round302-210204-2025",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "财政决算公开表目录第2、3项，PDF第4、5页",
+      "note": "全区和区本级决算收入、支出表金额一致。",
+      "taxRevenueWan": 87119,
+      "nonTaxRevenueWan": 19057,
+      "budgetRevenueWan": 106176,
+      "budgetExpenditureWan": 168357
+    },
+    {
+      "code": 210213,
+      "year": 2023,
+      "source": "liaoning-round302-210213-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算报表及说明第2、3项，PDF第5、6页",
+      "note": "取金州区政府与金普新区管委会合署财政的本级决算。全区合并表含大连自贸片区（保税区）、普湾经济区、金石滩国家旅游度假区，功能区及普兰店地域财政归属待核。",
+      "taxRevenueWan": 930179,
+      "nonTaxRevenueWan": 417854,
+      "budgetRevenueWan": 1348033,
+      "budgetExpenditureWan": 1688838
+    },
+    {
+      "code": 210213,
+      "year": 2024,
+      "source": "liaoning-round302-210213-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算报表及说明第2、3项，PDF第5、6页",
+      "note": "取金州区政府与金普新区管委会合署财政的本级决算。全区合并表含大连自贸片区（保税区）、普湾经济区、金石滩国家旅游度假区，功能区及普兰店地域财政归属待核。",
+      "taxRevenueWan": 859074,
+      "nonTaxRevenueWan": 845008,
+      "budgetRevenueWan": 1704082,
+      "budgetExpenditureWan": 1605755
+    },
+    {
+      "code": 210213,
+      "year": 2025,
+      "source": "liaoning-round302-210213-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算报表及说明第2、3项，PDF第5、6页",
+      "note": "取金州区政府与金普新区管委会合署财政的本级决算。全区合并表含大连自贸片区（保税区）、普湾经济区、金石滩国家旅游度假区，功能区及普兰店地域财政归属待核。",
+      "taxRevenueWan": 887139,
+      "nonTaxRevenueWan": 577831,
+      "budgetRevenueWan": 1464970,
+      "budgetExpenditureWan": 1542506
+    }
+  ]
+}

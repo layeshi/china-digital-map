@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "qinghai-round370-delingha-2025": {
+      "url": "http://www.delingha.gov.cn/info/1364/142194.htm",
+      "publisher": "德令哈市统计局",
+      "title": "德令哈市2025年国民经济和社会发展统计公报"
+    },
+    "qinghai-round370-dachaidan-2024": {
+      "url": "https://tjgb.hongheiku.com/wp-content/uploads/2025/06/1751125144-2024%E5%B9%B4%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5%E6%9C%80%E7%BB%88%E7%89%88-.pdf#page=8",
+      "publisher": "大柴旦行委经济发展改革和统计局，红黑统计公报库原件镜像",
+      "title": "大柴旦2024年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 632802,
+      "year": 2024,
+      "source": "qinghai-round370-delingha-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "次年统计公报第七节财政金融（第8—9页），对照《海西州2024年预算执行情况和2025年预算草案的报告》PDF第55—56页，分级地方预算收支",
+      "budgetRevenueWan": 54955,
+      "taxRevenueWan": 43490,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_rate",
+      "nonTaxRevenueWan": 11465,
+      "budgetExpenditureWan": 227997,
+      "roundingWan": 100,
+      "note": "次年公报全年地方预算税收3.44亿元下降20.9%，按公布精度上年税额约43398.61—43580.01万元。2024预算收入、支出由海西州人大公开的全州执行数扣州本级和其余六地同年来源求得，分别与次年公报收入5.35亿元下降2.6%、支出24.64亿元增长8.1%的自然同比基准相符。2025年省与市州增值税和资源税分成有变化，公报同比在两个总项与原口径闭合，仍待县级决算直接验证税额。非税为同口径差额估计。"
+    },
+    {
+      "code": 632825,
+      "year": 2024,
+      "source": "qinghai-round370-dachaidan-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第8—9页，第八节《财政和金融》",
+      "budgetRevenueWan": 52316,
+      "taxRevenueWan": 46366,
+      "nonTaxRevenueWan": 5950,
+      "budgetExpenditureWan": 95683,
+      "note": "大柴旦行委统计局原公报按全区列地方预算收支，收入与支出和海西州人大执行报告完全一致。非税由同段地方预算收入减税收取得。234988万元为涵盖央、省、州、当地层级的宽口径合计。该行委对应地图的海西州直辖代码。"
+    }
+  ]
+}

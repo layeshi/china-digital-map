@@ -263,6 +263,7 @@ function restoreSharedView() {
   const target=region??legacyRegion;
   selected=target?{type:'region',index:target.id}:null;
   cityArchive.returnView=null;
+  cityArchive.returnLabel=null;
   cityArchive.previous=null;
   cityArchive.region=target?.id??null;
   cityArchive.focus=null;

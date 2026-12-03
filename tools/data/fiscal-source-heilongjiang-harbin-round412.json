@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "heilongjiang-round412-harbin-final2023": {
+      "url": "https://www.harbin.gov.cn/haerbin/c104524/202409/c01_1012038.shtml",
+      "publisher": "哈尔滨市财政局",
+      "title": "2023年哈尔滨市和哈尔滨市本级财政决算"
+    },
+    "heilongjiang-round412-harbin-final2024": {
+      "url": "https://www.harbin.gov.cn/haerbin/c104524/202509/c01_1076386.shtml",
+      "publisher": "哈尔滨市财政局",
+      "title": "2024年哈尔滨市和哈尔滨市本级财政决算"
+    },
+    "heilongjiang-round412-harbin-final2025": {
+      "url": "https://www.harbin.gov.cn/haerbin/c104524/202608/c01_1139572.shtml",
+      "publisher": "哈尔滨市财政局",
+      "title": "2025年哈尔滨市和哈尔滨市本级财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 230100,
+      "year": 2023,
+      "source": "heilongjiang-round412-harbin-final2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算表2.2至2.4，本年收支与税收、非税收入；收入表始于PDF第27页",
+      "note": "采用原表财政范围。本年收支排除转移支付与债务等平衡项目。",
+      "budgetRevenueWan": 3130744,
+      "taxRevenueWan": 2394598,
+      "nonTaxRevenueWan": 736146,
+      "budgetExpenditureWan": 10806970
+    },
+    {
+      "code": 230100,
+      "year": 2023,
+      "source": "heilongjiang-round412-harbin-final2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算表3.2至3.4，本年收支与税收、非税收入；收入表始于PDF第101页",
+      "note": "采用原表财政范围。本年收支排除转移支付与债务等平衡项目。",
+      "budgetRevenueWan": 1632234,
+      "taxRevenueWan": 1220657,
+      "nonTaxRevenueWan": 411577,
+      "budgetExpenditureWan": 3234302
+    },
+    {
+      "code": 230100,
+      "year": 2024,
+      "source": "heilongjiang-round412-harbin-final2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算表2.2至2.4，本年收支与税收、非税收入；收入表始于PDF第27页",
+      "note": "采用原表财政范围。本年收支排除转移支付与债务等平衡项目。",
+      "budgetRevenueWan": 3378436,
+      "taxRevenueWan": 2462110,
+      "nonTaxRevenueWan": 916326,
+      "budgetExpenditureWan": 12575552
+    },
+    {
+      "code": 230100,
+      "year": 2024,
+      "source": "heilongjiang-round412-harbin-final2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算表3.2至3.4，本年收支与税收、非税收入；收入表始于PDF第95页",
+      "note": "采用原表财政范围。本年收支排除转移支付与债务等平衡项目。",
+      "budgetRevenueWan": 1735144,
+      "taxRevenueWan": 1243869,
+      "nonTaxRevenueWan": 491275,
+      "budgetExpenditureWan": 4101908
+    },
+    {
+      "code": 230100,
+      "year": 2025,
+      "source": "heilongjiang-round412-harbin-final2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算表2.2至2.4，本年收支与税收、非税收入；收入表始于PDF第29页",
+      "note": "采用原表财政范围。本年收支排除转移支付与债务等平衡项目。",
+      "budgetRevenueWan": 3683080,
+      "taxRevenueWan": 2464117,
+      "nonTaxRevenueWan": 1218963,
+      "budgetExpenditureWan": 12452354
+    },
+    {
+      "code": 230100,
+      "year": 2025,
+      "source": "heilongjiang-round412-harbin-final2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算表3.2至3.4，本年收支与税收、非税收入；收入表始于PDF第106页",
+      "note": "采用原表财政范围。本年收支排除转移支付与债务等平衡项目。",
+      "budgetRevenueWan": 2002726,
+      "taxRevenueWan": 1235905,
+      "nonTaxRevenueWan": 766821,
+      "budgetExpenditureWan": 4297558
+    }
+  ]
+}

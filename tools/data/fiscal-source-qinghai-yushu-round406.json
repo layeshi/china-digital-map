@@ -1,0 +1,104 @@
+{
+  "sources": {
+    "qinghai-yushu-round406-execution23": {
+      "url": "https://www.yushuzhou.gov.cn/images/2025021712001636311.pdf#page=29",
+      "publisher": "玉树州财政局",
+      "title": "玉树州2024年财政预算执行情况和2025年财政预算草案的报告（列2023年执行数）"
+    },
+    "qinghai-yushu-round406-execution24": {
+      "url": "https://www.yushuzhou.gov.cn/images/2025021712001636311.pdf#page=30",
+      "publisher": "玉树州财政局",
+      "title": "玉树州2024年财政预算执行情况和2025年财政预算草案的报告（2024年执行数）"
+    },
+    "qinghai-yushu-round406-final24": {
+      "url": "https://www.yushuzhou.gov.cn/images/2025092315265244411.pdf#page=2",
+      "publisher": "玉树州财政局",
+      "title": "2024年度玉树州本级财政总决算公开目录及报表"
+    },
+    "qinghai-yushu-round406-execution25": {
+      "url": "https://www.yushuzhou.gov.cn/images/2026022410521425471.pdf#page=19",
+      "publisher": "玉树州财政局",
+      "title": "玉树州2025年财政预算执行情况和2026年财政预算草案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 632700,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "qinghai-yushu-round406-execution23",
+      "locator": "PDF第29—30页附表1、2，全州2023年执行数",
+      "budgetRevenueWan": 33025,
+      "taxRevenueWan": 20606,
+      "nonTaxRevenueWan": 12419,
+      "budgetExpenditureWan": 1556019,
+      "note": "一般公共预算本年收入及支出，排除转移性收支、结转和债务等平衡项目。"
+    },
+    {
+      "code": 632700,
+      "year": 2023,
+      "scope": "government_level",
+      "status": "execution",
+      "source": "qinghai-yushu-round406-execution23",
+      "locator": "PDF第31—32页附表3、4，州本级2023年执行数",
+      "budgetRevenueWan": 6920,
+      "taxRevenueWan": 2949,
+      "nonTaxRevenueWan": 3971,
+      "budgetExpenditureWan": 244966,
+      "note": "一般公共预算本年收入及支出，排除转移性收支、结转和债务等平衡项目。"
+    },
+    {
+      "code": 632700,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "qinghai-yushu-round406-execution24",
+      "locator": "PDF第29—30页附表1、2，全州2024年执行数",
+      "budgetRevenueWan": 37384,
+      "taxRevenueWan": 22321,
+      "nonTaxRevenueWan": 15063,
+      "budgetExpenditureWan": 1637589,
+      "note": "一般公共预算本年收入及支出，排除转移性收支、结转和债务等平衡项目。"
+    },
+    {
+      "code": 632700,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "final",
+      "source": "qinghai-yushu-round406-final24",
+      "locator": "PDF第2页表1-1，州本级2024年决算数",
+      "budgetRevenueWan": 7801,
+      "taxRevenueWan": 3255,
+      "nonTaxRevenueWan": 4546,
+      "budgetExpenditureWan": 276382,
+      "note": "一般公共预算本年收入及支出，排除转移性收支、结转和债务等平衡项目。"
+    },
+    {
+      "code": 632700,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "qinghai-yushu-round406-execution25",
+      "locator": "PDF第19—20页附表1、2，全州2025年执行数",
+      "budgetRevenueWan": 35085,
+      "taxRevenueWan": 18318,
+      "nonTaxRevenueWan": 16767,
+      "budgetExpenditureWan": 1609036,
+      "note": "一般公共预算本年收入及支出，排除转移性收支、结转和债务等平衡项目。"
+    },
+    {
+      "code": 632700,
+      "year": 2025,
+      "scope": "government_level",
+      "status": "execution",
+      "source": "qinghai-yushu-round406-execution25",
+      "locator": "PDF第21—22页附表3、4，州本级2025年执行数",
+      "budgetRevenueWan": 7815,
+      "taxRevenueWan": 3663,
+      "nonTaxRevenueWan": 4152,
+      "budgetExpenditureWan": 262342,
+      "note": "一般公共预算本年收入及支出，排除转移性收支、结转和债务等平衡项目。"
+    }
+  ]
+}

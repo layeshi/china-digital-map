@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "xizang-round439-dingjie-final24": {
+      "url": "http://www.djx.gov.cn/info-public-article.thtml?cid=583373",
+      "publisher": "定结县财政局",
+      "title": "定结县财政局2024年决算公开，结财字〔2025〕56号及2024年度总决算简表"
+    },
+    "xizang-round439-dingjie-final23": {
+      "url": "http://www.djx.gov.cn/news-detail.thtml?cid=464126",
+      "publisher": "定结县财政局",
+      "title": "定结县2023年决算数据公开"
+    },
+    "xizang-round439-rikaze-stat24": {
+      "url": "https://tjgb.hongheiku.com/wp-content/uploads/2025/04/1745663099-%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892024%E5%B9%B4%E6%97%A5%E5%96%80%E5%88%99%E5%B8%82%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf#page=10",
+      "publisher": "日喀则市统计局、国家统计局日喀则调查队，公报原版转载",
+      "title": "2024年日喀则市国民经济和社会发展统计公报"
+    },
+    "xizang-round439-rikaze-stat25": {
+      "url": "https://rikaze.xzdw.gov.cn/xwzx_455/rkzyw/202605/t20260507_669209.html",
+      "publisher": "日喀则市统计局、国家统计局日喀则调查队",
+      "title": "2025年日喀则市国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 540231,
+      "year": 2024,
+      "source": "xizang-round439-dingjie-final24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《2024年度总决算简表》附件2收入明细表C5、C6、C353，附件4支出功能分类录入表C5；结财字〔2025〕56号第一节",
+      "budgetRevenueWan": 2813,
+      "taxRevenueWan": 1585,
+      "nonTaxRevenueWan": 1228,
+      "budgetExpenditureWan": 132687,
+      "roundingWan": 1,
+      "note": "县政府财政总决算。收入和支出与全县政府工作报告及市对县年终结算表在万元精度内相符。"
+    },
+    {
+      "code": 540231,
+      "year": 2023,
+      "source": "xizang-round439-dingjie-final23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《定结县2023年决算数据.xls》附件2收入明细表C5、C6、C357，附件3支出明细表C5",
+      "budgetRevenueWan": 2174,
+      "taxRevenueWan": 751,
+      "nonTaxRevenueWan": 1423,
+      "budgetExpenditureWan": 121823,
+      "roundingWan": 1,
+      "note": "县财政范围，附件1、2、3、4相互核对。2024年县政府报告列预算收入及支出同比，与这组同口径基数在公布精度内相符。"
+    },
+    {
+      "code": 540200,
+      "year": 2024,
+      "source": "xizang-round439-rikaze-stat24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第七节，PDF第10—11页",
+      "budgetRevenueWan": 243800,
+      "budgetExpenditureWan": 4502100,
+      "roundingWan": 100,
+      "note": "采用与财政决算一致的收入及支出。公报所列税收12.34亿元和非税9.58亿元合计不等于同段预算收入，且与上年统计公报的金额相同，税与非税继续采用同年财政决算。"
+    },
+    {
+      "code": 540200,
+      "year": 2025,
+      "source": "xizang-round439-rikaze-stat25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第七节财政、金融和保险业及表注2",
+      "budgetRevenueWan": 278600,
+      "taxRevenueWan": 156700,
+      "nonTaxRevenueWan": 121900,
+      "budgetExpenditureWan": 5298600,
+      "roundingWan": 100,
+      "note": "公报表注明确为全市全年执行数，四项与后来财政决算在0.01亿元公布精度内相符。"
+    }
+  ]
+}

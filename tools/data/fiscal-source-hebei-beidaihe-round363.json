@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "hebei-round363-beidaihe-2025": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/75102.html",
+      "publisher": "北戴河区统计公报，红黑统计公报库全文转载",
+      "title": "北戴河区2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 130304,
+      "year": 2025,
+      "source": "hebei-round363-beidaihe-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融段，全年一般公共预算收入、支出",
+      "budgetRevenueWan": 55800,
+      "budgetExpenditureWan": 177100,
+      "roundingWan": 100,
+      "note": "收入5.58亿元、支出17.71亿元，精度0.01亿元。同比下降28.7%和4.2%，与2024年河北统计年鉴区财政行的78317和184954万元在公开精度内相符。全部财政收入12.22亿元为更宽指标，公报缺预算税收分项。"
+    }
+  ]
+}

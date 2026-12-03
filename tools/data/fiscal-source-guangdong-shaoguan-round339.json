@@ -1,0 +1,82 @@
+{
+  "sources": {
+    "guangdong-round339-shixing-2023-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/56972.html",
+      "publisher": "始兴县统计局",
+      "title": "始兴县2023年国民经济和社会发展统计公报（全文转录）"
+    },
+    "guangdong-round339-shixing-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/65519.html",
+      "publisher": "始兴县统计局",
+      "title": "始兴县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "guangdong-round339-wengyuan-2023-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/52567.html",
+      "publisher": "翁源县统计局",
+      "title": "翁源县2023年国民经济和社会发展统计公报（全文转录）"
+    },
+    "guangdong-round339-wengyuan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/60065.html",
+      "publisher": "翁源县统计局",
+      "title": "翁源县2024年国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 440222,
+      "year": 2023,
+      "source": "guangdong-round339-shixing-2023-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "七、财政、金融",
+      "note": "全县。两处公报转录的收入与税额一致，预算收支与省年鉴舍入至公报公布精度一致。",
+      "roundingWan": 100,
+      "taxRevenueWan": 26300,
+      "nonTaxRevenueWan": 17800,
+      "budgetRevenueWan": 44100,
+      "budgetExpenditureWan": 301600
+    },
+    {
+      "code": 440222,
+      "year": 2024,
+      "source": "guangdong-round339-shixing-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "七、财政、金融",
+      "note": "全县。税收和非税以0.01亿元公布，分项合计与总额差100万元；支出以0.1亿元公布。省年鉴收入42241、支出297952万元相符。",
+      "roundingWan": 1000,
+      "taxRevenueWan": 23800,
+      "nonTaxRevenueWan": 18500,
+      "budgetRevenueWan": 42200,
+      "budgetExpenditureWan": 298000
+    },
+    {
+      "code": 440229,
+      "year": 2023,
+      "source": "guangdong-round339-wengyuan-2023-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融部分，地方一般公共预算收支",
+      "note": "全县。税额与2024年公报表3的2023年行相同，非税取同段差额。省年鉴支出350915万元，保留同篇公报35.08亿元。",
+      "roundingWan": 100,
+      "taxRevenueWan": 32000,
+      "nonTaxRevenueWan": 32800,
+      "budgetRevenueWan": 64800,
+      "budgetExpenditureWan": 350800
+    },
+    {
+      "code": 440229,
+      "year": 2024,
+      "source": "guangdong-round339-wengyuan-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融部分，表3及配套全年支出",
+      "note": "全县。公报表3税额与正文和另一全文一致，省年鉴收入61156、支出362951万元，按公报精度相符。非税取同段差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 31100,
+      "nonTaxRevenueWan": 30100,
+      "budgetRevenueWan": 61200,
+      "budgetExpenditureWan": 363000
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "sources": {
+    "xizang-round408-rikaze-final2023": {
+      "url": "http://czj.rikaze.gov.cn/info-public-article.thtml?cid=455816",
+      "publisher": "日喀则市财政局",
+      "title": "日喀则市2023年度全辖及本级财政决算报表"
+    },
+    "xizang-round408-rikaze-final2024": {
+      "url": "http://czj.rikaze.gov.cn/info-public-article.thtml?cid=576745",
+      "publisher": "日喀则市财政局",
+      "title": "日喀则市2024年度全辖及本级财政决算报表"
+    },
+    "xizang-round408-rikaze-final2025": {
+      "url": "http://czj.rikaze.gov.cn/info-public-article.thtml?cid=709844",
+      "publisher": "日喀则市财政局",
+      "title": "日喀则市2025年度全辖及本级财政决算报表"
+    },
+    "xizang-round408-dingjie-work24": {
+      "url": "http://www.djx.gov.cn/goverment-report-detail.thtml?cid=595835",
+      "publisher": "定结县人民政府",
+      "title": "定结县2024年政府工作报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540200,
+      "year": 2023,
+      "source": "xizang-round408-rikaze-final2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1，一般公共预算收支总表及收入决算明细表",
+      "budgetRevenueWan": 219150,
+      "taxRevenueWan": 123386,
+      "nonTaxRevenueWan": 95764,
+      "budgetExpenditureWan": 4246479,
+      "note": "按当年附件财政范围，采用地方一般公共预算本年收入及支出。"
+    },
+    {
+      "code": 540200,
+      "year": 2023,
+      "source": "xizang-round408-rikaze-final2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2，一般公共预算收支总表及收入决算明细表",
+      "budgetRevenueWan": 75044,
+      "taxRevenueWan": 28701,
+      "nonTaxRevenueWan": 46343,
+      "budgetExpenditureWan": 913966,
+      "note": "按当年附件财政范围，采用地方一般公共预算本年收入及支出。"
+    },
+    {
+      "code": 540200,
+      "year": 2024,
+      "source": "xizang-round408-rikaze-final2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1 PDF第1、2、8页，收支决算总表和收入明细表",
+      "budgetRevenueWan": 243784,
+      "taxRevenueWan": 127336,
+      "nonTaxRevenueWan": 116448,
+      "budgetExpenditureWan": 4502119,
+      "note": "按当年附件财政范围，采用地方一般公共预算本年收入及支出。"
+    },
+    {
+      "code": 540200,
+      "year": 2024,
+      "source": "xizang-round408-rikaze-final2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2 PDF第1、2、8页，收支决算总表和收入明细表",
+      "budgetRevenueWan": 77329,
+      "taxRevenueWan": 33101,
+      "nonTaxRevenueWan": 44228,
+      "budgetExpenditureWan": 1191344,
+      "note": "按当年附件财政范围，采用地方一般公共预算本年收入及支出。"
+    },
+    {
+      "code": 540200,
+      "year": 2025,
+      "source": "xizang-round408-rikaze-final2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1 PDF第2、8、20、42页，一般公共预算收入及功能分类支出决算明细表",
+      "budgetRevenueWan": 278585,
+      "taxRevenueWan": 156650,
+      "nonTaxRevenueWan": 121935,
+      "budgetExpenditureWan": 5298625,
+      "note": "按当年附件财政范围，采用地方一般公共预算本年收入及支出。"
+    },
+    {
+      "code": 540200,
+      "year": 2025,
+      "source": "xizang-round408-rikaze-final2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2 PDF第2、6、13、36页，一般公共预算收入及功能分类支出决算明细表",
+      "budgetRevenueWan": 65616,
+      "taxRevenueWan": 32260,
+      "nonTaxRevenueWan": 33356,
+      "budgetExpenditureWan": 1074366,
+      "note": "按当年附件财政范围，采用地方一般公共预算本年收入及支出。"
+    },
+    {
+      "code": 540231,
+      "year": 2024,
+      "source": "xizang-round408-dingjie-work24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "2024年工作回顾，全县主要经济指标段",
+      "budgetRevenueWan": 2813,
+      "budgetExpenditureWan": 132687,
+      "note": "工作报告明确全县。两项当年绝对额均与日喀则年终财政结算表所列定结县本级数一致，原文未分列税收、非税。"
+    }
+  ]
+}

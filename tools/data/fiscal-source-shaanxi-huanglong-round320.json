@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "shaanxi-round320-huanglong-2023-execution": {
+      "url": "https://www.yanan.gov.cn/gk/fdzdgknr/czxx/czyjs/xq/1764483693876953090.html",
+      "publisher": "黄龙县财政局，延安市人民政府发布",
+      "title": "黄龙县关于2023年财政预算执行情况和2024年财政预算（草案）的报告"
+    },
+    "shaanxi-round320-huanglong-2025-decision": {
+      "url": "https://www.yanan.gov.cn/gk/fdzdgknr/czxx/czyjs/xq/2112019033072078849.html",
+      "publisher": "黄龙县人民政府，延安市人民政府发布",
+      "title": "黄龙县人民政府关于黄龙县2025年财政决算的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 610631,
+      "year": 2023,
+      "source": "shaanxi-round320-huanglong-2023-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，各PDF第1页，2023年完成数",
+      "note": "全年执行收支，和县2023年统计公报一致。",
+      "taxRevenueWan": 3184,
+      "nonTaxRevenueWan": 5131,
+      "budgetRevenueWan": 8315,
+      "budgetExpenditureWan": 174599
+    },
+    {
+      "code": 610631,
+      "year": 2024,
+      "source": "shaanxi-round320-huanglong-2025-decision",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告附件表一、表二，PDF第12、13页，2024年决算数",
+      "note": "2025年县政府决算万元原表的上年决算列，收入和支出同一财政范围。",
+      "taxRevenueWan": 3398,
+      "nonTaxRevenueWan": 5407,
+      "budgetRevenueWan": 8805,
+      "budgetExpenditureWan": 164625
+    },
+    {
+      "code": 610631,
+      "year": 2025,
+      "source": "shaanxi-round320-huanglong-2025-decision",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政决算报告附件表一、表二，PDF第12、13页，2025年决算数",
+      "note": "本年决算收入及支出均与报告正文一致。",
+      "taxRevenueWan": 4314,
+      "nonTaxRevenueWan": 4629,
+      "budgetRevenueWan": 8943,
+      "budgetExpenditureWan": 170238
+    }
+  ]
+}

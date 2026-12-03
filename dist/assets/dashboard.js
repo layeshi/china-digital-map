@@ -16,7 +16,7 @@ const dashboardActive = () => explorerActive() && explorer.mode==='dashboard';
 function explorerModeNav() {
   return `<nav class="analysis-switch" aria-label="分析方式">
     <button type="button" data-analysis-mode="compare" aria-pressed="${explorer.mode==='compare'}">指标对比</button>
-    <button type="button" data-analysis-mode="dashboard" aria-pressed="${explorer.mode==='dashboard'}">专题顾问</button>
+    <button type="button" data-analysis-mode="dashboard" aria-pressed="${explorer.mode==='dashboard'}">顾问内阁</button>
   </nav>`;
 }
 
@@ -58,7 +58,8 @@ function dashboardMetricCard({key,rows}) {
 function dashboardMetricCards(metrics) {
   if (!metrics.length) return '';
   const pool=geography.visible;
-  const coverage=metrics.map(key=>({key,rows:pool.filter(({metrics})=>Number.isFinite(metrics[indicatorSpecs[key].property]))}));
+  const keys=[...new Set(metrics.map(advisorMetricKey).filter(key=>Object.hasOwn(indicatorSpecs,key)))];
+  const coverage=keys.map(key=>({key,rows:pool.filter(({metrics})=>Number.isFinite(metrics[indicatorSpecs[key].property]))}));
   const available=coverage.filter(({rows})=>rows.length>0);
   const empty=coverage.length-available.length;
   // Census coverage spans the 31 mainland provinces, while the map has 34 regions.
@@ -116,8 +117,8 @@ function renderDashboard() {
     if (!mining.error) activateMining();
   }
   const request=regionBlocks.view;
-  panelBody.innerHTML=`<section class="explorer-panel dashboard-panel" aria-label="专题顾问">
-    <div class="explorer-heading"><div><h2>专题顾问</h2><p>${geographyName()} · ${levelLabels[geography.level]}</p></div></div>
+  panelBody.innerHTML=`<section class="explorer-panel dashboard-panel" aria-label="顾问内阁">
+    <div class="explorer-heading"><div><h2>顾问内阁</h2><p>${geographyName()} · ${levelLabels[geography.level]}</p></div></div>
     ${explorerModeNav()}${advisorSwitcher()}
     ${request?`<p class="dash-empty">${request.error?'区划数据载入失败，请重试。':'正在载入当前区划数据…'}</p>`:
       advisorSummary()+(topic==='facilities'?dashboardFacilityCards():topic==='resources'?resourceAdvisorMarkup():'')
@@ -164,8 +165,14 @@ function bindDashboard() {
       initializeCivil();
       renderDashboard();
     }
-    if (button.dataset.resourceAction==='crop') withinCropMap();
-    if (button.dataset.resourceAction==='mining') setLayer('mining');
+    if (button.dataset.resourceAction==='crop') {
+      markAdvisorMapOverride();
+      withinCropMap();
+    }
+    if (button.dataset.resourceAction==='mining') {
+      markAdvisorMapOverride();
+      setLayer('mining');
+    }
     if (analysisMode==='dashboard') {
       openAdvisors();
       panelBody.querySelector('[data-analysis-mode="dashboard"]')?.focus({preventScroll:true});
@@ -189,10 +196,14 @@ function bindDashboard() {
       setLayer(dashboardMetric,{render:false});
       button.focus({preventScroll:true});
     }
-    if (dashboardRegion) selectRegion(dashboardRegion,true,sharedViewURL());
+    if (dashboardRegion) {
+      markAdvisorMapOverride();
+      selectRegion(dashboardRegion,true,sharedViewURL(),false,'返回顾问内阁');
+    }
     if (dashboardObject) {
       const item=civil.data?.points.find(obj=>obj.id===dashboardObject);
       if (!item) return;
+      markAdvisorMapOverride();
       civil.active.add(item.kind);
       civil.disabled.delete(item.kind);
       strategyObjectsHidden=false;

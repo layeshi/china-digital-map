@@ -1,0 +1,94 @@
+{
+  "sources": {
+    "hunan-round416-cz24": {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/czs_1/202504/t20250408_33633632.html",
+      "title": "郴州市2024年国民经济和社会发展统计公报",
+      "publisher": "郴州市统计局，湖南省统计局刊载"
+    },
+    "hunan-round416-cz25": {
+      "url": "https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/czs_1/202605/t20260512_33975324.html",
+      "title": "郴州市2025年国民经济和社会发展统计公报",
+      "publisher": "郴州市统计局，湖南省统计局刊载"
+    },
+    "hunan-round416-xx24": {
+      "url": "https://xxgxq.xxz.gov.cn/zwgk/fdzdgknr/czxx/202505/t20250506_2253084.html",
+      "title": "关于湘西州2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "湘西州财政局，湘西高新区门户公开"
+    },
+    "hunan-round416-xx25": {
+      "url": "https://www.hnxxrd.gov.cn/zlan/xxz15jrmdbdh5chy/202603/t20260320_2343511.html",
+      "title": "关于湘西州2025年预算执行情况和2026年预算草案的报告",
+      "publisher": "湘西州财政局，湘西州人大网公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 431000,
+      "year": 2024,
+      "source": "hunan-round416-cz24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八部分“财政金融”",
+      "budgetRevenueWan": 1933700,
+      "taxRevenueWan": 1299400,
+      "nonTaxRevenueWan": 634400,
+      "budgetExpenditureWan": 5804400,
+      "roundingWan": 100,
+      "note": "全市统计公报。税收与非税合计比预算收入多100万元，保留原公布精度。2024年支出与后续年鉴有差异。"
+    },
+    {
+      "code": 431000,
+      "year": 2025,
+      "source": "hunan-round416-cz25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八部分“财政金融”",
+      "budgetRevenueWan": 2019100,
+      "taxRevenueWan": 1297100,
+      "nonTaxRevenueWan": 722000,
+      "budgetExpenditureWan": 5918100,
+      "roundingWan": 100,
+      "note": "按全市统计公报快报数，取地方一般公共预算同段收支。"
+    },
+    {
+      "code": 433100,
+      "year": 2024,
+      "source": "hunan-round416-xx24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第一部分“一般公共预算收支情况”全州段",
+      "budgetRevenueWan": 780900,
+      "taxRevenueWan": 371700,
+      "nonTaxRevenueWan": 409200,
+      "budgetExpenditureWan": 3850300,
+      "roundingWan": 100,
+      "note": "采用全年执行数。收入和税收与后续市州比较年鉴相同，支出随公布阶段存在差异。"
+    },
+    {
+      "code": 433100,
+      "year": 2025,
+      "source": "hunan-round416-xx25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第二部分“2025年预算执行情况”，一般公共预算收支全州段",
+      "budgetRevenueWan": 798900,
+      "taxRevenueWan": 379100,
+      "nonTaxRevenueWan": 419800,
+      "budgetExpenditureWan": 3546500,
+      "roundingWan": 100,
+      "note": "全州执行数。省统计局刊载的州统计公报公布值在相同显示精度内吻合。"
+    },
+    {
+      "code": 433100,
+      "year": 2025,
+      "source": "hunan-round416-xx25",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "第二部分“一般公共预算收支情况”州本级段；湘西高新区2025年决算附表1—3",
+      "budgetRevenueWan": 164000,
+      "budgetExpenditureWan": 468000,
+      "roundingWan": 1000,
+      "note": "将州本级包含湘西高新区的公布收入18.8亿元、支出50.49亿元，分别扣除园区决算收入23817万元及支出37374万元。保留0.1亿元精度，得到与2024年排除园区相同的州本级范围。税收及非税仍缺。园区原表：https://xxgxq.xxz.gov.cn/zwgk/fdzdgknr/czxx/202610/t20261009_2379229.html"
+    }
+  ]
+}

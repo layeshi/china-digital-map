@@ -1,0 +1,111 @@
+{
+  "sources": {
+    "qinghai-haidong-round405-stat2023": {
+      "url": "https://www.haidong.gov.cn/Detailed-document/files/202403221456498663.pdf#page=9",
+      "publisher": "海东市统计局、国家统计局海东调查队，海东市人民政府网站公开",
+      "title": "海东市2023年国民经济和社会发展统计公报"
+    },
+    "qinghai-haidong-round405-jurisdiction2024": {
+      "url": "https://www.haidong.gov.cn/Detailed-document/images/2025092509514897611.pdf#page=2",
+      "publisher": "海东市财政局，海东市人民政府网站公开",
+      "title": "2024年度海东市政府决算公开表"
+    },
+    "qinghai-haidong-round405-government_level2024": {
+      "url": "https://www.haidong.gov.cn/Detailed-document/images/2025092509515977351.pdf#page=2",
+      "publisher": "海东市财政局，海东市人民政府网站公开",
+      "title": "2024年度海东市本级政府决算公开表"
+    },
+    "qinghai-haidong-round405-jurisdiction2025": {
+      "url": "https://www.haidong.gov.cn/Detailed-document/images/2026081909450497381.pdf#page=2",
+      "publisher": "海东市财政局，海东市人民政府网站公开",
+      "title": "2025年度海东市政府决算公开表"
+    },
+    "qinghai-haidong-round405-government_level2025": {
+      "url": "https://www.haidong.gov.cn/Detailed-document/images/2026081909451162031.pdf#page=2",
+      "publisher": "海东市财政局，海东市人民政府网站公开",
+      "title": "2025年度海东市本级政府决算公开表"
+    }
+  },
+  "rows": [
+    {
+      "code": 630200,
+      "year": 2023,
+      "source": "qinghai-haidong-round405-stat2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第9页，第七部分“财政和金融”",
+      "budgetRevenueWan": 354600,
+      "taxRevenueWan": 193300,
+      "nonTaxRevenueWan": 161200,
+      "budgetExpenditureWan": 2569800,
+      "roundingWan": 100,
+      "note": "全市口径，采用同段所列0.01亿元精度。公开的税收与非税之和比公布预算收入少100万元，保留各项原值。"
+    },
+    {
+      "code": 630200,
+      "year": 2024,
+      "source": "qinghai-haidong-round405-jurisdiction2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第2页，表1-1决算数列",
+      "budgetRevenueWan": 313583,
+      "taxRevenueWan": 194646,
+      "nonTaxRevenueWan": 118937,
+      "budgetExpenditureWan": 2926328,
+      "note": "海东全市汇总，含市本级、六区县和海东工业园区。"
+    },
+    {
+      "code": 630200,
+      "year": 2024,
+      "source": "qinghai-haidong-round405-government_level2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第2页，表1-1决算数列",
+      "budgetRevenueWan": 48274,
+      "taxRevenueWan": 30148,
+      "nonTaxRevenueWan": 18126,
+      "budgetExpenditureWan": 305260,
+      "note": "市本级与海东工业园区分列。"
+    },
+    {
+      "code": 630200,
+      "year": 2025,
+      "source": "qinghai-haidong-round405-jurisdiction2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第2页，表1-1决算数列",
+      "budgetRevenueWan": 249084,
+      "taxRevenueWan": 156347,
+      "nonTaxRevenueWan": 92737,
+      "budgetExpenditureWan": 2758195,
+      "note": "海东全市汇总，含市本级、六区县和海东工业园区。"
+    },
+    {
+      "code": 630200,
+      "year": 2025,
+      "source": "qinghai-haidong-round405-government_level2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第2页，表1-1决算数列",
+      "budgetRevenueWan": 70014,
+      "taxRevenueWan": 33687,
+      "nonTaxRevenueWan": 36327,
+      "budgetExpenditureWan": 338284,
+      "note": "市本级与海东工业园区分列。"
+    },
+    {
+      "code": 630225,
+      "year": 2024,
+      "source": "qinghai-haidong-round405-jurisdiction2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "全市和市本级表1-1；市本级表6分列六区县与海东工业园区；园区及其余五区县各自2024年政府决算表1-1",
+      "budgetRevenueWan": 17779,
+      "taxRevenueWan": 6468,
+      "nonTaxRevenueWan": 11311,
+      "budgetExpenditureWan": 357084,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "note": "全市决算逐项扣除市本级、海东工业园区和乐都、平安、民和、互助、化隆五区县。决算报告将市本级和园区分别列示，市本级表6列齐全部六区县及园区。园区决算表1-1：https://hdgyy.qinghai.gov.cn/uploads/files/20251009/8e3b04cb5b06a85940f890d2883208a3.pdf#page=2 。各项均为万元表值推得的循化全县财政范围余数，待县级原表直接复核。"
+    }
+  ]
+}

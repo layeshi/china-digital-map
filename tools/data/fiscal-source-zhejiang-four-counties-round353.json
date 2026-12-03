@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "zhejiang-round353-longgang24": {
+      "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/30d9d47973019921d2cceb7cd4dcc2f5.pdf#page=7",
+      "publisher": "中诚信国际",
+      "title": "龙港市国有资本运营有限公司2021年（第一期、第二期）县城新型城镇化建设专项债券2025年度跟踪评级报告"
+    },
+    "zhejiang-round353-longgang25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70248.html",
+      "publisher": "龙港市经济发展局",
+      "title": "龙港市2025年国民经济和社会发展统计公报（全文转载）"
+    },
+    "zhejiang-round353-panan25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/69850.html",
+      "publisher": "磐安县统计局",
+      "title": "2025年磐安县国民经济和社会发展统计公报（全文转载）"
+    },
+    "zhejiang-round353-xihu24": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/62569.html",
+      "publisher": "杭州市西湖区统计局",
+      "title": "2024年杭州市西湖区国民经济和社会发展统计公报（全文转载）"
+    },
+    "zhejiang-round353-xihu25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/71615.html",
+      "publisher": "杭州市西湖区统计局",
+      "title": "2025年杭州市西湖区国民经济和社会发展统计公报（全文转载）"
+    },
+    "zhejiang-round353-jingning25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/70273.html",
+      "publisher": "景宁畲族自治县统计局",
+      "title": "景宁畲族自治县2025年国民经济和社会发展统计公报（全文转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 330383,
+      "year": 2024,
+      "source": "zhejiang-round353-longgang24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "报告PDF第7页表1财政指标，2024年龙港市统计公报财政和金融节",
+      "note": "同表税收比率75.77%，与2024年龙港市公报的地方一般公共预算收入21.21亿元及财政平衡率47.59%交叉核对。考虑公开金额和比率舍入，税收区间160659.68—160756.66万元，按约16.07亿元记录。非税为同口径收入差额，财政局决算绝对税额待核。",
+      "budgetRevenueWan": 212100,
+      "budgetExpenditureWan": 445700,
+      "roundingWan": 100,
+      "taxRevenueWan": 160700,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share"
+    },
+    {
+      "code": 330383,
+      "year": 2025,
+      "source": "zhejiang-round353-longgang25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报第八节财政和金融",
+      "note": "财政局提供的全市地方一般公共预算收支，原文未列税收。",
+      "budgetRevenueWan": 237100,
+      "budgetExpenditureWan": 437700,
+      "roundingWan": 100
+    },
+    {
+      "code": 330727,
+      "year": 2024,
+      "source": "zhejiang-round353-panan25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "次年公报第七节财政和金融之2024年同比；2024年县域资料财政段",
+      "note": "县域资料财政段列2024年税收9.76亿元、同比下降9.6%；次年县统计公报9.78亿元增长0.2%，与2023年本级决算税额107962万元及两端同比互核后估计2024年约97600万元。金额和同比舍入合取区间97543.67—97651.63万元，误差约100万元。2024年县域资料一般公共预算收入14.99亿元、支出44.85亿元在次年公报同比允许范围内，收入另经公开披露的金华分县指标核对。",
+      "budgetRevenueWan": 149900,
+      "budgetExpenditureWan": 448500,
+      "roundingWan": 100,
+      "taxRevenueWan": 97600,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_rate"
+    },
+    {
+      "code": 330727,
+      "year": 2025,
+      "source": "zhejiang-round353-panan25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报第七节财政和金融",
+      "note": "全县地方一般公共预算三项取公报同段，按0.01亿元发布精度收录。",
+      "budgetRevenueWan": 152900,
+      "budgetExpenditureWan": 398000,
+      "roundingWan": 100,
+      "taxRevenueWan": 97800
+    },
+    {
+      "code": 330106,
+      "year": 2024,
+      "source": "zhejiang-round353-xihu24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第一部分综合之财政收入、财政支出",
+      "note": "公报同范围区级一般公共预算收支。市年鉴另列杭州西湖风景名胜区，区财政地方级税收合计待核。",
+      "budgetRevenueWan": 2256000,
+      "budgetExpenditureWan": 1913000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 330106,
+      "year": 2025,
+      "source": "zhejiang-round353-xihu25",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第一部分财政支出；杭州各区县财政指标图表9",
+      "note": "公报列全年区级一般公共预算支出201.3亿元，收入取引用各区县财政局数据的图表9区级全年数218.1亿元。2025年税额仍待取区财政绝对额。",
+      "budgetRevenueWan": 2181000,
+      "budgetExpenditureWan": 2013000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 331127,
+      "year": 2025,
+      "source": "zhejiang-round353-jingning25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政收支段",
+      "note": "公报只列三个税种及收支总额，按全县地方一般公共预算原数记录预算收入、支出。",
+      "budgetRevenueWan": 209200,
+      "budgetExpenditureWan": 532900,
+      "roundingWan": 100
+    }
+  ]
+}

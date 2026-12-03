@@ -1,0 +1,150 @@
+{
+  "sources": {
+    "xizang-round382-adx23": {
+      "url": "http://www.xzad.gov.cn/zwxw_1891/202410/t20241015_5084145.html",
+      "publisher": "安多县财政局",
+      "title": "安多县财政局2023年度总决算公开"
+    },
+    "xizang-round382-adx24": {
+      "url": "http://www.xzad.gov.cn/zwxw_1891/202510/t20251027_5423034.html",
+      "publisher": "安多县财政局",
+      "title": "安多县2024年度本级财政总决算公开"
+    },
+    "xizang-round382-adx25": {
+      "url": "http://www.xzad.gov.cn/zwxw_1891/202609/t20260930_5700608.html",
+      "publisher": "安多县财政局",
+      "title": "关于公开2025年安多县本级财政决算"
+    },
+    "xizang-round382-bgx24": {
+      "url": "http://www.xzbg.gov.cn/zwgk_4252/202501/t20250121_5162236.html",
+      "publisher": "班戈县财政局",
+      "title": "班戈县人民政府2025年度政府预算公开"
+    },
+    "xizang-round382-bgx25": {
+      "url": "http://www.xzbg.gov.cn/zwgk_4252/202601/t20260120_5498013.html",
+      "publisher": "班戈县财政局",
+      "title": "2026年班戈县政府预算公开"
+    },
+    "xizang-round382-bqx23": {
+      "url": "http://www.xzbq.gov.cn/xzwgk/202502/t20250220_5184493.html",
+      "publisher": "巴青县财政局",
+      "title": "2023年财政总决算公开材料"
+    },
+    "xizang-round382-bqx24": {
+      "url": "http://www.xzbq.gov.cn/xzwgk/202510/t20251022_5418248.html",
+      "publisher": "巴青县财政局",
+      "title": "2024年财政总决算公开材料"
+    },
+    "xizang-round382-nmx24": {
+      "url": "http://www.xznmx.gov.cn/zwgk_4217/202604/t20260408_5562923.html",
+      "publisher": "尼玛县财政局",
+      "title": "2024年尼玛县本级财政总决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 540624,
+      "year": 2023,
+      "source": "xizang-round382-adx23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "政府决算报告第一部分（一），工作簿 J01 及 J08 的合计列",
+      "note": "采用报告小数精度。J08 的全县支出合计包括乡级支出55133万元。",
+      "budgetRevenueWan": 3376.35,
+      "taxRevenueWan": 1613.61,
+      "nonTaxRevenueWan": 1762.74,
+      "budgetExpenditureWan": 169879.76
+    },
+    {
+      "code": 540624,
+      "year": 2024,
+      "source": "xizang-round382-adx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算报告第一部分（一），和本级工作簿 L01、L02 决算列校对",
+      "note": "按政府财政决算公告的县本级范围。金额采用同份正文的0.01万元精度。",
+      "budgetRevenueWan": 5431.62,
+      "taxRevenueWan": 2625.16,
+      "nonTaxRevenueWan": 2806.46,
+      "budgetExpenditureWan": 252125.93
+    },
+    {
+      "code": 540624,
+      "year": 2025,
+      "source": "xizang-round382-adx25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算报告PDF第2—3页，工作簿 J01、J08 决算数",
+      "note": "采用同份决算报告0.01万元精度。工作簿分级表县级列与合计相同。",
+      "budgetRevenueWan": 7523.03,
+      "taxRevenueWan": 4441.11,
+      "nonTaxRevenueWan": 3081.92,
+      "budgetExpenditureWan": 279032.36
+    },
+    {
+      "code": 540627,
+      "year": 2024,
+      "source": "xizang-round382-bgx24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1《2024年财政预算执行情况和2025年财政预算（草案）报告》第一部分（一）",
+      "note": "县本级收入分项加总等于全县公开收入，支出按同报告全县全年执行。次年报告的税收非税同比基数不相符，采用当年已公开的四项绝对额。",
+      "budgetRevenueWan": 3784.65,
+      "taxRevenueWan": 1641.1,
+      "nonTaxRevenueWan": 2143.55,
+      "budgetExpenditureWan": 200291.6
+    },
+    {
+      "code": 540627,
+      "year": 2025,
+      "source": "xizang-round382-bgx25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1《2025年财政预算执行情况和2026年财政预算（草案）报告》第一部分（一）",
+      "note": "采用2026年1月公开正文的2025年全年预算执行绝对额。正文的税收、非税同比与2024年执行原报告不一致，保留两年各自的原金额。",
+      "budgetRevenueWan": 3800,
+      "taxRevenueWan": 1362,
+      "nonTaxRevenueWan": 2438,
+      "budgetExpenditureWan": 222016.96
+    },
+    {
+      "code": 540628,
+      "year": 2023,
+      "source": "xizang-round382-bqx23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2023年财政总决算工作簿 L01、L02 决算数列",
+      "note": "工作簿按万元整数列示，采用同一总决算的本年一般公共预算收支。",
+      "budgetRevenueWan": 5980,
+      "taxRevenueWan": 2080,
+      "nonTaxRevenueWan": 3900,
+      "budgetExpenditureWan": 194115
+    },
+    {
+      "code": 540628,
+      "year": 2024,
+      "source": "xizang-round382-bqx24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2024年财政总决算工作簿 L01、L02 决算数；全年预算执行报告第一部分（一）",
+      "note": "总决算四项与全年预算执行报告同精度一致，取报告小数值。执行报告入口 http://www.xzbq.gov.cn/xzwgk/202503/t20250319_5203944.html 。",
+      "budgetRevenueWan": 7183.39,
+      "taxRevenueWan": 2631.38,
+      "nonTaxRevenueWan": 4552.01,
+      "budgetExpenditureWan": 254326.71
+    },
+    {
+      "code": 540629,
+      "year": 2024,
+      "source": "xizang-round382-nmx24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "县本级财政总决算工作簿 L01、L02 决算数；公开说明第一部分（一）",
+      "note": "采用县本级总决算表整数万元。说明正文的收入合计4371.87万元与各分项相加及工作簿合计差0.87万元，支出正文218245.51万元与原表同精度。",
+      "budgetRevenueWan": 4371,
+      "taxRevenueWan": 1845,
+      "nonTaxRevenueWan": 2526,
+      "budgetExpenditureWan": 218246
+    }
+  ]
+}

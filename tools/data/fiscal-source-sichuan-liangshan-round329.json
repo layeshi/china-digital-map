@@ -1,0 +1,81 @@
+{
+  "sources": {
+    "sichuan-round329-huidong-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/66949.html",
+      "publisher": "会东县统计局",
+      "title": "会东县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round329-ningnan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80158.html",
+      "publisher": "宁南县统计局",
+      "title": "宁南县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round329-yuexi-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/65783.html",
+      "publisher": "越西县统计局",
+      "title": "越西县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round329-leibo-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/66214.html",
+      "publisher": "雷波县统计局",
+      "title": "雷波县2024年国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 513426,
+      "year": 2024,
+      "source": "sichuan-round329-huidong-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "七、财政、税务、金融",
+      "note": "公报地方一般预算收入14.51亿元，财政段公布税额11.4亿元。县政府工作报告转录给出税占比78.56%，印证同口径税额。非税为公报总额与税额之差，精度从低。",
+      "taxRevenueWan": 114000,
+      "nonTaxRevenueWan": 31100,
+      "budgetRevenueWan": 145100,
+      "budgetExpenditureWan": 389300,
+      "roundingWan": 1000
+    },
+    {
+      "code": 513427,
+      "year": 2024,
+      "source": "sichuan-round329-ningnan-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "地方财政收支段",
+      "note": "公报列税收占地方公共财政收入69.4%。收支与州财政提供的县级全年一般公共预算值按公报精度一致。非税取同段差额。",
+      "taxRevenueWan": 50100,
+      "nonTaxRevenueWan": 22100,
+      "budgetRevenueWan": 72200,
+      "budgetExpenditureWan": 234900,
+      "roundingWan": 100
+    },
+    {
+      "code": 513434,
+      "year": 2024,
+      "source": "sichuan-round329-yuexi-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融",
+      "note": "公报收入40017万元与州全年月报一致，税收及非税公布值合计40016万元，与省年鉴收入一致，记录1万元尾差。",
+      "taxRevenueWan": 19688,
+      "nonTaxRevenueWan": 20328,
+      "budgetRevenueWan": 40017,
+      "budgetExpenditureWan": 371512,
+      "roundingWan": 1
+    },
+    {
+      "code": 513437,
+      "year": 2024,
+      "source": "sichuan-round329-leibo-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和证券，地方财政收支段",
+      "note": "同段地方一般公共预算收支与州全年月报和省年鉴一致；非税取同段差额。",
+      "taxRevenueWan": 74514,
+      "nonTaxRevenueWan": 48443,
+      "budgetRevenueWan": 122957,
+      "budgetExpenditureWan": 419680
+    }
+  ]
+}

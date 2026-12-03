@@ -1,0 +1,117 @@
+{
+  "sources": {
+    "hunan-round330-jishou-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/61694.html",
+      "publisher": "吉首市统计局",
+      "title": "吉首市2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round330-luxi-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64944.html",
+      "publisher": "泸溪县统计局",
+      "title": "泸溪县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round330-huayuan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64914.html",
+      "publisher": "花垣县统计局",
+      "title": "花垣县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round330-baojing-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/59729.html",
+      "publisher": "保靖县统计局",
+      "title": "保靖县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round330-yongshun-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64910.html",
+      "publisher": "永顺县统计局",
+      "title": "永顺县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round330-longshan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64647.html",
+      "publisher": "龙山县统计局",
+      "title": "龙山县2024年国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 433101,
+      "year": 2024,
+      "source": "hunan-round330-jishou-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "七、财政、金融与保险",
+      "note": "地方税收小计明确不含上划，地方一般公共预算收支同段。按市财政范围，州直管理的湘西高新区另列。",
+      "taxRevenueWan": 62575,
+      "nonTaxRevenueWan": 93020,
+      "budgetRevenueWan": 155595,
+      "budgetExpenditureWan": 490210
+    },
+    {
+      "code": 433122,
+      "year": 2024,
+      "source": "hunan-round330-luxi-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和保险",
+      "note": "总税收4.19亿元另含上划。地方税收与非税的公报舍入与总额有100万元差。支出名为财政总支出，金额与省年鉴表22-12一般公共预算支出一致。",
+      "taxRevenueWan": 26300,
+      "nonTaxRevenueWan": 27800,
+      "budgetRevenueWan": 54000,
+      "budgetExpenditureWan": 343000,
+      "roundingWan": 100
+    },
+    {
+      "code": 433124,
+      "year": 2024,
+      "source": "hunan-round330-huayuan-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和保险",
+      "note": "取地方财政收入中的税收、非税。全口径税收44718万元另列。",
+      "taxRevenueWan": 29966,
+      "nonTaxRevenueWan": 41319,
+      "budgetRevenueWan": 71285,
+      "budgetExpenditureWan": 368057
+    },
+    {
+      "code": 433125,
+      "year": 2024,
+      "source": "hunan-round330-baojing-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和保险，支出见表3",
+      "note": "保持公报舍入精度，收入较税收与非税合计少100万元。2024年公报表3和省年鉴表22-12支出相差约500万元，采用与税额同篇公报。",
+      "taxRevenueWan": 22700,
+      "nonTaxRevenueWan": 19100,
+      "budgetRevenueWan": 41700,
+      "budgetExpenditureWan": 323800,
+      "roundingWan": 100
+    },
+    {
+      "code": 433127,
+      "year": 2024,
+      "source": "hunan-round330-yongshun-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和保险",
+      "note": "取地方一般公共预算收入项下税额。财政总收入项下税收60814万元含上划。支出与省年鉴同口径。",
+      "taxRevenueWan": 35146,
+      "nonTaxRevenueWan": 28058,
+      "budgetRevenueWan": 63204,
+      "budgetExpenditureWan": 519946
+    },
+    {
+      "code": 433130,
+      "year": 2024,
+      "source": "hunan-round330-longshan-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和保险",
+      "note": "公报在全县公共财政预算收入下列税收5.55亿元，在财政总收入下另列8.18亿元。非税取地方预算同段差额。",
+      "taxRevenueWan": 55500,
+      "nonTaxRevenueWan": 43200,
+      "budgetRevenueWan": 98700,
+      "budgetExpenditureWan": 607300,
+      "roundingWan": 100
+    }
+  ]
+}

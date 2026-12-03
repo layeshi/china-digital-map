@@ -1,0 +1,94 @@
+{
+  "sources": {
+    "anhui-round325-maanshan-yearbook-2024": {
+      "url": "https://tjj.mas.gov.cn/group4/M00/0B/5E/Cu7Kgmdf7JqAHO2LA8h2L-smliI118.pdf",
+      "publisher": "马鞍山市统计局",
+      "title": "2024年马鞍山统计年鉴"
+    },
+    "anhui-round325-maanshan-yearbook-2025": {
+      "url": "https://tjj.mas.gov.cn/group4/M00/0D/E4/Cu7KgmlxzBKAGP5rAgLpryMS0V0048.pdf",
+      "publisher": "马鞍山市统计局",
+      "title": "2025年马鞍山统计年鉴"
+    }
+  },
+  "rows": [
+    {
+      "code": 340503,
+      "year": 2023,
+      "source": "anhui-round325-maanshan-yearbook-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7—7、7—8，PDF第138、139页（印刷第124、125页），花山区列",
+      "note": "年鉴按县区财政列单列，逐税种与非税各项分别求和，两项合计等于同表收入总额。按区级财政，行政范围内市区共享收入另有报告。",
+      "taxRevenueWan": 98873,
+      "nonTaxRevenueWan": 72938,
+      "budgetRevenueWan": 171811,
+      "budgetExpenditureWan": 202508
+    },
+    {
+      "code": 340504,
+      "year": 2023,
+      "source": "anhui-round325-maanshan-yearbook-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7—7、7—8，PDF第138、139页（印刷第124、125页），雨山区列",
+      "note": "年鉴按县区财政列单列，逐税种与非税各项分别求和，两项合计等于同表收入总额。滨江新区和市级开发区财政边界待核。",
+      "taxRevenueWan": 114594,
+      "nonTaxRevenueWan": 54683,
+      "budgetRevenueWan": 169277,
+      "budgetExpenditureWan": 209700
+    },
+    {
+      "code": 340506,
+      "year": 2023,
+      "source": "anhui-round325-maanshan-yearbook-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7—7、7—8，PDF第138、139页（印刷第124、125页），博望区列",
+      "note": "年鉴按县区财政列单列，逐税种与非税各项分别求和，两项合计等于同表收入总额。宁马功能区及市级项目财政边界待核。",
+      "taxRevenueWan": 86712,
+      "nonTaxRevenueWan": 41619,
+      "budgetRevenueWan": 128331,
+      "budgetExpenditureWan": 193207
+    },
+    {
+      "code": 340503,
+      "year": 2024,
+      "source": "anhui-round325-maanshan-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7—7、7—8，PDF第136、137页（印刷第122、123页），花山区列",
+      "note": "年鉴按县区财政列单列，逐税种与非税各项分别求和，两项合计等于同表收入总额。按区级财政，行政范围内市区共享收入另有报告。",
+      "taxRevenueWan": 90848,
+      "nonTaxRevenueWan": 89662,
+      "budgetRevenueWan": 180510,
+      "budgetExpenditureWan": 212677
+    },
+    {
+      "code": 340504,
+      "year": 2024,
+      "source": "anhui-round325-maanshan-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7—7、7—8，PDF第136、137页（印刷第122、123页），雨山区列",
+      "note": "年鉴按县区财政列单列，逐税种与非税各项分别求和，两项合计等于同表收入总额。滨江新区和市级开发区财政边界待核。",
+      "taxRevenueWan": 100490,
+      "nonTaxRevenueWan": 77626,
+      "budgetRevenueWan": 178116,
+      "budgetExpenditureWan": 226096
+    },
+    {
+      "code": 340506,
+      "year": 2024,
+      "source": "anhui-round325-maanshan-yearbook-2025",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表7—7、7—8，PDF第136、137页（印刷第122、123页），博望区列",
+      "note": "年鉴按县区财政列单列，逐税种与非税各项分别求和，两项合计等于同表收入总额。宁马功能区及市级项目财政边界待核。",
+      "taxRevenueWan": 103695,
+      "nonTaxRevenueWan": 30284,
+      "budgetRevenueWan": 133979,
+      "budgetExpenditureWan": 204444
+    }
+  ]
+}

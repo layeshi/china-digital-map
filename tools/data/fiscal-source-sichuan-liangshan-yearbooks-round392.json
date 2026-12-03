@@ -1,0 +1,145 @@
+{
+  "sources": {
+    "sichuan-round392-muli": {
+      "url": "https://www.scfzg.cn/scfzg/book/399ac9a490964df29e5c943eefaeb656/129.pdf",
+      "publisher": "木里县财政局供稿，四川省数字方志馆公开",
+      "title": "木里藏族自治县年鉴（2025）·财政"
+    },
+    "sichuan-round392-dechang": {
+      "url": "https://www.scfzg.cn/scfzg/book/a92fab4416c7489fa01668a1a5cb311d/101.pdf",
+      "publisher": "德昌县财政局供稿，四川省数字方志馆公开",
+      "title": "德昌年鉴（2025）·财政"
+    },
+    "sichuan-round392-puge": {
+      "url": "https://www.scfzg.cn/scfzg/book/5aac2cc041284a49aa87447521e669fc/103.pdf",
+      "publisher": "普格县财政局供稿，四川省数字方志馆公开",
+      "title": "普格年鉴（2025）·财政"
+    },
+    "sichuan-round392-jinyang": {
+      "url": "https://www.scfzg.cn/scfzg/book/0c00b6ffa73443bf8aa943f9b03236b3/107.pdf",
+      "publisher": "金阳县财政局供稿，四川省数字方志馆公开",
+      "title": "金阳年鉴（2025）·财政"
+    },
+    "sichuan-round392-zhaojue": {
+      "url": "https://www.scfzg.cn/scfzg/book/87351c4d960440e0bab7309515f13d03/78.pdf",
+      "publisher": "昭觉县财政局供稿，四川省数字方志馆公开",
+      "title": "昭觉年鉴（2025）·财政"
+    },
+    "sichuan-round392-mianning": {
+      "url": "https://www.scfzg.cn/scfzg/book/81f4d537e9914055b9e0079e80a8888d/82.pdf",
+      "publisher": "冕宁县财政局供稿，四川省数字方志馆公开",
+      "title": "冕宁年鉴（2025）·财政"
+    }
+  },
+  "rows": [
+    {
+      "code": 513422,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "sichuan-round392-muli",
+      "locator": "印刷第218页（分章 PDF 第1页），“财政收入”“财政支出”",
+      "budgetRevenueWan": 73129,
+      "taxRevenueWan": 40142,
+      "nonTaxRevenueWan": 32987,
+      "budgetExpenditureWan": 307778,
+      "note": "财政局正文列全县全年收支，同年县统计公报复核税收、收入及支出。正文另列同口径收入增幅，与公报名义增幅不同。"
+    },
+    {
+      "code": 513424,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-round392-dechang",
+      "locator": "印刷第142页（分章 PDF 第1页），“一般公共预算收支执行”的较上年金额",
+      "budgetRevenueWan": 74634,
+      "taxRevenueWan": 46336,
+      "note": "同段明确2024年收入和税收分别较2023年减少6739万元和7292万元，按绝对增减额还原2023年。"
+    },
+    {
+      "code": 513424,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "sichuan-round392-dechang",
+      "locator": "印刷第142页（分章 PDF 第1页），“一般公共预算收支执行”",
+      "budgetRevenueWan": 67895,
+      "taxRevenueWan": 39044,
+      "nonTaxRevenueWan": 28851,
+      "budgetExpenditureWan": 230254,
+      "note": "县财政章与本县统计公报、省年鉴收入一致。州年鉴附录收入少1万元，采用县财政章闭合数。"
+    },
+    {
+      "code": 513428,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "sichuan-round392-puge",
+      "locator": "印刷第168页（分章 PDF 第1页），“财政收入”的税收上年增额",
+      "taxRevenueWan": 11696,
+      "note": "2024年税收16990万元，较上年增加5294万元，两者计算的增幅45.3%与原文一致。非税同比基数有冲突，留空。"
+    },
+    {
+      "code": 513428,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "sichuan-round392-puge",
+      "locator": "印刷第168页（分章 PDF 第1页），“财政收入”“财政支出”",
+      "budgetRevenueWan": 25322,
+      "taxRevenueWan": 16990,
+      "nonTaxRevenueWan": 8332,
+      "budgetExpenditureWan": 274784,
+      "note": "全县收支，同年州年鉴财政表总额一致。原章列非税较上年减少64万元，又称降幅7.6%，两者不相符，2023年非税未据此反推。"
+    },
+    {
+      "code": 513430,
+      "year": 2023,
+      "scope": "government_level",
+      "status": "published_actual",
+      "source": "sichuan-round392-jinyang",
+      "locator": "分章 PDF 第1页，“财政预算收支”的2023年同期收入",
+      "budgetRevenueWan": 41043,
+      "note": "原文直接列示本级收入2023年同期额，未列税收。"
+    },
+    {
+      "code": 513430,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "execution",
+      "source": "sichuan-round392-jinyang",
+      "locator": "分章 PDF 第1页，“财政预算收支”",
+      "budgetRevenueWan": 41389,
+      "taxRevenueWan": 25285,
+      "nonTaxRevenueWan": 16104,
+      "budgetExpenditureWan": 354617,
+      "note": "财政章明确截至2024年12月31日县本级收入和支出。县公报及州年鉴收支金额相同，本表仍按明载本级收录。"
+    },
+    {
+      "code": 513431,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "sichuan-round392-zhaojue",
+      "locator": "印刷第73页（分章 PDF 第1页），“地方一般公共预算执行”",
+      "budgetRevenueWan": 27247,
+      "taxRevenueWan": 13545,
+      "nonTaxRevenueWan": 13702,
+      "budgetExpenditureWan": 400777,
+      "note": "全县地方预算收支，上划中央两税及所得税另列。"
+    },
+    {
+      "code": 513433,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "sichuan-round392-mianning",
+      "locator": "印刷第101—103页（分章 PDF 第1—3页），2024年财政局收支预算执行情况表",
+      "budgetRevenueWan": 108713,
+      "taxRevenueWan": 82133,
+      "nonTaxRevenueWan": 26580,
+      "budgetExpenditureWan": 334204,
+      "note": "正文明确全县预算收支；执行表列万元完成数，上划中央收入另列。税务章征管统计的县级税收8.29亿元与财政表不同，采用财政表。"
+    }
+  ]
+}

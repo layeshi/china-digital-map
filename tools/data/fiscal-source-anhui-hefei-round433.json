@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "anhui-round433-yaohai23": {
+      "url": "https://tj.huaibei.gov.cn/group3/M00/02/77/CqETMmXBgCeAVJuRAAnRPBsT86s241.pdf?attachDownload=1#page=62",
+      "publisher": "淮北市统计局",
+      "title": "淮北市12月份统计数据资料手册（2024年1月编，含2023年1—12月安徽区级统计）"
+    }
+  },
+  "rows": [
+    {
+      "code": 340102,
+      "year": 2023,
+      "source": "anhui-round433-yaohai23",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "PDF第62页（印刷第58页），1—12月份全省45个区主要指标统计报表（一）续，瑶海区行。同值见PDF第76页D类县区表。",
+      "budgetRevenueWan": 204000,
+      "budgetExpenditureWan": 446000,
+      "roundingWan": 1000,
+      "note": "瑶海区一般公共预算收入20.4亿元、支出44.6亿元，保留原表0.1亿元精度。表中未列税收与非税，新站高新区财政边界待核。"
+    }
+  ]
+}

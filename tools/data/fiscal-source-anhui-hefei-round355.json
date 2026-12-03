@@ -1,0 +1,107 @@
+{
+  "sources": {
+    "anhui-round355-yaohai24": {
+      "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3279631&mode=save&priority=0#page=8",
+      "publisher": "中诚信国际、中国货币网",
+      "title": "2025年度巢湖市城镇建设投资有限公司信用评级报告"
+    },
+    "anhui-round355-shushan23": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/55724.html",
+      "publisher": "蜀山区统计局",
+      "title": "蜀山区2023年国民经济和社会发展统计公报（全图版转载）"
+    },
+    "anhui-round355-shushan24": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/63640.html",
+      "publisher": "蜀山区统计局",
+      "title": "蜀山区2024年国民经济和社会发展统计公报（全图版转载）"
+    },
+    "anhui-round355-baohe23": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/52865.html",
+      "publisher": "包河区统计局",
+      "title": "包河区2023年国民经济和社会发展统计公报（全文转载）"
+    },
+    "anhui-round355-baohe24": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/61881.html",
+      "publisher": "包河区统计局",
+      "title": "包河区2024年国民经济和社会发展统计公报（全文转载）"
+    },
+    "anhui-round355-baohe25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/78888.html",
+      "publisher": "包河区统计局",
+      "title": "包河区2025年国民经济和社会发展统计公报（全文转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 340102,
+      "year": 2024,
+      "source": "anhui-round355-yaohai24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "报告PDF第8页，合肥市下属区域经济财政指标表瑶海区行",
+      "note": "资料表将瑶海与新站高新区分列，采用瑶海区一般公共预算收入20.82亿元，区级税额和支出原表待核。",
+      "budgetRevenueWan": 208200,
+      "roundingWan": 100
+    },
+    {
+      "code": 340104,
+      "year": 2023,
+      "source": "anhui-round355-shushan23",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第八节财政金融",
+      "note": "公报同段一般公共预算收入35.1亿元、支出52.2亿元，区级税额留缺。",
+      "budgetRevenueWan": 351000,
+      "roundingWan": 1000,
+      "budgetExpenditureWan": 522000
+    },
+    {
+      "code": 340104,
+      "year": 2024,
+      "source": "anhui-round355-shushan24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "印刷第11页第八节财政金融",
+      "note": "采用区级公报的全年一般公共预算收支，合肥高新区、经开区另列，税额待核。区财政公开及开发区边界待原表核对。",
+      "budgetRevenueWan": 343600,
+      "roundingWan": 100,
+      "budgetExpenditureWan": 462300
+    },
+    {
+      "code": 340111,
+      "year": 2023,
+      "source": "anhui-round355-baohe23",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第七节财政",
+      "note": "采用区财政部门数据的全年一般公共预算收支，数项税种单列，税收总额待核。",
+      "budgetRevenueWan": 576500,
+      "roundingWan": 100,
+      "budgetExpenditureWan": 890800
+    },
+    {
+      "code": 340111,
+      "year": 2024,
+      "source": "anhui-round355-baohe24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报第七节财政",
+      "note": "同段区级一般公共预算收入55.27亿元、支出83.2亿元。只列部分税种，滨湖新区及区财政税额待原表复核。",
+      "budgetRevenueWan": 552700,
+      "roundingWan": 1000,
+      "budgetExpenditureWan": 832000
+    },
+    {
+      "code": 340111,
+      "year": 2025,
+      "source": "anhui-round355-baohe25",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报财政段",
+      "note": "取同段区级一般公共预算收支。公报只分列七个主要税种，税收合计待核。",
+      "budgetRevenueWan": 563200,
+      "roundingWan": 100,
+      "budgetExpenditureWan": 775600
+    }
+  ]
+}

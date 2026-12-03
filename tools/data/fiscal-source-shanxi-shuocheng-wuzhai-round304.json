@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "shanxi-round304-140602-2023": {
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2023/b9edf4fb1ff74d5da0956d5032db6847/94d73d22-f9b5-45a3-b644-32bddfdaa935.pdf",
+      "title": "朔城区2023年度政府决算公开（决算收支情况表）",
+      "publisher": "朔州市朔城区财政局"
+    },
+    "shanxi-round304-140602-2024": {
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/b9edf4fb1ff74d5da0956d5032db6847/bda8622e-42f7-4e6e-a124-8095d593670c.pdf",
+      "title": "朔城区2024年度政府决算公开（决算收支情况表）",
+      "publisher": "朔州市朔城区财政局"
+    },
+    "shanxi-round304-140602-2025": {
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2025/b9edf4fb1ff74d5da0956d5032db6847/a2c0cbc8-e39b-4c01-a325-e0f599473322.pdf",
+      "title": "朔城区2025年度政府决算公开（决算收支情况表）",
+      "publisher": "朔州市朔城区财政局"
+    },
+    "shanxi-round304-140928-2023": {
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2023/e746f0fd6629498b98fb5492aa74cf88/493e8053-6131-42c4-a8d4-03cb8e5ab0af.pdf",
+      "title": "五寨县2023年财政总决算",
+      "publisher": "五寨县财政局"
+    },
+    "shanxi-round304-140928-2024": {
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2024/e746f0fd6629498b98fb5492aa74cf88/122f0c19-8e67-42d2-ad00-5de0b9e32258.pdf",
+      "title": "五寨县2024年财政总决算",
+      "publisher": "五寨县财政局"
+    },
+    "shanxi-round304-140928-2025": {
+      "url": "https://czt.shanxi.gov.cn/bmp_upfiles/site/gfa/upfiles/GFA12/2025/e746f0fd6629498b98fb5492aa74cf88/99279940-6545-4049-9775-ccf78b9b4922.pdf",
+      "title": "五寨县2025年财政总决算",
+      "publisher": "五寨县财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 140602,
+      "year": 2023,
+      "source": "shanxi-round304-140602-2023",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "表一至表三，PDF第3、7–9页",
+      "note": "采用朔城区政府决算表组。收入在财政报告列区本级，支出取同一表组内对应功能支出，朔州经开区财政单列。",
+      "taxRevenueWan": 79219,
+      "nonTaxRevenueWan": 23865,
+      "budgetRevenueWan": 103084,
+      "budgetExpenditureWan": 391454
+    },
+    {
+      "code": 140602,
+      "year": 2024,
+      "source": "shanxi-round304-140602-2024",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "表一至表三，PDF第3、7–9页",
+      "note": "采用朔城区政府决算表组。收入在财政报告列区本级，支出取同一表组内对应功能支出，朔州经开区财政单列。",
+      "taxRevenueWan": 68867,
+      "nonTaxRevenueWan": 16976,
+      "budgetRevenueWan": 85843,
+      "budgetExpenditureWan": 316871
+    },
+    {
+      "code": 140602,
+      "year": 2025,
+      "source": "shanxi-round304-140602-2025",
+      "status": "final",
+      "scope": "government_level",
+      "locator": "表一至表三，PDF第3、8–10页",
+      "note": "采用朔城区政府决算表组。收入在财政报告列区本级，支出取同一表组内对应功能支出，朔州经开区财政单列。",
+      "taxRevenueWan": 65361,
+      "nonTaxRevenueWan": 20485,
+      "budgetRevenueWan": 85846,
+      "budgetExpenditureWan": 354249
+    },
+    {
+      "code": 140928,
+      "year": 2023,
+      "source": "shanxi-round304-140928-2023",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "财政总决算收支决算表，PDF第5–6页",
+      "note": "采用五寨县财政总决算的地方一般公共预算收入和功能分类支出。原表支出为203,225万元，与当年执行报告一致。2024年预算执行报告使用203,221万元作比较基数。",
+      "taxRevenueWan": 16194,
+      "nonTaxRevenueWan": 8365,
+      "budgetRevenueWan": 24559,
+      "budgetExpenditureWan": 203225
+    },
+    {
+      "code": 140928,
+      "year": 2024,
+      "source": "shanxi-round304-140928-2024",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "录入01、02表，PDF第4、12、21页",
+      "note": "采用五寨县财政总决算的地方一般公共预算收入和功能分类支出。财政执行报告的税收14,665万元、非税7,640万元与最终决算各差1万元，采用决算表；次年财政决算报告的同比增减额与最终决算基数一致。",
+      "taxRevenueWan": 14666,
+      "nonTaxRevenueWan": 7639,
+      "budgetRevenueWan": 22305,
+      "budgetExpenditureWan": 201808
+    },
+    {
+      "code": 140928,
+      "year": 2025,
+      "source": "shanxi-round304-140928-2025",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "录入01、02表，PDF第4、12、21页",
+      "note": "采用五寨县财政总决算的地方一般公共预算收入和功能分类支出。",
+      "taxRevenueWan": 17003,
+      "nonTaxRevenueWan": 6370,
+      "budgetRevenueWan": 23373,
+      "budgetExpenditureWan": 178724
+    }
+  ]
+}

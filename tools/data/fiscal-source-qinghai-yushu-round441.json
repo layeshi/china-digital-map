@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "qinghai-round441-yushushi-2023": {
+      "url": "https://www.zgcounty.com/wap/news/49963.html",
+      "publisher": "玉树市人民政府，中国县域全文转载",
+      "title": "玉树市2024年政府工作报告"
+    },
+    "qinghai-round441-yushu-2025-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72711.html",
+      "publisher": "玉树州统计局，红黑统计公报库全文转载",
+      "title": "玉树藏族自治州2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 632701,
+      "year": 2023,
+      "source": "qinghai-round441-yushushi-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "一、2023年工作回顾，首段全市主要经济指标",
+      "budgetRevenueWan": 13300,
+      "budgetExpenditureWan": 305900,
+      "roundingWan": 100,
+      "note": "报告公布一般公共预算收入1.33亿元和支出30.59亿元，均按0.01亿元披露；税收和非税分项留缺。"
+    },
+    {
+      "code": 632700,
+      "year": 2025,
+      "source": "qinghai-round441-yushu-2025-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "七、财政、金融，首段全年一般公共预算收支",
+      "budgetRevenueWan": 35100,
+      "budgetExpenditureWan": 1609000,
+      "roundingWan": 100,
+      "note": "全州公报收入3.51亿元、支出160.90亿元，与财政执行表相应取整数一致。收入同比采用财政体制改革后的可比基期，公报未列税收和非税分项。"
+    }
+  ]
+}

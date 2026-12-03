@@ -1,6 +1,6 @@
 # 地区统计数据接入协议 v1
 
-在 `registry.json` 登记一份数据集后，运行 `python3 tools/build_registered_data.py`。该命令在临时目录生成网页版区划索引、详情块、来源目录与下载档案，构建小程序并检查实际包体，检查通过后更新工作区。需要 Python 3、Node.js 和 libdeflate-gzip。离线 HTML 用 `python3 tools/package_web_offline.py` 从同一批已构建资源生成。
+在 `registry.json` 登记一份数据集后，运行 `python3 tools/build_registered_data.py`。该命令在临时目录生成网页版区划索引、详情块、来源目录与下载档案，构建小程序并检查实际包体，检查通过后更新工作区。需要 Python 3、Node.js 和 libdeflate-gzip。若总包超限，使用 `uv run --with zopfli python tools/build_registered_data.py` 启用区划索引无损压缩。离线 HTML 用 `python3 tools/package_web_offline.py` 从同一批已构建资源生成。
 
 ## 新增指标
 

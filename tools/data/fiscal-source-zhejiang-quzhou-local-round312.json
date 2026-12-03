@@ -1,0 +1,65 @@
+{
+  "sources": {
+    "zhejiang-round312-qujiang-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2759/site/attach/0/3fb57b16a4074787bbba33905fdd684c.pdf",
+      "publisher": "衢州市衢江区统计局",
+      "title": "衢江统计年鉴2023年"
+    },
+    "zhejiang-round312-quzhou-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3017/site/attach/0/e23dd3b08c78441a89f31448a24756ab.pdf#page=14",
+      "publisher": "衢州市统计局",
+      "title": "衢州市2024年12月统计月报"
+    }
+  },
+  "rows": [
+    {
+      "code": 330803,
+      "year": 2023,
+      "source": "zhejiang-round312-qujiang-2023",
+      "status": "published_actual",
+      "scope": "jurisdiction",
+      "locator": "一般公共预算收入、支出，PDF第139–140页",
+      "note": "取2023年全区财政表，收入、税额、支出亦与综合表相同。",
+      "taxRevenueWan": 130578,
+      "nonTaxRevenueWan": 31155,
+      "budgetRevenueWan": 161733,
+      "budgetExpenditureWan": 773654
+    },
+    {
+      "code": 330803,
+      "year": 2024,
+      "source": "zhejiang-round312-quzhou-2024",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "全市财政收入（12月），印刷第14页",
+      "note": "表注明数据源自衢州市财政局。采用同名区县1—12月的财政汇总行，原表精度0.01亿元。税收和非税仍待当地原表。",
+      "budgetRevenueWan": 195800,
+      "budgetExpenditureWan": 812300,
+      "roundingWan": 100
+    },
+    {
+      "code": 330825,
+      "year": 2024,
+      "source": "zhejiang-round312-quzhou-2024",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "全市财政收入（12月），印刷第14页",
+      "note": "表注明数据源自衢州市财政局。采用同名区县1—12月的财政汇总行，原表精度0.01亿元。税收和非税仍待当地原表。",
+      "budgetRevenueWan": 340300,
+      "budgetExpenditureWan": 861900,
+      "roundingWan": 100
+    },
+    {
+      "code": 330881,
+      "year": 2024,
+      "source": "zhejiang-round312-quzhou-2024",
+      "status": "published_actual",
+      "scope": "government_level",
+      "locator": "全市财政收入（12月），印刷第14页",
+      "note": "表注明数据源自衢州市财政局。采用同名区县1—12月的财政汇总行，原表精度0.01亿元。税收和非税仍待当地原表。",
+      "budgetRevenueWan": 352000,
+      "budgetExpenditureWan": 920000,
+      "roundingWan": 100
+    }
+  ]
+}

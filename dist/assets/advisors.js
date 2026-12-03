@@ -33,8 +33,15 @@ function advisorCouncilVisible() {
   return dashboardActive() && !sidebar.hidden;
 }
 
+const countyAdvisorMetrics={
+  population2022:'population2024',urbanization2022:'urbanization2024',
+  economy:'gdp2024',gdpPerCapita:'gdpPerCapita2024',gdpGrowth:'gdpGrowth2024',
+  retail:'retail2024',budgetRevenue:'budgetRevenue2024',budgetExpenditure:'budgetExpenditure2024',
+  incomeAll:'incomeAll2024',incomeUrban:'incomeUrban2024',incomeRural:'incomeRural2024'
+};
+
 function advisorMetricKey(metric) {
-  return geography.level==='county'?({economy:'gdp2024',incomeAll:'incomeAll2024'})[metric]??metric:metric;
+  return geography.level==='county'?countyAdvisorMetrics[metric]??metric:metric;
 }
 
 function markAdvisorMapOverride() {

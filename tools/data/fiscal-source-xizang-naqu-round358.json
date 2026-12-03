@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "xizang-round358-br24-comparison": {
+      "url": "http://www.nqbrx.gov.cn/nqbrx/czzj/202609/7a2239a1c0d948209a7fc0f62480e493.shtml",
+      "publisher": "比如县人民政府",
+      "title": "关于公开2025年比如县本级财政决算的说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 540622,
+      "year": 2024,
+      "source": "xizang-round358-br24-comparison",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "附件《比如县2025年县本级财政决算报告》第一部分（一），收入决算的同比比较",
+      "budgetRevenueWan": 10391,
+      "taxRevenueWan": 2723,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_rate",
+      "nonTaxRevenueWan": 7668,
+      "roundingWan": 4,
+      "note": "按次年县本级财政决算的同口径同比反推。税收2656.84万元下降2.43%，上年合理范围2722.86—2723.16万元，记约2723万元。非税7760.08万元增长1.2%，反推范围7664.27—7671.86万元，记约7668万元。总收入为两项估计之和。支出及2024年精确决算数待原表。"
+    }
+  ]
+}

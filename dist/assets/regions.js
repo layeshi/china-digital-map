@@ -179,6 +179,7 @@ function resetNational() {
   selected = null;
   cityArchive.previous = null;
   cityArchive.returnView=null;
+  cityArchive.returnLabel=null;
   refreshActiveRegions();
   closeSheet();
   fit();
@@ -207,12 +208,13 @@ function drillRegion(region) {
   showPanel('details',false);
   fitRegion(region,.76,false);
 }
-function selectRegion(id,locate = false,returnView=null,animate=false) {
+function selectRegion(id,locate = false,returnView=null,animate=false,returnLabel=null) {
   const region = getRegion(id);
   if (!region) return;
   if (locate) setRegionScope(region);
   selected = {type:'region',index:region.id};
   cityArchive.returnView=returnView;
+  cityArchive.returnLabel=returnLabel;
   if (cityArchive.region!==region.id) {
     cityArchive.region=region.id;
     cityArchive.focus=null;
@@ -637,9 +639,9 @@ function renderRegionProfile() {
     `<details class="child-regions"><summary>下级区划（${children.length}）</summary><div class="places-list">${children.map(child =>
       `<button type="button" data-region="${child.id}">${child.name}</button>`).join('')}</div></details>` : '';
   panelBody.innerHTML = `${location.length ? `<nav class="place-trail" aria-label="上级区划">${location.map(p => `<button type="button" data-region="${p.id}">${p.short}</button>`).join('<span aria-hidden="true">›</span>')}</nav>` : ''}
-    ${cityArchive.returnView?'<button type="button" class="utility-button" data-back-to-indicator>返回指标分析</button>':''}
+    ${cityArchive.returnView?`<button type="button" class="utility-button" data-back-to-indicator>‹ ${cityArchive.returnLabel || '返回上一视图'}</button>`:''}
     <div class="place-hero"><span class="kind">${level}</span><h2 class="${title.length>5?'long-name':''}">${title}</h2>
-     <svg class="hero-icon" aria-hidden="true"><use href="#i-${title==='北京'?'building':'map'}"/></svg></div>
+     <svg class="hero-icon" aria-hidden="true"><use href="#i-${region.id===110000?'building':'map'}"/></svg></div>
     ${cityViewLaunch(region)}
     ${cityArchiveStatistics(region)}
     ${citySignatureMarkup(region)}
@@ -744,9 +746,9 @@ function bindRegionFeatures() {
     if (!button || !atlas) return;
     const {region,drill,page,showMetric} = button.dataset;
     if (region) {
-      const returnView=panelMode==='ranking'||dashboardActive()?sharedViewURL():null;
+      const returnLabel=panelMode==='ranking'?'返回地区排行':dashboardActive()?'返回顾问内阁':null;
       cityArchive.previous=button.closest('.profile-peers')?selectedRegion()?.id??null:null;
-      selectRegion(region,true,returnView);
+      selectRegion(region,true,returnLabel?sharedViewURL():null,false,returnLabel);
     }
     if (drill) drillRegion(getRegion(drill));
     if (page) { geography.page += Number(page); renderPanel(); }

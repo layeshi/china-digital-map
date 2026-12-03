@@ -1,0 +1,90 @@
+{
+  "sources": {
+    "xinjiang-round447-aks23": {
+      "url": "https://pghl.aksxw.com/sy/rdxw/aks/202404/t20240408_20239767.html",
+      "publisher": "阿克苏地区统计局、国家统计局阿克苏调查队，地区融媒体中心发布",
+      "title": "阿克苏地区2023年国民经济和社会发展统计公报"
+    },
+    "xinjiang-round447-aks24": {
+      "url": "https://www.aksxw.com/sy/rdxw/aks/202504/t20250428_28213546.html",
+      "publisher": "阿克苏地区统计局、国家统计局阿克苏调查队，地区融媒体中心发布",
+      "title": "阿克苏地区2024年国民经济和社会发展统计公报"
+    },
+    "xinjiang-round447-aks25": {
+      "url": "https://www.aks.gov.cn/DFS/file/2026/04/28/202604281257064556bizin.png",
+      "publisher": "阿克苏地区统计局",
+      "title": "阿克苏地区2025年国民经济和社会发展统计公报（第八节原图）"
+    },
+    "xinjiang-round447-aks24-execution": {
+      "url": "https://czt.xinjiang.gov.cn/xjczt/c115511/202501/4a78ff1bea3045eeba621d2d1d7db349.shtml",
+      "publisher": "新疆维吾尔自治区财政厅",
+      "title": "2024年自治区预算执行情况和2025年自治区预算（四本预算）"
+    }
+  },
+  "rows": [
+    {
+      "code": 652900,
+      "year": 2023,
+      "source": "xinjiang-round447-aks23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融，一般公共预算收支段",
+      "budgetRevenueWan": 1695200,
+      "taxRevenueWan": 1184000,
+      "nonTaxRevenueWan": 511200,
+      "budgetExpenditureWan": 5739800,
+      "roundingWan": 100,
+      "note": "采用公报同段地方一般公共预算收支及分项，阿克苏地区财政口径。"
+    },
+    {
+      "code": 652900,
+      "year": 2024,
+      "source": "xinjiang-round447-aks24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融，一般公共预算收支段",
+      "budgetRevenueWan": 1865100,
+      "taxRevenueWan": 1225600,
+      "nonTaxRevenueWan": 639400,
+      "budgetExpenditureWan": 5821600,
+      "roundingWan": 100,
+      "note": "采用公报同段地方一般公共预算收支及分项，阿克苏地区财政口径。收入比税收与非税之和多100万元，保留原公布精度。"
+    },
+    {
+      "code": 652900,
+      "year": 2025,
+      "source": "xinjiang-round447-aks25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "印刷第11页，八、财政金融，首段与收支图",
+      "budgetRevenueWan": 2054000,
+      "taxRevenueWan": 1118000,
+      "nonTaxRevenueWan": 936000,
+      "budgetExpenditureWan": 5897000,
+      "roundingWan": 100,
+      "note": "采用公报同段地方一般公共预算收支及分项，阿克苏地区财政口径。"
+    },
+    {
+      "code": 652900,
+      "year": 2023,
+      "source": "xinjiang-round447-aks24-execution",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件02表十、表十一阿克苏地区行，2023年决算数列",
+      "budgetRevenueWan": 1695243,
+      "budgetExpenditureWan": 5739756,
+      "note": "自治区分地区表直接列值，税收、非税未分列。"
+    },
+    {
+      "code": 652900,
+      "year": 2024,
+      "source": "xinjiang-round447-aks24-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件02表十、表十一阿克苏地区行，2024年完成数列",
+      "budgetRevenueWan": 1865056,
+      "budgetExpenditureWan": 5821580,
+      "note": "自治区分地区表直接列值，税收、非税未分列。"
+    }
+  ]
+}

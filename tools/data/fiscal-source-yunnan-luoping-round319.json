@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "yunnan-round319-luoping-2025": {
+      "url": "https://www.luoping.gov.cn/public/description/569331.html",
+      "publisher": "罗平县财政局",
+      "title": "罗平县2025年度财政决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 530324,
+      "year": 2025,
+      "source": "yunnan-round319-luoping-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报告一、全县地方财政决算情况，（二）一般公共预算收支决算情况",
+      "note": "正文逐项直列全县决算。附表下载仍待复核；2024年仅有正文同比信息，保留缺口。",
+      "taxRevenueWan": 63528,
+      "nonTaxRevenueWan": 19815,
+      "budgetRevenueWan": 83343,
+      "budgetExpenditureWan": 364795
+    }
+  ]
+}

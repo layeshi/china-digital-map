@@ -1,0 +1,106 @@
+{
+  "sources": {
+    "fujian-round349-xiamen-2024-districts": {
+      "url": "https://www.sohu.com/a/971982327_121864818",
+      "publisher": "新世纪评级",
+      "title": "厦门市及下辖各区经济财政实力与债务研究（2025，原图版节选）"
+    },
+    "fujian-round349-fujian-2025-execution": {
+      "url": "https://czt.fujian.gov.cn/ztzl/sjyjsgkpt/sjzfyjsgk/sjyszx/202602/P020260205592522070709.pdf",
+      "publisher": "福建省财政厅",
+      "title": "2025年全省财政预算执行情况"
+    }
+  },
+  "rows": [
+    {
+      "code": 350203,
+      "year": 2024,
+      "source": "fujian-round349-xiamen-2024-districts",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "决算整理图版印刷第15页，下辖各区一般公共预算及税收比率；福建统计年鉴2025表21-6工作表第26行，表21-7工作表第26行",
+      "note": "区级财政范围。报告说明按各区财政决算整理，占比同段收入与市统计公报和福建统计年鉴各区收入一致。以区级全年收入和公布税收占比估计税额，非税为同口径收入减税额。误差按约100万元记录，区级原表绝对税额及功能区分成范围待核。收支取福建统计年鉴万元数。",
+      "budgetRevenueWan": 801033,
+      "taxSharePct": 75.48,
+      "taxRevenueWan": 604600,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share",
+      "budgetExpenditureWan": 1358385,
+      "roundingWan": 100
+    },
+    {
+      "code": 350205,
+      "year": 2024,
+      "source": "fujian-round349-xiamen-2024-districts",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "决算整理图版印刷第15页，下辖各区一般公共预算及税收比率；福建统计年鉴2025表21-6工作表第27行，表21-7工作表第27行",
+      "note": "区级财政范围。报告说明按各区财政决算整理，占比同段收入与市统计公报和福建统计年鉴各区收入一致。以区级全年收入和公布税收占比估计税额，非税为同口径收入减税额。误差按约100万元记录，区级原表绝对税额及功能区分成范围待核。收支取福建统计年鉴万元数。",
+      "budgetRevenueWan": 418276,
+      "taxSharePct": 62.83,
+      "taxRevenueWan": 262800,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share",
+      "budgetExpenditureWan": 736941,
+      "roundingWan": 100
+    },
+    {
+      "code": 350212,
+      "year": 2024,
+      "source": "fujian-round349-xiamen-2024-districts",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "决算整理图版印刷第15页，下辖各区一般公共预算及税收比率；福建统计年鉴2025表21-6工作表第30行，表21-7工作表第30行",
+      "note": "区级财政范围。报告说明按各区财政决算整理，占比同段收入与市统计公报和福建统计年鉴各区收入一致。以区级全年收入和公布税收占比估计税额，非税为同口径收入减税额。误差按约100万元记录，区级原表绝对税额及功能区分成范围待核。收支取福建统计年鉴万元数。",
+      "budgetRevenueWan": 281287,
+      "taxSharePct": 76.3,
+      "taxRevenueWan": 214600,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share",
+      "budgetExpenditureWan": 580336,
+      "roundingWan": 100
+    },
+    {
+      "code": 350213,
+      "year": 2024,
+      "source": "fujian-round349-xiamen-2024-districts",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "决算整理图版印刷第15页，下辖各区一般公共预算及税收比率；福建统计年鉴2025表21-6工作表第31行，表21-7工作表第31行",
+      "note": "区级财政范围。报告说明按各区财政决算整理，占比同段收入与市统计公报和福建统计年鉴各区收入一致。以区级全年收入和公布税收占比估计税额，非税为同口径收入减税额。误差按约100万元记录，区级原表绝对税额及功能区分成范围待核。收支取福建统计年鉴万元数。",
+      "budgetRevenueWan": 233406,
+      "taxSharePct": 72.75,
+      "taxRevenueWan": 169800,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share",
+      "budgetExpenditureWan": 573506,
+      "roundingWan": 100
+    },
+    {
+      "code": 350203,
+      "year": 2025,
+      "source": "fujian-round349-fujian-2025-execution",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "福建省财政厅全年执行报告PDF第3页，各区地方一般公共预算收入和税性比；福建统计年鉴2026表21-5工作表第26行，表21-6工作表第26行",
+      "note": "区级财政范围。省财政厅全年执行公布的区级收入与福建统计年鉴同精度一致。以区级全年收入和公布税收占比估计税额，非税为同口径收入减税额。误差按约500万元记录，区级原表绝对税额及功能区分成范围待核。收支取福建统计年鉴万元数。",
+      "budgetRevenueWan": 837088,
+      "taxSharePct": 74.0,
+      "taxRevenueWan": 619400,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share",
+      "budgetExpenditureWan": 1278806,
+      "roundingWan": 500
+    },
+    {
+      "code": 350212,
+      "year": 2025,
+      "source": "fujian-round349-fujian-2025-execution",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "福建省财政厅全年执行报告PDF第3页，各区地方一般公共预算收入和税性比；福建统计年鉴2026表21-5工作表第30行，表21-6工作表第30行",
+      "note": "区级财政范围。省财政厅全年执行公布的区级收入与福建统计年鉴同精度一致。以区级全年收入和公布税收占比估计税额，非税为同口径收入减税额。误差按约250万元记录，区级原表绝对税额及功能区分成范围待核。收支取福建统计年鉴万元数。",
+      "budgetRevenueWan": 359647,
+      "taxSharePct": 65.0,
+      "taxRevenueWan": 233800,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share",
+      "budgetExpenditureWan": 672329,
+      "roundingWan": 250
+    }
+  ]
+}

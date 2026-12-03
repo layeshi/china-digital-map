@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "zheround311-panan": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3611/site/attach/0/ec7920c09096464f95fb7748197798ba.pdf",
+      "publisher": "磐安县人民政府",
+      "title": "磐安县人民政府关于提请审议磐安县2024年财政预算调整方案（草案）的议案"
+    },
+    "zheround311-lanxi": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3614/site/attach/0/331e19d4156f4f89ba533db04793b674.pdf",
+      "publisher": "兰溪市人民政府",
+      "title": "兰溪市2025年第2批土地征收成片开发方案"
+    }
+  },
+  "rows": [
+    {
+      "code": 330727,
+      "year": 2023,
+      "source": "zheround311-panan",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1、2-1，2023年决算数列，PDF第5–6页",
+      "note": "取县本级收入和县本级支出，均为同表上年决算数。",
+      "taxRevenueWan": 107962,
+      "nonTaxRevenueWan": 39454,
+      "budgetRevenueWan": 147416,
+      "budgetExpenditureWan": 495978
+    },
+    {
+      "code": 330781,
+      "year": 2024,
+      "source": "zheround311-lanxi",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "年度财政收支段，PDF第6页",
+      "note": "采用全市年度一般公共预算收支，精度0.01亿元。该原件未列地方税收。",
+      "budgetRevenueWan": 392400,
+      "budgetExpenditureWan": 838800,
+      "roundingWan": 100
+    }
+  ]
+}

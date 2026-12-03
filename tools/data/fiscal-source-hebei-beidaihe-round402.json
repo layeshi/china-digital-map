@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "hebei-round402-qhd-yearbook-2025-12-3": {
+      "url": "https://www.qhd.gov.cn/tjnj/2025/htm/12-财政金融保险/12-3-分县区财政收入与支出.html",
+      "publisher": "秦皇岛市统计局",
+      "title": "秦皇岛统计年鉴（2025）表12-3 分县区财政收入与支出"
+    },
+    "hebei-round402-qhd-yearbook-2024-12-3": {
+      "url": "https://www.qhd.gov.cn/tjnj/2024/htm/12-财政金融保险/12-3-分县区财政收入与支出.html",
+      "publisher": "秦皇岛市统计局",
+      "title": "秦皇岛统计年鉴（2024）表12-3 分县区财政收入与支出"
+    }
+  },
+  "rows": [
+    {
+      "code": 130304,
+      "year": 2023,
+      "source": "hebei-round402-qhd-yearbook-2024-12-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表12-3北戴河区列与续表；税收为增值税至其他税收收入共14个税收行加总",
+      "budgetRevenueWan": 90756,
+      "taxRevenueWan": 48868,
+      "taxRevenueMethod": "sum_published_tax_items",
+      "budgetExpenditureWan": 164700,
+      "note": "北戴河区独立财政列，秦皇岛开发区和北戴河新区分别列报。14个对应全市税种行的加总与同卷表12-2税收小计895223万元完全一致。非税为同范围预算收入减税收。区公报支出约153200万元，与年鉴值有差异。"
+    },
+    {
+      "code": 130304,
+      "year": 2024,
+      "source": "hebei-round402-qhd-yearbook-2025-12-3",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "表12-3北戴河区列，税收收入、非税收入与一般公共预算收支行",
+      "budgetRevenueWan": 78317,
+      "taxRevenueWan": 41067,
+      "nonTaxRevenueWan": 37250,
+      "budgetExpenditureWan": 184954,
+      "note": "财政局供数，北戴河区独立列与北戴河新区、秦皇岛开发区分列。14个税种行闭合至税收小计。区2024年统计公报支出约172400万元，与市、省年鉴的区财政数差异待核。"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "sources": {
+    "xizang-round436-stat23": {
+      "url": "https://tjj.changdu.gov.cn/cdstjj/c102498/202404/e5517e4bbb7e42adb9a7a50214ebffa2.shtml",
+      "title": "2023年昌都市国民经济和社会发展统计公报",
+      "publisher": "昌都市统计局、国家统计局昌都调查队"
+    },
+    "xizang-round436-stat24": {
+      "url": "https://tjj.changdu.gov.cn/cdstjj/c102498/202510/f9856a3a25e040769f4ea50cf0736f3b.shtml",
+      "title": "2024年昌都市国民经济和社会发展统计公报",
+      "publisher": "昌都市统计局、国家统计局昌都调查队"
+    },
+    "xizang-round436-stat25": {
+      "url": "https://tjj.changdu.gov.cn/cdstjj/c102498/202605/79d4348b2fec4a1c94c8357510fa06bf/files/5eefb984762b471cbe201a60f13bc9e5.pdf#page=6",
+      "title": "昌都市2025年国民经济和社会发展统计公报",
+      "publisher": "昌都市统计局、国家统计局昌都调查队"
+    },
+    "xizang-round436-exec24": {
+      "url": "https://czj.changdu.gov.cn/cdsczj/c102357/202501/9b530b85f77246cf81d4ef855fb5980d.shtml",
+      "title": "昌都市2024年预算执行情况和2025年预算草案的报告",
+      "publisher": "昌都市财政局"
+    },
+    "xizang-round436-exec25": {
+      "url": "https://www.changdu.gov.cn/cdrmzf/c103282/202601/83ed74f824df49cca5f123244a50e4b5.shtml",
+      "title": "昌都市2025年预算执行情况和2026年预算草案的报告",
+      "publisher": "昌都市财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 540300,
+      "year": 2023,
+      "source": "xizang-round436-stat23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融章节收入、支出段",
+      "budgetRevenueWan": 251752,
+      "budgetExpenditureWan": 3148785,
+      "note": "全市统计公报，三项与全市决算表逐项一致。",
+      "taxRevenueWan": 172892
+    },
+    {
+      "code": 540300,
+      "year": 2024,
+      "source": "xizang-round436-stat24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融章节收入、支出段",
+      "budgetRevenueWan": 320700,
+      "budgetExpenditureWan": 3256600,
+      "note": "全市统计公报，保留0.01亿元精度，三项与全市决算在原表精度内相符。",
+      "taxRevenueWan": 231400,
+      "roundingWan": 100
+    },
+    {
+      "code": 540300,
+      "year": 2025,
+      "source": "xizang-round436-stat25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第6页，七、财政和金融及2021—2025年昌都财政收支情况表",
+      "budgetRevenueWan": 336400,
+      "budgetExpenditureWan": 3423200,
+      "note": "全市统计公报。地方收入33.64亿元、税收22.31亿元、一般公共预算支出342.32亿元。",
+      "taxRevenueWan": 223100,
+      "roundingWan": 100
+    },
+    {
+      "code": 540300,
+      "year": 2024,
+      "source": "xizang-round436-exec24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第一部分“一般公共预算收支情况”全市收支段",
+      "budgetRevenueWan": 301520,
+      "budgetExpenditureWan": 3144219,
+      "note": "报告公布的全年执行预计数，与正式决算的收入相差19155万元。"
+    },
+    {
+      "code": 540300,
+      "year": 2024,
+      "source": "xizang-round436-exec24",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "第一部分“一般公共预算收支情况”市本级收支段及收入项目执行情况",
+      "budgetRevenueWan": 130872,
+      "budgetExpenditureWan": 736433,
+      "note": "报告公布的市本级全年执行预计数。",
+      "taxRevenueWan": 110330,
+      "nonTaxRevenueWan": 20542
+    },
+    {
+      "code": 540300,
+      "year": 2025,
+      "source": "xizang-round436-exec25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第一部分“一般公共预算收支情况”全市收支段",
+      "budgetRevenueWan": 336273,
+      "budgetExpenditureWan": 3423212,
+      "note": "报告公布的全年执行预计数，地方收入较正式决算少77万元，支出同额。"
+    },
+    {
+      "code": 540300,
+      "year": 2025,
+      "source": "xizang-round436-exec25",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "第一部分“一般公共预算收支情况”市本级收支段及收入项目执行情况",
+      "budgetRevenueWan": 144006,
+      "budgetExpenditureWan": 800348,
+      "note": "报告公布的市本级全年执行预计数，地方收入较正式决算少48万元，支出同额。",
+      "taxRevenueWan": 107160,
+      "nonTaxRevenueWan": 36846
+    }
+  ]
+}

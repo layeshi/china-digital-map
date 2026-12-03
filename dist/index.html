@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-registry-version="1812291493418396">
+<html lang="zh-CN" data-registry-version="36712805930057494">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,20 +7,20 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>九域图志</title>
 <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
-<link rel="stylesheet" href="assets/style.css?v=48">
-<script defer src="assets/data-resources.js?v=1812291493418396"></script>
+<link rel="stylesheet" href="assets/style.css?v=50">
+<script defer src="assets/data-resources.js?v=36712805930057494"></script>
 <script defer src="assets/data-loader.js?v=1"></script>
-<script defer src="assets/registered-indicators.js?v=1812291493418396"></script>
+<script defer src="assets/registered-indicators.js?v=36712805930057494"></script>
 <script defer src="assets/indicators.js?v=55"></script>
-<script defer src="assets/regions.js?v=56"></script>
-<script defer src="assets/explorer.js?v=40"></script>
+<script defer src="assets/regions.js?v=58"></script>
+<script defer src="assets/explorer.js?v=42"></script>
 <script defer src="assets/region-sources.js?v=1"></script>
-<script defer src="assets/atlas-tools.js?v=55"></script>
-<script defer src="assets/civil.js?v=56"></script>
+<script defer src="assets/atlas-tools.js?v=56"></script>
+<script defer src="assets/civil.js?v=57"></script>
 <script defer src="assets/profiles.js?v=42"></script>
-<script defer src="assets/dashboard.js?v=47"></script>
+<script defer src="assets/dashboard.js?v=49"></script>
 <script defer src="assets/rail.js?v=56"></script>
-<script defer src="assets/resources.js?v=56"></script>
+<script defer src="assets/resources.js?v=57"></script>
 <script defer src="assets/catalog.js?v=56"></script>
 <script defer src="assets/hazards.js?v=56"></script>
 <script defer src="assets/impact.js?v=56"></script>
@@ -40,20 +40,20 @@
 <script defer src="assets/water-flood-study.js?v=56"></script>
 <script defer src="assets/water-gloria.js?v=56"></script>
 <script defer src="assets/freight-roads.js?v=56"></script>
-<script defer src="assets/map-filters.js?v=56"></script>
+<script defer src="assets/map-filters.js?v=57"></script>
 <script defer src="assets/art-sprites.js?v=41"></script>
 <script defer src="assets/art-terrain.js?v=45"></script>
 <script defer src="assets/art-cities.js?v=45"></script>
 <script defer src="assets/art-banners.js?v=46"></script>
-<script defer src="assets/strategy-map.js?v=47"></script>
+<script defer src="assets/strategy-map.js?v=48"></script>
 <script defer src="assets/city-statistics.js?v=48"></script>
-<script defer src="assets/city-view.js?v=48"></script>
-<script defer src="assets/advisors.js?v=47"></script>
-<script defer src="assets/almanac.js?v=43"></script>
-<script defer src="assets/app.js?v=56"></script>
+<script defer src="assets/city-view.js?v=50"></script>
+<script defer src="assets/advisors.js?v=48"></script>
+<script defer src="assets/almanac.js?v=45"></script>
+<script defer src="assets/app.js?v=58"></script>
 <link data-online-preload rel="preload" as="fetch" href="assets/atlas.json?v=1cdb44cfb4e6" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/hex-terrain.bin?v=2155ac455c2e" crossorigin>
-<link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=2540112aecc2" crossorigin>
+<link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=b72a55b21a63" crossorigin>
 <link data-online-preload rel="preload" as="image" href="assets/relief.webp?v=08149da15321">
 </head>
 <body>
@@ -72,6 +72,8 @@
   <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5zM4 20h16M6 9v8m6-8v8m6-8v8"/></symbol>
   <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m5 4V8m5 8V5"/></symbol>
+  <symbol id="i-scatter" viewBox="0 0 24 24"><path d="M4 4v16h16"/><circle cx="9" cy="14.5" r="1.4" fill="currentColor"/><circle cx="13" cy="10.5" r="1.4" fill="currentColor"/><circle cx="17.5" cy="7.5" r="1.4" fill="currentColor"/><circle cx="16" cy="14" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 4.8-9 4.8-9-4.8zM3 12.6l9 4.8 9-4.8M3 16.8l9 4.8 9-4.8"/></symbol>
   <symbol id="i-council" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5M4 9h16M6 11v6m6-6v6m6-6v6M4 19h16M3 21h18"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-2-1-6-1-9 2zm0 0v14M6 8l3 1m-3 3 3 1m6-4 3-1m-3 5 3-1"/></symbol>
   <symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></symbol>
@@ -96,12 +98,12 @@
     <strong>九域图志</strong>
   </button>
   <div class="indicators" aria-label="全国概况">
-    <button type="button" id="region-overview" class="indicator"><span class="indicator-icon"><svg><use href="#i-map"/></svg></span><span><b></b><small>省级地区</small></span></button>
-    <button type="button" id="pop-overview" data-national="population" class="indicator"><span class="indicator-icon jade"><svg><use href="#i-users"/></svg></span><span><b></b><small></small></span></button>
-    <button type="button" id="gdp-overview" data-national="economy" class="indicator"><span class="indicator-icon gold"><svg><use href="#i-coins"/></svg></span><span><b></b><small></small></span></button>
-    <button type="button" class="indicator" data-national="agricultureJobs"><span class="indicator-icon yield-farm"><svg aria-hidden="true"><use href="#i-wheat"/></svg></span><span><b></b><small>农业就业</small></span></button>
-    <button type="button" class="indicator" data-national="manufacturing"><span class="indicator-icon yield-industry"><svg aria-hidden="true"><use href="#i-gear"/></svg></span><span><b></b><small>制造业就业</small></span></button>
-    <button type="button" class="indicator" data-national="knowledgeJobs"><span class="indicator-icon yield-knowledge"><svg aria-hidden="true"><use href="#i-flask"/></svg></span><span><b></b><small>知识服务就业</small></span></button>
+    <button type="button" id="region-overview" class="indicator" aria-pressed="false"><span class="indicator-icon"><svg><use href="#i-map"/></svg></span><span><b></b><small>省级地区</small></span></button>
+    <button type="button" id="pop-overview" data-national="population" class="indicator" aria-pressed="false"><span class="indicator-icon jade"><svg><use href="#i-users"/></svg></span><span><b></b><small></small></span></button>
+    <button type="button" id="gdp-overview" data-national="economy" class="indicator" aria-pressed="false"><span class="indicator-icon gold"><svg><use href="#i-coins"/></svg></span><span><b></b><small></small></span></button>
+    <button type="button" class="indicator" data-national="agricultureJobs" aria-pressed="false"><span class="indicator-icon yield-farm"><svg aria-hidden="true"><use href="#i-wheat"/></svg></span><span><b></b><small>农业就业</small></span></button>
+    <button type="button" class="indicator" data-national="manufacturing" aria-pressed="false"><span class="indicator-icon yield-industry"><svg aria-hidden="true"><use href="#i-gear"/></svg></span><span><b></b><small>制造业就业</small></span></button>
+    <button type="button" class="indicator" data-national="knowledgeJobs" aria-pressed="false"><span class="indicator-icon yield-knowledge"><svg aria-hidden="true"><use href="#i-flask"/></svg></span><span><b></b><small>知识服务就业</small></span></button>
   </div>
   <div class="header-actions">
     <div class="search">
@@ -110,8 +112,8 @@
       <kbd>/</kbd>
       <div id="results" class="results" role="listbox" aria-label="搜索结果" hidden></div>
     </div>
-    <button id="open-advisors" type="button" class="icon-button" title="顾问内阁（A）" aria-label="顾问内阁" aria-pressed="false"><svg><use href="#i-council"/></svg></button>
-    <button id="open-explorer" type="button" class="icon-button explorer-shortcut" title="数据探索器" aria-label="打开数据探索器"><svg><use href="#i-chart"/></svg></button>
+    <button id="open-advisors" type="button" class="icon-button" title="顾问内阁（C）" aria-label="顾问内阁" aria-pressed="false"><svg><use href="#i-council"/></svg></button>
+    <button id="open-explorer" type="button" class="icon-button explorer-shortcut" title="数据探索（E）" aria-label="数据探索" aria-pressed="false"><svg><use href="#i-scatter"/></svg></button>
     <button id="share-view" type="button" class="icon-button" title="分享视角或导出图片" aria-label="分享视角或导出图片"><svg><use href="#i-share"/></svg></button>
     <button id="help" type="button" class="icon-button help-button" title="使用说明和数据来源" aria-label="使用说明和数据来源"><svg><use href="#i-help"/></svg></button>
   </div>
@@ -161,13 +163,13 @@
     </div>
     <nav class="layer-bar" aria-label="地图图层">
       <button class="layer" type="button" data-layer="terrain" aria-pressed="true"><svg><use href="#i-mountain"/></svg>地形</button>
-      <button class="layer hex-layer" type="button" data-layer="hex" aria-pressed="false">六角格</button>
+      <button class="layer hex-layer" type="button" data-layer="hex" aria-pressed="false"><svg><use href="#i-hex"/></svg>六角格</button>
       <button class="layer" type="button" data-layer="population" aria-pressed="false"><svg><use href="#i-users"/></svg>人口</button>
       <button class="layer" type="button" data-layer="economy" aria-pressed="false"><svg><use href="#i-coins"/></svg>经济</button>
       <button class="layer" type="button" data-layer="waters" aria-pressed="false"><svg><use href="#i-water"/></svg>水系</button>
       <span class="tool-divider"></span>
       <div id="recent-lenses" class="recent-lenses" aria-label="最近专题" hidden></div>
-      <button class="layer theme-button" type="button" id="themes" aria-haspopup="dialog" aria-label="全部专题图层"><svg><use href="#i-chart"/></svg><span>专题</span></button>
+      <button class="layer theme-button" type="button" id="themes" aria-haspopup="dialog" aria-label="全部专题图层"><svg><use href="#i-layers"/></svg><span>专题</span></button>
       <button class="layer theme-button" type="button" id="objects-button" aria-haspopup="dialog" aria-controls="objects-dialog" aria-expanded="false" aria-label="地图对象"><svg><use href="#i-pins"/></svg><span>对象</span><b id="object-layer-count" aria-hidden="true">1</b></button>
     </nav>
   </section>
@@ -176,7 +178,7 @@
     <header class="side-tabs">
       <button type="button" data-panel="details" aria-pressed="true"><svg><use href="#i-pins"/></svg>地点档案</button>
       <button type="button" data-panel="ranking" aria-pressed="false"><svg><use href="#i-chart"/></svg>地区排行</button>
-      <button type="button" data-panel="explorer" aria-pressed="false"><svg><use href="#i-chart"/></svg>数据探索</button>
+      <button type="button" data-panel="explorer" aria-pressed="false"><svg><use href="#i-scatter"/></svg>数据探索</button>
       <button type="button" data-panel="rail" id="rail-tab" aria-pressed="false" hidden>铁路联系</button>
       <button type="button" data-panel="history" id="history-tab" aria-pressed="false" hidden>历史记录</button>
       <button type="button" data-panel="impact" id="impact-tab" aria-pressed="false" hidden>灾害影响</button>

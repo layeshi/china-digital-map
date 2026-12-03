@@ -1,0 +1,90 @@
+{
+  "sources": {
+    "zhejiang-round337-jiashan-2023-final": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3187/site/attach/0/f788eda2033b4130b482f3e69d09af48.pdf",
+      "publisher": "嘉善县财政局",
+      "title": "关于嘉善县2023年财政决算和2024年上半年财政预算执行情况的报告"
+    },
+    "zhejiang-round337-jiashan-fiscal-disclosure": {
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-06-26/188954_20260626_JO6U.pdf",
+      "publisher": "中诚信国际信用评级有限责任公司，上海证券交易所披露",
+      "title": "嘉善县国有资产投资集团有限公司2026年度跟踪评级报告（引录嘉善县财政局公开数据）"
+    },
+    "zhejiang-round337-haining-fiscal-disclosure": {
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/corporate/c/new/2025-06-26/184036_20250626_Z9SK.pdf",
+      "publisher": "联合资信评估股份有限公司，上海证券交易所披露",
+      "title": "海宁市尖山新区开发有限公司2025年跟踪评级报告（引录海宁市财政预算执行报告）"
+    }
+  },
+  "rows": [
+    {
+      "code": 330421,
+      "year": 2023,
+      "source": "zhejiang-round337-jiashan-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1和表2，PDF第25、37页，2023年决算数；报告第2页全县支出",
+      "note": "县政府财政决算附表，按全县。",
+      "taxRevenueWan": 777545,
+      "nonTaxRevenueWan": 69911,
+      "budgetRevenueWan": 847456,
+      "budgetExpenditureWan": 1000821
+    },
+    {
+      "code": 330421,
+      "year": 2024,
+      "source": "zhejiang-round337-jiashan-fiscal-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第9页，图表3，2024年列",
+      "note": "上交所报告引县财政局公开数据，另一年度披露同额。全县收支与县执行报告763224及906525万元一致至原发布精度，非税为同表差额。",
+      "taxRevenueWan": 679800,
+      "nonTaxRevenueWan": 83400,
+      "budgetRevenueWan": 763200,
+      "budgetExpenditureWan": 906500,
+      "roundingWan": 100
+    },
+    {
+      "code": 330421,
+      "year": 2025,
+      "source": "zhejiang-round337-jiashan-fiscal-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第9页，图表3，2025年列",
+      "note": "上交所报告引县财政局公开数据，县统计公报原版PDF的收入82.65亿元及支出88.44亿元同额。非税为同表差额。",
+      "taxRevenueWan": 742500,
+      "nonTaxRevenueWan": 84000,
+      "budgetRevenueWan": 826500,
+      "budgetExpenditureWan": 884400,
+      "roundingWan": 100
+    },
+    {
+      "code": 330481,
+      "year": 2023,
+      "source": "zhejiang-round337-haining-fiscal-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第10页，图表3，2023年列",
+      "note": "按全市，同年度另一份上交所报告明确转引市2023年预算执行报告，三项金额一致。非税取同表差额。",
+      "taxRevenueWan": 914800,
+      "nonTaxRevenueWan": 86500,
+      "budgetRevenueWan": 1001300,
+      "budgetExpenditureWan": 1213600,
+      "roundingWan": 100
+    },
+    {
+      "code": 330481,
+      "year": 2024,
+      "source": "zhejiang-round337-haining-fiscal-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第10页，图表3，2024年列",
+      "note": "取评级报告明确引述的全市财政范围，海宁市2024年预算执行报告全市收支1021035和1294045万元与其一致至原发布精度。非税为同表差额。",
+      "taxRevenueWan": 889400,
+      "nonTaxRevenueWan": 131600,
+      "budgetRevenueWan": 1021000,
+      "budgetExpenditureWan": 1294000,
+      "roundingWan": 100
+    }
+  ]
+}

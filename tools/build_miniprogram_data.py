@@ -388,6 +388,21 @@ def validate_sizes(files, package_names):
             bin_sizes[root] += len(contents)
 
     total = sum(totals.values())
+    if total > TOTAL_LIMIT:
+        # Keep the decoded index identical while giving dense regional layers more room.
+        try:
+            from zopfli.gzip import compress
+        except ImportError:
+            pass
+        else:
+            path = "assets/regions-index.bin"
+            current = files[path]
+            optimized = compress(gzip.decompress(current), numiterations=5)
+            saved = max(0, len(current) - len(optimized))
+            if saved:
+                files[path] = optimized
+                totals["main"] -= saved
+                total -= saved
     print(f'{"Package":<25} {"Bytes":>12} {"MB":>9} {"Subpackage .bin bytes":>22}')
     for package, size in [*totals.items(), ("TOTAL", total)]:
         bins = f"{bin_sizes[package]:,}" if package in bin_sizes else "-"
@@ -399,7 +414,10 @@ def validate_sizes(files, package_names):
     if total > TOTAL_LIMIT:
         errors.append("TOTAL")
     if errors:
-        raise ValueError(f"Package budget exceeded: {', '.join(errors)}")
+        message = f"Package budget exceeded: {', '.join(errors)}"
+        if "TOTAL" in errors:
+            message += " (install Python zopfli to enable additional lossless index compression)"
+        raise ValueError(message)
 
 
 def write_files(files, package_names):

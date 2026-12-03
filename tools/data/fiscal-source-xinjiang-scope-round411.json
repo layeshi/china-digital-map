@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "xinjiang-round411-2023-final": {
+      "url": "https://czt.xinjiang.gov.cn/xjczt/c115264/202408/1a4637875bb84df1bbed4560e80448c0.shtml",
+      "publisher": "新疆维吾尔自治区财政厅",
+      "title": "2023年度新疆维吾尔自治区一般公共预算收支决算表"
+    },
+    "xinjiang-round411-2023-level": {
+      "url": "https://czt.xinjiang.gov.cn/xjczt/c115264/202408/dc2e543d596040f7a237bd73531fc2d9.shtml",
+      "publisher": "新疆维吾尔自治区财政厅",
+      "title": "2023年自治区本级决算"
+    },
+    "xinjiang-round411-2024-final": {
+      "url": "https://czt.xinjiang.gov.cn/xjczt/c115512/202511/d65e139ce36940f195296085d98da32d.shtml",
+      "publisher": "新疆维吾尔自治区财政厅",
+      "title": "2024年度新疆维吾尔自治区一般公共预算决算情况"
+    }
+  },
+  "rows": [
+    {
+      "code": 650000,
+      "year": 2023,
+      "source": "xinjiang-round411-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "自治区一般公共预算收入表第1页及非税收入小计，支出表第1页",
+      "budgetRevenueWan": 19450894,
+      "taxRevenueWan": 12162008,
+      "nonTaxRevenueWan": 7288886,
+      "budgetExpenditureWan": 60332389,
+      "note": "自治区财政厅公开决算收入，与次年执行报告表十的14地州上年决算收入加自治区本级收入一致。支出按该原表范围，兵团新增一般债券安排的部分支出在自治区决算中汇列。"
+    },
+    {
+      "code": 650000,
+      "year": 2023,
+      "source": "xinjiang-round411-2023-level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "2023年自治区本级决算附件，PDF第3页决算01表及第6页决算03表",
+      "budgetRevenueWan": 3365518,
+      "taxRevenueWan": 1121453,
+      "nonTaxRevenueWan": 2244065,
+      "budgetExpenditureWan": 12198183,
+      "note": "自治区本级预算原表。部分兵团税收入库后按规则调库、年末收入次年清算，新增一般债券安排支出按财政部规则汇列。"
+    },
+    {
+      "code": 650000,
+      "year": 2024,
+      "source": "xinjiang-round411-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1收入表第1、7、14页及附件2支出表第1页",
+      "budgetRevenueWan": 21445994,
+      "taxRevenueWan": 12541052,
+      "nonTaxRevenueWan": 8904942,
+      "budgetExpenditureWan": 62384943,
+      "note": "自治区财政厅公开决算原表。全区收入较此前2024预算执行表减少2643240万元，税收减少1556535万元。两套来源均未将差额按兵团县级市分列。"
+    },
+    {
+      "code": 650000,
+      "year": 2024,
+      "source": "xinjiang-round411-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3本级一般公共预算收入表和附件4本级支出表；自治区本级决算01表交叉核对",
+      "budgetRevenueWan": 3908138,
+      "taxRevenueWan": 1134222,
+      "nonTaxRevenueWan": 2773916,
+      "budgetExpenditureWan": 12903097,
+      "note": "按自治区本级决算。报告说明兵团部分地方税收入库后调库、年末部分在次年清算，并将按规定列示的兵团一般债券安排支出汇入自治区决算。"
+    }
+  ]
+}

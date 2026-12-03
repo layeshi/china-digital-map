@@ -862,6 +862,26 @@
       "file": "datasets/fiscal.json.gz",
       "format": "gzip-json",
       "offline": "ds_fiscal"
+    },
+    "entcity": {
+      "file": "datasets/entcity.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_entcity"
+    },
+    "entcity2023": {
+      "file": "datasets/entcity2023.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_entcity2023"
+    },
+    "entprovince": {
+      "file": "datasets/entprovince.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_entprovince"
+    },
+    "entprovince2023": {
+      "file": "datasets/entprovince2023.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_entprovince2023"
     }
   },
   "definitions": {

@@ -430,10 +430,10 @@
       "year": 2024,
       "source": "hebei-yearbook-2025-24-2",
       "locator": "表24-2，工作表第63行",
-      "scope": "jurisdiction",
+      "scope": "government_level",
       "status": "published_actual",
       "budgetRevenueWan": 78317,
-      "note": "采用原表的区县独立行；开发区、管理区和联合统计行单列。原表未单列税收及非税总额。",
+      "note": "采用原表的区县独立行；开发区、管理区和联合统计行单列。原表未单列税收及非税总额。两项收支与秦皇岛统计年鉴2025表12-3的北戴河区独立财政列同额。",
       "budgetExpenditureWan": 184954
     },
     {

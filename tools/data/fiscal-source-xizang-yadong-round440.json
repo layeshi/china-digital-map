@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "xizang-round440-yadong-execution23": {
+      "url": "http://www.ydx.gov.cn/info-public-article.thtml?cid=413893",
+      "publisher": "亚东县人民政府",
+      "title": "亚东县人民政府关于亚东县2023年预算执行情况与2024年预算的（草案）报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540233,
+      "year": 2023,
+      "source": "xizang-round440-yadong-execution23",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第一部分（一）第1、2项，全县一般公共预算收入和支出情况",
+      "budgetRevenueWan": 6286,
+      "taxRevenueWan": 3958,
+      "nonTaxRevenueWan": 2328,
+      "budgetExpenditureWan": 190054,
+      "roundingWan": 1,
+      "note": "县人大审议报告列年度预算执行预计数。最终决算另载同口径收入6293万元、税收3964万元、非税2329万元、支出190056万元。"
+    }
+  ]
+}

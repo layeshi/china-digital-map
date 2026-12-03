@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "hainan-round318-xiuying-2023": {
+      "publisher": "海口市秀英区财政局",
+      "title": "海口市秀英区2023年区本级财政决算",
+      "url": "https://xyqzf.haikou.gov.cn/hksxyqzf/yjsgk/202409/087860e292f24e1383cbfc0bbe290e7e.shtml"
+    },
+    "hainan-round318-xiuying-2024": {
+      "publisher": "海口市秀英区财政局",
+      "title": "海口市秀英区2024年区本级财政决算",
+      "url": "https://xyqzf.haikou.gov.cn/hksxyqzf/yjsgk/202508/a07cfa22b4694804a31b4fc61c792a13.shtml"
+    },
+    "hainan-round318-xiuying-2025": {
+      "publisher": "海口市秀英区财政局",
+      "title": "海口市秀英区2025年区本级财政决算",
+      "url": "https://xyqzf.haikou.gov.cn/hksxyqzf/yjsgk/202609/7ca8a5bd62624a7380dab2f11a5fea6c.shtml"
+    },
+    "hainan-round318-tianya-2023": {
+      "publisher": "三亚市天涯区财政局，三亚市政府发布",
+      "title": "三亚市天涯区2023年政府财政决算",
+      "url": "https://www.sanya.gov.cn/sanyasite/czyjs/202409/ce1ffe4fefef42fe9cd7e69f457baee2.shtml"
+    },
+    "hainan-round318-tianya-2024": {
+      "publisher": "三亚市天涯区财政局，三亚市政府发布",
+      "title": "三亚市天涯区2024年政府财政决算",
+      "url": "https://www.sanya.gov.cn/sanyasite/czyjs/202509/5eb2cffb6a9447cea5f2ab4b9c04874e.shtml"
+    },
+    "hainan-round318-tianya-2025": {
+      "publisher": "三亚市天涯区财政局，三亚市政府发布",
+      "title": "三亚市天涯区2025年政府财政决算",
+      "url": "https://www.sanya.gov.cn/sanyasite/czyjs/202610/767d6c7436f64cb897d269959b765e2b.shtml"
+    }
+  },
+  "rows": [
+    {
+      "code": 460105,
+      "year": 2023,
+      "source": "hainan-round318-xiuying-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算草案附件表一、表二，PDF第3、4页",
+      "note": "区本级财政口径。与2024年决算附表上年列逐项一致。",
+      "taxRevenueWan": 208340,
+      "nonTaxRevenueWan": 22079,
+      "budgetRevenueWan": 230419,
+      "budgetExpenditureWan": 281613
+    },
+    {
+      "code": 460105,
+      "year": 2024,
+      "source": "hainan-round318-xiuying-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算草案附件表一、表二，PDF第3、4页",
+      "note": "区本级财政口径。与同年决算正文一致。",
+      "taxRevenueWan": 158933,
+      "nonTaxRevenueWan": 30133,
+      "budgetRevenueWan": 189066,
+      "budgetExpenditureWan": 275624
+    },
+    {
+      "code": 460105,
+      "year": 2025,
+      "source": "hainan-round318-xiuying-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政决算报告第一部分（一），PDF第1–2页",
+      "note": "区本级财政口径。报告所写支出同比下降4.2%与两年决算绝对数方向不同，比较基数待核。",
+      "taxRevenueWan": 164838,
+      "nonTaxRevenueWan": 29151,
+      "budgetRevenueWan": 193989,
+      "budgetExpenditureWan": 287222
+    },
+    {
+      "code": 460204,
+      "year": 2023,
+      "source": "hainan-round318-tianya-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP附件第三部分财政决算工作簿，表1、2，收入第6、7、22行、支出第6行",
+      "note": "全辖和本级表的四项数值相同，采用全辖一般公共预算收支决算表。与2024年决算上年列一致。",
+      "taxRevenueWan": 155944,
+      "nonTaxRevenueWan": 3016,
+      "budgetRevenueWan": 158960,
+      "budgetExpenditureWan": 213182
+    },
+    {
+      "code": 460204,
+      "year": 2024,
+      "source": "hainan-round318-tianya-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP附件第三部分财政决算工作簿，表1、2，收入第6、7、22行、支出第6行",
+      "note": "全辖和本级表的四项数值相同，采用全辖一般公共预算收支决算表。与2025年决算上年列一致。区统计公报的25.1亿元是含转移等收入总计的量级，本记录采用财政决算地方收入。",
+      "taxRevenueWan": 150731,
+      "nonTaxRevenueWan": 5477,
+      "budgetRevenueWan": 156208,
+      "budgetExpenditureWan": 216277
+    },
+    {
+      "code": 460204,
+      "year": 2025,
+      "source": "hainan-round318-tianya-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "ZIP附件第三部分财政决算工作簿，表1、2，收入第6、7、22行、支出第6行",
+      "note": "全辖和本级表的四项数值相同，采用全辖一般公共预算收支决算表。本年决算列。",
+      "taxRevenueWan": 161456,
+      "nonTaxRevenueWan": 4538,
+      "budgetRevenueWan": 165994,
+      "budgetExpenditureWan": 247121
+    }
+  ]
+}

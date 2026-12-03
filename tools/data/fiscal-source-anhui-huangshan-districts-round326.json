@@ -1,0 +1,168 @@
+{
+  "sources": {
+    "anhui-round326-tunxi-2023-final": {
+      "url": "https://www.ahtxq.gov.cn/zwgk/public/6615872/11592285.html",
+      "publisher": "黄山市屯溪区人民政府",
+      "title": "屯溪区2023年政府财政决算附表"
+    },
+    "anhui-round326-tunxi-2024-final": {
+      "url": "https://www.ahtxq.gov.cn/zwgk/public/6615872/11881255.html",
+      "publisher": "黄山市屯溪区人民政府",
+      "title": "屯溪区2024年政府财政决算附表"
+    },
+    "anhui-round326-tunxi-2025-final": {
+      "url": "https://www.ahtxq.gov.cn/zwgk/public/6615872/12160369.html",
+      "publisher": "黄山市屯溪区人民政府",
+      "title": "屯溪区2025年政府财政决算附表"
+    },
+    "anhui-round326-huangshan-2023-final": {
+      "url": "https://www.hsq.gov.cn/zwgk/public/6615877/11587526.html",
+      "publisher": "黄山市黄山区人民政府",
+      "title": "黄山区2023年一般公共预算收入决算表"
+    },
+    "anhui-round326-huangshan-2024-final": {
+      "url": "https://www.hsq.gov.cn/zwgk/public/6615877/11884177.html",
+      "publisher": "黄山市黄山区人民政府",
+      "title": "黄山区2024年一般公共预算收入决算表"
+    },
+    "anhui-round326-huangshan-2025-final": {
+      "url": "https://www.hsq.gov.cn/zwgk/public/6615877/12156528.html",
+      "publisher": "黄山市黄山区人民政府",
+      "title": "黄山区2025年一般公共预算收入决算表"
+    },
+    "anhui-round326-huizhou-2023-final": {
+      "url": "https://www.ahhz.gov.cn/zwgk/public/6615882/11596076.html",
+      "publisher": "黄山市徽州区人民政府",
+      "title": "徽州区2023年政府财政决算附表"
+    },
+    "anhui-round326-huizhou-2024-final": {
+      "url": "https://www.ahhz.gov.cn/zwgk/public/6615882/11953521.html",
+      "publisher": "黄山市徽州区人民政府",
+      "title": "徽州区2024年政府财政决算附表"
+    },
+    "anhui-round326-huizhou-2025-final": {
+      "url": "https://www.ahhz.gov.cn/zwgk/public/6615882/12160284.html",
+      "publisher": "黄山市徽州区人民政府",
+      "title": "徽州区2025年政府财政决算附表"
+    }
+  },
+  "rows": [
+    {
+      "code": 341002,
+      "year": 2023,
+      "source": "anhui-round326-tunxi-2023-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第1页及第7页，一般公共预算收入、支出决算表，决算数列",
+      "note": "采用区财政决算范围。区统计年鉴注明财政收入自2018年起不含黄山高新区托管的新潭镇。",
+      "taxRevenueWan": 64474,
+      "nonTaxRevenueWan": 39230,
+      "budgetRevenueWan": 103704,
+      "budgetExpenditureWan": 171951
+    },
+    {
+      "code": 341002,
+      "year": 2024,
+      "source": "anhui-round326-tunxi-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第1页及第7页，一般公共预算收入、支出决算表，决算数列",
+      "note": "采用区财政决算范围。区统计年鉴注明财政收入自2018年起不含黄山高新区托管的新潭镇。",
+      "taxRevenueWan": 67244,
+      "nonTaxRevenueWan": 38927,
+      "budgetRevenueWan": 106171,
+      "budgetExpenditureWan": 165937
+    },
+    {
+      "code": 341002,
+      "year": 2025,
+      "source": "anhui-round326-tunxi-2025-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第1页及第6页，一般公共预算收入、支出决算表，决算数列",
+      "note": "采用区财政决算范围。区统计年鉴注明财政收入自2018年起不含黄山高新区托管的新潭镇。",
+      "taxRevenueWan": 67279,
+      "nonTaxRevenueWan": 43087,
+      "budgetRevenueWan": 110366,
+      "budgetExpenditureWan": 179276
+    },
+    {
+      "code": 341003,
+      "year": 2023,
+      "source": "anhui-round326-huangshan-2023-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "全区一般公共预算收入决算表，决算数列；同栏目支出公开页 11587364",
+      "note": "财政报告的全区合计含区本级和乡镇，区本级另列。黄山风景区管委会财政归属与行政区边界待核，按区财政范围标注。",
+      "taxRevenueWan": 45001,
+      "nonTaxRevenueWan": 32867,
+      "budgetRevenueWan": 77868,
+      "budgetExpenditureWan": 188987
+    },
+    {
+      "code": 341003,
+      "year": 2024,
+      "source": "anhui-round326-huangshan-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "全区一般公共预算收入决算表，决算数列；同栏目支出公开页 11884166",
+      "note": "财政报告的全区合计含区本级和乡镇，区本级另列。黄山风景区管委会财政归属与行政区边界待核，按区财政范围标注。 原表同比列把税收为上年决算的83.1%误写为8301.0，保留两年决算绝对数。",
+      "taxRevenueWan": 37394,
+      "nonTaxRevenueWan": 36725,
+      "budgetRevenueWan": 74119,
+      "budgetExpenditureWan": 197143
+    },
+    {
+      "code": 341003,
+      "year": 2025,
+      "source": "anhui-round326-huangshan-2025-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "全区一般公共预算收入决算表，决算数列；同栏目支出公开页 12156520",
+      "note": "财政报告的全区合计含区本级和乡镇，区本级另列。黄山风景区管委会财政归属与行政区边界待核，按区财政范围标注。",
+      "taxRevenueWan": 42020,
+      "nonTaxRevenueWan": 33689,
+      "budgetRevenueWan": 75709,
+      "budgetExpenditureWan": 211339
+    },
+    {
+      "code": 341004,
+      "year": 2023,
+      "source": "anhui-round326-huizhou-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1、表3，PDF第1、5页，决算数列",
+      "note": "区级附表所列收入和支出与2024年决算报告全区合计一致。",
+      "taxRevenueWan": 53046,
+      "nonTaxRevenueWan": 48212,
+      "budgetRevenueWan": 101258,
+      "budgetExpenditureWan": 186143
+    },
+    {
+      "code": 341004,
+      "year": 2024,
+      "source": "anhui-round326-huizhou-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1、表3，PDF第1、5页，决算数列",
+      "note": "区级附表所列收入和支出与2024年决算报告全区合计一致。",
+      "taxRevenueWan": 54556,
+      "nonTaxRevenueWan": 49848,
+      "budgetRevenueWan": 104404,
+      "budgetExpenditureWan": 204568
+    },
+    {
+      "code": 341004,
+      "year": 2025,
+      "source": "anhui-round326-huizhou-2025-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表1、表3，PDF第1、5页，决算数列",
+      "note": "区级附表所列收入和支出与2024年决算报告全区合计一致。",
+      "taxRevenueWan": 55821,
+      "nonTaxRevenueWan": 51872,
+      "budgetRevenueWan": 107693,
+      "budgetExpenditureWan": 204622
+    }
+  ]
+}

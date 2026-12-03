@@ -781,6 +781,13 @@ function bindCivil() {
       civil.active.delete(key);
       civil.disabled.add(key);
     } else {
+      if (wasHidden) {
+        for (const other of Object.keys(civilLayers)) {
+          if (other===key) continue;
+          civil.active.delete(other);
+          civil.disabled.add(other);
+        }
+      }
       civil.active.add(key);
       civil.disabled.delete(key);
       strategyObjectsHidden=false;
@@ -790,7 +797,7 @@ function bindCivil() {
       renderObjectSettings();
       byId('civil-layers').querySelector(`[data-civil="${key}"]`)?.focus({preventScroll:true});
     } else button.setAttribute('aria-pressed',String(strategyObjectVisible(key)));
-    if (key==='trade') {
+    if (key==='trade' || wasHidden) {
       updateTradeRouteStatus();
       clearHover();
     }

@@ -168,7 +168,6 @@ function showCropPicker() {
 function withinCropMap() {
   setHexMetric('crop');
   setLayer('hex');
-  showCropPicker();
 }
 
 function activateMining() {

@@ -1,0 +1,163 @@
+{
+  "sources": {
+    "shandong-round323-gaomi-2023": {
+      "url": "http://www.gaomi.gov.cn/149/47738/1787734204025540608.html",
+      "publisher": "高密市统计局",
+      "title": "2023年高密市国民经济和社会发展统计公报"
+    },
+    "shandong-round323-gaomi-2024": {
+      "url": "http://www.gaomi.gov.cn/149/47738/1906996141304713216.html",
+      "publisher": "高密市统计局",
+      "title": "2024年高密市国民经济和社会发展统计公报"
+    },
+    "shandong-round323-gaomi-2025": {
+      "url": "http://www.gaomi.gov.cn/149/47738/2043620987064422400.html",
+      "publisher": "高密市统计局",
+      "title": "2025年高密市国民经济和社会发展统计公报"
+    },
+    "shandong-round323-changyi-2024": {
+      "url": "http://www.changyi.gov.cn/CYSXXGK/SCZJ/202510/t20251016_6553563.htm",
+      "publisher": "昌邑市财政局",
+      "title": "昌邑市2024年财政决算和次年上半年财政预算执行情况"
+    },
+    "shandong-round323-changyi-2025": {
+      "url": "http://www.changyi.gov.cn/CYSXXGK/SCZJ/202610/t20261008_6577189.htm",
+      "publisher": "昌邑市财政局",
+      "title": "昌邑市2025年财政决算和次年上半年财政预算执行情况"
+    },
+    "shandong-round323-qufu-2024": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/67875.html",
+      "publisher": "曲阜市统计局、国家统计局曲阜调查队",
+      "title": "2024年曲阜市国民经济和社会发展统计公报（全文镜像）"
+    },
+    "shandong-round323-qufu-2023": {
+      "url": "http://www.qufu.gov.cn/art/2024/6/3/art_61378_2765693.html?xxgkhide=1",
+      "publisher": "曲阜市统计局、国家统计局曲阜调查队",
+      "title": "2023年曲阜市国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 370785,
+      "year": 2023,
+      "source": "shandong-round323-gaomi-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报PDF第2页，财政收支段",
+      "note": "全市同年统计公报，保留0.1亿元精度。市政府财政决算原表仍待核。",
+      "taxRevenueWan": 312000,
+      "nonTaxRevenueWan": 238000,
+      "budgetRevenueWan": 550000,
+      "budgetExpenditureWan": 637000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 370785,
+      "year": 2024,
+      "source": "shandong-round323-gaomi-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报PDF第7页，财政收支段",
+      "note": "全市同年统计公报，保留0.1亿元精度。市政府财政决算原表仍待核。",
+      "taxRevenueWan": 282000,
+      "nonTaxRevenueWan": 263000,
+      "budgetRevenueWan": 545000,
+      "budgetExpenditureWan": 661000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 370785,
+      "year": 2025,
+      "source": "shandong-round323-gaomi-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报PDF第7页，财政收支段",
+      "note": "全市同年统计公报，保留0.1亿元精度。市政府财政决算原表仍待核。",
+      "taxRevenueWan": 290000,
+      "nonTaxRevenueWan": 256000,
+      "budgetRevenueWan": 546000,
+      "budgetExpenditureWan": 636000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 370786,
+      "year": 2024,
+      "source": "shandong-round323-changyi-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表1、2，PDF第12、13页，决算数小计",
+      "note": "全市范围含市级和镇街区，收支均采用本年小计。",
+      "taxRevenueWan": 187947,
+      "nonTaxRevenueWan": 179745,
+      "budgetRevenueWan": 367692,
+      "budgetExpenditureWan": 546825
+    },
+    {
+      "code": 370786,
+      "year": 2024,
+      "source": "shandong-round323-changyi-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表1、2，PDF第12、13页，决算数市级列",
+      "note": "采用市级列，收入和支出均剔除单列镇街区。",
+      "taxRevenueWan": 79776,
+      "nonTaxRevenueWan": 179745,
+      "budgetRevenueWan": 259521,
+      "budgetExpenditureWan": 510911
+    },
+    {
+      "code": 370786,
+      "year": 2025,
+      "source": "shandong-round323-changyi-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表1、2，PDF第12、13页，决算数小计",
+      "note": "全市范围含市级和镇街区，收支均采用本年小计。",
+      "taxRevenueWan": 202395,
+      "nonTaxRevenueWan": 174849,
+      "budgetRevenueWan": 377244,
+      "budgetExpenditureWan": 539193
+    },
+    {
+      "code": 370786,
+      "year": 2025,
+      "source": "shandong-round323-changyi-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附表1、2，PDF第12、13页，决算数市级列",
+      "note": "采用市级列，收入和支出均剔除单列镇街区。",
+      "taxRevenueWan": 100102,
+      "nonTaxRevenueWan": 174849,
+      "budgetRevenueWan": 274951,
+      "budgetExpenditureWan": 499062
+    },
+    {
+      "code": 370881,
+      "year": 2024,
+      "source": "shandong-round323-qufu-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财税收支段",
+      "note": "采用署名统计公报全文，预算收支与济宁市政府公开年鉴表8-3同精度一致。收入与两个分项独立舍入差100万元，均保留原公布值。市政府公报原链接和决算原表待核。",
+      "taxRevenueWan": 161400,
+      "nonTaxRevenueWan": 93800,
+      "budgetRevenueWan": 255300,
+      "budgetExpenditureWan": 466000,
+      "roundingWan": 100
+    },
+    {
+      "code": 370881,
+      "year": 2023,
+      "source": "shandong-round323-qufu-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财税收支段",
+      "note": "政府原网址从公开参考快照定位，读数取全文转录，按0.01亿元。",
+      "taxRevenueWan": 172100,
+      "nonTaxRevenueWan": 71000,
+      "budgetRevenueWan": 243100,
+      "budgetExpenditureWan": 451100,
+      "roundingWan": 100
+    }
+  ]
+}

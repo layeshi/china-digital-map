@@ -1,0 +1,56 @@
+{
+  "sources": {
+    "xinjiang-round437-annual24": {
+      "url": "https://czt.xinjiang.gov.cn/xjczt/c115511/202501/4a78ff1bea3045eeba621d2d1d7db349.shtml",
+      "publisher": "新疆维吾尔自治区财政厅",
+      "title": "2024年自治区预算执行情况和2025年自治区预算（四本预算附表）"
+    },
+    "xinjiang-round437-stat24": {
+      "url": "https://www.xinjiang.gov.cn/xinjiang/tjgb/202503/f0578f74e4e04369af0ee82566586397.shtml",
+      "publisher": "新疆维吾尔自治区统计局、国家统计局新疆调查总队",
+      "title": "新疆维吾尔自治区2024年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 650000,
+      "year": 2023,
+      "source": "xinjiang-round437-annual24",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "四本预算附件表一、表二，2023年决算数列",
+      "budgetRevenueWan": 21796872,
+      "taxRevenueWan": 13690843,
+      "nonTaxRevenueWan": 8106029,
+      "budgetExpenditureWan": 60332389,
+      "note": "次年附表的一般公共预算全区比较数。收入范围宽于自治区单独发布的决算收入表，支出总额相同。"
+    },
+    {
+      "code": 650000,
+      "year": 2024,
+      "source": "xinjiang-round437-annual24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "四本预算附件表一、表二，2024年完成数列",
+      "budgetRevenueWan": 24089234,
+      "taxRevenueWan": 14097587,
+      "nonTaxRevenueWan": 9991647,
+      "budgetExpenditureWan": 62403691,
+      "note": "保留附表的全区全年完成数口径。与全疆公报财政项在披露精度内一致，与自治区后发决算的收入范围有差异。"
+    },
+    {
+      "code": 650000,
+      "year": 2024,
+      "source": "xinjiang-round437-stat24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八节财政金融，全年一般公共预算收支段",
+      "budgetRevenueWan": 24089200,
+      "taxRevenueWan": 14097600,
+      "nonTaxRevenueWan": 9991600,
+      "budgetExpenditureWan": 62403700,
+      "roundingWan": 100,
+      "note": "全疆统计公报，保留0.01亿元精度。税收和非税均取同段，数据来源为自治区财政厅。"
+    }
+  ]
+}

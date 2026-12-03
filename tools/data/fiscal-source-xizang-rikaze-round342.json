@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "xizang-round342-nanmulin-2025-execution": {
+      "title": "南木林县2025年预算执行情况与2026年预算草案的报告",
+      "publisher": "南木林县人民政府、南木林县财政局",
+      "url": "http://www.nmlx.gov.cn/info-public-article.thtml?cid=612385"
+    },
+    "xizang-round342-nanmulin-2025-final": {
+      "title": "南木林县财政局关于2025年决算（草案）报告",
+      "publisher": "南木林县人民政府、南木林县财政局",
+      "url": "http://www.nmlx.gov.cn/info-public-article.thtml?cid=720980"
+    },
+    "xizang-round342-bailang-2025-final": {
+      "title": "白朗县2025年决算公开，白财发〔2026〕37号",
+      "publisher": "白朗县财政局",
+      "url": "http://www.blx.gov.cn/info-public-article.thtml?cid=721373"
+    },
+    "xizang-round342-nielamu-2025-final": {
+      "title": "聂拉木县2025年财政决算报告",
+      "publisher": "聂拉木县财政局",
+      "url": "http://www.nlmx.gov.cn/news-detail.thtml?cid=720976"
+    }
+  },
+  "rows": [
+    {
+      "code": 540221,
+      "year": 2024,
+      "source": "xizang-round342-nanmulin-2025-execution",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "第一部分（一）1，税、非税、收入同比；2024年市对县年终结算表第4、64行",
+      "note": "用执行报告两位小数的2025年预计额及同比反推2024年基数。计入金额和同比四舍五入，税额区间2739.90—2740.17万元，非税2791.73—2792.10万元，各自舍入至万元后唯一；合计等于市决算结算表5532，支出取同表。2025年正式决算同比交叉核验。",
+      "taxRevenueWan": 2740,
+      "nonTaxRevenueWan": 2792,
+      "budgetRevenueWan": 5532,
+      "budgetExpenditureWan": 220756
+    },
+    {
+      "code": 540221,
+      "year": 2025,
+      "source": "xizang-round342-nanmulin-2025-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2025年全县《财政决算（草案）报告（附件）》附件2，当年决算数列；决算报告第一节",
+      "note": "全县政府决算附表与报告同额，取当年正式决算。",
+      "taxRevenueWan": 2875,
+      "nonTaxRevenueWan": 2272,
+      "budgetRevenueWan": 5147,
+      "budgetExpenditureWan": 237500
+    },
+    {
+      "code": 540228,
+      "year": 2024,
+      "source": "xizang-round342-bailang-2025-final",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "白财发〔2026〕37号第一节；市对县2024年年终结算表第4、64行白朗县列",
+      "note": "按2025年决算税非同比反推，并用白朗2025预算执行报告预计税额2100万元、同比下降4.85%及市结算收入交叉确认。计入同比和万元舍入，税额约2207万元，区间约2206.4—2207.4万元，按万元估计、误差约1万元；非税为同县预算差额。2024年绝对税额原表待核。",
+      "taxRevenueWan": 2207,
+      "nonTaxRevenueWan": 3694,
+      "budgetRevenueWan": 5901,
+      "budgetExpenditureWan": 160394,
+      "roundingWan": 1
+    },
+    {
+      "code": 540235,
+      "year": 2024,
+      "source": "xizang-round342-nielamu-2025-final",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "2025决算报告PDF第4页、2024市对县年终结算表第4、64行聂拉木县列",
+      "note": "非税用2025年决算6193万元及增长244.44%反推，计入两项舍入后为1797.82—1798.16万元。配合同财政范围的市结算收入4139得税额约2341万元，估计误差约1万元，2025年决算税额2231万元及同比下降4.7%吻合。2024年绝对税额原表待核。",
+      "taxRevenueWan": 2341,
+      "nonTaxRevenueWan": 1798,
+      "budgetRevenueWan": 4139,
+      "budgetExpenditureWan": 230734,
+      "roundingWan": 1
+    }
+  ]
+}

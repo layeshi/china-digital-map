@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "xizang-round425-cuoqin-2023": {
+      "url": "https://cuoqinxian.gov.cn/info/1013/501081.htm",
+      "publisher": "措勤县财政局",
+      "title": "措勤县2023年度总决算公开报告"
+    },
+    "xizang-round425-cuoqin-2024": {
+      "url": "https://cuoqinxian.gov.cn/info/1057/523741.htm",
+      "publisher": "措勤县财政局",
+      "title": "措勤县2024年度财政总决算草案"
+    }
+  },
+  "rows": [
+    {
+      "code": 542527,
+      "year": 2023,
+      "source": "xizang-round425-cuoqin-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件录入01表第5、6、357行；录入02、05表第5行；正文第一项",
+      "budgetRevenueWan": 2852,
+      "taxRevenueWan": 917,
+      "nonTaxRevenueWan": 1935,
+      "budgetExpenditureWan": 119042,
+      "note": "县财政决算工作簿与报告一致，收入为地方本级收入，支出取本年功能分类支出，转移性和平衡项目另列。"
+    },
+    {
+      "code": 542527,
+      "year": 2024,
+      "source": "xizang-round425-cuoqin-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件录入01表第5、6、353行；录入02、05表第5行；正文第一、五部分",
+      "budgetRevenueWan": 3783,
+      "taxRevenueWan": 1689,
+      "nonTaxRevenueWan": 2094,
+      "budgetExpenditureWan": 115904,
+      "note": "县财政决算工作簿与报告一致，收入为地方本级收入，支出取本年功能分类支出，转移性和平衡项目另列。"
+    }
+  ]
+}

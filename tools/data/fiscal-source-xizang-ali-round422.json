@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "xizang-round422-pulan-2024": {
+      "url": "https://www.pulan.gov.cn/info/2341/184251.htm",
+      "publisher": "普兰县财政局",
+      "title": "普兰县2024年财政总决算（草案）公开报表"
+    },
+    "xizang-round422-gaer-2024": {
+      "url": "https://www.gaer.gov.cn/info/1048/25307.htm",
+      "publisher": "噶尔县财政局",
+      "title": "噶尔县2024年度财政总决算公开报表"
+    },
+    "xizang-round422-pulan-2025": {
+      "url": "https://www.pulan.gov.cn/info/2341/217741.htm",
+      "publisher": "普兰县财政局",
+      "title": "2025年度普兰县总决算报表"
+    },
+    "xizang-round422-gaer-2025": {
+      "url": "https://gaer.gov.cn/info/1048/38347.htm",
+      "publisher": "噶尔县财政局",
+      "title": "噶尔县2025年度财政总决算公开表"
+    }
+  },
+  "rows": [
+    {
+      "code": 542521,
+      "year": 2024,
+      "source": "xizang-round422-pulan-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1收支决算总表第4、20、29行；收入明细表第4、5、352行；正文PDF第2页",
+      "budgetRevenueWan": 7667,
+      "taxRevenueWan": 4364,
+      "nonTaxRevenueWan": 3303,
+      "budgetExpenditureWan": 160867,
+      "note": "同年决算工作簿与公开报告收入、支出一致。按县本级地方一般公共预算，转移性款项及平衡项目另列。"
+    },
+    {
+      "code": 542523,
+      "year": 2024,
+      "source": "xizang-round422-gaer-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入表第4、5、352行；一般公共预算支出表第4行；转移支付表第4行",
+      "budgetRevenueWan": 10185,
+      "taxRevenueWan": 6267,
+      "nonTaxRevenueWan": 3918,
+      "budgetExpenditureWan": 156094,
+      "note": "同年决算工作簿与公开报告收入、支出一致。按县本级地方一般公共预算，转移性款项及平衡项目另列。"
+    },
+    {
+      "code": 542521,
+      "year": 2025,
+      "source": "xizang-round422-pulan-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "收入决算表第4、5、352行；支出表第4行；正文PDF第2页",
+      "budgetRevenueWan": 5822,
+      "taxRevenueWan": 3176,
+      "nonTaxRevenueWan": 2646,
+      "budgetExpenditureWan": 147898,
+      "note": "同年决算工作簿与公开报告收入、支出一致。按县本级地方一般公共预算，转移性款项及平衡项目另列。"
+    },
+    {
+      "code": 542523,
+      "year": 2025,
+      "source": "xizang-round422-gaer-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收入决算表第4、5、352行；功能分类支出表及转移性收支表第4行",
+      "budgetRevenueWan": 11817,
+      "taxRevenueWan": 7485,
+      "nonTaxRevenueWan": 4332,
+      "budgetExpenditureWan": 167219,
+      "note": "同年决算工作簿与公开报告收入、支出一致。按县本级地方一般公共预算，转移性款项及平衡项目另列。"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "qinghai-round395-nq25": {
+      "url": "https://www.nangqian.gov.cn/index.php?c=show&id=11048",
+      "publisher": "囊谦县财政局",
+      "title": "囊谦县2026年政府预算公开"
+    },
+    "qinghai-round395-qml23": {
+      "url": "https://www.qumalai.gov.cn/detail.html?id=19143",
+      "publisher": "曲麻莱县财政局",
+      "title": "曲麻莱县2023年财政预算执行情况和2024年财政预算（草案）的报告及情况表"
+    }
+  },
+  "rows": [
+    {
+      "code": 632725,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "qinghai-round395-nq25",
+      "locator": "政府预算草案PDF第4—5页表1、表2的2025年执行数，执行报告PDF第2页",
+      "note": "全县。报告与表1、表2的当年收入、支出绝对额一致，表1分税收与非税。表中的2024年决算与已入库原表一致，正文所称当年支出同比下降3.7%与两年列示金额不符。",
+      "budgetRevenueWan": 3922,
+      "taxRevenueWan": 1254,
+      "nonTaxRevenueWan": 2668,
+      "budgetExpenditureWan": 232578
+    },
+    {
+      "code": 632726,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "execution",
+      "source": "qinghai-round395-qml23",
+      "locator": "2024年政府预算情况表PDF第3页附表1，2023年执行数列；预算执行报告PDF第2页第一部分第（一）项",
+      "note": "报告称全县，当年预算收支中本年收入与附表一致。选取上年执行数，2024年列为预算。",
+      "budgetRevenueWan": 2058,
+      "taxRevenueWan": 1436,
+      "nonTaxRevenueWan": 622,
+      "budgetExpenditureWan": 173902
+    }
+  ]
+}

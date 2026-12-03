@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "xizang-round359-zhada-2024": {
+      "url": "https://zhada.gov.cn/info/1911/101441.htm",
+      "publisher": "札达县财政局",
+      "title": "2024年度札达县政府决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 542522,
+      "year": 2023,
+      "source": "xizang-round359-zhada-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "政府决算报告第一部分（一）及（三），上年绝对增减比较",
+      "budgetRevenueWan": 7037,
+      "taxRevenueWan": 4387,
+      "nonTaxRevenueWan": 2650,
+      "budgetExpenditureWan": 205567,
+      "note": "从2024年同口径决算的绝对增额分别扣除3066、1429、1637及40042万元。收入和支出与2023年全年预算执行报告相符。"
+    },
+    {
+      "code": 542522,
+      "year": 2024,
+      "source": "xizang-round359-zhada-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "政府决算报告第一部分（一）一般公共财政预算收入及（三）支出完成情况",
+      "budgetRevenueWan": 10103,
+      "taxRevenueWan": 5816,
+      "nonTaxRevenueWan": 4287,
+      "budgetExpenditureWan": 245609,
+      "note": "采用札达县财政局2025年9月16日发布的县本级决算报告。已核官方正文的索引副本，官方原地址本次直连404，附表和乡级分列待核。"
+    }
+  ]
+}

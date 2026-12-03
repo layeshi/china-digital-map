@@ -1,0 +1,194 @@
+{
+  "sources": {
+    "hunan-round331-beihu-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57330.html",
+      "publisher": "北湖区统计局",
+      "title": "北湖区2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-suxian-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57335.html",
+      "publisher": "苏仙区统计局",
+      "title": "苏仙区2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-guiyang-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57334.html",
+      "publisher": "桂阳县统计局",
+      "title": "桂阳县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-yizhang-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57292.html",
+      "publisher": "宜章县统计局",
+      "title": "宜章县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-yongxing-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57295.html",
+      "publisher": "永兴县统计局",
+      "title": "永兴县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-jiahe-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57291.html",
+      "publisher": "嘉禾县统计局",
+      "title": "嘉禾县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-linwu-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57317.html",
+      "publisher": "临武县统计局",
+      "title": "临武县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-rucheng-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57293.html",
+      "publisher": "汝城县统计局",
+      "title": "汝城县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-anren-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57332.html",
+      "publisher": "安仁县统计局",
+      "title": "安仁县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "hunan-round331-zixing-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57331.html",
+      "publisher": "资兴市统计局",
+      "title": "资兴市2024年国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 431002,
+      "year": 2024,
+      "source": "hunan-round331-beihu-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "八、财政和金融",
+      "note": "取公报区财政范围。省年鉴收支按百万元与公报一致；评级报告另列9.43亿元与公报口径不同，市级园区边界待核。",
+      "taxRevenueWan": 63989,
+      "nonTaxRevenueWan": 26659,
+      "budgetRevenueWan": 90648,
+      "budgetExpenditureWan": 401752
+    },
+    {
+      "code": 431003,
+      "year": 2024,
+      "source": "hunan-round331-suxian-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "八、财政金融",
+      "note": "公报区财政同段四项，省年鉴收支一致，市级高新区的行政归属与财政边界待核。",
+      "taxRevenueWan": 52100,
+      "nonTaxRevenueWan": 30500,
+      "budgetRevenueWan": 82600,
+      "budgetExpenditureWan": 426100,
+      "roundingWan": 100
+    },
+    {
+      "code": 431021,
+      "year": 2024,
+      "source": "hunan-round331-guiyang-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融",
+      "note": "公报地方财政口径，地方税收占比69.55%。评级转引决算另列24.49亿元及税比71.47%，原表待核。",
+      "taxRevenueWan": 164100,
+      "nonTaxRevenueWan": 71800,
+      "budgetRevenueWan": 235900,
+      "budgetExpenditureWan": 678200,
+      "roundingWan": 100
+    },
+    {
+      "code": 431022,
+      "year": 2024,
+      "source": "hunan-round331-yizhang-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融和保险",
+      "note": "公报税收与非税合计12.14亿元，对应地方财政收入，宽口径15.98亿元另列。",
+      "taxRevenueWan": 89300,
+      "nonTaxRevenueWan": 32100,
+      "budgetRevenueWan": 121400,
+      "budgetExpenditureWan": 471500,
+      "roundingWan": 100
+    },
+    {
+      "code": 431023,
+      "year": 2024,
+      "source": "hunan-round331-yongxing-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融与保险",
+      "note": "公报明确列于地方财政收入中，同省年鉴收支一致。公报上划中央两税数与宽口径总额不勾稽，该数未用于本记录。",
+      "taxRevenueWan": 145800,
+      "nonTaxRevenueWan": 61000,
+      "budgetRevenueWan": 206800,
+      "budgetExpenditureWan": 506300,
+      "roundingWan": 100
+    },
+    {
+      "code": 431024,
+      "year": 2024,
+      "source": "hunan-round331-jiahe-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融和保险",
+      "note": "同段县级税收与非税总和等于地方财政收入；宽口径收入148173万元另列。",
+      "taxRevenueWan": 72972,
+      "nonTaxRevenueWan": 34673,
+      "budgetRevenueWan": 107645,
+      "budgetExpenditureWan": 327864
+    },
+    {
+      "code": 431025,
+      "year": 2024,
+      "source": "hunan-round331-linwu-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政和金融",
+      "note": "保留公报0.1亿元发布精度及1000万元尾差。省年鉴收入9.12亿元、支出33.03亿元，与公报同精度一致。",
+      "taxRevenueWan": 61000,
+      "nonTaxRevenueWan": 31000,
+      "budgetRevenueWan": 91000,
+      "budgetExpenditureWan": 330000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 431026,
+      "year": 2024,
+      "source": "hunan-round331-rucheng-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融，表2",
+      "note": "公报地方财政收入下明确列税收与非税，支出见表2。",
+      "taxRevenueWan": 39400,
+      "nonTaxRevenueWan": 19300,
+      "budgetRevenueWan": 58700,
+      "budgetExpenditureWan": 386100,
+      "roundingWan": 100
+    },
+    {
+      "code": 431028,
+      "year": 2024,
+      "source": "hunan-round331-anren-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政、金融与保险",
+      "note": "公报全县地方财政同段值。省年鉴一般公共预算支出42.39亿元、公报42.2亿元，保留公报配套数。",
+      "taxRevenueWan": 40000,
+      "nonTaxRevenueWan": 23000,
+      "budgetRevenueWan": 63000,
+      "budgetExpenditureWan": 422000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 431081,
+      "year": 2024,
+      "source": "hunan-round331-zixing-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政金融",
+      "note": "公报全市地方一般公共预算同段四项，收支与省年鉴一致。",
+      "taxRevenueWan": 150700,
+      "nonTaxRevenueWan": 89000,
+      "budgetRevenueWan": 239700,
+      "budgetExpenditureWan": 492300,
+      "roundingWan": 100
+    }
+  ]
+}

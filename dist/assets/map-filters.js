@@ -62,7 +62,7 @@ function nationalReport(key) {
     ${Object.hasOwn(employmentGroups,key)?`<p>${indicatorNotes[key]}</p>`:''}
     ${nationalMovers(key,meta)}
     <footer class="report-footer"><ul class="metric-sources">${sourceMarkup(source)}${growthSource}</ul>
-      <button type="button" class="utility-button" data-national-advisor="${key}">进入专题顾问</button></footer></section>`;
+      <button type="button" class="utility-button" data-national-advisor="${key}">进入顾问内阁</button></footer></section>`;
 }
 
 function nationalMovers(key,meta) {
@@ -212,7 +212,7 @@ function bindMapFilters() {
       panelBody.querySelector(focus)?.focus({preventScroll:true});
       scheduleViewHistory(true);
     }
-    if (reportRegion) selectRegion(reportRegion,true,sharedViewURL(),true);
+    if (reportRegion) selectRegion(reportRegion,true,sharedViewURL(),true,'返回地区排行');
     if (!key) return;
     openAdvisors(key==='population'?'people':'economy');
   });

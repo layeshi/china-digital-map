@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "xizang-round418-2024-jurisdiction": {
+      "url": "https://www.xizang.gov.cn/gjbs/xxgk/202510/W020251015448095751390.xlsx",
+      "publisher": "西藏自治区财政厅",
+      "title": "2024年度西藏自治区财政总决算报表"
+    },
+    "xizang-round418-2024-government_level": {
+      "url": "https://www.xizang.gov.cn/gjbs/xxgk/202510/W020251015448096964453.xlsx",
+      "publisher": "西藏自治区财政厅",
+      "title": "2024年度西藏自治区本级财政总决算报表"
+    }
+  },
+  "rows": [
+    {
+      "code": 540000,
+      "year": 2024,
+      "source": "xizang-round418-2024-jurisdiction",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收支决算总表第5行；一般公共预算收入决算明细表第5及247行；一般公共预算收支决算分级表",
+      "budgetRevenueWan": 2771948,
+      "taxRevenueWan": 1765159,
+      "nonTaxRevenueWan": 1006789,
+      "budgetExpenditureWan": 29196152,
+      "note": "分级表列自治区、地市、区县和乡镇数据，合计覆盖全区。年度据附件封面与各表表头。公开页：https://www.xizang.gov.cn/zwgk/zdxxlygk/czyjsgk/202510/t20251015_503936.html"
+    },
+    {
+      "code": 540000,
+      "year": 2024,
+      "source": "xizang-round418-2024-government_level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收支决算总表第5行；一般公共预算收入决算明细表第5及247行；一般公共预算收支决算分级表",
+      "budgetRevenueWan": 383161,
+      "taxRevenueWan": 49449,
+      "nonTaxRevenueWan": 333712,
+      "budgetExpenditureWan": 6345031,
+      "note": "与全区分级表省级栏一致。年度据附件封面与各表表头。公开页：https://www.xizang.gov.cn/zwgk/zdxxlygk/czyjsgk/202510/t20251015_503936.html"
+    }
+  ]
+}

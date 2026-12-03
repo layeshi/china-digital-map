@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "hunan-round387-guidong23": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/45924.html",
+      "title": "桂东县2023年国民经济和社会发展统计公报",
+      "publisher": "桂东县统计局，红黑统计公报库全文转载"
+    },
+    "hunan-round387-guidong24": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57333.html",
+      "title": "桂东县2024年国民经济和社会发展统计公报",
+      "publisher": "桂东县统计局，红黑统计公报库全文转载"
+    },
+    "hunan-round387-fenghuang24": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/65604.html",
+      "title": "凤凰县2024年国民经济和社会发展统计公报",
+      "publisher": "凤凰县统计局，红黑统计公报库全文转载"
+    }
+  },
+  "rows": [
+    {
+      "code": 431027,
+      "year": 2023,
+      "source": "hunan-round387-guidong23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融章节，地方一般公共预算收入或同段年度预算支出",
+      "budgetRevenueWan": 34038,
+      "note": "公报财政段。地方财政收入与较宽公共财政收入分列。"
+    },
+    {
+      "code": 431027,
+      "year": 2024,
+      "source": "hunan-round387-guidong24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融章节，地方一般公共预算收入或同段年度预算支出",
+      "budgetRevenueWan": 34238,
+      "note": "全县财政段地方收入。与湖南年鉴0.01亿元以上精度内一致，次年公报地方收入35344万元同比增长3.23%相符。"
+    },
+    {
+      "code": 433123,
+      "year": 2024,
+      "source": "hunan-round387-fenghuang24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融章节，地方一般公共预算收入或同段年度预算支出",
+      "budgetRevenueWan": 73485,
+      "note": "同份公报地方预算收入和全年支出。分项非税的分母与上划款口径冲突，税额保留缺口。",
+      "budgetExpenditureWan": 417237
+    }
+  ]
+}

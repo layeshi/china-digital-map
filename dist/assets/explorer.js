@@ -43,8 +43,8 @@ function explorerFilterMarkup({metric,min,max},index) {
 }
 
 function renderExplorer() {
-  panelBody.innerHTML = `<section class="explorer-panel" aria-label="数据探索器">
-    <div class="explorer-heading"><div><h2>数据探索器</h2><p id="explorer-scope"></p></div>
+  panelBody.innerHTML = `<section class="explorer-panel" aria-label="数据探索">
+    <div class="explorer-heading"><div><h2>数据探索</h2><p id="explorer-scope"></p></div>
       <button type="button" id="explorer-export" class="utility-button">下载 CSV</button></div>
     ${explorerModeNav()}
     <div class="explorer-axes">
@@ -448,8 +448,18 @@ function exportExplorer() {
   downloadFile(new Blob([csv],{type:'text/csv;charset=utf-8'}),`九域图志-${geographyName()}-${levelLabels[geography.level]}-探索.csv`);
 }
 
+function toggleExplorer() {
+  if (!atlas) return;
+  if (comparingActive() && !sidebar.hidden) closeSheet();
+  else {
+    explorer.mode='compare';
+    explorer.hover=null;
+    showPanel('explorer');
+  }
+}
+
 function bindExplorer() {
-  byId('open-explorer').addEventListener('click',()=>{ if (atlas) showPanel('explorer'); });
+  byId('open-explorer').addEventListener('click',toggleExplorer);
   panelBody.addEventListener('change',event=>{
     if (!comparingActive()) return;
     const {plotChannel:channel,explorerColumn:column}=event.target.dataset;
@@ -531,7 +541,9 @@ function bindExplorer() {
       updateExplorerFilterList();
       refreshExplorer();
     }
-    if (button.id==='explorer-details' && explorer.focus!=null) selectRegion(explorer.focus,true);
+    if (button.id==='explorer-details' && explorer.focus!=null) {
+      selectRegion(explorer.focus,true,sharedViewURL(),false,'返回数据探索');
+    }
   });
   panelBody.addEventListener('pointerover',event=>{
     const row=event.target.closest('[data-explorer-id]');

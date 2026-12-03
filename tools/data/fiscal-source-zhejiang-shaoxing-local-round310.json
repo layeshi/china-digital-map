@@ -1,0 +1,87 @@
+{
+  "sources": {
+    "zhejiang-round310-shangyu": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2328/site/attach/0/23479196dcee42dda93d073a26fe31e2.pdf",
+      "publisher": "绍兴市上虞区财政局",
+      "title": "关于绍兴市上虞区2024年预算执行情况与2025年预算草案的报告"
+    },
+    "zhejiang-round310-zhuji": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2745/site/attach/0/35c8158abf974e55820d11ddfb5f43a8.pdf",
+      "publisher": "诸暨市财政局",
+      "title": "诸暨市2024年财政决算附表"
+    },
+    "zhejiang-round310-shengzhou": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3063/site/attach/0/aa7ec719e505422c8f1cbb88ccdd8ff7.pdf",
+      "publisher": "嵊州市财政局",
+      "title": "嵊州市2024年一般公共预算执行情况及2025年一般公共预算"
+    }
+  },
+  "rows": [
+    {
+      "code": 330604,
+      "year": 2024,
+      "source": "zhejiang-round310-shangyu",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "第一部分第（一）、（三）项，PDF第2、4页",
+      "note": "采用同一报告的区财政全年执行，原文精度0.01亿元。报告列杭州湾经开区在区内债券安排，园区税收归属待财政决算分表核对。",
+      "roundingWan": 100,
+      "taxRevenueWan": 758200,
+      "nonTaxRevenueWan": 222100,
+      "budgetRevenueWan": 980300,
+      "budgetExpenditureWan": 1224100
+    },
+    {
+      "code": 330681,
+      "year": 2023,
+      "source": "zhejiang-round310-zhuji",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表1、2的2023年决算数列，PDF第1–2页",
+      "note": "同一全市决算报表的上年决算列。",
+      "taxRevenueWan": 708623,
+      "nonTaxRevenueWan": 263410,
+      "budgetRevenueWan": 972033,
+      "budgetExpenditureWan": 1261958
+    },
+    {
+      "code": 330681,
+      "year": 2024,
+      "source": "zhejiang-round310-zhuji",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附表1、2的2024年决算数列，PDF第1–2页",
+      "note": "同一全市决算报表的当年决算列。附表3本级功能支出合计与全市表相同。",
+      "taxRevenueWan": 738209,
+      "nonTaxRevenueWan": 261801,
+      "budgetRevenueWan": 1000010,
+      "budgetExpenditureWan": 1315960
+    },
+    {
+      "code": 330683,
+      "year": 2023,
+      "source": "zhejiang-round310-shengzhou",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2024年一般公共预算收入、支出执行情况表，上年实绩列，PDF第9–10页",
+      "note": "同一全市全年执行报表的2023年实绩列。",
+      "taxRevenueWan": 364065,
+      "nonTaxRevenueWan": 144056,
+      "budgetRevenueWan": 508121,
+      "budgetExpenditureWan": 925164
+    },
+    {
+      "code": 330683,
+      "year": 2024,
+      "source": "zhejiang-round310-shengzhou",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2024年一般公共预算收入、支出执行情况表，完成数列，PDF第9–10页",
+      "note": "报告明确全市，收录2024年全年执行数。2025年预算列为计划。",
+      "taxRevenueWan": 377561,
+      "nonTaxRevenueWan": 145160,
+      "budgetRevenueWan": 522721,
+      "budgetExpenditureWan": 1014175
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "zhejiang-round338-qingyuan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/65393.html",
+      "publisher": "庆元县统计局",
+      "title": "2024年庆元县国民经济和社会发展统计公报（全文转录）"
+    },
+    "zhejiang-round338-longquan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/58083.html",
+      "publisher": "龙泉市统计局",
+      "title": "2024年龙泉市国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 331126,
+      "year": 2024,
+      "source": "zhejiang-round338-qingyuan-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融部分，一般公共预算年度收支段",
+      "note": "公报为全县财政同段，另一份全文一致。市财政局全县收支汇编按0.1亿元精度列7.1亿元、47.3亿元；支出两版本存在0.05亿元的舍入边界。非税为公报差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 57500,
+      "nonTaxRevenueWan": 13100,
+      "budgetRevenueWan": 70600,
+      "budgetExpenditureWan": 473500
+    },
+    {
+      "code": 331181,
+      "year": 2024,
+      "source": "zhejiang-round338-longquan-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融部分，一般公共预算年度收支段",
+      "note": "公报为全市财政同段，收支与市财政局分县汇编同额。税额按0.1亿元原发布精度记录；非税为公报差额。",
+      "roundingWan": 1000,
+      "taxRevenueWan": 103000,
+      "nonTaxRevenueWan": 35000,
+      "budgetRevenueWan": 138000,
+      "budgetExpenditureWan": 672000
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "sources": {
+    "sichuan-round397-huidong": {
+      "url": "https://www.scfzg.cn/scfzg/book/5ecf1be359c74ebb8d04eb518c2402e3/119.pdf",
+      "publisher": "会东县财政局供稿，四川省数字方志馆公开",
+      "title": "会东年鉴（2025）·财政"
+    },
+    "sichuan-round397-ningnan": {
+      "url": "https://www.scfzg.cn/scfzg/book/794995c12cf04339979c739cf27c13d1/143.pdf",
+      "publisher": "宁南县财政局供稿，四川省数字方志馆公开",
+      "title": "宁南年鉴（2025）·财政"
+    },
+    "sichuan-round397-yuexi": {
+      "url": "https://www.scfzg.cn/scfzg/book/43e3cd804b9847e4aca94b24f74058ad/94.pdf",
+      "publisher": "越西县财政局供稿，四川省数字方志馆公开",
+      "title": "越西年鉴（2025）·财政"
+    },
+    "sichuan-round397-meigu23": {
+      "url": "https://www.scfzg.cn/scfzg/book/c4b2bf9f9ab043b9af726837d2432377/82.pdf",
+      "publisher": "美姑县财政局供稿，四川省数字方志馆公开",
+      "title": "美姑年鉴（2024）·财政"
+    },
+    "sichuan-round397-liangshan24": {
+      "url": "https://www.lsz.gov.cn/ztzl/rdzt/lszyjsgk/zbjyjs/zbjjs/202509/t20250926_2888313.html",
+      "publisher": "凉山州财政局",
+      "title": "凉山州2024年度财政决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 513426,
+      "year": 2024,
+      "source": "sichuan-round397-huidong",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "印刷第108页（分章PDF第1页），“财政收支”",
+      "budgetRevenueWan": 145089,
+      "taxRevenueWan": 113977,
+      "nonTaxRevenueWan": 31112,
+      "budgetExpenditureWan": 389318,
+      "note": "全县地方预算全年收支，收支合计与州财政局提供的年鉴附录数据一致。本条税额比统计公报精度高。"
+    },
+    {
+      "code": 513427,
+      "year": 2024,
+      "source": "sichuan-round397-ningnan",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "印刷第226页（分章PDF第2页），“财政收入”“财政支出”及县财政支出统计表",
+      "budgetRevenueWan": 72233,
+      "taxRevenueWan": 50146,
+      "nonTaxRevenueWan": 22087,
+      "budgetExpenditureWan": 234902,
+      "note": "全县地方预算全年收支，收入和支出同州财政局提供的州年鉴附录数据。"
+    },
+    {
+      "code": 513434,
+      "year": 2024,
+      "source": "sichuan-round397-yuexi",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "分章PDF第1页，“财政收支”",
+      "budgetRevenueWan": 40016,
+      "taxRevenueWan": 19688,
+      "nonTaxRevenueWan": 20328,
+      "budgetExpenditureWan": 371512,
+      "note": "采用县财政章可闭合的四项数值。统计公报和州年鉴附录的收入合计高1万元，税收与公报相同。"
+    },
+    {
+      "code": 513436,
+      "year": 2023,
+      "source": "sichuan-round397-meigu23",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "印刷第96页（分章PDF第1页），“财政收支预算执行情况”",
+      "budgetRevenueWan": 15317,
+      "taxRevenueWan": 7655,
+      "nonTaxRevenueWan": 7662,
+      "budgetExpenditureWan": 353000,
+      "roundingWan": 1000,
+      "note": "全县全年执行。预算收入、税收和非税原文为万元，支出原文为35.3亿元。"
+    },
+    {
+      "code": 513436,
+      "year": 2024,
+      "source": "sichuan-round397-liangshan24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "附件2、3、5、7（各PDF第1页）；附件12第6页县市名单；《凉山年鉴2025》统计附录第585页核对美姑收支",
+      "budgetRevenueWan": 23034,
+      "taxRevenueWan": 11250,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "budgetExpenditureWan": 369781,
+      "roundingWan": 10,
+      "note": "约数。全州税收1333307万元扣除州本级200639万元及其余16县市1121416万元，余11252万元。会理部分资料的税额相差1万元，保留十万元精度。以同样方法核收入和支出，余额23035和369780万元，分别与州财政局提供的美姑直列数23034和369781万元仅差1万元，采用直列收支。非税由同范围直列收入减税收约数。待县决算直接确认税额。"
+    }
+  ]
+}

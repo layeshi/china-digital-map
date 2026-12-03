@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "hunan-round443-guidong-2023": {
+      "url": "http://222.240.193.190/2024tjnj/zk/html/22-14-1.xls",
+      "publisher": "湖南省统计局、国家统计局湖南调查总队",
+      "title": "《湖南统计年鉴2024》表22-14地方财政收入与支出（2023年）续表"
+    },
+    "hunan-round443-guidong-2024": {
+      "url": "http://222.240.193.190/2025tjnj/zk/html/22-12.xls",
+      "publisher": "湖南省统计局、国家统计局湖南调查总队",
+      "title": "《湖南统计年鉴2025》表22-12地方财政收入与支出（2024年）"
+    },
+    "hunan-round443-chenzhou-2023": {
+      "url": "http://222.240.193.190/2024tjnj/zk/html/21-13.xls",
+      "publisher": "湖南省统计局、国家统计局湖南调查总队",
+      "title": "《湖南统计年鉴2024》表21-13地方财政收入情况（2023年）"
+    },
+    "hunan-round443-chenzhou-2024": {
+      "url": "http://222.240.193.190/2025tjnj/zk/html/21-12.xls",
+      "publisher": "湖南省统计局、国家统计局湖南调查总队",
+      "title": "《湖南统计年鉴2025》表21-12地方财政收入情况（2024年）"
+    }
+  },
+  "rows": [
+    {
+      "code": 431027,
+      "year": 2023,
+      "source": "hunan-round443-guidong-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表22-14续表，第34行C—D列",
+      "budgetRevenueWan": 34038,
+      "budgetExpenditureWan": 220192,
+      "note": "取全县地方一般公共预算收入和支出，原表精度为0.0001亿元。"
+    },
+    {
+      "code": 431027,
+      "year": 2024,
+      "source": "hunan-round443-guidong-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表22-12，第34行K—L列",
+      "budgetRevenueWan": 34238,
+      "budgetExpenditureWan": 200557,
+      "note": "取全县收支的万元精度原表值。该表未列税收、非税，县税额仍待收入原表。"
+    },
+    {
+      "code": 431000,
+      "year": 2023,
+      "source": "hunan-round443-chenzhou-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表21-13第22行C、D、H列及表21-14第22行C列",
+      "budgetRevenueWan": 1880269,
+      "taxRevenueWan": 1305434,
+      "nonTaxRevenueWan": 574835,
+      "budgetExpenditureWan": 5608157,
+      "note": "全市同范围年鉴原数。支出原表：http://222.240.193.190/2024tjnj/zk/html/21-14.xls"
+    },
+    {
+      "code": 431000,
+      "year": 2024,
+      "source": "hunan-round443-chenzhou-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表21-12第22行C、D、H列及表21-13第22行C列",
+      "budgetRevenueWan": 1933700,
+      "taxRevenueWan": 1299400,
+      "nonTaxRevenueWan": 634400,
+      "budgetExpenditureWan": 5813000,
+      "roundingWan": 100,
+      "note": "全市同批年鉴原表，水平尾差100万元。支出工作簿与市公报580.44亿元有差异。支出原表：http://222.240.193.190/2025tjnj/zk/html/21-13.xls"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "hebei-round341-luanping-2023-final": {
+      "title": "滦平县2023年县本级决算和全县总决算",
+      "publisher": "滦平县人民政府、滦平县财政局",
+      "url": "https://www.lpx.gov.cn/content/60534.html"
+    },
+    "hebei-round341-luanping-2024-final": {
+      "title": "滦平县2024年县本级决算和全县总决算",
+      "publisher": "滦平县人民政府、滦平县财政局",
+      "url": "https://www.lpx.gov.cn/content/64599.html"
+    },
+    "hebei-round341-luanping-2025-final": {
+      "title": "滦平县2025年县本级决算和全县总决算",
+      "publisher": "滦平县人民政府、滦平县财政局",
+      "url": "https://www.lpx.gov.cn/content/69270.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 130824,
+      "year": 2023,
+      "source": "hebei-round341-luanping-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全县总决算附表§1、§2，PDF第5—7页",
+      "note": "全县总决算收入与县本级相同，县本级支出293716万元，分列。",
+      "taxRevenueWan": 81487,
+      "nonTaxRevenueWan": 69128,
+      "budgetRevenueWan": 150615,
+      "budgetExpenditureWan": 324548
+    },
+    {
+      "code": 130824,
+      "year": 2023,
+      "source": "hebei-round341-luanping-2023-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算报告第一部分（一），PDF第1页",
+      "note": "报告单列县本级。全县支出324548万元，其中县对下级补助单列。",
+      "taxRevenueWan": 81487,
+      "nonTaxRevenueWan": 69128,
+      "budgetRevenueWan": 150615,
+      "budgetExpenditureWan": 293716
+    },
+    {
+      "code": 130824,
+      "year": 2024,
+      "source": "hebei-round341-luanping-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全县总决算附表§1、§2，PDF第5—7页",
+      "note": "全县财政决算附表与河北统计年鉴的区县行同额。报告正文称县本级支出374516万元，与全县总决算附表同一金额。政府工作报告25.3亿元为宽口径税收。",
+      "taxRevenueWan": 99044,
+      "nonTaxRevenueWan": 59082,
+      "budgetRevenueWan": 158126,
+      "budgetExpenditureWan": 374516
+    },
+    {
+      "code": 130824,
+      "year": 2025,
+      "source": "hebei-round341-luanping-2025-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全县总决算附表§1、§2，PDF第5—7页，§3复核支出合计",
+      "note": "全县财政决算附表与报告收支同额，正文称县本级支出。§2调整预算数印录与§3不一致，取所列决算数。",
+      "taxRevenueWan": 86298,
+      "nonTaxRevenueWan": 48919,
+      "budgetRevenueWan": 135217,
+      "budgetExpenditureWan": 389212
+    }
+  ]
+}

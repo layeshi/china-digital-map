@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "xizang-round381-jiali-2023": {
+      "url": "http://www.xzjial.gov.cn/zwgk_4357/202609/t20260923_5695515.html",
+      "publisher": "嘉黎县财政局",
+      "title": "嘉黎县2023年总决算公开"
+    },
+    "xizang-round381-jiali-2025": {
+      "url": "http://www.xzjial.gov.cn/zwgk_4357/202609/t20260923_5695517.html",
+      "publisher": "嘉黎县财政局",
+      "title": "嘉黎县2025年总决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 540621,
+      "year": 2023,
+      "source": "xizang-round381-jiali-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《嘉黎县2023年一般公共预算收支决算情况表》收入第6—8行、支出第6行决算列；补充本级决算报告第一部分",
+      "budgetRevenueWan": 7089.25,
+      "taxRevenueWan": 5645.86,
+      "nonTaxRevenueWan": 1443.39,
+      "budgetExpenditureWan": 178854.32,
+      "note": "直接采用2023年本级政府决算的绝对额。正文税收同比增额与原表相差0.06万元，不影响本年四项金额。"
+    },
+    {
+      "code": 540621,
+      "year": 2024,
+      "source": "xizang-round381-jiali-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《嘉黎县2025年一般公共预算收支决算情况表》2024年决算数列 B5—B7、J5",
+      "budgetRevenueWan": 8510.74,
+      "taxRevenueWan": 4790.96,
+      "nonTaxRevenueWan": 3719.78,
+      "budgetExpenditureWan": 242009.31,
+      "note": "次年县政府总决算附件明确列2024年决算数。税额等于次年6204.59万元减同比增额1413.63万元。全年执行报告（县2025年政府预算附件）的一般公共预算收入、非税和支出均同额，收入为县本级入库数，支出按全县。"
+    },
+    {
+      "code": 540621,
+      "year": 2025,
+      "source": "xizang-round381-jiali-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《嘉黎县2025年一般公共预算收支决算情况表》2025年决算数列 E5—E7、M5；总决算表 L01、L02",
+      "budgetRevenueWan": 9555.06,
+      "taxRevenueWan": 6204.59,
+      "nonTaxRevenueWan": 3350.47,
+      "budgetExpenditureWan": 245366.82,
+      "note": "四项与政府决算报告第一部分全县实绩同额。总决算工作簿列整数万元，附件收支表保留0.01万元。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "xizang-round385-nierong-2023": {
+      "url": "http://www.xznr.gov.cn/zwxw_2041/202501/t20250115_5157481.html",
+      "publisher": "聂荣县财政局",
+      "title": "2023年聂荣县本级决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 540623,
+      "year": 2023,
+      "source": "xizang-round385-nierong-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2023年聂荣县本级决算报告》PDF第2页，第一部分（一）",
+      "budgetRevenueWan": 2772.39,
+      "taxRevenueWan": 955.57,
+      "nonTaxRevenueWan": 1816.82,
+      "budgetExpenditureWan": 166941.9,
+      "note": "县本级财政决算扫描原版直接列示。与2024年公开预算所附2023年全年执行报告第2页四项一致。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "zhejiang-round315-chunan-2024": {
+      "url": "https://www.qdhnews.com.cn/news/content/2025-03/28/content_9783654.html",
+      "publisher": "淳安县统计部门公报，千岛湖新闻网刊发",
+      "title": "淳安县2024年国民经济和社会发展统计公报"
+    },
+    "zhejiang-round315-chunan-2025": {
+      "url": "https://www.qdhnews.com.cn/news/content/2026-06/03/content_9902950.html",
+      "publisher": "淳安县统计部门公报，千岛湖新闻网刊发",
+      "title": "淳安县2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 330127,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "zhejiang-round315-chunan-2024",
+      "locator": "七、财政金融，财政收支",
+      "note": "同一财政收支段的全县全年数据，精度0.01亿元。非税收入为同段一般公共预算收入与税额的差额。",
+      "taxRevenueWan": 226400,
+      "nonTaxRevenueWan": 55700,
+      "budgetRevenueWan": 282100,
+      "budgetExpenditureWan": 912600,
+      "roundingWan": 100
+    },
+    {
+      "code": 330127,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "zhejiang-round315-chunan-2025",
+      "locator": "财政金融，财政收支",
+      "note": "同一财政收支段的全县全年数据，精度0.01亿元。非税收入为公报直列。",
+      "taxRevenueWan": 257200,
+      "nonTaxRevenueWan": 60500,
+      "budgetRevenueWan": 317700,
+      "budgetExpenditureWan": 975400,
+      "roundingWan": 100
+    }
+  ]
+}

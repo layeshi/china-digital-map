@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "xizang-round421-2023-jurisdiction": {
+      "url": "https://www.xizang.gov.cn/gjbs/xxgk/202408/W020240819687772780889.xls",
+      "publisher": "西藏自治区财政厅",
+      "title": "西藏自治区2023年度财政总决算报表"
+    },
+    "xizang-round421-2023-government_level": {
+      "url": "https://www.xizang.gov.cn/gjbs/xxgk/202408/W020240819687773227525.xls",
+      "publisher": "西藏自治区财政厅",
+      "title": "西藏自治区本级2023年度财政总决算报表"
+    }
+  },
+  "rows": [
+    {
+      "code": 540000,
+      "year": 2023,
+      "source": "xizang-round421-2023-jurisdiction",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一般公共预算收支总表第5行；一般公共预算收入决算明细表第5、251、676行；第8张工作表第5、21、40行决算数",
+      "budgetRevenueWan": 2366203,
+      "taxRevenueWan": 1565054,
+      "nonTaxRevenueWan": 801149,
+      "budgetExpenditureWan": 28090155,
+      "note": "全区决算。统计公报全区年度收支和税收与本表在原公布精度内相符。公开页：https://www.xizang.gov.cn/gjbs/xxgk/202408/t20240819_430898.html"
+    },
+    {
+      "code": 540000,
+      "year": 2023,
+      "source": "xizang-round421-2023-government_level",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "一般公共预算收支总表第5行；一般公共预算收入决算明细表第5、251、676行；第8张工作表第5、21、40行决算数",
+      "budgetRevenueWan": 298622,
+      "taxRevenueWan": 26971,
+      "nonTaxRevenueWan": 271651,
+      "budgetExpenditureWan": 7466633,
+      "note": "自治区本级决算数。第8张工作表的决算数列复核四项一致。公开页：https://www.xizang.gov.cn/gjbs/xxgk/202408/t20240819_430898.html"
+    }
+  ]
+}

@@ -857,11 +857,14 @@ function updateLegend() {
     ${layer==='freightRoads'?'<button id="freight-road-show-panel" type="button">路段与来源</button>':''}
     ${isPublicServiceLayer(layer)?`<button id="public-service-show-panel" type="button">${statisticFamilyTab()}</button>`:''}
     ${isKnowledgeLayer(layer)?'<button id="knowledge-show-panel" type="button">科教文化</button>':''}
-    ${isEnergyLayer(layer)?'<button id="energy-show-panel" type="button">电力专题</button>':''}
+    ${isEnergyLayer(layer)?'<button id="energy-show-panel" type="button">能源专题</button>':''}
     ${layer==='climate'?'<button id="climate-show-panel" type="button">城市与月份</button>':''}
     ${isImpactLayer(layer)?'<button id="impact-show-panel" type="button">灾损与案例</button>':''}
     ${isHazardLayer()?'<button id="history-show-panel" type="button">筛选与详情</button>':''}
-    ${layer==='hex'?`<button type="button" id="hex-metric-toggle">${hexView.metric==='elevation'?'查看人口估计':'查看平均海拔'}</button>`:''}
+    ${layer==='hex'?`<div class="legend-mode-switch" role="group" aria-label="六角格模式">
+      ${Object.entries({elevation:'海拔',population:'人口',crop:'作物'}).map(([metric,label])=>
+        `<button type="button" data-hex-metric="${metric}" aria-pressed="${hexView.metric===metric}">${label}</button>`).join('')}
+    </div>`:''}
     ${layer==='hex'&&hexView.metric==='crop'?'<button type="button" id="crop-show-picker">选择作物与指标</button>':''}
     ${layer==='mining'&&mining.error?'<button type="button" id="retry-mining">重试</button>':''}
     ${legendFiltered()&&spec?`<button type="button" data-band-reset>清除区间</button>`:''}</div>
@@ -952,10 +955,25 @@ function setLayer(next,{render=true}={}) {
   byId('themes').classList.toggle('theme-active',layer==='freightRoads'||layer==='surfaceWater'||layer==='railLink'||layer==='airRoutes'||layer==='mining'||layer==='cityIndustry'||isUrbanLayer()||isPublicServiceLayer(layer)||isKnowledgeLayer(layer)||isEnergyLayer(layer)||layer==='climate'||isImpactLayer(layer)||isHazardLayer()||(layer==='hex'&&hexView.metric==='crop')||Boolean(indicatorSpecs[layer] && !['population','economy'].includes(layer)));
   updateLegend();
   if (render) renderPanel();
+  else syncTopbarPanelButtons();
   queueDraw();
+}
+function syncTopbarPanelButtons() {
+  byId('open-explorer')?.setAttribute('aria-pressed',String(comparingActive() && !sidebar.hidden));
+  const buttons = document.querySelectorAll('.indicators [data-national]');
+  const ranking = !sidebar.hidden && panelMode==='ranking';
+  let metricPressed = false;
+  for (const button of buttons) {
+    const pressed = ranking && button.dataset.national===geography.rankingLayer;
+    button.setAttribute('aria-pressed',String(pressed));
+    metricPressed ||= pressed;
+  }
+  byId('region-overview').setAttribute('aria-pressed',
+    String(ranking && !metricPressed && geography.level==='province' && !geography.parent));
 }
 function closeSheet() {
   if (!sidebar.classList.contains('is-open')) return;
+  const restoreLayer=cityViewState.active?cityViewState.previousLayer:null;
   if (cityViewState.active) {
     setCityView(null);
     panelMode='details';
@@ -966,6 +984,8 @@ function closeSheet() {
   sidebar.hidden = true;
   centerOnResize = true;
   syncAdvisorPanel();
+  if (restoreLayer && layer==='terrain') setLayer(restoreLayer,{render:false});
+  syncTopbarPanelButtons();
   resize();
   queueDraw();
 }
@@ -994,6 +1014,7 @@ function showPanel(mode,open = true,{syncAdvisor=false}={}) {
 }
 function renderPanel() {
   if (!atlas) return;
+  syncTopbarPanelButtons();
   panelBody.scrollTop = 0;
   const regionRequest = syncRegionView();
   if (regionRequest && (panelMode==='details' || panelMode==='cityView' || panelMode==='ranking' || comparingActive())) {
@@ -1065,12 +1086,6 @@ function chooseSearch(index) {
   search.blur();
   if (!item) return;
   search.value = '';
-  if (layer==='railLink' && focusRailCity(item.id,true)) return;
-  if (layer==='cityIndustry' && openIndustryCity(cityIndustries.places.find(city=>city.region.id===Number(item.id)),true)) return;
-  if (isPublicServiceLayer(layer) && openPublicServiceRegion(getRegion(item.id),true)) return;
-  if (isKnowledgeLayer(layer) && layer!=='knowledgeSites' && openKnowledgeProvince(getRegion(item.id),true)) return;
-  if (isEnergyLayer(layer) && layer!=='powerPlants' && openEnergyProvince(getRegion(item.id),true)) return;
-  if (layer==='climate' && openClimateCity(climate.points.find(city=>city.id===Number(item.id)),true)) return;
   selectRegion(item.id,true);
 }
 
@@ -1253,7 +1268,8 @@ map.addEventListener('pointermove',event => {
 function pickMapAt(point) {
   const bubble=hitAdvisorGDPBubble(point);
   if (bubble) {
-    selectRegion(bubble.region.id,true,sharedViewURL());
+    markAdvisorMapOverride();
+    selectRegion(bubble.region.id,true,sharedViewURL(),false,'返回顾问内阁');
     return;
   }
   const air=hitAirRoute(point);
@@ -1498,9 +1514,14 @@ document.addEventListener('keydown',event => {
     return;
   }
   if (dialog || typing || event.altKey || event.ctrlKey || event.metaKey) return;
-  if (key==='a' && !event.shiftKey) {
+  if (key==='c' && !event.shiftKey) {
     event.preventDefault();
     if (!event.repeat) { stopKeyboardPan(); toggleAdvisors(); }
+    return;
+  }
+  if (key==='e' && !event.shiftKey) {
+    event.preventDefault();
+    if (!event.repeat) { stopKeyboardPan(); toggleExplorer(); }
     return;
   }
   if (Object.hasOwn(panDirections,key)) {
@@ -1555,10 +1576,12 @@ byId('home').addEventListener('click',resetNational);
 byId('fit').addEventListener('click',resetNational);
 byId('zoom-in').addEventListener('click',() => zoom(1.4));
 byId('legend').addEventListener('click',event=>{
-  if (event.target.closest('#hex-metric-toggle')) {
-    setHexMetric(hexView.metric==='elevation'?'population':'elevation');
-    byId('hex-metric-toggle')?.focus({preventScroll:true});
-  }
+  const metric=event.target.closest('[data-hex-metric]')?.dataset.hexMetric;
+  if (!metric || hexView.metric===metric) return;
+  markAdvisorMapOverride();
+  setHexMetric(metric);
+  byId('themes').classList.toggle('theme-active',metric==='crop');
+  byId('legend').querySelector(`[data-hex-metric="${metric}"]`)?.focus({preventScroll:true});
 });
 byId('zoom-out').addEventListener('click',() => zoom(1/1.4));
 byId('close-sheet').addEventListener('click',closeSheet);
@@ -1572,7 +1595,19 @@ document.querySelectorAll('[data-layer]').forEach(button => {
   });
 });
 document.querySelectorAll('[data-panel]').forEach(button => {
-  button.addEventListener('click',() => { if (atlas) showPanel(button.dataset.panel); });
+  button.addEventListener('click',() => {
+    if (!atlas) return;
+    if (button.dataset.panel==='explorer' && !advisorCouncilVisible()) explorer.mode='compare';
+    showPanel(button.dataset.panel);
+  });
+});
+document.addEventListener('click',event => {
+  const dialog=event.target;
+  if (dialog?.tagName!=='DIALOG' || !dialog.open || dialog.id==='objects-dialog') return;
+  const rect=dialog.getBoundingClientRect();
+  if (event.clientX<rect.left || event.clientX>rect.right || event.clientY<rect.top || event.clientY>rect.bottom) {
+    dialog.close();
+  }
 });
 byId('toggle-cities').addEventListener('click',event => {
   citiesOn = !citiesOn;
@@ -1582,8 +1617,17 @@ byId('toggle-cities').addEventListener('click',event => {
 });
 byId('region-overview').addEventListener('click',() => {
   if (!atlas) return;
-  resetNational();
-  geography.rankingLayer='population';
+  markAdvisorMapOverride();
+  geography.level='province';
+  geography.parent=null;
+  selected=null;
+  cityArchive.previous=null;
+  cityArchive.returnView=null;
+  cityArchive.returnLabel=null;
+  refreshActiveRegions();
+  fit();
+  if (!indicatorSpecs[layer] || isTransportPointLayer()) setLayer('population',{render:false});
+  geography.rankingLayer=layer;
   reportState.scope='province';
   reportState.mode='size';
   showPanel('ranking');
@@ -1593,6 +1637,12 @@ byId('mobile-ranking').addEventListener('click',() => { if (atlas) showPanel('ra
 document.querySelectorAll('[data-national]').forEach(button=>button.addEventListener('click',()=>{
   if (!atlas) return;
   markAdvisorMapOverride();
+  if (geography.parent || geography.level==='county') {
+    geography.parent=null;
+    if (geography.level==='county') geography.level='province';
+    refreshActiveRegions();
+    fit();
+  }
   setLayer(button.dataset.national);
   showPanel('ranking');
 }));

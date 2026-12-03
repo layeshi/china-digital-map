@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "xizang-round383-gg23": {
+      "url": "http://www.xzgg.gov.cn/zwgk_4147/202410/t20241014_5083357.html",
+      "publisher": "贡嘎县财政局",
+      "title": "2023年贡嘎县总决算公开"
+    },
+    "xizang-round383-gg24": {
+      "url": "http://www.xzgg.gov.cn/zwgk_4147/202510/t20251014_5410511.html",
+      "publisher": "贡嘎县财政局",
+      "title": "贡嘎县政府2024年总决算公开"
+    },
+    "xizang-round383-lz24": {
+      "url": "http://www.xzluoz.gov.cn/zwgk/202510/t20251013_5408954.html",
+      "publisher": "洛扎县财政局",
+      "title": "洛扎县2024年决算报告"
+    },
+    "xizang-round383-lz25": {
+      "url": "http://www.xzluoz.gov.cn/zwgk/202610/t20261005_5701655.html",
+      "publisher": "洛扎县财政局",
+      "title": "2025年洛扎县本级总决算公开报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540522,
+      "year": 2023,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round383-gg23",
+      "locator": "政府决算报告第一部分和总决算工作簿 L01、L02 决算数",
+      "note": "同范围四项与次年决算报告上年比较值同额。",
+      "budgetRevenueWan": 11495,
+      "taxRevenueWan": 8969,
+      "nonTaxRevenueWan": 2526,
+      "budgetExpenditureWan": 168698
+    },
+    {
+      "code": 540522,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xizang-round383-gg24",
+      "locator": "政府财政总决算报告第一部分及工作簿录入01、02表决算数",
+      "note": "县财政总决算同年度表和报告四项一致。2025年预算调整的税收是截至12月11日执行。",
+      "budgetRevenueWan": 12464,
+      "taxRevenueWan": 7814,
+      "nonTaxRevenueWan": 4650,
+      "budgetExpenditureWan": 189537
+    },
+    {
+      "code": 540527,
+      "year": 2024,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round383-lz24",
+      "locator": "县本级财政决算报告第一部分（一），及收入工作簿附件1录入01表，决算数",
+      "note": "按县本级地方一般公共预算。政府工作报告另有更宽税收口径。正文2023年税、非税比较推得收入与地方收入同比不一致，2023年待核。",
+      "budgetRevenueWan": 4377,
+      "taxRevenueWan": 2441,
+      "nonTaxRevenueWan": 1936,
+      "budgetExpenditureWan": 160321
+    },
+    {
+      "code": 540527,
+      "year": 2025,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round383-lz25",
+      "locator": "政府公开附件名为.docx的原工作簿，工作表附件1 C5、C6、C353，附件2 D5",
+      "note": "公告第一附件虽有Word扩展名，文件签名和工作表确认为Excel工作簿；第二附件返回空文件。采用第一附件内同年度县本级决算。",
+      "budgetRevenueWan": 6464,
+      "taxRevenueWan": 2989,
+      "nonTaxRevenueWan": 3475,
+      "budgetExpenditureWan": 191378
+    }
+  ]
+}

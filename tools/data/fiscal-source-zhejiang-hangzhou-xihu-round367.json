@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "zhejiang-round367-hangzhou-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web149/site/attach/0/22d597e448ef42f3912db9c80b730f3c.pdf#page=119",
+      "publisher": "杭州市财政局",
+      "title": "关于杭州市及市本级2024年预算执行情况和2025年预算草案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 330106,
+      "year": 2024,
+      "source": "zhejiang-round367-hangzhou-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "市政府全年执行报告附表一、附表三-1、附表九-1（PDF第119、123、152页），全市、市本级、名胜区三项执行数",
+      "budgetRevenueWan": 2256000,
+      "taxRevenueWan": 2037400,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "nonTaxRevenueWan": 218600,
+      "budgetExpenditureWan": 1913000,
+      "roundingWan": 1000,
+      "note": "从全市税收22833200万元扣市本级2803298万元、西湖风景名胜区85452万元、其余12区县市17907027万元，得西湖区财政2037423万元，按公开精度记约2037400万元，税额保守误差约200万元。相同分级的一般公共预算收入差额2256006万元，与西湖区公报225.60亿元相差6万元。预算收支取同份区公报财政金融段（https://tjgb.hongheiku.com/xjtjgb/xj2020/62569.html），支出精度0.1亿元。非税为区级同口径差额。西湖风景名胜区单列，区级税额原表待核。"
+    }
+  ]
+}

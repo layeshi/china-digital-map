@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "sichuan-round352-liangshan-statistics-2025": {
+      "url": "https://tjj.lsz.gov.cn/sjfb/lsydsj/2025nn/202603/t20260310_2952726.html",
+      "publisher": "凉山州统计局、凉山州财政局",
+      "title": "凉山统计月报2025年1—12月"
+    }
+  },
+  "rows": [
+    {
+      "code": 513422,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第400行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。木里原表收入10.38亿元、支出32.6亿元，保留原精度。",
+      "budgetRevenueWan": 103800,
+      "budgetExpenditureWan": 326000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 513424,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第402行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。德昌同年县公报金额一致。",
+      "budgetRevenueWan": 71042,
+      "budgetExpenditureWan": 230236
+    },
+    {
+      "code": 513428,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第405行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。",
+      "budgetRevenueWan": 26888,
+      "budgetExpenditureWan": 308694
+    },
+    {
+      "code": 513430,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第407行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。",
+      "budgetRevenueWan": 42029,
+      "budgetExpenditureWan": 319684
+    },
+    {
+      "code": 513431,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第408行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。昭觉县公报同精度相符。",
+      "budgetRevenueWan": 31278,
+      "budgetExpenditureWan": 419546
+    },
+    {
+      "code": 513433,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第410行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。冕宁县公报两个地方一般公共预算金额一致，另列财政总收入疑有排版问题。",
+      "budgetRevenueWan": 121522,
+      "budgetExpenditureWan": 336317
+    },
+    {
+      "code": 513436,
+      "year": 2025,
+      "source": "sichuan-round352-liangshan-statistics-2025",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "全年月报附件表8第413行，B、D列，县级全年累计",
+      "note": "州财政局提供的县级一般公共预算全年收支，表中无分县税收小计。美姑县公报收入28946万元，比州表少3万元。支出绝对数相同，公报所列支出同比25.9%与州表6.6%不一致。采用州表绝对数。",
+      "budgetRevenueWan": 28949,
+      "budgetExpenditureWan": 394185
+    }
+  ]
+}

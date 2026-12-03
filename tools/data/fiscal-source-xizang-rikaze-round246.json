@@ -152,10 +152,10 @@
       "source": "xizang-round246-rikaze24-settlement",
       "scope": "government_level",
       "status": "final",
-      "locator": "表一《万元财力口径表》定结县列第4行本级收入、第64行本级支出",
-      "note": "市对县年终决算结算表的县级收支，仅核到总额，税收和非税留空。",
-      "budgetRevenueWan": 2813,
-      "budgetExpenditureWan": 132687
+      "locator": "表一《单位元财力口径表》定结县列Q4、Q64，原值以元计",
+      "note": "市县年终决算结算表的县本级收支，原值由元换算为万元。税收、非税未分项。",
+      "budgetRevenueWan": 2813.562924,
+      "budgetExpenditureWan": 132686.775463
     },
     {
       "code": 540232,
@@ -202,10 +202,10 @@
       "source": "xizang-round246-rikaze24-settlement",
       "scope": "government_level",
       "status": "final",
-      "locator": "表一《万元财力口径表》亚东县列第4行本级收入、第64行本级支出",
-      "note": "市对县年终决算结算表的县级收支，仅核到总额，税收和非税留空。",
-      "budgetRevenueWan": 11698,
-      "budgetExpenditureWan": 206655
+      "locator": "表一《单位元财力口径表》亚东县列S4、S64，原值以元计",
+      "note": "市县年终决算结算表的县本级收支，原值由元换算为万元。税收、非税未分项。",
+      "budgetRevenueWan": 11698.314437,
+      "budgetExpenditureWan": 206655.187579
     },
     {
       "code": 540234,

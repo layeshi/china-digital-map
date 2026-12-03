@@ -1,0 +1,538 @@
+{
+  "sources": {
+    "liaoning-round301-211002-2023": {
+      "title": "白塔区2023年度财政总决算",
+      "url": "http://www.lybtq.gov.cn/govxxgk/BTQZF/2024-09-06/b38d5881-d3ec-4ebd-81be-773a6245c286.html",
+      "publisher": "白塔区人民政府"
+    },
+    "liaoning-round301-211002-2024": {
+      "title": "白塔区2024年度财政总决算",
+      "url": "http://www.lybtq.gov.cn/govxxgk/BTQZF/2025-10-10/57278a3d-c359-4797-be82-043c4f1ff05e.html",
+      "publisher": "白塔区人民政府"
+    },
+    "liaoning-round301-211002-2025": {
+      "title": "白塔区2025年度财政总决算",
+      "url": "http://www.lybtq.gov.cn/govxxgk/BTQZF/2026-11-23/845652bc-0540-4930-8235-1c7240c87a47.html",
+      "publisher": "白塔区人民政府"
+    },
+    "liaoning-round301-211003-2023": {
+      "title": "2023年度财政总决算公开",
+      "url": "http://www.wensheng.gov.cn/govxxgk/LYWSQ/2024-08-30/c313b315-7424-4ee4-b23c-b31b438da3d8.html",
+      "publisher": "文圣区人民政府"
+    },
+    "liaoning-round301-211003-2024": {
+      "title": "2024年度财政总决算公开",
+      "url": "http://www.wensheng.gov.cn/govxxgk/LYWSQ/2025-08-13/e00ba144-5f02-4ec7-850d-2633aa0e6b38.html",
+      "publisher": "文圣区人民政府"
+    },
+    "liaoning-round301-211003-2025": {
+      "title": "2025年度财政总决算公开",
+      "url": "http://www.wensheng.gov.cn/govxxgk/LYWSQ/2026-09-04/c594e0c2-c211-4005-9f1e-bbcd40ea2a94.html",
+      "publisher": "文圣区人民政府"
+    },
+    "liaoning-round301-211004-2023": {
+      "title": "2023年总决算公开",
+      "url": "http://www.lyhw.gov.cn/govxxgk/LYHWQ/2024-08-15/e75f196c-c597-455a-805f-1970f36d8d2a.html",
+      "publisher": "宏伟区人民政府"
+    },
+    "liaoning-round301-211004-2024": {
+      "title": "2024年宏伟区财政总决算公开",
+      "url": "http://www.lyhw.gov.cn/govxxgk/LYHWQ/2025-08-18/89a6c8c4-c81f-466f-b734-e61247ed8d64.html",
+      "publisher": "宏伟区人民政府"
+    },
+    "liaoning-round301-211004-2025": {
+      "title": "2025年宏伟区财政总决算公开",
+      "url": "http://www.lyhw.gov.cn/govxxgk/LYHWQ/2026-08-04/de8e0c6b-c325-4cec-a2cf-7a0eece92c63.html",
+      "publisher": "宏伟区人民政府"
+    },
+    "liaoning-round301-211005-2023": {
+      "title": "弓长岭区2023年政府财政总决算",
+      "url": "http://www.lygcl.gov.cn/govxxgk/GCLZF/2024-09-23/6921f4c8-1bc3-45a0-bcce-5bda9617795d.html",
+      "publisher": "弓长岭区人民政府"
+    },
+    "liaoning-round301-211005-2024": {
+      "title": "弓长岭区2024年政府财政总决算",
+      "url": "http://www.lygcl.gov.cn/govxxgk/GCLZF/2025-09-30/147e5f3f-c788-4fe7-8603-4c2ad6927b4b.html",
+      "publisher": "弓长岭区人民政府"
+    },
+    "liaoning-round301-211005-2025": {
+      "title": "弓长岭区2025年政府财政总决算",
+      "url": "http://www.lygcl.gov.cn/govxxgk/GCLZF/2026-10-08/a2b68220-589e-4e76-906c-f1ab65c54204.html",
+      "publisher": "弓长岭区人民政府"
+    },
+    "liaoning-round301-211011-2023": {
+      "title": "2023年太子河区财政总决算公开",
+      "url": "http://www.tzh.gov.cn/govxxgk/TZHQ/2024-09-10/d3967581-feca-4e39-a0a7-7f964ac4ab33.html",
+      "publisher": "太子河区人民政府"
+    },
+    "liaoning-round301-211011-2024": {
+      "title": "2024年太子河区总决算公开",
+      "url": "http://www.tzh.gov.cn/govxxgk/TZHQ/2025-09-08/fd4d13aa-0bdc-4b39-9cb8-cef350cc002f.html",
+      "publisher": "太子河区人民政府"
+    },
+    "liaoning-round301-211011-2025": {
+      "title": "2025年财政决算报表和说明",
+      "url": "http://www.tzh.gov.cn/govxxgk/TZHQ/2026-09-28/3c8a0128-6cf5-43d0-8442-fce1c4fe783c.html",
+      "publisher": "太子河区人民政府"
+    },
+    "liaoning-round301-211021-2023": {
+      "title": "辽阳县2023年度总决算",
+      "url": "http://www.liaoyangxian.gov.cn/govxxgk/LYXZF/2024-09-18/398ee77c-7570-44e6-a86d-56cc0fc4443c.html",
+      "publisher": "辽阳县人民政府"
+    },
+    "liaoning-round301-211021-2024": {
+      "title": "辽阳县2024年财政决算报表及说明",
+      "url": "http://www.liaoyangxian.gov.cn/govxxgk/LYXZF/2025-09-16/3feeaa8f-1038-4fa6-a9e8-230354652c29.html",
+      "publisher": "辽阳县人民政府"
+    },
+    "liaoning-round301-211021-2025": {
+      "title": "辽阳县2025年财政决算报表及说明",
+      "url": "http://www.liaoyangxian.gov.cn/govxxgk/LYXZF/2026-09-16/1364df63-bded-48d1-b8c9-c364091454d0.html",
+      "publisher": "辽阳县人民政府"
+    }
+  },
+  "rows": [
+    {
+      "code": 211002,
+      "year": 2023,
+      "source": "liaoning-round301-211002-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第98、101页",
+      "note": "取全区当年地方一般公共预算决算。全区与区本级本年决算金额相同，第51页平衡表列值与当年明细表不同，采用明细表当年决算列。",
+      "taxRevenueWan": 61284,
+      "nonTaxRevenueWan": 1254,
+      "budgetRevenueWan": 62538,
+      "budgetExpenditureWan": 81876
+    },
+    {
+      "code": 211002,
+      "year": 2023,
+      "source": "liaoning-round301-211002-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、8页",
+      "note": "取区本级当年地方一般公共预算决算。全区与区本级本年决算金额相同，第51页平衡表列值与当年明细表不同，采用明细表当年决算列。",
+      "taxRevenueWan": 61284,
+      "nonTaxRevenueWan": 1254,
+      "budgetRevenueWan": 62538,
+      "budgetExpenditureWan": 81876
+    },
+    {
+      "code": 211002,
+      "year": 2024,
+      "source": "liaoning-round301-211002-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报表及说明附录「全区一般公共预算收入／支出决算表」",
+      "note": "取全区当年地方一般公共预算决算。全区与区本级本年决算金额相同。次年收入表单列2024年同口径值，本年采用2024年决算当年列。",
+      "taxRevenueWan": 63443,
+      "nonTaxRevenueWan": 1787,
+      "budgetRevenueWan": 65230,
+      "budgetExpenditureWan": 76639
+    },
+    {
+      "code": 211002,
+      "year": 2024,
+      "source": "liaoning-round301-211002-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报表及说明第1、3项",
+      "note": "取区本级当年地方一般公共预算决算。全区与区本级本年决算金额相同。次年收入表单列2024年同口径值，本年采用2024年决算当年列。",
+      "taxRevenueWan": 63443,
+      "nonTaxRevenueWan": 1787,
+      "budgetRevenueWan": 65230,
+      "budgetExpenditureWan": 76639
+    },
+    {
+      "code": 211002,
+      "year": 2025,
+      "source": "liaoning-round301-211002-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报表及说明第1、3、40、41项",
+      "note": "取全区当年地方一般公共预算决算。第40、41项确认全区和区级预算收支相同。2024年对照列为可比口径。",
+      "taxRevenueWan": 79736,
+      "nonTaxRevenueWan": 1174,
+      "budgetRevenueWan": 80910,
+      "budgetExpenditureWan": 91994
+    },
+    {
+      "code": 211002,
+      "year": 2025,
+      "source": "liaoning-round301-211002-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报表及说明第1、3项",
+      "note": "取区本级当年地方一般公共预算决算。第40、41项确认全区和区级预算收支相同。2024年对照列为可比口径。",
+      "taxRevenueWan": 79736,
+      "nonTaxRevenueWan": 1174,
+      "budgetRevenueWan": 80910,
+      "budgetExpenditureWan": 91994
+    },
+    {
+      "code": 211003,
+      "year": 2023,
+      "source": "liaoning-round301-211003-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算PDF第12–15页",
+      "note": "取全区当年地方一般公共预算决算。取文圣区一般公共预算表。附表另列区本级支出。",
+      "taxRevenueWan": 37442,
+      "nonTaxRevenueWan": 6750,
+      "budgetRevenueWan": 44192,
+      "budgetExpenditureWan": 125180
+    },
+    {
+      "code": 211003,
+      "year": 2024,
+      "source": "liaoning-round301-211003-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算PDF第13–16页（目录第6、7项）",
+      "note": "取全区当年地方一般公共预算决算。取文圣区一般公共预算表。附表另列区本级支出。",
+      "taxRevenueWan": 37262,
+      "nonTaxRevenueWan": 6562,
+      "budgetRevenueWan": 43824,
+      "budgetExpenditureWan": 120028
+    },
+    {
+      "code": 211003,
+      "year": 2025,
+      "source": "liaoning-round301-211003-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "财政总决算目录第6、7项",
+      "note": "取全区当年地方一般公共预算决算。报表分别公开文圣区和区本级一般公共预算收支。",
+      "taxRevenueWan": 48735,
+      "nonTaxRevenueWan": 39015,
+      "budgetRevenueWan": 87750,
+      "budgetExpenditureWan": 114059
+    },
+    {
+      "code": 211003,
+      "year": 2025,
+      "source": "liaoning-round301-211003-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "财政总决算「文圣区本级一般公共预算收入决算表」和「文圣区本级一般公共预算支出决算功能分类表」",
+      "note": "取区本级当年地方一般公共预算决算。报表分别公开文圣区和区本级一般公共预算收支。",
+      "taxRevenueWan": 25124,
+      "nonTaxRevenueWan": 3685,
+      "budgetRevenueWan": 28809,
+      "budgetExpenditureWan": 71415
+    },
+    {
+      "code": 211004,
+      "year": 2023,
+      "source": "liaoning-round301-211004-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、5",
+      "note": "取全区当年地方一般公共预算决算。",
+      "taxRevenueWan": 80554,
+      "nonTaxRevenueWan": 2907,
+      "budgetRevenueWan": 83461,
+      "budgetExpenditureWan": 76546
+    },
+    {
+      "code": 211004,
+      "year": 2023,
+      "source": "liaoning-round301-211004-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、7",
+      "note": "取区本级当年地方一般公共预算决算。",
+      "taxRevenueWan": 58534,
+      "nonTaxRevenueWan": 2907,
+      "budgetRevenueWan": 61441,
+      "budgetExpenditureWan": 72128
+    },
+    {
+      "code": 211004,
+      "year": 2024,
+      "source": "liaoning-round301-211004-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、5",
+      "note": "取全区当年地方一般公共预算决算。区本级支出取附件8公布总额，与附件7功能科目类级合计一致。",
+      "taxRevenueWan": 111784,
+      "nonTaxRevenueWan": 15642,
+      "budgetRevenueWan": 127426,
+      "budgetExpenditureWan": 135627
+    },
+    {
+      "code": 211004,
+      "year": 2024,
+      "source": "liaoning-round301-211004-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、7、8",
+      "note": "取区本级当年地方一般公共预算决算。区本级支出取附件8公布总额，与附件7功能科目类级合计一致。",
+      "taxRevenueWan": 101429,
+      "nonTaxRevenueWan": 15642,
+      "budgetRevenueWan": 117071,
+      "budgetExpenditureWan": 131555
+    },
+    {
+      "code": 211004,
+      "year": 2025,
+      "source": "liaoning-round301-211004-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1、5",
+      "note": "取全区当年地方一般公共预算决算。全区与区本级本年预算收入相同，支出分别公布。2025年说明使用可比增幅。",
+      "taxRevenueWan": 226754,
+      "nonTaxRevenueWan": 5031,
+      "budgetRevenueWan": 231785,
+      "budgetExpenditureWan": 123708
+    },
+    {
+      "code": 211004,
+      "year": 2025,
+      "source": "liaoning-round301-211004-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件3、7",
+      "note": "取区本级当年地方一般公共预算决算。全区与区本级本年预算收入相同，支出分别公布。2025年说明使用可比增幅。",
+      "taxRevenueWan": 226754,
+      "nonTaxRevenueWan": 5031,
+      "budgetRevenueWan": 231785,
+      "budgetExpenditureWan": 116174
+    },
+    {
+      "code": 211005,
+      "year": 2023,
+      "source": "liaoning-round301-211005-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报表及说明第38、40项，PDF第54、58页",
+      "note": "取全区当年地方一般公共预算决算。",
+      "taxRevenueWan": 57615,
+      "nonTaxRevenueWan": 17278,
+      "budgetRevenueWan": 74893,
+      "budgetExpenditureWan": 121558
+    },
+    {
+      "code": 211005,
+      "year": 2023,
+      "source": "liaoning-round301-211005-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报表及说明第1、3项，PDF第3、6页",
+      "note": "取区本级当年地方一般公共预算决算。",
+      "taxRevenueWan": 48065,
+      "nonTaxRevenueWan": 17133,
+      "budgetRevenueWan": 65198,
+      "budgetExpenditureWan": 115235
+    },
+    {
+      "code": 211005,
+      "year": 2024,
+      "source": "liaoning-round301-211005-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报表及说明第38、40项，PDF第55、59页",
+      "note": "取全区当年地方一般公共预算决算。",
+      "taxRevenueWan": 52873,
+      "nonTaxRevenueWan": 22682,
+      "budgetRevenueWan": 75555,
+      "budgetExpenditureWan": 113499
+    },
+    {
+      "code": 211005,
+      "year": 2024,
+      "source": "liaoning-round301-211005-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报表及说明第1、3项，PDF第4、7页",
+      "note": "取区本级当年地方一般公共预算决算。",
+      "taxRevenueWan": 50815,
+      "nonTaxRevenueWan": 22664,
+      "budgetRevenueWan": 73479,
+      "budgetExpenditureWan": 106258
+    },
+    {
+      "code": 211005,
+      "year": 2025,
+      "source": "liaoning-round301-211005-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "报表及说明「全区一般公共预算收入／支出决算表」，PDF第52、55页",
+      "note": "取全区当年地方一般公共预算决算。全区和区级收入相同，乡镇收入决算表为零。支出按区级和全区分别公布。",
+      "taxRevenueWan": 80765,
+      "nonTaxRevenueWan": 7012,
+      "budgetRevenueWan": 87777,
+      "budgetExpenditureWan": 91812
+    },
+    {
+      "code": 211005,
+      "year": 2025,
+      "source": "liaoning-round301-211005-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "报表及说明第1、3项，PDF第4、7页",
+      "note": "取区本级当年地方一般公共预算决算。全区和区级收入相同，乡镇收入决算表为零。支出按区级和全区分别公布。",
+      "taxRevenueWan": 80765,
+      "nonTaxRevenueWan": 7012,
+      "budgetRevenueWan": 87777,
+      "budgetExpenditureWan": 85487
+    },
+    {
+      "code": 211011,
+      "year": 2023,
+      "source": "liaoning-round301-211011-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第59、61页",
+      "note": "取全区当年地方一般公共预算决算。",
+      "taxRevenueWan": 33053,
+      "nonTaxRevenueWan": 6562,
+      "budgetRevenueWan": 39615,
+      "budgetExpenditureWan": 72676
+    },
+    {
+      "code": 211011,
+      "year": 2023,
+      "source": "liaoning-round301-211011-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、7页",
+      "note": "取区本级当年地方一般公共预算决算。",
+      "taxRevenueWan": 17505,
+      "nonTaxRevenueWan": 6545,
+      "budgetRevenueWan": 24050,
+      "budgetExpenditureWan": 67978
+    },
+    {
+      "code": 211011,
+      "year": 2024,
+      "source": "liaoning-round301-211011-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第61、63页",
+      "note": "取全区当年地方一般公共预算决算。取当年决算数，比例列的公式错误不影响金额。全区及区本级按各自明细表。",
+      "taxRevenueWan": 31850,
+      "nonTaxRevenueWan": 6826,
+      "budgetRevenueWan": 38676,
+      "budgetExpenditureWan": 67857
+    },
+    {
+      "code": 211011,
+      "year": 2024,
+      "source": "liaoning-round301-211011-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、7页",
+      "note": "取区本级当年地方一般公共预算决算。取当年决算数，比例列的公式错误不影响金额。全区及区本级按各自明细表。",
+      "taxRevenueWan": 17630,
+      "nonTaxRevenueWan": 6825,
+      "budgetRevenueWan": 24455,
+      "budgetExpenditureWan": 63307
+    },
+    {
+      "code": 211011,
+      "year": 2025,
+      "source": "liaoning-round301-211011-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第58、60页",
+      "note": "取全区当年地方一般公共预算决算。取当年决算金额列。全区收入的部分调整预算完成率与同页金额不一致。",
+      "taxRevenueWan": 34967,
+      "nonTaxRevenueWan": 4335,
+      "budgetRevenueWan": 39302,
+      "budgetExpenditureWan": 71801
+    },
+    {
+      "code": 211011,
+      "year": 2025,
+      "source": "liaoning-round301-211011-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、7页",
+      "note": "取区本级当年地方一般公共预算决算。取当年决算金额列。全区收入的部分调整预算完成率与同页金额不一致。",
+      "taxRevenueWan": 18522,
+      "nonTaxRevenueWan": 4335,
+      "budgetRevenueWan": 22857,
+      "budgetExpenditureWan": 66859
+    },
+    {
+      "code": 211021,
+      "year": 2023,
+      "source": "liaoning-round301-211021-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第101、106页",
+      "note": "取全县当年地方一般公共预算决算。",
+      "taxRevenueWan": 87429,
+      "nonTaxRevenueWan": 12387,
+      "budgetRevenueWan": 99816,
+      "budgetExpenditureWan": 317156
+    },
+    {
+      "code": 211021,
+      "year": 2023,
+      "source": "liaoning-round301-211021-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第4、8页",
+      "note": "取县本级当年地方一般公共预算决算。",
+      "taxRevenueWan": 21748,
+      "nonTaxRevenueWan": 12383,
+      "budgetRevenueWan": 34131,
+      "budgetExpenditureWan": 281484
+    },
+    {
+      "code": 211021,
+      "year": 2024,
+      "source": "liaoning-round301-211021-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第55、60页",
+      "note": "取全县当年地方一般公共预算决算。",
+      "taxRevenueWan": 77676,
+      "nonTaxRevenueWan": 14661,
+      "budgetRevenueWan": 92337,
+      "budgetExpenditureWan": 305742
+    },
+    {
+      "code": 211021,
+      "year": 2024,
+      "source": "liaoning-round301-211021-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、9页",
+      "note": "取县本级当年地方一般公共预算决算。",
+      "taxRevenueWan": 51769,
+      "nonTaxRevenueWan": 14661,
+      "budgetRevenueWan": 66430,
+      "budgetExpenditureWan": 280989
+    },
+    {
+      "code": 211021,
+      "year": 2025,
+      "source": "liaoning-round301-211021-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "PDF第54、59页",
+      "note": "取全县当年地方一般公共预算决算。全县及县本级收入相同，支出取各自决算表。",
+      "taxRevenueWan": 78977,
+      "nonTaxRevenueWan": 18286,
+      "budgetRevenueWan": 97263,
+      "budgetExpenditureWan": 322799
+    },
+    {
+      "code": 211021,
+      "year": 2025,
+      "source": "liaoning-round301-211021-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第5、9页",
+      "note": "取县本级当年地方一般公共预算决算。全县及县本级收入相同，支出取各自决算表。",
+      "taxRevenueWan": 78977,
+      "nonTaxRevenueWan": 18286,
+      "budgetRevenueWan": 97263,
+      "budgetExpenditureWan": 294834
+    }
+  ]
+}

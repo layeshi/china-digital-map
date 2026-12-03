@@ -1,0 +1,39 @@
+{
+  "sources": {
+    "xizang-round357-zg24": {
+      "url": "https://zuogong.changdu.gov.cn/zgx/c105857/202509/c2794aefe71749e4bbc646d12baefa1a.shtml",
+      "publisher": "左贡县人民政府",
+      "title": "2025年政府预算公开（全县）"
+    },
+    "xizang-round357-cy24": {
+      "url": "https://chaya.changdu.gov.cn/cyxrmzf/c102016/202504/b3b128bb4de64e209c7947687ce1d5d3.shtml",
+      "publisher": "察雅县人民政府",
+      "title": "2024年政府工作报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540325,
+      "year": 2024,
+      "source": "xizang-round357-cy24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "工作回顾首段，2024年一般公共预算收入",
+      "budgetRevenueWan": 13792,
+      "note": "县政府公布的全年一般公共预算收入。税收、非税及支出留待同年度原表。"
+    },
+    {
+      "code": 540327,
+      "year": 2024,
+      "source": "xizang-round357-zg24",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件0《左贡县2024年预算执行情况和2025年预算草案的报告》第一部分（一），县本级收入和支出项目执行情况",
+      "budgetRevenueWan": 10851,
+      "taxRevenueWan": 6888,
+      "nonTaxRevenueWan": 3963,
+      "budgetExpenditureWan": 198877,
+      "note": "正文明确标记县本级，税收与非税相加为10851万元。全县总述所列地方预算收入与支出与县本级金额相同，2024年乡级支出及全县口径仍待决算分级表复核。"
+    }
+  ]
+}

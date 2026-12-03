@@ -1,0 +1,84 @@
+{
+  "sources": {
+    "zhejiang-round307-nanxun-2024-execution": {
+      "url": "https://custom.huzhou.gov.cn/DFS/file/2025/04/03/20250403110823343flewpa.pdf?iid=714229",
+      "publisher": "湖州市南浔区财政局",
+      "title": "关于湖州市南浔区2024年预算执行情况及2025年预算草案的报告"
+    },
+    "zhejiang-round307-huzhou-2024-counties": {
+      "url": "https://custom.huzhou.gov.cn/DFS/file/2025/04/28/20250428111141901sph9u6.pdf#page=17",
+      "publisher": "湖州市人民政府网站",
+      "title": "湖州市主要经济指标统计资料（2024年全年）"
+    }
+  },
+  "rows": [
+    {
+      "code": 330503,
+      "year": 2023,
+      "source": "zhejiang-round307-nanxun-2024-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，2023年执行数，印刷第25–28页",
+      "note": "预算执行报告明列全区地方一般公共预算收支。采用同一附件的全年执行列。",
+      "taxRevenueWan": 371107,
+      "nonTaxRevenueWan": 50209,
+      "budgetRevenueWan": 421316,
+      "budgetExpenditureWan": 674985
+    },
+    {
+      "code": 330503,
+      "year": 2024,
+      "source": "zhejiang-round307-nanxun-2024-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，2024年执行数，印刷第25–28页",
+      "note": "预算执行报告明列全区地方一般公共预算收支。采用同一附件的全年执行列。",
+      "taxRevenueWan": 374743,
+      "nonTaxRevenueWan": 69886,
+      "budgetRevenueWan": 444629,
+      "budgetExpenditureWan": 692417
+    },
+    {
+      "code": 330521,
+      "year": 2024,
+      "source": "zhejiang-round307-huzhou-2024-counties",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政收入、财政支出，印刷第15–16页（PDF第17–18页）",
+      "note": "采用市级全年统计的同名县财政行，表列精度0.1亿元。非税额按同口径预算收入减税收计算。莫干山高新区与县财政汇总边界待核。",
+      "taxRevenueWan": 613000,
+      "nonTaxRevenueWan": 238000,
+      "budgetRevenueWan": 851000,
+      "budgetExpenditureWan": 1034000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 330522,
+      "year": 2024,
+      "source": "zhejiang-round307-huzhou-2024-counties",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政收入、财政支出，印刷第15–16页（PDF第17–18页）",
+      "note": "采用市级全年统计的同名县财政行，表列精度0.1亿元。非税额按同口径预算收入减税收计算。长三角（湖州）产业合作区与县财政结算的边界待核。",
+      "taxRevenueWan": 725000,
+      "nonTaxRevenueWan": 161000,
+      "budgetRevenueWan": 886000,
+      "budgetExpenditureWan": 1166000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 330523,
+      "year": 2024,
+      "source": "zhejiang-round307-huzhou-2024-counties",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政收入、财政支出，印刷第15–16页（PDF第17–18页）",
+      "note": "采用市级全年统计的同名县财政行，表列精度0.1亿元。非税额按同口径预算收入减税收计算。长三角（湖州）产业合作区与县财政结算的边界待核。",
+      "taxRevenueWan": 534000,
+      "nonTaxRevenueWan": 91000,
+      "budgetRevenueWan": 625000,
+      "budgetExpenditureWan": 849000,
+      "roundingWan": 1000
+    }
+  ]
+}

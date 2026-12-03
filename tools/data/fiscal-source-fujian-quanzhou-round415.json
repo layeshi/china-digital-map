@@ -1,0 +1,149 @@
+{
+  "sources": {
+    "fujian-round415-quanzhou-final2023": {
+      "url": "https://czj.quanzhou.gov.cn/ztzl/jsgkpt/sjjsgk/202407/t20240729_3064920.htm",
+      "publisher": "泉州市财政局",
+      "title": "2023年度泉州市决算收支表"
+    },
+    "fujian-round415-quanzhou-final2024": {
+      "url": "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/czzj/czys/202509/t20250926_3214191.htm",
+      "publisher": "泉州市财政局",
+      "title": "2024年度泉州市决算收支表"
+    },
+    "fujian-round415-quanzhou-final2025": {
+      "url": "https://czj.quanzhou.gov.cn/ztzl/jsgkpt/sjjsgk/202607/t20260713_3308713.htm",
+      "publisher": "泉州市财政局",
+      "title": "2025年度泉州市决算收支表"
+    },
+    "fujian-round415-huian-2024": {
+      "url": "https://tjj.quanzhou.gov.cn/tsys/UpLoadFiles/43sjfb/129ndsj/qztjnj2025/cn/html/0604_6-4.html",
+      "publisher": "泉州市统计局、国家统计局泉州调查队",
+      "title": "泉州统计年鉴2025表6-4、6-5"
+    },
+    "fujian-round415-kinmen-net23": {
+      "url": "https://service.mof.gov.tw/public/Data/statistic/Year_Fin/112%E9%9B%BB%E5%AD%90%E6%9B%B8/htm/33050.pdf",
+      "publisher": "台湾财政统计年报编制机关",
+      "title": "2023年财政统计年报赋税实征净额"
+    }
+  },
+  "rows": [
+    {
+      "code": 350500,
+      "year": 2023,
+      "source": "fujian-round415-quanzhou-final2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《泉州市决算收支表》PDF第2—3页，表1、2，本年收支小计",
+      "note": "全市决算，财政范围按原表。",
+      "budgetRevenueWan": 5807911,
+      "taxRevenueWan": 3894630,
+      "nonTaxRevenueWan": 1913281,
+      "budgetExpenditureWan": 8502650
+    },
+    {
+      "code": 350500,
+      "year": 2023,
+      "source": "fujian-round415-quanzhou-final2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《泉州市决算收支表》PDF第4—5页，表3、4，本级本年收支小计",
+      "note": "市本级决算，财政范围按原表。",
+      "budgetRevenueWan": 993362,
+      "taxRevenueWan": 660978,
+      "nonTaxRevenueWan": 332384,
+      "budgetExpenditureWan": 1575579
+    },
+    {
+      "code": 350500,
+      "year": 2024,
+      "source": "fujian-round415-quanzhou-final2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《泉州市决算收支表》PDF第2—3页，表1、2，本年收支小计",
+      "note": "全市决算，财政范围按原表。",
+      "budgetRevenueWan": 5727965,
+      "taxRevenueWan": 3714795,
+      "nonTaxRevenueWan": 2013170,
+      "budgetExpenditureWan": 8417638
+    },
+    {
+      "code": 350500,
+      "year": 2024,
+      "source": "fujian-round415-quanzhou-final2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《泉州市决算收支表》PDF第4—5页，表3、4，本级本年收支小计",
+      "note": "市本级决算，财政范围按原表。市本级合计含泉州台商投资区；同年本级明细另列该区。",
+      "budgetRevenueWan": 1006141,
+      "taxRevenueWan": 600309,
+      "nonTaxRevenueWan": 405832,
+      "budgetExpenditureWan": 1709229
+    },
+    {
+      "code": 350500,
+      "year": 2025,
+      "source": "fujian-round415-quanzhou-final2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "《泉州市决算收支表》PDF第2—3页，表1、2，本年收支小计",
+      "note": "全市决算，财政范围按原表。",
+      "budgetRevenueWan": 5920736,
+      "taxRevenueWan": 3767745,
+      "nonTaxRevenueWan": 2152991,
+      "budgetExpenditureWan": 8802919
+    },
+    {
+      "code": 350500,
+      "year": 2025,
+      "source": "fujian-round415-quanzhou-final2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《泉州市决算收支表》PDF第4—5页，表3、4，本级本年收支小计",
+      "note": "市本级决算，财政范围按原表。市本级合计含泉州台商投资区；同年本级明细另列该区。",
+      "budgetRevenueWan": 1045218,
+      "taxRevenueWan": 622222,
+      "nonTaxRevenueWan": 422996,
+      "budgetExpenditureWan": 1638394
+    },
+    {
+      "code": 350521,
+      "year": 2024,
+      "source": "fujian-round415-huian-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "表6-4“惠安县”单列，表6-5惠安县本级支出",
+      "budgetRevenueWan": 444417,
+      "taxRevenueWan": 292148,
+      "nonTaxRevenueWan": 152269,
+      "budgetExpenditureWan": 689052,
+      "taxRevenueMethod": "sum_of_published_items",
+      "note": "惠安县本级财政范围，台商投资区列另计；税收为原表地方一般公共预算收入项下的税目合计。"
+    },
+    {
+      "code": 350521,
+      "year": 2024,
+      "source": "fujian-round415-huian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "表6-4、6-5“惠安县（含台商区）”列",
+      "budgetRevenueWan": 620710,
+      "taxRevenueWan": 425525,
+      "nonTaxRevenueWan": 195185,
+      "budgetExpenditureWan": 936535,
+      "taxRevenueMethod": "sum_of_published_items",
+      "note": "全县含台商投资区。2024年财政体制中台商投资区亦包含在市本级决算合计，分级合计时应扣除重复部分。"
+    },
+    {
+      "code": 350527,
+      "year": 2023,
+      "source": "fujian-round415-kinmen-net23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表3-5，印刷页82—83，金门县行",
+      "netTaxRevenueNtdThousand": 5453264,
+      "directTaxNtdThousand": 1783856,
+      "indirectTaxNtdThousand": 3669408,
+      "note": "承接现有金门县赋税实征净额序列。中央及地方各级赋税实征净额，单位为新台币千元。"
+    }
+  ]
+}

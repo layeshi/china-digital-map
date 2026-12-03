@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "anhui-round324-luyang-2024": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64674.html",
+      "publisher": "合肥市庐阳区统计局",
+      "title": "庐阳区2024年国民经济和社会发展统计公报（全文镜像）"
+    }
+  },
+  "rows": [
+    {
+      "code": 340103,
+      "year": 2024,
+      "source": "anhui-round324-luyang-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "八、财政收支",
+      "note": "两处全文镜像一致。收支与淮北市统计局发布的全省分县区同年全年汇总同精度一致，非税为同段预算收入减税收。保留0.01亿元精度，区级决算、区官网公报及功能区财政边界待核。",
+      "taxRevenueWan": 221900,
+      "nonTaxRevenueWan": 84000,
+      "budgetRevenueWan": 305900,
+      "budgetExpenditureWan": 400700,
+      "roundingWan": 100
+    }
+  ]
+}

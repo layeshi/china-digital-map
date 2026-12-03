@@ -1,0 +1,56 @@
+{
+  "sources": {
+    "xinjiang-round431-2025-final": {
+      "url": "https://czt.xinjiang.gov.cn/xjczt/c115513/202608/53aff562ca594838bc9a9bed1fc906cf.shtml",
+      "publisher": "新疆维吾尔自治区财政厅",
+      "title": "2025年度自治区及自治区本级一般公共预算、政府性基金预算政府决算报表"
+    },
+    "xinjiang-round431-2025-stat": {
+      "url": "https://www.xinjiang.gov.cn/xinjiang/tjgb/202607/2bb53ad182344d03a31714993ecd71af.shtml",
+      "publisher": "新疆维吾尔自治区统计局、国家统计局新疆调查总队",
+      "title": "新疆维吾尔自治区2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 650000,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "final",
+      "source": "xinjiang-round431-2025-final",
+      "budgetRevenueWan": 23697643,
+      "taxRevenueWan": 13366356,
+      "nonTaxRevenueWan": 10331287,
+      "budgetExpenditureWan": 66221025,
+      "locator": "PDF第1、6、13、40页，全区收入明细及功能分类支出表决算数",
+      "note": "自治区财政厅决算原表口径。较全疆统计公报少收入2,930,357万元，其中税收少1,768,644万元，差额未按师市或县级市分列。"
+    },
+    {
+      "code": 650000,
+      "year": 2025,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xinjiang-round431-2025-final",
+      "budgetRevenueWan": 8241610,
+      "taxRevenueWan": 4489116,
+      "nonTaxRevenueWan": 3752494,
+      "budgetExpenditureWan": 14850493,
+      "locator": "PDF第41、46、53、80及82页，本级收入明细及功能分类、经济分类支出决算数",
+      "note": "自治区本级。2025年改革增加本级对各地部分税种和非税收入的分享，兵团相关收支汇列说明见本级决算报告及其收入完成情况表。"
+    },
+    {
+      "code": 650000,
+      "year": 2025,
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "source": "xinjiang-round431-2025-stat",
+      "budgetRevenueWan": 26628000,
+      "taxRevenueWan": 15135000,
+      "nonTaxRevenueWan": 11493000,
+      "budgetExpenditureWan": 66179000,
+      "roundingWan": 1000,
+      "locator": "统计公报第八节财政金融",
+      "note": "全疆统计公报所列年度财政数据，原精度0.1亿元。来源说明由自治区财政厅提供。与另行发布的全区决算范围或结算阶段存在差异。"
+    }
+  ]
+}

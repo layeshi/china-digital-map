@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "qinghai-round344-jianzha-2024-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/58105.html",
+      "publisher": "尖扎县统计局",
+      "title": "尖扎县2024年国民经济和社会发展统计公报（全文转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 632322,
+      "year": 2024,
+      "source": "qinghai-round344-jianzha-2024-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第七节财政和金融首段及末尾资料来源",
+      "note": "公报全文转载署名尖扎县统计局，财政数据来源注明为县财政局。同段全年一般公共预算收入2.14亿元、税收1.63亿元、非税0.51亿元、支出19.04亿元，按原发布精度记录。政府站2024年决算原表待取。",
+      "budgetRevenueWan": 21400,
+      "taxRevenueWan": 16300,
+      "nonTaxRevenueWan": 5100,
+      "budgetExpenditureWan": 190400,
+      "roundingWan": 100
+    }
+  ]
+}

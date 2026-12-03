@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "jiangsu-round306-320602-2023": {
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=235748&classinfoid=19&year=2023",
+      "title": "江苏省南通市崇川区2023年决算草案",
+      "publisher": "南通市崇川区财政局"
+    },
+    "jiangsu-round306-320602-2024": {
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=582410&classinfoid=19&year=2024",
+      "title": "江苏省南通市崇川区2024年决算草案",
+      "publisher": "南通市崇川区财政局"
+    },
+    "jiangsu-round306-320602-2025": {
+      "url": "https://yjsgk.jsczt.cn/#/detailsPage?id=910445&classinfoid=19&year=2025",
+      "title": "江苏省南通市崇川区2025年决算草案",
+      "publisher": "南通市崇川区财政局"
+    }
+  },
+  "rows": [
+    {
+      "code": 320602,
+      "year": 2023,
+      "source": "jiangsu-round306-320602-2023",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "附表1、2，决算数列，PDF第2–3页",
+      "note": "采用2020年原崇川、港闸撤并后新崇川区财政决算。江苏财政平台区划代码320613000，与图志崇川区条目320602对应。南通市级经济技术开发区等财政独立列示。",
+      "taxRevenueWan": 833827,
+      "nonTaxRevenueWan": 298102,
+      "budgetRevenueWan": 1131929,
+      "budgetExpenditureWan": 762572
+    },
+    {
+      "code": 320602,
+      "year": 2024,
+      "source": "jiangsu-round306-320602-2024",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "附表1、2，决算数列，PDF第2–3页",
+      "note": "采用2020年原崇川、港闸撤并后新崇川区财政决算。江苏财政平台区划代码320613000，与图志崇川区条目320602对应。南通市级经济技术开发区等财政独立列示。",
+      "taxRevenueWan": 805143,
+      "nonTaxRevenueWan": 260788,
+      "budgetRevenueWan": 1065931,
+      "budgetExpenditureWan": 798424
+    },
+    {
+      "code": 320602,
+      "year": 2025,
+      "source": "jiangsu-round306-320602-2025",
+      "status": "final",
+      "scope": "jurisdiction",
+      "locator": "附表1、2，决算数列，PDF第2–3页",
+      "note": "采用2020年原崇川、港闸撤并后新崇川区财政决算。江苏财政平台区划代码320613000，与图志崇川区条目320602对应。南通市级经济技术开发区等财政独立列示。",
+      "taxRevenueWan": 786145,
+      "nonTaxRevenueWan": 314022,
+      "budgetRevenueWan": 1100167,
+      "budgetExpenditureWan": 829300
+    }
+  ]
+}

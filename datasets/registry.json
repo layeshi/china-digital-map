@@ -270,6 +270,2073 @@
           ]
         }
       }
+    },
+    {
+      "id": "entcity",
+      "kind": "regional-observations",
+      "adapter": "json",
+      "title": "中国地级行政区企业与法人单位统计（2024年）",
+      "level": "city",
+      "scopes": {
+        "city_legal_total": "省级年鉴分市全部法人单位（不含省直辖县与兵团）",
+        "city_legal_org": "省级年鉴分市全部法人按机构类型",
+        "city_legal_sector": "省级年鉴分市全部法人按19个行业门类",
+        "city_legal_strata": "省级年鉴分市全部法人按三次产业",
+        "city_single_ind_legal": "黑龙江年鉴分市单产业法人单位数（非全口径法人总数）",
+        "city_ent_reg": "福建、河南分市企业法人单位按登记注册统计类别",
+        "city_above_scale_ind": "分市规模以上工业企业数",
+        "city_constr": "广东分市建筑业企业个数",
+        "city_above_scale_service": "广东分市规模以上服务业企业数",
+        "city_above_quota_trade": "广东分市限额以上批发零售企业数",
+        "city_above_quota_cater_hotel": "广东分市限额以上住宿餐饮企业数",
+        "city_culture": "湖北分市州规模以上文化产业法人单位数",
+        "city_capco_listed": "计划单列市A股上市公司数（中上协2024报告）",
+        "city_legal_reg_gd": "广东分市全部法人单位按登记注册统计类别"
+      },
+      "statusPriority": [
+        "official_yearbook",
+        "official_association"
+      ],
+      "statusLabels": {
+        "official_yearbook": "省级统计年鉴公布",
+        "official_association": "行业协会官方报告"
+      },
+      "indicators": [
+        {
+          "field": "legalEntitiesTotal",
+          "name": "全部法人单位数",
+          "unit": "个",
+          "breaks": [
+            45000,
+            72000,
+            120000,
+            230000
+          ]
+        },
+        {
+          "field": "singleIndLegalEntities",
+          "name": "单产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            8200,
+            14000,
+            34000,
+            48000
+          ]
+        },
+        {
+          "field": "estabTotal",
+          "name": "产业活动单位数",
+          "unit": "个",
+          "breaks": [
+            53000,
+            73000,
+            120000,
+            540000
+          ]
+        },
+        {
+          "field": "entLegalCount",
+          "name": "企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            32000,
+            51000,
+            89000,
+            210000
+          ]
+        },
+        {
+          "field": "instLegalCount",
+          "name": "事业法人单位数",
+          "unit": "个",
+          "breaks": [
+            1600,
+            2000,
+            3100,
+            4100
+          ]
+        },
+        {
+          "field": "govLegalCount",
+          "name": "机关法人单位数",
+          "unit": "个",
+          "breaks": [
+            430,
+            520,
+            770,
+            910
+          ]
+        },
+        {
+          "field": "socLegalCount",
+          "name": "社团法人单位数",
+          "unit": "个",
+          "breaks": [
+            470,
+            650,
+            1000,
+            1500
+          ]
+        },
+        {
+          "field": "privateNonEntCount",
+          "name": "民办非企业单位法人数",
+          "unit": "个",
+          "breaks": [
+            740,
+            1000,
+            1400,
+            2200
+          ]
+        },
+        {
+          "field": "farmerCoopCount",
+          "name": "农民专业合作社数",
+          "unit": "个",
+          "breaks": [
+            1500,
+            2500,
+            3300,
+            3700
+          ]
+        },
+        {
+          "field": "otherLegalCount",
+          "name": "其他法人单位数",
+          "unit": "个",
+          "breaks": [
+            3600,
+            6400,
+            11000,
+            18000
+          ]
+        },
+        {
+          "field": "primaryLegal",
+          "name": "第一产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            3300,
+            5100,
+            6600,
+            11000
+          ]
+        },
+        {
+          "field": "secondaryLegal",
+          "name": "第二产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            4700,
+            9600,
+            24000,
+            28000
+          ]
+        },
+        {
+          "field": "tertiaryLegal",
+          "name": "第三产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            25000,
+            45000,
+            73000,
+            110000
+          ]
+        },
+        {
+          "field": "entDomestic",
+          "name": "内资企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            50000,
+            71000,
+            110000,
+            270000
+          ]
+        },
+        {
+          "field": "entLlc",
+          "name": "有限责任公司法人数",
+          "unit": "个",
+          "breaks": [
+            38000,
+            54000,
+            95000,
+            250000
+          ]
+        },
+        {
+          "field": "entJsc",
+          "name": "股份有限公司法人数",
+          "unit": "个",
+          "breaks": [
+            110,
+            120,
+            190,
+            570
+          ]
+        },
+        {
+          "field": "entNonCorp",
+          "name": "非公司企业法人数",
+          "unit": "个",
+          "breaks": [
+            360,
+            600,
+            6600,
+            15000
+          ]
+        },
+        {
+          "field": "entSoleProp",
+          "name": "个人独资企业法人数",
+          "unit": "个",
+          "breaks": [
+            3000,
+            5800,
+            10000,
+            15000
+          ]
+        },
+        {
+          "field": "entPartnership",
+          "name": "合伙企业法人数",
+          "unit": "个",
+          "breaks": [
+            140,
+            210,
+            530,
+            3000
+          ]
+        },
+        {
+          "field": "entOtherDomestic",
+          "name": "其他内资企业法人数",
+          "unit": "个",
+          "breaks": [
+            150,
+            210,
+            310,
+            530
+          ]
+        },
+        {
+          "field": "entHmtInvest",
+          "name": "港澳台投资企业法人数",
+          "unit": "个",
+          "breaks": [
+            49,
+            200,
+            520,
+            3200
+          ]
+        },
+        {
+          "field": "entForeignInvest",
+          "name": "外商投资企业法人数",
+          "unit": "个",
+          "breaks": [
+            36,
+            45,
+            120,
+            960
+          ]
+        },
+        {
+          "field": "aboveScaleInd",
+          "name": "规模以上工业企业数",
+          "unit": "个",
+          "breaks": [
+            310,
+            470,
+            880,
+            2400
+          ]
+        },
+        {
+          "field": "aboveScaleIndState",
+          "name": "规模以上国有控股工业企业数",
+          "unit": "个",
+          "breaks": [
+            29,
+            40,
+            57,
+            110
+          ]
+        },
+        {
+          "field": "aboveScaleIndDom",
+          "name": "规模以上内资工业企业数",
+          "unit": "个",
+          "breaks": [
+            600,
+            980,
+            2200,
+            6200
+          ]
+        },
+        {
+          "field": "aboveScaleIndHmt",
+          "name": "规模以上港澳台投资工业企业数",
+          "unit": "个",
+          "breaks": [
+            36,
+            53,
+            280,
+            600
+          ]
+        },
+        {
+          "field": "aboveScaleIndForeign",
+          "name": "规模以上外商投资工业企业数",
+          "unit": "个",
+          "breaks": [
+            10,
+            18,
+            170,
+            310
+          ]
+        },
+        {
+          "field": "indLarge",
+          "name": "规模以上大型工业企业数",
+          "unit": "个",
+          "breaks": [
+            3,
+            7,
+            25,
+            140
+          ]
+        },
+        {
+          "field": "indMedium",
+          "name": "规模以上中型工业企业数",
+          "unit": "个",
+          "breaks": [
+            17,
+            33,
+            94,
+            440
+          ]
+        },
+        {
+          "field": "indSmallMicro",
+          "name": "规模以上小微型工业企业数",
+          "unit": "个",
+          "breaks": [
+            580,
+            990,
+            2200,
+            6500
+          ]
+        },
+        {
+          "field": "indSmall",
+          "name": "规模以上小型工业企业数",
+          "unit": "个",
+          "breaks": [
+            62,
+            87,
+            190,
+            280
+          ]
+        },
+        {
+          "field": "indMicro",
+          "name": "规模以上微型工业企业数",
+          "unit": "个",
+          "breaks": [
+            50,
+            80,
+            180,
+            240
+          ]
+        },
+        {
+          "field": "constrTotal",
+          "name": "建筑业企业个数",
+          "unit": "个",
+          "breaks": [
+            230,
+            260,
+            490,
+            1100
+          ]
+        },
+        {
+          "field": "aboveScaleService",
+          "name": "规模以上服务业企业数",
+          "unit": "个",
+          "breaks": [
+            140,
+            230,
+            640,
+            2900
+          ]
+        },
+        {
+          "field": "aboveQuotaWholesale",
+          "name": "限额以上批发业企业数",
+          "unit": "个",
+          "breaks": [
+            230,
+            340,
+            1000,
+            3900
+          ]
+        },
+        {
+          "field": "aboveQuotaRetail",
+          "name": "限额以上零售业企业数",
+          "unit": "个",
+          "breaks": [
+            220,
+            290,
+            440,
+            1000
+          ]
+        },
+        {
+          "field": "aboveQuotaHotel",
+          "name": "限额以上住宿业企业数",
+          "unit": "个",
+          "breaks": [
+            70,
+            87,
+            140,
+            340
+          ]
+        },
+        {
+          "field": "aboveQuotaCatering",
+          "name": "限额以上餐饮业企业数",
+          "unit": "个",
+          "breaks": [
+            68,
+            140,
+            250,
+            820
+          ]
+        },
+        {
+          "field": "cultureTotal",
+          "name": "规模以上文化产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            130,
+            190,
+            260,
+            530
+          ]
+        },
+        {
+          "field": "aboveScaleAllUnits",
+          "name": "四上规模资质限额以上单位数",
+          "unit": "个",
+          "breaks": [
+            2300,
+            3500,
+            5800,
+            8100
+          ]
+        },
+        {
+          "field": "listedCompanies",
+          "name": "A股上市公司数",
+          "unit": "家",
+          "breaks": [
+            66,
+            68,
+            120,
+            420
+          ]
+        },
+        {
+          "field": "secA",
+          "name": "农林牧渔业单位数",
+          "unit": "个",
+          "breaks": [
+            2200,
+            3600,
+            6300,
+            8900
+          ]
+        },
+        {
+          "field": "secB",
+          "name": "采矿业单位数",
+          "unit": "个",
+          "breaks": [
+            27,
+            77,
+            130,
+            200
+          ]
+        },
+        {
+          "field": "secC",
+          "name": "制造业单位数",
+          "unit": "个",
+          "breaks": [
+            3900,
+            6500,
+            11000,
+            25000
+          ]
+        },
+        {
+          "field": "secD",
+          "name": "电力热力燃气及水供应单位数",
+          "unit": "个",
+          "breaks": [
+            270,
+            400,
+            620,
+            860
+          ]
+        },
+        {
+          "field": "secE",
+          "name": "建筑业单位数",
+          "unit": "个",
+          "breaks": [
+            2300,
+            4400,
+            10000,
+            17000
+          ]
+        },
+        {
+          "field": "secF",
+          "name": "批发和零售业单位数",
+          "unit": "个",
+          "breaks": [
+            2700,
+            7700,
+            17000,
+            57000
+          ]
+        },
+        {
+          "field": "secG",
+          "name": "交通运输仓储邮政业单位数",
+          "unit": "个",
+          "breaks": [
+            1000,
+            1400,
+            3100,
+            5500
+          ]
+        },
+        {
+          "field": "secH",
+          "name": "住宿和餐饮业单位数",
+          "unit": "个",
+          "breaks": [
+            770,
+            1100,
+            5900,
+            29000
+          ]
+        },
+        {
+          "field": "secI",
+          "name": "信息软件信息技术单位数",
+          "unit": "个",
+          "breaks": [
+            800,
+            1400,
+            2500,
+            11000
+          ]
+        },
+        {
+          "field": "secJ",
+          "name": "金融业单位数",
+          "unit": "个",
+          "breaks": [
+            74,
+            100,
+            140,
+            360
+          ]
+        },
+        {
+          "field": "secK",
+          "name": "房地产业单位数",
+          "unit": "个",
+          "breaks": [
+            1200,
+            1700,
+            3200,
+            7200
+          ]
+        },
+        {
+          "field": "secL",
+          "name": "租赁和商务服务业单位数",
+          "unit": "个",
+          "breaks": [
+            4900,
+            7700,
+            13000,
+            38000
+          ]
+        },
+        {
+          "field": "secM",
+          "name": "科研和技术服务业单位数",
+          "unit": "个",
+          "breaks": [
+            2300,
+            3300,
+            5500,
+            16000
+          ]
+        },
+        {
+          "field": "secN",
+          "name": "水利环境公共设施单位数",
+          "unit": "个",
+          "breaks": [
+            320,
+            410,
+            630,
+            1200
+          ]
+        },
+        {
+          "field": "secO",
+          "name": "居民服务修理其他单位数",
+          "unit": "个",
+          "breaks": [
+            1100,
+            1700,
+            2300,
+            6000
+          ]
+        },
+        {
+          "field": "secP",
+          "name": "教育单位数",
+          "unit": "个",
+          "breaks": [
+            1400,
+            2000,
+            3600,
+            5400
+          ]
+        },
+        {
+          "field": "secQ",
+          "name": "卫生和社会工作单位数",
+          "unit": "个",
+          "breaks": [
+            440,
+            670,
+            1200,
+            1900
+          ]
+        },
+        {
+          "field": "secR",
+          "name": "文化体育和娱乐业单位数",
+          "unit": "个",
+          "breaks": [
+            820,
+            1500,
+            2500,
+            5100
+          ]
+        },
+        {
+          "field": "secS",
+          "name": "公共管理社会保障单位数",
+          "unit": "个",
+          "breaks": [
+            2800,
+            3800,
+            5400,
+            7500
+          ]
+        },
+        {
+          "field": "legalRegDomestic",
+          "name": "内资登记法人单位数",
+          "unit": "个",
+          "breaks": [
+            50000,
+            71000,
+            110000,
+            270000
+          ]
+        },
+        {
+          "field": "legalRegLlc",
+          "name": "登记为有限责任公司的法人单位数",
+          "unit": "个",
+          "breaks": [
+            38000,
+            54000,
+            95000,
+            250000
+          ]
+        },
+        {
+          "field": "legalRegJsc",
+          "name": "登记为股份有限公司的法人单位数",
+          "unit": "个",
+          "breaks": [
+            110,
+            120,
+            190,
+            570
+          ]
+        },
+        {
+          "field": "legalRegNonCorp",
+          "name": "登记为非公司企业的法人单位数",
+          "unit": "个",
+          "breaks": [
+            360,
+            600,
+            6600,
+            15000
+          ]
+        },
+        {
+          "field": "legalRegSoleProp",
+          "name": "登记为个人独资企业的法人单位数",
+          "unit": "个",
+          "breaks": [
+            3000,
+            5800,
+            10000,
+            15000
+          ]
+        },
+        {
+          "field": "legalRegPartnership",
+          "name": "登记为合伙企业的法人单位数",
+          "unit": "个",
+          "breaks": [
+            140,
+            210,
+            530,
+            3000
+          ]
+        },
+        {
+          "field": "legalRegOtherDomestic",
+          "name": "其他内资登记法人单位数",
+          "unit": "个",
+          "breaks": [
+            150,
+            210,
+            310,
+            530
+          ]
+        },
+        {
+          "field": "legalRegHmtInvest",
+          "name": "港澳台投资登记法人单位数",
+          "unit": "个",
+          "breaks": [
+            49,
+            200,
+            520,
+            3200
+          ]
+        },
+        {
+          "field": "legalRegForeignInvest",
+          "name": "外商投资登记法人单位数",
+          "unit": "个",
+          "breaks": [
+            36,
+            45,
+            120,
+            960
+          ]
+        }
+      ],
+      "input": "datasets/entcity.json"
+    },
+    {
+      "id": "entcity2023",
+      "kind": "regional-observations",
+      "adapter": "json",
+      "title": "中国地级行政区五经普与年鉴法人单位数（2023年末）",
+      "level": "city",
+      "scopes": {
+        "city_all_legal_2023": "2023年末全行业法人单位（广东/山东/河南/陕西年鉴）",
+        "ec5_sec_tert_only": "2023年末二三产业法人单位（湖南/新疆五经普公报）"
+      },
+      "statusPriority": [
+        "official_census",
+        "official_yearbook"
+      ],
+      "statusLabels": {
+        "official_census": "五经普公报",
+        "official_yearbook": "省级统计年鉴回溯"
+      },
+      "indicators": [
+        {
+          "field": "legalEntitiesTotal",
+          "name": "全部法人单位数",
+          "unit": "个",
+          "breaks": [
+            51000,
+            81000,
+            120000,
+            210000
+          ]
+        },
+        {
+          "field": "legalEntitiesSecTert",
+          "name": "二三产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            12000,
+            31000,
+            44000,
+            73000
+          ]
+        },
+        {
+          "field": "estabTotal",
+          "name": "产业活动单位数",
+          "unit": "个",
+          "breaks": [
+            46000,
+            74000,
+            110000,
+            490000
+          ]
+        },
+        {
+          "field": "estabSecTert",
+          "name": "二三产业产业活动单位数",
+          "unit": "个",
+          "breaks": [
+            15000,
+            36000,
+            49000,
+            81000
+          ]
+        },
+        {
+          "field": "entLegalCount",
+          "name": "企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            58000,
+            78000,
+            95000,
+            140000
+          ]
+        },
+        {
+          "field": "primaryLegal",
+          "name": "第一产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            5000,
+            5700,
+            11000,
+            14000
+          ]
+        },
+        {
+          "field": "secondaryLegal",
+          "name": "第二产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            16000,
+            22000,
+            24000,
+            35000
+          ]
+        },
+        {
+          "field": "tertiaryLegal",
+          "name": "第三产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            49000,
+            69000,
+            86000,
+            120000
+          ]
+        }
+      ],
+      "input": "datasets/entcity2023.json"
+    },
+    {
+      "id": "entprovince",
+      "kind": "regional-observations",
+      "adapter": "json",
+      "title": "中国省级企业与法人单位统计（2024年）",
+      "level": "province",
+      "scopes": {
+        "cn_legal_sector": "内地31省全部法人单位分19行业（统计年鉴2025）",
+        "cn_legal_org": "内地31省全部法人单位按三次产业与机构类型（统计年鉴2025）",
+        "cn_ent_control": "内地31省企业法人单位按控股类型（统计年鉴2025）",
+        "cn_ent_reg": "内地31省企业法人单位按登记注册类型（统计年鉴2025）",
+        "cn_above_scale_ind": "规模以上工业企业（主营业务收入2000万元及以上）",
+        "cn_above_scale_ind_state": "规模以上国有控股工业企业",
+        "cn_above_scale_ind_private": "规模以上私营工业企业",
+        "cn_above_scale_ind_for_hmt": "规模以上外商及港澳台投资工业企业",
+        "cn_large_medium_ind": "大中型工业企业（统计划型标准）",
+        "cn_above_quota_wholesale": "限额以上批发业法人企业（2000万元及以上）",
+        "cn_above_quota_retail": "限额以上零售业法人企业（500万元及以上）",
+        "cn_above_quota_hotel": "限额以上住宿业法人企业（200万元及以上）",
+        "cn_above_quota_catering": "限额以上餐饮业法人企业（200万元及以上）",
+        "cn_constr_qualified": "有总承包和专业承包资质的建筑业企业",
+        "cn_real_estate": "房地产开发经营企业",
+        "cn_above_scale_culture": "规模以上文化及相关产业法人单位",
+        "cn_capco_listed": "A股上市公司（按证监会辖区归并31省）",
+        "hk_cr_local": "香港公司注册处本地及非香港公司定义",
+        "mo_dsec_flow": "澳门统计暨普查局新设解散公司期间流量定义",
+        "mo_ind_survey": "澳门工业调查有营运场所定义",
+        "mo_retail_survey": "澳门批零调查有营运场所定义",
+        "tw_mof_active": "台湾财政部营业中营利事业定义（实辖含金马）",
+        "tw_fia_tax_reg": "台湾财政资讯中心税籍登记定义（含停业含金马）"
+      },
+      "statusPriority": [
+        "official_yearbook",
+        "official_association",
+        "official_local_stat"
+      ],
+      "statusLabels": {
+        "official_yearbook": "国家统计年鉴公布",
+        "official_association": "行业协会官方报告",
+        "official_local_stat": "港澳台官方统计"
+      },
+      "indicators": [
+        {
+          "field": "legalEntitiesTotal",
+          "name": "全部法人单位数",
+          "unit": "个",
+          "breaks": [
+            460000,
+            790000,
+            1300000,
+            2400000
+          ]
+        },
+        {
+          "field": "entLegalCount",
+          "name": "企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            360000,
+            710000,
+            1300000,
+            2000000
+          ]
+        },
+        {
+          "field": "instLegalCount",
+          "name": "事业法人单位数",
+          "unit": "个",
+          "breaks": [
+            9500,
+            18000,
+            26000,
+            36000
+          ]
+        },
+        {
+          "field": "govLegalCount",
+          "name": "机关法人单位数",
+          "unit": "个",
+          "breaks": [
+            3600,
+            7500,
+            8800,
+            11000
+          ]
+        },
+        {
+          "field": "socLegalCount",
+          "name": "社团法人单位数",
+          "unit": "个",
+          "breaks": [
+            3600,
+            6400,
+            11000,
+            18000
+          ]
+        },
+        {
+          "field": "otherLegalCount",
+          "name": "其他法人单位数",
+          "unit": "个",
+          "breaks": [
+            27000,
+            74000,
+            110000,
+            140000
+          ]
+        },
+        {
+          "field": "primaryLegal",
+          "name": "第一产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            18000,
+            49000,
+            65000,
+            81000
+          ]
+        },
+        {
+          "field": "secondaryLegal",
+          "name": "第二产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            66000,
+            100000,
+            230000,
+            470000
+          ]
+        },
+        {
+          "field": "tertiaryLegal",
+          "name": "第三产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            350000,
+            640000,
+            1100000,
+            1800000
+          ]
+        },
+        {
+          "field": "stateCtrl",
+          "name": "国有控股企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            6300,
+            9100,
+            12000,
+            17000
+          ]
+        },
+        {
+          "field": "collectiveCtrl",
+          "name": "集体控股企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            1800,
+            4000,
+            6100,
+            8500
+          ]
+        },
+        {
+          "field": "privateCtrl",
+          "name": "私人控股企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            350000,
+            700000,
+            1200000,
+            2000000
+          ]
+        },
+        {
+          "field": "hmtCtrl",
+          "name": "港澳台商控股企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            230,
+            870,
+            1600,
+            8700
+          ]
+        },
+        {
+          "field": "foreignCtrl",
+          "name": "外商控股企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            220,
+            740,
+            1700,
+            9200
+          ]
+        },
+        {
+          "field": "otherCtrl",
+          "name": "其他控股企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            270,
+            390,
+            870,
+            2100
+          ]
+        },
+        {
+          "field": "entDomestic",
+          "name": "内资企业法人单位数",
+          "unit": "个",
+          "breaks": [
+            360000,
+            710000,
+            1300000,
+            2000000
+          ]
+        },
+        {
+          "field": "entLlc",
+          "name": "有限责任公司企业法人数",
+          "unit": "个",
+          "breaks": [
+            320000,
+            560000,
+            1200000,
+            1900000
+          ]
+        },
+        {
+          "field": "entJsc",
+          "name": "股份有限公司企业法人数",
+          "unit": "个",
+          "breaks": [
+            1100,
+            1900,
+            3400,
+            5200
+          ]
+        },
+        {
+          "field": "entNonCorp",
+          "name": "非公司企业法人数",
+          "unit": "个",
+          "breaks": [
+            1400,
+            3100,
+            4300,
+            7900
+          ]
+        },
+        {
+          "field": "entSoleProp",
+          "name": "个人独资企业法人数",
+          "unit": "个",
+          "breaks": [
+            14000,
+            39000,
+            110000,
+            140000
+          ]
+        },
+        {
+          "field": "entPartnership",
+          "name": "合伙企业法人数",
+          "unit": "个",
+          "breaks": [
+            1700,
+            3700,
+            8800,
+            16000
+          ]
+        },
+        {
+          "field": "entOtherDomestic",
+          "name": "其他内资企业法人数",
+          "unit": "个",
+          "breaks": [
+            5,
+            9,
+            13,
+            20
+          ]
+        },
+        {
+          "field": "entHmtInvest",
+          "name": "港澳台投资企业法人数",
+          "unit": "个",
+          "breaks": [
+            250,
+            1000,
+            1900,
+            8900
+          ]
+        },
+        {
+          "field": "entForeignInvest",
+          "name": "外商投资企业法人数",
+          "unit": "个",
+          "breaks": [
+            300,
+            770,
+            1700,
+            10000
+          ]
+        },
+        {
+          "field": "aboveScaleInd",
+          "name": "规模以上工业企业数",
+          "unit": "个",
+          "breaks": [
+            3400,
+            6200,
+            19000,
+            26000
+          ]
+        },
+        {
+          "field": "aboveScaleIndState",
+          "name": "规模以上国有控股工业企业数",
+          "unit": "个",
+          "breaks": [
+            630,
+            870,
+            1100,
+            1600
+          ]
+        },
+        {
+          "field": "aboveScaleIndPrivate",
+          "name": "规模以上私营工业企业数",
+          "unit": "个",
+          "breaks": [
+            1900,
+            4000,
+            14000,
+            21000
+          ]
+        },
+        {
+          "field": "aboveScaleIndForeignHmt",
+          "name": "规模以上外商及港澳台工业企业数",
+          "unit": "个",
+          "breaks": [
+            100,
+            230,
+            710,
+            2700
+          ]
+        },
+        {
+          "field": "largeMediumInd",
+          "name": "大中型工业企业数",
+          "unit": "个",
+          "breaks": [
+            400,
+            660,
+            1300,
+            2000
+          ]
+        },
+        {
+          "field": "constrTotal",
+          "name": "有资质建筑业企业数",
+          "unit": "个",
+          "breaks": [
+            2300,
+            3100,
+            6000,
+            11000
+          ]
+        },
+        {
+          "field": "aboveQuotaWholesale",
+          "name": "限额以上批发业法人企业数",
+          "unit": "个",
+          "breaks": [
+            2100,
+            4400,
+            8300,
+            17000
+          ]
+        },
+        {
+          "field": "aboveQuotaRetail",
+          "name": "限额以上零售业法人企业数",
+          "unit": "个",
+          "breaks": [
+            1700,
+            3200,
+            6300,
+            11000
+          ]
+        },
+        {
+          "field": "aboveQuotaHotel",
+          "name": "限额以上住宿业法人企业数",
+          "unit": "个",
+          "breaks": [
+            480,
+            810,
+            1600,
+            2600
+          ]
+        },
+        {
+          "field": "aboveQuotaCatering",
+          "name": "限额以上餐饮业法人企业数",
+          "unit": "个",
+          "breaks": [
+            450,
+            1100,
+            2900,
+            4400
+          ]
+        },
+        {
+          "field": "realEstateTotal",
+          "name": "房地产开发经营企业数",
+          "unit": "个",
+          "breaks": [
+            1300,
+            2500,
+            3000,
+            5800
+          ]
+        },
+        {
+          "field": "cultureTotal",
+          "name": "规模以上文化产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            310,
+            910,
+            2800,
+            4600
+          ]
+        },
+        {
+          "field": "listedCompanies",
+          "name": "A股上市公司数",
+          "unit": "家",
+          "breaks": [
+            35,
+            61,
+            150,
+            450
+          ]
+        },
+        {
+          "field": "localRegisteredStock",
+          "name": "香港本地注册公司存量",
+          "unit": "间",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "totalRegisteredStock",
+          "name": "香港公司注册总存量",
+          "unit": "间",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "newCompaniesPeriod",
+          "name": "港澳全年新成立公司数",
+          "unit": "间",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "dissolvedCompaniesPeriod",
+          "name": "澳门全年解散公司数",
+          "unit": "间",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "localActiveIndEstab",
+          "name": "澳门有营运工业场所数",
+          "unit": "间",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "localActiveTradeEstab",
+          "name": "澳门有营运批零场所数",
+          "unit": "间",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "localActiveBusinessUnits",
+          "name": "台湾营业中营利事业家数",
+          "unit": "家",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "localTaxRegisteredUnits",
+          "name": "台湾税籍登记营业人家数",
+          "unit": "家",
+          "breaks": [
+            10,
+            100,
+            1000,
+            10000
+          ]
+        },
+        {
+          "field": "secA",
+          "name": "农林牧渔业单位数",
+          "unit": "个",
+          "breaks": [
+            17000,
+            54000,
+            73000,
+            100000
+          ]
+        },
+        {
+          "field": "secB",
+          "name": "采矿业单位数",
+          "unit": "个",
+          "breaks": [
+            370,
+            1000,
+            2100,
+            3500
+          ]
+        },
+        {
+          "field": "secC",
+          "name": "制造业单位数",
+          "unit": "个",
+          "breaks": [
+            21000,
+            47000,
+            100000,
+            280000
+          ]
+        },
+        {
+          "field": "secD",
+          "name": "电力热力燃气及水供应单位数",
+          "unit": "个",
+          "breaks": [
+            1300,
+            3300,
+            7200,
+            8800
+          ]
+        },
+        {
+          "field": "secE",
+          "name": "建筑业单位数",
+          "unit": "个",
+          "breaks": [
+            32000,
+            50000,
+            87000,
+            180000
+          ]
+        },
+        {
+          "field": "secF",
+          "name": "批发和零售业单位数",
+          "unit": "个",
+          "breaks": [
+            120000,
+            240000,
+            310000,
+            730000
+          ]
+        },
+        {
+          "field": "secG",
+          "name": "交通运输仓储邮政业单位数",
+          "unit": "个",
+          "breaks": [
+            14000,
+            21000,
+            28000,
+            46000
+          ]
+        },
+        {
+          "field": "secH",
+          "name": "住宿和餐饮业单位数",
+          "unit": "个",
+          "breaks": [
+            6700,
+            16000,
+            28000,
+            51000
+          ]
+        },
+        {
+          "field": "secI",
+          "name": "信息软件信息技术单位数",
+          "unit": "个",
+          "breaks": [
+            16000,
+            26000,
+            54000,
+            120000
+          ]
+        },
+        {
+          "field": "secJ",
+          "name": "金融业单位数",
+          "unit": "个",
+          "breaks": [
+            1400,
+            1900,
+            2900,
+            7700
+          ]
+        },
+        {
+          "field": "secK",
+          "name": "房地产业单位数",
+          "unit": "个",
+          "breaks": [
+            15000,
+            22000,
+            34000,
+            61000
+          ]
+        },
+        {
+          "field": "secL",
+          "name": "租赁和商务服务业单位数",
+          "unit": "个",
+          "breaks": [
+            57000,
+            110000,
+            150000,
+            260000
+          ]
+        },
+        {
+          "field": "secM",
+          "name": "科研和技术服务业单位数",
+          "unit": "个",
+          "breaks": [
+            24000,
+            43000,
+            87000,
+            140000
+          ]
+        },
+        {
+          "field": "secN",
+          "name": "水利环境公共设施单位数",
+          "unit": "个",
+          "breaks": [
+            3200,
+            4900,
+            9900,
+            14000
+          ]
+        },
+        {
+          "field": "secO",
+          "name": "居民服务修理其他单位数",
+          "unit": "个",
+          "breaks": [
+            11000,
+            23000,
+            36000,
+            58000
+          ]
+        },
+        {
+          "field": "secP",
+          "name": "教育单位数",
+          "unit": "个",
+          "breaks": [
+            11000,
+            17000,
+            25000,
+            44000
+          ]
+        },
+        {
+          "field": "secQ",
+          "name": "卫生和社会工作单位数",
+          "unit": "个",
+          "breaks": [
+            5100,
+            7900,
+            11000,
+            24000
+          ]
+        },
+        {
+          "field": "secR",
+          "name": "文化体育和娱乐业单位数",
+          "unit": "个",
+          "breaks": [
+            8900,
+            18000,
+            37000,
+            61000
+          ]
+        },
+        {
+          "field": "secS",
+          "name": "公共管理社会保障单位数",
+          "unit": "个",
+          "breaks": [
+            15000,
+            40000,
+            53000,
+            81000
+          ]
+        },
+        {
+          "field": "legalTotalOrg",
+          "name": "按机构类型分组的法人单位合计",
+          "unit": "个",
+          "breaks": [
+            459260,
+            787899,
+            1015414,
+            1671573
+          ]
+        },
+        {
+          "field": "entCtrlTotal",
+          "name": "按控股类型分组的企业法人合计",
+          "unit": "个",
+          "breaks": [
+            357876,
+            711838,
+            874171,
+            1490324
+          ]
+        },
+        {
+          "field": "entRegTotal",
+          "name": "按登记注册类型分组的企业法人合计",
+          "unit": "个",
+          "breaks": [
+            357876,
+            711838,
+            874171,
+            1490324
+          ]
+        },
+        {
+          "field": "constrDomestic",
+          "name": "有资质内资建筑业企业数",
+          "unit": "个",
+          "breaks": [
+            2326,
+            3095,
+            4721,
+            9516
+          ]
+        },
+        {
+          "field": "constrHmt",
+          "name": "有资质港澳台投资建筑业企业数",
+          "unit": "个",
+          "breaks": [
+            2,
+            3,
+            5,
+            17
+          ]
+        },
+        {
+          "field": "constrForeign",
+          "name": "有资质外商投资建筑业企业数",
+          "unit": "个",
+          "breaks": [
+            2,
+            3,
+            5,
+            9
+          ]
+        },
+        {
+          "field": "realEstateDomestic",
+          "name": "内资房地产开发经营企业数",
+          "unit": "个",
+          "breaks": [
+            1230,
+            2326,
+            2708,
+            4125
+          ]
+        },
+        {
+          "field": "realEstateHmt",
+          "name": "港澳台投资房地产开发经营企业数",
+          "unit": "个",
+          "breaks": [
+            10,
+            26,
+            41,
+            106
+          ]
+        },
+        {
+          "field": "realEstateForeign",
+          "name": "外商投资房地产开发经营企业数",
+          "unit": "个",
+          "breaks": [
+            4,
+            9,
+            12,
+            27
+          ]
+        },
+        {
+          "field": "cultureMfg",
+          "name": "规模以上文化制造业法人单位数",
+          "unit": "个",
+          "breaks": [
+            19,
+            131,
+            336,
+            1242
+          ]
+        },
+        {
+          "field": "cultureTrade",
+          "name": "规模以上文化批发和零售业法人单位数",
+          "unit": "个",
+          "breaks": [
+            85,
+            193,
+            407,
+            659
+          ]
+        },
+        {
+          "field": "cultureService",
+          "name": "规模以上文化服务业法人单位数",
+          "unit": "个",
+          "breaks": [
+            210,
+            483,
+            1153,
+            2282
+          ]
+        },
+        {
+          "field": "nonLocalRegisteredStock",
+          "name": "香港注册非香港公司存量",
+          "unit": "间",
+          "breaks": [
+            3025,
+            6050,
+            9075,
+            12100
+          ]
+        }
+      ],
+      "input": "datasets/entprovince.json"
+    },
+    {
+      "id": "entprovince2023",
+      "kind": "regional-observations",
+      "adapter": "json",
+      "title": "第五次全国经济普查分省法人单位数（2023年末）",
+      "level": "province",
+      "scopes": {
+        "ec5_2023_prov_all_legal": "2023年五经普分省全部法人单位（含一二三产及19行业门类）"
+      },
+      "statusPriority": [
+        "official_census"
+      ],
+      "statusLabels": {
+        "official_census": "五经普年鉴汇总公布"
+      },
+      "indicators": [
+        {
+          "field": "legalEntitiesTotal",
+          "name": "五经普全部法人单位数",
+          "unit": "个",
+          "breaks": [
+            430000,
+            780000,
+            1200000,
+            2200000
+          ]
+        },
+        {
+          "field": "primaryLegal",
+          "name": "第一产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            19000,
+            54000,
+            66000,
+            87000
+          ]
+        },
+        {
+          "field": "secondaryLegal",
+          "name": "第二产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            60000,
+            93000,
+            210000,
+            430000
+          ]
+        },
+        {
+          "field": "tertiaryLegal",
+          "name": "第三产业法人单位数",
+          "unit": "个",
+          "breaks": [
+            310000,
+            570000,
+            1000000,
+            1700000
+          ]
+        },
+        {
+          "field": "secA",
+          "name": "农林牧渔业单位数",
+          "unit": "个",
+          "breaks": [
+            20000,
+            64000,
+            78000,
+            100000
+          ]
+        },
+        {
+          "field": "secB",
+          "name": "采矿业单位数",
+          "unit": "个",
+          "breaks": [
+            290,
+            1100,
+            2200,
+            3200
+          ]
+        },
+        {
+          "field": "secC",
+          "name": "制造业单位数",
+          "unit": "个",
+          "breaks": [
+            25000,
+            45000,
+            93000,
+            260000
+          ]
+        },
+        {
+          "field": "secD",
+          "name": "电力热力燃气及水供应单位数",
+          "unit": "个",
+          "breaks": [
+            1600,
+            3100,
+            6200,
+            7500
+          ]
+        },
+        {
+          "field": "secE",
+          "name": "建筑业单位数",
+          "unit": "个",
+          "breaks": [
+            29000,
+            43000,
+            77000,
+            160000
+          ]
+        },
+        {
+          "field": "secF",
+          "name": "批发和零售业单位数",
+          "unit": "个",
+          "breaks": [
+            100000,
+            210000,
+            290000,
+            670000
+          ]
+        },
+        {
+          "field": "secG",
+          "name": "交通运输仓储邮政业单位数",
+          "unit": "个",
+          "breaks": [
+            13000,
+            19000,
+            29000,
+            45000
+          ]
+        },
+        {
+          "field": "secH",
+          "name": "住宿和餐饮业单位数",
+          "unit": "个",
+          "breaks": [
+            5600,
+            14000,
+            27000,
+            40000
+          ]
+        },
+        {
+          "field": "secI",
+          "name": "信息软件信息技术单位数",
+          "unit": "个",
+          "breaks": [
+            14000,
+            25000,
+            54000,
+            100000
+          ]
+        },
+        {
+          "field": "secJ",
+          "name": "金融业单位数",
+          "unit": "个",
+          "breaks": [
+            1200,
+            1700,
+            2700,
+            7400
+          ]
+        },
+        {
+          "field": "secK",
+          "name": "房地产业单位数",
+          "unit": "个",
+          "breaks": [
+            14000,
+            22000,
+            35000,
+            61000
+          ]
+        },
+        {
+          "field": "secL",
+          "name": "租赁和商务服务业单位数",
+          "unit": "个",
+          "breaks": [
+            50000,
+            100000,
+            140000,
+            230000
+          ]
+        },
+        {
+          "field": "secM",
+          "name": "科研和技术服务业单位数",
+          "unit": "个",
+          "breaks": [
+            21000,
+            40000,
+            68000,
+            130000
+          ]
+        },
+        {
+          "field": "secN",
+          "name": "水利环境公共设施单位数",
+          "unit": "个",
+          "breaks": [
+            3000,
+            4800,
+            9600,
+            13000
+          ]
+        },
+        {
+          "field": "secO",
+          "name": "居民服务修理其他单位数",
+          "unit": "个",
+          "breaks": [
+            10000,
+            24000,
+            34000,
+            51000
+          ]
+        },
+        {
+          "field": "secP",
+          "name": "教育单位数",
+          "unit": "个",
+          "breaks": [
+            11000,
+            19000,
+            31000,
+            44000
+          ]
+        },
+        {
+          "field": "secQ",
+          "name": "卫生和社会工作单位数",
+          "unit": "个",
+          "breaks": [
+            4800,
+            8400,
+            13000,
+            22000
+          ]
+        },
+        {
+          "field": "secR",
+          "name": "文化体育和娱乐业单位数",
+          "unit": "个",
+          "breaks": [
+            7700,
+            15000,
+            31000,
+            53000
+          ]
+        },
+        {
+          "field": "secS",
+          "name": "公共管理社会保障单位数",
+          "unit": "个",
+          "breaks": [
+            18000,
+            41000,
+            54000,
+            81000
+          ]
+        }
+      ],
+      "input": "datasets/entprovince2023.json"
     }
   ],
   "resources": "datasets/resources.json"

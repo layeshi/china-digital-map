@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "zhejiang-round313-linhai-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3456/site/attach/0/94a1f7067c9b4b8ebba229c858c0c16e.pdf",
+      "publisher": "台州市统计局、国家统计局台州调查队",
+      "title": "台州统计年鉴2024"
+    },
+    "zhejiang-round313-linhai-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2787/site/attach/0/dd84b5fdc7f746e392c5c6d70b417283.pdf",
+      "publisher": "台州市财政局",
+      "title": "台州市2024年全市和市本级一般公共预算执行情况及2025年预算草案"
+    }
+  },
+  "rows": [
+    {
+      "code": 331082,
+      "year": 2023,
+      "source": "zhejiang-round313-linhai-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表17-113、17-115、17-116，PDF第57–58页",
+      "note": "取临海市单列条目，税收按一般公共预算收入减表17-115全部非税收入科目计算。",
+      "taxRevenueWan": 581718,
+      "nonTaxRevenueWan": 98753,
+      "budgetRevenueWan": 680471,
+      "budgetExpenditureWan": 1143538
+    },
+    {
+      "code": 331082,
+      "year": 2024,
+      "source": "zhejiang-round313-linhai-2024",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2024年全市和市本级收入、支出执行表，PDF第105、107、109、111页，以及其余八区县财政表",
+      "note": "以台州全市减市本级、椒江、黄岩、路桥、三门、天台、仙居、温岭、玉环同年财政数据，得到临海市财政余项。市本级包含市级园区，三门表为预计执行，保留到0.01亿元，与临海全年预算收支及财政税额外部核对值一致。各原表及余项见第313批原表调查。",
+      "taxRevenueWan": 581700,
+      "nonTaxRevenueWan": 108500,
+      "budgetRevenueWan": 690200,
+      "budgetExpenditureWan": 1243300,
+      "roundingWan": 100
+    }
+  ]
+}

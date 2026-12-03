@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "liaoning-round300-210781-2023": {
+      "url": "http://www.lnlh.gov.cn/info/1353/40790.htm",
+      "publisher": "凌海市人民政府",
+      "title": "关于凌海市2023年市本级财政决算（草案）及2024年上半年预算执行情况的报告"
+    },
+    "liaoning-round300-210781-2024": {
+      "url": "http://www.lnlh.gov.cn/info/1353/45439.htm",
+      "publisher": "凌海市人民政府",
+      "title": "关于凌海市2024年市本级财政决算（草案）及2025年上半年预算执行情况的报告"
+    },
+    "liaoning-round300-210781-2025": {
+      "url": "http://www.lnlh.gov.cn/info/1353/49562.htm",
+      "publisher": "凌海市人民政府",
+      "title": "关于凌海市2025年市本级财政决算（草案）和2026年上半年预算执行情况的汇报"
+    }
+  },
+  "rows": [
+    {
+      "code": 210781,
+      "year": 2023,
+      "source": "liaoning-round300-210781-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一、2023年全市决算情况，第（一）项全市一般公共预算收支决算情况",
+      "note": "取决算正文当年全市地方一般公共预算收支，报告分别列示全市与市本级。",
+      "taxRevenueWan": 97480,
+      "nonTaxRevenueWan": 42398,
+      "budgetRevenueWan": 139878,
+      "budgetExpenditureWan": 371674
+    },
+    {
+      "code": 210781,
+      "year": 2023,
+      "source": "liaoning-round300-210781-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "二、2023年市本级决算情况，第（一）项市本级一般公共预算收支决算情况",
+      "note": "取决算正文当年市本级地方一般公共预算收支，报告分别列示全市与市本级。",
+      "taxRevenueWan": 55972,
+      "nonTaxRevenueWan": 33666,
+      "budgetRevenueWan": 89638,
+      "budgetExpenditureWan": 306339
+    },
+    {
+      "code": 210781,
+      "year": 2024,
+      "source": "liaoning-round300-210781-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一、2024年全市决算情况，第（一）项全市一般公共预算收支决算情况",
+      "note": "取决算正文当年全市地方一般公共预算收支，报告分别列示全市与市本级。",
+      "taxRevenueWan": 92644,
+      "nonTaxRevenueWan": 63911,
+      "budgetRevenueWan": 156555,
+      "budgetExpenditureWan": 377478
+    },
+    {
+      "code": 210781,
+      "year": 2024,
+      "source": "liaoning-round300-210781-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "二、2024年市本级决算情况，第（一）项市本级一般公共预算收支决算情况",
+      "note": "取决算正文当年市本级地方一般公共预算收支，报告分别列示全市与市本级。",
+      "taxRevenueWan": 66062,
+      "nonTaxRevenueWan": 56638,
+      "budgetRevenueWan": 122700,
+      "budgetExpenditureWan": 312585
+    },
+    {
+      "code": 210781,
+      "year": 2025,
+      "source": "liaoning-round300-210781-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一、2025年全市决算情况，第（一）项全市一般公共预算收支决算情况",
+      "note": "取决算正文当年全市地方一般公共预算收支，报告分别列示全市与市本级。",
+      "taxRevenueWan": 71699,
+      "nonTaxRevenueWan": 66432,
+      "budgetRevenueWan": 138131,
+      "budgetExpenditureWan": 306605
+    },
+    {
+      "code": 210781,
+      "year": 2025,
+      "source": "liaoning-round300-210781-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "二、2025年市本级决算情况，第（一）项市本级一般公共预算收支决算情况",
+      "note": "取决算正文当年市本级地方一般公共预算收支，报告分别列示全市与市本级。",
+      "taxRevenueWan": 59731,
+      "nonTaxRevenueWan": 65286,
+      "budgetRevenueWan": 125017,
+      "budgetExpenditureWan": 283829
+    }
+  ]
+}

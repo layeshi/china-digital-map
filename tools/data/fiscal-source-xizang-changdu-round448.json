@@ -1,0 +1,57 @@
+{
+  "sources": {
+    "xizang-round448-chaya23": {
+      "url": "https://chaya.changdu.gov.cn/cyxrmzf/c105857/202210/e75e0df385a24505af178d45a9abaf24.shtml",
+      "publisher": "察雅县人民政府",
+      "title": "财政金融（2023年察雅县经济和财政实绩）"
+    },
+    "xizang-round448-mangkang23": {
+      "url": "https://mangkang.changdu.gov.cn/mkx/c101900/202406/dbe15192fb4d4151830ac0a27ec00a91/files/db77731da8d14d5cbd23e0e995eea85f.pdf#page=1",
+      "publisher": "芒康县人民政府",
+      "title": "芒康县2023年财政预算执行情况与2024年预算（草案）的报告"
+    },
+    "xizang-round448-mangkang25": {
+      "url": "http://mangkang.changdu.gov.cn/mkx/c101900/202604/429c15b5a5c54cec8e87ebaba86568cc.shtml",
+      "publisher": "芒康县人民政府",
+      "title": "芒康县2025年财政预算执行情况和2026年预算（草案）的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540325,
+      "year": 2023,
+      "source": "xizang-round448-chaya23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融，正文2023年度一般公共预算收入",
+      "budgetRevenueWan": 10252,
+      "note": "县政府2023年全年经济指标，预算收入完成年初任务127.91%。未列税收、非税及预算支出。"
+    },
+    {
+      "code": 540328,
+      "year": 2023,
+      "source": "xizang-round448-mangkang23",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "PDF第1—2页，一、2023年预算执行情况（一）",
+      "budgetRevenueWan": 20211,
+      "taxRevenueWan": 10036,
+      "nonTaxRevenueWan": 10175,
+      "budgetExpenditureWan": 264554,
+      "note": "县年度执行报告的本年一般公共预算收支，税收、非税均为正文分项。"
+    },
+    {
+      "code": 540328,
+      "year": 2025,
+      "source": "xizang-round448-mangkang25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "一、2025年预算执行情况（一）收入和支出项目执行情况",
+      "budgetRevenueWan": 24243,
+      "taxRevenueWan": 12375,
+      "nonTaxRevenueWan": 11868,
+      "budgetExpenditureWan": 241781,
+      "note": "采用县年度执行段地方一般公共预算收入和功能分类支出合计，排除总财力、补助及其他平衡项。"
+    }
+  ]
+}

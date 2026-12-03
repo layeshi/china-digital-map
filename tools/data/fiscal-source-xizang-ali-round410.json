@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "xizang-round410-ali-2023-comparison": {
+      "url": "https://cz.al.gov.cn/info/2593/25022.htm",
+      "publisher": "阿里地区财政局",
+      "title": "阿里地区2024年财政决算报告（含本级上年比较）"
+    },
+    "xizang-round410-ali-2025-economy": {
+      "url": "https://www.al.gov.cn/zjal/jjsh.htm",
+      "publisher": "阿里地区行政公署",
+      "title": "阿里地区经济社会概况"
+    }
+  },
+  "rows": [
+    {
+      "code": 542500,
+      "year": 2023,
+      "source": "xizang-round410-ali-2023-comparison",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "正文第一部分第（一）项，地区本级地方一般公共预算收入、税收及非税的上年比较",
+      "budgetRevenueWan": 24132,
+      "taxRevenueWan": 9988,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_rate",
+      "nonTaxRevenueWan": 14144,
+      "roundingWan": 1,
+      "note": "依次年名义万元值及公布同比估算。按万元整数试算，税收9988万元复现增长3.91%，非税14144万元复现2.02%，两项合计24132万元对应收入增长2.81%。保留报告四舍五入误差；2023年决算附件仍待直接复核。"
+    },
+    {
+      "code": 542500,
+      "year": 2025,
+      "source": "xizang-round410-ali-2025-economy",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "2025年全地区经济指标段，全年一般公共预算支出",
+      "budgetExpenditureWan": 1746100,
+      "roundingWan": 100,
+      "note": "地区行政公署所列全地区全年支出。该段地方财政收入37094万元及同比与2017年官方分县原表相同，2025年预算收入及税额留空。2025年支出增速与2024年自治区分级余额复算相符，支出仍待同范围政府决算原表。"
+    }
+  ]
+}

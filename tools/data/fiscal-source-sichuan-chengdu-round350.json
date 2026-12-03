@@ -1,0 +1,155 @@
+{
+  "sources": {
+    "sichuan-round350-xinjin23-24": {
+      "url": "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3163145&mode=save&priority=0#page=10",
+      "publisher": "联合资信、中国货币网",
+      "title": "新津新城发展集团有限公司评级报告（政府财政决算及预算执行摘录）"
+    },
+    "sichuan-round350-xinjin25": {
+      "url": "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3361518&mode=save&priority=0#page=17",
+      "publisher": "东方金诚、中国货币网",
+      "title": "成都市新津交通建设投资有限责任公司2026年度跟踪评级报告（政府财政资料摘录）"
+    },
+    "sichuan-round350-jintang": {
+      "url": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3361498&mode=save&priority=0#page=8",
+      "publisher": "中诚信国际、中国货币网",
+      "title": "四川花园水城城乡产业发展投资开发有限责任公司2026年度跟踪评级报告（金堂政府公开数据）"
+    },
+    "sichuan-round350-dujiangyan23": {
+      "url": "https://www.quyushuju.com/forum.php?mod=viewthread&tid=80729",
+      "publisher": "都江堰市统计局",
+      "title": "2023年都江堰市国民经济和社会发展统计公报（全文转载）"
+    },
+    "sichuan-round350-dujiangyan24": {
+      "url": "https://www.dfratings.com/uploads/files/2025/0627/U6SgUaA5M0zUBuoqvMDLL8hZtRoO50i5vKIxwt53.pdf#page=18",
+      "publisher": "东方金诚",
+      "title": "都江堰兴堰投资有限公司2025年度跟踪评级报告（政府预算执行摘录）"
+    },
+    "sichuan-round350-dujiangyan25": {
+      "url": "https://tjgb.hongheiku.com/wp-content/uploads/2026/05/1778938117-15047750778775142402025%E5%B9%B4%E9%83%BD%E6%B1%9F%E5%A0%B0%E5%B8%82%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf#page=5",
+      "publisher": "都江堰市统计局",
+      "title": "2025年都江堰市国民经济和社会发展统计公报（全文转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 510118,
+      "year": 2023,
+      "source": "sichuan-round350-xinjin23-24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "评级报告图表3新津区主要财力指标，2023年列，区政府决算报告第一部分",
+      "note": "表3注明来自区政府财政决算及预算执行。2023年税收20.05亿元，区政府决算报告同精度复核全区收支。",
+      "budgetRevenueWan": 371400,
+      "taxRevenueWan": 200500,
+      "budgetExpenditureWan": 585500,
+      "roundingWan": 100
+    },
+    {
+      "code": 510118,
+      "year": 2024,
+      "source": "sichuan-round350-xinjin23-24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "评级报告图表3新津区主要财力指标，2024年列，四川统计年鉴2025表12-9第25行",
+      "note": "政府来源图表3绝对税收20.47亿元，收支与区政府决算报告同精度相符，采用省统计年鉴万元数。",
+      "budgetRevenueWan": 400562,
+      "taxRevenueWan": 204700,
+      "budgetExpenditureWan": 620222,
+      "roundingWan": 100
+    },
+    {
+      "code": 510118,
+      "year": 2025,
+      "source": "sichuan-round350-xinjin25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "评级报告PDF第17页图表12，2025年执行；成都市分区县统计表收入及支出",
+      "note": "据区财政全年执行，收入41.32亿元。税收占比50.16%、财政自给率72.14%，分别按0.01亿元折算税收约20.73亿元、支出约57.28亿元，支出估计误差约150万元，与区政府资料整理的绝对税额及市分区支出表0.1亿元精度一致。",
+      "budgetRevenueWan": 413200,
+      "taxRevenueWan": 207300,
+      "budgetExpenditureWan": 572800,
+      "roundingWan": 150,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share"
+    },
+    {
+      "code": 510121,
+      "year": 2023,
+      "source": "sichuan-round350-jintang",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "中国货币网披露跟踪评级报告PDF第8页，表1",
+      "note": "报告表1注明数据来自金堂县人民政府官方网站，三项为县财政公开数，原发布精度0.01亿元。",
+      "budgetRevenueWan": 447600,
+      "taxRevenueWan": 170600,
+      "budgetExpenditureWan": 753700,
+      "roundingWan": 100
+    },
+    {
+      "code": 510121,
+      "year": 2024,
+      "source": "sichuan-round350-jintang",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "跟踪评级报告PDF第8页，表1；四川统计年鉴2025表12-9第26行",
+      "note": "采用注明来源为金堂县人民政府的绝对税收17.83亿元，和县统计公报17.8亿元一致。该表收支与省统计年鉴同精度一致，取省统计年鉴万元数。",
+      "budgetRevenueWan": 511113,
+      "taxRevenueWan": 178300,
+      "budgetExpenditureWan": 917969,
+      "roundingWan": 100
+    },
+    {
+      "code": 510121,
+      "year": 2025,
+      "source": "sichuan-round350-jintang",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "中国货币网披露跟踪评级报告PDF第8页，表1",
+      "note": "同表列2025年县财政三项实绩，收支与成都市分区县公开数据在0.1亿元精度一致。",
+      "budgetRevenueWan": 544700,
+      "taxRevenueWan": 181700,
+      "budgetExpenditureWan": 835400,
+      "roundingWan": 100
+    },
+    {
+      "code": 510181,
+      "year": 2023,
+      "source": "sichuan-round350-dujiangyan23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "2023年都江堰市统计公报第九节财政和金融",
+      "note": "公报署名都江堰市统计局。税收、收支取公报同一段，和引述财政决算的公开报告收支及税比相合。",
+      "budgetRevenueWan": 403100,
+      "taxRevenueWan": 206400,
+      "budgetExpenditureWan": 623900,
+      "roundingWan": 100
+    },
+    {
+      "code": 510181,
+      "year": 2024,
+      "source": "sichuan-round350-dujiangyan24",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "PDF第18页图表12，2024预算执行；四川统计年鉴2025表12-9第29行；次年统计公报第十节",
+      "note": "政府执行摘录给出的税收比率51.80%与省年鉴收入计算出约21.05亿元，次年公报税收21.51亿元、同比增长2.2%交叉核对。保留约100万元误差，市财政原决算小计及青城山等范围待核。",
+      "budgetRevenueWan": 406356,
+      "taxRevenueWan": 210500,
+      "budgetExpenditureWan": 692220,
+      "roundingWan": 100,
+      "taxRevenueMethod": "budget_revenue_times_published_tax_share"
+    },
+    {
+      "code": 510181,
+      "year": 2025,
+      "source": "sichuan-round350-dujiangyan25",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "2025年公报PDF第5—6页第十节财政和金融及注释4",
+      "note": "公报同段明确全年地方一般公共预算收入、税收和支出为执行数，采用0.01亿元精度。",
+      "budgetRevenueWan": 417800,
+      "taxRevenueWan": 215100,
+      "budgetExpenditureWan": 632300,
+      "roundingWan": 100
+    }
+  ]
+}

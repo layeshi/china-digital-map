@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "hebei-round379-beidaihe-2023": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/48784.html",
+      "publisher": "北戴河区统计公报，红黑统计公报库全文转载",
+      "title": "北戴河区2023年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 130304,
+      "year": 2023,
+      "source": "hebei-round379-beidaihe-2023",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融段，全年一般公共预算收入与支出",
+      "budgetRevenueWan": 90800,
+      "budgetExpenditureWan": 153200,
+      "roundingWan": 100,
+      "note": "采用同份公报一般公共预算收支9.08亿元和15.32亿元；另列的18.18亿元为全部财政收入。公报未列地方预算税收分项。"
+    }
+  ]
+}

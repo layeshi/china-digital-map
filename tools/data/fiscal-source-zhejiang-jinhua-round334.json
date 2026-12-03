@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "zhejiang-round334-jinhua-2024-yearbook": {
+      "title": "金华统计年鉴2024",
+      "publisher": "金华市统计局、国家统计局金华调查队",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3552/site/attach/0/f929620090a748498287f54414adfe28.pdf"
+    },
+    "zhejiang-round334-wuyi-2024-disclosure": {
+      "title": "武义县国有资本投资集团有限公司2025年度跟踪评级报告（引录武义县财政局公开数据）",
+      "publisher": "中诚信国际信用评级有限责任公司，上海证券交易所披露",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/corporate/c/new/2025-06-28/127841_20250628_0SCW.pdf"
+    },
+    "zhejiang-round334-lanxi-2024-communique": {
+      "title": "2024年兰溪市国民经济和社会发展统计公报（全文转录）",
+      "publisher": "兰溪市统计局",
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/58495.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 330723,
+      "year": 2023,
+      "source": "zhejiang-round334-jinhua-2024-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9—4、9—5续表，PDF第187、189页，武义县列",
+      "note": "年鉴分县地方财政收入下列税收、非税。",
+      "taxRevenueWan": 265159,
+      "nonTaxRevenueWan": 81441,
+      "budgetRevenueWan": 346600,
+      "budgetExpenditureWan": 608842
+    },
+    {
+      "code": 330723,
+      "year": 2024,
+      "source": "zhejiang-round334-wuyi-2024-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "图表3，PDF第8页，2024年列",
+      "note": "图表注明采用县财政局公开信息，收支与县统计公报一致，2023年列与同范围的金华市官方年鉴舍入后一致。非税为同表差额；政府决算页待取。",
+      "taxRevenueWan": 308800,
+      "nonTaxRevenueWan": 68400,
+      "budgetRevenueWan": 377200,
+      "budgetExpenditureWan": 699500,
+      "roundingWan": 100
+    },
+    {
+      "code": 330781,
+      "year": 2023,
+      "source": "zhejiang-round334-jinhua-2024-yearbook",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "表9—4、9—5，PDF第186、188页，兰溪市列",
+      "note": "年鉴分县地方财政收入下列税收、非税。",
+      "taxRevenueWan": 312529,
+      "nonTaxRevenueWan": 56569,
+      "budgetRevenueWan": 369098,
+      "budgetExpenditureWan": 749946
+    },
+    {
+      "code": 330781,
+      "year": 2024,
+      "source": "zhejiang-round334-lanxi-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政、金融段，地方一般公共预算收支",
+      "note": "取公报全市地方预算收支同段，政府公开的土地征收成片开发方案确认收支全市同额。核对年鉴2023年对照及2024年同比。",
+      "taxRevenueWan": 307700,
+      "nonTaxRevenueWan": 84700,
+      "budgetRevenueWan": 392400,
+      "budgetExpenditureWan": 838800,
+      "roundingWan": 100
+    }
+  ]
+}

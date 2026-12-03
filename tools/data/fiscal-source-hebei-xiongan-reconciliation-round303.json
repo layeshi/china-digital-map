@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "hebei-round303-130629-2024": {
+      "url": "https://www.xiongan.gov.cn/20250815/55ee154e81654d3bbc6989f33626347f/544941d0291142ad9167f3b7d115b3bd.pdf",
+      "publisher": "河北雄安新区财政局",
+      "title": "2024年雄安新区财政决算公开报表"
+    }
+  },
+  "rows": [
+    {
+      "code": 130629,
+      "year": 2024,
+      "source": "hebei-round303-130629-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "雄安新区财政决算第一、二部分各§1、§2（PDF第5–6、40–41页）；雄县决算§1、§2（第6–7页）；安新县决算§1、§2（第5–6页）",
+      "note": "依据全新区决算减新区本级、雄县本级、安新县财政决算所得的容城县本级余项。13个税种和7类非税逐项拆分分别与税收、非税合计闭合。雄县、安新县原表分别见 hebei-round49-xiongxian、hebei-round50-anxin；容城县原附件下载仍出错，拆分方法和全部链接见第303批原表调查。",
+      "taxRevenueWan": 51675,
+      "nonTaxRevenueWan": 4967,
+      "budgetRevenueWan": 56642,
+      "budgetExpenditureWan": 378668
+    }
+  ]
+}

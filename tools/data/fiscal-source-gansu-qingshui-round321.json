@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "gansu-round321-qingshui-2023": {
+      "url": "https://www.tsqs.gov.cn/info/1110/783230.htm",
+      "publisher": "清水县财政局",
+      "title": "清水县2023年财政总决算"
+    },
+    "gansu-round321-qingshui-2024": {
+      "url": "https://www.tsqs.gov.cn/info/1110/886410.htm",
+      "publisher": "清水县财政局",
+      "title": "清水县2024年财政总决算"
+    },
+    "gansu-round321-qingshui-2025": {
+      "url": "https://www.tsqs.gov.cn/info/1110/966440.htm",
+      "publisher": "清水县财政局",
+      "title": "清水县2025年度财政总决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 620521,
+      "year": 2023,
+      "source": "gansu-round321-qingshui-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2收入表1-1、附件3支出表1-2，分别取第7、23、31和231行决算列",
+      "note": "采用全县一般公共预算。2024年决算比较列与本年值相符。",
+      "taxRevenueWan": 13558,
+      "nonTaxRevenueWan": 7472,
+      "budgetRevenueWan": 21030,
+      "budgetExpenditureWan": 294541
+    },
+    {
+      "code": 620521,
+      "year": 2024,
+      "source": "gansu-round321-qingshui-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2收入表1-1、附件3支出表1-2，分别取第7、23、31和233行决算列",
+      "note": "采用全县一般公共预算。同年决算附表，报告说明一般公共预算支出较此前执行报告减少69万元。次年附表比较比例可复核四项。",
+      "taxRevenueWan": 11264,
+      "nonTaxRevenueWan": 11093,
+      "budgetRevenueWan": 22357,
+      "budgetExpenditureWan": 301246
+    },
+    {
+      "code": 620521,
+      "year": 2025,
+      "source": "gansu-round321-qingshui-2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件2收入表1-1、附件3支出表1-2，分别取第7、22、30和233行决算列",
+      "note": "采用全县一般公共预算。决算附表直列收入构成，收支总额与决算报告一致。",
+      "taxRevenueWan": 12458,
+      "nonTaxRevenueWan": 10281,
+      "budgetRevenueWan": 22739,
+      "budgetExpenditureWan": 287726
+    }
+  ]
+}

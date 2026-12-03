@@ -1,0 +1,118 @@
+{
+  "sources": {
+    "zhejiang-round333-lucheng-2024": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/58069.html",
+      "publisher": "鹿城区统计局",
+      "title": "2024年鹿城区国民经济和社会发展统计公报（全文转录）"
+    },
+    "zhejiang-round333-dongtou-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1832/site/attach/0/aeb42f8d688c4f27b1a660110be2f845.pdf",
+      "publisher": "洞头区人民政府、洞头区财政局",
+      "title": "关于2023年区级财政决算的报告"
+    },
+    "zhejiang-round333-dongtou-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2662/site/attach/0/58d32a431379490e972bc3e840235c6b.pdf",
+      "publisher": "洞头区财政局（工作总结由温州政府公开的用海论证报告引录）",
+      "title": "洞头区财政局（国资办）2024年工作总结和2025年工作思路（官方公示附件引录）"
+    },
+    "zhejiang-round333-pingyang-2024": {
+      "url": "https://zgrkk.com/reports/4517.html",
+      "publisher": "平阳县经济发展局",
+      "title": "2024年平阳县国民经济和社会发展统计公报（全文转录）"
+    },
+    "zhejiang-round333-ruian-2024": {
+      "url": "https://www.ruian.gov.cn/art/2025/4/8/art_1229247736_4285978.html",
+      "publisher": "瑞安市统计局",
+      "title": "2024年瑞安市国民经济和社会发展统计公报"
+    },
+    "zhejiang-round333-longgang-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2016/site/attach/0/6f5c58d567ea4deb92158b54fc52d444.pdf",
+      "publisher": "龙港市人民政府、龙港市财政局",
+      "title": "关于龙港市2024年财政预算调整方案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 330302,
+      "year": 2024,
+      "source": "zhejiang-round333-lucheng-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政及金融段",
+      "note": "取统计公报区财政当年收支，非税为同段差额。政府工作报告的一般公共预算收入同额，同比描述有差异。",
+      "taxRevenueWan": 236600,
+      "nonTaxRevenueWan": 77700,
+      "budgetRevenueWan": 314300,
+      "budgetExpenditureWan": 886800,
+      "roundingWan": 100
+    },
+    {
+      "code": 330305,
+      "year": 2023,
+      "source": "zhejiang-round333-dongtou-2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1、2，PDF第11—13页，2023年决算数列",
+      "note": "区本级决算。与第127批入库的执行数一致，用决算原件补强。",
+      "taxRevenueWan": 60771,
+      "nonTaxRevenueWan": 51310,
+      "budgetRevenueWan": 112081,
+      "budgetExpenditureWan": 369799
+    },
+    {
+      "code": 330305,
+      "year": 2024,
+      "source": "zhejiang-round333-dongtou-2024",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "PDF第69页（印刷第62页），洞头区社会经济概况，2024年1—12月",
+      "note": "财政局工作总结列同段税、非税及收支。区统计公报同额指出为区本级，含海经区的全区另列16.92亿元预算收入。",
+      "taxRevenueWan": 61000,
+      "nonTaxRevenueWan": 51600,
+      "budgetRevenueWan": 112600,
+      "budgetExpenditureWan": 339100,
+      "roundingWan": 100
+    },
+    {
+      "code": 330326,
+      "year": 2024,
+      "source": "zhejiang-round333-pingyang-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、金融、证券和保险，首段",
+      "note": "取全县财政范围，非税为同段差额。平阳县融媒体报道政府执行报告中的全县收支同额。",
+      "taxRevenueWan": 334900,
+      "nonTaxRevenueWan": 66300,
+      "budgetRevenueWan": 401200,
+      "budgetExpenditureWan": 900100,
+      "roundingWan": 100
+    },
+    {
+      "code": 330381,
+      "year": 2024,
+      "source": "zhejiang-round333-ruian-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政和金融，全年全市财政收支段",
+      "note": "公报全市预算税收及收支，非税为同段差额。已定位政府发布页，正文经公报全文转录核对，另有余杭概览可比收支精度。",
+      "taxRevenueWan": 678000,
+      "nonTaxRevenueWan": 127000,
+      "budgetRevenueWan": 805000,
+      "budgetExpenditureWan": 1442000,
+      "roundingWan": 1000
+    },
+    {
+      "code": 330383,
+      "year": 2023,
+      "source": "zhejiang-round333-longgang-2023",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "PDF第8、12页，全市一般公共预算收入表及收支平衡表，2023年执行数列",
+      "note": "取2023年执行数列。2024年调整后栏只作预算线索。",
+      "taxRevenueWan": 146015,
+      "nonTaxRevenueWan": 58689,
+      "budgetRevenueWan": 204704,
+      "budgetExpenditureWan": 392326
+    }
+  ]
+}

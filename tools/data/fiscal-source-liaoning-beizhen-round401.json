@@ -1,0 +1,39 @@
+{
+  "sources": {
+    "liaoning-round401-jinzhou-2024": {
+      "url": "https://czj.jz.gov.cn/info/1023/4943.htm",
+      "publisher": "锦州市财政局",
+      "title": "关于锦州市2024年财政决算（草案）的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 210700,
+      "year": 2024,
+      "source": "liaoning-round401-jinzhou-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "正文第一部分第（二）项第1点，市本级（含开发区、高新区）",
+      "budgetRevenueWan": 467000,
+      "taxRevenueWan": 165000,
+      "nonTaxRevenueWan": 302000,
+      "budgetExpenditureWan": 1155000,
+      "roundingWan": 1000,
+      "note": "含滨海和松山的市本级，按正文0.1亿元精度。附件1-7标题明确两个新区。"
+    },
+    {
+      "code": 210782,
+      "year": 2024,
+      "source": "liaoning-round401-jinzhou-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "正文第一部分第（一）、（二）项，附件1-7标题；辽宁统计年鉴2025表8-4及8-6；北镇市2024年财政决算报告第一部分",
+      "budgetRevenueWan": 93200,
+      "taxRevenueWan": 45000,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "budgetExpenditureWan": 349200,
+      "roundingWan": 1000,
+      "note": "约数。全锦州税收642265万元减含滨海、松山的市本级165000万元及其余六县区432110万元，余45155万元，按0.1亿元精度录入。以同一分级计算收入93554万元、支出349309万元，与北镇全市决算的93200、349200万元在市本级公开精度内一致，收支采用北镇全市决算；非税为同范围收入减税收约数。北镇收入表仍待直接核对。"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sources": {
+    "sichuan-round328-jiangyang-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/60541.html",
+      "publisher": "江阳区统计局",
+      "title": "江阳区2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round328-longmatan-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64727.html",
+      "publisher": "龙马潭区统计局",
+      "title": "龙马潭区2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round328-luxian-2024-communique": {
+      "url": "https://www.zgrkk.com/reports/3615.html",
+      "publisher": "泸县统计局",
+      "title": "泸县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round328-hejiang-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/61765.html",
+      "publisher": "合江县统计局",
+      "title": "合江县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round328-xuyong-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64903.html",
+      "publisher": "叙永县统计局",
+      "title": "叙永县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "sichuan-round328-gulin-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64611.html",
+      "publisher": "古蔺县统计局",
+      "title": "古蔺县2024年国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 510502,
+      "year": 2024,
+      "source": "sichuan-round328-jiangyang-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "八、财政和金融，财政收支",
+      "note": "公报明示三项收支均排除泸州国家高新区、江阳经开区及市本级分享；非税为同段收入与税收之差。",
+      "roundingWan": 100,
+      "taxRevenueWan": 118300,
+      "nonTaxRevenueWan": 142500,
+      "budgetRevenueWan": 260800,
+      "budgetExpenditureWan": 477500
+    },
+    {
+      "code": 510504,
+      "year": 2024,
+      "source": "sichuan-round328-longmatan-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "六、财政、金融，财政段",
+      "note": "采用区统计公报同段四项，上海证券交易所披露的债券评级报告确认区政府和市年鉴来源的收入与税额。临港片区财政边界待核。",
+      "roundingWan": 100,
+      "taxRevenueWan": 76500,
+      "nonTaxRevenueWan": 106700,
+      "budgetRevenueWan": 183200,
+      "budgetExpenditureWan": 328400
+    },
+    {
+      "code": 510521,
+      "year": 2024,
+      "source": "sichuan-round328-luxian-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "七、财政和金融，全年全县地方财政收支段",
+      "note": "选取公报全县一般公共预算分项，含基金的地方财政收支总额另列。",
+      "roundingWan": 1000,
+      "taxRevenueWan": 88000,
+      "nonTaxRevenueWan": 47000,
+      "budgetRevenueWan": 135000,
+      "budgetExpenditureWan": 592000
+    },
+    {
+      "code": 510522,
+      "year": 2024,
+      "source": "sichuan-round328-hejiang-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "八、财政与金融，财政收支",
+      "note": "公报四项同段，财政数据由县财政局等部门提供。",
+      "roundingWan": 1000,
+      "taxRevenueWan": 68000,
+      "nonTaxRevenueWan": 48000,
+      "budgetRevenueWan": 116000,
+      "budgetExpenditureWan": 494000
+    },
+    {
+      "code": 510524,
+      "year": 2024,
+      "source": "sichuan-round328-xuyong-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "九、财政和金融，财政收支",
+      "note": "公报财政数据来自县财政局；非税为同段收入与税收之差。",
+      "roundingWan": 100,
+      "taxRevenueWan": 78600,
+      "nonTaxRevenueWan": 47000,
+      "budgetRevenueWan": 125600,
+      "budgetExpenditureWan": 512800
+    },
+    {
+      "code": 510525,
+      "year": 2024,
+      "source": "sichuan-round328-gulin-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "七、财政和金融，财政收支",
+      "note": "公报全县财政数据来自县财政局；非税为同段收入与税收之差，园区分设财政范围待原表核对。",
+      "roundingWan": 1000,
+      "taxRevenueWan": 266000,
+      "nonTaxRevenueWan": 61000,
+      "budgetRevenueWan": 327000,
+      "budgetExpenditureWan": 692000
+    }
+  ]
+}

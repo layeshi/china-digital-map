@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "liaoning-round340-beizhen-2023-final": {
+      "url": "http://www.bzs.gov.cn/info/1496/41121.htm",
+      "publisher": "北镇市人民政府",
+      "title": "关于北镇市2023年财政决算（草案）的报告"
+    },
+    "liaoning-round340-beizhen-2024-final": {
+      "url": "http://www.bzs.gov.cn/info/1496/45183.htm",
+      "publisher": "北镇市人民政府",
+      "title": "关于北镇市2024年财政决算（草案）的报告"
+    },
+    "liaoning-round340-beizhen-2025-final": {
+      "url": "http://www.bzs.gov.cn/info/1496/48521.htm",
+      "publisher": "北镇市人民政府",
+      "title": "关于北镇市2025年财政决算（草案）的报告"
+    },
+    "liaoning-round340-beizhen-2025-communique": {
+      "url": "http://www.bzs.gov.cn/info/1660/47981.htm",
+      "publisher": "北镇市人民政府",
+      "title": "北镇市人民政府2025年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 210782,
+      "year": 2023,
+      "source": "liaoning-round340-beizhen-2023-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市决算部分，一般公共预算收支",
+      "budgetRevenueWan": 80900,
+      "budgetExpenditureWan": 336000,
+      "roundingWan": 1000,
+      "note": "报告披露地方一般公共预算收入和功能性支出，绝对税额尚待附表。"
+    },
+    {
+      "code": 210782,
+      "year": 2023,
+      "source": "liaoning-round340-beizhen-2023-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "市本级决算部分，一般公共预算收支",
+      "budgetRevenueWan": 46100,
+      "budgetExpenditureWan": 233600,
+      "roundingWan": 100,
+      "note": "报告披露地方一般公共预算收入和功能性支出，绝对税额尚待附表。"
+    },
+    {
+      "code": 210782,
+      "year": 2024,
+      "source": "liaoning-round340-beizhen-2024-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市决算部分，一般公共预算收支",
+      "budgetRevenueWan": 93200,
+      "budgetExpenditureWan": 349200,
+      "roundingWan": 100,
+      "note": "报告披露地方一般公共预算收入和功能性支出，绝对税额尚待附表。 2025年报告全市支出同比基数对应34.92亿元，本级支出的同比基数与本年报告有0.04亿元差异。"
+    },
+    {
+      "code": 210782,
+      "year": 2024,
+      "source": "liaoning-round340-beizhen-2024-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "市本级决算部分，一般公共预算收支",
+      "budgetRevenueWan": 60500,
+      "budgetExpenditureWan": 267700,
+      "roundingWan": 100,
+      "note": "报告披露地方一般公共预算收入和功能性支出，绝对税额尚待附表。 本级一般公共预算收支段收入为6.05亿元，超收安排段写6.04亿元，取收支段。"
+    },
+    {
+      "code": 210782,
+      "year": 2025,
+      "source": "liaoning-round340-beizhen-2025-final",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "全市决算部分，一般公共预算收支",
+      "budgetRevenueWan": 63700,
+      "budgetExpenditureWan": 287000,
+      "roundingWan": 100,
+      "note": "报告披露地方一般公共预算收入和功能性支出，绝对税额尚待附表。"
+    },
+    {
+      "code": 210782,
+      "year": 2025,
+      "source": "liaoning-round340-beizhen-2025-final",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "市本级决算部分，一般公共预算收支",
+      "budgetRevenueWan": 40000,
+      "budgetExpenditureWan": 224200,
+      "roundingWan": 100,
+      "note": "报告披露地方一般公共预算收入和功能性支出，绝对税额尚待附表。"
+    },
+    {
+      "code": 210782,
+      "year": 2025,
+      "source": "liaoning-round340-beizhen-2025-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "六、财政、保险业",
+      "budgetRevenueWan": 63742,
+      "budgetExpenditureWan": 286973,
+      "note": "全市财政，精度万元。决算报告的亿元表示数与此一致。"
+    }
+  ]
+}

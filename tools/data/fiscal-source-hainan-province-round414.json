@@ -1,0 +1,62 @@
+{
+  "sources": {
+    "hainan-round414-stat23": {
+      "url": "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023/202402/t20240220_3598617.html",
+      "publisher": "海南省统计局、国家统计局海南调查总队",
+      "title": "2023年海南省国民经济和社会发展统计公报"
+    },
+    "hainan-round414-yearbook24": {
+      "url": "https://wzs.hainan.gov.cn/wzs/tjnj/202604/68152401765c4a60b42a5352b486517f/files/9715c5eef51443a2b732e85fc7ccbb91.pdf#page=78",
+      "publisher": "五指山市统计局，原表摘自海南统计年鉴2025",
+      "title": "五指山统计年鉴2025表4-6、4-7"
+    },
+    "hainan-round414-stat25": {
+      "url": "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023_88252/202602/t20260226_4032927.html",
+      "publisher": "海南省统计局、国家统计局海南调查总队",
+      "title": "2025年海南省国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 460000,
+      "year": 2023,
+      "source": "hainan-round414-stat23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八部分“财政金融”，全省地方一般公共预算全年收支段",
+      "budgetRevenueWan": 9006900,
+      "taxRevenueWan": 6673500,
+      "nonTaxRevenueWan": 2333400,
+      "budgetExpenditureWan": 22573300,
+      "roundingWan": 100,
+      "note": "全省地方一般公共预算收支，均按公报0.01亿元的精度。"
+    },
+    {
+      "code": 460000,
+      "year": 2024,
+      "source": "hainan-round414-yearbook24",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第78—80页表4-6、4-7“全省总计”行",
+      "budgetRevenueWan": 8905105,
+      "taxRevenueWan": 6605857,
+      "nonTaxRevenueWan": 2299248,
+      "budgetExpenditureWan": 22932126,
+      "note": "摘自海南统计年鉴，取全省总计的万元表值。市县明细仅列18地，未单列三沙。"
+    },
+    {
+      "code": 460000,
+      "year": 2025,
+      "source": "hainan-round414-stat25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第八部分“财政金融”，全省地方一般公共预算全年收支段",
+      "budgetRevenueWan": 9037400,
+      "taxRevenueWan": 6901300,
+      "nonTaxRevenueWan": 2136000,
+      "budgetExpenditureWan": 23444900,
+      "roundingWan": 100,
+      "note": "全省地方一般公共预算收支。收入比税收与非税之和多100万元，按公报各项0.01亿元精度保留原值。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "xizang-round399-bianba25": {
+      "url": "https://bianba.changdu.gov.cn/bbxrmzf/c102040/202604/93f2ffe97600459f8fc13febe92bcd11.shtml",
+      "publisher": "边坝县财政局",
+      "title": "2025年边坝县财政决算、“三公”经费决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 540330,
+      "year": 2025,
+      "scope": "government_level",
+      "status": "final",
+      "source": "xizang-round399-bianba25",
+      "locator": "附件《2025年边坝县财政决算.xls》，录入01表L01的C5、C6和C353，单位元",
+      "budgetRevenueWan": 4789.6238,
+      "taxRevenueWan": 2522.6238,
+      "nonTaxRevenueWan": 2267,
+      "note": "县财政局收入录入表，分科目金额与税收、非税小计相符。支出表C5原始缓存为错误值，支出留空。"
+    }
+  ]
+}

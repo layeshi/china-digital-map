@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "xizang-round343-zhanang-2025-final": {
+      "url": "http://www.zhanang.gov.cn/zwgk/zdlyxxgk/yjsgk/202611/t20261110_179364.html",
+      "publisher": "扎囊县人民政府、扎囊县财政局",
+      "title": "扎囊县2025年度全县财政决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 540521,
+      "year": 2024,
+      "source": "xizang-round343-zhanang-2025-final",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第二部分第一节，2025年全县一般公共预算收支决算及较上年决算变动",
+      "note": "由2025年明确的较上年决算减少996万元和支出增加8274万元还原2024年全县收支。上年税额根据2688万元、同比下降8.04%反推约2923万元，计入舍入区间2922.31—2923.71万元。非税为同口径预算收入差额3729万元，与次年非税同比反推约3729.11万元一致。估计误差约1万元，2024年绝对分项原表待核。",
+      "taxRevenueWan": 2923,
+      "nonTaxRevenueWan": 3729,
+      "budgetRevenueWan": 6652,
+      "budgetExpenditureWan": 155486,
+      "roundingWan": 1
+    }
+  ]
+}

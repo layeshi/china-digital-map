@@ -1,0 +1,240 @@
+{
+  "sources": {
+    "qinghai-round345-maqin23": {
+      "url": "https://www.maqin.gov.cn/zwgk/fdzdgknr/ysjs/202411/t20241118_306445.html",
+      "publisher": "玛沁县人民政府",
+      "title": "2023年玛沁县政府决算公开"
+    },
+    "qinghai-round345-maqin24": {
+      "url": "https://www.maqin.gov.cn/zwgk/fdzdgknr/ysjs/202512/t20251231_390182.html",
+      "publisher": "玛沁县人民政府",
+      "title": "2024年玛沁县政府决算"
+    },
+    "qinghai-round345-banma23": {
+      "url": "https://www.banma.gov.cn/zwgk/fdzdgknr/ysjs/202412/t20241205_275637.html",
+      "publisher": "班玛县人民政府",
+      "title": "2023年班玛县政府决算公开"
+    },
+    "qinghai-round345-banma24": {
+      "url": "https://www.banma.gov.cn/zwgk/fdzdgknr/ysjs/202512/t20251210_387996.html",
+      "publisher": "班玛县人民政府",
+      "title": "2024年度班玛县本级政府决算情况说明及附表"
+    },
+    "qinghai-round345-gande24": {
+      "url": "https://www.gande.gov.cn/zwgk/fdzdgknr/ysjs/202509/t20250905_373369.html",
+      "publisher": "甘德县人民政府、县财政局",
+      "title": "2024年甘德县政府决算公开"
+    },
+    "qinghai-round345-dari23": {
+      "url": "https://www.dari.gov.cn/zwgk/fdzdgknr/ysjs/202410/t20241006_315685.html",
+      "publisher": "达日县人民政府、县财政局",
+      "title": "达日县2023年度财政总决算报表"
+    },
+    "qinghai-round345-dari24": {
+      "url": "https://www.dari.gov.cn/zwgk/fdzdgknr/ysjs/202601/t20260115_392303.html",
+      "publisher": "达日县人民政府、县财政局",
+      "title": "达日县2024年财政预算执行情况和2025年财政预算（草案）的报告"
+    },
+    "qinghai-round345-dari25": {
+      "url": "https://www.dari.gov.cn/zwgk/fdzdgknr/ysjs/202610/t20261019_447433.html",
+      "publisher": "达日县人民政府、县财政局",
+      "title": "2025年青海省达日县财政决算公开"
+    },
+    "qinghai-round345-jiuzhi24": {
+      "url": "https://www.jiuzhixian.gov.cn/zwgk/fdzdgknr/ysjs/202511/P020251110595373883432.pdf",
+      "publisher": "久治县人民政府、县财政局",
+      "title": "2024年度久治县本级财政总决算"
+    },
+    "qinghai-round345-jiuzhi25": {
+      "url": "https://www.jiuzhixian.gov.cn/zwgk/fdzdgknr/ysjs/202607/t20260730_418412.html",
+      "publisher": "久治县人民政府、县财政局",
+      "title": "2025年度久治县本级财政总决算公开目录及报表"
+    },
+    "qinghai-round345-maduo23": {
+      "url": "https://www.maduo.gov.cn/zwgk/fdzdgknr/ysjs/202411/t20241118_303058.html",
+      "publisher": "玛多县人民政府、县财政局",
+      "title": "2023年度玛多县政府决算公开"
+    },
+    "qinghai-round345-maduo24": {
+      "url": "https://www.maduo.gov.cn/zwgk/fdzdgknr/ysjs/202511/t20251121_376577.html",
+      "publisher": "玛多县人民政府、县财政局",
+      "title": "玛多县2024年财政总决算公开"
+    },
+    "qinghai-round345-maduo25": {
+      "url": "https://www.maduo.gov.cn/zwgk/fdzdgknr/ysjs/202611/t20261125_451344.html",
+      "publisher": "玛多县人民政府、县财政局",
+      "title": "2025年度玛多县政府决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 632621,
+      "year": 2023,
+      "source": "qinghai-round345-maqin23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "本级财政总决算公开报表PDF第2—3页，表1-1、表1-2决算数",
+      "note": "县本级收支总表及决算说明一致。",
+      "budgetRevenueWan": 14330,
+      "taxRevenueWan": 8590,
+      "nonTaxRevenueWan": 5740,
+      "budgetExpenditureWan": 212409
+    },
+    {
+      "code": 632621,
+      "year": 2024,
+      "source": "qinghai-round345-maqin24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "ZIP内《2024年度玛沁县本级财政总决算公开目录及报表》PDF第2—3页，表1-1、表1-2",
+      "note": "县本级决算表两张及本级决算说明收支一致。",
+      "budgetRevenueWan": 15779,
+      "taxRevenueWan": 12804,
+      "nonTaxRevenueWan": 2975,
+      "budgetExpenditureWan": 207318
+    },
+    {
+      "code": 632622,
+      "year": 2023,
+      "source": "qinghai-round345-banma23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "公开页第2、3张表图，2023年度政府一般公共预算收支决算总表1-1、1-2",
+      "note": "县政府财政决算，表1-1税收1022、非税1114，表1-2收支复核。",
+      "budgetRevenueWan": 2136,
+      "taxRevenueWan": 1022,
+      "nonTaxRevenueWan": 1114,
+      "budgetExpenditureWan": 156607
+    },
+    {
+      "code": 632622,
+      "year": 2024,
+      "source": "qinghai-round345-banma24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2024年度班玛县本级财政总决算公开目录及报表》表1-1、1-2",
+      "note": "县本级工作簿，报告使用的全县收支与本级表一致。",
+      "budgetRevenueWan": 2401,
+      "taxRevenueWan": 1044,
+      "nonTaxRevenueWan": 1357,
+      "budgetExpenditureWan": 183982
+    },
+    {
+      "code": 632623,
+      "year": 2024,
+      "source": "qinghai-round345-gande24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《2024年度甘德县财政总决算公开目录及报表(1)》PDF第2—3页表1-1、1-2，以及政府决算公开报表表1、2、4",
+      "note": "按本级总决算表，两版2024年表的四项及决算说明均一致。旧版2023年对照分项无法闭合。",
+      "budgetRevenueWan": 2061,
+      "taxRevenueWan": 952,
+      "nonTaxRevenueWan": 1109,
+      "budgetExpenditureWan": 193270
+    },
+    {
+      "code": 632624,
+      "year": 2023,
+      "source": "qinghai-round345-dari23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "达日县财政总决算PDF录入01表、02表与05表，决算数",
+      "note": "县财政总决算，收入与2024年报告全年变动金额及比率相符。",
+      "budgetRevenueWan": 3059,
+      "taxRevenueWan": 1422,
+      "nonTaxRevenueWan": 1637,
+      "budgetExpenditureWan": 166388
+    },
+    {
+      "code": 632624,
+      "year": 2024,
+      "source": "qinghai-round345-dari24",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件报告印刷第2—3页，2024年财政预算执行情况第1项",
+      "note": "全县全年财政执行实绩，2025年政府决算报告的同期各项金额可回算核对。",
+      "budgetRevenueWan": 3505,
+      "taxRevenueWan": 2355,
+      "nonTaxRevenueWan": 1150,
+      "budgetExpenditureWan": 206630
+    },
+    {
+      "code": 632624,
+      "year": 2025,
+      "source": "qinghai-round345-dari25",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件《达日县2025年财政决算公开》录入01表、02表，决算数",
+      "note": "县财政总决算，按公布的2025年实际地方收入。",
+      "budgetRevenueWan": 3373,
+      "taxRevenueWan": 1046,
+      "nonTaxRevenueWan": 2327,
+      "budgetExpenditureWan": 185939
+    },
+    {
+      "code": 632625,
+      "year": 2024,
+      "source": "qinghai-round345-jiuzhi24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "PDF第2页表1-1、表2及表3；同目录《2024年度久治县本级政府决算情况说明》第1页",
+      "note": "表1-1及表2决算分项一致，支出分项和本级决算说明合计198117万元。表2标题误写2023年。全县执行和统计公报为税1790、非税1187，原表与执行差1万元。",
+      "budgetRevenueWan": 2977,
+      "taxRevenueWan": 1789,
+      "nonTaxRevenueWan": 1188,
+      "budgetExpenditureWan": 198117
+    },
+    {
+      "code": 632625,
+      "year": 2025,
+      "source": "qinghai-round345-jiuzhi25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "公开页第2张表图表1-1、第4张表图表2；本级决算情况说明第4张图",
+      "note": "表图决算数计算收入合计3594，支出145320在同目录本级决算情况说明的年度实绩中复核。",
+      "budgetRevenueWan": 3594,
+      "taxRevenueWan": 825,
+      "nonTaxRevenueWan": 2769,
+      "budgetExpenditureWan": 145320
+    },
+    {
+      "code": 632626,
+      "year": 2023,
+      "source": "qinghai-round345-maduo23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "《2023年政府决算公开报表》表1、2和4，财政决算报告及县本级情况说明",
+      "note": "按县财政决算范围，收入分项与2023年财政决算报告一致。",
+      "budgetRevenueWan": 3213,
+      "taxRevenueWan": 1336,
+      "nonTaxRevenueWan": 1877,
+      "budgetExpenditureWan": 134367
+    },
+    {
+      "code": 632626,
+      "year": 2024,
+      "source": "qinghai-round345-maduo24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《玛多县2024年财政总决算报表》录入01表、02表和县本级情况说明第1页",
+      "note": "县本级情况说明核实收支。决算原表、财政决算报告和县统计公报一致，乡镇录入表单列栏目为空。",
+      "budgetRevenueWan": 2773,
+      "taxRevenueWan": 1420,
+      "nonTaxRevenueWan": 1353,
+      "budgetExpenditureWan": 182147
+    },
+    {
+      "code": 632626,
+      "year": 2025,
+      "source": "qinghai-round345-maduo25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件财政总决算录入01表、02表及决算情况说明",
+      "note": "按县财政决算范围，支出和收入分项与报告、县统计公报一致。",
+      "budgetRevenueWan": 3204,
+      "taxRevenueWan": 664,
+      "nonTaxRevenueWan": 2540,
+      "budgetExpenditureWan": 142995
+    }
+  ]
+}

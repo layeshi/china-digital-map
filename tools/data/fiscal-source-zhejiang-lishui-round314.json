@@ -1,0 +1,207 @@
+{
+  "sources": {
+    "zhejiang-round314-liandu": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3675/site/attach/0/c35a28b1a4c14f32b9051d1df39d0100.pdf",
+      "publisher": "丽水市莲都区财政局",
+      "title": "莲都区2024年一般公共预算执行情况和2025年预算公开附表"
+    },
+    "zhejiang-round314-qingtian-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3660/site/attach/0/c7291160c3054ff0927a6e12ddf36c7c.pdf",
+      "publisher": "青田县财政局",
+      "title": "关于青田县2024年度财政决算草案的报告"
+    },
+    "zhejiang-round314-qingtian-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3660/site/attach/0/31a48647585243c89388c5886086b28c.pdf",
+      "publisher": "青田县财政局",
+      "title": "关于青田县2023年度财政决算草案的报告"
+    },
+    "zhejiang-round314-jinyun": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3658/site/attach/0/734215c4975a424b9f7b9d0338df3cff.pdf",
+      "publisher": "缙云县财政局",
+      "title": "缙云县2024年一般公共预算执行情况及2025年一般公共预算（草案）"
+    },
+    "zhejiang-round314-suichang-2024": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3640/site/attach/0/e563d29d41df404ab83fe30bb717a97b.pdf",
+      "publisher": "遂昌县统计局",
+      "title": "遂昌统计信息（2024年12月）"
+    },
+    "zhejiang-round314-suichang-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3640/site/attach/0/746999ced92d4a39b7977c590b496eea.pdf",
+      "publisher": "遂昌县财政局",
+      "title": "遂昌县2024年一般公共预算执行情况附表"
+    },
+    "zhejiang-round314-songyang": {
+      "url": "https://www.songyang.gov.cn/module/download/downfile.jsp?classid=0&filename=07835a3cb7974fffa63ffdb9f12aa562.pdf#page=1",
+      "publisher": "松阳县财政局",
+      "title": "松阳县2024年一般公共预算执行情况附表"
+    },
+    "zhejiang-round314-yunhe": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3679/site/attach/0/39a968b294cb4671a4df447e1129502c.pdf",
+      "publisher": "云和县统计局",
+      "title": "2024年云和县国民经济和社会发展统计公报"
+    },
+    "zhejiang-round314-qingyuan-2023": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3677/site/attach/0/88c7970cba4e44eb8004f09d14677c49.pdf",
+      "publisher": "庆元县财政局",
+      "title": "庆元县2023年一般公共预算执行和2024年预算附表"
+    }
+  },
+  "rows": [
+    {
+      "code": 331102,
+      "year": 2023,
+      "source": "zhejiang-round314-liandu",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件一（一）（二），PDF第2–3页，2023年执行数",
+      "note": "同版附件上年列，按区财政本级。",
+      "taxRevenueWan": 125172,
+      "nonTaxRevenueWan": 42948,
+      "budgetRevenueWan": 168120,
+      "budgetExpenditureWan": 657961
+    },
+    {
+      "code": 331102,
+      "year": 2024,
+      "source": "zhejiang-round314-liandu",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "附件一（一）（二），PDF第2–3页，2024年执行数",
+      "note": "区本级财政范围，地理区划统计中的莲都还涉及市本级和丽水经开区。",
+      "taxRevenueWan": 129409,
+      "nonTaxRevenueWan": 53199,
+      "budgetRevenueWan": 182608,
+      "budgetExpenditureWan": 649554
+    },
+    {
+      "code": 331121,
+      "year": 2023,
+      "source": "zhejiang-round314-qingtian-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "第一部分（一）（二），PDF第1–2页",
+      "note": "全县财政决算，报告明确支出含四个街道。",
+      "taxRevenueWan": 157617,
+      "nonTaxRevenueWan": 86322,
+      "budgetRevenueWan": 243939,
+      "budgetExpenditureWan": 781753
+    },
+    {
+      "code": 331121,
+      "year": 2024,
+      "source": "zhejiang-round314-qingtian-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "第一部分（一）（二），PDF第1–2页",
+      "note": "全县财政决算，支出包括四个街道和县经开区。",
+      "taxRevenueWan": 173657,
+      "nonTaxRevenueWan": 93827,
+      "budgetRevenueWan": 267484,
+      "budgetExpenditureWan": 770766
+    },
+    {
+      "code": 331122,
+      "year": 2024,
+      "source": "zhejiang-round314-jinyun",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "报告第3、5页，附件1-1、1-2（PDF第30–33页）",
+      "note": "收入表称县级，支出报告称全县且与同附件本级支出合计一致，按县财政范围记录。独立功能区边界待核。",
+      "taxRevenueWan": 195617,
+      "nonTaxRevenueWan": 64488,
+      "budgetRevenueWan": 260105,
+      "budgetExpenditureWan": 874578
+    },
+    {
+      "code": 331123,
+      "year": 2023,
+      "source": "zhejiang-round314-suichang-2023",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，PDF第1–3页，2023年执行数",
+      "note": "采用明确标记为上年执行的列。",
+      "taxRevenueWan": 106302,
+      "nonTaxRevenueWan": 59478,
+      "budgetRevenueWan": 165780,
+      "budgetExpenditureWan": 634516
+    },
+    {
+      "code": 331123,
+      "year": 2024,
+      "source": "zhejiang-round314-suichang-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政情况，正文第3页（PDF第4页），1—12月",
+      "note": "全县全年实际数。同期预算报告预计执行列四项相同。",
+      "taxRevenueWan": 123129,
+      "nonTaxRevenueWan": 57189,
+      "budgetRevenueWan": 180318,
+      "budgetExpenditureWan": 567376
+    },
+    {
+      "code": 331124,
+      "year": 2023,
+      "source": "zhejiang-round314-songyang",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，PDF第1–2页，2023年执行数",
+      "note": "政府公开原表索引可读，收入与支出均用上年实际列。",
+      "taxRevenueWan": 80160,
+      "nonTaxRevenueWan": 28664,
+      "budgetRevenueWan": 108824,
+      "budgetExpenditureWan": 626532
+    },
+    {
+      "code": 331124,
+      "year": 2024,
+      "source": "zhejiang-round314-songyang",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "附件1、2，PDF第1–2页，2024年执行数",
+      "note": "政府公开原表索引可读，财政报告正文明确全县。",
+      "taxRevenueWan": 80165,
+      "nonTaxRevenueWan": 34107,
+      "budgetRevenueWan": 114272,
+      "budgetExpenditureWan": 564440
+    },
+    {
+      "code": 331125,
+      "year": 2023,
+      "source": "zhejiang-round314-yunhe",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "附表主要经济指标，PDF第21页，2023年列",
+      "note": "非税收入由同表同列的预算收入与税收相减。",
+      "taxRevenueWan": 78263,
+      "nonTaxRevenueWan": 16514,
+      "budgetRevenueWan": 94777,
+      "budgetExpenditureWan": 420187
+    },
+    {
+      "code": 331125,
+      "year": 2024,
+      "source": "zhejiang-round314-yunhe",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "附表主要经济指标，PDF第21页，2024年列",
+      "note": "非税收入由同表同列的预算收入与税收相减。",
+      "taxRevenueWan": 91326,
+      "nonTaxRevenueWan": 11589,
+      "budgetRevenueWan": 102915,
+      "budgetExpenditureWan": 417581
+    },
+    {
+      "code": 331126,
+      "year": 2023,
+      "source": "zhejiang-round314-qingyuan-2023",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "2023年一般公共预算收支执行表，PDF第1–2页，2023年执行数",
+      "note": "收入表列本级。其后2024年为预算列，未用于实际数据。",
+      "taxRevenueWan": 51188,
+      "nonTaxRevenueWan": 13921,
+      "budgetRevenueWan": 65109,
+      "budgetExpenditureWan": 473299
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "sources": {
+    "zhejiang-round335-qujiang-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/57812.html",
+      "publisher": "衢江区统计局",
+      "title": "衢江区2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "zhejiang-round335-longyou-2024-communique": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/58773.html",
+      "publisher": "龙游县统计局",
+      "title": "龙游县2024年国民经济和社会发展统计公报（全文转录）"
+    },
+    "zhejiang-round335-jiangshan-2024-communique": {
+      "url": "https://zgrkk.com/reports/4499.html",
+      "publisher": "江山市统计局",
+      "title": "江山市2024年国民经济和社会发展统计公报（全文转录）"
+    }
+  },
+  "rows": [
+    {
+      "code": 330803,
+      "year": 2024,
+      "source": "zhejiang-round335-qujiang-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "一般公共预算收入段；支出见衢州市12月统计月报第14页衢江区行",
+      "note": "公报一般公共预算收入19.58亿元与市财政局数据一致，上一年税额同区年鉴验证同比19.2%。非税为公报收入与税收差额。支出来自市财政局同区同年度月报，按区财政范围。",
+      "roundingWan": 100,
+      "taxRevenueWan": 155600,
+      "nonTaxRevenueWan": 40200,
+      "budgetRevenueWan": 195800,
+      "budgetExpenditureWan": 812300
+    },
+    {
+      "code": 330825,
+      "year": 2024,
+      "source": "zhejiang-round335-longyou-2024-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政段，地方一般公共预算收支",
+      "note": "两份县统计公报全文、衢州市全年月报的县级收支对应一致。上交所披露文件引县财政局，税额25.75亿元同额。非税取同段差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 257500,
+      "nonTaxRevenueWan": 82800,
+      "budgetRevenueWan": 340300,
+      "budgetExpenditureWan": 861900
+    },
+    {
+      "code": 330881,
+      "year": 2024,
+      "source": "zhejiang-round335-jiangshan-2024-communique",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "财政段，市本级一般公共预算收支",
+      "note": "采用公报明确标注的市本级。两项收支均与市财政局全年月报对应行同额。非税取同段差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 195100,
+      "nonTaxRevenueWan": 156900,
+      "budgetRevenueWan": 352000,
+      "budgetExpenditureWan": 920000
+    }
+  ]
+}

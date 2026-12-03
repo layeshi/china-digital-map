@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "yunnan-round348-luoping-2025-compare": {
+      "url": "https://www.luoping.gov.cn/public/description/569331.html",
+      "publisher": "罗平县人民政府、罗平县财政局",
+      "title": "罗平县2025年地方财政决算公开（2024年比较）"
+    },
+    "yunnan-round348-huize-2025-compare": {
+      "url": "https://www.huize.gov.cn/article/public/description/51028.html",
+      "publisher": "会泽县人民政府、会泽县财政局",
+      "title": "会泽县2025年地方财政决算公开（2024年比较）"
+    },
+    "yunnan-round348-xuanwei-2025-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/72922.html",
+      "publisher": "宣威市统计局",
+      "title": "宣威市2025年国民经济和社会发展统计公报（全文转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 530324,
+      "year": 2024,
+      "source": "yunnan-round348-luoping-2025-compare",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "报告一（二）一般公共预算收支决算情况，2025年金额及同比",
+      "note": "全县分项。次年税收63528万元增长12.8%、非税19815万元下降6.4%，考虑披露数及百分比舍入，2024年税收区间56293.75—56344.57，非税区间21158.04—21181.72万元，两者分别按0.01亿元精度估计。2024年县统计公报财政节公布地方一般公共预算收入7.75亿元、支出35.33亿元，和次年同期比较区间相合。",
+      "budgetRevenueWan": 77500,
+      "taxRevenueWan": 56300,
+      "nonTaxRevenueWan": 21200,
+      "budgetExpenditureWan": 353300,
+      "roundingWan": 100
+    },
+    {
+      "code": 530326,
+      "year": 2024,
+      "source": "yunnan-round348-huize-2025-compare",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "政府决算报告第一部分同期比较及决算附表1决算数为上年决算数的百分比列",
+      "note": "同口径全县2024年收入及支出由次年决算报告直接列明。用附表1次年税收128264万元、上年比例109.1%和非税38516万元、上年比例87.6%及收入总额限定2024年税额为117565.28—117616.62万元。非税明细七项按次年比较分别推算，合计下界43955.09万元，与非税总项上界43993.72万元相合。税收及非税均按0.01亿元精度估计，因舍入两项合计与精确总收入差41万元。",
+      "budgetRevenueWan": 161559,
+      "taxRevenueWan": 117600,
+      "nonTaxRevenueWan": 44000,
+      "budgetExpenditureWan": 690314,
+      "roundingWan": 100
+    },
+    {
+      "code": 530381,
+      "year": 2024,
+      "source": "yunnan-round348-xuanwei-2025-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "次年公报财政段，同比与当年政府财政决算报告第一部分核对",
+      "note": "全市次年公报税收102785万元同比下降4.58%，计入万元金额和百分比舍入，上年税收范围107712.34—107724.68万元。记约107718万元，误差约7万元。非税为同口径收入差额87388万元，与次年非税41421万元、同比下降52.6%相符。2024年收支取当年财政决算报告，和当年统计公报一致。",
+      "budgetRevenueWan": 195106,
+      "taxRevenueWan": 107718,
+      "nonTaxRevenueWan": 87388,
+      "budgetExpenditureWan": 947261,
+      "roundingWan": 10
+    },
+    {
+      "code": 530381,
+      "year": 2025,
+      "source": "yunnan-round348-xuanwei-2025-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "统计公报财政段，一般公共预算收入分项和支出",
+      "note": "采用同一公报一般公共预算公布的全年实际数，财政总收支及部分税种从属项单列。",
+      "budgetRevenueWan": 144206,
+      "taxRevenueWan": 102785,
+      "nonTaxRevenueWan": 41421,
+      "budgetExpenditureWan": 831078
+    }
+  ]
+}

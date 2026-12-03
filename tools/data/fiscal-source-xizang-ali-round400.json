@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "xizang-round400-ali24": {
+      "url": "https://cz.al.gov.cn/info/2593/25022.htm",
+      "publisher": "阿里地区财政局",
+      "title": "阿里地区2024年财政决算报告"
+    },
+    "xizang-round400-gaer23": {
+      "url": "https://www.gaer.gov.cn/info/1048/25307.htm",
+      "publisher": "噶尔县财政局",
+      "title": "2024年度噶尔县总决算公开说明"
+    }
+  },
+  "rows": [
+    {
+      "code": 542500,
+      "year": 2024,
+      "source": "xizang-round400-ali24",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "正文第一部分第（一）项，地区本级一般公共预算收支决算",
+      "budgetRevenueWan": 24809,
+      "taxRevenueWan": 10379,
+      "nonTaxRevenueWan": 14430,
+      "budgetExpenditureWan": 784221,
+      "note": "地区本级决算，补助下级另列。县级原表缺失时不得将本级税额归于任何县。"
+    },
+    {
+      "code": 542523,
+      "year": 2023,
+      "source": "xizang-round400-gaer23",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "正文第二部分第一项（一）所列上年收支绝对增额",
+      "budgetRevenueWan": 6797,
+      "budgetExpenditureWan": 138301,
+      "note": "以2024年县本级决算收入10185万元、支出156094万元，分别扣正文所列上年增额3388万元、17793万元还原。同段列示的同比与计算值吻合，未披露上年税收和非税。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "sources": {
+    "xizang-round438-naqu-local23": {
+      "url": "http://www.naqu.gov.cn/nqsrmzf/c100022/202607/463476466d86444794585d937e38baaa.shtml",
+      "publisher": "那曲市财政局",
+      "title": "2025年那曲市本级财政总决算报表"
+    },
+    "xizang-round438-naqu-stat25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/74458.html",
+      "publisher": "那曲市统计局，统计公报全文转载",
+      "title": "2025年那曲市国民经济和社会发展统计公报"
+    },
+    "xizang-round438-nierong-exec23": {
+      "url": "http://www.xznr.gov.cn/zwxw_2041/202402/W020240226429549405817.pdf#page=2",
+      "publisher": "聂荣县财政局",
+      "title": "聂荣县二〇二三年预算执行情况和二〇二四年预算草案的报告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540600,
+      "year": 2023,
+      "source": "xizang-round438-naqu-local23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2，分析17表和分析18表，2023年决算数列，第7行",
+      "budgetRevenueWan": 29243,
+      "budgetExpenditureWan": 596262,
+      "note": "市本级历史决算绝对数。分析17、18表只含市本级，未列2023年税收和非税。"
+    },
+    {
+      "code": 540600,
+      "year": 2025,
+      "source": "xizang-round438-naqu-stat25",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第七节财政和金融",
+      "budgetRevenueWan": 115613,
+      "taxRevenueWan": 48869,
+      "nonTaxRevenueWan": 66744,
+      "budgetExpenditureWan": 3357592,
+      "note": "全市公报财政段四项绝对额，与市财政局发布的2025年全市决算表逐项相符。"
+    },
+    {
+      "code": 540623,
+      "year": 2023,
+      "source": "xizang-round438-nierong-exec23",
+      "scope": "government_level",
+      "status": "execution",
+      "locator": "PDF第2页，第一部分（一）一般公共预算执行情况",
+      "budgetRevenueWan": 2772.39,
+      "taxRevenueWan": 955.57,
+      "nonTaxRevenueWan": 1816.82,
+      "budgetExpenditureWan": 166941.90,
+      "note": "同范围县财政全年执行数，与县本级决算报告四项均相同。"
+    }
+  ]
+}

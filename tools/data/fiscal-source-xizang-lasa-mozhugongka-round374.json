@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "xizang-round374-lasa-2024": {
+      "url": "https://czj.lasa.gov.cn/czj/czjs/202509/88feb7dca1e549edb2a144dab65e8adf/files/b048b425192e44989f04a9b2f17189ae.pdf#page=54",
+      "publisher": "拉萨市财政局",
+      "title": "2024年拉萨市本辖及本级财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 540127,
+      "year": 2024,
+      "source": "xizang-round374-lasa-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第54页决算08表县级税收列和第56页市本级与功能区分列，扣除其余七区县同年地方预算税收",
+      "budgetRevenueWan": 120500,
+      "taxRevenueWan": 84400,
+      "taxRevenueMethod": "same_scope_budget_residual",
+      "nonTaxRevenueWan": 36100,
+      "budgetExpenditureWan": 265600,
+      "roundingWan": 250,
+      "note": "市财政决算08表县级税收372654万元，扣其他七地地方税收288252.49万元，剩84401.51万元，记约84400万元。市本级税收641019万元已含柳梧、经开、文创、藏青四个财政功能区。以相同划分扣减地方预算收入，余120524.03万元，与县公报财政段12.05亿元吻合。预算收入和支出均取县公报（https://www.xzmzgk.gov.cn/mzfkxzf/tjsj/202512/f7507d22d17f42c8bf6fd8339cdfbe76.shtml）。市分级支出回算265386.01万元与县公报支出差213.99万元，仍待县政府总决算核对。非税由同口径差额估计。"
+    }
+  ]
+}

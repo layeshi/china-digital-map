@@ -148,7 +148,10 @@ function verifyPackages() {
     assert.equal(asset.codec, expectedCodec, key);
   }
   assert.deepEqual(readPackage('assets/relief.webp'), readSource('relief.webp'));
-  assert.deepEqual(readPackage('assets/regions-index.bin'), readSource('regions-index.bin'));
+  assert(
+    sourceGunzip(readPackage('assets/regions-index.bin')).equals(sourceGunzip(readSource('regions-index.bin'))),
+    'Mini-program and web region indexes contain identical data'
+  );
   assert.equal(readPackage('assets/atlas.bin').readUInt32LE(4), 0, 'atlas gzip mtime');
   console.log('PASS package budgets, native configuration, asset inventory, and offline API scan');
 }

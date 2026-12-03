@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "wdiHkgPopulation",
+    "title": "World Development Indicators · Population, total (SP.POP.TOTL)",
+    "publisher": "World Bank",
+    "url": "https://api.worldbank.org/v2/country/HKG/indicator/SP.POP.TOTL?date=2023&format=json"
+  },
+  "format": "json",
+  "records": [1],
+  "expectedRows": 1,
+  "match": {"countryiso3code": "HKG", "indicator.id": "SP.POP.TOTL", "date": "2023"},
+  "dimensions": {
+    "code": {"column": "countryiso3code", "map": {"HKG": 810000}},
+    "year": {"column": "date"},
+    "scope": {"constant": "jurisdiction"},
+    "status": {"constant": "published"}
+  },
+  "locator": "SP.POP.TOTL / {countryiso3code} / {date}",
+  "measurements": {"population": {"column": "value"}},
+  "dataset": {
+    "id": "wdihkpopulation",
+    "kind": "regional-observations",
+    "title": "香港人口（世界银行）",
+    "adapter": "json",
+    "input": "datasets/wdi-hong-kong-population.json",
+    "level": "province",
+    "scopes": {"jurisdiction": "全辖"},
+    "statusPriority": ["published"],
+    "statusLabels": {"published": "公布值"},
+    "indicators": [{"field": "population", "name": "总人口", "unit": "人", "breaks": [1000000, 3000000, 5000000, 10000000]}]
+  }
+}

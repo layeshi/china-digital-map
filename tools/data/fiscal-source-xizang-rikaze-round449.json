@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "xizang-round449-rikaze-stat23": {
+      "url": "https://zgrkk.com/pdf/49794/1714813681-%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%892023%E5%B9%B4%E6%97%A5%E5%96%80%E5%88%99%E5%B8%82%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf#page=9",
+      "publisher": "日喀则市统计局、国家统计局日喀则调查队，智果统计公报库转存原版",
+      "title": "2023年日喀则市国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 540200,
+      "year": 2023,
+      "source": "xizang-round449-rikaze-stat23",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第七节财政、金融和保险业，地方一般公共预算收支段",
+      "budgetRevenueWan": 219200,
+      "taxRevenueWan": 123400,
+      "nonTaxRevenueWan": 95800,
+      "budgetExpenditureWan": 4246500,
+      "roundingWan": 100,
+      "note": "2023年全市地方一般公共预算各项按公报0.01亿元披露，与财政决算四项在公布精度内吻合。"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "sources": {
+    "hunan-round298-431226-2023": {
+      "url": "https://www.mayang.gov.cn/mayang/c105505/202411/8953d2e2868d4d8aa0b6e6f92d8f2d7e.shtml",
+      "publisher": "麻阳苗族自治县人民政府",
+      "title": "关于麻阳苗族自治县2023年财政决算（草案）和2024年上半年财政预算执行情况的汇报"
+    },
+    "hunan-round298-431226-2024": {
+      "url": "https://www.mayang.gov.cn/mayang/c105505/202510/13b82b19d5354f308ac27378dd35e693.shtml",
+      "publisher": "麻阳苗族自治县人民政府",
+      "title": "关于麻阳苗族自治县2024年决算（草案）和2025年上半年预算执行与零基预算改革推进情况的汇报"
+    },
+    "hunan-round298-431228-2023": {
+      "url": "https://www.chnzj.gov.cn/chnzj/c102528/202410/cf1467d6d2714a849432a3714bc5e6e6.shtml",
+      "publisher": "芷江侗族自治县人民政府",
+      "title": "芷江侗族自治县2023年财政总决算公开"
+    },
+    "hunan-round298-431228-2024": {
+      "url": "https://www.chnzj.gov.cn/chnzj/c102534/202502/1a38d084b0fe4620b3a4c45d7fbfa571.shtml",
+      "publisher": "芷江侗族自治县统计局",
+      "title": "2024年全县经济运行情况"
+    }
+  },
+  "rows": [
+    {
+      "code": 431226,
+      "year": 2023,
+      "source": "hunan-round298-431226-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一、2023年财政决算情况；一般公共预算收支决算",
+      "note": "取全县地方税收分项。报告另列包含上划收入的全口径税收。",
+      "taxRevenueWan": 46499,
+      "nonTaxRevenueWan": 33901,
+      "budgetRevenueWan": 80400,
+      "budgetExpenditureWan": 347784
+    },
+    {
+      "code": 431226,
+      "year": 2024,
+      "source": "hunan-round298-431226-2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "一、2024年财政决算情况，第（一）项第1—3节",
+      "note": "全县一般公共预算，取当年决算报告正文。产业开发区部门决算另列于报告重点事项。",
+      "taxRevenueWan": 34217,
+      "nonTaxRevenueWan": 18305,
+      "budgetRevenueWan": 52522,
+      "budgetExpenditureWan": 364700
+    },
+    {
+      "code": 431228,
+      "year": 2023,
+      "source": "hunan-round298-431228-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "2023年决算情况说明，收入结构及一般公共预算支出情况",
+      "note": "全县财政总决算，取明确列出的地方税收和非税分项。",
+      "taxRevenueWan": 36039,
+      "nonTaxRevenueWan": 14079,
+      "budgetRevenueWan": 50118,
+      "budgetExpenditureWan": 348204
+    },
+    {
+      "code": 431228,
+      "year": 2024,
+      "source": "hunan-round298-431228-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "财政金融支撑有力段，全年全县财政",
+      "note": "全年经济运行原文列全县地方一般公共预算收入5.06亿元、地方税收3.71亿元和支出32.96亿元。非税按同段收入减税收，保持0.01亿元精度。",
+      "taxRevenueWan": 37100,
+      "nonTaxRevenueWan": 13500,
+      "budgetRevenueWan": 50600,
+      "budgetExpenditureWan": 329600,
+      "roundingWan": 100
+    }
+  ]
+}

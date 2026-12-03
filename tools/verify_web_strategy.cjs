@@ -78,7 +78,7 @@ async function metricsAndSharing(page) {
   await page.locator('[data-national-advisor=manufacturing]').click();
   await page.locator('[data-dashboard-region]').first().click();
   await page.locator('[data-back-to-indicator]').click();
-  await page.getByRole('heading',{name:'专题顾问',exact:true}).waitFor();
+  await page.getByRole('heading',{name:'顾问内阁',exact:true}).waitFor();
   await page.locator('#home').click();
   await page.locator('#gdp-overview').click();
   assert.match(await page.locator('.national-report').innerText(),/134.81.*2024/s);

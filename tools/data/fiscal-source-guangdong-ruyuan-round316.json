@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "guangdong-round316-ruyuan-2024-statistical-communique": {
+      "url": "https://www.ruyuan.gov.cn/zwgk/tjxx/content/post_2762875.html",
+      "publisher": "乳源瑶族自治县统计局",
+      "title": "乳源瑶族自治县2024年国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 440232,
+      "year": 2024,
+      "source": "guangdong-round316-ruyuan-2024-statistical-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "一、综合，地方财政一般公共预算收支段",
+      "note": "2025年7月11日县统计公报。已定位政府原页，直接访问返回403；以两处全文转载互核公报财政段，收支同广东统计年鉴续一表第22行取相同精度一致。非税由该段一般公共预算收入减税收，财政决算原表待核。转载和年鉴链接见第316批来源调查。",
+      "taxRevenueWan": 40800,
+      "nonTaxRevenueWan": 13600,
+      "budgetRevenueWan": 54400,
+      "budgetExpenditureWan": 294000,
+      "roundingWan": 100
+    }
+  ]
+}

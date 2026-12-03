@@ -1,0 +1,199 @@
+{
+  "sources": {
+    "hunan-round295-cl2024": {
+      "url": "http://www.chaling.gov.cn/c22625/20250731/i2403232.html",
+      "publisher": "株洲市茶陵县财政局",
+      "title": "茶陵县2024年度政府决算公开"
+    },
+    "hunan-round295-cl2025": {
+      "url": "http://www.chaling.gov.cn/c22625/20260713/i2512911.html",
+      "publisher": "株洲市茶陵县财政局",
+      "title": "茶陵县2025年度财政决算（草案）和2026年1—5月预算执行情况的报告"
+    },
+    "hunan-round295-dk2023": {
+      "url": "https://www.dongkou.gov.cn/dongkou/ysjs/202410/6c24095b3f2f48818ec70f6776aa3c05.shtml",
+      "publisher": "邵阳市洞口县财政局",
+      "title": "2023年度洞口县政府决算公开说明"
+    },
+    "hunan-round295-dk2024": {
+      "url": "https://www.dongkou.gov.cn/dongkou/ysjs/202509/67214d39e77242bd8775ea36d54c9587.shtml",
+      "publisher": "邵阳市洞口县财政局",
+      "title": "2024年度洞口县政府决算公开"
+    },
+    "hunan-round295-xn2023": {
+      "url": "https://www.xinning.gov.cn/xinning/zfcz/202409/80e09c89560c4fd9851a6fee274d9707.shtml",
+      "publisher": "邵阳市新宁县财政局",
+      "title": "2023年新宁县政府决算公开"
+    },
+    "hunan-round295-xn2024": {
+      "url": "https://www.xinning.gov.cn/xinning/zfcz/202511/21f8199deae94bc191299e197f53ba7d.shtml",
+      "publisher": "邵阳市新宁县财政局",
+      "title": "2024年新宁县政府决算公开"
+    },
+    "hunan-round295-xn2025": {
+      "url": "https://www.xinning.gov.cn/xinning/zfcz/202610/e064e3c24ba84e24b3edf0a89e294704.shtml",
+      "publisher": "邵阳市新宁县财政局",
+      "title": "2025年新宁县政府决算公开"
+    },
+    "hunan-round295-wg2023": {
+      "url": "https://www.wugang.gov.cn/wugang/czyjsjsgjf/202409/80a7ae4bf0334b3c83ac220cae47fbc0.shtml",
+      "publisher": "邵阳市武冈市财政局",
+      "title": "武冈市2023年政府决算公开"
+    },
+    "hunan-round295-wg2024": {
+      "url": "https://www.wugang.gov.cn/wugang/czyjsjsgjf/202510/44aa6a90f65f4a8b9d7fb864429c996f.shtml",
+      "publisher": "邵阳市武冈市财政局",
+      "title": "武冈市2024年政府决算公开"
+    },
+    "hunan-round295-wg2025": {
+      "url": "https://www.wugang.gov.cn/wugang/czyjsjsgjf/202610/b54ea09b73c74d4aab069dc8e2119b46.shtml",
+      "publisher": "邵阳市武冈市财政局",
+      "title": "武冈市2025年政府决算公开"
+    }
+  },
+  "rows": [
+    {
+      "code": 430224,
+      "year": 2023,
+      "source": "hunan-round295-cl2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第20、21页，表一、二上年完成数和上年支出数",
+      "note": "使用地方收入及其税收和非税，财政总收入另含上划税收。",
+      "taxRevenueWan": 81249,
+      "nonTaxRevenueWan": 26136,
+      "budgetRevenueWan": 107385,
+      "budgetExpenditureWan": 430906
+    },
+    {
+      "code": 430224,
+      "year": 2024,
+      "source": "hunan-round295-cl2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第20、21页，表一地方收入、表二本年支出数",
+      "note": "使用地方收入及其税收和非税，财政总收入另含上划税收。",
+      "taxRevenueWan": 66191,
+      "nonTaxRevenueWan": 38701,
+      "budgetRevenueWan": 104892,
+      "budgetExpenditureWan": 482969
+    },
+    {
+      "code": 430224,
+      "year": 2025,
+      "source": "hunan-round295-cl2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件PDF第14、15页，表一地方收入、表二本年支出数",
+      "note": "使用地方收入及其税收和非税，财政总收入另含上划税收。",
+      "taxRevenueWan": 65647,
+      "nonTaxRevenueWan": 42738,
+      "budgetRevenueWan": 108385,
+      "budgetExpenditureWan": 476531
+    },
+    {
+      "code": 430525,
+      "year": 2023,
+      "source": "hunan-round295-dk2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算工作簿的一般公共预算收入、支出决算表",
+      "note": "县政府决算全年一般公共预算，同批区县收入、支出表。",
+      "taxRevenueWan": 56030,
+      "nonTaxRevenueWan": 35918,
+      "budgetRevenueWan": 91948,
+      "budgetExpenditureWan": 555910
+    },
+    {
+      "code": 430525,
+      "year": 2024,
+      "source": "hunan-round295-dk2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "总决算工作簿一般公共预算收入、支出表；省级年终结算议案第1页",
+      "note": "县政府决算全年一般公共预算，同批区县收入、支出表。一般公共预算收入和支出与省财政厅批复一致。",
+      "taxRevenueWan": 46559,
+      "nonTaxRevenueWan": 36004,
+      "budgetRevenueWan": 82563,
+      "budgetExpenditureWan": 578589
+    },
+    {
+      "code": 430528,
+      "year": 2023,
+      "source": "hunan-round295-xn2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表2、3年度收入及本年支出合计",
+      "note": "使用收入决算分项和支出表，年度县财政范围。",
+      "taxRevenueWan": 40935,
+      "nonTaxRevenueWan": 27531,
+      "budgetRevenueWan": 68466,
+      "budgetExpenditureWan": 469769
+    },
+    {
+      "code": 430528,
+      "year": 2024,
+      "source": "hunan-round295-xn2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表2、3年度收入及本年支出合计",
+      "note": "使用收入决算分项和支出表，年度县财政范围。附表1收入区域出现错位数，采用附表2收入小计及附表3支出，与县统计公报收支一致。",
+      "taxRevenueWan": 37498,
+      "nonTaxRevenueWan": 29085,
+      "budgetRevenueWan": 66583,
+      "budgetExpenditureWan": 448506
+    },
+    {
+      "code": 430528,
+      "year": 2025,
+      "source": "hunan-round295-xn2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表1、2、3，本年收支合计，支出表第29行",
+      "note": "使用收入决算分项和支出表，年度县财政范围。支出附表第30行重复加总，第29行与附表1和本级支出表相符。",
+      "taxRevenueWan": 34683,
+      "nonTaxRevenueWan": 30001,
+      "budgetRevenueWan": 64684,
+      "budgetExpenditureWan": 460515
+    },
+    {
+      "code": 430581,
+      "year": 2023,
+      "source": "hunan-round295-wg2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2决算表1、2第5、20、29行的决算列",
+      "note": "采用本级一般公共预算收入和同份决算的功能分类支出，上级补助、上解和债务等单列。",
+      "taxRevenueWan": 71213,
+      "nonTaxRevenueWan": 33818,
+      "budgetRevenueWan": 105031,
+      "budgetExpenditureWan": 598565
+    },
+    {
+      "code": 430581,
+      "year": 2024,
+      "source": "hunan-round295-wg2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件决算表1、2第5、20、29行的决算列",
+      "note": "采用本级一般公共预算收入和同份决算的功能分类支出，上级补助、上解和债务等单列。",
+      "taxRevenueWan": 62403,
+      "nonTaxRevenueWan": 42856,
+      "budgetRevenueWan": 105259,
+      "budgetExpenditureWan": 587762
+    },
+    {
+      "code": 430581,
+      "year": 2025,
+      "source": "hunan-round295-wg2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件决算表1、2第5、20、29行的决算列",
+      "note": "采用本级一般公共预算收入和同份决算的功能分类支出，上级补助、上解和债务等单列。",
+      "taxRevenueWan": 56370,
+      "nonTaxRevenueWan": 49194,
+      "budgetRevenueWan": 105564,
+      "budgetExpenditureWan": 543733
+    }
+  ]
+}

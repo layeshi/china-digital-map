@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "xinjiang-round347-changji-stat24": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/65817.html",
+      "publisher": "昌吉市统计局",
+      "title": "昌吉市2024年国民经济和社会发展统计公报（原图版转载）"
+    },
+    "xinjiang-round347-changji-stat25": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/80038.html",
+      "publisher": "昌吉市统计局",
+      "title": "昌吉市2025年国民经济和社会发展统计公报（原图版转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 652301,
+      "year": 2024,
+      "source": "xinjiang-round347-changji-stat24",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报印刷第10页第八节财政和金融、末页资料来源",
+      "note": "公报列财政范围仅含市本级及高新区。专项债项目实施方案第1页同列收入43.73亿元、税收24.18亿元、非税19.55亿元，支出81.89亿元与公报75.24亿元不同。公报次年支出89.20亿元、增长18.5%亦吻合当年公报基数。四项均取同一公报。",
+      "budgetRevenueWan": 437300,
+      "taxRevenueWan": 241800,
+      "nonTaxRevenueWan": 195500,
+      "budgetExpenditureWan": 752400,
+      "roundingWan": 100
+    },
+    {
+      "code": 652301,
+      "year": 2025,
+      "source": "xinjiang-round347-changji-stat25",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "公报印刷第10—11页第八节财政和金融、第15页资料来源",
+      "note": "两年公报均说明财政收支由市财政局提供，范围仅含市本级及高新区。按公报0.01亿元精度记录。",
+      "budgetRevenueWan": 482600,
+      "taxRevenueWan": 266500,
+      "nonTaxRevenueWan": 216100,
+      "budgetExpenditureWan": 892000,
+      "roundingWan": 100
+    }
+  ]
+}

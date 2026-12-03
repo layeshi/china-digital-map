@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "hunan-round354-zhengxiang-2025-compare": {
+      "url": "https://www.hengyang.gov.cn/hystjj/tjgb/20260511/i3899896.html",
+      "publisher": "蒸湘区统计局、衡阳市统计局",
+      "title": "蒸湘区2025年国民经济和社会发展统计公报（区级2024年比较）"
+    },
+    "hunan-round354-fenghuang-2023-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/51794.html",
+      "publisher": "凤凰县统计局",
+      "title": "凤凰县2023年国民经济和社会发展统计公报（全文转载）"
+    },
+    "hunan-round354-guzhang-2023-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/47401.html",
+      "publisher": "古丈县统计局",
+      "title": "古丈县2023年国民经济和社会发展统计公报（全文转载）"
+    },
+    "hunan-round354-guidong-2025-stat": {
+      "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/69600.html",
+      "publisher": "桂东县统计局",
+      "title": "桂东县2025年国民经济和社会发展统计公报（全文转载）"
+    }
+  },
+  "rows": [
+    {
+      "code": 430408,
+      "year": 2024,
+      "source": "hunan-round354-zhengxiang-2025-compare",
+      "scope": "government_level",
+      "status": "published_actual",
+      "locator": "衡阳市统计局转载次年区公报第七节财政，区级上年同比；当年公报财政段",
+      "note": "次年区级地方税收3.14亿元、同比下降4.7%，区级地方一般公共预算收入4.23亿元、下降0.2%，确认同口径2024年公报的地方预算收入4.24亿元。计入金额及百分比舍入，2024年区级地方税收32878.87—33018.37万元，记约32950万元，估计误差约75万元。非税为区级收入差额，支出12.47亿元取当年公报，与次年同比相合。省年鉴4.43亿元及公报较宽税额18.18亿元均采用其他口径。",
+      "budgetRevenueWan": 42400,
+      "taxRevenueWan": 32950,
+      "taxRevenueMethod": "same_scope_reported_year_on_year_rate",
+      "budgetExpenditureWan": 124700,
+      "roundingWan": 150
+    },
+    {
+      "code": 433123,
+      "year": 2023,
+      "source": "hunan-round354-fenghuang-2023-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报第七节财政、金融和保险",
+      "note": "2023年公报所列非税57359万元、地方一般公共预算收入87651万元，二者之比与公布的非税占地方收入65.44%相符，据同口径差额估计税收30292万元。另一项校核全口径税收45729万元减中央、省上划约30298万元，两种计算差6万元，原表待核。",
+      "budgetRevenueWan": 87651,
+      "nonTaxRevenueWan": 57359,
+      "taxRevenueWan": 30292,
+      "taxRevenueMethod": "budget_revenue_minus_non_tax",
+      "budgetExpenditureWan": 405508,
+      "roundingWan": 10
+    },
+    {
+      "code": 433126,
+      "year": 2023,
+      "source": "hunan-round354-guzhang-2023-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报第九节财政、金融，当年地方财政收入及一般公共预算支出",
+      "note": "县财政局提供的公报收支，采用地方财政收入。上划中央、省、州税收另列，缺地方预算税收合计。",
+      "budgetRevenueWan": 23594,
+      "budgetExpenditureWan": 232260
+    },
+    {
+      "code": 431027,
+      "year": 2025,
+      "source": "hunan-round354-guidong-2025-stat",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "公报财政实绩段，地方财政收入",
+      "note": "采用县公报所列地方财政收入35344万元。财政总收入口径及地方税收、小计支出待原表核定。",
+      "budgetRevenueWan": 35344
+    }
+  ]
+}

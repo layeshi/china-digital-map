@@ -1,0 +1,96 @@
+{
+  "sources": {
+    "heilongjiang-round446-ng23": {
+      "url": "https://www.hrbng.gov.cn/hebngq/qzfyjs/202410/c01_1018307.shtml",
+      "publisher": "哈尔滨市南岗区财政局",
+      "title": "哈尔滨市南岗区2023年政府财政决算"
+    },
+    "heilongjiang-round446-ng25": {
+      "url": "https://www.hrbng.gov.cn/hebngq/qzfyjs/202609/c01_1143806.shtml",
+      "publisher": "哈尔滨市南岗区财政局",
+      "title": "哈尔滨市南岗区2025年政府财政决算"
+    },
+    "heilongjiang-round446-hl23": {
+      "url": "http://www.hulan.gov.cn/hebhlq/zfjsgk/202409/c01_1010418.shtml",
+      "publisher": "哈尔滨市呼兰区财政局",
+      "title": "哈尔滨市呼兰区2023年政府财政决算"
+    },
+    "heilongjiang-round446-hl25": {
+      "url": "http://www.hulan.gov.cn/hebhlq/zfjsgk/202609/c01_1146582.shtml",
+      "publisher": "哈尔滨市呼兰区财政局",
+      "title": "哈尔滨市呼兰区2025年政府财政决算"
+    },
+    "heilongjiang-round446-dw23": {
+      "url": "http://www.hrbdw.gov.cn/hrbdw/c110487/202508/c01_1075111.shtml",
+      "publisher": "哈尔滨市道外区财政局",
+      "title": "哈尔滨市道外区2023年政府财政决算"
+    }
+  },
+  "rows": [
+    {
+      "code": 230103,
+      "year": 2023,
+      "source": "heilongjiang-round446-ng23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附表2.3和2.4，PDF第13—14页决算数列",
+      "budgetRevenueWan": 179019,
+      "taxRevenueWan": 162254,
+      "nonTaxRevenueWan": 16765,
+      "budgetExpenditureWan": 470949,
+      "note": "采用区政府财政决算本年收支和收入分项。"
+    },
+    {
+      "code": 230103,
+      "year": 2025,
+      "source": "heilongjiang-round446-ng25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附表2.3和2.4，PDF第13—14页决算数列",
+      "budgetRevenueWan": 200426,
+      "taxRevenueWan": 174336,
+      "nonTaxRevenueWan": 26090,
+      "budgetExpenditureWan": 598437,
+      "note": "采用区政府财政决算本年收支和收入分项。"
+    },
+    {
+      "code": 230111,
+      "year": 2023,
+      "source": "heilongjiang-round446-hl23",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附表2.3和2.4，PDF第13—14页决算数列",
+      "budgetRevenueWan": 23079,
+      "taxRevenueWan": 12787,
+      "nonTaxRevenueWan": 10292,
+      "budgetExpenditureWan": 506801,
+      "note": "采用区政府财政决算本年收支和收入分项。财政决算范围延续区政府本级，年鉴说明利民开发区按松北区托管口径单列于呼兰区之外。"
+    },
+    {
+      "code": 230111,
+      "year": 2025,
+      "source": "heilongjiang-round446-hl25",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "决算附表2.3和2.4，PDF第13—14页决算数列",
+      "budgetRevenueWan": 32374,
+      "taxRevenueWan": 13643,
+      "nonTaxRevenueWan": 18731,
+      "budgetExpenditureWan": 416825,
+      "note": "采用区政府财政决算本年收支和收入分项。财政决算范围延续区政府本级，年鉴说明利民开发区按松北区托管口径单列于呼兰区之外。"
+    },
+    {
+      "code": 230104,
+      "year": 2023,
+      "source": "heilongjiang-round446-dw23",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算附表2.3和2.4，PDF第20—21页决算数列",
+      "budgetRevenueWan": 83462,
+      "taxRevenueWan": 72729,
+      "nonTaxRevenueWan": 10733,
+      "budgetExpenditureWan": 388645,
+      "note": "采用区政府财政决算本年收支和收入分项。"
+    }
+  ]
+}

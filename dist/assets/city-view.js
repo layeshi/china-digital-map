@@ -1,6 +1,6 @@
 'use strict';
 
-const cityViewState={active:false,regionId:null,tab:'citizens',peerId:null,sites:null,overlays:null};
+const cityViewState={active:false,regionId:null,tab:'citizens',peerId:null,sites:null,overlays:null,previousLayer:null};
 const cityViewTabs={citizens:'市民',districts:'产业',economy:'经济',sites:'设施',compare:'对比'};
 const cityGrowthFormat=new Intl.NumberFormat('zh-CN',{
   style:'percent',signDisplay:'exceptZero',minimumFractionDigits:2,maximumFractionDigits:2
@@ -47,11 +47,12 @@ function cityViewRegion() {
   return cityViewState.active?getRegion(cityViewState.regionId):null;
 }
 
-function setCityView(region,tab='citizens',peer=null) {
+function setCityView(region,tab='citizens',peer=null,previousLayer=null) {
   if (!region) cancelMapCamera();
   Object.assign(cityViewState,{active:Boolean(region),regionId:region?.id??null,
     tab:Object.hasOwn(cityViewTabs,tab)?tab:'citizens',peerId:peer?.id??null,sites:null,
-    overlays:region?{profile:null,districts:[],grids:new Map()}:null});
+    overlays:region?{profile:null,districts:[],grids:new Map()}:null,
+    previousLayer:region?previousLayer:null});
   sidebar.classList.toggle('city-view-open',Boolean(region));
   map.classList.toggle('city-view-active',Boolean(region));
   byId('city-view-focus').hidden=!region;
@@ -62,14 +63,17 @@ function setCityView(region,tab='citizens',peer=null) {
 
 function openCityView(region,{tab='citizens',locate=false}={}) {
   if (!strategyCities.has(region?.id)) return;
+  const previousLayer=cityViewState.active?cityViewState.previousLayer:(layer!=='terrain'?layer:null);
   if (locate) setRegionScope(region);
   selected={type:'region',index:region.id};
+  cityArchive.returnView=null;
+  cityArchive.returnLabel=null;
   if (cityArchive.region!==region.id) {
-    Object.assign(cityArchive,{region:region.id,focus:null,previous:null,returnView:null});
+    Object.assign(cityArchive,{region:region.id,focus:null,previous:null});
     cityArchive.open.clear();
   }
-  if (layer!=='terrain') setLayer('terrain');
-  setCityView(region,tab);
+  if (layer!=='terrain') setLayer('terrain',{render:false});
+  setCityView(region,tab,null,previousLayer);
   showPanel('cityView');
   fitRegion(region,.76,true,true);
   panelBody.querySelector('[data-city-view-exit]')?.focus({preventScroll:true});
@@ -78,7 +82,9 @@ function openCityView(region,{tab='citizens',locate=false}={}) {
 
 function exitCityView() {
   if (!cityViewState.active) return;
+  const restoreLayer=cityViewState.previousLayer;
   showPanel('details');
+  if (restoreLayer && layer==='terrain') setLayer(restoreLayer);
   panelBody.querySelector('[data-open-city-view]')?.focus({preventScroll:true});
   scheduleViewHistory(true);
 }
@@ -455,7 +461,7 @@ function cityCitizens(region) {
 }
 
 const cityIndustryIcons={farm:'wheat',resources:'spark',industry:'gear',commerce:'building',knowledge:'flask',services:'users'};
-const citySpecializedRows=rows=>rows.filter(row=>row.quotient>=1.25&&row.count>=100&&row.share>=.03)
+const citySpecializedRows=rows=>rows.filter(row=>row.quotient>=1.2&&row.count>=100&&row.share>=.03)
   .sort((a,b)=>b.quotient-a.quotient).slice(0,4);
 const cityIndustryGroup=row=>Object.keys(cityIndustryIcons).find(key=>cityIndustryGroups[key].indices.includes(row.index));
 
@@ -466,7 +472,7 @@ function cityDistricts(region) {
   const maximum=Math.max(...rows.map(row=>Math.max(row.share??0,row.baseline??0)));
   const card=row=>{
     const group=cityIndustryGroup(row);
-    const lq=Number.isFinite(row.quotient)?`<b class="cv-lq${row.quotient>=1.25?' specialized':''}"
+    const lq=Number.isFinite(row.quotient)?`<b class="cv-lq${row.quotient>=1.2?' specialized':''}"
       title="本地占比 ÷ 全国占比">×${profileRatio.format(row.quotient)}</b>`:'';
     return `<li class="cv-industry" style="--cv-accent:${cityIndustryGroups[group].color}">
       <div>${icon(cityIndustryIcons[group])}<span title="${textHTML(row.name)}">${textHTML(row.short)}</span>${lq}</div>

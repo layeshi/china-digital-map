@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "xizang-round409-changdu-final2023": {
+      "url": "https://czj.changdu.gov.cn/cdsczj/c102358/202409/7c6e13c7d86d4d8b80d99bf7a7c653bd.shtml",
+      "publisher": "昌都市财政局",
+      "title": "关于公开2023年度昌都市全辖及本级政府决算的公告"
+    },
+    "xizang-round409-changdu-final2024": {
+      "url": "https://czj.changdu.gov.cn/cdsczj/c102358/202509/4b1a2bb2d2194307b6739cb370c12ed9.shtml",
+      "publisher": "昌都市财政局",
+      "title": "关于公开2024年度昌都市全辖及本级政府决算的公告"
+    },
+    "xizang-round409-changdu-final2025": {
+      "url": "https://czj.changdu.gov.cn/cdsczj/c102358/202609/05a857435f2941e39c31a7e65e78637b.shtml",
+      "publisher": "昌都市财政局",
+      "title": "关于公开2025年度昌都市全辖及本级政府决算的公告"
+    }
+  },
+  "rows": [
+    {
+      "code": 540300,
+      "year": 2023,
+      "source": "xizang-round409-changdu-final2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1工作表“昌都市一般公共预算收支决算分级表”第4、20、39行，决算数合计列",
+      "budgetRevenueWan": 251752,
+      "taxRevenueWan": 172892,
+      "nonTaxRevenueWan": 78860,
+      "budgetExpenditureWan": 3148785,
+      "note": "全市汇总，分级工作表另列地级、县级与乡级。"
+    },
+    {
+      "code": 540300,
+      "year": 2023,
+      "source": "xizang-round409-changdu-final2023",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2工作表“昌都市一般公共预算收支决算分级表”第4、20、39行，决算数合计列",
+      "budgetRevenueWan": 112291,
+      "taxRevenueWan": 88425,
+      "nonTaxRevenueWan": 23866,
+      "budgetExpenditureWan": 714979,
+      "note": "昌都市本级，分级工作表中的地级财政范围。"
+    },
+    {
+      "code": 540300,
+      "year": 2024,
+      "source": "xizang-round409-changdu-final2024",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1工作表“昌都市一般公共预算收支决算分级表”第4、20、39行，决算数合计列",
+      "budgetRevenueWan": 320675,
+      "taxRevenueWan": 231431,
+      "nonTaxRevenueWan": 89244,
+      "budgetExpenditureWan": 3256636,
+      "note": "全市汇总，分级工作表另列地级、县级与乡级。"
+    },
+    {
+      "code": 540300,
+      "year": 2024,
+      "source": "xizang-round409-changdu-final2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1工作表“昌都市一般公共预算收支决算分级表”第4、20、39行，地级列",
+      "budgetRevenueWan": 141975,
+      "taxRevenueWan": 116704,
+      "nonTaxRevenueWan": 25271,
+      "budgetExpenditureWan": 799713,
+      "note": "昌都市本级，分级工作表中的地级财政范围。与2025年市本级决算报告的税收、非税和支出绝对增减额交叉核对一致。"
+    },
+    {
+      "code": 540300,
+      "year": 2025,
+      "source": "xizang-round409-changdu-final2025",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "附件1工作表“昌都市一般公共预算收支决算分级表”第5、21、40行，决算数合计列",
+      "budgetRevenueWan": 336350,
+      "taxRevenueWan": 223134,
+      "nonTaxRevenueWan": 113216,
+      "budgetExpenditureWan": 3423212,
+      "note": "全市汇总，分级工作表另列地级、县级与乡级。"
+    },
+    {
+      "code": 540300,
+      "year": 2025,
+      "source": "xizang-round409-changdu-final2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2工作表“昌都市一般公共预算收支决算分级表”第5、21、40行，决算数合计列",
+      "budgetRevenueWan": 144054,
+      "taxRevenueWan": 107209,
+      "nonTaxRevenueWan": 36845,
+      "budgetExpenditureWan": 800348,
+      "note": "昌都市本级，分级工作表中的地级财政范围。"
+    }
+  ]
+}

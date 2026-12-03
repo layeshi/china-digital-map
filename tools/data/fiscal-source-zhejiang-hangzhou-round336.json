@@ -1,0 +1,77 @@
+{
+  "sources": {
+    "zhejiang-round336-fuyang-2024-fiscal-execution": {
+      "url": "https://fydaily.xepaper.com/resfile/2025-05-30/05/DefPub2025053005.pdf",
+      "publisher": "富阳日报（引述富阳区财政局预算执行报告）",
+      "title": "富阳日报2025年5月30日第5版，2024年财政预算执行报告摘要"
+    },
+    "zhejiang-round336-tonglu-2024-fiscal-disclosure": {
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/corporate/c/new/2025-06-28/184666_20250628_Z46L.pdf",
+      "publisher": "中诚信国际信用评级有限责任公司，上海证券交易所披露",
+      "title": "桐庐县国有资产投资经营有限公司2025年度跟踪评级报告（引录桐庐县政府公开财政数据）"
+    },
+    "zhejiang-round336-tonglu-2025-communique": {
+      "url": "https://tjgb.hongheiku.com/wp-content/uploads/2026/04/1776781393-2aec0f29703446d898b4afc57b1cdde1.pdf",
+      "publisher": "桐庐县统计局、国家统计局桐庐调查队、桐庐县社会经济调查队",
+      "title": "桐庐县2025年国民经济和社会发展统计公报（原版PDF转存）"
+    }
+  },
+  "rows": [
+    {
+      "code": 330111,
+      "year": 2024,
+      "source": "zhejiang-round336-fuyang-2024-fiscal-execution",
+      "scope": "jurisdiction",
+      "status": "execution",
+      "locator": "第5版，钱从哪里来；配套全年支出见同期区统计公报财政段",
+      "note": "全区。区人大表决通过的预算执行报告由富阳日报披露收入、税收、非税；支出为同区统计公报和评级披露同口径全年值。",
+      "roundingWan": 100,
+      "taxRevenueWan": 788800,
+      "nonTaxRevenueWan": 221000,
+      "budgetRevenueWan": 1009800,
+      "budgetExpenditureWan": 1367600
+    },
+    {
+      "code": 330122,
+      "year": 2023,
+      "source": "zhejiang-round336-tonglu-2024-fiscal-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第10页，图表4，2023年列",
+      "note": "全县。评级表引录县政府公开数据，县统计公报原件同额收支，另一份评级文件依据县财政预决算验证同额税收。非税取差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 383000,
+      "nonTaxRevenueWan": 67300,
+      "budgetRevenueWan": 450300,
+      "budgetExpenditureWan": 728000
+    },
+    {
+      "code": 330122,
+      "year": 2024,
+      "source": "zhejiang-round336-tonglu-2024-fiscal-disclosure",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第10页，图表4，2024年列",
+      "note": "全县。评级表引录县政府公开数据，复核与县统计公报新闻全文列示的收入和税额一致。非税取同表差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 388900,
+      "nonTaxRevenueWan": 67700,
+      "budgetRevenueWan": 456600,
+      "budgetExpenditureWan": 777400
+    },
+    {
+      "code": 330122,
+      "year": 2025,
+      "source": "zhejiang-round336-tonglu-2025-communique",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "PDF第6页（印刷第3页），财政收支",
+      "note": "全县年度统计公报原版PDF，收支和税额同段，非税为差额。",
+      "roundingWan": 100,
+      "taxRevenueWan": 399300,
+      "nonTaxRevenueWan": 77000,
+      "budgetRevenueWan": 476300,
+      "budgetExpenditureWan": 807500
+    }
+  ]
+}

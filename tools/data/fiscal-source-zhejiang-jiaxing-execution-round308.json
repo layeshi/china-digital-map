@@ -1,0 +1,38 @@
+{
+  "sources": {
+    "zhejiang-round308-jiashan": {
+      "title": "嘉善县2024年财政预算执行情况和2025年财政预算（草案）的报告",
+      "publisher": "嘉善县财政局",
+      "url": "https://www.jiashan.gov.cn/module/download/downfile.jsp?classid=0&filename=4eec425708c64aeeb665e288d6481f49.pdf"
+    },
+    "zhejiang-round308-haining": {
+      "title": "关于海宁市2024年财政预算执行情况和2025年财政预算草案的报告",
+      "publisher": "海宁市财政局",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2780/site/attach/0/8b5e410abd474b878b6cd891c44fbfe4.pdf"
+    }
+  },
+  "rows": [
+    {
+      "code": 330421,
+      "year": 2024,
+      "source": "zhejiang-round308-jiashan",
+      "status": "execution",
+      "scope": "jurisdiction",
+      "locator": "报告第一部分第（一）项1—2，印刷第2页",
+      "note": "采用全县实际收入及同段全县支出合计，县本级财力、镇街预算以及结转和补助安排的功能支出合计为906525万元。政府公开正文未列税额。",
+      "budgetRevenueWan": 763224,
+      "budgetExpenditureWan": 906525
+    },
+    {
+      "code": 330481,
+      "year": 2024,
+      "source": "zhejiang-round308-haining",
+      "status": "execution",
+      "scope": "jurisdiction",
+      "locator": "报告第一部分第（一）项，印刷第1–2页",
+      "note": "取全市一般公共预算收入和支出，报告另列含街道的市本级支出。公开正文未列税额。",
+      "budgetRevenueWan": 1021035,
+      "budgetExpenditureWan": 1294045
+    }
+  ]
+}

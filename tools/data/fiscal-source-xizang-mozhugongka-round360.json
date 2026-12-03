@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "xizang-round360-mzgk-2024": {
+      "url": "https://www.xzmzgk.gov.cn/mzfkxzf/tjsj/202512/f7507d22d17f42c8bf6fd8339cdfbe76.shtml",
+      "publisher": "墨竹工卡县人民政府",
+      "title": "2024年墨竹工卡县国民经济和社会发展统计公报"
+    },
+    "xizang-round360-mzgk-2025": {
+      "url": "https://www.xzmzgk.gov.cn/mzfkxzf/tjnj/202606/bc04ecb8359a492c82829b7be997b460.shtml",
+      "publisher": "墨竹工卡县人民政府",
+      "title": "2025年墨竹工卡县国民经济和社会发展统计公报"
+    }
+  },
+  "rows": [
+    {
+      "code": 540127,
+      "year": 2024,
+      "source": "xizang-round360-mzgk-2024",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第七节《财政金融》及2021—2024年财政收支情况表",
+      "budgetRevenueWan": 120500,
+      "budgetExpenditureWan": 265600,
+      "roundingWan": 100,
+      "note": "全县公报以亿元列示，预算收入12.05亿元、支出26.56亿元，均经次年公报历史比较列复核。2024年预算执行报告中的预计税额仍待决算确认。"
+    },
+    {
+      "code": 540127,
+      "year": 2025,
+      "source": "xizang-round360-mzgk-2025",
+      "scope": "jurisdiction",
+      "status": "published_actual",
+      "locator": "第七节《财政金融》及2021—2025年财政收支情况表",
+      "budgetRevenueWan": 197500,
+      "budgetExpenditureWan": 326900,
+      "roundingWan": 100,
+      "note": "全县公报以亿元列示，预算收入19.75亿元，支出32.69亿元，未列税收分项。"
+    }
+  ]
+}

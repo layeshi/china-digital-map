@@ -1,0 +1,93 @@
+{
+  "sources": {
+    "xizang-round423-gaize-2023": {
+      "url": "https://gaizexian.gov.cn/info/2291/303721.htm",
+      "publisher": "改则县财政局",
+      "title": "改则县2023年政府决算公开的报告及决算统计表"
+    },
+    "xizang-round423-gaize-2025-comparison": {
+      "url": "https://gaizexian.gov.cn/info/2291/322551.htm",
+      "publisher": "改则县财政局",
+      "title": "改则县2025年度政府决算公开情况说明及决算套表"
+    },
+    "xizang-round423-ali-2024": {
+      "url": "https://cz.al.gov.cn/info/2593/25022.htm",
+      "publisher": "阿里地区财政局",
+      "title": "2024年度阿里地区总决算报表（地区本级）"
+    },
+    "xizang-round423-ali-2025": {
+      "url": "https://cz.al.gov.cn/info/2703/26692.htm",
+      "publisher": "阿里地区财政局",
+      "title": "2025年度阿里地区本级财政总决算报表"
+    }
+  },
+  "rows": [
+    {
+      "code": 542526,
+      "year": 2023,
+      "source": "xizang-round423-gaize-2023",
+      "scope": "jurisdiction",
+      "status": "final",
+      "locator": "决算01表第5、21、40行；决算04表第5、251、676行",
+      "budgetRevenueWan": 8437,
+      "taxRevenueWan": 4374,
+      "nonTaxRevenueWan": 4063,
+      "note": "政府决算工作簿收入、支出与同页报告全县数一致。",
+      "budgetExpenditureWan": 163355
+    },
+    {
+      "code": 542526,
+      "year": 2024,
+      "source": "xizang-round423-gaize-2025-comparison",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件《2025年度政府决算公开情况说明》PDF第3页，第二部分（一）县本级收支同比绝对减额",
+      "budgetRevenueWan": 34497,
+      "taxRevenueWan": 5754,
+      "nonTaxRevenueWan": 28743,
+      "note": "按次年同口径决算和逐项绝对减额恢复，税收、非税之和等于上年决算收入，收入与县政府经济概况3.45亿元在公布精度内一致。2024县本级支出仍待原表。",
+      "budgetRevenueMethod": "same_scope_reported_year_on_year_amount_difference",
+      "taxRevenueMethod": "same_scope_reported_year_on_year_amount_difference",
+      "nonTaxRevenueMethod": "same_scope_reported_year_on_year_amount_difference"
+    },
+    {
+      "code": 542526,
+      "year": 2025,
+      "source": "xizang-round423-gaize-2025-comparison",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件1决算套表第3、9、19、54页，表1、3、4；公开说明第3—4页",
+      "budgetRevenueWan": 6067,
+      "taxRevenueWan": 4313,
+      "nonTaxRevenueWan": 1754,
+      "note": "县本级收支，表3与表4的一般公共预算支出一致。",
+      "budgetExpenditureWan": 168630
+    },
+    {
+      "code": 542500,
+      "year": 2024,
+      "source": "xizang-round423-ali-2024",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件2决算01表第5、21、40行；决算02表第5行",
+      "budgetRevenueWan": 24809,
+      "taxRevenueWan": 10379,
+      "nonTaxRevenueWan": 14430,
+      "note": "地区本级与报告逐项一致，分县工作表为转移性和债务相关收支。",
+      "budgetExpenditureWan": 784221
+    },
+    {
+      "code": 542500,
+      "year": 2025,
+      "source": "xizang-round423-ali-2025",
+      "scope": "government_level",
+      "status": "final",
+      "locator": "附件4收支总表01第4行；收支决算总表02第4、20、30行；财政决算报告第一部分",
+      "budgetRevenueWan": 26297,
+      "taxRevenueWan": 10047,
+      "nonTaxRevenueWan": 16250,
+      "note": "地区本级。报告指出地区本级2024年税收含改则和日土一次性入库耕地占用税的体制分成。",
+      "budgetExpenditureWan": 640039
+    }
+  ]
+}
