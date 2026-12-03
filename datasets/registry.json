@@ -2337,6 +2337,27 @@
         }
       ],
       "input": "datasets/entprovince2023.json"
+    },
+    {
+      "id": "religion",
+      "kind": "regional-observations",
+      "title": "信仰与宗教场所",
+      "adapter": "json",
+      "input": "datasets/religion.json",
+      "level": "province",
+      "levels": ["province", "city"],
+      "scopes": {"sites": "经济普查历史汇编"},
+      "statusPriority": ["published"],
+      "statusLabels": {"published": "原图层汇总"},
+      "note": "采用普渡大学中国宗教在线地图的省级与地市级汇总，基于 2004 年经济普查。合计为五类宗教场所数量之和。指标仅反映该历史资料收录的场所。地市按原表省、市名称对应到图志区划，保留原表历史统计范围。原莱芜市并入济南，四个直辖市在省级查看，省直辖县级单位汇总随省级查看。三沙、港澳台缺测，原表零值照录。省级直接采用原表，地市汇总可能与省级原值有差异。",
+      "indicators": [
+        {"field": "total", "name": "五类宗教场所合计", "unit": "处", "breaks": [25, 100, 500, 2000]},
+        {"field": "buddhist", "name": "佛教场所", "unit": "处", "breaks": [5, 20, 80, 400]},
+        {"field": "taoist", "name": "道教场所", "unit": "处", "breaks": [1, 5, 20, 100]},
+        {"field": "muslim", "name": "伊斯兰教场所", "unit": "处", "breaks": [1, 10, 50, 500]},
+        {"field": "catholic", "name": "天主教场所", "unit": "处", "breaks": [1, 5, 20, 100]},
+        {"field": "protestant", "name": "基督新教场所", "unit": "处", "breaks": [5, 20, 100, 500]}
+      ]
     }
   ],
   "resources": "datasets/resources.json"

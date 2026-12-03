@@ -1,6 +1,6 @@
 # 地区统计数据接入协议 v1
 
-在 `registry.json` 登记一份数据集后，运行 `python3 tools/build_registered_data.py`。该命令在临时目录生成网页版区划索引、详情块、来源目录与下载档案，构建小程序并检查实际包体，检查通过后更新工作区。需要 Python 3、Node.js 和 libdeflate-gzip。若总包超限，使用 `uv run --with zopfli python tools/build_registered_data.py` 启用区划索引无损压缩。离线 HTML 用 `python3 tools/package_web_offline.py` 从同一批已构建资源生成。
+在 `registry.json` 登记一份数据集后，运行 `python3 tools/build_registered_data.py`。该命令在临时目录生成网页版区划索引、详情块、来源目录与下载档案，构建小程序并检查实际包体，检查通过后更新工作区。需要 Python 3、Node.js 和 libdeflate-gzip。若总包超限，使用 `uv run --with zopfli python tools/build_registered_data.py` 启用额外的离线数据无损压缩。离线 HTML 用 `python3 tools/package_web_offline.py` 从同一批已构建资源生成。
 
 ## 新增指标
 
@@ -30,6 +30,8 @@
 `code` 使用图志的数值区划代码，`scope` 使用清单 `scopes` 中的键，`status` 使用 `statusPriority` 中的键。相同地区、年度、范围和来源的各项指标合在一行。字段缺省或 null 表示缺测，数值零单独保留。原始来源必须有 HTTP(S) 链接及表内定位。
 
 同一指标有多条可用观测时，按清单中的状态优先顺序选取。同优先级的数值一致时展示编号排序首位的来源；数值不同则该地区该层留缺。网页数据目录提供 gzip 压缩的 JSON 下载，保留全部匹配观测、来源及冲突清单。小程序随区划包交付地图取值和原表引用。修改数据后重新构建，包体超限会中止发布。
+
+同一指标适用于多个行政层级时，可以在 `levels` 列出这些层级。在其余层级选择专题时，地图切到 `level` 指定的层级。来源记录可以通过 `tableLocator` 指明来源面板显示的表列位置，下载观测仍保留逐条 `locator`。
 
 ## 验证
 
@@ -66,6 +68,12 @@
 - **年度灾损**使用 `datasets/disaster-loss.json.gz`。指标定义的 `column` 按原表列标识关联数值。全国汇总直接取 `national`。修改观测后，构建工具重新计算省级覆盖、印刷零、空白数和省级小计与公布全国值之差。
 
 更新时在专题原表中修改数据及其出处，统计期间或单位变更时同步核对指标定义。运行 `python3 tools/build_registered_data.py` 更新两端。运行 `python3 tools/test_province_series.py` 验证零值、缺测、全国行和单列电网的处理。
+
+## 信仰与宗教场所
+
+维护输入为 `datasets/religion.json`，取自普渡大学中国宗教在线地图的 Province 和 Prefecture 汇总图层。两层使用 2004 年经济普查历史口径，五类场所合计由佛教、道教、伊斯兰教、天主教和基督新教五列求和。用原表省、市名称核对图志区划，历史统计范围随原表保留。原莱芜市并入济南，直辖市按省级展示。省、地市两张原表的汇总值可有差异。 [中国宗教在线地图](https://globaleast.org/osage/China/map_zh.html)
+
+各记录保留源表 FID。复算时对来源对象的 ArcGIS 图层 URL 添加 `/query`，指定 `where=1%3D1&returnGeometry=false&outFields=*&orderByFields=FID&f=json`，分别保存为 `Province-rows.json` 与 `Prefecture-rows.json`，再运行 `python3 tools/import_religion.py 原件目录`。导入器使用 SHA-256 检查原件版本。
 
 ## 全量资源登记
 

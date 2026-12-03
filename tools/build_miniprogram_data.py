@@ -389,20 +389,34 @@ def validate_sizes(files, package_names):
 
     total = sum(totals.values())
     if total > TOTAL_LIMIT:
-        # Keep the decoded index identical while giving dense regional layers more room.
+        # Keep decoded assets identical while fitting the total package budget.
         try:
             from zopfli.gzip import compress
         except ImportError:
             pass
         else:
-            path = "assets/regions-index.bin"
-            current = files[path]
-            optimized = compress(gzip.decompress(current), numiterations=5)
-            saved = max(0, len(current) - len(optimized))
-            if saved:
+            index_path = "assets/regions-index.bin"
+            data_paths = sorted(
+                (path for path in files if path != index_path and path.endswith(".bin")
+                 and files[path].startswith(b"\x1f\x8b")),
+                key=lambda path: (-len(files[path]), path),
+            )
+            for path in [index_path, *data_paths]:
+                current = files[path]
+                optimized = compress(gzip.decompress(current), numiterations=5)
+                saved = len(current) - len(optimized)
+                if saved <= 0:
+                    continue
                 files[path] = optimized
-                totals["main"] -= saved
+                package = path.split("/", 1)[0]
+                if package in bin_sizes:
+                    bin_sizes[package] -= saved
+                    totals[package] -= saved
+                else:
+                    totals["main"] -= saved
                 total -= saved
+                if total <= TOTAL_LIMIT:
+                    break
     print(f'{"Package":<25} {"Bytes":>12} {"MB":>9} {"Subpackage .bin bytes":>22}')
     for package, size in [*totals.items(), ("TOTAL", total)]:
         bins = f"{bin_sizes[package]:,}" if package in bin_sizes else "-"
@@ -416,7 +430,7 @@ def validate_sizes(files, package_names):
     if errors:
         message = f"Package budget exceeded: {', '.join(errors)}"
         if "TOTAL" in errors:
-            message += " (install Python zopfli to enable additional lossless index compression)"
+            message += " (install Python zopfli to enable additional lossless compression)"
         raise ValueError(message)
 
 

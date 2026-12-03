@@ -692,8 +692,8 @@ function activateTheme(key,label) {
   else if (isImpactLayer(key)) withinImpactLayer(key);
   else if (isHazardLayer(key)) withinHazardLayer(key);
   else {
-    const level = registeredGroups[indicatorSpecs[key]?.group]?.level;
-    if (level && geography.level !== level) changeLevel(level);
+    const group = registeredGroups[indicatorSpecs[key]?.group];
+    if (group?.level && !(group.levels ?? [group.level]).includes(geography.level)) changeLevel(group.level);
     setLayer(key);
   }
   updateRecentLenses(key,label);

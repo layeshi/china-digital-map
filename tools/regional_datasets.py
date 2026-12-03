@@ -48,11 +48,13 @@ def compile_dataset(dataset, regions, sources_out, definitions):
     fields = {token(metric["field"]): metric for metric in indicators}
     if not fields or len(fields) != len(indicators) or len(set(priority)) != len(priority):
         raise ValueError(f"Invalid indicators or status priority in {group}")
-    labels = [dataset["title"], *scopes.values(), *dataset["statusLabels"].values(),
+    labels = [dataset["title"], dataset.get("note", ""), *scopes.values(), *dataset["statusLabels"].values(),
               *(metric[k] for metric in indicators for k in ("name", "unit"))]
     if any(not isinstance(label, str) or re.search(r'[<>&"\x00-\x1f]', label) for label in labels):
         raise ValueError(f"Expected plain display labels in {group}")
-    if dataset["level"] not in {"province", "city", "county"} or set(priority) != set(dataset["statusLabels"]):
+    levels = dataset.get("levels", [dataset["level"]])
+    if (dataset["level"] not in levels or not set(levels) <= {"province", "city", "county"}
+            or set(priority) != set(dataset["statusLabels"])):
         raise ValueError(f"Invalid levels or publication statuses in {group}")
     for metric in indicators:
         breaks = metric["breaks"]
@@ -71,7 +73,7 @@ def compile_dataset(dataset, regions, sources_out, definitions):
             (row["locator"], source["title"], source["publisher"])
         ):
             raise ValueError(f"Incomplete provenance: {ref}")
-        if regions[code]["level"] != dataset["level"]:
+        if regions[code]["level"] not in levels:
             continue
         identity = (code, year, scope, ref)
         if identity in seen:
@@ -107,7 +109,8 @@ def compile_dataset(dataset, regions, sources_out, definitions):
         _, ref, value, row = min(best, key=lambda option: option[1])
         source = sources[ref]
         detail = {"name": source["title"], "url": source["url"],
-                  "owner": " · ".join([source["publisher"], dataset["statusLabels"][row["status"]], row["locator"]])}
+                  "owner": " · ".join([source["publisher"], dataset["statusLabels"][row["status"]],
+                                       source.get("tableLocator", row["locator"])])}
         source_key = source_ids.setdefault(tuple(detail.values()), f"{group}.{len(source_ids)}")
         sources_out[source_key] = detail
         region = regions[code]
@@ -161,11 +164,14 @@ def apply_registry(data, assets=ASSETS):
         archive = compile_dataset(dataset, regions, data["economySources"], definitions)
         groups[group] = {"name": dataset["title"], "icon": "chart", "level": dataset["level"],
                          "colors": ["#3d4c59", "#516e79", "#749293", "#acb28d", "#dbc698"]}
+        if "levels" in dataset:
+            groups[group]["levels"] = dataset["levels"]
         content = gzip.compress(encode(archive), mtime=0)
         asset = f"datasets/{dataset['id']}.json.gz"
         artifacts[asset] = content
-        notes = (f"按{'、'.join(dataset['statusLabels'][k] for k in dataset['statusPriority'])}顺序取值。"
-                 "同优先级数值冲突留缺，相同数值取来源编号排序第一条。下载文件保留全部匹配观测及冲突清单。")
+        notes = dataset.get("note") or (
+            f"按{'、'.join(dataset['statusLabels'][k] for k in dataset['statusPriority'])}顺序取值。"
+            "同优先级数值冲突留缺，相同数值取来源编号排序第一条。下载文件保留全部匹配观测及冲突清单。")
         groups[group]["note"] = notes
         items.append({"id": group, "title": dataset["title"], "asset": asset,
                       "scope": f"{len(archive['rows'])} 条观测，{len(archive['conflicts'])} 个同口径取值冲突",

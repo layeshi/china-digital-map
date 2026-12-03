@@ -516,8 +516,10 @@ const page = {
     if (this.reportState?.key!==key) this.reportState=null;
     if (key!==previous) this.legendDraft=null;
     if (this.registry.indicatorSpecs[key]) {
-      const level = this.registry.indicatorGroups[this.registry.indicatorSpecs[key].group]?.level;
-      if (!options.restore && level && this.store.level !== level) this.store.changeLevel(level);
+      const group = this.registry.indicatorGroups[this.registry.indicatorSpecs[key].group];
+      if (!options.restore && group?.level && !(group.levels ?? [group.level]).includes(this.store.level)) {
+        this.store.changeLevel(group.level);
+      }
       this.store.rankingLayer = key;
       this.store.page = 0;
     }

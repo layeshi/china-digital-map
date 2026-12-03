@@ -882,6 +882,11 @@
       "file": "datasets/entprovince2023.json.gz",
       "format": "gzip-json",
       "offline": "ds_entprovince2023"
+    },
+    "religion": {
+      "file": "datasets/religion.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_religion"
     }
   },
   "definitions": {
