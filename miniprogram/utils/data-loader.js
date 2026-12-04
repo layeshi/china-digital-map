@@ -2,6 +2,7 @@
 
 const { gunzipSync, utf8Decode } = require('../lib/gunzip');
 const manifest = require('./data-manifest');
+const brotliPaths = new Set(require('./brotli-assets'));
 const subpackageLoaders = require('./subpackage-loaders');
 
 const HEAVY_LIMIT = 12;
@@ -39,9 +40,12 @@ const defaultAdapter = {
       }
     });
   },
-  readFile(filePath) {
+  readFile(filePath, brotli) {
     return new Promise((resolve, reject) => {
-      runtime().getFileSystemManager().readFile({
+      const fs = runtime().getFileSystemManager();
+      const method = brotli ? 'readCompressedFile' : 'readFile';
+      fs[method]({
+        ...(brotli ? {compressionAlgorithm: 'br'} : {}),
         filePath,
         success: result => resolve(result.data),
         fail: error => reject(new Error(error.errMsg || String(error)))
@@ -223,8 +227,8 @@ function decodeRegionCompact(data) {
   });
 }
 
-function decode(bytes, codec) {
-  const data = JSON.parse(utf8Decode(gunzipSync(bytes)));
+function decode(bytes, codec, unpacked) {
+  const data = JSON.parse(utf8Decode(unpacked ? new Uint8Array(bytes) : gunzipSync(bytes)));
   if (codec === 'json') return data;
   if (codec === 'urban-compact') return decodeUrbanCompact(data);
   if (codec === 'freight-compact') return decodeFreightCompact(data);
@@ -252,8 +256,9 @@ function loadAsset(key, options = {}) {
 
   const currentAdapter = adapter;
   const ready = asset.subpackage ? preloadSubpackage(asset.subpackage) : Promise.resolve();
-  const result = ready.then(() => currentAdapter.readFile(asset.path))
-    .then(bytes => decode(bytes, asset.codec));
+  const brotli = brotliPaths.has(asset.path);
+  const result = ready.then(() => currentAdapter.readFile(asset.path, brotli))
+    .then(bytes => decode(bytes, asset.codec, brotli));
 
   if (!useCache) return result;
   const cached = result.then(data => {

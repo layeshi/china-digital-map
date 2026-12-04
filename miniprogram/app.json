@@ -107,6 +107,21 @@
       "pages": [
         "stub/index"
       ]
+    },
+    {
+      "root": "ai",
+      "independent": true,
+      "pages": []
     }
-  ]
+  ],
+  "agent": {
+    "skills": [
+      {
+        "name": "regionalAtlas",
+        "description": "查九域图志指标、地区、统计比较、排名、机场与历史地震并打开对应地图",
+        "path": "ai/atlas"
+      }
+    ]
+  },
+  "lazyCodeLoading": "requiredComponents"
 }

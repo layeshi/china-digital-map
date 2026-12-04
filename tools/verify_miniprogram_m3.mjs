@@ -1,3 +1,4 @@
+import {readCompressedFile} from './wechat_br_mock.mjs';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
@@ -24,7 +25,8 @@ let photoAllowed = true, exports = 0, saves = 0, previews = 0;
 globalThis.wx = {
   loadSubpackage({name,success}) { packs.add(name); queueMicrotask(success); },
   getFileSystemManager:() => ({
-    readFile({filePath,success}) {
+    readCompressedFile,
+      readFile({filePath,success}) {
       const key = names.get(filePath);
       assert(key,'offline file '+filePath);
       const pack = manifest.assets[key].subpackage;
@@ -610,7 +612,7 @@ function verifyPackage() {
   const files = directory => readdirSync(directory,{withFileTypes:true}).flatMap(entry =>
     entry.isDirectory() ? files(join(directory,entry.name)) : [join(directory,entry.name)]);
   const all = files(root);
-  const sizes = new Map(manifest.subpackages.map(item => [item.root,0]));
+  const sizes = new Map(JSON.parse(readFileSync(join(root,'app.json'),'utf8')).subpackages.map(item => [item.root,0]));
   let main = 0, total = 0;
   const forbidden = /\bwx\s*\.\s*(?:request|downloadFile)\b|\bfetch\s*\(|\b(?:XMLHttpRequest|DecompressionStream|document|window|isPointInPath)\b|\bnew\s+(?:Path2D|Image)\s*\(/;
   for (const file of all) {

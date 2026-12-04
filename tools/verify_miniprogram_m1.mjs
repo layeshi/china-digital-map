@@ -1,3 +1,4 @@
+import {readCompressedFile} from './wechat_br_mock.mjs';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -57,7 +58,7 @@ function verifyPackages() {
   const roots = readdirSync(root, { withFileTypes: true })
     .filter(entry => entry.isDirectory() && entry.name.startsWith('pkg-'))
     .map(entry => entry.name);
-  const sizes = new Map([['main', { bytes: 0, bins: 0 }]]);
+  const sizes = new Map([['main', { bytes: 0, bins: 0 }], ['ai', { bytes: 0, bins: 0 }]]);
   for (const name of roots) sizes.set(name, { bytes: 0, bins: 0 });
   const allFiles = filesIn(root);
   const binPaths = [];
@@ -91,8 +92,8 @@ function verifyPackages() {
   printRow('TOTAL', formatBytes(total), '');
 
   const app = readConfig('app.json');
-  assert.deepEqual(app.subpackages, manifest.subpackages);
-  assert.deepEqual(ascending(app.subpackages.map(entry => entry.root)), ascending(roots));
+  assert.deepEqual(app.subpackages, [...manifest.subpackages, {root:'ai', independent:true, pages:[]}]);
+  assert.deepEqual(ascending(app.subpackages.map(entry => entry.root)), ascending([...roots, 'ai']));
   assert.equal(subpackageNames.size, roots.length);
   assert.deepEqual(app.pages, ['pages/index/index']);
   assert.equal(app.window.navigationBarTitleText, '九域图志');
@@ -104,7 +105,7 @@ function verifyPackages() {
   assert.match(readPackage('pages/index/index.wxml').toString(), /九域图志/);
   assert(readPackage('pages/index/index.wxss').length);
 
-  for (const { root: packageRoot, name, pages } of app.subpackages) {
+  for (const { root: packageRoot, name, pages } of manifest.subpackages) {
     assert.equal(name, packageRoot);
     assert.deepEqual(pages, ['stub/index']);
     const stub = packageRoot + '/stub/index';
@@ -117,7 +118,7 @@ function verifyPackages() {
 
   assert.equal(project.appid, 'touristappid');
   assert.equal(project.compileType, 'miniprogram');
-  assert.equal(project.libVersion, '3.5.0');
+  assert.equal(project.libVersion, 'latest');
   for (const key of ['es6', 'enhance', 'minified', 'postcss', 'urlCheck']) assert.equal(project.setting[key], true);
 
   const sourceKeys = filesIn(source).map(file => relativeName(source, file))
@@ -291,6 +292,7 @@ async function verifyAssets(expectedIndicators) {
     },
     getFileSystemManager() {
       return {
+        readCompressedFile,
         readFile(options) {
           assert(!Object.hasOwn(options, 'encoding'), 'Reading binary data without encoding');
           const { filePath, success } = options;
@@ -326,7 +328,7 @@ async function verifyAssets(expectedIndicators) {
       const original = originalAsset(key);
       if (asset.codec === 'json') {
         assert.deepEqual(value, JSON.parse(original), key + ' JSON values');
-        if (!key.startsWith('hex-crops')) {
+        if (!key.startsWith('hex-crops') && !require('../miniprogram/utils/brotli-assets').includes(asset.path)) {
           assert.deepEqual(Buffer.from(gunzipSync(readPackage(asset.path))), original, key + ' gzip payload');
         }
       } else if (asset.codec === 'region-compact') {

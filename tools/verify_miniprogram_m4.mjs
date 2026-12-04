@@ -1,3 +1,4 @@
+import {readCompressedFile} from './wechat_br_mock.mjs';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
@@ -39,7 +40,8 @@ globalThis.wx = {
     queueMicrotask(success);
   },
   getFileSystemManager: () => ({
-    readFile({ filePath, success }) {
+    readCompressedFile,
+      readFile({ filePath, success }) {
       const key = assetKeys.get(filePath);
       assert(key, 'bundled asset ' + filePath);
       const pack = manifest.assets[key].subpackage;
@@ -984,6 +986,11 @@ async function verifyShare({ cityShare, advisorShare, legendShare }) {
   assert(page.data.cityView.kpis.every(card => card.medianText), 'national medians appear after city blocks load');
   page.onUnload();
 
+  const airportLink = require('../miniprogram/ai/atlas/features').queryFeatures({type:'airport',id:'air-TFU',operation:'detail'}).structuredContent.rows[0].detailPath;
+  ({ page } = await createPage(queryFrom(airportLink)));
+  assert.equal(page.data.modal,'feature');
+  assert.match(page.data.feature.title,/天府/);
+  page.onUnload();
   const cityQuery = queryFrom(cityShare);
   assert.equal(cityQuery.region, '330100');
   assert.equal(cityQuery.cityView, '1');
@@ -1038,7 +1045,7 @@ function verifyPackage() {
   const project = JSON.parse(readFileSync(join(root, 'project.config.json'), 'utf8'));
   const ignored = new Set(project.packOptions.ignore.filter(item => item.type === 'file').map(item => item.value));
   const app = JSON.parse(readFileSync(join(root, 'app.json'), 'utf8'));
-  assert.deepEqual(app.subpackages, manifest.subpackages);
+  assert.deepEqual(app.subpackages, [...manifest.subpackages, {root:'ai', independent:true, pages:[]}]);
   const sizes = new Map([['main', { total: 0, bins: 0 }],
     ...app.subpackages.map(item => [item.root, { total: 0, bins: 0 }])]);
   const forbidden = /\bwx\s*\.\s*(?:request|downloadFile)\b|\bfetch\s*\(|\b(?:XMLHttpRequest|DecompressionStream|document|window|isPointInPath)\b|\bnew\s+(?:Path2D|Image)\s*\(/;

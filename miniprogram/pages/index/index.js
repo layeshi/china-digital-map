@@ -74,6 +74,14 @@ const page = {
         return;
       }
     }
+    if (panel==='objects') {
+      await this.previewTap({currentTarget:{dataset:{key:'objects'}}});
+      const id=this.shareQuery?.objectId;
+      if (!this.unloaded && typeof id==='string' && /^air-[A-Za-z0-9-]{1,30}$/.test(id)) {
+        this.thematic.handleAction('objectRow',{id});
+      }
+      return;
+    }
     if (panel==='explorer' && topic) this.openAdvisors(topic);
     else if (['ranking','explorer','details','thematic'].includes(panel)) {
       this.openPanel(panel==='thematic'&&!this.thematic.getActiveTab()?'details':panel);

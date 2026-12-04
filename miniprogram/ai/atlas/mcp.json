@@ -1,0 +1,691 @@
+{
+ "apis": [
+  {
+   "name": "searchAtlas",
+   "description": "检索指标、地区、图层、地点及事件目录，查看覆盖范围或打开地图。",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "短关键词或 ID，如人口密度、财政、机场。留空可浏览。"
+     },
+     "region": {
+      "type": "string",
+      "description": "按单一地区实际有值的指标检索，如成都或 510100"
+     },
+     "year": {
+      "type": "integer",
+      "description": "可选，统计年份"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "all",
+       "metric",
+       "region",
+       "feature",
+       "layer"
+      ]
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "每页条数，默认 10"
+     },
+     "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "翻页使用上次的 nextOffset"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "message": {
+      "type": "string"
+     },
+     "candidates": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": [
+          "integer",
+          "string"
+         ]
+        },
+        "name": {
+         "type": "string"
+        },
+        "parent": {
+         "type": "string"
+        },
+        "level": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "nextOffset": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "totalMatches": {
+      "type": "integer"
+     },
+     "rows": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string"
+        },
+        "id": {
+         "type": [
+          "integer",
+          "string"
+         ]
+        },
+        "name": {
+         "type": "string"
+        },
+        "unit": {
+         "type": "string"
+        },
+        "level": {
+         "type": "string"
+        },
+        "parent": {
+         "type": "string"
+        },
+        "levels": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "operations": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "periods": {
+         "type": "array",
+         "items": {
+          "type": [
+           "integer",
+           "string"
+          ]
+         }
+        },
+        "years": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "detailLabel": {
+         "type": "string"
+        },
+        "detailPath": {
+         "type": "string",
+         "format": "page-link",
+         "x-link-text-field": "detailLabel"
+        }
+       }
+      }
+     }
+    },
+    "required": [
+     "status"
+    ]
+   }
+  },
+  {
+   "name": "queryIndicators",
+   "description": "按地区和统计期查询图志指标、比较、变化、排名、数值筛选或时间序列。",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "metric": {
+      "type": "string",
+      "description": "中文指标名或目录 ID。两次普查为 census，一般公共预算收入为 budgetRevenue。"
+     },
+     "regions": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "description": "地名或六位代码，比较多个地区时放在同一数组"
+      }
+     },
+     "scope": {
+      "type": "string",
+      "description": "排名范围，如四川省、全国；与 level 配合使用"
+     },
+     "level": {
+      "type": "string",
+      "enum": [
+       "province",
+       "city",
+       "county"
+      ]
+     },
+     "operation": {
+      "type": "string",
+      "enum": [
+       "value",
+       "compare",
+       "rank",
+       "change",
+       "series",
+       "filter"
+      ]
+     },
+     "period": {
+      "description": "一个整数年份，或 latestComparable 选当前范围内可比年份。",
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "string",
+        "enum": [
+         "latestComparable"
+        ]
+       }
+      ]
+     },
+     "periods": {
+      "type": "array",
+      "items": {
+       "type": "integer",
+       "description": "多个整数年份，change 需要两个"
+      }
+     },
+     "orderBy": {
+      "type": "string",
+      "enum": [
+       "value",
+       "change",
+       "changePercent"
+      ]
+     },
+     "order": {
+      "type": "string",
+      "enum": [
+       "asc",
+       "desc"
+      ]
+     },
+     "min": {
+      "type": "number"
+     },
+     "max": {
+      "type": "number"
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "每页条数，默认 10"
+     },
+     "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "翻页使用上次的 nextOffset"
+     }
+    },
+    "required": [
+     "metric"
+    ],
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "message": {
+      "type": "string"
+     },
+     "candidates": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": [
+          "integer",
+          "string"
+         ]
+        },
+        "name": {
+         "type": "string"
+        },
+        "parent": {
+         "type": "string"
+        },
+        "level": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "nextOffset": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "totalMatches": {
+      "type": "integer"
+     },
+     "operation": {
+      "type": "string"
+     },
+     "metric": {
+      "type": "string"
+     },
+     "metricId": {
+      "type": "string"
+     },
+     "unit": {
+      "type": "string"
+     },
+     "periods": {
+      "type": "array",
+      "items": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     },
+     "availableYears": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "notes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "coverage": {
+      "type": "object",
+      "properties": {
+       "eligible": {
+        "type": "integer"
+       },
+       "covered": {
+        "type": "integer"
+       },
+       "missing": {
+        "type": "integer"
+       },
+       "missingRegions": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "missingListTruncated": {
+        "type": "boolean"
+       }
+      }
+     },
+     "rows": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "integer"
+        },
+        "name": {
+         "type": "string"
+        },
+        "level": {
+         "type": "string"
+        },
+        "parent": {
+         "type": "string"
+        },
+        "points": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "year": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "period": {
+            "type": "string"
+           },
+           "value": {
+            "type": [
+             "number",
+             "null"
+            ]
+           },
+           "sourceIds": {
+            "type": "array",
+            "items": {
+             "type": "string"
+            }
+           },
+           "layer": {
+            "type": "string"
+           }
+          }
+         }
+        },
+        "complete": {
+         "type": "boolean"
+        },
+        "value": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "change": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "changeUnit": {
+         "type": "string"
+        },
+        "changePercent": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "rank": {
+         "type": "integer"
+        },
+        "detailLabel": {
+         "type": "string"
+        },
+        "detailPath": {
+         "type": "string",
+         "format": "page-link",
+         "x-link-text-field": "detailLabel"
+        }
+       }
+      }
+     }
+    },
+    "required": [
+     "status"
+    ]
+   }
+  },
+  {
+   "name": "queryFeatures",
+   "description": "查询图志已收录的民用机场点位或历史地震事件的数量、列表或单条详情。",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "string",
+      "enum": [
+       "airport",
+       "earthquake"
+      ]
+     },
+     "scope": {
+      "type": "string",
+      "description": "全国或一个地区的名称或六位代码"
+     },
+     "operation": {
+      "type": "string",
+      "enum": [
+       "list",
+       "count",
+       "detail"
+      ]
+     },
+     "keyword": {
+      "type": "string",
+      "description": "机场名、代码或记录 ID 关键词"
+     },
+     "id": {
+      "type": "string",
+      "description": "单条详情的记录 ID"
+     },
+     "fromYear": {
+      "type": "integer",
+      "description": "起始年，含"
+     },
+     "toYear": {
+      "type": "integer",
+      "description": "结束年，含"
+     },
+     "minMagnitude": {
+      "type": "number",
+      "minimum": 4.5
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "每页条数，默认 10"
+     },
+     "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "翻页使用上次的 nextOffset"
+     }
+    },
+    "required": [
+     "type"
+    ],
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "message": {
+      "type": "string"
+     },
+     "candidates": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": [
+          "integer",
+          "string"
+         ]
+        },
+        "name": {
+         "type": "string"
+        },
+        "parent": {
+         "type": "string"
+        },
+        "level": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "nextOffset": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "totalMatches": {
+      "type": "integer"
+     },
+     "type": {
+      "type": "string"
+     },
+     "scope": {
+      "type": "string"
+     },
+     "availableYears": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "notes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "coverage": {
+      "type": "object",
+      "properties": {
+       "fromYear": {
+        "type": "integer"
+       },
+       "toYear": {
+        "type": "integer"
+       },
+       "regionUnresolved": {
+        "type": "integer"
+       }
+      }
+     },
+     "detailLabel": {
+      "type": "string"
+     },
+     "detailPath": {
+      "type": "string",
+      "format": "page-link",
+      "x-link-text-field": "detailLabel"
+     },
+     "rows": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "name": {
+         "type": "string"
+        },
+        "code": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "region": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "regionId": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "timeUTC": {
+         "type": "string"
+        },
+        "magnitude": {
+         "type": "number"
+        },
+        "magnitudeType": {
+         "type": "string"
+        },
+        "depthKm": {
+         "type": [
+          "number",
+          "null"
+         ]
+        },
+        "lon": {
+         "type": "number"
+        },
+        "lat": {
+         "type": "number"
+        },
+        "detailLabel": {
+         "type": "string"
+        },
+        "detailPath": {
+         "type": "string",
+         "format": "page-link",
+         "x-link-text-field": "detailLabel"
+        }
+       }
+      }
+     }
+    },
+    "required": [
+     "status"
+    ]
+   }
+  }
+ ]
+}

@@ -1,3 +1,4 @@
+import {readCompressedFile} from './wechat_br_mock.mjs';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
@@ -31,6 +32,7 @@ globalThis.wx = {
   },
   getFileSystemManager() {
     return {
+      readCompressedFile,
       readFile({ filePath, success }) {
         assert(Object.hasOwn(asset, filePath), filePath + ' is an offline asset');
         const entry = loader.getManifest().assets[asset[filePath]];
