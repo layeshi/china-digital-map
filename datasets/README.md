@@ -75,6 +75,12 @@
 
 各记录保留源表 FID。复算时对来源对象的 ArcGIS 图层 URL 添加 `/query`，指定 `where=1%3D1&returnGeometry=false&outFields=*&orderByFields=FID&f=json`，分别保存为 `Province-rows.json` 与 `Prefecture-rows.json`，再运行 `python3 tools/import_religion.py 原件目录`。导入器使用 SHA-256 检查原件版本。
 
+## 地方特产
+
+`city-specialties.json` 按六位区划代码保存图志地市级地区的代表性特产。`sources` 登记公开名录或地方发布资料，`cities` 下每个区划以来源编号列出对应的产品名称。收录范围以地级行政区为准，包含辖内区县的特产。常规数据以地理标志公告汇编为底表，按省名和地市名匹配，部分代表性条目及缺项用所列官方资料补充。 [国家知识产权局地理标志产品检索](https://ggfw.cnipa.gov.cn/dlbzsq/dbQuery)
+
+统一构建核对地市覆盖、来源编号、名称去重和每地 1–10 项的上限，将特产写入区划索引及完整区划下载。网页、离线网页和微信小程序在地点档案中显示同一份名单。
+
 ## 全量资源登记
 
 `datasets/registry.json` 关联 `datasets/resources.json`。资源清单声明发布文件名、编码、输入路径，以及网页离线内嵌和小程序分包设置。底图、区划、地理要素、轨迹、线路、格网、城建住房、图层索引和专题表均由统一构建发布。

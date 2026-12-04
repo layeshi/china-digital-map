@@ -397,6 +397,7 @@ class RegionStore {
     return {
       id: region.id, regionLevel: region.level, title, level: marker?.kind ?? levelLabels[region.level],
       note: marker?.note || '', tags: marker?.tags || [], ancestors: ancestors.map(locationView),
+      specialties: region.specialties ?? [],
       drill: children.length > 0 && region !== this.parent, childCount: children.length,
       children: region === this.parent ? children.map(locationView) : [],
       statsTitle: (marker && marker.name + '市' !== region.name ? region.name + ' · ' : '') + levelLabels[region.level] + '数据',

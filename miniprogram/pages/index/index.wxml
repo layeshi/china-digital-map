@@ -540,6 +540,12 @@
               <text class="section-title">{{profile.citySignature.short}}</text>
               <text class="caption">{{profile.citySignature.quotientText}} · {{profile.citySignature.caption}}</text>
             </view>
+            <view wx:if="{{profile.specialties.length}}">
+              <text class="section-title">地方特产</text>
+              <view class="place-tags">
+                <text class="tag" wx:for="{{profile.specialties}}" wx:key="*this">{{item}}</text>
+              </view>
+            </view>
             <button class="button text-link" wx:if="{{profile.cityBack}}" data-id="{{profile.cityBack.id}}" data-back="{{true}}" bindtap="cityPeerArchive">
               ‹ 返回 {{profile.cityBack.name}}
             </button>

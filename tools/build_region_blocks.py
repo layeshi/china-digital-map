@@ -5,12 +5,37 @@ import gzip
 from hashlib import sha256
 import json
 from pathlib import Path
+from unicodedata import normalize
 
+from data_resources import ROOT
 from regional_datasets import apply_registry
 
 
 ASSETS = Path(__file__).resolve().parents[1] / "dist/assets"
 INDEX_FIELDS = ("id", "level", "parent", "name", "short", "x", "y", "bounds")
+
+
+def apply_city_specialties(regions):
+    data = json.loads((ROOT / "datasets/city-specialties.json").read_bytes())
+    if data["version"] != 1:
+        raise ValueError("Unsupported city specialties version")
+    cities = {str(region["id"]): region for region in regions if region["level"] == "city"}
+    rows = data["cities"]
+    if rows.keys() != cities.keys():
+        raise ValueError(f"City specialties coverage differs from region index: {sorted(rows.keys() ^ cities.keys())}")
+    for code, groups in rows.items():
+        if not isinstance(groups, dict) or groups.keys() - data["sources"].keys():
+            raise ValueError(f"Invalid city specialties sources: {code}")
+        names = []
+        for products in groups.values():
+            if not isinstance(products, list) or not products or any(
+                not isinstance(name, str) or not name or name != name.strip() for name in products
+            ):
+                raise ValueError(f"Invalid city specialties list: {code}")
+            names.extend(products)
+        if not 1 <= len(names) <= 10 or len(names) != len({normalize("NFKC", name) for name in names}):
+            raise ValueError(f"Expected 1–10 distinct specialties: {code}")
+        cities[code]["specialties"] = names
 
 
 def write_gzip(path, data):
@@ -33,6 +58,7 @@ def point_metrics(bindings):
 def main(assets=ASSETS):
     compressed = (assets / "regions.bin").read_bytes()
     data = json.loads(gzip.decompress(compressed))
+    apply_city_specialties(data["regions"])
     apply_registry(data, assets)
     by_id = {region["id"]: region for region in data["regions"]}
     blocks = defaultdict(list)
@@ -61,6 +87,7 @@ def main(assets=ASSETS):
         row = {key: region[key] for key in INDEX_FIELDS}
         if level == "city":
             points[region["id"]].update(("pop", "gdp"))
+            row["specialties"] = region["specialties"]
         if (level == "city" or (province["id"], region["name"]) in marker_names) and "profile" in region:
             row["profile"] = region["profile"]
         for field in ("metrics", "localSources"):

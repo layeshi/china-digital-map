@@ -646,6 +646,10 @@ function renderRegionProfile() {
     ${cityArchiveStatistics(region)}
     ${citySignatureMarkup(region)}
     ${marker ? `<p class="place-intro">${marker.note}</p>` : ''}
+    ${region.specialties?.length ? `<section aria-label="地方特产">
+      <h3 class="details-title">地方特产</h3>
+      <div class="places-list">${region.specialties.map(name => `<span>${textHTML(name)}</span>`).join('')}</div>
+    </section>` : ''}
     ${children.length && region!==geography.parent ? `<button type="button" class="drill-button" data-drill="${region.id}">${icon('map')}查看下级区划<span>${children.length} 个</span></button>` : childLinks}
     <h3 class="details-title stats-title">${marker && marker.name+'市'!==region.name ? region.name+' · ' : ''}${levelLabels[region.level]}数据</h3>
     <div class="metrics">${highlightMetric(indicatorSpecs[population],region)}${highlightMetric(indicatorSpecs[featured],region)}</div>
