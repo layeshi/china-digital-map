@@ -388,8 +388,10 @@ class RegionStore {
     });
     const groups = new Map();
     for (const [key, spec] of Object.entries(indicatorSpecs)) {
+      const group = indicatorGroups[spec.group];
+      const showMissing = group.showMissingInProfile && (group.levels ?? [group.level]).includes(region.level);
       if (key === 'population' || key === population || key === featured ||
-          (region.metrics[spec.property] == null && key !== 'economy' && activeLayer !== key)) continue;
+          (region.metrics[spec.property] == null && key !== 'economy' && activeLayer !== key && !showMissing)) continue;
       if (!groups.has(spec.group)) groups.set(spec.group, []);
       groups.get(spec.group).push(metric(key, spec, false));
     }

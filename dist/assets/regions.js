@@ -659,12 +659,13 @@ function renderRegionProfile() {
     ${regionProfileMarkup(region)}
     ${cropRegionProfileMarkup(region)}
     <div class="profile-groups">${Object.entries(indicatorGroups).map(([group,g]) => {
+      const showMissing = g.showMissingInProfile && (g.levels ?? [g.level]).includes(region.level);
       const groupItems = Object.entries(indicatorSpecs).filter(([key,s]) => s.group===group && !excluded.has(key)
-        && (region.metrics[s.property]!=null || key==='economy' || layer===key));
+        && (region.metrics[s.property]!=null || key==='economy' || layer===key || showMissing));
       if (!groupItems.length) return '';
       return `<details${group==='population'?' open':''}><summary>${g.name}</summary><dl class="detail-lines">${groupItems.map(([key,meta]) =>
         `<div><dt><button type="button" data-show-metric="${key}">${meta.name}</button><small>${indicatorYear(meta,region.level)}</small></dt>
-          <dd>${indicatorValue(region.metrics[meta.property],meta)}</dd></div>`).join('')}</dl></details>`;
+          <dd>${indicatorValue(region.metrics[meta.property],meta)}${showMissing ? ` <button type="button" class="metric-source-link" data-metric-source="${key}" data-metric-level="${region.level}" data-metric-region="${region.id}">口径</button>` : ''}</dd></div>`).join('')}</dl></details>`;
     }).join('')}</div>`;
   if (strategyCities.has(region.id)) requestCityArchive();
   if (geography.restoreCropRegion===region.id) {
