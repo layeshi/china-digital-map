@@ -24,7 +24,7 @@ def application_revision(assets, html):
     for name in [*names, "style.css"]:
         digest.update((assets / name).read_bytes())
     generated = {"tables.js", "regional-core.js", "indicator-format-keys.js", "data-manifest.js",
-                 "brotli-assets.js", "subpackage-loaders.js", "indicator-order.js", "region-sources.js"}
+                 "brotli-assets.js", "subpackage-loaders.js", "indicator-order.js", "region-sources.js", "study.js"}
     for path in sorted(mini.MINIPROGRAM.rglob("*")):
         rel = path.relative_to(mini.MINIPROGRAM)
         if rel.parts[0].startswith("pkg-") or rel.parts[0] == "assets" or path.name in generated:

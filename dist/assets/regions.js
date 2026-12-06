@@ -603,7 +603,8 @@ function renderRanking() {
   const meta = indicatorSpecs[key];
   const candidates = geography.visible;
   const valid=candidates.filter(region=>Number.isFinite(region.metrics[meta.property]));
-  const list = valid.filter(region => key!==layer || matchesLegend(region,meta))
+  const basis=rankBasis(key);
+  const list = (basis.fixed?basis.common:valid).filter(region => key!==layer || matchesLegend(region,meta))
     .sort((a,b) => b.metrics[meta.property]-a.metrics[meta.property]);
   const last = Math.max(0,Math.ceil(list.length/rankPageSize)-1);
   geography.page = Math.min(geography.page,last);
@@ -614,13 +615,13 @@ function renderRanking() {
   const minimum = Math.min(0,list.at(-1)?.metrics[meta.property] ?? 0);
   const span = maximum-minimum || 1;
   panelBody.innerHTML = `${nationalReport(key)}<label class="ranking-control"><span>排行指标</span><select id="rank-metric">
-    ${explorerOptions(key)}</select></label>${pickerControls()}
-    <p class="ranking-note">${geography.parent?.name || '全国'} · ${levelLabels[geography.level]} · ${indicatorYear(meta,geography.level)}<br>有数据 ${valid.length} / ${candidates.length} 个${key===layer&&legendFiltered()?` · 筛中 ${list.length} 个`:''}</p>
+    ${explorerOptions(key,null,false,true)}</select></label>${pickerControls()} ${rankActions(basis,key)}
+    <p class="ranking-note">${geography.parent?.name || '全国'} · ${levelLabels[geography.level]} · ${indicatorYear(meta,geography.level)}<br>有数据 ${valid.length} / ${candidates.length} 个 · 在${list.length} 个${basis.fixed?"各年均有值的":"符合条件的"}地区中排名${key===layer&&legendFiltered()?` · 筛中 ${list.length} 个`:''}</p>
     ${page.length ? `<ol class="rank-list" start="${offset+1}">${page.map(entry => {
       const value = entry.metrics[meta.property];
       return `<li><button type="button" data-region="${entry.id}"><span class="rank-index">${ranks.get(value)}</span><span>${entry.short}</span>
         <span class="rank-value">${indicatorValue(value,meta,true)}</span>
-        <span class="rank-bar" style="--value:${(value-minimum)/span*78}%"></span></button></li>`;
+        <span class="rank-bar" style="--value:${(value-minimum)/span*78}%"></span></button>${studyButton("加入对比",'data-study-add="'+entry.id+'"')}</li>`;
     }).join('')}</ol>` : '<p class="no-stat">当前范围没有这一指标的数据，可切换图层继续探索。</p>'}
     ${last ? `<div class="rank-pages"><button type="button" data-page="-1"${geography.page===0?' disabled':''}>上一页</button>
       <span>${geography.page+1} / ${last+1}</span><button type="button" data-page="1"${geography.page===last?' disabled':''}>下一页</button></div>` : ''}`;
@@ -659,6 +660,7 @@ function renderRegionProfile() {
     ${cityArchive.returnView?`<button type="button" class="utility-button" data-back-to-indicator>‹ ${cityArchive.returnLabel || '返回上一视图'}</button>`:''}
     <div class="place-hero"><span class="kind">${level}</span><h2 class="${title.length>5?'long-name':''}">${title}</h2>
      <svg class="hero-icon" aria-hidden="true"><use href="#i-${region.id===110000?'building':'map'}"/></svg></div>
+    ${studyButton("加入地区对照表",'data-study-add="'+region.id+'"')}
     ${cityViewLaunch(region)}
     ${cityArchiveStatistics(region)}
     ${citySignatureMarkup(region)}

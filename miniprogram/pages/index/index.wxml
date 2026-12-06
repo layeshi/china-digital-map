@@ -374,7 +374,7 @@
   <text class="section-title">{{vm.title}}</text>
   <view class="body-copy">{{vm.intro}}</view>
   <view wx:if="{{vm.chapter === 'about'}}" class="topic-chips">
-    <button class="button outline-button" bindtap="exportMap">导出地图图片</button>
+    <button class="button outline-button" bindtap="exportMap">导出地图图片</button><button class="button outline-button" bindtap="copyStudyNote" >复制分析说明</button>
     <button class="button outline-button" open-type="share">分享当前视角</button>
     <button class="button outline-button" bindtap="openCatalog">浏览数据目录 ›</button>
   </view>
@@ -419,7 +419,7 @@
       <text>九域图志</text>
     </button>
     <button class="button search-pill" bindtap="openSearch" disabled="{{!!boot}}">
-      <view class="search-icon" aria-hidden="true"></view><text>搜索地区</text>
+      <view class="search-icon" aria-hidden="true"></view><text>搜索图志</text>
     </button>
     <button class="button help-button advisor-shortcut" bindtap="openAdvisors" disabled="{{!!boot}}">顾问</button>
     <button class="button help-button" bindtap="openAbout" aria-label="使用说明与数据目录">帮助</button>
@@ -533,7 +533,7 @@
               <text class="place-kind">{{profile.level}}</text><text class="place-title">{{profile.title}}</text>
             </view>
             <view class="place-intro" wx:if="{{profile.note}}">{{profile.note}}</view>
-            <button wx:if="{{profile.canOpenCityView}}" class="button brass-action" data-id="{{profile.id}}" bindtap="launchCityView">
+            <button class="button outline-button" bindtap="openStudy" data-id="{{profile.id}}">加入地区对照表</button><button wx:if="{{profile.canOpenCityView}}" class="button brass-action" data-id="{{profile.id}}" bindtap="launchCityView">
               <text>进入城市视角</text><text>›</text>
             </button>
             <view class="city-callout" wx:if="{{profile.citySignature}}">
@@ -647,12 +647,19 @@
               <text>排行指标</text><text>{{ranking.title}} ›</text>
             </button>
             <view class="ranking-note">{{ranking.scope}} · {{ranking.level}} · {{ranking.year}}</view>
-            <view class="caption" wx:if="{{!blockLoading}}">有数据 {{ranking.covered}} / {{ranking.total}} 个</view>
+            <view class="caption" wx:if="{{!blockLoading}}">有数据 {{ranking.covered}} / {{ranking.total}} 个 · 在 {{ranking.ranked}} 个{{ranking.fixed ? '各年均有值的' : '符合条件的'}}地区中排名</view>
             <view class="caption" wx:else>正在载入排行数据…</view>
-            <button class="button rank-row" wx:for="{{ranking.rows}}" wx:key="id" data-id="{{item.id}}" bindtap="regionTap">
+            <button class="button outline-button" bindtap="openStudy" >多年趋势与地区对照</button><button class="button outline-button" bindtap="copyStudyNote" >复制分析说明</button>
+            <view wx:if="{{ranking.yearKeys.length > 1}}">
+              <picker range="{{ranking.yearChoices}}" value="{{ranking.yearIndex}}" data-a="year" bindchange="rankStudyAction"><view class="topic-picker">排名年份 {{ranking.yearChoices[ranking.yearIndex]}} ›</view></picker>
+              <button class="button outline-button" data-a="best" bindtap="rankStudyAction">覆盖最全年份 · {{ranking.bestYear}}</button>
+              <button class="button tag" data-a="common" bindtap="rankStudyAction">各年均有值（{{ranking.commonCount}}） · {{ranking.fixed ? '已启用' : '未启用'}}</button>
+            </view>
+            <view class="study-rank" wx:for="{{ranking.rows}}" wx:key="id"><button class="button rank-row" data-id="{{item.id}}" bindtap="regionTap">
               <text class="rank-index">{{item.rank}}</text><text class="rank-name">{{item.short}}</text><text class="rank-value">{{item.formatted}}</text>
               <view class="rank-bar" style="width:{{item.bar}}%"></view>
             </button>
+<button class="button outline-button" bindtap="openStudy" data-id="{{item.id}}">加入对比</button></view>
             <view wx:if="{{!ranking.rows.length && !blockLoading}}" class="empty">当前范围没有这一指标的数据，可切换图层继续探索。</view>
             <view class="pagination" wx:if="{{ranking.pages > 1}}">
               <button class="button outline-button" bindtap="rankPage" data-step="-1" disabled="{{ranking.page === 0}}">上一页</button>
@@ -677,7 +684,7 @@
           </block>
 
           <block wx:elif="{{panel === 'explorer' && explorer}}">
-            <view class="place-title topic-title">{{explorer.title}}</view>
+            <view class="place-title topic-title">{{explorer.title}}</view><button class="button outline-button" bindtap="openStudy" >多年趋势与地区对照</button>
             <view class="caption">{{explorer.note}}</view>
             <view class="topic-grid">
               <block wx:for="{{explorer.controls}}" wx:key="index">
@@ -712,7 +719,7 @@
                 <button class="button outline-button" data-action="explorerControl" data-id="clear"
                   bindtap="thematicAction">清空条件</button>
                 <button class="button outline-button" wx:if="{{explorer.exportable}}" bindtap="copyCSV"
-                  data-mode="explorer">复制 CSV</button>
+                  data-mode="explorer">复制 CSV</button><button class="button outline-button" bindtap="copyStudyNote" >复制分析说明</button>
               </view>
               <template wx:if="{{explorer.detail}}" is="feature-detail" data="{{card:explorer.detail}}" />
               <template is="topic-rows" data="{{vm:explorer,mode:'explorer'}}" />
@@ -751,12 +758,12 @@
     <view class="modal-mask" bindtap="closeModal"></view>
     <view class="modal-card" role="dialog" aria-modal="true">
       <view class="modal-head">
-        <text class="modal-title">{{modal === 'search' ? '搜索地区' : modal === 'theme' ? (themeMode === 'ranking' ? '选择排行指标' : themeMode === 'explorer' ? '选择探索指标' : '专题图层') : modal === 'source' ? source.title : modal === 'catalog' ? '离线数据目录' : modal === 'objects' ? '地图对象' : modal === 'feature' ? feature.title : '图志百科'}}</text>
+        <text class="modal-title">{{modal === 'study' ? '多年趋势与地区对照' : modal === 'search' ? '搜索图志' : modal === 'theme' ? (themeMode === 'ranking' ? '选择排行指标' : themeMode === 'explorer' ? '选择探索指标' : '专题图层') : modal === 'source' ? source.title : modal === 'catalog' ? '离线数据目录' : modal === 'objects' ? '地图对象' : modal === 'feature' ? feature.title : '图志百科'}}</text>
         <button class="button modal-close" bindtap="closeModal" aria-label="关闭">×</button>
       </view>
 
       <view class="search-field" wx:if="{{modal === 'search'}}">
-        <input class="input" value="{{query}}" focus="{{modal === 'search'}}" placeholder="名称或行政区划代码" placeholder-class="input-placeholder"
+        <input class="input" value="{{query}}" focus="{{modal === 'search'}}" placeholder="搜索地区、指标或地图对象" placeholder-class="input-placeholder"
           maxlength="60" confirm-type="search" bindinput="searchInput" bindconfirm="confirmSearch" />
       </view>
       <view class="search-field" wx:elif="{{modal === 'theme'}}">
@@ -773,12 +780,74 @@
       <scroll-view class="modal-scroll" scroll-y="true" scroll-into-view="{{modal === 'about' ? 'almanac-' + almanac.chapter : ''}}">
         <view class="modal-body">
           <block wx:if="{{modal === 'search'}}">
-            <button class="button result-row" wx:for="{{results}}" wx:key="id" data-id="{{item.id}}" bindtap="selectResult">
+            <button class="button result-row" wx:for="{{results}}" wx:key="id" data-id="{{item.id}}" data-kind="{{item.kind}}" bindtap="selectResult">
               <text>{{item.name}}</text><text class="caption">{{item.hint}}</text>
             </button>
-            <view wx:if="{{!results.length}}" class="empty">没有找到匹配的城市或省区</view>
+            <view wx:if="{{!results.length}}" class="empty">没有匹配的地区、指标或地图对象</view>
           </block>
 
+          <view class="study-form" wx:elif="{{modal === 'study' && study}}">
+            <view class="topic-chips">
+            <button class="button outline-button" data-a="level" bindtap="studyAction" wx:for="{{levelOptions}}" wx:key="key" data-id="{{item.key}}" aria-pressed="{{study.level === item.key}}">{{item.label}}</button>
+            </view>
+            <text>添加同层级地区</text>
+            <input class="input" placeholder="地区名称或代码" value="{{studyRQ}}" data-a="region" bindinput="studyAction"/>
+            <view class="topic-chips">
+            <button class="button outline-button" data-a="insert" bindtap="studyAction" wx:for="{{study.matches}}" wx:key="id" data-id="{{item.id}}">{{item.name}}</button>
+            </view>
+            <view class="topic-chips">
+            <button class="button outline-button" data-a="remove" bindtap="studyAction" wx:for="{{study.places}}" wx:key="id" data-id="{{item.id}}">{{item.name}} ×</button>
+            </view>
+            <view class="pagination" wx:if="{{study.pages > 1}}">
+            <button class="button" data-a="page" data-id="-1" bindtap="studyAction" disabled="{{!study.page}}">上一组</button>
+            <text>{{study.page+1}} / {{study.pages}}</text>
+            <button class="button" data-a="page" data-id="1" bindtap="studyAction" disabled="{{study.page+1 >= study.pages}}">下一组</button>
+            </view>
+            <text>查找指标</text>
+            <input class="input" placeholder="如：人均预期寿命" value="{{studyMQ}}" data-a="metric" bindinput="studyAction"/>
+            <view class="topic-chips" wx:if="{{studyMQ}}">
+            <button class="button outline-button" data-a="choose" bindtap="studyAction" wx:for="{{study.choices}}" wx:key="key" data-id="{{item.key}}">{{item.name}}</button>
+            </view>
+            <text class="section-title">{{study.name}} {{study.unit}}</text>
+            <picker data-a="from" range="{{study.years}}" value="{{study.from}}" bindchange="studyAction">
+            <view class="topic-picker">起始期 {{study.years[study.from]}} ›</view>
+            </picker>
+            <picker data-a="to" range="{{study.years}}" value="{{study.to}}" bindchange="studyAction">
+            <view class="topic-picker">结束期 {{study.years[study.to]}} ›</view>
+            </picker>
+            <button class="button outline-button" data-a="map" bindtap="studyAction" >在地图查看结束期</button>
+            <button class="button outline-button" data-a="pin" bindtap="studyAction" >保留结束期指标</button>
+            <view class="topic-chips">
+            <button class="button outline-button" data-a="unpin" bindtap="studyAction" wx:for="{{study.fields}}" wx:key="key" data-id="{{item.key}}">{{item.name}} ×</button>
+            </view>
+            <text wx:if="{{studyLoading}}">正在载入所选地区…</text>
+            <button class="button" wx:elif="{{studyError}}" bindtap="bookView">载入失败，重试</button>
+            <view wx:elif="{{study.places.length}}">
+            <view wx:if="{{study.trend}}">
+            <text class="caption">逐年趋势 · 共用刻度 {{study.trend.low}} 至 {{study.trend.high}}</text>
+            <view wx:for="{{study.trend.lines}}" wx:key="id" class="study-trend-line">
+            <text>{{item.name}}</text>
+            <view class="study-bars">
+            <view wx:for="{{item.bars}}" wx:key="year" style="height:{{item.height}}%">
+            </view>
+            </view>
+            </view>
+            </view>
+            <scroll-view scroll-x="true">
+            <view class="study-line">
+            <text>统计期／指标</text>
+            <text wx:for="{{study.places}}" wx:key="id">{{item.name}}</text>
+            </view>
+            <view class="study-line" wx:for="{{study.rows}}" wx:for-item="record" wx:key="label">
+            <text>{{record.label}}</text>
+            <text wx:for="{{record.cells}}" wx:key="index" bindtap="studySource" data-key="{{record.key}}" data-id="{{study.places[index].id}}" data-value="{{item}}">{{item}}</text>
+            </view>
+            </scroll-view>
+            <text class="caption">— 表示缺测。变化按有值的首末两期计算。</text>
+            </view>
+            <text wx:else>尚未加入地区</text>
+            <button class="button outline-button" bindtap="copyStudyNote" data-mode="study" disabled="{{studyLoading || studyError}}">复制分析说明</button>
+            </view>
           <block wx:elif="{{modal === 'objects' && objects}}">
             <template is="topic-status" data="{{vm:objects,retry:'objectsOpen'}}" />
             <view class="object-toggles">
@@ -811,7 +880,7 @@
             <template wx:if="{{themeMode === 'layer' && recentLenses.length}}" is="recent-lenses" data="{{lenses:recentLenses,close:true}}" />
             <button class="button outline-button topic-export" wx:if="{{themeMode === 'explorer' && metricOptional}}"
               data-key="" bindtap="themeTap">无</button>
-            <view class="theme-groups" wx:if="{{themeGroups.length}}">
+            <view wx:if="{{chooseYears.length}}"><text class="section-title">{{chooseName}} · 选择年份</text><view class="topic-chips"><button class="button tag" wx:for="{{chooseYears}}" wx:key="id" data-key="{{item.id}}" bindtap="themeTap">{{item.label}}</button></view></view><view class="theme-groups" wx:if="{{themeGroups.length}}">
               <button class="button theme-chip {{themeGroup === item.key ? 'theme-chip-selected' : ''}}"
                 wx:for="{{themeGroups}}" wx:key="key" data-key="{{item.key}}" bindtap="themeGroupTap"
                 aria-pressed="{{themeGroup === item.key}}">
@@ -819,7 +888,7 @@
               </button>
             </view>
             <button class="button theme-row {{themeSelected === item.id ? 'theme-row-selected' : ''}}"
-              wx:for="{{themeItems}}" wx:key="id" data-key="{{item.id}}" bindtap="themeTap">
+              wx:for="{{themeItems}}" wx:key="id" data-key="{{item.id}}" data-grouped="{{item.grouped}}" bindtap="themeTap">
               <text>{{item.name}}</text><text class="caption">{{item.year}}</text>
             </button>
             <view class="empty" wx:if="{{!themeItems.length}}">{{themeQuery ? '没有找到匹配的指标' : '请选择一个专题分类。'}}</view>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-registry-version="1011190517364693">
+<html lang="zh-CN" data-registry-version="1020714441003356">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,8 +7,8 @@
 <meta name="description" content="用六角地图探索中国省、市、区县，浏览人口、教育、经济、住房和土地覆盖。">
 <title>九域图志</title>
 <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
-<link rel="stylesheet" href="assets/style.css?v=d2f04fd5754f">
-<script defer src="assets/atlas-app.js?v=6b6e4868575d"></script>
+<link rel="stylesheet" href="assets/style.css?v=881cb06ffdff">
+<script defer src="assets/atlas-app.js?v=e65359cdc81e"></script>
 <link data-online-preload rel="preload" as="fetch" href="assets/atlas.json?v=1cdb44cfb4e6" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/hex-terrain.bin?v=2155ac455c2e" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=bd9e5c134b86" crossorigin>
@@ -66,7 +66,7 @@
   <div class="header-actions">
     <div class="search">
       <svg aria-hidden="true"><use href="#i-search"/></svg>
-      <input id="search" autocomplete="off" placeholder="搜索省、市、区县" aria-label="搜索省、市、区县" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results">
+      <input id="search" autocomplete="off" placeholder="搜索地区、指标或地图对象" aria-label="搜索地区、指标或地图对象" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results">
       <kbd>/</kbd>
       <div id="results" class="results" role="listbox" aria-label="搜索结果" hidden></div>
     </div>
@@ -165,13 +165,14 @@
   <div class="dialog-head"><h2 id="indicator-source-title">指标来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭指标来源"><svg><use href="#i-close"/></svg></button></form></div>
   <div id="indicator-source-content" class="dialog-content indicator-source-content"></div>
 </dialog>
+<dialog id="study-dialog" aria-labelledby="study-title"><div class="dialog-head"><h2 id="study-title">多年趋势与地区对照</h2><form method="dialog"><button class="utility-button">关闭</button></form></div><div id="study-body" class="dialog-content"></div></dialog>
 <dialog id="share-dialog" aria-labelledby="share-title">
   <div class="dialog-head"><h2 id="share-title">分享视角</h2><form method="dialog"><button class="icon-button" aria-label="关闭分享"><svg><use href="#i-close"/></svg></button></form></div>
   <div class="dialog-content share-content">
     <label for="share-url">视角链接</label>
     <div class="share-actions"><input id="share-url" type="text" readonly><button type="button" class="utility-button" id="copy-view">复制链接</button></div>
     <p id="share-status" role="status"></p>
-    <button type="button" class="utility-button" id="export-map">下载地图 PNG</button>
+    <button type="button" class="utility-button" id="export-map">下载地图 PNG</button> <button type="button" class="utility-button" data-study-note>复制分析说明</button>
   </div>
 </dialog>
 <dialog id="objects-dialog" aria-labelledby="objects-title">

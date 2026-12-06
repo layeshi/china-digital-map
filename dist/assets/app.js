@@ -119,6 +119,7 @@ function setup(data, image, adminData) {
   bindPublicServices();
   bindAirRoutes();
   bindAtlasTools();
+  bindStudy();
   bindCityArchive();
   bindCityView();
   bindMapFilters();
@@ -1062,10 +1063,11 @@ function lookup() {
     pool = [110108,310115,440305,510100,330100,540100].map(getRegion).filter(Boolean).map(region =>
       ({name:region.name,hint:regionHint(region),id:region.id}));
   }
+  if(query)pool.push(...studyExtraSearch(query));
   searchMatches = pool;
   searchIndex = 0;
-  results.innerHTML = pool.length ? pool.map((item,i) => `<button type="button" role="option" id="result-${i}" class="result" data-result="${i}" aria-selected="${i === 0}" tabindex="-1"><span>${item.name}</span><small>${item.hint}</small></button>`).join('')
-    : '<p class="no-matches">没有找到匹配的城市或省区</p>';
+  results.innerHTML = pool.length ? pool.map((item,i) => `<button type="button" role="option" id="result-${i}" class="result" data-result="${i}" aria-selected="${i === 0}" tabindex="-1"><span>${textHTML(item.name)}</span><small>${textHTML(item.kind?item.hint:"地区 · "+item.hint)}</small></button>`).join('')
+    : '<p class="no-matches">没有匹配的地区、指标或地图对象</p>';
   results.hidden = false;
   search.setAttribute('aria-expanded','true');
   updateSearchSelection();
@@ -1086,7 +1088,7 @@ function chooseSearch(index) {
   search.blur();
   if (!item) return;
   search.value = '';
-  selectRegion(item.id,true);
+  if(!chooseStudySearch(item))selectRegion(item.id,true);
 }
 
 const tooltip = byId('map-tip');

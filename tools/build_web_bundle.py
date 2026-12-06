@@ -6,13 +6,13 @@ import subprocess
 
 
 WEB_SCRIPTS = """
-data-resources data-loader registered-indicators indicators indicator-order regions explorer
+data-resources data-loader registered-indicators indicators indicator-order study regions explorer
 region-sources atlas-tools civil profiles dashboard rail resources
 catalog hazards impact climate city-industry energy knowledge
 university-research public-services transport-points air-routes urban-centres hex surface-water
 water-stations water-poyang water-flood-study water-gloria freight-roads map-filters art-sprites
 art-terrain art-cities art-banners strategy-map city-statistics city-view advisors
-almanac app
+almanac study-ui app
 """.split()
 
 

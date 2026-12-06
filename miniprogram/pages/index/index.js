@@ -22,6 +22,7 @@ const profileGroupSize = 12;
 const featureSize = 20;
 
 const page = {
+  ...require('../../utils/study-page'),
   data: {
     levelOptions, layers, tools, level: 'province', activeLayer: 'terrain',
     mapTitle: '中国全境', mapKicker: '六角地形图', scopeTrail: [],
@@ -61,6 +62,7 @@ const page = {
     if (target) this.engine.fitRegion(target,.76,['details','ranking','explorer','thematic'].includes(panel));
     const spec=this.registry.indicatorSpecs[this.engine.layer];
     if (spec) {
+      if(this.shareQuery?.commonYears==='1')this.store.commonFamily=require('../../utils/study').catalog(this.registry.indicatorSpecs,this.store.level).byKey[layer];
       this.engine.legendRange=this.registry.isRosterLayer(spec.property)?null:parseLegendBounds(values);
       if (!this.engine.legendRange && /^[0-5]$/.test(String(band))) this.engine.legendBand=Number(band);
       if (this.engine.legendRange) this.setData({legendExpanded:true});
@@ -98,6 +100,7 @@ const page = {
     const city=this.thematic?.cityView.state, explorer=this.thematic?.getExplorerState();
     const region = city?.active ? this.store.getRegion(city.regionId) : this.store?.selectedRegion();
     const extra=[];
+    if(this.data.panel==='ranking' && this.data.ranking?.fixed)extra.push(['commonYears','1']);
     if (city?.active) {
       extra.push(['cityView','1']);
       if (city.tab!=='citizens') extra.push(['cityTab',city.tab]);
@@ -861,19 +864,21 @@ const page = {
 
   searchInput(event) {
     const query = event.detail.value;
-    this.setData({ query, results: this.store.searchRegions(query) });
+    this.updateAtlasSearch(query);
   },
 
   selectResult(event) {
+    const {id,kind}=event.currentTarget.dataset,item=this.data.results.find(r=>String(r.id)===String(id)&&(!kind||kind===r.kind));
     this.closeModal();
+    if(item?.kind==='metric'){this.switchLevel({currentTarget:{dataset:{level:item.level}}});this.setLayer(item.id,{ranking:true});return this.openPanel('ranking')}
+    if(item?.kind==='object')return this.thematic.handleAction('objectRow',{id:item.id});
     this.regionTap(event);
   },
 
   confirmSearch() {
     const first = this.data.results[0];
     if (!first) return;
-    this.closeModal();
-    this.showRegion(first.id, true);
+    this.selectResult({currentTarget:{dataset:first}});
   },
 
   openTheme(event) {
@@ -901,7 +906,7 @@ const page = {
       this.thematic.getExplorerMetric(this.metricTarget) : this.thematic.getShareLayer();
     const initial = current.find(group => group.indicators.some(item => item.id === active));
     this.setData({ modal: 'theme', themeQuery: '', themeGroup: initial?.key || '',
-      themePage: 1, themeMode, themeSelected: active });
+      themePage: 1, themeMode, themeSelected: active,chooseYears:[],chooseName:'' });
     this.updateTheme();
   },
 
@@ -911,12 +916,17 @@ const page = {
     const terms=query.split(/\s+/).filter(Boolean);
     const summaries = groups.map(({ key, name, color, indicators }) => ({ key, name, color, count: indicators.length }));
     const current = groups.find(group => group.key === this.data.themeGroup);
-    const items = query ? groups.flatMap(group => group.indicators)
+    let items = query ? groups.flatMap(group => group.indicators)
       .filter(item => terms.every(term=>[item.name,item.id,item.year].some(value=>String(value||'').toLowerCase().includes(term))))
       : current?.indicators || [];
+    if(this.data.themeMode!=='layer'){
+      const families=require('../../utils/study').catalog(this.registry.indicatorSpecs,this.store.level).byKey,seen=new Set();
+      items=items.filter(item=>{const f=families[item.id];if(!f||f.members.length===1)return true;if(seen.has(f))return false;seen.add(f);return true})
+        .map(item=>{const f=families[item.id];return f?.members.length>1?{...item,name:f.name,grouped:true,year:f.members[0].year+'–'+f.members[f.members.length-1].year}:item});
+    }
     const themePages = Math.max(1, Math.ceil(items.length / listSize));
     const themePage = Math.min(Math.max(1, this.data.themePage), themePages);
-    this.setData({ themeGroups: query ? [] : summaries, themeItems: items.slice((themePage - 1) * listSize, themePage * listSize),
+    this.setData({ chooseYears:[],themeGroups: query ? [] : summaries, themeItems: items.slice((themePage - 1) * listSize, themePage * listSize),
       themePages, themePage });
   },
 
@@ -938,6 +948,10 @@ const page = {
 
   themeTap(event) {
     const key = event.currentTarget.dataset.key;
+    if(event.currentTarget.dataset.grouped&&this.data.themeMode!=='layer'&&key){
+      const f=require('../../utils/study').catalog(this.registry.indicatorSpecs,this.store.level).byKey[key];
+      if(f?.members.length>1){this.setData({chooseYears:f.members.map(m=>({id:m.key,label:m.year})),chooseName:f.name});return}
+    }
     this.closeModal();
     if (this.data.themeMode === 'explorer') {
       return this.thematic.handleAction('explorerControl',{ id:this.metricTarget,value:key });
@@ -1019,6 +1033,7 @@ const page = {
   },
 
   closeModal() {
+    if(this.data.modal==='source'&&this.sourceFromStudy){this.sourceFromStudy=false;this.setData({modal:'study'});return}
     if (this.data.modal === 'objects' || this.data.modal === 'feature') this.thematic?.handleAction('objectsClose');
     this.setData({ modal: '' });
   },

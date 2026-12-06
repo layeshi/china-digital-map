@@ -191,10 +191,10 @@ function createCivil(engine, ensure, asset) {
   let pixels=[], plaques=[], selected=null;
   const get = () => asset('civil');
   const enabled = (kind,item) => strategyObjectVisible(engine,kind,item,civil);
-  const search = () => {
+  const search = (q=state.query) => {
     const data=get();
-    return !data || !state.query.trim() ? [] : ordered(data).filter(item =>
-      civilNameMatches(item,state.query) || [item.code,item.official_name].some(value=>matching(value,state.query)));
+    return !data || !q.trim() ? [] : ordered(data).filter(item =>
+      civilNameMatches(item,q) || [item.code,item.official_name].some(value=>matching(value,q)));
   };
   function show(kind) {
     active.add(kind);
@@ -254,6 +254,7 @@ function createCivil(engine, ensure, asset) {
   const civil = {
     state,active,disabled,hiddenAll:false,
     ensure: () => ensure(['civil']),
+    searchObjects(q){return search(q).slice(0,6).map(p=>({id:p.id,kind:'object',name:civilDisplayName(p),hint:'地图对象 · '+civilFacilityType(p)}))},
     airHubs() {
       const data=get();
       return data && enabled('air') ? hubs(data) : [];

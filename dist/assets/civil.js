@@ -264,6 +264,7 @@ async function initializeCivil() {
   } finally {
     civil.loading=false;
   }
+  if(document.activeElement===search && search.value.trim()) lookup();
   initializeKnowledgeSites();
   if (byId('objects-dialog').open) renderObjectSettings();
   if (advisorCouncilVisible() && ['facilities','resources','culture'].includes(dashboard.topic)) renderDashboard();
@@ -808,6 +809,11 @@ function bindCivil() {
     const button=event.target.closest('[data-civil-item]');
     if (!button) return;
     const item=civil.points.find(point=>point.id===button.dataset.civilItem);
+    locateSearchObject(item);
+  });
+}
+
+function locateSearchObject(item){
     if (!item) return;
     markAdvisorMapOverride();
     civil.active.add(item.kind);
@@ -817,5 +823,4 @@ function bindCivil() {
     byId('objects-dialog').close();
     centerAt(...item.position,Math.max(view.scale,view.min*4.5),false);
     openCivilObject(item);
-  });
 }

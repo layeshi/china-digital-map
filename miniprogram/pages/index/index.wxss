@@ -480,3 +480,5 @@ input.topic-picker { height: 61rpx; }
 .almanac-swatch { flex: none; width: 23rpx; height: 21rpx; border: 1rpx solid #d8c693; border-radius: 5rpx; }
 .almanac-count { color: #f2d090; font-weight: 600; white-space: nowrap; }
 .license-text { display: block; white-space: pre-wrap; padding: 9rpx; font: 22rpx monospace; }
+.study-form{display:flex;flex-direction:column;gap:14rpx}.study-line{display:flex;width:max-content;min-width:100%;border-bottom:1px solid #a7ae9b}.study-line text{width:150rpx;padding:8rpx;text-align:right;flex-shrink:0}.study-line text:first-child{width:225rpx;text-align:left}.study-rank{display:flex;align-items:center;gap:8rpx}.study-rank .rank-row{flex:1}.study-rank .outline-button{width:auto;font-size:22rpx}
+.study-trend-line,.study-bars{display:flex;align-items:flex-end;gap:5rpx}.study-trend-line text{min-width:110rpx}.study-bars{height:64rpx;flex:1;border-bottom:1rpx solid #85957e}.study-bars view{flex:1;background:#64977c}

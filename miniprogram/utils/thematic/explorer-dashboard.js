@@ -303,6 +303,7 @@ function createExplorer(engine,asset,cropSettings,railNodes) {
       const selected = store.getRegion(state.focus);
       if (selected) paint(selected,'#fff0aa52','#fff0ae',2.4);
     },
+    sample(){return {rows:model().shown.map(x=>x.region),keys:[...new Set([...fields(),state.x,state.y,state.size,state.color,...state.filters.map(a=>a.metric)].filter(Boolean))]}},
     csv() {
       const keys = fields();
       return csv(['区划代码','地区','上级区划','层级',...keys.flatMap(key => [

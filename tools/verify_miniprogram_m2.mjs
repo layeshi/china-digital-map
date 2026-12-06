@@ -607,6 +607,28 @@ async function verifyPage(files) {
   assert.match(page.data.source.note, /插值或外推/);
   page.copySource(tap({ id: page.data.source.sources[0].id }));
   assert.equal(clipboard.at(-1), 'https://doi.org/10.5281/zenodo.14747744');
+  page.closeModal();
+  page.openSearch();page.searchInput({detail:{value:'人均预期寿命'}});
+  assert.equal(page.data.results.filter(r=>r.kind==='metric').length,1);
+  page.selectResult(tap(page.data.results.find(r=>r.kind==='metric')));
+  await page.openStudy(tap({id:330100}));
+  for(const id of [320100,320500])await page.studyAction(tap({a:'insert',id}));
+  assert.deepEqual(copy(page.data.study.rows.at(-1).cells),['4.21','5.43','4.09']);
+  assert.equal(page.data.study.trend.lines.length,3);
+  page.studySource(tap({key:lifeKey,id:320100,value:'83.88'}));assert.equal(page.data.modal,'source');
+  page.closeModal();assert.equal(page.data.modal,'study');
+  await page.copyStudyNote(tap({mode:'study'}));assert.match(clipboard.at(-1),/第四十版/);assert.match(clipboard.at(-1),/zenodo/);
+  page.closeModal();page.resetNational();page.store.drillRegion(510000);page.store.changeLevel('county');
+  await page.store.syncRegionView();
+  await page.setLayer('ds_fiscal_budgetRevenueWan_2025_jurisdiction',{ranking:true});page.openRanking();
+  assert.equal(page.data.ranking.covered,52);assert.equal(page.data.ranking.total,183);
+  await page.rankStudyAction(tap({a:'best'}));assert.equal(page.data.ranking.covered,167);
+  page.rankStudyAction(tap({a:'common'}));assert(page.data.ranking.ranked<=52&&page.data.ranking.ranked>0);
+  await page.copyStudyNote(tap({}));assert.match(clipboard.at(-1),/各年共同样本/);
+  page.openSearch();await page.thematic.ensure(['civil']);page.searchInput({detail:{value:'成都天府'}});
+  const airport=page.data.results.find(r=>r.kind==='object');assert(airport);page.selectResult(tap(airport));
+  assert.equal(page.data.modal,'feature');assert.match(page.data.feature.title,/天府/);
+  console.log('PASS native search, three-city trends, common-sample fiscal ranking and cited notes');
   page.onUnload();
   console.log('PASS native page: offline API scan, WXML handlers, compact setData, map/search/profile/rank/theme/legend/preview flows and lazy catalog');
 }

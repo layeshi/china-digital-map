@@ -59,10 +59,10 @@ function pickerControls() {
     <label class="metric-availability"><input type="checkbox" data-all-metrics ${showAllMetrics?'checked':''}>显示当前范围缺测的指标</label>`;
 }
 
-function explorerOptions(active,empty,showUnits=false) {
+function explorerOptions(active,empty,showUnits=false,groupYears=false) {
   const terms=pickerTerms();
   return (empty?`<option value="">${empty}</option>`:'')+pickerGroups.map(group=>{
-    const options=group.entries.filter(item=>pickerMatches(item,terms)||item.id===active);
+    const options=groupYears?groupedOptions(group.entries,active,terms):group.entries.filter(item=>pickerMatches(item,terms)||item.id===active);
     if (!options.length) return '';
     return `<optgroup label="${group.name}">${options.map(item=>
       `<option value="${item.id}"${item.id===active?' selected':''}>${item.label}${showUnits&&item.unit?'（'+item.unit+'）':''}</option>`).join('')}</optgroup>`;
@@ -99,13 +99,13 @@ function renderExplorer() {
   panelBody.innerHTML = `<section class="explorer-panel" aria-label="数据探索">
     <div class="explorer-heading"><div><h2>数据探索</h2><p id="explorer-scope"></p></div>
       <button type="button" id="explorer-export" class="utility-button">下载 CSV</button></div>
-    ${explorerModeNav()}
+    ${explorerModeNav()}<div class="study-actions">${studyButton("多年趋势与地区对照","data-study-open")} ${studyButton("复制分析说明","data-study-note")}</div>
     ${pickerControls()}
     <div class="explorer-axes">
       ${['x','y'].map(axis=>`<label><span>${axis==='x'?'横轴':'纵轴'}</span>
-        <select id="explorer-${axis}" data-plot-channel="${axis}">${explorerOptions(explorer[axis])}</select></label>`).join('')}
+        <select id="explorer-${axis}" data-plot-channel="${axis}">${explorerOptions(explorer[axis],null,false,true)}</select></label>`).join('')}
     </div>
-    <div class="explorer-sources">${['x','y'].map(axis=>`<button type="button" data-metric-source="${explorer[axis]}">${axis==='x'?'横轴':'纵轴'} · ${indicatorYear(explorerMetric(axis),geography.level)}</button>`).join('')}</div>
+    <div class="study-actions">${axisYears("x")}${axisYears("y")}</div><div class="explorer-sources">${['x','y'].map(axis=>`<button type="button" data-metric-source="${explorer[axis]}">${axis==='x'?'横轴':'纵轴'} · ${indicatorYear(explorerMetric(axis),geography.level)}</button>`).join('')}</div>
     <details class="explorer-range explorer-encoding" ${explorer.size || explorer.color?'open':''}><summary>散点大小与颜色</summary>
       <div class="explorer-axes">${[['size','点大小'],['color','点颜色']].map(([channel,label])=>`
         <label><span>${label}</span><select id="explorer-${channel}" data-plot-channel="${channel}">${explorerOptions(explorer[channel],'统一'+label.slice(1))}</select></label>`).join('')}</div>
@@ -520,7 +520,7 @@ function bindExplorer() {
     for (const select of panelBody.querySelectorAll('#rank-metric,[data-plot-channel],[data-filter-metric]')) {
       const channel=select.dataset.plotChannel;
       const empty=channel==='size'?'统一大小':channel==='color'?'统一颜色':null;
-      select.innerHTML=explorerOptions(select.value,empty,select.hasAttribute('data-filter-metric'));
+      select.innerHTML=explorerOptions(select.value,empty,select.hasAttribute('data-filter-metric'),select.id==='rank-metric'||channel==='x'||channel==='y');
     }
     const list=byId('explorer-column-list');
     if (list) list.innerHTML=explorerColumnOptions(explorerFields());
@@ -528,7 +528,8 @@ function bindExplorer() {
   });
   panelBody.addEventListener('change',event=>{
     if (!comparingActive()) return;
-    const {plotChannel:channel,explorerColumn:column}=event.target.dataset;
+    const {explorerColumn:column}=event.target.dataset;
+    const channel=event.target.dataset.plotChannel||event.target.dataset.axisYear;
     if (channel) {
       explorer[channel]=event.target.value||null;
       if (channel==='x' || channel==='y') {

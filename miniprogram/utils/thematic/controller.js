@@ -310,6 +310,7 @@ function createThematicController(engine, options = {}) {
 
   const api = {
     activate,asset,ensure,status,handleAction,getThemePickerSections,cityView,strategyMap,
+    explorerSample:()=>explorer.sample(),searchObjects:q=>civil.searchObjects(q),
     getExplorerState:()=>explorer.state,
     hasLayer:key => has(entries,key) || has(aliases,key) || has(registry.indicatorSpecs,key) || ['terrain','waters'].includes(key),
     getActiveTab:() => entry() ? { key:'thematic',title:entry().title } : null,

@@ -84,6 +84,7 @@ function industryView(region, census) {
   };
 }
 
+const study=require('./study');
 class RegionStore {
   constructor(loader = dataLoader) {
     this.loader = loader;
@@ -347,7 +348,8 @@ class RegionStore {
     const property = spec.property;
     const candidates = this.visible;
     const valid = candidates.filter(region => Number.isFinite(region.metrics[property]));
-    const sorted = valid.filter(region => matchesLegend(region, spec, this.level, legendBand, legendRange))
+    const f=study.catalog(this.registry.indicatorSpecs,this.level).byKey[indicatorKey],basis=study.coverage(f,candidates),fixed=this.commonFamily===f;
+    const sorted = (fixed?basis.common:valid).filter(region => matchesLegend(region, spec, this.level, legendBand, legendRange))
       .sort((a, b) => b.metrics[property] - a.metrics[property]);
     const size = Number.isFinite(pageSize) ? Math.max(1, Math.floor(pageSize)) : 20;
     const pages = Math.max(1, Math.ceil(sorted.length / size));
@@ -363,6 +365,7 @@ class RegionStore {
         bar: (value - minimum) / span * 78 };
     });
     return {
+      fixed,commonCount:basis.common.length,bestKey:basis.best.key,bestYear:basis.best.year,ranked:sorted.length,yearIndex:basis.years.findIndex(m=>m.key===indicatorKey),yearKeys:basis.years.map(m=>m.key),yearChoices:basis.years.map(m=>m.year+" · "+m.count+" / "+candidates.length),
       key: indicatorKey, title: spec.name, year: indicatorYear(spec, this.level), level: levelLabels[this.level],
       scope: this.parent?.name || '全国', covered: valid.length, total: candidates.length,
       page: current, pages, pageSize: size, rows

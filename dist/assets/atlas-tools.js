@@ -61,6 +61,7 @@ function sharedViewURL() {
   const state=new URLSearchParams();
   const center=worldAt(view.width/2,view.height/2);
   state.set('map','1');
+  if(panelMode==='ranking'&&rankCommonFamily && AtlasStudy.catalog(indicatorSpecs,geography.level).byKey[geography.rankingLayer]===rankCommonFamily)state.set('commonYears','1');
   state.set('level',geography.level);
   if (geography.parent) state.set('scope',geography.parent.id);
   if (layer!=='terrain' || advisorCouncilVisible()) state.set('layer',layer);
@@ -466,6 +467,7 @@ function restoreSharedView() {
   rail.focus=sharedLayer==='railLink'?state.get('railCity'):null;
   rail.direction=state.get('railDir')==='in'?'in':'out';
   refreshActiveRegions();
+  rankCommonFamily=state.get('commonYears')==='1'?AtlasStudy.catalog(indicatorSpecs,geography.level).byKey[state.get('rank')||sharedLayer]:null;
   setLayer(Object.hasOwn(indicatorSpecs,sharedLayer) || Object.hasOwn(layers,sharedLayer)?sharedLayer:'terrain');
   if (sharedLayer==='railLink' && rail.data) {
     if (!rail.byId.has(String(rail.focus))) rail.focus=null;
