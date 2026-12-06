@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-registry-version="1020714441003356">
+<html lang="zh-CN" data-registry-version="48846068682579114">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -8,7 +8,7 @@
 <title>九域图志</title>
 <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
 <link rel="stylesheet" href="assets/style.css?v=881cb06ffdff">
-<script defer src="assets/atlas-app.js?v=e65359cdc81e"></script>
+<script defer src="assets/atlas-app.js?v=4dcb261785b0"></script>
 <link data-online-preload rel="preload" as="fetch" href="assets/atlas.json?v=1cdb44cfb4e6" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/hex-terrain.bin?v=2155ac455c2e" crossorigin>
 <link data-online-preload rel="preload" as="fetch" href="assets/regions-index.bin?v=bd9e5c134b86" crossorigin>
@@ -165,7 +165,28 @@
   <div class="dialog-head"><h2 id="indicator-source-title">指标来源</h2><form method="dialog"><button class="icon-button" aria-label="关闭指标来源"><svg><use href="#i-close"/></svg></button></form></div>
   <div id="indicator-source-content" class="dialog-content indicator-source-content"></div>
 </dialog>
-<dialog id="study-dialog" aria-labelledby="study-title"><div class="dialog-head"><h2 id="study-title">多年趋势与地区对照</h2><form method="dialog"><button class="utility-button">关闭</button></form></div><div id="study-body" class="dialog-content"></div></dialog>
+<dialog id="study-dialog" aria-labelledby="study-title"><div class="dialog-head"><h2 id="study-title">多年趋势与地区对照</h2><form method="dialog"><button class="utility-button">关闭</button></form></div>
+  <div id="study-body" class="dialog-content">
+    <div class="study-actions">
+      <label>区划层级 <select id="study-level"></select></label>
+      <label>添加地区 <input id="study-region" type="search" placeholder="地区名称或代码"></label>
+    </div>
+    <div class="study-actions" id="study-matches"></div>
+    <div class="study-actions" id="study-selected"></div>
+    <label>查找指标 <input id="study-metric" type="search" placeholder="如：人均预期寿命"></label>
+    <details id="study-picker"><summary>选择指标</summary><div class="study-actions" id="study-choices"></div></details>
+    <h3 id="study-heading"></h3>
+    <div class="study-actions">
+      <label>起始期 <select id="study-from"></select></label>
+      <label>结束期 <select id="study-to"></select></label>
+      <button type="button" class="utility-button" data-end-map>在地图查看结束期</button>
+      <button type="button" class="utility-button" data-pin>保留结束期指标</button>
+    </div>
+    <div class="study-actions" id="study-fields"></div>
+    <div id="study-output" hidden></div>
+    <button type="button" class="utility-button" data-study-note="book">复制分析说明</button>
+  </div>
+</dialog>
 <dialog id="share-dialog" aria-labelledby="share-title">
   <div class="dialog-head"><h2 id="share-title">分享视角</h2><form method="dialog"><button class="icon-button" aria-label="关闭分享"><svg><use href="#i-close"/></svg></button></form></div>
   <div class="dialog-content share-content">
