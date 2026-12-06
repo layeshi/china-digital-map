@@ -391,8 +391,10 @@ class RegionStore {
     });
     const groups = new Map();
     for (const [key, spec] of Object.entries(indicatorSpecs)) {
+      const group = indicatorGroups[spec.group];
+      const showMissing = group.showMissingInProfile && (group.levels ?? [group.level]).includes(region.level);
       if (key === 'population' || key === population || key === featured ||
-          (region.metrics[spec.property] == null && key !== 'economy' && activeLayer !== key)) continue;
+          (region.metrics[spec.property] == null && key !== 'economy' && activeLayer !== key && !showMissing)) continue;
       if (!groups.has(spec.group)) groups.set(spec.group, []);
       groups.get(spec.group).push(metric(key, spec, false));
     }
@@ -400,6 +402,7 @@ class RegionStore {
     return {
       id: region.id, regionLevel: region.level, title, level: marker?.kind ?? levelLabels[region.level],
       note: marker?.note || '', tags: marker?.tags || [], ancestors: ancestors.map(locationView),
+      specialties: region.specialties ?? [],
       drill: children.length > 0 && region !== this.parent, childCount: children.length,
       children: region === this.parent ? children.map(locationView) : [],
       statsTitle: (marker && marker.name + '市' !== region.name ? region.name + ' · ' : '') + levelLabels[region.level] + '数据',

@@ -867,6 +867,11 @@
       "format": "gzip-json",
       "offline": "ds_fiscal"
     },
+    "citycrime": {
+      "file": "datasets/citycrime.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_citycrime"
+    },
     "entcity": {
       "file": "datasets/entcity.json.gz",
       "format": "gzip-json",

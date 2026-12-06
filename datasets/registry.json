@@ -2,6 +2,37 @@
   "version": 1,
   "datasets": [
     {
+      "id": "citycrime",
+      "kind": "regional-observations",
+      "adapter": "json",
+      "input": "datasets/city-crime.json",
+      "level": "city",
+      "title": "地市刑事案件",
+      "scopes": {
+        "jurisdiction": "全辖"
+      },
+      "statusPriority": ["published"],
+      "statusLabels": {
+        "published": "公开统计"
+      },
+      "showMissingInProfile": true,
+      "note": "刑事案件立案率为全辖公安机关全年刑事案件立案数除以同地区同年年末常住人口，再乘以10万。该指标反映公安机关登记立案的案件，受报案与立案口径影响。下载档案保留人口分母及其出处。",
+      "indicators": [
+        {
+          "field": "criminalCasesPer100k",
+          "name": "刑事案件立案率",
+          "unit": "起/10万人",
+          "breaks": [50, 100, 200, 400]
+        },
+        {
+          "field": "criminalCases",
+          "name": "刑事案件立案数",
+          "unit": "起",
+          "breaks": [1000, 3000, 6000, 15000]
+        }
+      ]
+    },
+    {
       "id": "fiscal",
       "kind": "regional-observations",
       "title": "地区财政",

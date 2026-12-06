@@ -81,6 +81,22 @@
 
 各记录保留源表 FID。复算时对来源对象的 ArcGIS 图层 URL 添加 `/query`，指定 `where=1%3D1&returnGeometry=false&outFields=*&orderByFields=FID&f=json`，分别保存为 `Province-rows.json` 与 `Prefecture-rows.json`，再运行 `python3 tools/import_religion.py 原件目录`。导入器使用 SHA-256 检查原件版本。
 
+## 地方特产
+
+`city-specialties.json` 按六位区划代码保存图志地市级地区的代表性特产。`sources` 登记公开名录或地方发布资料，`cities` 下每个区划以来源编号列出对应的产品名称。收录范围以地级行政区为准，包含辖内区县的特产。常规数据以地理标志公告汇编为底表，按省名和地市名匹配，部分代表性条目及缺项用所列官方资料补充。 [国家知识产权局地理标志产品检索](https://ggfw.cnipa.gov.cn/dlbzsq/dbQuery)
+
+统一构建核对地市覆盖、来源编号、名称去重和每地 1–10 项的上限，将特产写入区划索引及完整区划下载。网页、离线网页和微信小程序在地点档案中显示同一份名单。
+
+## 地市刑事案件
+
+`city-crime.json` 收录全辖公安机关公布的全年刑事案件立案数。立案率按立案数除以同年同一行政范围的年末常住人口，再乘以 10 万，保留两位小数。`source` 和 `locator` 指向立案数出处，`residentPopulation` 和 `populationSource` 保留计算分母及其出处。
+
+地市档案会显示缺测状态。补录时使用全年全辖数据，只有同比变化、约数、分案种、破案数或部分城区统计的地区留空。
+
+## 2025 年地级市法院与检察院统计
+
+[`city-justice-2025.csv`](city-justice-2025.csv) 按区划代码列出 293 个地级市。法院收案、结案以件计，检察院批捕、起诉以人数计。表中保留公开报告的原值、统计口径和出处，未核实的值留空。原文使用「万」或「余」时，数值列保存换算后的整数或下限，精度以公布值为准。
+
 ## 全量资源登记
 
 `datasets/registry.json` 关联 `datasets/resources.json`。资源清单声明发布文件名、编码、输入路径，以及网页离线内嵌和小程序分包设置。底图、区划、地理要素、轨迹、线路、格网、城建住房、图层索引和专题表均由统一构建发布。

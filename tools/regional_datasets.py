@@ -171,6 +171,8 @@ def apply_registry(data, assets=ASSETS):
                          "colors": ["#3d4c59", "#516e79", "#749293", "#acb28d", "#dbc698"]}
         if "levels" in dataset:
             groups[group]["levels"] = dataset["levels"]
+        if dataset.get("showMissingInProfile"):
+            groups[group]["showMissingInProfile"] = True
         content = gzip.compress(encode(archive), mtime=0)
         asset = f"datasets/{dataset['id']}.json.gz"
         artifacts[asset] = content

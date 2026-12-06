@@ -1,0 +1,138 @@
+{
+  "sources": {
+    "datong": {
+      "title": "大同市公安局2024年法治政府建设年度报告",
+      "publisher": "大同市公安局",
+      "url": "https://ai.dt.gov.cn/dtszf/fzzfbmsbc/202502/1a299f49de00475eb8369045828a891f.shtml"
+    },
+    "shenyang": {
+      "title": "沈阳统计年鉴2025",
+      "publisher": "沈阳市统计局、国家统计局沈阳调查队",
+      "url": "https://tjj.shenyang.gov.cn/sjfb/ndsj/202512/P020260119354584380580.pdf#page=160"
+    },
+    "jinan": {
+      "title": "济南统计年鉴2025",
+      "publisher": "济南市统计局、国家统计局济南调查队",
+      "url": "https://jntj.jinan.gov.cn/cms_files/complat3/1631/attach/20261/b26d31899922425091afba6bb0bc4a99.pdf#page=423"
+    },
+    "huaihua": {
+      "title": "怀化统计年鉴2025",
+      "publisher": "怀化市统计局",
+      "url": "https://www.huaihua.gov.cn/tjj/c134105/202601/c82ed0aed4804640823476fd79c7de7e/files/ef655b3ceeb447eab30c6147fae15e16.pdf#page=51"
+    },
+    "mianyang": {
+      "title": "绵阳公安2024年“向人民报告”新闻通气会",
+      "publisher": "绵阳市公安局（四川法治报报道）",
+      "url": "https://www.scfzbs.com/yw/202501/82877877.html"
+    },
+    "yulin": {
+      "title": "榆林市政法系统2024年工作综述",
+      "publisher": "榆林政法网",
+      "url": "https://ylzf.gov.cn/newsinfo/8025470.html"
+    }
+  },
+  "rows": [
+    {
+      "code": 140200,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published",
+      "source": "datong",
+      "locator": "第二节第一项，全市公安机关共立刑事案件",
+      "criminalCases": 3801,
+      "criminalCasesPer100k": 124.58,
+      "residentPopulation": 3051000,
+      "populationSource": {
+        "title": "大同市2024年国民经济和社会发展统计公报",
+        "publisher": "大同市统计局、国家统计局大同调查队",
+        "url": "https://www.dt.gov.cn/dtszf/tjgb/202504/4d1f13cfd78949f7a1e1bdfd197e0a3d.shtml",
+        "locator": "全市年末常住人口"
+      }
+    },
+    {
+      "code": 210100,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published",
+      "source": "shenyang",
+      "locator": "表15-16，刑事案件立案数，全市列",
+      "criminalCases": 20607,
+      "criminalCasesPer100k": 222.95,
+      "residentPopulation": 9243000,
+      "populationSource": {
+        "title": "2024年沈阳市国民经济和社会发展统计公报",
+        "publisher": "沈阳市统计局、国家统计局沈阳调查队",
+        "url": "https://www.shenyang.gov.cn/zwgk/fdzdgknr/tjxx/tjgb/202504/t20250423_4841162.html",
+        "locator": "全市年末常住人口"
+      }
+    },
+    {
+      "code": 370100,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published",
+      "source": "jinan",
+      "locator": "表21-2，刑事案件当年全部立案数，全市列",
+      "criminalCases": 24001,
+      "criminalCasesPer100k": 252.24,
+      "residentPopulation": 9515000,
+      "populationSource": {
+        "title": "2024年济南市国民经济和社会发展统计公报",
+        "publisher": "济南市统计局、国家统计局济南调查队",
+        "url": "https://jntj.jinan.gov.cn/col18254/art/2025/art_18254_4754709.html",
+        "locator": "全市年末常住人口"
+      }
+    },
+    {
+      "code": 431200,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published",
+      "source": "huaihua",
+      "locator": "城市高质量发展基本情况表（续7），公安机关部门刑事案件立案数，全市列",
+      "criminalCases": 6257,
+      "criminalCasesPer100k": 141.69,
+      "residentPopulation": 4415900,
+      "populationSource": {
+        "title": "怀化市2024年国民经济与社会发展统计公报",
+        "publisher": "怀化市统计局",
+        "url": "https://www.huaihua.gov.cn/tjj/c120714/202503/8194800d7b954a8bb38dd3c98126afe1.shtml",
+        "locator": "全市年末常住人口"
+      }
+    },
+    {
+      "code": 510700,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published",
+      "source": "mianyang",
+      "locator": "全年全市共立刑事案件",
+      "criminalCases": 5325,
+      "criminalCasesPer100k": 108.19,
+      "residentPopulation": 4922000,
+      "populationSource": {
+        "title": "2024年绵阳市国民经济和社会发展统计公报",
+        "publisher": "绵阳市统计局、国家统计局绵阳调查队（转载）",
+        "url": "https://tjgb.hongheiku.com/djs/58262.html",
+        "locator": "全市年末常住人口"
+      }
+    },
+    {
+      "code": 610800,
+      "year": 2024,
+      "scope": "jurisdiction",
+      "status": "published",
+      "source": "yulin",
+      "locator": "维护社会大局稳定，全市共立刑事案件",
+      "criminalCases": 6588,
+      "criminalCasesPer100k": 182.17,
+      "residentPopulation": 3616500,
+      "populationSource": {
+        "title": "2024年榆林市国民经济和社会发展统计公报",
+        "publisher": "榆林市统计局、国家统计局榆林调查队（转载）",
+        "url": "https://tjgb.hongheiku.com/xjtjgb/xj2020/64370.html",
+        "locator": "全市年末常住人口"
+      }
+    }
+  ]
+}
