@@ -62,5 +62,7 @@ function indicatorValue(value,spec,short = false) {
   if ((short && spec.unit==='人' || spec.property==='pop') && value>=10000) return `${countFormat.format(value/10000)} 万人`;
   if (short && spec.unit==='千元' && value>=100000) return `${countFormat.format(value/100000)} 亿元`;
   if (spec.property === 'gdp' && short && value >= 10000) return `${formatTrillionYuan(value)} 万亿元`;
-  return `${(isPublicServiceLayer(spec.property) ? fullServiceNumber : short ? countFormat : detailFormat).format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
+  const format = isPublicServiceLayer(spec.property) ? fullServiceNumber
+    : short && spec.unit !== '岁' ? countFormat : detailFormat;
+  return `${format.format(value)}${spec.unit ? (spec.unit === '%' ? '%' : ' '+spec.unit) : ''}`;
 }

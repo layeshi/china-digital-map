@@ -49,20 +49,34 @@ function initializeRegions(data) {
 function loadRegionBlock(block) {
   if (regionBlocks.loaded.has(block)) return Promise.resolve();
   if (!regionBlocks.pending.has(block)) {
-    const pending = loadWebData('region-data/'+block).then(rows => {
-      if (!Array.isArray(rows) || rows.length!==regionBlocks.size.get(block) ||
-          new Set(rows.map(row=>row.id)).size!==rows.length ||
-          rows.some(row=>getRegion(row.id)?.block!==block)) throw new Error('区划数据与索引不匹配');
-      for (const row of rows) {
-        const region=getRegion(row.id);
-        Object.assign(region,row);
-        setEmploymentMetrics(region);
-      }
-      regionBlocks.loaded.add(block);
-    }).finally(()=>regionBlocks.pending.delete(block));
+    const pending = loadWebData('region-data/'+block).then(rows => mergeRegionBlock(block,rows)).finally(()=>regionBlocks.pending.delete(block));
     regionBlocks.pending.set(block,pending);
   }
   return regionBlocks.pending.get(block);
+}
+
+function mergeRegionBlock(block,rows) {
+  if (!Array.isArray(rows) || rows.length!==regionBlocks.size.get(block) ||
+      new Set(rows.map(row=>row.id)).size!==rows.length ||
+      rows.some(row=>getRegion(row.id)?.block!==block)) throw new Error('区划数据与索引不匹配');
+  for (const row of rows) {
+    const region=getRegion(row.id);
+    Object.assign(region,row);
+    setEmploymentMetrics(region);
+  }
+  regionBlocks.loaded.add(block);
+}
+
+let countyRequest;
+function loadNationalCounties() {
+  if (!countyRequest) {
+    countyRequest = loadWebData('county-blocks').then(blocks => {
+      for (const block of regionBlocks.size.keys()) {
+        if (block.startsWith('county-') && !regionBlocks.loaded.has(block)) mergeRegionBlock(block,blocks[block]);
+      }
+    }).finally(()=>{countyRequest=null;});
+  }
+  return countyRequest;
 }
 
 function regionScopeReady() {
@@ -88,6 +102,9 @@ function syncRegionView() {
   if (request) queueMicrotask(async () => {
     // Topic changes may update scope and selection several times in one action.
     try {
+      if (!geography.parent && geography.level==='county' && required.length>=regionBlocks.scope.length/2) {
+        try { await loadNationalCounties(); } catch { /* Retry outstanding blocks independently below. */ }
+      }
       for (let offset=0;offset<required.length;offset+=regionBlockBatchSize) {
         if (regionBlocks.view!==request) return;
         const batch = required.slice(offset,offset+regionBlockBatchSize);
@@ -581,6 +598,7 @@ function updateRecentLenses(key=activeThemeKey(),label) {
 }
 
 function renderRanking() {
+  prepareMetricPicker();
   const key = geography.rankingLayer;
   const meta = indicatorSpecs[key];
   const candidates = geography.visible;
@@ -591,17 +609,16 @@ function renderRanking() {
   geography.page = Math.min(geography.page,last);
   const offset = geography.page*rankPageSize;
   const page = list.slice(offset,offset+rankPageSize);
+  const ranks = competitionRanks(list,meta.property);
   const maximum = Math.max(0,list[0]?.metrics[meta.property] ?? 0);
   const minimum = Math.min(0,list.at(-1)?.metrics[meta.property] ?? 0);
   const span = maximum-minimum || 1;
   panelBody.innerHTML = `${nationalReport(key)}<label class="ranking-control"><span>排行指标</span><select id="rank-metric">
-    ${Object.entries(indicatorGroups).map(([group,groupData]) => `<optgroup label="${groupData.name}">${Object.entries(indicatorSpecs)
-      .filter(([,s]) => s.group===group).map(([id,s]) => `<option value="${id}"${id===key?' selected':''}>${s.name}</option>`).join('')}</optgroup>`).join('')}
-    </select></label>
+    ${explorerOptions(key)}</select></label>${pickerControls()}
     <p class="ranking-note">${geography.parent?.name || '全国'} · ${levelLabels[geography.level]} · ${indicatorYear(meta,geography.level)}<br>有数据 ${valid.length} / ${candidates.length} 个${key===layer&&legendFiltered()?` · 筛中 ${list.length} 个`:''}</p>
-    ${page.length ? `<ol class="rank-list" start="${offset+1}">${page.map((entry,i) => {
+    ${page.length ? `<ol class="rank-list" start="${offset+1}">${page.map(entry => {
       const value = entry.metrics[meta.property];
-      return `<li><button type="button" data-region="${entry.id}"><span class="rank-index">${offset+i+1}</span><span>${entry.short}</span>
+      return `<li><button type="button" data-region="${entry.id}"><span class="rank-index">${ranks.get(value)}</span><span>${entry.short}</span>
         <span class="rank-value">${indicatorValue(value,meta,true)}</span>
         <span class="rank-bar" style="--value:${(value-minimum)/span*78}%"></span></button></li>`;
     }).join('')}</ol>` : '<p class="no-stat">当前范围没有这一指标的数据，可切换图层继续探索。</p>'}
@@ -736,6 +753,11 @@ function bindRegionFeatures() {
     if (button) drillRegion(getRegion(button.dataset.scopeId));
   });
   panelBody.addEventListener('change',event => {
+    if (event.target.matches('[data-all-metrics]')) {
+      showAllMetrics=event.target.checked;
+      renderPanel();
+      panelBody.querySelector('[data-all-metrics]')?.focus({preventScroll:true});
+    }
     if (event.target.id === 'rank-metric') {
       setLayer(event.target.value);
       byId('rank-metric')?.focus({preventScroll:true});

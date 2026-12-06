@@ -11,7 +11,5 @@ module.exports = {
   "pkg-urban-1": () => require.async("../pkg-urban-1/stub/ready.js"),
   "pkg-urban-2": () => require.async("../pkg-urban-2/stub/ready.js"),
   "pkg-urban-3": () => require.async("../pkg-urban-3/stub/ready.js"),
-  "pkg-urban-4": () => require.async("../pkg-urban-4/stub/ready.js"),
   "pkg-regions-1": () => require.async("../pkg-regions-1/stub/ready.js"),
-  "pkg-regions-2": () => require.async("../pkg-regions-2/stub/ready.js"),
 };

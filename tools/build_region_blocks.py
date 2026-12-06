@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 import gzip
 from hashlib import sha256
 import json
+import subprocess
 from pathlib import Path
 
 from regional_datasets import apply_registry
@@ -15,7 +16,7 @@ INDEX_FIELDS = ("id", "level", "parent", "name", "short", "x", "y", "bounds")
 
 def write_gzip(path, data):
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
-    path.write_bytes(gzip.compress(payload, mtime=0))
+    path.write_bytes(subprocess.check_output(["libdeflate-gzip", "-12", "-c"], input=payload))
 
 
 def point_metrics(bindings):
@@ -81,6 +82,8 @@ def main(assets=ASSETS):
     for path in folder.glob("*.bin"):
         if path.stem not in blocks:
             path.unlink()
+    county = {name: rows for name, rows in blocks.items() if name.startswith("county-")}
+    write_gzip(assets / "datasets/county-blocks.json.gz", county)
     write_gzip(assets / "regions-index.bin", {
         **data,
         "regions": index,

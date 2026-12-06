@@ -39,7 +39,17 @@ assert.equal(q({metric:'density',regions:['四川'],period:1999}).status,'missin
 assert.equal(q({metric:'density',regions:['四川'],limit:0}).status,'invalid')
 assert.equal(q({metric:'density',regions:['四川'],period:2020,periods:[2020]}).status,'invalid')
 x=q({metric:'一般公共预算收入',scope:'四川',level:'city',operation:'rank',period:'latestComparable'})
-assert.equal(x.status,'missing');assert.deepEqual(x.rows,[])
+assert(x.rows.length>0);assert(x.rows.every(row=>row.points[0].layer.endsWith('_jurisdiction')))
+x=q({metric:'一般公共预算支出',regions:['北京市'],period:2024})
+assert.equal(x.unit,'亿元');assert.equal(x.rows[0].value,8396.486)
+assert.equal(x.rows[0].points[0].layer,'ds_fiscal_budgetExpenditureWan_2024_jurisdiction')
+assert.equal(q({metric:'一般公共预算支出',regions:['东城区'],period:2024}).rows[0].value,260.3516)
+const life='series.ds_lifeexpectancy_lifeExpectancy_YEAR_birth'
+x=q({metric:'人均预期寿命',regions:['成都'],period:2010})
+assert.equal(x.metric,'人均预期寿命（出生时）');assert.equal(x.rows[0].value,77.1);assert.deepEqual(x.periods,[2010])
+x=q({metric:life,scope:'全国',level:'city',period:2020,operation:'rank',limit:2,offset:24})
+assert.deepEqual(x.rows.map(r=>[r.value,r.rank]),[[81,25],[81,25]])
+
 x=q({metric:'budgetRevenue',scope:'四川',level:'county',operation:'rank',period:'latestComparable',limit:5})
 assert.equal(x.rows.length,5);assert(x.rows.every(r=>r.points[0].year===x.periods[0]));assert(x.rows.every((r,i)=>!i||x.rows[i-1].value>=r.value))
 assert(x.sources.some(s=>s.url));assert.equal(x.coverage.covered+x.coverage.missing,x.coverage.eligible)

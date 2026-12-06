@@ -4,7 +4,7 @@
     {
       "id": "fiscal",
       "kind": "regional-observations",
-      "title": "区县财政",
+      "title": "地区财政",
       "adapter": "fiscal",
       "input": "tools/data",
       "level": "county",
@@ -33,7 +33,36 @@
             100000,
             500000
           ]
+        },
+        {
+          "field": "budgetRevenueWan",
+          "name": "一般公共预算收入",
+          "unit": "亿元",
+          "breaks": [
+            10,
+            50,
+            100,
+            500
+          ],
+          "divisor": 10000
+        },
+        {
+          "field": "budgetExpenditureWan",
+          "name": "一般公共预算支出",
+          "unit": "亿元",
+          "breaks": [
+            10,
+            50,
+            100,
+            500
+          ],
+          "divisor": 10000
         }
+      ],
+      "levels": [
+        "province",
+        "city",
+        "county"
       ]
     },
     {
@@ -2337,6 +2366,22 @@
         }
       ],
       "input": "datasets/entprovince2023.json"
+    },
+    {
+      "id": "lifeexpectancy",
+      "kind": "regional-observations",
+      "title": "人均预期寿命",
+      "adapter": "json",
+      "input": "datasets/life-expectancy.json",
+      "level": "city",
+      "levels": ["province", "city"],
+      "scopes": {"birth": "出生时"},
+      "statusPriority": ["research"],
+      "statusLabels": {"research": "研究汇编"},
+      "note": "出生时预期寿命，单位为岁。CHDI 原表含政府公布值、生命表估算及插值或外推值，工作簿未逐条标明估算方法。省级覆盖内地 31 地，直辖市按省级展示。地市级覆盖 331 地，三沙、儋州缺测。各年使用同一组分级阈值，下载可查原表单元格。",
+      "indicators": [
+        {"field": "lifeExpectancy", "name": "人均预期寿命", "unit": "岁", "breaks": [72, 75, 78, 81]}
+      ]
     },
     {
       "id": "religion",

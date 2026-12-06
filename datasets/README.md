@@ -1,16 +1,16 @@
 # 地区统计数据接入协议 v1
 
-在 `registry.json` 登记一份数据集后，运行 `python3 tools/build_registered_data.py`。该命令在临时目录生成网页版区划索引、详情块、来源目录与下载档案，构建小程序并检查实际包体，检查通过后更新工作区。需要 Python 3、Node.js 和 libdeflate-gzip。若总包超限，使用 `uv run --with zopfli python tools/build_registered_data.py` 启用额外的离线数据无损压缩。离线 HTML 用 `python3 tools/package_web_offline.py` 从同一批已构建资源生成。
+在 `registry.json` 登记一份数据集后，运行 `python3 tools/build_registered_data.py`。该命令在临时目录生成网页版区划索引、详情块、来源目录与下载档案，构建小程序并检查实际包体，检查通过后更新工作区。需要 Python 3、Node.js、Brotli 和 libdeflate-gzip。若总包超限，使用 `uv run --with zopfli python tools/build_registered_data.py` 启用区划索引无损压缩。运行 `python3 tools/package_release.py` 从同一次构建生成离线 HTML 和本地部署 ZIP，校验通过后更新 `outputs/九域图志-当前版` 及原有下载入口。两端数据目录均显示内容版本号。
 
 ## 新增指标
 
-同一数据源增加一项指标，只需向该数据集的 `indicators` 增加字段定义，并在原始观测中提供数值。例如区县财政已有一般公共预算支出，可增加：
+同一数据源增加一项指标，只需向该数据集的 `indicators` 增加字段定义，并在原始观测中提供数值。地区财政已登记省、市、县的税收收入和一般公共预算收支。以下为支出的换算配置。
 
 ```json
-{"field":"budgetExpenditureWan","name":"一般公共预算支出","unit":"万元","breaks":[50000,100000,300000,500000]}
+{"field":"budgetExpenditureWan","name":"一般公共预算支出","unit":"亿元","divisor":10000,"breaks":[10,50,100,500]}
 ```
 
-四个严格递增的阈值按指标单位划分五档。此处阈值仅用于说明配置格式。年份和统计范围从非缺失观测生成独立图层，主题选择、地图、排行和来源面板复用现有界面。
+四个严格递增的阈值按指标单位划分五档。支出原始档案保留万元，地图以亿元显示。年份和统计范围从非缺失观测生成独立图层，主题选择、地图、排行和来源面板复用现有界面。
 
 ## 新增数据集
 
@@ -32,6 +32,12 @@
 同一指标有多条可用观测时，按清单中的状态优先顺序选取。同优先级的数值一致时展示编号排序首位的来源；数值不同则该地区该层留缺。网页数据目录提供 gzip 压缩的 JSON 下载，保留全部匹配观测、来源及冲突清单。小程序随区划包交付地图取值和原表引用。修改数据后重新构建，包体超限会中止发布。
 
 同一指标适用于多个行政层级时，可以在 `levels` 列出这些层级。在其余层级选择专题时，地图切到 `level` 指定的层级。来源记录可以通过 `tableLocator` 指明来源面板显示的表列位置，下载观测仍保留逐条 `locator`。
+
+### 人均预期寿命
+
+`life-expectancy.json` 提取 CHDI 2.0 工作簿的 `lexp` 列，保留原值与单元格位置。2010–2020 年每年覆盖内地 31 个省级地区和 331 个地市，共 3,982 条。底图的三沙市、儋州市及港澳台在该原表中缺测。直辖市按省级收录。2020 年地市原表包含 314 个地方公布值和 17 个插补或外推值，逐行未附来源类型。研究方法和各年份来源数量见论文表 3。[数据集与原表（CC BY 4.0）](https://doi.org/10.5281/zenodo.14747744) · [论文与方法](https://doi.org/10.1038/s41597-025-05745-8)
+
+下载原工作簿后，运行 `uv run --with openpyxl python tools/import_life_expectancy.py <工作簿路径>` 重建观测。导入时核对原文件校验值、区划代码及名称、年份和覆盖数。
 
 ## 验证
 

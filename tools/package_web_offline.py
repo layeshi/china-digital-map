@@ -56,10 +56,10 @@ def package(target):
     html = re.sub(r"^<link data-online-preload [^\n]+>\n", "", html, flags=re.MULTILINE)
     html = html.replace('"assets/brand.svg"', f'"data:image/svg+xml;base64,{encoded(registry["brand"]["file"])}"')
     style = (ASSETS / "style.css").read_text(encoding="utf-8")
-    html = re.sub(r'<link rel="stylesheet" href="assets/style\.css\?v=[\d.]+">', lambda _: f"<style>\n{style}</style>", html)
-    script_tag = r'<script defer src="assets/([a-z-]+\.js)\?v=[\d.]+"></script>'
+    html = re.sub(r'<link rel="stylesheet" href="assets/style\.css\?v=[a-f0-9.]+">', lambda _: f"<style>\n{style}</style>", html)
+    script_tag = r'<script defer src="assets/([a-z-]+\.js)\?v=[a-f0-9.]+"></script>'
     scripts = re.findall(script_tag, html)
-    if not scripts or scripts[-1] != "app.js":
+    if scripts != ["atlas-app.js"]:
         raise ValueError("Unable to find ordered web scripts")
     html = re.sub(script_tag, "", html)
     source = "\n".join((ASSETS / name).read_text(encoding="utf-8") for name in scripts)

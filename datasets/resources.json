@@ -852,6 +852,10 @@
       "offline": "water-sync",
       "group": "thematic"
     },
+    "county-blocks": {
+      "file": "datasets/county-blocks.json.gz",
+      "format": "gzip-json"
+    },
     "region-data": {
       "file": "region-data/{block}.bin",
       "format": "gzip-json",
@@ -882,6 +886,11 @@
       "file": "datasets/entprovince2023.json.gz",
       "format": "gzip-json",
       "offline": "ds_entprovince2023"
+    },
+    "lifeexpectancy": {
+      "file": "datasets/lifeexpectancy.json.gz",
+      "format": "gzip-json",
+      "offline": "ds_lifeexpectancy"
     },
     "religion": {
       "file": "datasets/religion.json.gz",

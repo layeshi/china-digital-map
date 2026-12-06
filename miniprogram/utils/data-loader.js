@@ -179,8 +179,21 @@ function ringsToSvgPath(rings, scale = 20) {
 }
 
 function decodeRegionCompact(data) {
-  const { v, scale, rows } = data;
-  if (v !== 1 || scale !== 20 || !Array.isArray(rows)) throw new Error('Invalid region compact data');
+  const { v, scale, rows, columns } = data;
+  if (![1, 2].includes(v) || scale !== 20 || !Array.isArray(rows)) throw new Error('Invalid region compact data');
+  if (v === 2) {
+    for (const field of ['metrics', 'localSources']) {
+      for (const [key, entries] of Object.entries(columns[field])) {
+        if (entries.length === 1) {
+          entries[0].forEach((value, index) => { (rows[index][field] ??= {})[key] = value; });
+        } else {
+          for (let offset = 0; offset < entries.length; offset += 2) {
+            (rows[entries[offset]][field] ??= {})[key] = entries[offset + 1];
+          }
+        }
+      }
+    }
+  }
   return rows.map(({ rings: encoded, ...record }) => {
     if (encoded === undefined) return record;
     if (typeof encoded !== 'string') throw new Error('Invalid region geometry');

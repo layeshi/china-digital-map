@@ -171,6 +171,7 @@ async function registeredFiscal(page,url) {
   await ready(page,url);
   const key='ds_fiscal_taxRevenueWan_2024_government_level';
   await theme(page,key);
+  await page.locator('[data-level=county]').click();
   await hash(page,'level','county');
   await search(page,'迎江区');
   const source=page.locator(`[data-metric-source="${key}"][data-metric-region="340802"]`);
@@ -181,6 +182,28 @@ async function registeredFiscal(page,url) {
   assert.match(await panel.innerText(),/安庆统计年鉴2025/);
   assert.match(await panel.innerText(),/迎江区列/);
   await page.keyboard.press('Escape');
+}
+
+async function verifyFiscalAndRanks(page,url) {
+  await ready(page,url+'#map=1&level=province&panel=ranking&rank=ds_fiscal_budgetExpenditureWan_2024_jurisdiction');
+  await page.locator('#rank-metric').waitFor();
+  assert.equal(await page.locator('#rank-metric').inputValue(),'ds_fiscal_budgetExpenditureWan_2024_jurisdiction');
+  assert.equal(await page.evaluate(()=>getRegion(110000).metrics[geography.rankingLayer]),8396.486);
+  await page.locator('[data-level=city]').click();
+  await page.waitForFunction(()=>regionScopeReady());
+  await page.locator('#rank-metric').selectOption('ds_lifeexpectancy_lifeExpectancy_2020_birth');
+  await page.locator('[data-page="1"]').click();
+  assert.deepEqual(await page.locator('.rank-list li').evaluateAll(items=>items.filter(e=>
+    /延边朝鲜族自治州|丽水市/.test(e.textContent)).map(e=>e.querySelector('.rank-index').textContent)),['25','25']);
+  await page.locator('#open-explorer').click();
+  const options=await page.locator('#explorer-x option').allTextContents();
+  const health=options.filter(name=>name.startsWith('卫生技术人员数（2024年）'));
+  assert(health.length>1);assert.equal(new Set(health).size,health.length);
+  assert(health.some(name=>name.includes('江苏省')));
+  await page.locator('[data-metric-query]').fill('江苏省 卫生技术人员数 2024');
+  assert.equal(await page.locator('.metric-query-status').innerText(),'匹配 1 项');
+  assert.equal(await page.locator('#explorer-x option').count(),2); // matching metric and current axis
+  await page.locator('[data-metric-query]').fill('');
 }
 
 async function missingHex(page,url) {
@@ -244,6 +267,7 @@ async function measure(browser,url) {
     await datasets(desktop);
     await legacyCountyLink(desktop,base);
     await registeredFiscal(desktop,base);
+    await verifyFiscalAndRanks(desktop,base);
     await missingHex(desktop,base);
     assert.deepEqual(errors,[]);
     await desktop.close();
@@ -256,6 +280,7 @@ async function measure(browser,url) {
     await strategy(offline,pathToFileURL(offlinePath).href);
     await legacyCountyLink(offline,pathToFileURL(offlinePath).href);
     await registeredFiscal(offline,pathToFileURL(offlinePath).href);
+    await verifyFiscalAndRanks(offline,pathToFileURL(offlinePath).href);
     await offline.close();
     if (baseline) {
       const samples=[[],[]];

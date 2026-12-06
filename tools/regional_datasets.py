@@ -57,9 +57,12 @@ def compile_dataset(dataset, regions, sources_out, definitions):
             or set(priority) != set(dataset["statusLabels"])):
         raise ValueError(f"Invalid levels or publication statuses in {group}")
     for metric in indicators:
+        if type(metric.get("divisor", 1)) not in (int, float) or not isfinite(metric.get("divisor", 1)) or metric.get("divisor", 1) <= 0:
+            raise ValueError(f"Invalid unit divisor: {metric}")
         breaks = metric["breaks"]
         if len(breaks) != 4 or not all(type(v) in (float, int) and isfinite(v) for v in breaks) or sorted(set(breaks)) != breaks:
             raise ValueError(f"Invalid legend breaks in {metric}")
+    divisors = {}
     candidates = defaultdict(list)
     records = []
     seen = set()
@@ -92,6 +95,7 @@ def compile_dataset(dataset, regions, sources_out, definitions):
             if key in definitions and definitions[key][1] != group:
                 raise ValueError(f"Indicator identifier collision: {key}")
             definitions[key] = [key, group, f"{metric['name']}（{label}）", metric["unit"], label, metric["breaks"]]
+            divisors[key] = metric.get("divisor", 1)
             candidates[code, key].append((priority.index(status), ref, value, row))
         if has_value:
             records.append(row)
@@ -116,7 +120,8 @@ def compile_dataset(dataset, regions, sources_out, definitions):
         region = regions[code]
         if key in region["metrics"]:
             raise ValueError(f"Existing metric: {key}")
-        region["metrics"][key] = value
+        divisor = divisors[key]
+        region["metrics"][key] = value / divisor if divisor != 1 else value
         region.setdefault("localSources", {})[key] = source_key
     used = sorted({row["source"] for row in records})
     return {"version": 1, "dataset": dataset, "sources": {k: sources[k] for k in used},

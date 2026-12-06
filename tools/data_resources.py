@@ -74,7 +74,7 @@ def stage_sources(assets, data, root=ROOT):
         shutil.copyfile(path, target)
 
 
-def finalize_assets(assets, data):
+def finalize_assets(assets, data, application_revision):
     web = {}
     inventory = set()
     for key, entry in data["assets"].items():
@@ -103,6 +103,12 @@ def finalize_assets(assets, data):
             raise ValueError(f"Catalog points to unregistered resource: {item['asset']}")
         content = (assets / item["asset"]).read_bytes()
         item.update(bytes=len(content), sha256=sha256(content).hexdigest())
+    identity = sha256(json.dumps([web, catalog], ensure_ascii=False, sort_keys=True).encode())
+    identity.update((assets / "datasets/indicators.json").read_bytes())
+    catalog["dataRevision"] = identity.hexdigest()[:12]
+    identity.update(application_revision.encode())
+    catalog["releaseRevision"] = identity.hexdigest()[:12]
+    catalog["release"] += " · " + catalog["releaseRevision"]
     catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + "\n")
     web["catalog"]["revision"] = sha256(catalog_path.read_bytes()).hexdigest()[:12]
     (assets / "data-resources.js").write_bytes(declarations({"webDataAssets": web}))

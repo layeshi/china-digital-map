@@ -62,7 +62,7 @@ function indicatorValue(value, spec, short = false) {
   if (property === 'pop' && value >= 10000) return formatCount(value / 10000) + ' 万人';
   if (short && unit === '千元' && value >= 100000) return formatCount(value / 100000) + ' 亿元';
   if (property === 'gdp' && short && value >= 10000) return formatTrillionYuan(value) + ' 万亿元';
-  const format = publicService.test(property) ? formatFull : short ? formatCount : formatDetail;
+  const format = publicService.test(property) ? formatFull : short && unit !== '岁' ? formatCount : formatDetail;
   return format(value) + (unit ? (unit === '%' ? '%' : ' ' + unit) : '');
 }
 

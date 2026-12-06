@@ -50,7 +50,7 @@ const aliases={census:['两次人口普查','普查常住人口','六普七普',
 const specs=Object.entries(raw).map(([key,[group,name,unit,period,prop,rule,roster,coverage]])=>({key,group,name,unit,period,prop,rule,roster,coverage}))
 const families=new Map(),byKey=new Map()
 for(const s of specs){
-  const base=s.name.replace(/[（(](?:19|20)\d{2}年[）)]/g,'').trim()
+  const base=s.name.replace(/[（(](?:19|20)\d{2}年\s*·\s*([^）)]+)[）)]/g,'（$1）').replace(/[（(](?:19|20)\d{2}年[）)]/g,'').trim()
   // Group only matching ID patterns and labels. Preserve source scope and accounting basis.
   const t=s.key.replace(/(?:19|20)\d{2}/g,'')
   const tag=canonical[s.key]||(['budgetRevenue','economy'].includes(s.key)?s.key:
@@ -61,17 +61,34 @@ for(const s of specs){
 const fs=[...families.values()]
 for(const f of fs){
   if(f.members.length>1)f.id='series.'+f.members[0].key.replace(/(?:19|20)\d{2}/g,'YEAR')
+  else if(f.members[0].name.includes(' · '))f.name=f.members[0].name
   if(f.members.some(s=>s.key==='budgetRevenue'||s.key==='economy')){
     const s=f.members.find(s=>s.key==='budgetRevenue'||s.key==='economy');f.id=s.key;f.name=s.name
   }
   f.alias=aliases[f.id]||[]
+  if(f.members.length>1 && f.name.endsWith('）')) f.alias=[...f.alias,f.name.replace(/（[^（）]+）$/,'')]
+}
+// Generic budget queries use an explicitly scoped fiscal series for its covered years.
+for(const id of ['budgetRevenue','budgetExpenditure']){
+  const fiscal=fs.find(f=>f.id==='series.ds_fiscal_'+id+'Wan_YEAR_jurisdiction')
+  const original=fs.find(f=>f.id===id)
+  if(!fiscal||!original)continue
+  const years=new Set(fiscal.members.map(s=>yearOf(s.period)))
+  const legacy=original.members
+  original.members=[...legacy.filter(s=>!years.has(yearOf(s.period))),...fiscal.members]
+  for(const layer of legacy){
+    if(!fs.some(f=>f.members.includes(layer))){
+      fs.push({id:layer.key,name:layer.name,unit:layer.unit,members:[layer],alias:[]})
+    }
+  }
 }
 const census={id:'census',name:'普查常住人口',unit:'人',alias:aliases.census,members:[]}
 fs.unshift(census)
 function resolveMetric(q){
   const t=norm(q);if(!t)return {status:'invalid',message:'请提供指标。'}
   if(t==='财政收入')return {status:'ambiguous',message:'请明确是一般公共预算收入还是税收收入，以及需要的财政口径。',candidates:fs.filter(f=>f.id==='budgetRevenue'||f.name.includes('税收收入')).slice(0,10).map(f=>({id:f.id,name:f.name}))}
-  const exact=fs.find(f=>norm(f.id)===t)
+  const budgetId={'一般公共预算收入':'budgetRevenue','一般公共预算支出':'budgetExpenditure'}[t]
+  const exact=fs.find(f=>budgetId?f.id===budgetId:norm(f.id)===t)
   if(exact)return {f:exact}
   const key=specs.find(s=>norm(s.key)===t)
   if(key)return {f:{id:key.key,name:key.name,unit:key.unit,members:[key],alias:[]}}
@@ -82,7 +99,7 @@ function resolveMetric(q){
 function ref(s,r){
   const atlas=table('sources'),k=propertiesByName.get(s.prop),src=sourceIds[record(r)[1][k]],policy=s.rule?.byLevel?s.rule.byLevel[r.level]:s.rule
   const ids=Array.isArray(policy)?policy:[src||policy?.byCodePrefix?.[String(r.id).slice(0,4)]||policy?.fallback].filter(Boolean)
-  const out=ids.filter(x=>Object.prototype.hasOwnProperty.call(atlas,x)).map(id=>({id,title:atlas[id].name||atlas[id].title||id,url:atlas[id].url||undefined}))
+  const out=ids.filter(x=>Object.prototype.hasOwnProperty.call(atlas,x)).map(id=>({id,title:atlas[id][0],url:atlas[id][1]||undefined}))
   return out.length?out:[{id:'atlas:'+s.key,title:'九域图志 · '+s.name+'（图志指标档案）'}]
 }
 function value(s,r){return record(r)[0][propertiesByName.get(s.prop)]}

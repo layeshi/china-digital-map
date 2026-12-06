@@ -53,6 +53,18 @@ def audit(offline):
             assert (miniature / "assets" / name).read_bytes() == data, key
     assert packed.keys() == expected_mini, "Mini-program dataset inventory differs from the registry"
     catalog = json.loads((assets / "catalog.json").read_bytes())
+    grouped = json.loads(gzip.decompress((assets / web["county-blocks"]["file"]).read_bytes()))
+    county = sorted((assets / "region-data").glob("county-*.bin"))
+    assert set(grouped) == {path.stem for path in county}
+    for path in county:
+        assert grouped[path.stem] == json.loads(gzip.decompress(path.read_bytes())), path.stem
+    catalog_path = miniature / packed["catalog"]["path"]
+    compressed = catalog_path.read_bytes()
+    if compressed.startswith(b"\x1f\x8b"):
+        packaged_catalog = gzip.decompress(compressed)
+    else:
+        packaged_catalog = subprocess.check_output(["brotli", "-dc", str(catalog_path)])
+    assert json.loads(packaged_catalog) == catalog
     for item in catalog["items"]:
         name = item["asset"]
         assert name in inventory, name

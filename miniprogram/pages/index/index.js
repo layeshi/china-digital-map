@@ -887,7 +887,15 @@ const page = {
         ...group,indicators:group.indicators.filter(item => this.registry.indicatorSpecs[item.id])
       })).filter(group => group.indicators.length) : groups);
     }
-    this.themeList = this.themeCache.get(token);
+    const catalog=this.themeCache.get(token);
+    if (themeMode==='ranking' || themeMode==='explorer') {
+      const covered=new Set();
+      for (const region of this.store.visible) {
+        for (const [key,value] of Object.entries(region.metrics)) if (Number.isFinite(value)) covered.add(key);
+      }
+      const isAvailable=item=>covered.has(this.registry.indicatorSpecs[item.id]?.property);
+      this.themeList=catalog.map(group=>({...group,indicators:[...group.indicators].sort((a,b)=>Number(isAvailable(b))-Number(isAvailable(a)))}));
+    } else this.themeList=catalog;
     const current = this.themeList;
     const active = themeMode === 'ranking' ? this.store.rankingLayer : themeMode === 'explorer' ?
       this.thematic.getExplorerMetric(this.metricTarget) : this.thematic.getShareLayer();
@@ -900,10 +908,11 @@ const page = {
   updateTheme() {
     const groups = this.themeList;
     const query = this.data.themeQuery.trim().toLowerCase();
+    const terms=query.split(/\s+/).filter(Boolean);
     const summaries = groups.map(({ key, name, color, indicators }) => ({ key, name, color, count: indicators.length }));
     const current = groups.find(group => group.key === this.data.themeGroup);
     const items = query ? groups.flatMap(group => group.indicators)
-      .filter(item => item.name.toLowerCase().includes(query) || item.id.toLowerCase().includes(query))
+      .filter(item => terms.every(term=>[item.name,item.id,item.year].some(value=>String(value||'').toLowerCase().includes(term))))
       : current?.indicators || [];
     const themePages = Math.max(1, Math.ceil(items.length / listSize));
     const themePage = Math.min(Math.max(1, this.data.themePage), themePages);

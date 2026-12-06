@@ -1,5 +1,7 @@
 'use strict';
 
+const competitionRanks = require('./indicator-order');
+
 const dataLoader = require('./data-loader');
 const { createIndicatorRegistry, levelLabels } = require('./indicator-registry');
 const { formatCount, formatDetail, indicatorValue } = require('./format');
@@ -354,9 +356,10 @@ class RegionStore {
     const maximum = Math.max(0, sorted[0]?.metrics[property] ?? 0);
     const minimum = Math.min(0, sorted[sorted.length - 1]?.metrics[property] ?? 0);
     const span = maximum - minimum || 1;
-    const rows = sorted.slice(offset, offset + size).map((region, index) => {
+    const ranks = competitionRanks(sorted, property);
+    const rows = sorted.slice(offset, offset + size).map(region => {
       const value = region.metrics[property];
-      return { ...locationView(region), rank: offset + index + 1, value, formatted: indicatorValue(value, spec, true),
+      return { ...locationView(region), rank: ranks.get(value), value, formatted: indicatorValue(value, spec, true),
         bar: (value - minimum) / span * 78 };
     });
     return {

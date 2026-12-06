@@ -17,19 +17,71 @@ const geographyName = () => geography.parent?.name ?? '全国';
 const belongsTo = (region,query) => [region.name,region.short,region.id,...namedAncestors(region).map(item=>item.name)]
   .some(value=>String(value).toLowerCase().includes(query));
 
+let showAllMetrics=false;
+let pickerGroups=[];
+let pickerQuery='';
+const pickerNames=new Map();
+for (const spec of Object.values(indicatorSpecs)) pickerNames.set(spec.name,(pickerNames.get(spec.name)||0)+1);
+
+function prepareMetricPicker() {
+  const covered=new Set();
+  for (const region of geography.visible) {
+    for (const [key,value] of Object.entries(region.metrics)) if (Number.isFinite(value)) covered.add(key);
+  }
+  pickerGroups=Object.entries(indicatorGroups).map(([group,meta])=>({
+    name:meta.name,
+    entries:Object.entries(indicatorSpecs).filter(([,spec])=>spec.group===group).map(([id,spec])=>({
+      id, unit:spec.unit, available:covered.has(spec.property),
+      search:[meta.name,spec.name,indicatorYear(spec,geography.level),id].join(' ').toLowerCase(),
+      label:pickerNames.get(spec.name)>1 ? spec.name+' · '+indicatorYear(spec,geography.level) : spec.name
+    })).sort((a,b)=>Number(b.available)-Number(a.available))
+  }));
+}
+
+function pickerMatches(item,terms) {
+  return (item.available||showAllMetrics) && terms.every(word=>item.search.includes(word));
+}
+
+function pickerTerms() {
+  return pickerQuery.toLowerCase().trim().split(/\s+/).filter(Boolean);
+}
+
+function pickerStatus() {
+  if (!pickerQuery.trim()) return '';
+  const terms=pickerTerms();
+  const count=pickerGroups.reduce((total,group)=>total+group.entries.filter(item=>pickerMatches(item,terms)).length,0);
+  return count?`匹配 ${count} 项`:'无匹配指标';
+}
+
+function pickerControls() {
+  return `<label class="metric-search">查找指标<input type="search" data-metric-query value="${textHTML(pickerQuery)}" placeholder="如：江苏 卫生"></label>
+    <span class="metric-query-status" role="status">${pickerStatus()}</span>
+    <label class="metric-availability"><input type="checkbox" data-all-metrics ${showAllMetrics?'checked':''}>显示当前范围缺测的指标</label>`;
+}
+
 function explorerOptions(active,empty,showUnits=false) {
-  return (empty?`<option value="">${empty}</option>`:'')+Object.entries(indicatorGroups).map(([group,meta]) =>
-    `<optgroup label="${meta.name}">${Object.entries(indicatorSpecs).filter(([,spec])=>spec.group===group)
-      .map(([key,spec])=>`<option value="${key}"${key===active?' selected':''}>${spec.name}${showUnits && spec.unit?'（'+spec.unit+'）':''}</option>`).join('')}</optgroup>`).join('');
+  const terms=pickerTerms();
+  return (empty?`<option value="">${empty}</option>`:'')+pickerGroups.map(group=>{
+    const options=group.entries.filter(item=>pickerMatches(item,terms)||item.id===active);
+    if (!options.length) return '';
+    return `<optgroup label="${group.name}">${options.map(item=>
+      `<option value="${item.id}"${item.id===active?' selected':''}>${item.label}${showUnits&&item.unit?'（'+item.unit+'）':''}</option>`).join('')}</optgroup>`;
+  }).join('');
+}
+
+function explorerColumnOptions(selected) {
+  const terms=pickerTerms();
+  return pickerGroups.map(group=>{
+    const options=group.entries.filter(item=>pickerMatches(item,terms)||selected.includes(item.id));
+    return options.length?`<fieldset><legend>${group.name}</legend>${options.map(item=>`<label><input type="checkbox" data-explorer-column="${item.id}" ${selected.includes(item.id)?'checked':''}>${item.label}</label>`).join('')}</fieldset>`:'';
+  }).join('');
 }
 
 function explorerColumnsMarkup() {
   const selected=explorerFields();
   return `<details class="explorer-range explorer-column-picker"><summary>选择表格列 <span id="explorer-column-count">${selected.length}</span></summary>
     <div class="explorer-column-controls"><button type="button" class="utility-button" id="explorer-reset-columns">恢复横纵轴列</button>
-      <div id="explorer-column-list" class="explorer-column-list">${Object.entries(indicatorGroups).map(([group,meta])=>
-        `<fieldset><legend>${meta.name}</legend>${Object.entries(indicatorSpecs).filter(([,spec])=>spec.group===group)
-          .map(([key,spec])=>`<label><input type="checkbox" data-explorer-column="${key}" ${selected.includes(key)?'checked':''}>${spec.name}</label>`).join('')}</fieldset>`).join('')}</div>
+      <div id="explorer-column-list" class="explorer-column-list">${explorerColumnOptions(selected)}</div>
     </div></details>`;
 }
 
@@ -43,10 +95,12 @@ function explorerFilterMarkup({metric,min,max},index) {
 }
 
 function renderExplorer() {
+  prepareMetricPicker();
   panelBody.innerHTML = `<section class="explorer-panel" aria-label="数据探索">
     <div class="explorer-heading"><div><h2>数据探索</h2><p id="explorer-scope"></p></div>
       <button type="button" id="explorer-export" class="utility-button">下载 CSV</button></div>
     ${explorerModeNav()}
+    ${pickerControls()}
     <div class="explorer-axes">
       ${['x','y'].map(axis=>`<label><span>${axis==='x'?'横轴':'纵轴'}</span>
         <select id="explorer-${axis}" data-plot-channel="${axis}">${explorerOptions(explorer[axis])}</select></label>`).join('')}
@@ -460,6 +514,18 @@ function toggleExplorer() {
 
 function bindExplorer() {
   byId('open-explorer').addEventListener('click',toggleExplorer);
+  panelBody.addEventListener('input',event=>{
+    if (!event.target.matches('[data-metric-query]')) return;
+    pickerQuery=event.target.value;
+    for (const select of panelBody.querySelectorAll('#rank-metric,[data-plot-channel],[data-filter-metric]')) {
+      const channel=select.dataset.plotChannel;
+      const empty=channel==='size'?'统一大小':channel==='color'?'统一颜色':null;
+      select.innerHTML=explorerOptions(select.value,empty,select.hasAttribute('data-filter-metric'));
+    }
+    const list=byId('explorer-column-list');
+    if (list) list.innerHTML=explorerColumnOptions(explorerFields());
+    panelBody.querySelector('.metric-query-status').textContent=pickerStatus();
+  });
   panelBody.addEventListener('change',event=>{
     if (!comparingActive()) return;
     const {plotChannel:channel,explorerColumn:column}=event.target.dataset;

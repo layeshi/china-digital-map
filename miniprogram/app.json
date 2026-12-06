@@ -88,22 +88,8 @@
       ]
     },
     {
-      "root": "pkg-urban-4",
-      "name": "pkg-urban-4",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
       "root": "pkg-regions-1",
       "name": "pkg-regions-1",
-      "pages": [
-        "stub/index"
-      ]
-    },
-    {
-      "root": "pkg-regions-2",
-      "name": "pkg-regions-2",
       "pages": [
         "stub/index"
       ]
@@ -114,6 +100,7 @@
       "pages": []
     }
   ],
+  "lazyCodeLoading": "requiredComponents",
   "agent": {
     "skills": [
       {
@@ -122,6 +109,5 @@
         "path": "ai/atlas"
       }
     ]
-  },
-  "lazyCodeLoading": "requiredComponents"
+  }
 }

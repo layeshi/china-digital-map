@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
-import { constants, gzipSync, gunzipSync as sourceGunzip } from 'node:zlib';
+import { brotliDecompressSync, constants, gzipSync, gunzipSync as sourceGunzip } from 'node:zlib';
 
 const root = fileURLToPath(new URL('../miniprogram/', import.meta.url));
 const source = fileURLToPath(new URL('../dist/assets/', import.meta.url));
@@ -455,9 +455,9 @@ async function verifyAdapterRetries() {
       assert.equal(name, subpackage);
       if (++attempts === 1) throw new Error('Mock package failure');
     },
-    readFile(path) {
+    readFile(path, brotli) {
       if (++reads === 1) throw new Error('Mock read failure');
-      return readPackage(path);
+      return brotli ? brotliDecompressSync(readPackage(path)) : readPackage(path);
     }
   });
   await assert.rejects(loader.loadAsset(key), /Mock package failure/);
@@ -483,6 +483,7 @@ async function verifyAsyncImportFallback() {
   const activated = [];
   const read = {
     getFileSystemManager: () => ({
+      readCompressedFile,
       readFile({ filePath, success, ...options }) {
         assert(!Object.hasOwn(options, 'encoding'));
         assert.equal(filePath, path);
