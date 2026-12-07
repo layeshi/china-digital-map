@@ -149,6 +149,7 @@ function namedAncestors(region) {
   return path;
 }
 function refreshActiveRegions() {
+  syncExplorerFilterDraft();
   const parent = geography.parent;
   const pool = geography.byLevel.get(geography.level);
   geography.visible = parent ? pool.filter(region => region.parent === parent.id
@@ -761,6 +762,7 @@ function bindRegionFeatures() {
   });
   panelBody.addEventListener('change',event => {
     if (event.target.matches('[data-all-metrics]')) {
+      syncExplorerFilterDraft();
       showAllMetrics=event.target.checked;
       renderPanel();
       panelBody.querySelector('[data-all-metrics]')?.focus({preventScroll:true});

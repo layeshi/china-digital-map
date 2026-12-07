@@ -492,8 +492,9 @@ function restoreSharedView() {
       const value=state.get(axis);
       if (Object.hasOwn(indicatorSpecs,value)) explorer[axis]=value;
     }
-    const range=(state.get('range')??'').split(',').map(v=>v===''?null:Number(v));
-    explorer.box=range.length===4 && range.some(v=>v!=null) && range.every(v=>v===null||Number.isFinite(v)) ? range:null;
+    const range=(state.get('range')??'').split(',').map(v=>v.trim()===''?null:Number(v));
+    explorer.box=range.length===4 && range.some(Number.isFinite) && range.every(v=>v===null||Number.isFinite(v))?
+      [...normalizedExplorerBounds(range[0],range[1]),...normalizedExplorerBounds(range[2],range[3])]:null;
     explorer.query=(state.get('q')??'').slice(0,36);
     explorer.focus=getRegion(state.get('focus'))?.id??null;
     restoreExplorerSettings(state);

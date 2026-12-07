@@ -327,6 +327,10 @@ input.topic-picker { height: 61rpx; }
 .topic-export { display: inline-block; margin: 12rpx 0; }
 .object-search, .scatter-canvas { margin: 15rpx 0; }
 .scatter-canvas { display: block; width: 100%; height: 310rpx; border: 1rpx solid #c9a45c60; border-radius: 8rpx; }
+.explorer-stats { margin: 8rpx 0; color: #f1dfb4; font-size: 22rpx; line-height: 1.45; }
+.explorer-chips { display: flex; flex-wrap: wrap; gap: 8rpx; margin: 9rpx 0; }
+.explorer-chip { min-height: 48rpx; padding: 7rpx 10rpx; border: 1rpx solid #c9a45c60; border-radius: 8rpx; background: #1d2d3f; font-size: 22rpx; }
+.explorer-chip.topic-selected { border-color: #ecd08e; background: #26384c; color: #f1dfb4; }
 .topic-filters { border-top: 1rpx solid #c9a45c3b; }
 .explorer-table { width: 100%; margin: 12rpx 0; }
 .explorer-grid { display: inline-block; min-width: 100%; vertical-align: top; }

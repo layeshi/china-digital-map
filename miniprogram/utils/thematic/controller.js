@@ -284,6 +284,11 @@ function createThematicController(engine, options = {}) {
       else { explorer.council.clear(); return; }
     }
     if (action === 'explorerControl') {
+      if (id === 'clear' || id === 'clearChip' && value === 'legend') {
+        engine.legendBand = null;
+        engine.legendRange = null;
+        options.onExplorerLegendClear?.();
+      }
       explorer.change(id,value);
       result = ensure(explorer.needed());
     }

@@ -35,11 +35,12 @@ function chooseStudySearch(item){
   }
   return false;
 }
-function openStudy(id){
+function openStudy(id,metric){
   const b=studyBook(),r=id&&getRegion(id);
   b.scope(r?.level||geography.level);
   if(r){b.insert(r.id);saveStudy()}
-  const key=indicatorSpecs[layer]?layer:panelMode==='ranking'?geography.rankingLayer:null;
+  const key=metric||(indicatorSpecs[layer]?layer:panelMode==='ranking'?geography.rankingLayer:
+    !id&&comparingActive()?explorer.y:null);
   if(key)b.choose(key);
   byId('study-region').value=byId('study-metric').value='';
   byId('study-picker').open=false;
@@ -83,7 +84,9 @@ function webStudyNote(book){
     details=[v.regions.map(r=>r.name).join('、'),v.name+'（'+v.unit+'）',...v.rows.map(r=>r.label+'　'+r.cells.join(' / '))];
   }else if(comparingActive()){
     const x=explorer;rows=x.shown.map(v=>v.region);keys=[...new Set([x.x,x.y,x.size,x.color,...explorerFields(),...x.filters.filter(filterHasBounds).map(a=>a.metric)].filter(Boolean))];
+    const plotSettings=[x.logX&&'对数 X',x.logY&&'对数 Y',x.zoomShown&&x.matching&&'适应筛中'].filter(Boolean);
     details=[byId('explorer-summary')?.textContent, '横轴 '+indicatorSpecs[x.x].name+'，纵轴 '+indicatorSpecs[x.y].name,x.size&&'点大小 '+indicatorSpecs[x.size].name,x.color&&'点颜色 '+indicatorSpecs[x.color].name, x.query&&'地区搜索 '+x.query,
+      byId('explorer-stats')?.textContent,plotSettings.length&&'散点设置 '+plotSettings.join('、'),
       x.box&&'散点范围（横下限、横上限、纵下限、纵上限） '+x.box.map(n=>n??'不限').join(' / '),
       ...x.filters.filter(filterHasBounds).map(a=>indicatorSpecs[a.metric].name+' '+(a.min??'不限')+' 至 '+(a.max??'不限'))];
   }else if(panelMode==='ranking'){
@@ -140,17 +143,27 @@ function bindStudy(){
   }
 }
 
-// Keep the current year when a family is selected, otherwise prefer the newest available match.
+// Fold matching years first, and keep the current selection even when it falls outside the search.
 function groupedOptions(entries,active,terms){
   const families=AtlasStudy.catalog(indicatorSpecs,geography.level).byKey,chosen=new Map();
+  const label=e=>indicatorYear(indicatorSpecs[e.id],geography.level)||'';
   for(const e of entries){
-    if(e.id!==active&&!pickerMatches(e,terms))continue;
-    const f=families[e.id],old=chosen.get(f),label=x=>indicatorYear(indicatorSpecs[x.id],geography.level)||'';
+    if(!pickerMatches(e,terms))continue;
+    const f=families[e.id],old=chosen.get(f);
     if(!old||e.id===active||old.id!==active&&(Number(e.available)>Number(old.available)||e.available===old.available&&label(e)>label(old)))chosen.set(f,e);
   }
-  return [...chosen.values()];
+  const options=[...chosen.values()],current=entries.find(e=>e.id===active);
+  if(current&&!options.includes(current))options.push(current);
+  return options;
+}
+function explorerYearOptions(key){
+  const f=AtlasStudy.catalog(indicatorSpecs,geography.level).byKey[key];
+  if(!f||f.members.length<2)return '';
+  const rows=geography.visible;
+  return AtlasStudy.coverage(f,rows).years.map(m=>`<option value="${m.key}"${m.key===key?' selected':''}>${m.year} · ${m.count?`${m.count}/${rows.length}`:'缺测'}</option>`).join('');
 }
 function axisYears(channel){
-  const f=AtlasStudy.catalog(indicatorSpecs,geography.level).byKey[explorer[channel]];
-  return f.members.length<2?'':`<label>${channel==='x'?'横轴':'纵轴'}年份<select data-axis-year="${channel}">${f.members.map(m=>`<option value="${m.key}" ${m.key===explorer[channel]?'selected':''}>${m.year}</option>`).join('')}</select></label>`;
+  const options=explorerYearOptions(explorer[channel]);
+  const labels={x:'横轴',y:'纵轴',size:'大小',color:'颜色'};
+  return options?`<label class="explorer-axis-year"><span>${labels[channel]}年份</span><select data-axis-year="${channel}">${options}</select></label>`:'';
 }

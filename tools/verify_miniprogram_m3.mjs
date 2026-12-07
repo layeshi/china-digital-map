@@ -14,6 +14,7 @@ const loader = require('../miniprogram/utils/data-loader');
 const { MapEngine } = require('../miniprogram/utils/map-engine');
 const { createRegionStore } = require('../miniprogram/utils/region-store');
 const { createThematicController } = require('../miniprogram/utils/thematic/controller');
+const { createExplorer, normalizedBounds, computeStats } = require('../miniprogram/utils/thematic/explorer-dashboard');
 const { airRouteScopes } = require('../miniprogram/utils/thematic/transport-flows');
 const manifest = loader.getManifest();
 const names = new Map(Object.entries(manifest.assets).map(([key,value]) => [value.path,key]));
@@ -66,8 +67,9 @@ globalThis.wx = {
   }
 };
 
-function mockCanvas(native = true) {
+function mockCanvas(native = true, record = false) {
   const arcs = [], curves = [], log = [], stack = [];
+  const calls = [];
   let transformed = [1,1,0,0];
   let dpr = 1, paths = 0, operations = 0;
   const finite = (...args) => args.forEach(arg => {
@@ -83,17 +85,22 @@ function mockCanvas(native = true) {
     arc(x,y,...tail) {
       finite(x,y,...tail);
       arcs.push({ x:(x*transformed[0]+transformed[2])/dpr,y:(y*transformed[1]+transformed[3])/dpr });
+      if (record) calls.push({method:'arc',args:[x,y,...tail]});
     },
     quadraticCurveTo(...args) { finite(...args); curves.push(args); },
     clip() { log.push('clip'); },
     fillRect(...args) { finite(...args); log.push(ctx.fillStyle); }
   };
   for (const method of ['beginPath','moveTo','lineTo','closePath','rect','fill','stroke','strokeRect','strokeText','fillText',
-    'setLineDash','rotate','drawImage']) ctx[method] = (...args) => { finite(...args); operations++; };
+    'setLineDash','rotate','drawImage']) ctx[method] = (...args) => {
+      finite(...args);
+      if (record) calls.push({method,args,fill:ctx.fillStyle,stroke:ctx.strokeStyle});
+      operations++;
+    };
   const canvas = { getContext:() => ctx, createImage:() => ({ set src(_) { queueMicrotask(() => this.onload?.()); } }),
     requestAnimationFrame:setImmediate,cancelAnimationFrame:clearImmediate };
   if (native) canvas.createPath2D = () => { paths++; return { moveTo:finite,lineTo:finite,closePath() {} }; };
-  return { canvas,ctx,arcs,curves,log,depth:() => stack.length,paths:() => paths,operations:() => operations };
+  return { canvas,ctx,arcs,curves,log,calls,depth:() => stack.length,paths:() => paths,operations:() => operations };
 }
 
 function plainView(value) {
@@ -483,6 +490,14 @@ async function verifyExplorer({controller,engine,store,mock}) {
   assert.equal(previous.rows.length,24);
   assert.equal(previous.columns.length,5);
   assert.equal(previous.rows[0].cells.length,4);
+  for (const [channel,metric] of [['size','population'],['color','density']]) {
+    await edit('sort',metric);
+    await edit(channel,'');
+    assert.equal(controller.getExplorerState().sort,'');
+    assert.equal(controller.getExplorerView().controls.find(control => control.id === 'sort').value,'manufacturing');
+    await edit(channel,metric);
+  }
+  await edit('sort','');
   await edit('sortBy','manufacturing');
   assert.equal(controller.getExplorerView().columns.find(item => item.id === 'manufacturing').order,'↑');
   await controller.handleAction('explorerPage',{step:1});
@@ -510,6 +525,170 @@ async function verifyExplorer({controller,engine,store,mock}) {
   assert(resource.title.includes('水稻'));
   assert.equal(resource.layerKey,'hexCrop2010');
   console.log('PASS scatter, filters, sort, pagination, map highlights, dashboard quantiles, facilities and resources');
+
+  verifyScatterAnalytics(engine.registry);
+  await edit('mode','compare');
+  await edit('clear');
+  const coverage = [];
+  for (const level of ['province','city','county']) {
+    store.changeLevel(level);
+    await store.syncRegionView();
+    for (let preset=0;preset<4;preset++) {
+      await edit('preset',preset);
+      const view = controller.getExplorerView();
+      const plotted = Number(/可绘图 (\d+) 个/.exec(view.note)[1]);
+      const {x,y,logX,logY} = controller.getExplorerState();
+      const specs = engine.registry.indicatorSpecs;
+      const covered = store.visible.filter(region => [[x,logX],[y,logY]].every(([key,log]) => {
+        const amount = region.metrics[specs[key].property];
+        return Number.isFinite(amount) && (!log || amount>0);
+      })).length;
+      assert.equal(plotted,covered);
+      assert(plotted>0,`${level} ${view.presets[preset].label} has data`);
+      coverage.push(`${level} ${preset+1}: ${plotted}/${view.count}`);
+    }
+  }
+  console.log('PASS preset coverage: '+coverage.join(', '));
+  controller.dispose();
+}
+
+function verifyScatterAnalytics(registry) {
+  assert.deepEqual(normalizedBounds(' -5 ', ' -12.5 '),[-12.5,-5]);
+  assert.deepEqual(normalizedBounds(' +.05 ', '1e2'),[.05,100]);
+  for (const invalid of ['-','.','-.',' ','1e-','Infinity','1e999']) {
+    assert.deepEqual(normalizedBounds(invalid,invalid),[null,null]);
+  }
+  const close = (actual,expected) => assert(Math.abs(actual-expected)<1e-9,`${actual} ≈ ${expected}`);
+  const stats = computeStats([[1,1],[1,2],[2,2],[3,3]].map(([x,y]) => ({x,y})));
+  assert.deepEqual([stats.n,stats.medianX,stats.medianY],[4,1.5,2]);
+  close(stats.r,2/Math.sqrt(5.5));
+  close(stats.rho,5/6);
+  close(stats.r2,4/5.5);
+  close(stats.slope,8/11);
+  close(stats.intercept,8/11);
+  const constant = computeStats([{x:1,y:2},{x:1,y:3}]);
+  assert.deepEqual([constant.r,constant.rho,constant.r2,constant.slope],[null,null,null,null]);
+
+  const { indicatorSpecs:specs } = registry;
+  const keys = ['population','economy','gdpGrowth','density'];
+  const store = { level:'province',regionScopeReady:() => true,namedAncestors:() => [] };
+  const explorer = createExplorer({store,registry,layer:'terrain'},() => null,() => ({}),null);
+  const { state,change:edit,view } = explorer;
+  const load = rows => {
+    store.visible = rows.map((values,i) => ({ id:i+1,name:'地区'+(i+1),level:'province',
+      metrics:Object.fromEntries(keys.map((key,j) => [specs[key].property,values[j]])) }));
+  };
+  const draw = () => {
+    const plot = mockCanvas(true,true);
+    explorer.drawScatter(plot.canvas,plot.ctx,350,190);
+    assert.equal(plot.depth(),0);
+    return plot;
+  };
+  const calls = (plot,method) => plot.calls.filter(call => call.method === method);
+  const hasBox = plot => calls(plot,'strokeRect').some(call => call.stroke === '#ecd087');
+  const toggles = () => Object.fromEntries(view().plotToggles.map(item => [item.id,item.active]));
+  const ids = () => view().rows.map(row => Number(row.id)).sort((a,b) => a-b);
+  load([[10,100,-12.5,5],[100,1e4,-5,2],[1e3,1e6,2,1],[1e4,1e8,10,10],[0,500,-22,8],
+    [750,-1,12,6],[100,1e4,13,15]]);
+  assert.deepEqual(toggles(),{trend:false,medians:false,logX:false,logY:false,zoomShown:false});
+  for (const [id,x,y,log] of [[0,'schooling','manufacturing',false],[1,'urban','higher',false],
+    [2,'population','economy',true],[3,'senior','urban',false]]) {
+    edit('setRange',[1,2,3,4]);
+    edit('preset',id);
+    assert.deepEqual([state.x,state.y,state.logX,state.logY,state.box],[x,y,log,log,[]]);
+    assert.deepEqual(view().mapTargets.map(target => target.key),[x,y]);
+  }
+  edit('preset',2);
+  let plot = draw();
+  assert.match(view().stats,/Pearson r = 1.00 · Spearman ρ = 1.00 · R² = 1.00（n = 5）.*略去 2 个非正值/);
+  assert.match(view().note,/可绘图 5 个/);
+  const tickTexts = calls(plot,'fillText').map(call => call.args[0]);
+  assert(tickTexts.some(label => label.includes('（万人） [对数]')));
+  assert(tickTexts.some(label => label.includes('（万亿元） [对数]')));
+  assert.equal(plot.arcs.length,5);
+  for (const axis of ['x','y']) {
+    close(plot.arcs[1][axis]-plot.arcs[0][axis],plot.arcs[2][axis]-plot.arcs[1][axis]);
+    close(plot.arcs[2][axis]-plot.arcs[1][axis],plot.arcs[3][axis]-plot.arcs[2][axis]);
+  }
+  edit('toggle','trend');
+  edit('toggle','medians');
+  edit('setRange',[-10,1e5,1,1e9]);
+  plot = draw();
+  assert(hasBox(plot));
+  assert.equal(calls(plot,'stroke').filter(call => call.stroke === '#e4c88c').length,1);
+  assert.equal(calls(plot,'stroke').filter(call => call.stroke === '#c6d8a8a0').length,2);
+  assert.deepEqual(calls(plot,'setLineDash').map(call => call.args[0]),[[4,4],[]]);
+  edit('toggle','logY');
+  edit('swap');
+  assert.deepEqual([state.x,state.y,state.logX,state.logY,state.box],['economy','population',false,true,[1,1e9,-10,1e5]]);
+  edit('swap');
+  edit('setRange',[-10,0]);
+  assert(!hasBox(draw()),'non-positive box lies outside the log domain');
+  edit('setRange',[1e7,1e8]);
+  assert(!hasBox(draw()),'positive box beyond the log domain');
+  edit('toggle','logX');
+  edit('setRange',[-1e9,-1e8]);
+  assert(!hasBox(draw()),'box beyond the linear domain');
+  edit('clearChip','box');
+  edit('x','gdpGrowth');
+  edit('setRange',[' -12.5 ',' -5 ']);
+  assert.deepEqual(ids(),[1,2]);
+  assert.deepEqual(view().chips.map(chip => chip.id),['box']);
+  edit('clearChip','box');
+  edit('setFilters',[{metric:'gdpGrowth',min:' -12.5 ',max:' -5 '}]);
+  assert.deepEqual(ids(),[1,2]);
+  assert.match(view().chips[0].label,/-12\.5 至 -5/);
+  edit('filterMetric0','population');
+  assert.deepEqual(state.filters,[{metric:'population',min:'',max:''}]);
+  assert.equal(view().chips.length,0);
+  edit('filterMin0','-');
+  edit('filterMax0','.');
+  assert.equal(view().count,7);
+  edit('query',' 地区2 ');
+  assert.deepEqual(ids(),[2]);
+  assert.deepEqual(view().chips,[{id:'query',label:'地区 · 地区2'}]);
+  edit('clearChip','query');
+  assert.equal(view().count,7);
+
+  edit('preset',2);
+  edit('size','density');
+  edit('setFilters',[{metric:'gdpGrowth',min:-12.5,max:-5}]);
+  const filtered = draw();
+  const fills = calls(filtered,'fill').map(call => call.fill);
+  assert.deepEqual(fills,['#71837f45','#71837f45','#71837f45','#a6cab5be','#a6cab5be']);
+  const radii = calls(filtered,'arc').map(call => call.args[2]);
+  assert(radii[0]>radii[1] && radii[1]>radii[2] && radii[3]>radii[4]);
+  assert.equal(explorer.selectScatter(filtered.arcs[1]),null,'a dimmed point with no nearby match cannot be focused');
+  assert.equal(explorer.choose(4,true),null);
+  assert.deepEqual([view().focus,view().detail],['',null]);
+  assert.equal(explorer.selectScatter(filtered.arcs[0]).id,2,'a dimmed overlap cannot steal a matched point tap');
+  assert.equal(view().focus,'2');
+  assert.equal(view().detail.regionId,2);
+  assert.equal(calls(draw(),'fill').at(-1).fill,'#ffe39b');
+  assert.match(view().stats,/n = 2/);
+  edit('toggle','zoomShown');
+  const zoom = draw();
+  assert.equal(zoom.arcs.length,4,'zoom clips points outside the matched domain');
+  assert(zoom.arcs[2].x-zoom.arcs[1].x > filtered.arcs[4].x-filtered.arcs[3].x,'zoom expands the matched range');
+  assert.equal(toggles().zoomShown,true);
+  edit('query','地区1');
+  assert.deepEqual([view().focus,view().detail],['',null]);
+  const positions = plot => plot.arcs.map(({x,y}) => x+','+y).sort();
+  assert.deepEqual(positions(draw()),positions(filtered),'one match retains the full domain');
+  edit('clearChip','query');
+  edit('clearChip','filter:0');
+  assert.equal(view().chips.length,0);
+  assert.equal(view().count,7);
+
+  edit('x','gdpGrowth');
+  edit('toggle','logX');
+  edit('toggle','logY');
+  load([[1,1e13,.01001,1],[2,1e14,.01002,2],[3,1e15,.01003,3]]);
+  plot = draw();
+  const labels = calls(plot,'fillText').map(call => call.args[0]);
+  assert.equal(new Set(labels.slice(0,5)).size,5,'ticks stay distinct on a small span');
+  assert(labels.slice(5,10).some(label => label.endsWith('亿')),'large scaled values use compact tick labels');
+  console.log('PASS signed bounds, filter and sort resets, stats, overlays, log and linear bounds, paint and hit order, and matched zoom');
 }
 
 function createPage(query) {
@@ -534,6 +713,9 @@ function createPage(query) {
 }
 
 async function verifyPage() {
+  const markup = readFileSync(join(root,'pages/index/index.wxml'),'utf8');
+  assert.match(markup,/<input wx:else class="topic-picker" type="text"/);
+  assert.match(markup,/result.id === vm.focus \? 'linked-row'/);
   const scatter = mockCanvas();
   for (const [id,node,width,height] of [['#map-canvas',mockCanvas().canvas,390,750],['#south-canvas',mockCanvas().canvas,86,76],
     ['#scatter-canvas',scatter.canvas,350,180]]) canvases.set(id,{node,width,height,left:5,top:7});
@@ -576,6 +758,48 @@ async function verifyPage() {
   page.copyCSV(tap({mode:'explorer'}));
   assert(clipboard.at(-1).includes('区划代码'));
   assert(notices.includes('已复制 CSV 到剪贴板'));
+  const edit = (id,value) => page.thematicAction(tap({action:'explorerControl',id,value}));
+  await edit('preset',3);
+  const [x,y] = page.data.explorer.mapTargets;
+  page.layerTap(tap({key:x.key}));
+  assert.equal(page.data.activeLayer,'senior');
+  page.layerTap(tap({key:y.key}));
+  assert.equal(page.data.activeLayer,'urban');
+  assert.equal(page.data.panel,'explorer');
+  const total = page.data.explorer.count;
+  page.bandTap(tap({id:0}));
+  assert.equal(page.data.legendBand,0);
+  assert(page.data.explorer.count<total);
+  assert.deepEqual(page.data.explorer.chips.map(chip => chip.id),['legend']);
+  await edit('clearChip','legend');
+  assert.equal(page.data.explorer.count,total);
+  assert.equal(page.data.legendBand,null);
+  page.engine.legendRange = [20,80];
+  page.refreshLegendFilter();
+  page.legendDraft = {minValue:'25'};
+  assert.match(page.data.explorer.chips[0].label,/20% 至 80%/);
+  await edit('clear','');
+  assert.deepEqual([page.engine.legendBand,page.engine.legendRange,page.legendDraft],[null,null,null]);
+  assert.equal(page.data.explorer.count,total);
+  assert.equal(page.data.explorer.chips.length,0);
+
+  const shown = page.thematic.explorerSample().rows;
+  const focus = shown[8];
+  page.thematicAction(tap({action:'explorerRow',id:String(focus.id),locate:false}));
+  assert.equal(page.data.explorer.focus,String(focus.id));
+  await page.explorerBatchStudy();
+  const batch = [focus.id,...shown.slice(0,5).map(region => region.id)];
+  assert.equal(page.data.modal,'study');
+  assert.deepEqual(page.notebook().selected.map(region => region.id),batch);
+  await page.explorerBatchStudy();
+  assert.deepEqual(page.notebook().selected.map(region => region.id),batch);
+  page.closeModal();
+  const single = shown[10];
+  page.thematicAction(tap({action:'explorerRow',id:String(single.id),locate:false}));
+  await page.openStudy(tap({id:page.data.explorer.detail.regionId}));
+  assert.equal(page.data.modal,'study');
+  assert.deepEqual(page.notebook().selected.map(region => region.id),[...batch,single.id]);
+  page.closeModal();
   await page.thematicControl(tap({id:'mode',value:'dashboard',mode:'explorer'}));
   assert.equal(page.data.explorer.title,'专题顾问');
   page.openAbout();

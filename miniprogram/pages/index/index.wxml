@@ -12,7 +12,7 @@
     </view>
     <button wx:elif="{{control.kind === 'metric'}}" class="button topic-picker" data-id="{{control.id}}"
       bindtap="openExplorerMetric">{{control.text}} <text>›</text></button>
-    <input wx:else class="topic-picker" type="{{control.numeric ? 'digit' : 'text'}}" value="{{control.value}}"
+    <input wx:else class="topic-picker" type="text" value="{{control.value}}"
       placeholder="{{control.label}}" placeholder-class="input-placeholder" data-mode="{{mode}}" data-id="{{control.id}}"
       maxlength="60" bindinput="thematicControl" />
   </view>
@@ -33,6 +33,7 @@
       <button class="button text-link" wx:if="{{card.regionId && advisor}}" data-action="advisorRegion"
         data-id="{{card.regionId}}" data-locate="{{true}}" bindtap="thematicAction">定位领先地区</button>
       <button class="button text-link" wx:elif="{{card.regionId}}" data-id="{{card.regionId}}" bindtap="featureRegion">查看地区档案</button>
+      <button class="button text-link" wx:if="{{studyAction && card.regionId}}" data-id="{{card.regionId}}" bindtap="openStudy">加入对照</button>
       <button class="button text-link" wx:if="{{card.source}}" data-source="{{card.source}}" bindtap="copyFeatureSource">复制来源网址</button>
     </view>
   </view>
@@ -45,7 +46,7 @@
         <button class="button explorer-cell" wx:for="{{vm.columns}}" wx:key="id" data-action="explorerControl"
           data-id="sortBy" data-value="{{item.id}}" bindtap="thematicAction">{{item.label}} {{item.order}}</button>
       </view>
-      <button class="button explorer-grid-row" wx:for="{{vm.rows}}" wx:key="id" wx:for-item="result"
+      <button class="button explorer-grid-row {{result.id === vm.focus ? 'linked-row' : ''}}" wx:for="{{vm.rows}}" wx:key="id" wx:for-item="result"
         data-action="explorerRow" data-id="{{result.id}}" data-locate="{{true}}" bindtap="thematicAction">
         <view class="explorer-cell"><text>{{result.title}}</text><text class="caption">{{result.note}}</text></view>
         <text class="explorer-cell" wx:for="{{result.cells}}" wx:key="id">{{item.value}}</text>
@@ -694,8 +695,26 @@
             </view>
             <template is="topic-status" data="{{vm:explorer,retry:'explorerRetry'}}" />
             <block wx:if="{{explorer.mode === 'compare'}}">
+              <view class="explorer-chips" aria-label="常用探索预设">
+                <button class="button explorer-chip" wx:for="{{explorer.presets}}" wx:key="id" data-action="explorerControl"
+                  data-id="preset" data-value="{{item.id}}" bindtap="thematicAction">{{item.label}}</button>
+              </view>
+              <view class="explorer-chips" aria-label="坐标轴工具">
+                <button class="button explorer-chip" data-action="explorerControl" data-id="swap" bindtap="thematicAction">互换横纵轴</button>
+                <button class="button explorer-chip {{item.active ? 'topic-selected' : ''}}" wx:for="{{explorer.mapTargets}}" wx:key="id"
+                  data-key="{{item.key}}" aria-pressed="{{item.active}}" bindtap="layerTap">{{item.label}}</button>
+              </view>
               <template is="legend-distribution" data="{{distribution:legendDistribution,expanded:legendExpanded}}" />
+              <view class="explorer-chips" aria-label="散点图工具">
+                <button class="button explorer-chip {{item.active ? 'topic-selected' : ''}}" wx:for="{{explorer.plotToggles}}" wx:key="id"
+                  data-action="explorerControl" data-id="toggle" data-value="{{item.id}}" aria-pressed="{{item.active}}" bindtap="thematicAction">{{item.label}}</button>
+              </view>
               <canvas type="2d" id="scatter-canvas" class="scatter-canvas" aria-label="地区指标散点图" bindtouchend="scatterTap"></canvas>
+              <view class="explorer-stats" aria-live="polite">{{explorer.stats}}</view>
+              <view class="explorer-chips" wx:if="{{explorer.chips.length}}" aria-label="已应用的筛选条件">
+                <button class="button explorer-chip topic-selected" wx:for="{{explorer.chips}}" wx:key="id" data-action="explorerControl"
+                  data-id="clearChip" data-value="{{item.id}}" aria-label="移除 {{item.label}}" bindtap="thematicAction">{{item.label}} ×</button>
+              </view>
               <view class="detail-line caption" wx:for="{{explorer.encodings}}" wx:key="id">
                 <text>{{item.title}}</text><text>{{item.value}}</text>
               </view>
@@ -718,10 +737,11 @@
                   disabled="{{explorer.filterLimit}}" bindtap="thematicAction">添加指标筛选</button>
                 <button class="button outline-button" data-action="explorerControl" data-id="clear"
                   bindtap="thematicAction">清空条件</button>
+                <button class="button outline-button" disabled="{{!explorer.exportable}}" bindtap="explorerBatchStudy">筛中前 6 加入对照</button>
                 <button class="button outline-button" wx:if="{{explorer.exportable}}" bindtap="copyCSV"
                   data-mode="explorer">复制 CSV</button><button class="button outline-button" bindtap="copyStudyNote" >复制分析说明</button>
               </view>
-              <template wx:if="{{explorer.detail}}" is="feature-detail" data="{{card:explorer.detail}}" />
+              <template wx:if="{{explorer.detail}}" is="feature-detail" data="{{card:explorer.detail,studyAction:true}}" />
               <template is="topic-rows" data="{{vm:explorer,mode:'explorer'}}" />
             </block>
             <block wx:else>

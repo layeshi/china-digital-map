@@ -182,6 +182,7 @@ const page = {
           this.queueDraw();
         },
         onDetail:feature => this.showFeature(feature),
+        onExplorerLegendClear:() => { this.legendDraft=null; },
         onLayer:key => this.setLayer(key)
       });
       this.layoutMap(nodes);
@@ -698,7 +699,7 @@ const page = {
 
   scatterTap(event) {
     const p = event.changedTouches?.[0];
-    if (!p || !this.scatterReady) return;
+    if (!p || !this.scatterReady || !this.explorerActive || this.data.explorer?.mode !== 'compare') return;
     if (Number.isFinite(p.x) && Number.isFinite(p.y)) {
       this.thematic.handleAction('scatterTap',p);
       return;
@@ -707,10 +708,23 @@ const page = {
     query.select('#scatter-canvas').fields({ rect:true });
     query.exec(nodes => {
       const rect = nodes?.[0];
-      if (rect && this.explorerActive) this.thematic.handleAction('scatterTap',{
+      if (rect && this.explorerActive && this.data.explorer?.mode === 'compare') this.thematic.handleAction('scatterTap',{
         x:(p.clientX ?? p.pageX)-rect.left,y:(p.clientY ?? p.pageY)-rect.top
       });
     });
+  },
+
+  explorerBatchStudy() {
+    const { rows } = this.thematic.explorerSample();
+    if (!rows.length) return;
+    const focus = this.data.explorer.focus;
+    const selected = rows.find(region => String(region.id) === focus);
+    const batch = selected ? [selected,...rows.filter(region => region !== selected).slice(0,5)] : rows.slice(0,6);
+    const book = this.notebook();
+    book.scope(this.store.level);
+    for (const region of batch) book.insert(region.id);
+    this.studyPage = Math.floor(book.selected.findIndex(region => region.id === batch[0].id)/4);
+    return this.openStudy();
   },
 
   thematicControl(event) {
